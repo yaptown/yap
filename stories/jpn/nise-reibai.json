@@ -1,0 +1,564 @@
+{
+  "language": "jpn",
+  "grams": 5000,
+  "choice_grams": 2500,
+  "title": "偽物の霊媒師",
+  "title_english": "The Fake Medium",
+  "genre": "con story",
+  "names": [
+    "天心",
+    "美津子",
+    "達也"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "霊媒師"
+      ],
+      "english": "medium (somebody who hears the dead)"
+    },
+    {
+      "forms": [
+        "偽物"
+      ],
+      "english": "a fake"
+    },
+    {
+      "forms": [
+        "止まっている",
+        "止まった",
+        "止まっていない"
+      ],
+      "english": "has stopped (a clock)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "私の仕事は霊媒師だ。死んだ人の声を聞いて、その言葉を家族に伝えている。みんなは、私を「天心さん」と呼ぶ。",
+        "でも、私は偽物だ。実は、死んだ人の声を聞いたことがない。",
+        "今夜は、美津子さんの家に行く。美津子さんの夫は、先月亡くなった。それから毎週、私は夫の言葉を美津子さんに伝えている。もちろん、全部嘘だ。",
+        "家の前で、息子の達也さんが私を待っていた。",
+        "「あなたは『私は死んでからも、毎日釣りをしている』という父の言葉を、母に話したそうですね。母は信じているようですが、父は一度も釣りをしたことがないんです。あなたは偽物でしょう」",
+        "私は、何も言えない。",
+        "「母には言わないと約束します。その代わりに、お願いがあるんです」",
+        "「何ですか？」",
+        "「今夜、父の言葉だと言って、『美津子、家を売るんだ』と母に言ってください。お金はいつもよりたくさん払うので、お願いします」",
+        "「どうして、家を売るんですか？」",
+        "「母が一人でこの家に住むのは、もう無理です。それに、僕もお金が必要なんです」"
+      ],
+      "english": [
+        "I'm a medium by profession. I listen to the voices of the dead, and tell their families what they say. Everybody calls me “Tenshin”.",
+        "But I'm a fake. The truth is, I've never heard a dead person's voice.",
+        "Tonight I'm going to Mitsuko's house. Mitsuko's husband died last month. Every week since then, I've been telling Mitsuko what her husband says. All lies, of course.",
+        "In front of the house, her son Tatsuya was waiting for me.",
+        "“I hear you gave my mother this message from my father: ‘Even now that I'm dead, I go fishing every day.’ My mother seems to believe it, but my father never once went fishing. You're a fake, aren't you?”",
+        "I can't say anything.",
+        "“I promise not to tell my mother. In return, there's something I'd like you to do.”",
+        "“What is it?”",
+        "“Tonight, tell my mother, ‘Mitsuko, sell the house,’ and say it's from my father. I'll pay you a lot more than usual, so please.”",
+        "“Why sell the house?”",
+        "“My mother can't live in this house on her own anymore. And besides, I need money too.”"
+      ],
+      "choices": [
+        {
+          "english": "Agree to do it.",
+          "answers": [
+            "いいですよ。",
+            "はい、いいですよ。"
+          ],
+          "to": "room_yes"
+        },
+        {
+          "english": "Refuse.",
+          "answers": [
+            "それはできません。",
+            "できません。"
+          ],
+          "to": "room_no"
+        }
+      ]
+    },
+    {
+      "id": "room_yes",
+      "text": [
+        "「ありがとうございます」と達也さんは言った。私たちは、一緒に家に入る。",
+        "部屋は暗い。壁に、古い大きな時計がある。美津子さんの夫が死んだ日から、ずっと止まっている。",
+        "「天心さん、今夜もお願いします。夫の言葉を教えてください」と美津子さんが言った。",
+        "私は目を閉じて、死んだ人の声を聞くふりをする。いつもは、それから嘘をつく。",
+        "でも、その時、本当に男の人の声が聞こえた！",
+        "『時計の中を見てくれ。達也への手紙があるんだ』",
+        "とても驚いた。部屋には、三人しかいない。美津子さんと達也さんは、静かに待っている。声が聞こえたのは、私だけのようだ。"
+      ],
+      "english": [
+        "“Thank you very much,” said Tatsuya. We go into the house together.",
+        "The room is dark. There's a big old clock on the wall. It hasn't worked since the day Mitsuko's husband died.",
+        "“Tenshin, please, once again tonight. Tell me what my husband says,” said Mitsuko.",
+        "I close my eyes, and pretend to listen to a dead man's voice. Usually, I then tell a lie.",
+        "But just then, I really heard a man's voice!",
+        "“Look inside the clock. There's a letter for Tatsuya.”",
+        "I was very surprised. There are only three of us in the room. Mitsuko and Tatsuya are waiting quietly. It seems I'm the only one who heard the voice."
+      ],
+      "choices": [
+        {
+          "english": "Tell them to look inside the clock.",
+          "answers": [
+            "時計の中を見てください。",
+            "時計の中を見て。"
+          ],
+          "to": "clock"
+        },
+        {
+          "english": "Tell her to sell the house.",
+          "answers": [
+            "『家を売るんだ』と言う。",
+            "家を売るんだ。"
+          ],
+          "to": "sell"
+        }
+      ]
+    },
+    {
+      "id": "room_no",
+      "text": [
+        "「そうですか……。でも、母は天心さんに会うのを楽しみにしているんです。だから、母には何も言わないつもりです。いつもの仕事だけしてください」と達也さんは言った。私たちは、一緒に家に入る。",
+        "部屋は暗い。壁に、古い大きな時計がある。美津子さんの夫が死んだ日から、ずっと止まっている。",
+        "「天心さん、今夜もお願いします。夫の言葉を教えてください」と美津子さんが言った。",
+        "私は目を閉じて、死んだ人の声を聞くふりをする。いつもは、それから嘘をつく。",
+        "でも、その時、本当に男の人の声が聞こえた！",
+        "『時計の中を見てくれ。達也への手紙があるんだ』",
+        "とても驚いた。部屋には、三人しかいない。美津子さんと達也さんは、静かに待っている。声が聞こえたのは、私だけのようだ。"
+      ],
+      "english": [
+        "“I see… But my mother looks forward to seeing you. So I'm not going to tell her anything. Just do your usual job,” said Tatsuya. We go into the house together.",
+        "The room is dark. There's a big old clock on the wall. It hasn't worked since the day Mitsuko's husband died.",
+        "“Tenshin, please, once again tonight. Tell me what my husband says,” said Mitsuko.",
+        "I close my eyes, and pretend to listen to a dead man's voice. Usually, I then tell a lie.",
+        "But just then, I really heard a man's voice!",
+        "“Look inside the clock. There's a letter for Tatsuya.”",
+        "I was very surprised. There are only three of us in the room. Mitsuko and Tatsuya are waiting quietly. It seems I'm the only one who heard the voice."
+      ],
+      "choices": [
+        {
+          "english": "Tell them to look inside the clock.",
+          "answers": [
+            "時計の中を見てください。",
+            "時計の中を見て。"
+          ],
+          "to": "clock"
+        },
+        {
+          "english": "Tell a kind lie, as usual.",
+          "answers": [
+            "いつものように、優しい嘘をつく。",
+            "優しい嘘をつく。"
+          ],
+          "to": "usual"
+        }
+      ]
+    },
+    {
+      "id": "sell",
+      "text": [
+        "私は、男の人の声で言った。",
+        "『美津子、この家を売るんだ』",
+        "美津子さんは、とても悲しい顔をした。",
+        "「この家が大好きなのに……。本当に、あの人がそう言ったんですか？」",
+        "その時、急に時計の音がした。止まっているはずの時計だ！　美津子さんも達也さんも、とても驚いた。そして、私だけに、またあの声が聞こえた。",
+        "『そんなことは言っていない！　時計の中を見ろ！』"
+      ],
+      "english": [
+        "I spoke in a man's voice.",
+        "“Mitsuko, sell this house.”",
+        "Mitsuko looked very sad.",
+        "“But I love this house… Did he really say that?”",
+        "Just then, the clock suddenly made a sound. The clock that's supposed to have stopped! Mitsuko and Tatsuya were very surprised too. And I, and only I, heard that voice again.",
+        "“I never said that! Look inside the clock!”"
+      ],
+      "choices": [
+        {
+          "english": "Admit you lied, and tell them to look inside the clock.",
+          "answers": [
+            "今のは嘘です。時計の中を見てください。",
+            "嘘です。時計の中を見てください。"
+          ],
+          "to": "clock_s"
+        },
+        {
+          "english": "Don't tell them anything, and go home.",
+          "answers": [
+            "何も言わないで、家に帰る。",
+            "何も言わないで帰る。"
+          ],
+          "to": "sold"
+        }
+      ]
+    },
+    {
+      "id": "usual",
+      "text": [
+        "私は、男の人の声で言った。",
+        "『美津子、私は幸せだ。だから、心配しないで』",
+        "「そうですか。よかった」と美津子さんは言った。",
+        "その時、急に時計の音がした。止まっているはずの時計だ！　美津子さんも達也さんも、とても驚いた。そして、私だけに、またあの声が聞こえた。",
+        "『そんなことは言っていない！　時計の中を見ろ！』"
+      ],
+      "english": [
+        "I spoke in a man's voice.",
+        "“Mitsuko, I'm happy. So don't worry.”",
+        "“Is that so? I'm glad,” said Mitsuko.",
+        "Just then, the clock suddenly made a sound. The clock that's supposed to have stopped! Mitsuko and Tatsuya were very surprised too. And I, and only I, heard that voice again.",
+        "“I never said that! Look inside the clock!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them to look inside the clock.",
+          "answers": [
+            "時計の中を見てください。",
+            "時計の中を見て。"
+          ],
+          "to": "clock"
+        },
+        {
+          "english": "Don't tell them anything, and go home.",
+          "answers": [
+            "何も言わないで、家に帰る。",
+            "何も言わないで帰る。"
+          ],
+          "to": "end_ran"
+        }
+      ]
+    },
+    {
+      "id": "clock",
+      "text": [
+        "「時計の中？」と達也さんは驚いた。でも、中を見ると、本当に手紙があった。",
+        "「父が書いた手紙だ……」と達也さんは言って、それを読んだ。",
+        "『達也へ。去年、お前がお金のことで来た時、「二度と帰って来るな」と言ってしまった。ひどいことを言った。ごめん。いつでも帰って来てくれ。父』",
+        "達也さんは、もう一度、ゆっくり手紙を読んだ。",
+        "「父は、ずっと怒っていると思っていたんです」",
+        "急に、時計の音が聞こえた。時計は、もう止まっていない。",
+        "「手紙のことは、私も知らなかったんですよ」と美津子さんが言った。「天心さんは、どうして知っていたんですか？」"
+      ],
+      "english": [
+        "“Inside the clock?” said Tatsuya, surprised. But when he looked inside, there really was a letter.",
+        "“My father wrote this…” said Tatsuya, and he read it.",
+        "“To Tatsuya. Last year, when you came about money, I told you never to come back. It was a terrible thing to say. I'm sorry. Come home whenever you like. Dad.”",
+        "Tatsuya read the letter again, slowly.",
+        "“I thought he was still angry with me.”",
+        "Suddenly, we could hear the clock. It's working again.",
+        "“I didn't know about the letter either,” said Mitsuko. “How did you know, Tenshin?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you're a fake medium.",
+          "answers": [
+            "私は偽物の霊媒師です。",
+            "実は、私は偽物です。"
+          ],
+          "to": "confess"
+        },
+        {
+          "english": "Tell her you're a real medium.",
+          "answers": [
+            "私は本物の霊媒師です。",
+            "本物の霊媒師だからです。"
+          ],
+          "to": "real"
+        }
+      ]
+    },
+    {
+      "id": "clock_s",
+      "text": [
+        "達也さんは、怒った顔で私を見た。でも、時計の中を見ると、本当に手紙があった。",
+        "「父が書いた手紙だ……」と達也さんは言って、それを読んだ。",
+        "『達也へ。去年、お前がお金のことで来た時、「二度と帰って来るな」と言ってしまった。ひどいことを言った。ごめん。いつでも帰って来てくれ。父』",
+        "達也さんは、手紙を持って、美津子さんの前に座った。",
+        "「母さん、ごめん。『家を売るんだ』と言うように頼んだのは、僕なんだ。お金が必要だったから」",
+        "「そうだったの」と美津子さんは優しく言った。",
+        "急に、時計の音が聞こえた。時計は、もう止まっていない。",
+        "「でも、手紙のことは、私も達也も知らなかったんですよ。天心さんは、どうして知っていたんですか？」"
+      ],
+      "english": [
+        "Tatsuya gave me an angry look. But when he looked inside the clock, there really was a letter.",
+        "“My father wrote this…” said Tatsuya, and he read it.",
+        "“To Tatsuya. Last year, when you came about money, I told you never to come back. It was a terrible thing to say. I'm sorry. Come home whenever you like. Dad.”",
+        "Tatsuya sat down in front of Mitsuko, holding the letter.",
+        "“Mum, I'm sorry. I'm the one who asked for you to be told to sell the house. Because I needed money.”",
+        "“So that was it,” said Mitsuko gently.",
+        "Suddenly, we could hear the clock. It's working again.",
+        "“But neither Tatsuya nor I knew about the letter. How did you know, Tenshin?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you're a fake medium.",
+          "answers": [
+            "私は偽物の霊媒師です。",
+            "実は、私は偽物です。"
+          ],
+          "to": "confess"
+        },
+        {
+          "english": "Tell her you're a real medium.",
+          "answers": [
+            "私は本物の霊媒師です。",
+            "本物の霊媒師だからです。"
+          ],
+          "to": "real_s"
+        }
+      ]
+    },
+    {
+      "id": "confess",
+      "text": [
+        "「死んだ人の声を聞いたことは、今まで一度もなかったんです。でも、今夜は、本当に声が聞こえたんです」",
+        "「今夜の声は、本物だと思いますよ」と美津子さんは言った。「でも、天心さんが偽物だということは、最初から知っていました。『毎日釣りをしている』という話は、間違いでしたね。夫は、一度も釣りをしたことがないんですよ」",
+        "「じゃあ、どうして毎週、私に会ってくれたんですか？」",
+        "「夫の話をする相手が、ほかにいなかったからですよ」"
+      ],
+      "english": [
+        "“I'd never once heard a dead person's voice before. But tonight, I really did hear one.”",
+        "“I think tonight's voice was real,” said Mitsuko. “But I knew from the start that you were a fake. ‘I go fishing every day’ was a mistake, wasn't it? My husband never once went fishing.”",
+        "“Then why did you see me every week?”",
+        "“Because I had nobody else to talk to about my husband.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if you can come again.",
+          "answers": [
+            "また来てもいいですか？",
+            "また、ここに来てもいいですか？"
+          ],
+          "to": "end_tea"
+        },
+        {
+          "english": "Tell them you're going to give up this job.",
+          "answers": [
+            "もう、この仕事はしないつもりです。",
+            "もう霊媒師の仕事はしない。"
+          ],
+          "to": "end_quit"
+        }
+      ]
+    },
+    {
+      "id": "real",
+      "text": [
+        "「実は、偽物だと思っていたんですよ」と美津子さんは言った。「でも、手紙は本当にあったでしょう？　だから、天心さんを信じることにしました。明日から、毎日来てください。毎日、夫の声が聞こえるなら、私は幸せです。お金のことは、心配しないでください」",
+        "「母さん、毎日はだめだよ」と達也さんが言った。でも、美津子さんは聞いていない。",
+        "私は、もう一度あの声を待っていた。でも、もう声はしなかった。"
+      ],
+      "english": [
+        "“The truth is, I thought you were a fake,” said Mitsuko. “But the letter really was there, wasn't it? So I've decided to believe you. Please come every day from tomorrow. If I can hear my husband's voice every day, I'll be happy. Don't worry about the money.”",
+        "“Mum, not every day,” said Tatsuya. But Mitsuko isn't listening.",
+        "I was waiting for that voice once more. But there was no voice now."
+      ],
+      "choices": [
+        {
+          "english": "Agree to come every day.",
+          "answers": [
+            "はい。毎日来ると約束します。",
+            "いいですよ。毎日来ることにします。"
+          ],
+          "to": "end_daily"
+        },
+        {
+          "english": "Tell them you're going to give up this job.",
+          "answers": [
+            "もう、この仕事はしないつもりです。",
+            "もう霊媒師の仕事はしない。"
+          ],
+          "to": "end_quit"
+        }
+      ]
+    },
+    {
+      "id": "real_s",
+      "text": [
+        "「でも、さっきは嘘をついたでしょう？」と美津子さんは言った。「『家を売るんだ』は、ひどい嘘ですよ。あんな嘘は、もうやめてください」",
+        "「はい。すみませんでした」と私は言った。",
+        "「手紙は本当にあったから、今度は天心さんを信じることにします。明日から、毎日来てください。毎日、夫の声が聞こえるなら、私は幸せです。お金のことは、心配しないでください」",
+        "「母さん、毎日はだめだよ」と達也さんが言った。でも、美津子さんは聞いていない。",
+        "私は、もう一度あの声を待っていた。でも、もう声はしなかった。"
+      ],
+      "english": [
+        "“But you told a lie just now, didn't you?” said Mitsuko. “‘Sell the house’ was a terrible lie. No more lies like that, please.”",
+        "“Yes. I'm sorry,” I said.",
+        "“The letter really was there, so this time I'll believe you. Please come every day from tomorrow. If I can hear my husband's voice every day, I'll be happy. Don't worry about the money.”",
+        "“Mum, not every day,” said Tatsuya. But Mitsuko isn't listening.",
+        "I was waiting for that voice once more. But there was no voice now."
+      ],
+      "choices": [
+        {
+          "english": "Agree to come every day.",
+          "answers": [
+            "はい。毎日来ると約束します。",
+            "いいですよ。毎日来ることにします。"
+          ],
+          "to": "end_daily"
+        },
+        {
+          "english": "Tell them you're going to give up this job.",
+          "answers": [
+            "もう、この仕事はしないつもりです。",
+            "もう霊媒師の仕事はしない。"
+          ],
+          "to": "end_quit"
+        }
+      ]
+    },
+    {
+      "id": "sold",
+      "text": [
+        "「母さん、あれは本当に父さんの言葉だよ。時計は、ただの故障だ」と達也さんが言った。",
+        "その後、達也さんは私にお金をたくさんくれた。そして、美津子さんは家を売ることになった。",
+        "次の月、私の家に大きな荷物が来た。あの古い時計だ。美津子さんの手紙もあった。",
+        "『新しいアパートはとても狭いので、この時計は天心さんにあげることにしました。夫も、きっと喜んでくれるでしょう』",
+        "私は、時計の中を見た。本当に手紙があった。",
+        "『達也へ。去年、お前がお金のことで来た時、「二度と帰って来るな」と言ってしまった。ひどいことを言った。ごめん。いつでも帰って来てくれ。父』"
+      ],
+      "english": [
+        "“Mum, those really were Dad's words. The clock's just broken,” said Tatsuya.",
+        "After that, Tatsuya gave me a lot of money. And in the end, Mitsuko sold the house.",
+        "The next month, something big was delivered to my home. It was that old clock. There was a letter from Mitsuko, too.",
+        "“My new flat is very small, so I've decided to give this clock to you, Tenshin. I'm sure my husband will be pleased too.”",
+        "I looked inside the clock. There really was a letter.",
+        "“To Tatsuya. Last year, when you came about money, I told you never to come back. It was a terrible thing to say. I'm sorry. Come home whenever you like. Dad.”"
+      ],
+      "choices": [
+        {
+          "english": "Show the letter to Tatsuya.",
+          "answers": [
+            "達也さんに手紙を見せる。",
+            "達也さんにこの手紙を見せる。"
+          ],
+          "to": "end_deliver"
+        },
+        {
+          "english": "Tell nobody about the letter.",
+          "answers": [
+            "手紙のことは誰にも言わない。",
+            "誰にも言わない。"
+          ],
+          "to": "end_keep"
+        }
+      ]
+    },
+    {
+      "id": "end_tea",
+      "text": [
+        "「もちろんです。でも、お金はもうなしですよ」と美津子さんは言った。",
+        "今も、私は毎週美津子さんの家に行く。一緒にお茶を飲む。そして、美津子さんが夫の話をする。私は、ただ聞いている。",
+        "日曜日には、達也さんも帰って来る。家を売る話は、もうしない。",
+        "あの夜から、時計は一度も止まっていない。死んだ人の声も、もうしない。言いたいことは、全部言ったのだろう。"
+      ],
+      "english": [
+        "“Of course. But I won't be paying you anymore,” said Mitsuko.",
+        "I still go to Mitsuko's house every week. We drink tea together. And Mitsuko talks about her husband. I just listen.",
+        "On Sundays, Tatsuya comes home too. He doesn't talk about selling the house anymore.",
+        "Since that night, the clock hasn't stopped once. And there's no dead man's voice anymore, either. He must have said everything he wanted to say."
+      ]
+    },
+    {
+      "id": "end_quit",
+      "text": [
+        "私は、本当に霊媒師の仕事をやめた。今は、時計を修理する店で働いている。",
+        "ある日、美津子さんと達也さんが店に来た。達也さんは、あの古い時計を持っていた。",
+        "「また止まったんです」と美津子さんが言った。「夫は、まだ何か言いたいことがあるんでしょうか」",
+        "私は、時計の中をよく見た。それから、しばらく静かに待っていた。でも、手紙もないし、声もしない。",
+        "「これは、ただの故障ですね」",
+        "「じゃあ、夫は、もう心配していないんですね。よかった」と美津子さんは笑った。"
+      ],
+      "english": [
+        "I really did give up being a medium. Now I work in a shop that repairs clocks.",
+        "One day, Mitsuko and Tatsuya came to the shop. Tatsuya was carrying that old clock.",
+        "“It's stopped again,” said Mitsuko. “I wonder if my husband still has something he wants to say.”",
+        "I had a good look inside the clock. Then I waited quietly for a while. But there's no letter, and no voice.",
+        "“It's just broken.”",
+        "“Then my husband isn't worried anymore. I'm glad,” laughed Mitsuko."
+      ]
+    },
+    {
+      "id": "end_daily",
+      "text": [
+        "次の日から、私は毎日美津子さんの家に行った。でも、本物の声は、もうしなかった。だから、毎日また嘘をついた。",
+        "美津子さんは、もう友達にも会わない。外にも行かない。ただ、毎日私を待っている。どんどんお金がなくなる。",
+        "ある夜、私は男の人の声で言った。",
+        "『美津子、もう天心を呼ぶのはやめてくれ。達也と一緒に、旅行に行ってくれ』",
+        "美津子さんは、しばらくあの古い時計を見ていた。それから、「はい」と言った。",
+        "それが、私の最後の嘘だ。今、二人は海の近くのホテルにいる。"
+      ],
+      "english": [
+        "From the next day, I went to Mitsuko's house every day. But I never heard the real voice again. So every day, I told lies again.",
+        "Mitsuko doesn't see her friends anymore. She doesn't go out, either. She just waits for me every day. And her money is going faster and faster.",
+        "One night, I spoke in a man's voice.",
+        "“Mitsuko, stop asking Tenshin to come. Go on a trip with Tatsuya.”",
+        "Mitsuko looked at that old clock for a while. Then she said, “Yes.”",
+        "That was my last lie. Right now, the two of them are at a hotel by the sea."
+      ]
+    },
+    {
+      "id": "end_ran",
+      "text": [
+        "私は、急いで家に帰った。死んだ人の声を聞いたのは、初めてだ。とても怖い！",
+        "次の朝、達也さんから電話があった。",
+        "「あの時計は、止まっているはずなのに、一晩中、音がしていたんですよ。母も僕も、全然眠れなかったんです。何か知っていますか？」",
+        "「……時計の中を見てください。お父さんの手紙があるはずです」",
+        "しばらくすると、達也さんの声が聞こえた。",
+        "「手紙があったんです。『いつでも帰って来てくれ』という手紙です。去年、父に『二度と帰って来るな』と言われたのに……。どうして、手紙のことを知っていたんですか？」",
+        "「お父さんの声が聞こえたんです。昨日の夜、初めて、本当に」",
+        "達也さんは、もう私にお金の話も、家の話もしなかった。ただ、「ありがとうございました」と言った。"
+      ],
+      "english": [
+        "I hurried home. It's the first time I've heard a dead person's voice. I'm very scared!",
+        "The next morning, there was a phone call from Tatsuya.",
+        "“That clock is supposed to have stopped, but it was making a noise all night long. My mother and I couldn't sleep at all. Do you know anything about it?”",
+        "“…Please look inside the clock. There should be a letter from your father.”",
+        "After a while, I heard Tatsuya's voice.",
+        "“There was a letter. A letter saying, ‘Come home whenever you like.’ Even though last year, he told me never to come back… How did you know about the letter?”",
+        "“I heard your father's voice. Last night, for the first time, I really did.”",
+        "Tatsuya didn't talk to me about money or the house anymore. He only said, “Thank you.”"
+      ]
+    },
+    {
+      "id": "end_deliver",
+      "text": [
+        "達也さんは、手紙を読むと、椅子に座った。",
+        "「父は、ずっと怒っていると思っていたんです。だから、あの家が嫌いだったんです。でも、もうあの家はない……」",
+        "私は、あの夜の声のことも話した。",
+        "「どうして、あの時に言ってくれなかったんですか！」と達也さんは怒った。",
+        "私は、達也さんにもらったお金を返して、霊媒師の仕事をやめた。",
+        "次の日曜日、達也さんは、手紙を持って美津子さんのアパートに行った。『家を売るんだ』という言葉は嘘だったと、全部話したそうだ。",
+        "美津子さんは、とても怒った。でも、今は毎週日曜日に、二人で夕食を食べているそうだ。"
+      ],
+      "english": [
+        "When he'd read the letter, Tatsuya sat down on a chair.",
+        "“I thought he was still angry with me. That's why I hated that house. But now that house is gone…”",
+        "I told him about the voice that night, too.",
+        "“Why didn't you tell me then?” said Tatsuya angrily.",
+        "I gave back the money I'd been given by Tatsuya, and stopped being a medium.",
+        "The next Sunday, Tatsuya went to Mitsuko's flat with the letter. I hear he told her everything: that “Sell the house” was a lie.",
+        "Mitsuko was very angry. But now, I hear, the two of them have dinner together every Sunday."
+      ]
+    },
+    {
+      "id": "end_keep",
+      "text": [
+        "私は、手紙のことを誰にも言わなかった。",
+        "その夜、寝ていると、急に時計の音がした。そして、あの声が聞こえた。",
+        "『達也に手紙を見せてくれ』",
+        "次の夜も、その次の夜も、同じだった。だから、山に時計を捨てることにした。でも、声だけは、今も私の部屋に残っている。",
+        "今、私は本物の霊媒師だ。毎晩、死んだ人の声が聞こえる。でも、それはいつも同じ人の、同じ言葉だ。"
+      ],
+      "english": [
+        "I didn't tell anybody about the letter.",
+        "That night, when I was asleep, the clock suddenly made a sound. And I heard that voice.",
+        "“Show Tatsuya the letter.”",
+        "It was the same the next night, and the night after that. So I decided to throw the clock away in the mountains. But the voice is still there in my room.",
+        "Now I'm a real medium. Every night, I hear a dead man's voice. But it's always the same man, and the same words."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,629 @@
+{
+  "language": "rus",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "Какая это работа?",
+  "title_english": "What Is the Job?",
+  "genre": "satire",
+  "names": [
+    "Аркадий",
+    "Аркадия",
+    "Львович",
+    "Львовича"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "вопросы"
+      ],
+      "english": "questions"
+    },
+    {
+      "forms": [
+        "компания",
+        "компанию"
+      ],
+      "english": "company"
+    },
+    {
+      "forms": [
+        "искать"
+      ],
+      "english": "to look for"
+    },
+    {
+      "forms": [
+        "нужен",
+        "нужна",
+        "нужны"
+      ],
+      "english": "needed"
+    },
+    {
+      "forms": [
+        "сидеть"
+      ],
+      "english": "to sit, to stay (in a place)"
+    },
+    {
+      "forms": [
+        "платят"
+      ],
+      "english": "they pay"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Мне очень нужна работа. Сегодня я пришёл в компанию «Время и люди». На улице уже много людей, но я здесь раньше всех.",
+        "— Меня зовут Аркадий Львович, — говорит человек в комнате. — Вы нам очень нужны! У нас есть для вас работа, и денег будет много.",
+        "— Отлично! А какая это работа?",
+        "— Этого я сказать не могу."
+      ],
+      "english": [
+        "I really need a job. Today I've come to a company called “Time and People”. There are already a lot of people in the street, but I got here before everyone.",
+        "“My name is Arkady Lvovich,” says the man in the room. “We need you very much! We have a job for you, and it will be a lot of money.”",
+        "“Excellent! And what is the job?”",
+        "“That I can't tell you.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he can't say.",
+          "answers": [
+            "Почему не можете?",
+            "Почему вы не можете сказать?",
+            "А почему вы не можете это сказать?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Ask him how much money it is.",
+          "answers": [
+            "А сколько денег?",
+            "Сколько денег?",
+            "Сколько это — много?"
+          ],
+          "to": "money"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "— Раньше я всем говорил, какая это работа, — говорит Аркадий Львович. — И никто не хотел остаться.",
+        "— Почему? Что с ней не так?",
+        "— Всё так! Здесь хорошо, у нас есть кофе. А теперь у меня к вам вопросы. Можно?"
+      ],
+      "english": [
+        "“I used to tell everyone what the job was,” says Arkady Lvovich. “And nobody wanted to stay.”",
+        "“Why? What's wrong with it?”",
+        "“Nothing! It's nice here, we have coffee. And now I have some questions for you. May I?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're ready.",
+          "answers": [
+            "Да, я готов.",
+            "Я готов.",
+            "Хорошо, я готов."
+          ],
+          "to": "questions"
+        },
+        {
+          "english": "Tell him that this job isn't for you.",
+          "answers": [
+            "Простите, эта работа не для меня.",
+            "Эта работа не для меня.",
+            "Нет, это не для меня."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "text": [
+        "— Больше, чем вы думаете, — говорит Аркадий Львович. — Больше, чем вам нужно!",
+        "— А за что так много?",
+        "— За работу!",
+        "— Но что надо делать?",
+        "— Раньше я это говорил, и потом никто не хотел остаться. А теперь у меня к вам вопросы. Можно?"
+      ],
+      "english": [
+        "“More than you think,” says Arkady Lvovich. “More than you need!”",
+        "“And what is so much money for?”",
+        "“For the work!”",
+        "“But what do you have to do?”",
+        "“I used to tell people, and then nobody wanted to stay. And now I have some questions for you. May I?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're ready.",
+          "answers": [
+            "Да, я готов.",
+            "Я готов.",
+            "Хорошо, я готов."
+          ],
+          "to": "questions"
+        },
+        {
+          "english": "Tell him that this job isn't for you.",
+          "answers": [
+            "Простите, эта работа не для меня.",
+            "Эта работа не для меня.",
+            "Нет, это не для меня."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "text": [
+        "— Вы можете весь день сидеть в комнате?",
+        "— Да, могу.",
+        "— Отлично! Вам нравится, когда рядом много людей?",
+        "— Иногда.",
+        "— Отлично! И ещё один вопрос. Раньше у вас уже была эта работа?",
+        "Какая — эта? Он ведь мне так ничего и не сказал!"
+      ],
+      "english": [
+        "“Can you stay in a room all day?”",
+        "“Yes, I can.”",
+        "“Excellent! Do you like having a lot of people around?”",
+        "“Sometimes.”",
+        "“Excellent! And one more question. Have you had this job before?”",
+        "Which job? He still hasn't told me anything!"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you have.",
+          "answers": [
+            "Да, была.",
+            "Конечно, была.",
+            "Да, конечно."
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell him that you don't know what job it is.",
+          "answers": [
+            "Но я не знаю, какая это работа!",
+            "Я не знаю, какая это работа.",
+            "Я же не знаю, какая это работа."
+          ],
+          "to": "honest"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "— Да? — говорит Аркадий Львович. — Очень хорошо! И что же вам надо было делать?",
+        "Теперь он хочет, чтобы это сказал я!"
+      ],
+      "english": [
+        "“Really?” says Arkady Lvovich. “Very good! And what did you have to do?”",
+        "Now he wants me to be the one to say it!"
+      ],
+      "choices": [
+        {
+          "english": "Admit that you don't know.",
+          "answers": [
+            "Простите, я не знаю.",
+            "Я не знаю.",
+            "Я не знаю. Простите."
+          ],
+          "to": "reveal"
+        },
+        {
+          "english": "Tell him that you had to drink coffee.",
+          "answers": [
+            "Надо было пить кофе.",
+            "Пить кофе.",
+            "Надо было весь день пить кофе."
+          ],
+          "to": "reveal2"
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "text": [
+        "— Вы сказали правду! — говорит Аркадий Львович. — Спасибо! Вчера один человек сказал мне, что у него уже была эта работа.",
+        "— А какая?",
+        "— Вот именно! Он и сам не знает."
+      ],
+      "english": [
+        "“You told the truth!” says Arkady Lvovich. “Thank you! Yesterday one man told me he'd already had this job.”",
+        "“And what is it?”",
+        "“Exactly! He doesn't know himself.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to know the truth too.",
+          "answers": [
+            "Я тоже хочу знать правду.",
+            "И я хочу знать правду.",
+            "Мне тоже нужно знать правду."
+          ],
+          "to": "reveal"
+        },
+        {
+          "english": "Tell him that this job isn't for you.",
+          "answers": [
+            "Простите, эта работа не для меня.",
+            "Эта работа не для меня.",
+            "Нет, это не для меня."
+          ],
+          "to": "out"
+        }
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "— Нет, нет! — говорит Аркадий Львович. — Вы нам так нужны! Хорошо, я могу сказать вам, какая это работа. Вы хотите это знать?",
+        "— Но вы сказали, что не можете!",
+        "— А теперь могу. Вы ведь и так уже хотите уйти."
+      ],
+      "english": [
+        "“No, no!” says Arkady Lvovich. “We need you so much! All right, I can tell you what the job is. Do you want to know?”",
+        "“But you said you couldn't!”",
+        "“And now I can. You already want to leave anyway.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to know the truth.",
+          "answers": [
+            "Да, я хочу знать правду.",
+            "Я хочу знать правду.",
+            "Хорошо, я хочу это знать."
+          ],
+          "to": "reveal"
+        },
+        {
+          "english": "Tell him no thanks, and leave.",
+          "answers": [
+            "Нет, спасибо. Мне пора.",
+            "Нет, мне пора идти.",
+            "Нет, спасибо, я пойду."
+          ],
+          "to": "out"
+        }
+      ]
+    },
+    {
+      "id": "reveal",
+      "text": [
+        "— Хорошо, — говорит Аркадий Львович. — Нам очень нужен человек, поэтому вот вам правда. Весь день вы здесь, и вы должны искать человека на эту работу.",
+        "— На эту?",
+        "— Да! Когда такой человек будет здесь, вам можно будет уйти домой. А искать теперь будет он. Тоже человека на эту работу.",
+        "— И зачем это нужно?",
+        "— Не знаю. Никто не знает. Но деньги есть всегда. Я здесь уже очень давно, и я так хочу домой!"
+      ],
+      "english": [
+        "“All right,” says Arkady Lvovich. “We need somebody very much, so here's the truth. You're here all day, and you have to look for a person for this job.”",
+        "“For this one?”",
+        "“Yes! When there's a person like that here, you can go home. And now he'll be the one looking. Also for a person for this job.”",
+        "“And what is it for?”",
+        "“I don't know. Nobody knows. But there's always money. I've been here for a very long time, and I want to go home so much!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want this job.",
+          "answers": [
+            "Хорошо, я хочу эту работу.",
+            "Я хочу эту работу.",
+            "Мне нужна эта работа."
+          ],
+          "to": "day"
+        },
+        {
+          "english": "Tell him that you don't want this job.",
+          "answers": [
+            "Я не хочу эту работу.",
+            "Нет, я не хочу эту работу.",
+            "Нет, спасибо. Это не для меня."
+          ],
+          "to": "out_known"
+        },
+        {
+          "english": "Tell him that he can simply leave.",
+          "answers": [
+            "Вы можете просто уйти.",
+            "Но вы можете просто уйти!",
+            "Вы можете просто пойти домой."
+          ],
+          "to": "end_both"
+        }
+      ]
+    },
+    {
+      "id": "reveal2",
+      "text": [
+        "— Кофе? Да, это тоже! — говорит Аркадий Львович. — Но это не всё. Вы весь день здесь, и вы должны искать человека на эту работу.",
+        "— На эту?",
+        "— Да! Когда такой человек будет здесь, вам можно будет уйти домой. А искать теперь будет он. Тоже человека на эту работу.",
+        "— И зачем это нужно?",
+        "— Не знаю. Никто не знает. Но деньги есть всегда. Я здесь уже очень давно, и я так хочу домой!"
+      ],
+      "english": [
+        "“Coffee? Yes, that too!” says Arkady Lvovich. “But that's not all. You're here all day, and you have to look for a person for this job.”",
+        "“For this one?”",
+        "“Yes! When there's a person like that here, you can go home. And now he'll be the one looking. Also for a person for this job.”",
+        "“And what is it for?”",
+        "“I don't know. Nobody knows. But there's always money. I've been here for a very long time, and I want to go home so much!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want this job.",
+          "answers": [
+            "Хорошо, я хочу эту работу.",
+            "Я хочу эту работу.",
+            "Мне нужна эта работа."
+          ],
+          "to": "day"
+        },
+        {
+          "english": "Tell him that you don't want this job.",
+          "answers": [
+            "Я не хочу эту работу.",
+            "Нет, я не хочу эту работу.",
+            "Нет, спасибо. Это не для меня."
+          ],
+          "to": "out_known"
+        },
+        {
+          "english": "Tell him that he can simply leave.",
+          "answers": [
+            "Вы можете просто уйти.",
+            "Но вы можете просто уйти!",
+            "Вы можете просто пойти домой."
+          ],
+          "to": "end_both"
+        }
+      ]
+    },
+    {
+      "id": "out",
+      "text": [
+        "На улице всё ещё много людей. Им тоже нужна работа, но никто не знает, что это за работа.",
+        "— Ну что? — говорит мне одна женщина. — Вы были там? Какая это работа?"
+      ],
+      "english": [
+        "There are still a lot of people in the street. They need a job too, but nobody knows what kind of job this is.",
+        "“Well?” one woman says to me. “Were you in there? What is the job?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you don't know.",
+          "answers": [
+            "Я не знаю.",
+            "Не знаю.",
+            "Я тоже не знаю."
+          ],
+          "to": "end_all"
+        },
+        {
+          "english": "Tell her that they pay a lot.",
+          "answers": [
+            "Там много платят.",
+            "Там очень хорошо платят.",
+            "Там хорошо платят.",
+            "Не знаю, но платят много."
+          ],
+          "to": "end_money"
+        }
+      ]
+    },
+    {
+      "id": "out_known",
+      "text": [
+        "На улице всё ещё много людей. Им тоже нужна работа.",
+        "— Ну что? — говорит мне одна женщина. — Вы были там? Какая это работа?"
+      ],
+      "english": [
+        "There are still a lot of people in the street. They need a job too.",
+        "“Well?” one woman says to me. “Were you in there? What is the job?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: to look for a person for this job.",
+          "answers": [
+            "Искать человека на эту работу.",
+            "Надо искать человека на эту работу.",
+            "Там надо искать человека на эту работу."
+          ],
+          "to": "end_truth"
+        },
+        {
+          "english": "Tell her that you can't say.",
+          "answers": [
+            "Этого я сказать не могу.",
+            "Я не могу это сказать.",
+            "Я не могу этого сказать."
+          ],
+          "to": "end_same"
+        }
+      ]
+    },
+    {
+      "id": "day",
+      "text": [
+        "Теперь я весь день в комнате, и у меня есть кофе. А Аркадий Львович наконец дома.",
+        "— Простите, — говорит девушка. — Мне нужна работа. А у вас она есть, да? Какая это работа?"
+      ],
+      "english": [
+        "Now I'm in the room all day, and I have coffee. And Arkady Lvovich is home at last.",
+        "“Excuse me,” says a young woman. “I need a job. And you have one, don't you? What is the job?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: to look for a person for this job.",
+          "answers": [
+            "Искать человека на эту работу.",
+            "Надо искать человека на эту работу.",
+            "Здесь надо искать человека на эту работу."
+          ],
+          "to": "end_day_truth"
+        },
+        {
+          "english": "Tell her that you can't say.",
+          "answers": [
+            "Этого я сказать не могу.",
+            "Я не могу это сказать.",
+            "Я не могу этого сказать."
+          ],
+          "to": "end_day_same"
+        }
+      ]
+    },
+    {
+      "id": "end_both",
+      "text": [
+        "— Просто уйти? — говорит Аркадий Львович. — А кто тогда будет здесь?",
+        "— Никто.",
+        "— Никто... Почему я сам этого не понял?",
+        "Он так долго был здесь только потому, что никто не сказал ему: можно уйти.",
+        "Мы уже на улице.",
+        "— Мне всё ещё нужна работа.",
+        "— Теперь и мне! — говорит он. — Как хорошо!"
+      ],
+      "english": [
+        "“Simply leave?” says Arkady Lvovich. “And who will be here then?”",
+        "“Nobody.”",
+        "“Nobody... Why didn't I realize that myself?”",
+        "He was here for so long only because nobody told him that he could leave.",
+        "We're already out in the street.",
+        "“I still need a job.”",
+        "“Now I do too!” he says. “How wonderful!”"
+      ]
+    },
+    {
+      "id": "end_all",
+      "text": [
+        "— Никто не знает? — говорит она. — Ну нет! Пошли все вместе!",
+        "И вот мы все в комнате.",
+        "— Хорошо, хорошо! — говорит Аркадий Львович. — Вот правда. Здесь надо искать человека на эту же работу. И это всё!",
+        "— И зачем это нужно? — говорит женщина.",
+        "— Не знаю. Я и сам хочу домой!",
+        "— Тогда пошли, — говорит она.",
+        "Все мы снова на улице, и Аркадий Львович тоже. А компания? Там больше никто не работает."
+      ],
+      "english": [
+        "“Nobody knows?” she says. “No way! Let's all go in together!”",
+        "And so we're all in the room.",
+        "“All right, all right!” says Arkady Lvovich. “Here's the truth. Here you have to look for a person for this same job. And that's all!”",
+        "“And what is it for?” says the woman.",
+        "“I don't know. I want to go home myself!”",
+        "“Then let's go,” she says.",
+        "We're all out in the street again, and so is Arkady Lvovich. And the company? Nobody works there any more."
+      ]
+    },
+    {
+      "id": "end_money",
+      "text": [
+        "— Много платят? — говорит она. — Тогда эта работа для меня!",
+        "Потом я нашёл работу в школе. Денег мало, но я всегда знаю, что делать.",
+        "А сегодня вечером на улице — опять она.",
+        "— Ну что? Какая это работа?",
+        "— Искать человека на эту же работу! — говорит она. — И это всё! Весь день я там одна.",
+        "— А у меня теперь работа в школе.",
+        "— В школе? А там ещё кто-нибудь нужен?"
+      ],
+      "english": [
+        "“They pay a lot?” she says. “Then this job is for me!”",
+        "Later I found a job at a school. It isn't much money, but I always know what to do.",
+        "And this evening, in the street, there she is again.",
+        "“Well? What is the job?”",
+        "“Looking for a person for that same job!” she says. “And that's all! I'm alone there all day.”",
+        "“And I have a job at a school now.”",
+        "“At a school? And do they need anybody else there?”"
+      ]
+    },
+    {
+      "id": "end_truth",
+      "text": [
+        "— И это всё? — говорит она. — Нет, это не для меня.",
+        "И все пошли домой. Только один человек всё ещё здесь.",
+        "— А денег за это много? — говорит он. — Много? Тогда эта работа для меня!",
+        "Он пошёл в дом, а потом на улице уже Аркадий Львович.",
+        "— Спасибо! Теперь у меня есть человек на эту работу, — говорит он мне. — Я могу уйти домой. Эти деньги — для вас."
+      ],
+      "english": [
+        "“And that's all?” she says. “No, that's not for me.”",
+        "And everybody went home. Only one man is still here.",
+        "“And is it a lot of money?” he says. “It is? Then this job is for me!”",
+        "He went into the building, and then Arkady Lvovich is out in the street.",
+        "“Thank you! Now I have a person for this job,” he says to me. “I can go home. This money is for you.”"
+      ]
+    },
+    {
+      "id": "end_same",
+      "text": [
+        "— Не можете? — говорит она. — А денег много?",
+        "— Много.",
+        "— Тогда я пойду туда!",
+        "Аркадий Львович наконец дома. Теперь в комнате она. И на улице снова много людей.",
+        "— Какая это работа? — говорит ей девушка.",
+        "— Этого я сказать не могу, — говорит женщина.",
+        "А мне всё ещё нужна работа."
+      ],
+      "english": [
+        "“You can't?” she says. “And is it a lot of money?”",
+        "“A lot.”",
+        "“Then I'm going in!”",
+        "Arkady Lvovich is home at last. Now she is the one in the room. And there are a lot of people in the street again.",
+        "“What is the job?” a young woman says to her.",
+        "“That I can't tell you,” says the woman.",
+        "And I still need a job."
+      ]
+    },
+    {
+      "id": "end_day_truth",
+      "text": [
+        "— И этот человек тоже будет искать человека на эту работу? — говорит она. — А зачем это нужно?",
+        "— Не знаю.",
+        "— Тогда почему вы здесь?",
+        "Это очень хороший вопрос.",
+        "Мы уже вместе на улице. Она не хочет эту работу, и я больше не хочу. А там никто и не нужен.",
+        "— Пошли пить кофе? — говорит она.",
+        "— Пошли!"
+      ],
+      "english": [
+        "“And that person will look for a person for this job too?” she says. “And what is it for?”",
+        "“I don't know.”",
+        "“Then why are you here?”",
+        "That's a very good question.",
+        "We're already out in the street together. She doesn't want this job, and I don't want it any more. And nobody is needed there anyway.",
+        "“Shall we go and have a coffee?” she says.",
+        "“Let's!”"
+      ]
+    },
+    {
+      "id": "end_day_same",
+      "text": [
+        "— А денег много? — говорит она.",
+        "— Очень много.",
+        "— Тогда я хочу эту работу!",
+        "Теперь в комнате она, а я могу уйти домой. Деньги у меня есть, а работы опять нет.",
+        "Потом денег уже нет, и мне опять нужна работа. Сегодня я пришёл в компанию «Люди и время».",
+        "— Работа у нас есть, — говорит мне женщина в комнате.",
+        "— Отлично! А какая?",
+        "— Этого я сказать не могу."
+      ],
+      "english": [
+        "“And is it a lot of money?” she says.",
+        "“A great deal.”",
+        "“Then I want this job!”",
+        "Now she's the one in the room, and I can go home. I have money, but once again I have no job.",
+        "Then the money is gone, and I need a job again. Today I've come to a company called “People and Time”.",
+        "“We do have a job,” a woman in the room tells me.",
+        "“Excellent! And what is it?”",
+        "“That I can't tell you.”"
+      ]
+    }
+  ]
+}

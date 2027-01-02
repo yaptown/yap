@@ -1,0 +1,373 @@
+{
+  "language": "ita",
+  "grams": 200,
+  "choice_grams": 200,
+  "title": "L'ultimo pezzo",
+  "title_english": "The Last Piece",
+  "genre": "comedy",
+  "names": [
+    "Mirko",
+    "Ada"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "torta"
+      ],
+      "english": "cake"
+    },
+    {
+      "forms": [
+        "pezzo",
+        "pezzi"
+      ],
+      "english": "piece"
+    },
+    {
+      "forms": [
+        "ultimo"
+      ],
+      "english": "last"
+    },
+    {
+      "forms": [
+        "vuole",
+        "vuoi"
+      ],
+      "english": "wants"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Oggi Mirko e Ada sono qui a casa con me.",
+        "C'è ancora un pezzo di torta. È l'ultimo.",
+        "Mirko lo vuole: «Ho fatto io la torta!»",
+        "Anche Ada lo vuole: «E per me ancora niente!»",
+        "E lo voglio anche io."
+      ],
+      "english": [
+        "Today Mirko and Ada are here at home with me.",
+        "There's still one piece of cake. It's the last one.",
+        "Mirko wants it: “I made the cake!”",
+        "Ada wants it too: “And nothing for me yet!”",
+        "And I want it too."
+      ],
+      "choices": [
+        {
+          "english": "Say that the last piece is for Ada.",
+          "answers": [
+            "L'ultimo pezzo è per Ada.",
+            "È per Ada."
+          ],
+          "to": "ada"
+        },
+        {
+          "english": "Say that the last piece is for Mirko.",
+          "answers": [
+            "L'ultimo pezzo è per Mirko.",
+            "È per Mirko."
+          ],
+          "to": "mirko"
+        },
+        {
+          "english": "Say that the last piece is for you.",
+          "answers": [
+            "L'ultimo pezzo è per me.",
+            "È per me."
+          ],
+          "to": "me"
+        }
+      ]
+    },
+    {
+      "id": "ada",
+      "text": [
+        "Ada: «Per me? Sì!»",
+        "Mirko: «No, no! Ho fatto io la torta, e per me non c'è niente?»"
+      ],
+      "english": [
+        "Ada: “For me? Yes!”",
+        "Mirko: “No, no! I made the cake, and there's nothing for me?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that it's for everyone.",
+          "answers": [
+            "È per tutti.",
+            "L'ultimo pezzo è per tutti."
+          ],
+          "to": "share"
+        },
+        {
+          "english": "Say that you want to make a cake tomorrow.",
+          "answers": [
+            "Domani voglio fare una torta.",
+            "Voglio fare una torta domani.",
+            "Domani voglio fare io una torta."
+          ],
+          "to": "tom_ada"
+        }
+      ]
+    },
+    {
+      "id": "mirko",
+      "text": [
+        "Mirko: «Per me? Sì!»",
+        "Ada: «E io? Per Mirko sì e per me no?»"
+      ],
+      "english": [
+        "Mirko: “For me? Yes!”",
+        "Ada: “What about me? Yes for Mirko and no for me?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that it's for everyone.",
+          "answers": [
+            "È per tutti.",
+            "L'ultimo pezzo è per tutti."
+          ],
+          "to": "share"
+        },
+        {
+          "english": "Say that you want to make a cake tomorrow.",
+          "answers": [
+            "Domani voglio fare una torta.",
+            "Voglio fare una torta domani.",
+            "Domani voglio fare io una torta."
+          ],
+          "to": "tom_mirko"
+        }
+      ]
+    },
+    {
+      "id": "me",
+      "text": [
+        "Mirko: «No! Ho fatto io la torta!»",
+        "Ada: «E io? Lo vuoi tutto tu?»"
+      ],
+      "english": [
+        "Mirko: “No! I made the cake!”",
+        "Ada: “What about me? Do you want it all for yourself?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that it's for everyone.",
+          "answers": [
+            "È per tutti.",
+            "L'ultimo pezzo è per tutti."
+          ],
+          "to": "share"
+        },
+        {
+          "english": "Tell her yes, you want it all.",
+          "answers": [
+            "Sì, lo voglio tutto.",
+            "Sì, lo voglio tutto io."
+          ],
+          "to": "greedy"
+        }
+      ]
+    },
+    {
+      "id": "greedy",
+      "text": [
+        "Ada: «Davvero? Tutto?»",
+        "Mirko: «E per noi niente?»"
+      ],
+      "english": [
+        "Ada: “Really? All of it?”",
+        "Mirko: “And nothing for us?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that it's for everyone.",
+          "answers": [
+            "È per tutti.",
+            "L'ultimo pezzo è per tutti."
+          ],
+          "to": "share"
+        },
+        {
+          "english": "Tell them that there's nothing for them.",
+          "answers": [
+            "Per voi niente.",
+            "Per voi non c'è niente."
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "tom_ada",
+      "text": [
+        "Mirko: «Una torta? Domani? Bene!»",
+        "Così l'ultimo pezzo è per Ada.",
+        "E ora è domani. Io non so fare una torta, ma ho fatto qualcosa per tutti. È… così così.",
+        "Mirko: «Ma… e questo? È una torta?»"
+      ],
+      "english": [
+        "Mirko: “A cake? Tomorrow? Good!”",
+        "So the last piece is for Ada.",
+        "And now it's tomorrow. I don't know how to make a cake, but I've made something for everyone. It's… so-so.",
+        "Mirko: “But… what about this? Is it a cake?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, it's a cake.",
+          "answers": [
+            "Sì, è una torta.",
+            "È una torta."
+          ],
+          "to": "nobody"
+        },
+        {
+          "english": "Tell him that you don't know.",
+          "answers": [
+            "Non lo so.",
+            "Io non lo so."
+          ],
+          "to": "together"
+        }
+      ]
+    },
+    {
+      "id": "tom_mirko",
+      "text": [
+        "Ada: «Una torta? Domani? Bene!»",
+        "Così l'ultimo pezzo è per Mirko.",
+        "E ora è domani. Io non so fare una torta, ma ho fatto qualcosa per tutti. È… così così.",
+        "Mirko: «Ma… e questo? È una torta?»"
+      ],
+      "english": [
+        "Ada: “A cake? Tomorrow? Good!”",
+        "So the last piece is for Mirko.",
+        "And now it's tomorrow. I don't know how to make a cake, but I've made something for everyone. It's… so-so.",
+        "Mirko: “But… what about this? Is it a cake?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, it's a cake.",
+          "answers": [
+            "Sì, è una torta.",
+            "È una torta."
+          ],
+          "to": "nobody"
+        },
+        {
+          "english": "Tell him that you don't know.",
+          "answers": [
+            "Non lo so.",
+            "Io non lo so."
+          ],
+          "to": "together"
+        }
+      ]
+    },
+    {
+      "id": "share",
+      "text": [
+        "Così ora c'è un pezzo per me, un pezzo per Mirko e un pezzo per Ada.",
+        "Ma Ada vuole il mio: «Tu hai più torta di me!»"
+      ],
+      "english": [
+        "So now there's a piece for me, a piece for Mirko and a piece for Ada.",
+        "But Ada wants mine: “You have more cake than me!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if she wants your piece.",
+          "answers": [
+            "Vuoi il mio pezzo?",
+            "Vuoi il mio?"
+          ],
+          "to": "swap"
+        },
+        {
+          "english": "Tell her that it isn't true.",
+          "answers": [
+            "Non è vero.",
+            "No, non è vero."
+          ],
+          "to": "gone"
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "Così l'ultimo pezzo è tutto per me.",
+        "Ma ora Mirko e Ada non sono più qui. Ho l'ultimo pezzo, ma con me non c'è più nessuno."
+      ],
+      "english": [
+        "So the last piece is all for me.",
+        "But now Mirko and Ada aren't here anymore. I have the last piece, but there's nobody with me anymore."
+      ]
+    },
+    {
+      "id": "nobody",
+      "text": [
+        "Mirko: «Davvero?»",
+        "«Sì! Mirko, vuoi un pezzo?»",
+        "Mirko: «Io? No, no! È per Ada!»",
+        "Ada: «Per me? No, no! È per Mirko!»",
+        "Così nessuno vuole la torta. Ci sono ancora tutti i pezzi, anche l'ultimo."
+      ],
+      "english": [
+        "Mirko: “Really?”",
+        "“Yes! Mirko, do you want a piece?”",
+        "Mirko: “Me? No, no! It's for Ada!”",
+        "Ada: “For me? No, no! It's for Mirko!”",
+        "So nobody wants the cake. All the pieces are still there, even the last one."
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "Mirko: «Vuoi fare una torta con me? Adesso?»",
+        "«Sì, adesso!»",
+        "E ora sì che c'è una torta!",
+        "C'è un pezzo per Ada, c'è un pezzo per Mirko, e l'ultimo pezzo è per me."
+      ],
+      "english": [
+        "Mirko: “Do you want to make a cake with me? Now?”",
+        "“Yes, now!”",
+        "And now there really is a cake!",
+        "There's a piece for Ada, there's a piece for Mirko, and the last piece is for me."
+      ]
+    },
+    {
+      "id": "swap",
+      "text": [
+        "Ada: «Sì!»",
+        "Ora Ada ha il mio pezzo, e io ho il pezzo di Ada.",
+        "Mirko: «Ma ora Ada ha più torta di me!»"
+      ],
+      "english": [
+        "Ada: “Yes!”",
+        "Now Ada has my piece, and I have Ada's piece.",
+        "Mirko: “But now Ada has more cake than me!”"
+      ]
+    },
+    {
+      "id": "gone",
+      "text": [
+        "Ada: «Sì che è vero!»",
+        "«No, non è vero!»",
+        "Ma ora i pezzi non ci sono più.",
+        "Ada: «Mirko! Dove sono i pezzi?»",
+        "Mirko: «Qui con me! Ho fatto io la torta, no?»",
+        "Così ora Mirko ha tutto, e io e Ada niente."
+      ],
+      "english": [
+        "Ada: “Yes, it is true!”",
+        "“No, it isn't true!”",
+        "But now the pieces are gone.",
+        "Ada: “Mirko! Where are the pieces?”",
+        "Mirko: “Here with me! I made the cake, didn't I?”",
+        "So now Mirko has it all, and Ada and I have nothing."
+      ]
+    }
+  ]
+}

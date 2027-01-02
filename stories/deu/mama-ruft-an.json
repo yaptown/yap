@@ -1,0 +1,384 @@
+{
+  "language": "deu",
+  "grams": 300,
+  "choice_grams": 300,
+  "title": "Mama ruft an",
+  "title_english": "Mom Is Calling",
+  "genre": "romance",
+  "names": [
+    "Felix"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Mama"
+      ],
+      "english": "Mom"
+    },
+    {
+      "forms": [
+        "ruft an",
+        "ruft",
+        "rufe",
+        "an"
+      ],
+      "english": "calls (on the phone)"
+    },
+    {
+      "forms": [
+        "Date"
+      ],
+      "english": "date (with someone)"
+    },
+    {
+      "forms": [
+        "sagt"
+      ],
+      "english": "says"
+    },
+    {
+      "forms": [
+        "kennenlernen"
+      ],
+      "english": "to meet, to get to know"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Heute habe ich ein Date mit Felix, bei mir zu Hause. Ich mag ihn sehr.",
+        "Mama will ihn auch mal kennenlernen. Aber doch nicht heute!",
+        "Und schon ruft Mama an.",
+        "„Da ruft dich jemand an“, sagt Felix."
+      ],
+      "english": [
+        "Today I have a date with Felix, at my place. I like him a lot.",
+        "Mom wants to meet him sometime too. But not today!",
+        "And already Mom is calling.",
+        "“Someone's calling you,” says Felix."
+      ],
+      "choices": [
+        {
+          "english": "Tell him it's your mom.",
+          "answers": [
+            "Das ist meine Mama.",
+            "Das ist Mama.",
+            "Es ist Mama."
+          ],
+          "to": "ismama"
+        },
+        {
+          "english": "Tell him it's nobody.",
+          "answers": [
+            "Das ist niemand.",
+            "Es ist niemand."
+          ],
+          "to": "nobody"
+        }
+      ]
+    },
+    {
+      "id": "ismama",
+      "text": [
+        "„Deine Mama? Was will sie denn?“",
+        "„Ich weiß es nicht.“",
+        "„Vielleicht geht es ihr nicht gut“, sagt Felix."
+      ],
+      "english": [
+        "“Your mom? What does she want?”",
+        "“I don't know.”",
+        "“Maybe she isn't well,” says Felix."
+      ],
+      "choices": [
+        {
+          "english": "Answer the call: “What is it, Mom?”",
+          "answers": [
+            "Was ist denn, Mama?",
+            "Mama, was ist denn?",
+            "Was ist, Mama?"
+          ],
+          "to": "answer"
+        },
+        {
+          "english": "Tell Felix that she's fine: she always calls.",
+          "answers": [
+            "Es geht ihr gut. Sie ruft immer an.",
+            "Ihr geht es gut. Sie ruft immer an."
+          ],
+          "to": "always"
+        }
+      ]
+    },
+    {
+      "id": "nobody",
+      "text": [
+        "Aber Mama ruft wieder an. Und wieder. Und wieder.",
+        "„Niemand? Und warum ruft er dann immer wieder an?“, sagt Felix. „Gibt es da noch jemand?“"
+      ],
+      "english": [
+        "But Mom calls again. And again. And again.",
+        "“Nobody? Then why do they keep calling?” says Felix. “Is there someone else?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, it's your mom.",
+          "answers": [
+            "Nein, das ist meine Mama.",
+            "Nein, das ist Mama.",
+            "Nein, es ist Mama."
+          ],
+          "to": "confess"
+        },
+        {
+          "english": "Tell him no, there's only him.",
+          "answers": [
+            "Nein, es gibt nur dich."
+          ],
+          "to": "onlyyou"
+        }
+      ]
+    },
+    {
+      "id": "onlyyou",
+      "text": [
+        "Und da ruft Mama schon wieder an.",
+        "„Nur mich? Und was ist das dann?“, sagt Felix."
+      ],
+      "english": [
+        "And there's Mom, calling again already.",
+        "“Only me? Then what's that?” says Felix."
+      ],
+      "choices": [
+        {
+          "english": "Tell him it's your mom.",
+          "answers": [
+            "Das ist meine Mama.",
+            "Das ist Mama.",
+            "Es ist Mama."
+          ],
+          "to": "confess"
+        },
+        {
+          "english": "Tell him you don't know.",
+          "answers": [
+            "Ich weiß es nicht.",
+            "Ich weiß nicht."
+          ],
+          "to": "leaves"
+        }
+      ]
+    },
+    {
+      "id": "confess",
+      "text": [
+        "„Deine Mama? Dann ist ja alles gut!“, sagt Felix. „Aber was will sie denn? Vielleicht geht es ihr nicht gut.“"
+      ],
+      "english": [
+        "“Your mom? Then everything's fine!” says Felix. “But what does she want? Maybe she isn't well.”"
+      ],
+      "choices": [
+        {
+          "english": "Answer the call: “What is it, Mom?”",
+          "answers": [
+            "Was ist denn, Mama?",
+            "Mama, was ist denn?",
+            "Was ist, Mama?"
+          ],
+          "to": "answer"
+        },
+        {
+          "english": "Tell Felix that she's fine: she always calls.",
+          "answers": [
+            "Es geht ihr gut. Sie ruft immer an.",
+            "Ihr geht es gut. Sie ruft immer an."
+          ],
+          "to": "always"
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "text": [
+        "„Du hast doch heute dein Date mit Felix!“, sagt Mama. „Und? Wie ist er so?“",
+        "Aber Felix ist ja hier, bei mir!"
+      ],
+      "english": [
+        "“You have your date with Felix today, don't you?” says Mom. “Well? What's he like?”",
+        "But Felix is right here with me!"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you like him a lot.",
+          "answers": [
+            "Ich mag ihn sehr.",
+            "Ich mag ihn sehr, Mama."
+          ],
+          "to": "likes"
+        },
+        {
+          "english": "Tell her that you can't right now.",
+          "answers": [
+            "Ich kann jetzt nicht.",
+            "Ich kann gerade nicht.",
+            "Jetzt kann ich nicht."
+          ],
+          "to": "cant"
+        }
+      ]
+    },
+    {
+      "id": "likes",
+      "text": [
+        "„Ich mag dich auch sehr“, sagt Felix.",
+        "„Ist er das?“, sagt Mama. „Ich will ihn kennenlernen! Kommt doch morgen zu mir!“"
+      ],
+      "english": [
+        "“I like you a lot too,” says Felix.",
+        "“Is that him?” says Mom. “I want to meet him! Come to my place tomorrow, both of you!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Felix if he wants to go to your mom's tomorrow.",
+          "answers": [
+            "Willst du morgen mit zu Mama?",
+            "Willst du morgen zu Mama?",
+            "Willst du morgen mit mir zu Mama gehen?"
+          ],
+          "to": "asks"
+        },
+        {
+          "english": "Tell her no, not yet.",
+          "answers": [
+            "Nein, noch nicht.",
+            "Nein, Mama, noch nicht."
+          ],
+          "to": "notyet"
+        }
+      ]
+    },
+    {
+      "id": "cant",
+      "text": [
+        "„Warum nicht?“, sagt Mama. „Ist er gerade bei dir?“",
+        "„Ja, Mama!“",
+        "„Oh! Ich will ihn kennenlernen! Kommt doch morgen zu mir!“"
+      ],
+      "english": [
+        "“Why not?” says Mom. “Is he with you right now?”",
+        "“Yes, Mom!”",
+        "“Oh! I want to meet him! Come to my place tomorrow, both of you!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Felix if he wants to go to your mom's tomorrow.",
+          "answers": [
+            "Willst du morgen mit zu Mama?",
+            "Willst du morgen zu Mama?",
+            "Willst du morgen mit mir zu Mama gehen?"
+          ],
+          "to": "asks"
+        },
+        {
+          "english": "Tell her no, not yet.",
+          "answers": [
+            "Nein, noch nicht.",
+            "Nein, Mama, noch nicht."
+          ],
+          "to": "notyet"
+        }
+      ]
+    },
+    {
+      "id": "asks",
+      "text": [
+        "„Morgen schon?“, sagt Felix. „Gut! Ich will sie auch mal kennenlernen.“",
+        "Und dann sind wir bei Mama. Für sie gibt es jetzt nur noch Felix.",
+        "„Felix, willst du noch etwas?“, sagt Mama. „Nein? Und jetzt? Willst du jetzt noch etwas?“",
+        "Ist das mein Date oder das Date von Mama?"
+      ],
+      "english": [
+        "“Tomorrow already?” says Felix. “OK! I want to meet her sometime too.”",
+        "And then we're at Mom's. For her there's only Felix now.",
+        "“Felix, do you want anything else?” says Mom. “No? And now? Do you want anything else now?”",
+        "Is this my date or Mom's date?"
+      ]
+    },
+    {
+      "id": "notyet",
+      "text": [
+        "„Gut“, sagt Mama. „Aber ich rufe morgen wieder an!“",
+        "Jetzt gibt es wieder nur Felix und mich.",
+        "Und da ruft schon wieder jemand an! Aber es ist nicht Mama.",
+        "„Oh nein“, sagt Felix. „Jetzt ruft meine Mama an!“"
+      ],
+      "english": [
+        "“All right,” says Mom. “But I'll call again tomorrow!”",
+        "Now it's just Felix and me again.",
+        "And there's someone calling again! But it isn't Mom.",
+        "“Oh no,” says Felix. “Now my mom is calling!”"
+      ]
+    },
+    {
+      "id": "always",
+      "text": [
+        "Und Mama ruft wieder an. Und wieder.",
+        "„Habe ich ein Date mit dir oder mit ihr?“, sagt Felix."
+      ],
+      "english": [
+        "And Mom calls again. And again.",
+        "“Do I have a date with you or with her?” says Felix."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the date is with you.",
+          "answers": [
+            "Mit mir!",
+            "Nur mit mir!",
+            "Mit mir, nur mit mir!"
+          ],
+          "to": "comes"
+        },
+        {
+          "english": "Answer the call: “What is it, Mom?”",
+          "answers": [
+            "Was ist denn, Mama?",
+            "Mama, was ist denn?",
+            "Was ist, Mama?"
+          ],
+          "to": "answer"
+        }
+      ]
+    },
+    {
+      "id": "comes",
+      "text": [
+        "„Gut!“, sagt Felix. Und jetzt ruft Mama nicht mehr an.",
+        "Aber dann kommt jemand. Es ist Mama!",
+        "„Da bist du ja! Ich rufe an und rufe an! Geht es dir gut?“, sagt sie. „Und du bist Felix? Sehr gut!“",
+        "Jetzt hat Felix ein Date mit mir und mit Mama."
+      ],
+      "english": [
+        "“Good!” says Felix. And now Mom isn't calling anymore.",
+        "But then someone comes. It's Mom!",
+        "“There you are! I call and I call! Are you all right?” she says. “And you're Felix? Very good!”",
+        "Now Felix has a date with me and with Mom."
+      ]
+    },
+    {
+      "id": "leaves",
+      "text": [
+        "„Doch, das weißt du“, sagt Felix. „Da ist noch jemand. Ich gehe.“",
+        "Und er geht wirklich. Dann ruft Mama wieder an.",
+        "„Und? Wie ist Felix so?“, sagt sie.",
+        "„Ich mag ihn sehr, Mama. Aber er will mich nicht mehr sehen.“"
+      ],
+      "english": [
+        "“Yes, you do,” says Felix. “There's someone else. I'm leaving.”",
+        "And he really does leave. Then Mom calls again.",
+        "“Well? What's Felix like?” she says.",
+        "“I like him a lot, Mom. But he doesn't want to see me anymore.”"
+      ]
+    }
+  ]
+}

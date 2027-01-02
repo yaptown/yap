@@ -1,0 +1,289 @@
+{
+  "language": "deu",
+  "grams": 200,
+  "choice_grams": 200,
+  "title": "Das letzte Stück",
+  "title_english": "The Last Piece",
+  "genre": "everyday",
+  "names": [
+    "Lena",
+    "Lenas",
+    "Tim",
+    "Tims"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Kuchen"
+      ],
+      "english": "cake"
+    },
+    {
+      "forms": [
+        "Stück"
+      ],
+      "english": "piece"
+    },
+    {
+      "forms": [
+        "letzte"
+      ],
+      "english": "last"
+    },
+    {
+      "forms": [
+        "sagt"
+      ],
+      "english": "says"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Lena hat ein Stück Kuchen. Tim hat auch ein Stück Kuchen. Und ich? Ich habe noch nichts.",
+        "Der Kuchen ist von Lena. Es gibt nur noch ein Stück. Es ist das letzte.",
+        "„Das letzte Stück ist für mich!“, sagt Tim.",
+        "„Nein, für mich!“, sagt Lena."
+      ],
+      "english": [
+        "Lena has a piece of cake. Tim has a piece of cake too. And me? I don't have anything yet.",
+        "The cake is from Lena. There's only one piece left. It's the last one.",
+        "“The last piece is for me!” says Tim.",
+        "“No, for me!” says Lena."
+      ],
+      "choices": [
+        {
+          "english": "Tell them no, the last piece is for you.",
+          "answers": [
+            "Nein, das letzte Stück ist für mich.",
+            "Nein, das ist für mich.",
+            "Nein, es ist für mich."
+          ],
+          "to": "mine"
+        },
+        {
+          "english": "Tell Tim that he already has a piece.",
+          "answers": [
+            "Tim, du hast schon ein Stück.",
+            "Du hast schon ein Stück, Tim.",
+            "Tim, du hast doch schon ein Stück."
+          ],
+          "to": "tim"
+        }
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "„Für dich? Warum denn für dich?“, sagt Lena."
+      ],
+      "english": [
+        "“For you? Why you?” says Lena."
+      ],
+      "choices": [
+        {
+          "english": "Tell them that you don't have anything yet.",
+          "answers": [
+            "Ich habe noch nichts.",
+            "Aber ich habe noch nichts."
+          ],
+          "to": "nothing"
+        },
+        {
+          "english": "Tell her that you just want it.",
+          "answers": [
+            "Ich will es einfach.",
+            "Ich will es einfach haben."
+          ],
+          "to": "greedy"
+        }
+      ]
+    },
+    {
+      "id": "greedy",
+      "text": [
+        "„Ich will es auch!“, sagt Tim.",
+        "„Und ich auch!“, sagt Lena."
+      ],
+      "english": [
+        "“I want it too!” says Tim.",
+        "“And so do I!” says Lena."
+      ],
+      "choices": [
+        {
+          "english": "Tell them that you don't have anything yet.",
+          "answers": [
+            "Ich habe noch nichts.",
+            "Aber ich habe noch nichts."
+          ],
+          "to": "nothing"
+        },
+        {
+          "english": "Tell them that the piece is for all of you.",
+          "answers": [
+            "Das Stück ist für uns alle.",
+            "Das ist für uns alle.",
+            "Es ist für uns alle."
+          ],
+          "to": "share"
+        }
+      ]
+    },
+    {
+      "id": "tim",
+      "text": [
+        "„Nein, jetzt nicht mehr“, sagt Tim.",
+        "Und wirklich: Tims Stück ist nicht mehr da!",
+        "„Das war so gut! Ich will noch ein Stück. Bitte!“, sagt Tim."
+      ],
+      "english": [
+        "“No, not anymore,” says Tim.",
+        "And really: Tim's piece is gone!",
+        "“That was so good! I want another piece. Please!” says Tim."
+      ],
+      "choices": [
+        {
+          "english": "Tell them that you don't have anything yet.",
+          "answers": [
+            "Ich habe noch nichts.",
+            "Aber ich habe noch nichts."
+          ],
+          "to": "nothing"
+        },
+        {
+          "english": "Tell him that the last piece is for him.",
+          "answers": [
+            "Das letzte Stück ist für dich.",
+            "Das ist für dich.",
+            "Gut, das letzte Stück ist für dich."
+          ],
+          "to": "give"
+        }
+      ]
+    },
+    {
+      "id": "nothing",
+      "text": [
+        "„Wirklich? Das habe ich nicht gesehen!“, sagt Lena. „Dann ist das letzte Stück für dich.“",
+        "Jetzt habe ich das letzte Stück.",
+        "„Aber ich will auch etwas!“, sagt Tim. „Bitte!“"
+      ],
+      "english": [
+        "“Really? I didn't see that!” says Lena. “Then the last piece is for you.”",
+        "Now I have the last piece.",
+        "“But I want some too!” says Tim. “Please!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that the piece is for all of you.",
+          "answers": [
+            "Das Stück ist für uns alle.",
+            "Das ist für uns alle.",
+            "Es ist für uns alle."
+          ],
+          "to": "share"
+        },
+        {
+          "english": "Tell them no, it's all for you.",
+          "answers": [
+            "Nein, das ist alles für mich.",
+            "Nein, alles für mich."
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "share",
+      "text": [
+        "Jetzt ist das letzte Stück für uns alle: für Lena, für Tim und für mich.",
+        "„Der Kuchen ist wirklich sehr gut!“, sagt Tim.",
+        "„Ich weiß“, sagt Lena. „Der ist ja auch von mir.“"
+      ],
+      "english": [
+        "Now the last piece is for all of us: for Lena, for Tim and for me.",
+        "“The cake is really very good!” says Tim.",
+        "“I know,” says Lena. “After all, the cake is from me.”"
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "Das Stück ist sehr gut. Und dann ist es nicht mehr da.",
+        "„Morgen gibt es wieder Kuchen“, sagt Lena.",
+        "„Für uns alle?“",
+        "„Nein. Nur für Tim und mich!“"
+      ],
+      "english": [
+        "The piece is very good. And then it's gone.",
+        "“There'll be cake again tomorrow,” says Lena.",
+        "“For all of us?”",
+        "“No. Just for Tim and me!”"
+      ]
+    },
+    {
+      "id": "give",
+      "text": [
+        "„Für mich? Wirklich?“, sagt Tim. Und dann ist das letzte Stück auch nicht mehr da.",
+        "Und ich? Ich habe immer noch nichts.",
+        "„Du hast ja noch nichts!“, sagt Lena. „Und ich habe noch ein Stück.“"
+      ],
+      "english": [
+        "“For me? Really?” says Tim. And then the last piece is gone too.",
+        "And me? I still don't have anything.",
+        "“You don't have anything yet!” says Lena. “And I still have a piece.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it's all right.",
+          "answers": [
+            "Schon gut.",
+            "Alles gut.",
+            "Ist schon gut."
+          ],
+          "to": "fine"
+        },
+        {
+          "english": "Ask her if you can have some of hers.",
+          "answers": [
+            "Kann ich etwas von dir haben?",
+            "Kann ich was von dir haben?",
+            "Kann ich etwas haben?"
+          ],
+          "to": "half"
+        }
+      ]
+    },
+    {
+      "id": "fine",
+      "text": [
+        "„Gut!“, sagt Lena.",
+        "Und dann ist Lenas Stück auch nicht mehr da.",
+        "„Der Kuchen war wirklich gut!“, sagt Tim.",
+        "Das kann sein. Ich weiß es nicht."
+      ],
+      "english": [
+        "“Good!” says Lena.",
+        "And then Lena's piece is gone too.",
+        "“The cake was really good!” says Tim.",
+        "That may be. I don't know."
+      ]
+    },
+    {
+      "id": "half",
+      "text": [
+        "„Ja, aber nicht alles!“, sagt Lena.",
+        "Jetzt habe ich auch etwas Kuchen, und er ist sehr gut.",
+        "„Kann ich auch noch etwas haben?“, sagt Tim.",
+        "„Nein, Tim!“, sagt Lena."
+      ],
+      "english": [
+        "“Yes, but not all of it!” says Lena.",
+        "Now I have some cake too, and it's very good.",
+        "“Can I have some more too?” says Tim.",
+        "“No, Tim!” says Lena."
+      ]
+    }
+  ]
+}

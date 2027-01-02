@@ -1,0 +1,337 @@
+{
+  "language": "tha",
+  "grams": 100,
+  "choice_grams": 100,
+  "title": "หนูไม่อยู่",
+  "title_english": "I'm Not Here",
+  "genre": "family comedy",
+  "names": [
+    "ปลื้ม"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "อยู่",
+        "อยู่ไหน"
+      ],
+      "english": "to be (somewhere) (อยู่ไหน: where is…?)"
+    },
+    {
+      "forms": [
+        "ซ่อน"
+      ],
+      "english": "to hide"
+    },
+    {
+      "forms": [
+        "หา",
+        "เจอ"
+      ],
+      "english": "to look for (เจอ: to find; หาไม่เจอ: can't find)"
+    },
+    {
+      "forms": [
+        "ผ้าห่ม"
+      ],
+      "english": "blanket"
+    },
+    {
+      "forms": [
+        "อย่า"
+      ],
+      "english": "don’t"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "ปลื้มเป็นลูกของผม ตอนนี้ปลื้มไปซ่อนแล้ว ผมต้องหา",
+        "ในผ้าห่มมีคน ผมคิดว่าเป็นปลื้ม"
+      ],
+      "english": [
+        "Pluem is my child. Right now Pluem has gone to hide, and I have to look.",
+        "There’s somebody in the blanket. I think it’s Pluem."
+      ],
+      "choices": [
+        {
+          "english": "Ask where Pluem is.",
+          "answers": [
+            "ปลื้มอยู่ไหน",
+            "ลูกอยู่ไหน",
+            "ปลื้มอยู่ไหนน่ะ"
+          ],
+          "to": "where"
+        },
+        {
+          "english": "Say that there’s somebody in the blanket.",
+          "answers": [
+            "ในผ้าห่มมีคน",
+            "มีคนอยู่ในผ้าห่ม",
+            "มีคนในผ้าห่มนะ"
+          ],
+          "to": "some"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "text": [
+        "“หนูไม่อยู่!”",
+        "“ไม่อยู่เหรอ แล้วใครพูดล่ะ”",
+        "“ผ้าห่มพูด!”"
+      ],
+      "english": [
+        "“I’m not here!”",
+        "“You’re not here? Then who’s talking?”",
+        "“The blanket is!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that blankets can’t talk.",
+          "answers": [
+            "ผ้าห่มพูดไม่ได้",
+            "ผ้าห่มพูดไม่ได้นะ",
+            "ผ้าห่มพูดไม่ได้หรอก"
+          ],
+          "to": "cant"
+        },
+        {
+          "english": "Ask the blanket where Pluem is.",
+          "answers": [
+            "ผ้าห่ม ปลื้มอยู่ไหน",
+            "แล้วปลื้มอยู่ไหน",
+            "ปลื้มอยู่ไหนล่ะ"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "some",
+      "text": [
+        "“ไม่มี! ไม่มีใครเลย!”",
+        "“ไม่มีเหรอ แล้วใครพูดล่ะ”",
+        "“ผ้าห่มพูด!”"
+      ],
+      "english": [
+        "“No there isn’t! There’s nobody at all!”",
+        "“There isn’t? Then who’s talking?”",
+        "“The blanket is!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that blankets can’t talk.",
+          "answers": [
+            "ผ้าห่มพูดไม่ได้",
+            "ผ้าห่มพูดไม่ได้นะ",
+            "ผ้าห่มพูดไม่ได้หรอก"
+          ],
+          "to": "cant"
+        },
+        {
+          "english": "Ask the blanket where Pluem is.",
+          "answers": [
+            "ผ้าห่ม ปลื้มอยู่ไหน",
+            "แล้วปลื้มอยู่ไหน",
+            "ปลื้มอยู่ไหนล่ะ"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "cant",
+      "text": [
+        "“พูดได้! ผ้าห่มของหนูพูดได้!”",
+        "“แล้วหนูเป็นใครล่ะ”",
+        "“หนูเป็น… หนูเป็นผ้าห่ม!”"
+      ],
+      "english": [
+        "“Yes they can! My blanket can talk!”",
+        "“And who are you?”",
+        "“I’m… I’m the blanket!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you’re going to take the blanket to Mom.",
+          "answers": [
+            "พ่อจะเอาผ้าห่มไปให้แม่",
+            "พ่อเอาผ้าห่มไปให้แม่นะ"
+          ],
+          "to": "mom"
+        },
+        {
+          "english": "Say that you can’t find Pluem.",
+          "answers": [
+            "พ่อหาปลื้มไม่เจอ",
+            "พ่อหาลูกไม่เจอ",
+            "หาไม่เจอเลย"
+          ],
+          "to": "win"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "“ปลื้มไม่อยู่! ปลื้มออกไปแล้ว!”",
+        "“ออกไปแล้วจริงๆ เหรอ”",
+        "“จริงๆ!”"
+      ],
+      "english": [
+        "“Pluem isn’t here! Pluem went out!”",
+        "“Really? Pluem went out?”",
+        "“Really!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you’re going to take the blanket to Mom.",
+          "answers": [
+            "พ่อจะเอาผ้าห่มไปให้แม่",
+            "พ่อเอาผ้าห่มไปให้แม่นะ"
+          ],
+          "to": "mom"
+        },
+        {
+          "english": "Say that you’re going to go out and look for Pluem.",
+          "answers": [
+            "พ่อจะออกไปหาปลื้ม",
+            "พ่อต้องออกไปหาปลื้ม",
+            "พ่อออกไปหาปลื้มนะ"
+          ],
+          "to": "goout"
+        }
+      ]
+    },
+    {
+      "id": "mom",
+      "text": [
+        "ผมเอาผ้าห่มไปให้แม่ของปลื้ม ในผ้าห่มมีปลื้มด้วย",
+        "“นี่อะไรน่ะ” แม่พูด"
+      ],
+      "english": [
+        "I take the blanket to Pluem’s mom. Pluem is in the blanket too.",
+        "“What’s this?” says Mom."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it’s just a blanket.",
+          "answers": [
+            "แค่ผ้าห่ม",
+            "นี่แค่ผ้าห่ม",
+            "แค่ผ้าห่มน่ะ"
+          ],
+          "to": "just"
+        },
+        {
+          "english": "Tell her that it’s Pluem.",
+          "answers": [
+            "นี่ปลื้ม",
+            "ปลื้ม",
+            "นี่ลูกของเรา"
+          ],
+          "to": "itsp"
+        }
+      ]
+    },
+    {
+      "id": "just",
+      "text": [
+        "“ไม่ใช่! ไม่ใช่ผ้าห่ม! นี่หนู!”",
+        "ปลื้มไม่ซ่อนแล้ว",
+        "“แม่ก็คิดว่าเป็นผ้าห่ม” แม่พูด"
+      ],
+      "english": [
+        "“No! It’s not a blanket! It’s me!”",
+        "Pluem isn’t hiding anymore.",
+        "“And I thought it was a blanket,” says Mom."
+      ]
+    },
+    {
+      "id": "itsp",
+      "text": [
+        "“ไม่ใช่! นี่ไม่ใช่ปลื้ม! นี่ผ้าห่ม!”",
+        "“ผ้าห่มพูดได้ด้วยเหรอ” แม่พูด",
+        "“ได้สิแม่!”"
+      ],
+      "english": [
+        "“No! This isn’t Pluem! This is a blanket!”",
+        "“Blankets can talk?” says Mom.",
+        "“Of course, Mom!”"
+      ]
+    },
+    {
+      "id": "win",
+      "text": [
+        "“หนูอยู่นี่! หนูอยู่ในผ้าห่ม!”",
+        "ปลื้มไม่ซ่อนแล้ว ปลื้มไปหาแม่",
+        "“แม่! พ่อหาหนูไม่เจอ! หนูทำได้แล้ว!”"
+      ],
+      "english": [
+        "“I’m here! I’m in the blanket!”",
+        "Pluem isn’t hiding anymore. Pluem goes to find Mom.",
+        "“Mom! Dad couldn’t find me! I did it!”"
+      ]
+    },
+    {
+      "id": "goout",
+      "text": [
+        "“พ่อไม่ต้องไป! หนูอยู่นี่!”",
+        "ปลื้มไม่ซ่อนแล้ว",
+        "“พ่อไปซ่อนสิ หนูจะหา”"
+      ],
+      "english": [
+        "“You don’t have to go, Dad! I’m here!”",
+        "Pluem isn’t hiding anymore.",
+        "“Now you go and hide, Dad. I’ll look.”"
+      ],
+      "choices": [
+        {
+          "english": "Say OK, you’ll go and hide.",
+          "answers": [
+            "ได้ พ่อจะไปซ่อน",
+            "ก็ได้ พ่อจะซ่อน",
+            "ได้ลูก พ่อไปซ่อนนะ"
+          ],
+          "to": "dad"
+        },
+        {
+          "english": "Tell Pluem to be the one who hides.",
+          "answers": [
+            "ลูกไปซ่อนสิ",
+            "ปลื้มไปซ่อนสิ",
+            "ลูกซ่อนสิ พ่อจะหา"
+          ],
+          "to": "again"
+        }
+      ]
+    },
+    {
+      "id": "dad",
+      "text": [
+        "“พ่อต้องซ่อนในผ้าห่มนะ!”",
+        "ผมก็เลยไปซ่อนในผ้าห่ม",
+        "“พ่ออยู่ไหน… พ่ออยู่ในผ้าห่ม! เจอแล้ว!”"
+      ],
+      "english": [
+        "“You have to hide in the blanket, Dad!”",
+        "So I go and hide in the blanket.",
+        "“Where’s Dad… Dad’s in the blanket! Found you!”"
+      ]
+    },
+    {
+      "id": "again",
+      "text": [
+        "“ได้! พ่ออย่าดูนะ!”",
+        "ปลื้มไปซ่อน ผมไม่ดู",
+        "“พ่อ! หนูอยู่ในผ้าห่มนะ! มาหาหนูสิ!”"
+      ],
+      "english": [
+        "“OK! No looking, Dad!”",
+        "Pluem goes to hide. I don’t look.",
+        "“Dad! I’m in the blanket! Come and find me!”"
+      ]
+    }
+  ]
+}

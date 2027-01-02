@@ -1,0 +1,393 @@
+{
+  "language": "zho-hans",
+  "grams": 200,
+  "choice_grams": 200,
+  "title": "没有面了",
+  "title_english": "No More Noodles",
+  "genre": "comedy",
+  "names": [
+    "老郭"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "面"
+      ],
+      "english": "noodles"
+    },
+    {
+      "forms": [
+        "菜单"
+      ],
+      "english": "menu"
+    },
+    {
+      "forms": [
+        "饺子"
+      ],
+      "english": "dumplings"
+    },
+    {
+      "forms": [
+        "汤"
+      ],
+      "english": "soup"
+    },
+    {
+      "forms": [
+        "好吃"
+      ],
+      "english": "tasty"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "大家都说，老郭的面很好吃。所以我今天来了。",
+        "我看了看菜单。菜单上有面，有饺子，也有汤。",
+        "“您要吃什么？”老郭说。"
+      ],
+      "english": [
+        "Everyone says that Lao Guo's noodles are very good. So today I've come.",
+        "I look at the menu. On the menu there are noodles, there are dumplings, and there's soup too.",
+        "“What would you like to eat?” says Lao Guo."
+      ],
+      "choices": [
+        {
+          "english": "Tell him you want noodles.",
+          "answers": [
+            "我要面。",
+            "我想吃面。",
+            "我要吃面。"
+          ],
+          "to": "noodles"
+        },
+        {
+          "english": "Tell him you want dumplings.",
+          "answers": [
+            "我要饺子。",
+            "我想吃饺子。",
+            "我要吃饺子。"
+          ],
+          "to": "dump"
+        }
+      ]
+    },
+    {
+      "id": "noodles",
+      "text": [
+        "“没有面了。”",
+        "“那饺子呢？”",
+        "“饺子也没有了。”",
+        "“菜单上都有啊！”",
+        "“面和饺子都是我妈妈做的，她今天不在这里。我不会做。”"
+      ],
+      "english": [
+        "“There are no more noodles.”",
+        "“What about dumplings?”",
+        "“There are no more dumplings either.”",
+        "“But they're both on the menu!”",
+        "“My mom makes the noodles and the dumplings, and she isn't here today. I can't make them.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him what he can make.",
+          "answers": [
+            "那你会做什么？",
+            "你会做什么？",
+            "你会做什么呢？"
+          ],
+          "to": "can"
+        },
+        {
+          "english": "Ask him if his mom is coming back.",
+          "answers": [
+            "你妈妈会回来吗？",
+            "你妈妈回来吗？",
+            "你妈妈今天会回来吗？"
+          ],
+          "to": "mom"
+        },
+        {
+          "english": "Tell him you can make noodles.",
+          "answers": [
+            "我会做面。",
+            "我会做面！",
+            "面我会做。"
+          ],
+          "to": "make"
+        }
+      ]
+    },
+    {
+      "id": "dump",
+      "text": [
+        "“没有饺子了。”",
+        "“那面呢？”",
+        "“面也没有了。”",
+        "“菜单上都有啊！”",
+        "“面和饺子都是我妈妈做的，她今天不在这里。我不会做。”"
+      ],
+      "english": [
+        "“There are no more dumplings.”",
+        "“What about noodles?”",
+        "“There are no more noodles either.”",
+        "“But they're both on the menu!”",
+        "“My mom makes the noodles and the dumplings, and she isn't here today. I can't make them.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him what he can make.",
+          "answers": [
+            "那你会做什么？",
+            "你会做什么？",
+            "你会做什么呢？"
+          ],
+          "to": "can"
+        },
+        {
+          "english": "Ask him if his mom is coming back.",
+          "answers": [
+            "你妈妈会回来吗？",
+            "你妈妈回来吗？",
+            "你妈妈今天会回来吗？"
+          ],
+          "to": "mom"
+        },
+        {
+          "english": "Tell him you want the soup.",
+          "answers": [
+            "我要汤。",
+            "那我要汤。",
+            "那给我汤吧。"
+          ],
+          "to": "soup"
+        }
+      ]
+    },
+    {
+      "id": "can",
+      "text": [
+        "“我会做汤！菜单上的汤就是我做的。”",
+        "“你就会做汤？”",
+        "“是啊，我就会做汤。”"
+      ],
+      "english": [
+        "“I can make soup! The soup on the menu is mine.”",
+        "“You can only make soup?”",
+        "“Yes, I can only make soup.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you want the soup.",
+          "answers": [
+            "我要汤。",
+            "那我要汤。",
+            "那给我汤吧。"
+          ],
+          "to": "soup"
+        },
+        {
+          "english": "Tell him you can make noodles.",
+          "answers": [
+            "我会做面。",
+            "我会做面！",
+            "面我会做。"
+          ],
+          "to": "make"
+        },
+        {
+          "english": "Ask him if his mom is coming back.",
+          "answers": [
+            "你妈妈会回来吗？",
+            "你妈妈回来吗？",
+            "你妈妈今天会回来吗？"
+          ],
+          "to": "mom"
+        }
+      ]
+    },
+    {
+      "id": "mom",
+      "text": [
+        "“我不知道。她去吃面了。”",
+        "“去吃面了？她自己会做啊！”",
+        "“是啊，但是她今天不想做。”"
+      ],
+      "english": [
+        "“I don't know. She's gone out to eat noodles.”",
+        "“To eat noodles? But she can make them herself!”",
+        "“Yes, but she doesn't feel like making them today.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you'll go and eat noodles too.",
+          "answers": [
+            "那我也去吃面。",
+            "我也去吃面。",
+            "我也要去吃面。"
+          ],
+          "to": "there"
+        },
+        {
+          "english": "Tell him you can make noodles.",
+          "answers": [
+            "我会做面。",
+            "我会做面！",
+            "面我会做。"
+          ],
+          "to": "make"
+        },
+        {
+          "english": "Tell him you want the soup.",
+          "answers": [
+            "我要汤。",
+            "那我要汤。",
+            "那给我汤吧。"
+          ],
+          "to": "soup"
+        }
+      ]
+    },
+    {
+      "id": "soup",
+      "text": [
+        "“好，我去做！”",
+        "汤很快就来了。我看了看，汤里什么都没有！",
+        "“您喜欢我的汤吗？”老郭说。"
+      ],
+      "english": [
+        "“OK, I'll go and make it!”",
+        "The soup soon comes. I take a look. There's nothing in the soup!",
+        "“Do you like my soup?” says Lao Guo."
+      ],
+      "choices": [
+        {
+          "english": "Tell him you like it a lot.",
+          "answers": [
+            "我很喜欢。",
+            "很喜欢。",
+            "喜欢，我很喜欢。"
+          ],
+          "to": "liked"
+        },
+        {
+          "english": "Tell him there's nothing in the soup.",
+          "answers": [
+            "汤里什么都没有。",
+            "汤里什么都没有！",
+            "你的汤里什么都没有。"
+          ],
+          "to": "nothing"
+        }
+      ]
+    },
+    {
+      "id": "liked",
+      "text": [
+        "“真的吗？大家都不喜欢我的汤！”老郭说，“那这都是您的了，不要钱！”",
+        "他把汤都给我了。我真的不喜欢，但是我还能说什么呢？"
+      ],
+      "english": [
+        "“Really? Nobody likes my soup!” says Lao Guo. “Then it's all yours, for free!”",
+        "He gives me all the soup. I really don't like it, but what can I say now?"
+      ]
+    },
+    {
+      "id": "nothing",
+      "text": [
+        "“什么都没有？”",
+        "然后有人来了。“妈妈，你回来了！”老郭说。",
+        "老郭的妈妈看了看汤，也看了看我。",
+        "“这是什么？这不是汤！我今天不想做面，但是现在我要给你做面！”",
+        "大家说的是真的：她做的面很好吃！"
+      ],
+      "english": [
+        "“Nothing?”",
+        "Then someone comes in. “Mom, you're back!” says Lao Guo.",
+        "Lao Guo's mom looks at the soup, and at me too.",
+        "“What is this? This isn't soup! I didn't feel like making noodles today, but now I'm going to make you some!”",
+        "What everyone says is true: the noodles she makes are very good!"
+      ]
+    },
+    {
+      "id": "make",
+      "text": [
+        "“您会做面？真的吗？那请您来做吧！”",
+        "所以我就去做面了。老郭吃了我做的面。",
+        "“很好吃！和我妈妈做的一样！”",
+        "然后有人来了。“有面吗？”他们说。"
+      ],
+      "english": [
+        "“You can make noodles? Really? Then please, come and make some!”",
+        "So I go and make noodles. Lao Guo eats some of the noodles I made.",
+        "“Very good! Just like my mom's!”",
+        "Then some people come in. “Are there any noodles?” they say."
+      ],
+      "choices": [
+        {
+          "english": "Tell them yes, there are noodles.",
+          "answers": [
+            "有，有面。",
+            "有面。",
+            "有！"
+          ],
+          "to": "all"
+        },
+        {
+          "english": "Tell them there are no more noodles.",
+          "answers": [
+            "没有面了。",
+            "没有了。",
+            "面没有了。"
+          ],
+          "to": "none"
+        }
+      ]
+    },
+    {
+      "id": "all",
+      "text": [
+        "他们都来吃我做的面。大家都很喜欢！",
+        "但是我还没吃呢。",
+        "“老郭，我的面呢？”",
+        "“没有面了。”"
+      ],
+      "english": [
+        "They all come and eat the noodles I made. Everyone likes them a lot!",
+        "But I still haven't eaten.",
+        "“Lao Guo, where are my noodles?”",
+        "“There are no more noodles.”"
+      ]
+    },
+    {
+      "id": "none",
+      "text": [
+        "他们走了。现在这里就我和老郭两个人，我们都有面吃。",
+        "“您为什么说没有面了？”",
+        "“因为我也想吃啊！”"
+      ],
+      "english": [
+        "They leave. Now it's just the two of us here, Lao Guo and me, and we both have noodles to eat.",
+        "“Why did you say there were no more noodles?”",
+        "“Because I want to eat too!”"
+      ]
+    },
+    {
+      "id": "there",
+      "text": [
+        "我也去吃面了。这里真的有面！",
+        "“你也来吃面啊？”一个人说。",
+        "“是啊，老郭今天没有面。”",
+        "“我知道，我是他妈妈。今天我不做面，我吃面！”"
+      ],
+      "english": [
+        "I go out to eat noodles too. Here there really are noodles!",
+        "“So you've come to eat noodles too?” says someone.",
+        "“Yes, Lao Guo has no noodles today.”",
+        "“I know, I'm his mom. Today I'm not making noodles, I'm eating them!”"
+      ]
+    }
+  ]
+}

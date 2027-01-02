@@ -1,0 +1,416 @@
+{
+  "language": "por",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "A loja do que se perdeu",
+  "title_english": "The Shop of Lost Things",
+  "genre": "fantasy",
+  "names": [
+    "Anselmo"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "loja"
+      ],
+      "english": "shop"
+    },
+    {
+      "forms": [
+        "voz"
+      ],
+      "english": "voice"
+    },
+    {
+      "forms": [
+        "coragem"
+      ],
+      "english": "courage"
+    },
+    {
+      "forms": [
+        "cantar",
+        "canto",
+        "canta",
+        "cantam",
+        "cantava",
+        "cantando"
+      ],
+      "english": "to sing"
+    },
+    {
+      "forms": [
+        "reconheço"
+      ],
+      "english": "I recognize"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Eu não posso entrar em casa. Perdi a chave!",
+        "Perto de casa tem uma loja muito pequena. Estou sempre por aqui, mas nunca vi essa loja antes. O nome dela é “A loja do que se perdeu”.",
+        "Lá dentro tem um senhor muito velho.",
+        "— Olá — diz ele. — Eu sou o Anselmo. O que você perdeu?"
+      ],
+      "english": [
+        "I can't get into my house. I lost the key!",
+        "Near my house there's a very small shop. I'm always around here, but I've never seen this shop before. Its name is “The Shop of Lost Things.”",
+        "Inside there's a very old man.",
+        "“Hello,” he says. “I'm Anselmo. What did you lose?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you can't get into your house.",
+          "answers": [
+            "Não posso entrar na minha casa.",
+            "Eu não posso entrar em casa.",
+            "Não consigo entrar em casa."
+          ],
+          "to": "key"
+        },
+        {
+          "english": "Ask him what he has here.",
+          "answers": [
+            "O que o senhor tem aqui?",
+            "O que tem aqui?",
+            "O que é que o senhor tem aqui?"
+          ],
+          "to": "what"
+        }
+      ]
+    },
+    {
+      "id": "key",
+      "text": [
+        "— A chave da sua casa está aqui — diz Anselmo. — São dez.",
+        "Dez não é muito. Eu tenho o dinheiro, e ele me dá a chave.",
+        "— A minha loja tem tudo o que alguém já perdeu — diz ele. — E você já perdeu muito mais do que a chave."
+      ],
+      "english": [
+        "“The key to your house is here,” says Anselmo. “That's ten.”",
+        "Ten isn't much. I have the money, and he gives me the key.",
+        "“My shop has everything that somebody has ever lost,” he says. “And you've lost much more than the key.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him what else he has.",
+          "answers": [
+            "O que mais o senhor tem?",
+            "O que mais você tem?",
+            "O que mais tem aqui?"
+          ],
+          "to": "box"
+        },
+        {
+          "english": "Tell him that you only want to go home.",
+          "answers": [
+            "Eu só quero ir para casa.",
+            "Só quero ir para casa."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "what",
+      "text": [
+        "— Tudo o que alguém já perdeu — diz Anselmo. — Livros, dinheiro... Mas não é só isso. Aqui está o primeiro amor de um padre. Ali está o medo que um menino tinha da noite.",
+        "— Mas quem vai querer comprar isso?",
+        "— Alguém que perdeu isso, ou alguém que precisa disso.",
+        "Então ele me dá a chave da minha casa. Mas eu não disse nada sobre a chave! Como é que ele sabe?",
+        "— São dez — diz ele.",
+        "Dez não é muito, e eu tenho o dinheiro.",
+        "— Mas você já perdeu muito mais do que a chave — diz Anselmo."
+      ],
+      "english": [
+        "“Everything that somebody has ever lost,” says Anselmo. “Books, money... But that isn't all. Here is a priest's first love. There is the fear that a boy had of the night.”",
+        "“But who's going to want to buy that?”",
+        "“Somebody who lost it, or somebody who needs it.”",
+        "Then he gives me the key to my house. But I didn't say anything about the key! How does he know?",
+        "“That's ten,” he says.",
+        "Ten isn't much, and I have the money.",
+        "“But you've lost much more than the key,” says Anselmo."
+      ],
+      "choices": [
+        {
+          "english": "Ask him what else he has.",
+          "answers": [
+            "O que mais o senhor tem?",
+            "O que mais você tem?",
+            "O que mais tem aqui?"
+          ],
+          "to": "box"
+        },
+        {
+          "english": "Tell him that you only want to go home.",
+          "answers": [
+            "Eu só quero ir para casa.",
+            "Só quero ir para casa."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "— Está bem — diz Anselmo. — Mas a loja só fica aqui até amanhã.",
+        "À noite, em casa, eu não consigo dormir. O que foi que eu perdi? Será que eu quero saber? Tenho um pouco de medo.",
+        "De manhã, a loja ainda está lá. O Anselmo está lá dentro, com um café.",
+        "— E aí? — diz ele. — Você quer saber o que mais você perdeu?"
+      ],
+      "english": [
+        "“All right,” says Anselmo. “But the shop is only here until tomorrow.”",
+        "At night, at home, I can't sleep. What was it that I lost? Do I want to know? I'm a little afraid.",
+        "In the morning, the shop is still there. Anselmo is inside, with a coffee.",
+        "“So?” he says. “Do you want to know what else you've lost?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to know.",
+          "answers": [
+            "Quero saber.",
+            "Eu quero saber.",
+            "Sim, eu quero saber."
+          ],
+          "to": "box"
+        },
+        {
+          "english": "Tell him that you don't want to know.",
+          "answers": [
+            "Eu não quero saber.",
+            "Não quero saber."
+          ],
+          "to": "end_leave"
+        }
+      ]
+    },
+    {
+      "id": "box",
+      "text": [
+        "O Anselmo traz duas coisas. Eu nunca vi nada assim.",
+        "— Esta é a voz do seu pai — diz ele.",
+        "Meu pai morreu há muito tempo, quando eu ainda estava na escola. Toda noite era a mesma coisa: “O jantar está pronto! Vem comer!” Mas não consigo mais me lembrar da voz dele.",
+        "— E esta é a sua coragem de cantar.",
+        "É verdade. Eu cantava muito bem. Mas um dia, na escola, um garoto disse que a minha voz era terrível. Depois disso, eu nunca mais fui capaz de cantar.",
+        "— São dez, como a chave — diz Anselmo. — Mas você só pode ficar com uma. A outra fica na loja.",
+        "Uma garota também está na loja. Ela ouviu tudo.",
+        "— Eu preciso de coragem! — diz ela. — Hoje à noite vou cantar aqui perto, para muita gente, e estou com muito medo!"
+      ],
+      "english": [
+        "Anselmo brings two things. I've never seen anything like them.",
+        "“This is your father's voice,” he says.",
+        "My father died a long time ago, when I was still at school. Every evening it was the same thing: “Dinner's ready! Come and eat!” But I can't remember his voice anymore.",
+        "“And this is your courage to sing.”",
+        "It's true. I used to sing very well. But one day, at school, a boy said that my voice was terrible. After that, I was never able to sing again.",
+        "“That's ten, like the key,” says Anselmo. “But you can only keep one. The other one stays in the shop.”",
+        "There's also a girl in the shop. She heard everything.",
+        "“I need courage!” she says. “Tonight I'm going to sing near here, for a lot of people, and I'm very scared!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you want your father's voice.",
+          "answers": [
+            "Eu quero a voz do meu pai.",
+            "Quero a voz do meu pai.",
+            "Quero a voz dele."
+          ],
+          "to": "voice"
+        },
+        {
+          "english": "Say that you want your courage.",
+          "answers": [
+            "Eu quero a minha coragem.",
+            "Quero a minha coragem.",
+            "Quero a coragem."
+          ],
+          "to": "courage"
+        },
+        {
+          "english": "Say that you don't want anything.",
+          "answers": [
+            "Não quero nada.",
+            "Eu não quero nada."
+          ],
+          "to": "end_nothing"
+        }
+      ]
+    },
+    {
+      "id": "voice",
+      "text": [
+        "O Anselmo me dá a voz do meu pai. Eu posso ouvir a voz dele:",
+        "— O jantar está pronto! Vem comer!",
+        "É ele! É muito bom ouvir a voz dele de novo. A garota espera um pouco. Depois ela diz:",
+        "— E a coragem? Eu quero comprar!",
+        "— A coragem ainda é sua — diz Anselmo para mim. — Para eu vender, você tem que dizer que não quer mais."
+      ],
+      "english": [
+        "Anselmo gives me my father's voice. I can hear his voice:",
+        "“Dinner's ready! Come and eat!”",
+        "It's him! It's very good to hear his voice again. The girl waits a little. Then she says:",
+        "“And the courage? I want to buy it!”",
+        "“The courage is still yours,” Anselmo says to me. “For me to sell it, you have to say that you don't want it anymore.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she can have the courage.",
+          "answers": [
+            "Pode ficar com ela.",
+            "Você pode ficar com a coragem.",
+            "Pode ficar com a coragem."
+          ],
+          "to": "end_give"
+        },
+        {
+          "english": "Tell her no: the courage is yours.",
+          "answers": [
+            "Não, a coragem é minha.",
+            "Não. Essa coragem é minha.",
+            "Não, é minha."
+          ],
+          "to": "end_keep"
+        }
+      ]
+    },
+    {
+      "id": "courage",
+      "text": [
+        "O Anselmo me dá a coragem. Ela é muito pequena, mas é quente. De repente, eu não tenho mais medo.",
+        "A garota começa a chorar.",
+        "— E eu? — diz ela. — Eu não posso cantar sozinha na frente de toda aquela gente!"
+      ],
+      "english": [
+        "Anselmo gives me the courage. It's very small, but it's warm. Suddenly, I'm not afraid anymore.",
+        "The girl starts to cry.",
+        "“What about me?” she says. “I can't sing alone in front of all those people!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you can sing with her.",
+          "answers": [
+            "Eu posso cantar com você.",
+            "Posso cantar com você.",
+            "Você pode cantar comigo."
+          ],
+          "to": "end_sing"
+        },
+        {
+          "english": "Tell her you're sorry, and that you're going home.",
+          "answers": [
+            "Sinto muito. Vou para casa.",
+            "Sinto muito, eu vou para casa.",
+            "Sinto muito, mas vou para casa."
+          ],
+          "to": "end_home"
+        }
+      ]
+    },
+    {
+      "id": "end_give",
+      "text": [
+        "— Que bom! — diz a garota, e vai para casa com a coragem.",
+        "À noite, tem música lá fora, e muita gente. A garota está cantando. A voz dela é linda, e ela não tem medo de nada.",
+        "Aquela coragem era minha. Eu nunca mais vou cantar, mas estou feliz por ela.",
+        "— O jantar está pronto! — diz meu pai. — Vem comer!",
+        "E eu vou."
+      ],
+      "english": [
+        "“Great!” says the girl, and she goes home with the courage.",
+        "In the evening, there's music outside, and a lot of people. The girl is singing. Her voice is beautiful, and she isn't afraid of anything.",
+        "That courage was mine. I'm never going to sing again, but I'm happy for her.",
+        "“Dinner's ready!” says my father. “Come and eat!”",
+        "And I go."
+      ]
+    },
+    {
+      "id": "end_keep",
+      "text": [
+        "— Mas você não vai usar! — diz a garota, e vai para casa, muito triste.",
+        "À noite, tem muita gente lá fora, mas ninguém está cantando. No outro dia, a loja não está mais lá.",
+        "Agora eu posso ouvir o meu pai todos os dias, e isso é muito bom. Mas eu não canto, a garota não canta, e a minha coragem está em algum lugar, sem ninguém."
+      ],
+      "english": [
+        "“But you aren't going to use it!” says the girl, and she goes home, very sad.",
+        "In the evening, there are a lot of people outside, but nobody is singing. The next day, the shop isn't there anymore.",
+        "Now I can hear my father every day, and that's very good. But I don't sing, the girl doesn't sing, and my courage is somewhere, with nobody."
+      ]
+    },
+    {
+      "id": "end_sing",
+      "text": [
+        "— Você vai cantar comigo? — diz a garota. — Mas você nem me conhece!",
+        "— Eu conheço esse medo — digo.",
+        "À noite, tem muita gente esperando. A garota está com tanto medo que não consegue começar. Então eu canto primeiro. A minha voz é forte, e ninguém diz que é terrível.",
+        "Depois de um tempo, ela também canta. E depois todos cantam com a gente.",
+        "A voz do meu pai ficou na loja, e eu nunca mais vou ouvir essa voz. Mas agora eu tenho a minha voz de volta."
+      ],
+      "english": [
+        "“You're going to sing with me?” says the girl. “But you don't even know me!”",
+        "“I know that fear,” I say.",
+        "In the evening, there are a lot of people waiting. The girl is so scared that she can't start. So I sing first. My voice is strong, and nobody says that it's terrible.",
+        "After a while, she sings too. And then everyone sings with us.",
+        "My father's voice stayed in the shop, and I'm never going to hear that voice again. But now I have my own voice back."
+      ]
+    },
+    {
+      "id": "end_home",
+      "text": [
+        "À noite, em casa, eu canto. A minha voz não é terrível! Aquele garoto não sabia nada de música.",
+        "Então uma senhora vem falar comigo. Ela mora aqui perto há muito tempo.",
+        "— O seu pai sempre cantava à noite — diz ela. — Hoje eu pensei que fosse ele de novo. Você tem a mesma voz!",
+        "É verdade! Ele cantava para eu dormir. A voz dele ficou na loja, mas agora eu sei como ela era.",
+        "Lá fora tem muita gente, e ninguém está cantando."
+      ],
+      "english": [
+        "In the evening, at home, I sing. My voice isn't terrible! That boy didn't know anything about music.",
+        "Then a lady comes to talk to me. She's lived near here for a long time.",
+        "“Your father always used to sing at night,” she says. “Tonight I thought it was him again. You have the same voice!”",
+        "That's true! He used to sing so I would fall asleep. His voice stayed in the shop, but now I know what it was like.",
+        "Outside, there are a lot of people, and nobody is singing."
+      ]
+    },
+    {
+      "id": "end_nothing",
+      "text": [
+        "— Nem a coragem? — diz a garota. — Então eu quero comprar!",
+        "Um minuto depois, a coragem já é dela, e ela vai para casa muito feliz.",
+        "— Agora eu também posso vender a voz — diz Anselmo.",
+        "— Tudo bem — digo, e vou para casa.",
+        "No outro dia, a loja não está mais lá.",
+        "Muito tempo depois, à noite, estou indo para casa. Tem um menino ali perto, e o pai dele diz:",
+        "— O jantar está pronto! Vem comer!",
+        "São as palavras do meu pai. E, de repente, eu reconheço a voz também. Esse homem comprou a voz dele!",
+        "O menino vai para dentro, muito feliz. Mas eu ainda estou ali. Quero ouvir um pouco mais."
+      ],
+      "english": [
+        "“Not even the courage?” says the girl. “Then I want to buy it!”",
+        "A minute later, the courage is hers, and she goes home very happy.",
+        "“Now I can sell the voice too,” says Anselmo.",
+        "“All right,” I say, and I go home.",
+        "The next day, the shop isn't there anymore.",
+        "A long time later, in the evening, I'm going home. There's a boy nearby, and his father says:",
+        "“Dinner's ready! Come and eat!”",
+        "Those are my father's words. And, suddenly, I recognize the voice too. That man bought his voice!",
+        "The boy goes inside, very happy. But I'm still there. I want to hear a little more."
+      ]
+    },
+    {
+      "id": "end_leave",
+      "text": [
+        "— Você não quer mesmo saber? — diz Anselmo. — Então eu vou vender tudo para outra pessoa.",
+        "No outro dia, a loja não está mais lá. E ninguém aqui sabe de nada.",
+        "Eu tenho a chave da minha casa, e posso entrar em casa quando quero.",
+        "Mas não consigo parar de pensar na loja. O que será que eu perdi? Agora eu nunca vou saber."
+      ],
+      "english": [
+        "“You really don't want to know?” says Anselmo. “Then I'm going to sell everything to somebody else.”",
+        "The next day, the shop isn't there anymore. And nobody here knows anything.",
+        "I have the key to my house, and I can go in whenever I want.",
+        "But I can't stop thinking about the shop. What could it be that I lost? Now I'm never going to know."
+      ]
+    }
+  ]
+}

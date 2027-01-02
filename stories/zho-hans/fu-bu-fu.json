@@ -1,0 +1,737 @@
+{
+  "language": "zho-hans",
+  "grams": 2500,
+  "choice_grams": 1500,
+  "title": "扶不扶？",
+  "title_english": "Do You Help Her Up?",
+  "genre": "courtroom",
+  "names": [
+    "彭",
+    "姚"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "法官"
+      ],
+      "english": "judge"
+    },
+    {
+      "forms": [
+        "摔倒"
+      ],
+      "english": "to fall over"
+    },
+    {
+      "forms": [
+        "扶"
+      ],
+      "english": "to help someone up, to support by the arm"
+    },
+    {
+      "forms": [
+        "撞"
+      ],
+      "english": "to knock into, to hit"
+    },
+    {
+      "forms": [
+        "医药费"
+      ],
+      "english": "medical bills"
+    },
+    {
+      "forms": [
+        "救护车"
+      ],
+      "english": "ambulance"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "今年夏天，有一天下雨，彭奶奶在我家外面摔倒了。我在房间里看得很清楚：没有人撞她，是她自己摔倒的。一个年轻人马上停了车，把她扶起来，送她去了医院。",
+        "可是彭奶奶告诉法官，是那个年轻人撞了她。他叫小姚，刚开始工作。她要他付医药费。今天法官要见他们，也要见我。",
+        "彭奶奶住在我家旁边。我小的时候，爸爸妈妈很忙，我每天都在她家吃饭。",
+        "进去以前，她拉着我的手说：“孩子，医院要很多钱，我没有。等一下法官问你，你就说什么都没看见，好不好？”"
+      ],
+      "english": [
+        "This summer, one rainy day, Granny Peng fell over outside my home. I saw it very clearly from my room: nobody knocked into her, she fell by herself. A young man stopped his car at once, helped her up and took her to the hospital.",
+        "But Granny Peng told the judge that the young man knocked her down. His name is Yao, and he has only just started working. She wants him to pay her medical bills. Today the judge is seeing them, and me too.",
+        "Granny Peng lives next door to me. When I was little, Mom and Dad were very busy, and I ate at her place every day.",
+        "Before we go in, she takes my hand and says, “Child, the hospital wants a lot of money, and I don't have it. When the judge asks you in a moment, just say you didn't see anything, all right?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why she's lying.",
+          "answers": [
+            "你为什么说谎？",
+            "你为什么要说谎？",
+            "为什么要说谎？"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell her you saw it: she fell by herself.",
+          "answers": [
+            "我看见了，是你自己摔倒的。",
+            "我看到了，你是自己摔倒的。",
+            "是你自己摔倒的，我看见了。"
+          ],
+          "to": "saw"
+        },
+        {
+          "english": "Tell her OK, you'll say you didn't see anything.",
+          "answers": [
+            "好，我就说我没看见。",
+            "好的，我说我什么都没看见。",
+            "好，我会说我没看到。"
+          ],
+          "to": "promise"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“我没有别的办法，”她说，“我不能跟我儿子要钱。他今年没了工作，家里还有两个孩子。”",
+        "“可是那个年轻人帮了你。”",
+        "“我知道，他是好人。可是他年轻，没了钱，以后还会有。我老了，以后也不会有钱了。”"
+      ],
+      "english": [
+        "“I have no other way,” she says. “I can't ask my son for money. He lost his job this year, and he has two children at home.”",
+        "“But that young man helped you.”",
+        "“I know, he's a good person. But he's young. If his money's gone, he'll have more later. I'm old. I won't have any money later either.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll help her with the money.",
+          "answers": [
+            "钱的事，我帮你。",
+            "钱我帮你付。",
+            "医药费我帮你付。"
+          ],
+          "to": "offer"
+        },
+        {
+          "english": "Tell her you can't lie.",
+          "answers": [
+            "我不能说谎。",
+            "对不起，我不能说谎。",
+            "我不会说谎的。"
+          ],
+          "to": "refuse"
+        },
+        {
+          "english": "Tell her OK, you'll say you didn't see anything.",
+          "answers": [
+            "好，我就说我没看见。",
+            "好的，我说我什么都没看见。",
+            "好，我会说我没看到。"
+          ],
+          "to": "promise"
+        }
+      ]
+    },
+    {
+      "id": "saw",
+      "text": [
+        "“我就怕你看见了。”她说。",
+        "“你为什么说是他撞了你？”我问。",
+        "“因为我没有别的办法。我儿子今年没了工作，家里还有两个孩子，我不能跟他要钱。那个年轻人没了钱，以后还会有。我老了，以后也不会有钱了。”"
+      ],
+      "english": [
+        "“I was afraid you had,” she says.",
+        "“Why do you say he knocked you down?” I ask.",
+        "“Because I have no other way. My son lost his job this year and has two children at home. I can't ask him for money. If that young man's money is gone, he'll have more later. I'm old. I won't have any money later either.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll help her with the money.",
+          "answers": [
+            "钱的事，我帮你。",
+            "钱我帮你付。",
+            "医药费我帮你付。"
+          ],
+          "to": "offer"
+        },
+        {
+          "english": "Tell her you can't lie.",
+          "answers": [
+            "我不能说谎。",
+            "对不起，我不能说谎。",
+            "我不会说谎的。"
+          ],
+          "to": "refuse"
+        },
+        {
+          "english": "Tell her OK, you'll say you didn't see anything.",
+          "answers": [
+            "好，我就说我没看见。",
+            "好的，我说我什么都没看见。",
+            "好，我会说我没看到。"
+          ],
+          "to": "promise"
+        }
+      ]
+    },
+    {
+      "id": "promise",
+      "text": [
+        "“好孩子。”她说。她看起来放心多了，自己先进去坐下了。",
+        "小姚还在外面。他看起来跟我一样大。他走过来问我：“你认识彭奶奶，对吗？那天你看见了吗？”"
+      ],
+      "english": [
+        "“Good child,” she says. She looks much less worried, and goes in first to sit down.",
+        "Yao is still outside. He looks about my age. He comes over and asks me, “You know Granny Peng, right? Did you see it that day?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you saw everything.",
+          "answers": [
+            "我都看见了。",
+            "我看见了。",
+            "我什么都看到了。"
+          ],
+          "to": "yaoyes"
+        },
+        {
+          "english": "Tell him you didn't see anything.",
+          "answers": [
+            "我没看见。",
+            "我什么都没看见。",
+            "对不起，我没看到。"
+          ],
+          "to": "yaono"
+        }
+      ]
+    },
+    {
+      "id": "refuse",
+      "text": [
+        "“以前我每天都给你做吃的，”她生气地说，“现在我就求你这一次！”",
+        "她自己进去了。我知道，她不是坏人，她只是很害怕。",
+        "小姚坐在外面。他看起来跟我一样大。没有人跟他一起来。"
+      ],
+      "english": [
+        "“I used to make you food every day,” she says angrily, “and now I'm begging you just this once!”",
+        "She goes in by herself. I know she isn't a bad person. She's just very scared.",
+        "Yao is sitting outside. He looks about my age. Nobody has come with him."
+      ],
+      "choices": [
+        {
+          "english": "Tell him you saw everything.",
+          "answers": [
+            "我都看见了。",
+            "我看见了。",
+            "我什么都看到了。"
+          ],
+          "to": "yaoyes"
+        },
+        {
+          "english": "Ask him why he helped her up.",
+          "answers": [
+            "你为什么要扶她？",
+            "你为什么扶她？",
+            "为什么要扶她？"
+          ],
+          "to": "yaowhy"
+        }
+      ]
+    },
+    {
+      "id": "yaoyes",
+      "text": [
+        "“真的？”他拉住我的手，“我问了很多人，他们都说没看见！我刚开始工作，没有那么多钱。你能告诉法官吗？”"
+      ],
+      "english": [
+        "“Really?” He grabs my hand. “I asked lots of people, and they all said they didn't see it! I've just started working, I don't have that much money. Can you tell the judge?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you'll tell the judge.",
+          "answers": [
+            "能，我会告诉法官。",
+            "好，我会告诉法官的。",
+            "我会跟法官说的。"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell him she's like your grandma, and you can't.",
+          "answers": [
+            "她就像我奶奶，我不能说。",
+            "对不起，她像我的奶奶，我不能。",
+            "我不能，她就像我的奶奶一样。"
+          ],
+          "to": "yaoangry"
+        }
+      ]
+    },
+    {
+      "id": "yaono",
+      "text": [
+        "“没关系，”他说，“那天下雨，看不清楚。”",
+        "他坐下了。“我女朋友说我太傻了。她说：‘以后别扶人，他们会说是你撞的。’”"
+      ],
+      "english": [
+        "“It's OK,” he says. “It was raining that day, it was hard to see.”",
+        "He sits down. “My girlfriend says I was an idiot. She says, ‘Don't help people up anymore, they'll say you knocked them down.’”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you're sorry, you did see it.",
+          "answers": [
+            "对不起，其实我看见了。",
+            "对不起，我看见了。",
+            "其实我看到了，对不起。"
+          ],
+          "to": "yaoyes"
+        },
+        {
+          "english": "Ask him why he helped her up.",
+          "answers": [
+            "你为什么要扶她？",
+            "你为什么扶她？",
+            "那你为什么扶她？"
+          ],
+          "to": "yaowhy"
+        }
+      ]
+    },
+    {
+      "id": "yaowhy",
+      "text": [
+        "“因为在下雨，”他说，“她一个人坐在路上，站不起来。很多人都在看，可是没有人过去。我想，要是我奶奶摔倒了，我也希望有人扶她。”",
+        "“那下次呢？”我问。",
+        "“下次？”他说，“下次我可能不敢了。”"
+      ],
+      "english": [
+        "“Because it was raining,” he says. “She was sitting in the road alone, and she couldn't stand up. Lots of people were watching, but nobody went over. I thought, if my grandma fell over, I'd want somebody to help her up too.”",
+        "“And next time?” I ask.",
+        "“Next time?” he says. “Next time I might not dare.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you saw it, and you'll tell the judge.",
+          "answers": [
+            "我看见了，我会告诉法官。",
+            "其实我看见了，我会告诉法官。",
+            "我看见了，我会跟法官说。"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell him you two should go in now.",
+          "answers": [
+            "我们进去吧。",
+            "我们现在进去吧。",
+            "走吧，我们进去。"
+          ],
+          "to": "court"
+        }
+      ]
+    },
+    {
+      "id": "yaoangry",
+      "text": [
+        "“我明白，”他说，“可是我帮了她，现在没有人帮我。这不对。”",
+        "我不知道该说什么。然后有人叫我们进去。"
+      ],
+      "english": [
+        "“I understand,” he says. “But I helped her, and now nobody will help me. That isn't right.”",
+        "I don't know what to say. Then someone calls us in."
+      ],
+      "choices": [
+        {
+          "english": "Tell him you're sorry, and go in.",
+          "answers": [
+            "对不起，我们进去吧。",
+            "对不起，进去吧。",
+            "对不起，我们现在进去吧。"
+          ],
+          "to": "court_k"
+        },
+        {
+          "english": "Tell him he's right, you'll tell the judge.",
+          "answers": [
+            "你说得对，我会告诉法官。",
+            "你是对的，我会告诉法官的。",
+            "你说得对，我会跟法官说。"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "court",
+      "text": [
+        "法官先问小姚。“我没有撞她，”小姚说，“我只是扶了她。”",
+        "“没撞她，你为什么送她去医院？”法官问，“有证据吗？”",
+        "“没有。”小姚说。",
+        "然后法官看着我。“那天你在家，”他说，“你看见了什么？”"
+      ],
+      "english": [
+        "The judge asks Yao first. “I didn't knock into her,” Yao says. “I only helped her up.”",
+        "“If you didn't knock into her, why did you take her to the hospital?” the judge asks. “Do you have any evidence?”",
+        "“No,” Yao says.",
+        "Then the judge looks at me. “You were at home that day,” he says. “What did you see?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that she fell by herself.",
+          "answers": [
+            "她是自己摔倒的。",
+            "是她自己摔倒的。",
+            "没有人撞她，她自己摔倒了。"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell him you didn't see anything.",
+          "answers": [
+            "我什么都没看见。",
+            "我没看见。",
+            "对不起，我什么都没看到。"
+          ],
+          "to": "nothing"
+        },
+        {
+          "english": "Ask him to let Granny Peng speak once more.",
+          "answers": [
+            "请让彭奶奶再说一次。",
+            "您能让彭奶奶再说一次吗？",
+            "请您让她再说一次。"
+          ],
+          "to": "persuade"
+        }
+      ]
+    },
+    {
+      "id": "court_k",
+      "text": [
+        "法官先问小姚。“我没有撞她，”小姚说，“我只是扶了她。那天有人看见了！”他看着我。",
+        "彭奶奶也看着我，可是她没有说话。",
+        "“你真的看见了吗？”法官问我。"
+      ],
+      "english": [
+        "The judge asks Yao first. “I didn't knock into her,” Yao says. “I only helped her up. And somebody saw it that day!” He looks at me.",
+        "Granny Peng looks at me too, but she doesn't say anything.",
+        "“Did you really see it?” the judge asks me."
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, she fell by herself.",
+          "answers": [
+            "看见了，她是自己摔倒的。",
+            "是的，是她自己摔倒的。",
+            "对，她是自己摔倒的。"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell him no, you didn't see anything.",
+          "answers": [
+            "没有，我什么都没看见。",
+            "不，我没看见。",
+            "没有，我没看到。"
+          ],
+          "to": "nothing_k"
+        },
+        {
+          "english": "Ask him to let Granny Peng speak once more.",
+          "answers": [
+            "请让彭奶奶再说一次。",
+            "您能让彭奶奶再说一次吗？",
+            "请您让她再说一次。"
+          ],
+          "to": "persuade"
+        }
+      ]
+    },
+    {
+      "id": "offer",
+      "text": [
+        "“你帮我？”她说，“你自己也没有多少钱。”",
+        "“我可以每个月给医院一点。”",
+        "“不行，我怎么能要你的钱？”",
+        "“那你怎么能要他的钱？”我问。",
+        "她没有回答。然后有人叫我们进去。"
+      ],
+      "english": [
+        "“You, help me?” she says. “You don't have much money yourself.”",
+        "“I can give the hospital a little every month.”",
+        "“No, how could I take your money?”",
+        "“Then how can you take his?” I ask.",
+        "She doesn't answer. Then someone calls us in."
+      ],
+      "choices": [
+        {
+          "english": "Tell her to tell the judge the truth herself.",
+          "answers": [
+            "你自己告诉法官吧。",
+            "你自己去跟法官说吧。",
+            "你应该自己告诉法官。"
+          ],
+          "to": "persuade"
+        },
+        {
+          "english": "Tell her that you're going to tell the judge the truth.",
+          "answers": [
+            "我会告诉法官我看见了什么。",
+            "我不会说谎，我会告诉法官。",
+            "我会告诉法官，是你自己摔倒的。"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "persuade",
+      "text": [
+        "“彭女士，”法官说，“请您再说一次，那天发生了什么？”",
+        "彭奶奶慢慢站起来，看了看我。",
+        "“那天的事，这孩子都看见了，”她说，“这孩子是在我家长大的。我以前总是说，好孩子不能说谎。可是今天，说谎的是我。小姚没有撞我，是我自己摔倒的。他扶我起来，还和我一起等医生。”",
+        "她对小姚说：“对不起。我没有钱，也不敢告诉我儿子。”",
+        "“我还以为没有人会相信我。”小姚说。法官让他先走了。"
+      ],
+      "english": [
+        "“Ms. Peng,” says the judge, “please tell me once more. What happened that day?”",
+        "Granny Peng slowly stands up and looks at me.",
+        "“This child saw everything that day,” she says. “This child grew up in my home. I always used to say that good children mustn't lie. But today the one who's lying is me. Yao didn't knock me down. I fell by myself. He helped me up, and he even waited for the doctor with me.”",
+        "She says to Yao, “I'm sorry. I don't have the money, and I was afraid to tell my son.”",
+        "“I thought nobody would ever believe me,” says Yao. The judge lets him leave first."
+      ],
+      "choices": [
+        {
+          "english": "Tell Granny Peng that you'll call her son together.",
+          "answers": [
+            "我们一起给你儿子打电话吧。",
+            "我们给你儿子打电话吧。",
+            "我们一起打电话给你儿子。"
+          ],
+          "to": "e_son"
+        },
+        {
+          "english": "Tell Granny Peng that you'll help her with the medical bills.",
+          "answers": [
+            "医药费我帮你付。",
+            "钱的事，我帮你。",
+            "钱我帮你付。"
+          ],
+          "to": "e_pay"
+        }
+      ]
+    },
+    {
+      "id": "e_son",
+      "text": [
+        "电话里，她儿子听了很久。",
+        "“妈，”他说，“你摔倒了，为什么不告诉我？”",
+        "“你没有工作，我不想麻烦你。”",
+        "“你受伤了我都不知道，这才是麻烦！”",
+        "两天以后，他坐火车来了。他跟医院说好了，钱可以慢慢付。然后他带着彭奶奶，去小姚家道歉。",
+        "开门的是小姚的女朋友。她很生气，可是她还是让他们进去了。"
+      ],
+      "english": [
+        "On the phone, her son listens for a long time.",
+        "“Mom,” he says, “you fell over. Why didn't you tell me?”",
+        "“You don't have a job. I didn't want to trouble you.”",
+        "“You were hurt and I didn't even know. That's the trouble!”",
+        "Two days later he came by train. He agreed with the hospital that the money could be paid bit by bit. Then he took Granny Peng to Yao's home to apologize.",
+        "It was Yao's girlfriend who opened the door. She was angry, but she let them in all the same."
+      ]
+    },
+    {
+      "id": "e_pay",
+      "text": [
+        "彭奶奶先是不同意，后来还是同意了。每个月，我付一点，她也付一点。她不再买新衣服，也不让我告诉她儿子。",
+        "有一天，医院打电话来说，有人付了一些钱，没有留下名字。",
+        "“是你儿子吗？”我问。",
+        "“不是，他还不知道。”彭奶奶说。",
+        "我想到了小姚，就去找他。“是我，”他说，“不多。她最后说她错了，我就不生气了。我希望下次看到有人摔倒，我还会去扶。”"
+      ],
+      "english": [
+        "At first Granny Peng said no, but in the end she agreed. Every month I pay a little, and she pays a little too. She has stopped buying new clothes, and she won't let me tell her son.",
+        "One day the hospital called and said that somebody had paid some of the money and hadn't left a name.",
+        "“Is it your son?” I asked.",
+        "“No, he still doesn't know,” said Granny Peng.",
+        "I thought of Yao, and went to see him. “It was me,” he said. “It isn't much. In the end she said she was wrong, so I'm not angry anymore. I hope that next time I see someone fall, I'll still go and help them up.”"
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "“那天我在家，我都看见了，”我对法官说，“没有人撞彭奶奶，她是自己摔倒的。小姚停了车，去扶她。别人都只是看着。”",
+        "“是这样吗？”法官问彭奶奶。",
+        "“是。”她说。她不敢看小姚，也不看我。",
+        "法官说，小姚不用付钱。小姚在外面等我。“谢谢你，”他说，“别人都说没看见，只有你说了。”",
+        "他走了以后，彭奶奶一个人慢慢地走出来。她的腿还没好，外面又下雨了。"
+      ],
+      "english": [
+        "“I was at home that day, and I saw it all,” I say to the judge. “Nobody knocked into Granny Peng, she fell by herself. Yao stopped his car and went to help her up. Everyone else just watched.”",
+        "“Is that right?” the judge asks Granny Peng.",
+        "“Yes,” she says. She doesn't dare look at Yao, and she doesn't look at me either.",
+        "The judge says Yao doesn't have to pay. Yao waits for me outside. “Thank you,” he says. “Everyone else said they didn't see it. You were the only one who spoke up.”",
+        "After he has gone, Granny Peng comes out slowly, alone. Her leg hasn't healed yet, and outside it's raining again."
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll take her home.",
+          "answers": [
+            "我送你回家。",
+            "我送你回家吧。",
+            "我带你回家吧。"
+          ],
+          "to": "e_home"
+        },
+        {
+          "english": "Tell her that she should apologize to Yao.",
+          "answers": [
+            "你应该跟小姚说对不起。",
+            "你应该对小姚说对不起。",
+            "你得跟小姚说对不起。"
+          ],
+          "to": "e_sorry"
+        }
+      ]
+    },
+    {
+      "id": "e_home",
+      "text": [
+        "她没说好，也没说不好。我扶着她，我们慢慢地走。",
+        "“你没有帮我。”回到家的时候，她说。",
+        "“我会帮你，”我说，“可是我不能帮你说谎。医药费，我们一起想办法。”",
+        "她没有回答就进去了。",
+        "几天以后，我去医院帮她付了一点钱。晚上，我听到外面有声音。我打开门，没看见人，只看见了她做的汤。",
+        "她还很生气，可是她怕我没吃饭。"
+      ],
+      "english": [
+        "She doesn't say yes, and she doesn't say no. I hold her arm, and we walk very slowly.",
+        "“You didn't help me,” she says when we get home.",
+        "“I will help you,” I say. “But I can't help you lie. We'll find a way to pay the medical bills together.”",
+        "She goes in without answering.",
+        "A few days later, I went to the hospital and paid a little of the money for her. That evening I heard a sound outside. I opened the door and saw nobody, only some soup she had made.",
+        "She's still angry with me, but she's afraid I haven't eaten."
+      ]
+    },
+    {
+      "id": "e_sorry",
+      "text": [
+        "“我知道，”她说，“可是我不敢。”",
+        "我叫了一辆车，送她回家。在车里，我们谁也没说话。",
+        "后来，她儿子知道了这件事，让她去他家住。走的那天，她给了我一封信。“这是给小姚的，”她说，“你可以看，看完帮我寄给他。”说完，她就上车了，没有跟我说再见。",
+        "信里只写了“对不起”，还有一点钱。",
+        "我不后悔说出了真相，可是吃饭的时候，我还是经常想到她。"
+      ],
+      "english": [
+        "“I know,” she says, “but I don't dare.”",
+        "I called a car and took her home. In the car, neither of us said anything.",
+        "Later, her son found out about it and had her come and live with him. The day she left, she gave me a letter. “This is for Yao,” she said. “You can read it, and then send it to him for me.” With that she got in the car, without saying goodbye to me.",
+        "All the letter said was “I'm sorry,” and there was a little money with it.",
+        "I don't regret telling the truth, but when I eat, I still often think of her."
+      ]
+    },
+    {
+      "id": "nothing_k",
+      "text": [
+        "“你刚才还说你看见了！”小姚说。他看着我，好像不认识我了。我不敢看他。",
+        "“没有人看见，”法官说，“可是你送她去了医院。如果不是你撞的，你为什么要送她去？”他要小姚付钱。",
+        "这件事上了报纸，很多人都知道了。",
+        "几天以后，又下雨了。我去上班，看见一位老先生摔倒在路上。大家都站在旁边看，没有人过去。“别扶，”一个女人对我说，“你没看报纸吗？他会说是你撞的。”"
+      ],
+      "english": [
+        "“You just told me that you saw it!” says Yao. He looks at me as if he doesn't know me anymore. I don't dare look at him.",
+        "“Nobody saw it,” says the judge. “But you took her to the hospital. If it wasn't you who knocked her down, why would you take her?” He orders Yao to pay.",
+        "It was in the newspaper, and a lot of people heard about it.",
+        "A few days later it rained again. I was going to work and saw an old man who had fallen over in the street. Everyone stood there watching, and nobody went over. “Don't help him up,” a woman said to me. “Haven't you read the newspaper? He'll say you knocked him down.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the old man you'll help him up.",
+          "answers": [
+            "我来扶您。",
+            "我扶您起来。",
+            "我来扶您起来。"
+          ],
+          "to": "e_fu"
+        },
+        {
+          "english": "Tell the woman she's right, you have to go to work.",
+          "answers": [
+            "你说得对，我要去上班。",
+            "你说得对，我得去上班了。",
+            "对，我得去上班了。"
+          ],
+          "to": "e_walk"
+        }
+      ]
+    },
+    {
+      "id": "nothing",
+      "text": [
+        "“没有人看见，”法官说，“可是你送她去了医院。如果不是你撞的，你为什么要送她去？”他要小姚付钱。",
+        "小姚走的时候对我说：“以后我再也不扶人了。”",
+        "这件事上了报纸，很多人都知道了。",
+        "几天以后，又下雨了。我去上班，看见一位老先生摔倒在路上。大家都站在旁边看，没有人过去。“别扶，”一个女人对我说，“你没看报纸吗？他会说是你撞的。”"
+      ],
+      "english": [
+        "“Nobody saw it,” says the judge. “But you took her to the hospital. If it wasn't you who knocked her down, why would you take her?” He orders Yao to pay.",
+        "As Yao leaves, he says to me, “I'm never helping anyone up again.”",
+        "It was in the newspaper, and a lot of people heard about it.",
+        "A few days later it rained again. I was going to work and saw an old man who had fallen over in the street. Everyone stood there watching, and nobody went over. “Don't help him up,” a woman said to me. “Haven't you read the newspaper? He'll say you knocked him down.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the old man you'll help him up.",
+          "answers": [
+            "我来扶您。",
+            "我扶您起来。",
+            "我来扶您起来。"
+          ],
+          "to": "e_fu"
+        },
+        {
+          "english": "Tell the woman she's right, you have to go to work.",
+          "answers": [
+            "你说得对，我要去上班。",
+            "你说得对，我得去上班了。",
+            "对，我得去上班了。"
+          ],
+          "to": "e_walk"
+        }
+      ]
+    },
+    {
+      "id": "e_fu",
+      "text": [
+        "“谢谢你，”老先生说，“我以为大家都不敢扶我。”",
+        "我扶着他，那个女人看了一会儿，也过来帮忙了。我们送他去了医院，等他女儿来了才走。他没有说是我撞的。",
+        "从医院出来，我没有去上班。我去找了法官。",
+        "“上次我说谎了，”我说，“那天我都看见了。小姚没有撞人。”"
+      ],
+      "english": [
+        "“Thank you,” says the old man. “I thought everyone was too scared to help me up.”",
+        "I held him by the arm. The woman watched for a while, then came over to help too. We took him to the hospital, and left only when his daughter came. He didn't say I had knocked him down.",
+        "When I came out of the hospital, I didn't go to work. I went to see the judge.",
+        "“I lied last time,” I said. “I saw everything that day. Yao didn't knock anyone down.”"
+      ]
+    },
+    {
+      "id": "e_walk",
+      "text": [
+        "我走得很快，可是我还能听到老先生的声音：“有没有人能帮帮我？”",
+        "后来有人叫了救护车。救护车来的时候，他已经在雨里坐了很久。",
+        "大家为什么不敢扶他？因为他们都看了报纸。他们不知道，报纸上写的不是真的。",
+        "我知道。可是我也走了。"
+      ],
+      "english": [
+        "I walked very fast, but I could still hear the old man's voice: “Can anybody help me?”",
+        "Later, somebody called an ambulance. When it came, he had already been sitting in the rain for a long time.",
+        "Why didn't people dare to help him up? Because they had all read the newspaper. They don't know that what the newspaper says isn't true.",
+        "I do know. But I walked away too."
+      ]
+    }
+  ]
+}

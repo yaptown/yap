@@ -1,0 +1,406 @@
+{
+  "language": "tha",
+  "grams": 750,
+  "choice_grams": 750,
+  "title": "ยังไม่กลับ",
+  "title_english": "Not Back Yet",
+  "genre": "adventure",
+  "names": [
+    "ภู",
+    "นิว"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "เต็นท์"
+      ],
+      "english": "tent"
+    },
+    {
+      "forms": [
+        "น้ำตก"
+      ],
+      "english": "waterfall"
+    },
+    {
+      "forms": [
+        "ไฟฉาย"
+      ],
+      "english": "flashlight"
+    },
+    {
+      "forms": [
+        "ฝน",
+        "ฝนตก",
+        "ฝนตกหนัก",
+        "ตก"
+      ],
+      "english": "rain (ตก: to fall; ฝนตก: it rains; ฝนตกหนัก: it rains hard)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "ฉันกับเพื่อนสองคน นิวกับภู เดินขึ้นมานอนเต็นท์บนนี้ ที่นี่ไม่มีคนอื่นเลย แล้วก็โทรหาใครไม่ได้",
+        "ภูไปเอาน้ำที่น้ำตก แต่เขายังไม่กลับมา แล้วคืนนี้ฝนจะตกด้วย",
+        "“ภูลืมเอาไฟฉายไป” นิวบอก “เขาคงมองไม่เห็นอะไรเลย เอาไงดี”"
+      ],
+      "english": [
+        "My two friends, New and Phu, and I have hiked up here to camp. There's nobody else here, and we can't phone anyone.",
+        "Phu has gone to get water at the waterfall, but he isn't back yet. And it's going to rain tonight.",
+        "“Phu forgot to take his flashlight,” says New. “He probably can't see a thing. What should we do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell New you should go and look for Phu.",
+          "answers": [
+            "ไปหาภูกันเถอะ",
+            "เราต้องไปหาภู",
+            "ไปหาภูกัน"
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Tell New you should wait a little longer.",
+          "answers": [
+            "รออีกหน่อย",
+            "รออีกหน่อยเถอะ",
+            "รอภูอีกหน่อยนะ"
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "“ไปสิ” นิวบอก “แต่ถ้าภูกลับมาแล้วไม่เจอใครล่ะ”"
+      ],
+      "english": [
+        "“OK,” says New. “But what if Phu comes back and doesn't find anybody?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell New you should both go.",
+          "answers": [
+            "ไปด้วยกันเถอะ",
+            "ไปด้วยกันสองคนเถอะ",
+            "เราไปด้วยกันนะ"
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Tell New to wait here: you'll go alone.",
+          "answers": [
+            "นิวรอที่นี่นะ เราจะไปเอง",
+            "นิวรออยู่ที่นี่นะ เราไปคนเดียวได้",
+            "นิวรออยู่นี่ เราไปเอง"
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "นิวกับฉันนั่งรออยู่ในเต็นท์ แล้วฝนก็ตก ภูก็ยังไม่กลับมา",
+        "“ฝนตกแล้วนะ” นิวบอก “ถ้าจะไปหาภู ก็ต้องไปเดี๋ยวนี้”"
+      ],
+      "english": [
+        "New and I sit in the tent and wait. Then it starts to rain, and Phu still isn't back.",
+        "“It's raining now,” says New. “If we're going to look for Phu, we have to go right now.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell New you should both go.",
+          "answers": [
+            "ไปด้วยกันเถอะ",
+            "ไปด้วยกันสองคนเถอะ",
+            "เราไปด้วยกันนะ"
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Tell New to wait here: you'll go alone.",
+          "answers": [
+            "นิวรอที่นี่นะ เราจะไปเอง",
+            "นิวรออยู่ที่นี่นะ เราไปคนเดียวได้",
+            "นิวรออยู่นี่ เราไปเอง"
+          ],
+          "to": "alone"
+        },
+        {
+          "english": "Tell New you should wait until the rain stops.",
+          "answers": [
+            "รอให้ฝนหยุดก่อน",
+            "รอฝนหยุดก่อนเถอะ",
+            "รอจนฝนหยุดก่อนนะ"
+          ],
+          "to": "late"
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "นิวเขียนบอกภูไว้ในเต็นท์ว่า “รออยู่นี่นะ” แล้วเราก็เอาไฟฉายเดินไปหาภู",
+        "ตอนนี้ฝนตกหนักมาก “ภู! อยู่ไหน!” นิวเรียก",
+        "“อยู่นี่!” ภูตอบ ฉันมองลงไป ก็เห็นภูนั่งอยู่",
+        "“เราตกลงมา เดินไม่ได้แล้ว!” ภูบอก “อย่าลงมาทางนี้นะ ไปลงที่น้ำตก!”",
+        "“แต่ลงทางนี้เร็วกว่านะ” นิวบอกฉัน"
+      ],
+      "english": [
+        "New leaves a note for Phu in the tent: “Wait here.” Then we take our flashlights and go to look for him.",
+        "Now it's raining very hard. “Phu! Where are you?” New calls.",
+        "“Here!” Phu answers. I look down, and I see Phu sitting there.",
+        "“I fell down here. I can't walk!” says Phu. “Don't come down this way! Go down at the waterfall!”",
+        "“But this way is faster,” New tells me."
+      ],
+      "choices": [
+        {
+          "english": "Tell New you should go down this way.",
+          "answers": [
+            "ลงทางนี้เถอะ",
+            "ลงทางนี้กัน",
+            "งั้นลงทางนี้เถอะ"
+          ],
+          "to": "end_fall"
+        },
+        {
+          "english": "Tell New you should go down at the waterfall.",
+          "answers": [
+            "ไปลงที่น้ำตกเถอะ",
+            "ไปลงที่น้ำตกกัน",
+            "ต้องไปลงที่น้ำตกนะ"
+          ],
+          "to": "reach"
+        }
+      ]
+    },
+    {
+      "id": "reach",
+      "text": [
+        "เราไปลงที่น้ำตก แล้วก็เดินไปหาภูได้ “มาแล้วเหรอ! ขอบคุณนะ” ภูบอก",
+        "“เราสองคนช่วยพาภูเดินได้” นิวบอก “จะกลับเลย หรือรอให้ฝนหยุดก่อน”"
+      ],
+      "english": [
+        "We go down at the waterfall, and from there we can walk over to Phu. “You're here! Thank you,” says Phu.",
+        "“The two of us can help Phu walk,” says New. “Do we go back now, or wait until the rain stops?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them you should go back now.",
+          "answers": [
+            "กลับเลยเถอะ",
+            "กลับกันเลย",
+            "กลับเต็นท์กันเถอะ"
+          ],
+          "to": "end_tent"
+        },
+        {
+          "english": "Tell them you should wait until the rain stops.",
+          "answers": [
+            "รอให้ฝนหยุดก่อน",
+            "รอฝนหยุดก่อนเถอะ",
+            "รอจนฝนหยุดก่อนนะ"
+          ],
+          "to": "end_water"
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "ฉันเอาไฟฉายเดินไปหาภูคนเดียว ตอนนี้ฝนตกหนักมาก “ภู! อยู่ไหน!” ฉันเรียก",
+        "“อยู่นี่!” ภูตอบ ฉันมองลงไป ก็เห็นภูนั่งอยู่",
+        "“เราตกลงมา เดินไม่ได้แล้ว!” ภูบอก “อย่าลงมาทางนี้นะ ต้องไปลงที่น้ำตก!”",
+        "ถ้าภูเดินไม่ได้ ฉันพาเขากลับคนเดียวไม่ได้ ต้องมีนิวช่วยด้วย"
+      ],
+      "english": [
+        "I take my flashlight and go to look for Phu on my own. Now it's raining very hard. “Phu! Where are you?” I call.",
+        "“Here!” Phu answers. I look down, and I see Phu sitting there.",
+        "“I fell down here. I can't walk!” says Phu. “Don't come down this way! You have to go down at the waterfall!”",
+        "If Phu can't walk, I can't take him back on my own. I need New's help too."
+      ],
+      "choices": [
+        {
+          "english": "Tell Phu that you're going to get New.",
+          "answers": [
+            "เราจะไปหานิวก่อนนะ",
+            "เราจะไปเรียกนิวมาช่วย",
+            "เดี๋ยวเราไปตามนิวมาช่วยนะ"
+          ],
+          "to": "fetch"
+        },
+        {
+          "english": "Tell Phu that you're coming down to be with him.",
+          "answers": [
+            "เราจะลงไปอยู่กับภูนะ",
+            "เราจะลงไปหาภูนะ",
+            "เดี๋ยวเราลงไปอยู่ด้วยนะ"
+          ],
+          "to": "end_stay"
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "text": [
+        "ฝนหยุดแล้ว นิวกับฉันก็เอาไฟฉายไปหาภู เราเจอเขานั่งอยู่คนเดียว เขาตกลงไปแล้วเจ็บ เดินไม่ได้เลย",
+        "“เราเรียกแล้วเรียกอีก” ภูบอก “ทำไมไม่มีใครมาเลย”"
+      ],
+      "english": [
+        "When the rain stops, New and I take our flashlights and go to look for Phu. We find him sitting alone. He fell and got hurt, and he can't walk at all.",
+        "“I called and called,” says Phu. “Why didn't anybody come?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: you were waiting for the rain to stop.",
+          "answers": [
+            "เรารอให้ฝนหยุดก่อน",
+            "เรารอฝนหยุดอยู่",
+            "เรานั่งรอฝนหยุดในเต็นท์"
+          ],
+          "to": "end_late"
+        },
+        {
+          "english": "Tell him that you looked for him but couldn't find him.",
+          "answers": [
+            "เราหาภูแล้ว แต่ไม่เจอ",
+            "หาแล้วแต่ไม่เจอ",
+            "เราไปหาแล้ว แต่หาไม่เจอ"
+          ],
+          "to": "end_lie"
+        }
+      ]
+    },
+    {
+      "id": "end_late",
+      "text": [
+        "“รออยู่ในเต็นท์เหรอ” ภูถาม แล้วเขาก็ไม่พูดอะไรอีก",
+        "นิวกับฉันช่วยกันพาเขากลับ ตอนเราไปนอนในเต็นท์ ภูบอกว่า “ถ้าเป็นนิวหรือเธอ เราจะไปหาเลยนะ เราไม่รอหรอก”",
+        "“ภูพูดถูก” ฉันตอบ “เราน่าจะรีบไปหาภู ไม่ควรรอเลย”"
+      ],
+      "english": [
+        "“You were waiting in the tent?” asks Phu. Then he doesn't say anything more.",
+        "New and I help him back. When we're lying in the tent, Phu says, “If it was New or you, I'd go and look right away. I wouldn't wait.”",
+        "“You're right,” I answer. “We should have hurried to look for you. We shouldn't have waited.”"
+      ]
+    },
+    {
+      "id": "end_lie",
+      "text": [
+        "“ฝนตกหนักก็ยังมาหาเราเหรอ ขอบคุณนะ” ภูบอก นิวมองฉัน แต่ก็ไม่พูดอะไร",
+        "นิวกับฉันช่วยกันพาภูกลับไปที่เต็นท์ เมื่อภูนอนแล้ว นิวก็ถามฉันว่า “โกหกเขาทำไม”",
+        "ฉันไม่รู้จะตอบยังไง คืนนี้ฉันไม่ได้นอนเลย"
+      ],
+      "english": [
+        "“You came looking for me even in the rain? Thank you,” says Phu. New looks at me, but doesn't say anything.",
+        "New and I help Phu back to the tent. Once Phu has gone to bed, New asks me, “Why did you lie to him?”",
+        "I don't know what to answer. I don't sleep at all tonight."
+      ]
+    },
+    {
+      "id": "end_fall",
+      "text": [
+        "ฉันลงไปทางนี้ แล้วก็ตกลงไปเหมือนภู ตอนนี้ฉันก็เดินไม่ได้",
+        "“บอกแล้วไงว่าอย่าลงมาทางนี้” ภูบอก “แล้วลงมาทำไม”",
+        "“ก็มันเร็วกว่า” ฉันตอบ",
+        "นิวพาเราสองคนกลับไม่ได้ เขาก็เลยต้องเดินลงไปหาคนในเมืองมาช่วย",
+        "ภูกับฉันนั่งรอแล้วรออีก จนฝนหยุด แล้วนิวก็กลับมากับลุงสามคน",
+        "“คนไหนเจ็บ” ลุงคนหนึ่งถาม",
+        "“ทั้งสองคนเลย” นิวตอบ"
+      ],
+      "english": [
+        "I start down this way, and I fall, just like Phu. Now I can't walk either.",
+        "“I told you not to come down this way,” says Phu. “So why did you?”",
+        "“Because it's faster,” I answer.",
+        "New can't take both of us back, so he has to walk down to the town and find people to help.",
+        "Phu and I wait and wait, until the rain stops. Then New comes back with three men.",
+        "“Which one's hurt?” one of the men asks.",
+        "“Both of them,” New answers."
+      ]
+    },
+    {
+      "id": "end_tent",
+      "text": [
+        "ภูเดินเร็วไม่ได้ แต่นิวกับฉันช่วยกันพาเขากลับมาที่เต็นท์ได้",
+        "“แล้วน้ำล่ะ” นิวถาม",
+        "“ลืมเอามา” ภูตอบ",
+        "“ไม่ต้องไปเอาแล้ว” ฉันบอก “ฝนตกหนักขนาดนี้ เดี๋ยวก็มีน้ำเยอะ”",
+        "พรุ่งนี้เราจะพาภูไปหาหมอ แต่คืนนี้เราอยู่ด้วยกันทุกคนแล้ว"
+      ],
+      "english": [
+        "Phu can't walk fast, but New and I get him back to the tent together.",
+        "“And the water?” New asks.",
+        "“I forgot to bring it,” Phu answers.",
+        "“We don't need to go and get it now,” I say. “With this much rain, we'll have plenty of water soon.”",
+        "Tomorrow we'll take Phu to the doctor. But tonight we're all together."
+      ]
+    },
+    {
+      "id": "end_water",
+      "text": [
+        "เราสามคนนั่งรออยู่ด้วยกัน ภูเจ็บ แต่เขาไม่ได้อยู่คนเดียวแล้ว เราคุยกันเรื่องนั้นเรื่องนี้ จนฝนหยุด",
+        "แล้วเราก็พาภูกลับมา แต่ในเต็นท์มีน้ำเยอะมาก เพราะเราลืมไปว่าเต็นท์เปิดอยู่",
+        "“ไปเอาน้ำที่น้ำตกทำไม” ฉันบอกภู “น้ำอยู่ในนี้หมดเลย”",
+        "คืนนี้ไม่มีใครได้นอน แต่เรากลับมาได้ทุกคน"
+      ],
+      "english": [
+        "The three of us sit and wait together. Phu's in pain, but he isn't alone anymore. We talk about this and that until the rain stops.",
+        "Then we take Phu back. But there's a lot of water in the tent, because we forgot that it was open.",
+        "“Why did you go to the waterfall for water?” I say to Phu. “It's all in here.”",
+        "Nobody gets any sleep tonight. But we all made it back."
+      ]
+    },
+    {
+      "id": "fetch",
+      "text": [
+        "ฉันวิ่งกลับไปที่เต็นท์ “เจอภูแล้ว! แต่เขาเดินไม่ได้ ไปช่วยกันหน่อย!”",
+        "นิวรีบไปกับฉัน เราไปลงที่น้ำตก แล้วก็เดินไปหาภู “มาแล้วเหรอ!” ภูบอก",
+        "“เราสองคนช่วยพาภูเดินได้” นิวบอก “จะกลับเลย หรือรอให้ฝนหยุดก่อน”"
+      ],
+      "english": [
+        "I run back to the tent. “I found Phu! But he can't walk. Come and help!”",
+        "New hurries back with me. We go down at the waterfall and walk over to Phu. “You're here!” says Phu.",
+        "“The two of us can help Phu walk,” says New. “Do we go back now, or wait until the rain stops?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them you should go back now.",
+          "answers": [
+            "กลับเลยเถอะ",
+            "กลับกันเลย",
+            "กลับเต็นท์กันเถอะ"
+          ],
+          "to": "end_tent"
+        },
+        {
+          "english": "Tell them you should wait until the rain stops.",
+          "answers": [
+            "รอให้ฝนหยุดก่อน",
+            "รอฝนหยุดก่อนเถอะ",
+            "รอจนฝนหยุดก่อนนะ"
+          ],
+          "to": "end_water"
+        }
+      ]
+    },
+    {
+      "id": "end_stay",
+      "text": [
+        "ฉันไปลงที่น้ำตก แล้วก็นั่งอยู่กับภู เขาไม่ต้องอยู่คนเดียวแล้ว “แล้วนิวล่ะ” ภูถาม",
+        "“รออยู่ที่เต็นท์” ฉันตอบ",
+        "ตอนฝนหยุด เราก็ได้ยินเสียงนิวเรียก นิวหาเราจนเจอ “ทำไมไม่กลับไปบอกล่ะ! นึกว่าหายไปทั้งสองคนแล้ว!”",
+        "นิวพูดถูก ฉันน่าจะกลับไปบอกเขาก่อน แต่ตอนนี้นิวมาแล้ว เราก็เลยช่วยกันพาภูกลับไปที่เต็นท์ได้"
+      ],
+      "english": [
+        "I go down at the waterfall and sit with Phu. Now he doesn't have to be alone. “And where's New?” Phu asks.",
+        "“Waiting at the tent,” I answer.",
+        "When the rain stops, we hear New calling. He looks until he finds us. “Why didn't you come back and tell me? I thought I'd lost you both!”",
+        "New's right. I should have gone back to tell him first. But now New's here, so together we can take Phu back to the tent."
+      ]
+    }
+  ]
+}

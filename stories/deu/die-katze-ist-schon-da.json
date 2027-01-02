@@ -1,0 +1,278 @@
+{
+  "language": "deu",
+  "grams": 100,
+  "choice_grams": 100,
+  "title": "Die Katze ist schon da",
+  "title_english": "The Cat Is Already There",
+  "genre": "everyday",
+  "names": [
+    "Minka"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Katze"
+      ],
+      "english": "cat"
+    },
+    {
+      "forms": [
+        "Couch"
+      ],
+      "english": "couch"
+    },
+    {
+      "forms": [
+        "schlafen",
+        "schlafe",
+        "schläft"
+      ],
+      "english": "to sleep"
+    },
+    {
+      "forms": [
+        "Fisch"
+      ],
+      "english": "fish"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Ich schlafe immer auf der Couch. Und ich will jetzt schlafen.",
+        "Aber Minka, die Katze, ist schon da. Sie schläft auf der Couch!"
+      ],
+      "english": [
+        "I always sleep on the couch. And I want to sleep now.",
+        "But Minka, the cat, is already there. She's sleeping on the couch!"
+      ],
+      "choices": [
+        {
+          "english": "Tell Minka that you want to sleep.",
+          "answers": [
+            "Ich will schlafen.",
+            "Minka, ich will schlafen."
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Tell Minka that you have fish for her.",
+          "answers": [
+            "Ich habe Fisch für dich.",
+            "Minka, ich habe Fisch für dich."
+          ],
+          "to": "fish"
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "Jetzt schläft Minka nicht mehr.",
+        "Aber sie hat die Couch, und ich habe nichts!"
+      ],
+      "english": [
+        "Now Minka isn't asleep anymore.",
+        "But she has the couch, and I have nothing!"
+      ],
+      "choices": [
+        {
+          "english": "Tell Minka that the couch isn't only for her.",
+          "answers": [
+            "Die Couch ist nicht nur für dich.",
+            "Minka, die Couch ist nicht nur für dich."
+          ],
+          "to": "only"
+        },
+        {
+          "english": "Tell Minka that you have fish for her.",
+          "answers": [
+            "Ich habe Fisch für dich.",
+            "Minka, ich habe Fisch für dich."
+          ],
+          "to": "fish"
+        },
+        {
+          "english": "Tell Minka that the couch is for her today.",
+          "answers": [
+            "Heute ist die Couch für dich.",
+            "Die Couch ist heute für dich."
+          ],
+          "to": "giveup"
+        }
+      ]
+    },
+    {
+      "id": "only",
+      "text": [
+        "Und Minka? Sie schläft schon!"
+      ],
+      "english": [
+        "And Minka? She's already asleep!"
+      ],
+      "choices": [
+        {
+          "english": "Tell Minka that you have fish for her.",
+          "answers": [
+            "Ich habe Fisch für dich.",
+            "Minka, ich habe Fisch für dich."
+          ],
+          "to": "fish"
+        },
+        {
+          "english": "Tell her that you and she will sleep here, then.",
+          "answers": [
+            "Dann schlafen wir hier.",
+            "Dann schlafen wir hier, du und ich."
+          ],
+          "to": "both"
+        }
+      ]
+    },
+    {
+      "id": "fish",
+      "text": [
+        "Fisch! Jetzt ist Minka nicht mehr auf der Couch. Sie hat den Fisch.",
+        "Und ich habe die Couch!"
+      ],
+      "english": [
+        "Fish! Now Minka isn't on the couch anymore. She has the fish.",
+        "And I have the couch!"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to sleep now.",
+          "answers": [
+            "Jetzt schlafe ich.",
+            "Ich schlafe jetzt."
+          ],
+          "to": "back"
+        },
+        {
+          "english": "Tell Minka that you want some fish too.",
+          "answers": [
+            "Ich will auch etwas Fisch.",
+            "Minka, ich will auch etwas Fisch."
+          ],
+          "to": "eat"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "Ich bin auf der Couch. Aber was ist das?",
+        "Minka ist auch auf der Couch. Und der Fisch auch!"
+      ],
+      "english": [
+        "I'm on the couch. But what's this?",
+        "Minka is on the couch too. And so is the fish!"
+      ],
+      "choices": [
+        {
+          "english": "Tell Minka: not on the couch!",
+          "answers": [
+            "Nicht auf der Couch!",
+            "Nicht auf der Couch, Minka!",
+            "Minka, nicht auf der Couch!"
+          ],
+          "to": "fishstays"
+        },
+        {
+          "english": "Say that you're not going to sleep here.",
+          "answers": [
+            "Hier schlafe ich nicht.",
+            "Ich schlafe hier nicht."
+          ],
+          "to": "all"
+        }
+      ]
+    },
+    {
+      "id": "eat",
+      "text": [
+        "Etwas Fisch für mich, etwas Fisch für Minka. Dann ist der Fisch nicht mehr da.",
+        "Und jetzt? Ich will schlafen. Aber Minka ist schon auf der Couch!"
+      ],
+      "english": [
+        "Some fish for me, some fish for Minka. Then the fish is all gone.",
+        "And now? I want to sleep. But Minka is already on the couch!"
+      ],
+      "choices": [
+        {
+          "english": "Tell Minka: not on the couch!",
+          "answers": [
+            "Nicht auf der Couch!",
+            "Nicht auf der Couch, Minka!",
+            "Minka, nicht auf der Couch!"
+          ],
+          "to": "alone"
+        },
+        {
+          "english": "Tell her that you and she will sleep here, then.",
+          "answers": [
+            "Dann schlafen wir hier.",
+            "Dann schlafen wir hier, du und ich."
+          ],
+          "to": "both"
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "Jetzt sind wir auf der Couch, Minka und ich.",
+        "Sie schläft, und ich schlafe auch."
+      ],
+      "english": [
+        "Now we're on the couch, Minka and I.",
+        "She's sleeping, and I'm sleeping too."
+      ]
+    },
+    {
+      "id": "fishstays",
+      "text": [
+        "Jetzt ist Minka nicht mehr auf der Couch. Aber der Fisch ist da!",
+        "Und so schlafen wir: ich und der Fisch."
+      ],
+      "english": [
+        "Now Minka isn't on the couch anymore. But the fish is!",
+        "And that's how we sleep: me and the fish."
+      ]
+    },
+    {
+      "id": "all",
+      "text": [
+        "Jetzt hat Minka alles: den Fisch und die Couch.",
+        "Und ich? Ich habe nichts, und ich kann nicht schlafen."
+      ],
+      "english": [
+        "Now Minka has everything: the fish and the couch.",
+        "And me? I have nothing, and I can't sleep."
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "Jetzt ist Minka nicht mehr da. Die Couch ist nur für mich!",
+        "Und ich schlafe."
+      ],
+      "english": [
+        "Now Minka isn't there anymore. The couch is just for me!",
+        "And I sleep."
+      ]
+    },
+    {
+      "id": "giveup",
+      "text": [
+        "Jetzt ist die Couch für Minka.",
+        "Sie schläft, und ich schlafe nicht. So ist das mit Minka."
+      ],
+      "english": [
+        "Now the couch is for Minka.",
+        "She's sleeping, and I'm not. That's how it is with Minka."
+      ]
+    }
+  ]
+}

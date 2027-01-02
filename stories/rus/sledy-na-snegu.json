@@ -1,0 +1,746 @@
+{
+  "language": "rus",
+  "grams": 4000,
+  "choice_grams": 2000,
+  "title": "Кто пришёл из леса?",
+  "title_english": "Who Came from the Forest?",
+  "genre": "whodunit",
+  "names": [
+    "Альбина",
+    "Альбины",
+    "Альбине",
+    "Филипп",
+    "Филиппа",
+    "Филиппу",
+    "Филиппом",
+    "Рудольф",
+    "Рудольфа"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "следы",
+        "следов"
+      ],
+      "english": "footprints"
+    },
+    {
+      "forms": [
+        "отель",
+        "отеля",
+        "отеле"
+      ],
+      "english": "hotel"
+    },
+    {
+      "forms": [
+        "лес",
+        "леса"
+      ],
+      "english": "forest"
+    },
+    {
+      "forms": [
+        "закрыта",
+        "закрыт",
+        "закрыл"
+      ],
+      "english": "closed"
+    },
+    {
+      "forms": [
+        "шёл"
+      ],
+      "english": "was falling (of snow)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Я полицейский, но сейчас я не на работе. Я приехал в маленький отель, чтобы отдохнуть. Вчера весь день шёл сильный снег, и теперь дорога закрыта. Никто не может сюда приехать.",
+        "Нас здесь только четыре человека: Альбина, Рудольф, Филипп и я. Это отель Альбины. Рудольф — дядя Филиппа. Он старик, и у него очень много денег, но детей нет.",
+        "У Альбины проблема: если сегодня у неё не будет денег, отель будет закрыт. Вчера вечером Рудольф сказал ей:",
+        "— Я хочу вам помочь. Завтра утром у вас будут деньги.",
+        "Филипп это слышал, и ему это совсем не понравилось.",
+        "А утром Рудольф пропал.",
+        "— Его здесь нет, а его лекарство лежит на столе! — говорит мне Альбина. — Без него он может умереть. Вы должны мне помочь, вы же полицейский!"
+      ],
+      "english": [
+        "I'm a policeman, but I'm not at work now. I came to a small hotel to have a rest. Yesterday it snowed hard all day, and now the road is closed. Nobody can get here.",
+        "There are only four of us here: Albina, Rudolf, Filipp and me. The hotel is Albina's. Rudolf is Filipp's uncle. He's an old man, and he has a lot of money but no children.",
+        "Albina has a problem: if she doesn't have the money today, the hotel will be closed. Yesterday evening Rudolf told her:",
+        "“I want to help you. Tomorrow morning you'll have the money.”",
+        "Filipp heard that, and he didn't like it at all.",
+        "And in the morning Rudolf disappeared.",
+        "“He isn't here, and his medicine is lying on the table!” Albina tells me. “Without it he could die. You have to help me, you're a policeman!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you should look in his room.",
+          "answers": [
+            "Надо посмотреть в комнате Рудольфа.",
+            "Давайте посмотрим в комнате Рудольфа.",
+            "Я хочу посмотреть, что у него в комнате."
+          ],
+          "to": "room"
+        },
+        {
+          "english": "Say that you should look outside.",
+          "answers": [
+            "Надо посмотреть на улице.",
+            "Давайте посмотрим на улице.",
+            "Я хочу посмотреть на улице."
+          ],
+          "to": "snow"
+        },
+        {
+          "english": "Say that you want to talk to Filipp.",
+          "answers": [
+            "Я хочу поговорить с Филиппом.",
+            "Мне надо поговорить с Филиппом.",
+            "Мне нужно поговорить с Филиппом."
+          ],
+          "to": "phil"
+        }
+      ]
+    },
+    {
+      "id": "room",
+      "text": [
+        "— Здесь ночью никто не спал, — говорит Альбина. — И его пальто нет.",
+        "А на столе лежит не только лекарство, но и телефон.",
+        "— Когда вы видели его в последний раз?",
+        "— Вчера вечером. Он говорил с Филиппом."
+      ],
+      "english": [
+        "“Nobody slept here in the night,” says Albina. “And his coat isn't here.”",
+        "And it isn't only the medicine lying on the table, but his phone too.",
+        "“When did you last see him?”",
+        "“Yesterday evening. He was talking to Filipp.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you should look outside.",
+          "answers": [
+            "Надо посмотреть на улице.",
+            "Давайте посмотрим на улице.",
+            "Я хочу посмотреть на улице."
+          ],
+          "to": "snow"
+        },
+        {
+          "english": "Say that you want to talk to Filipp.",
+          "answers": [
+            "Я хочу поговорить с Филиппом.",
+            "Мне надо поговорить с Филиппом.",
+            "Мне нужно поговорить с Филиппом."
+          ],
+          "to": "phil_room"
+        }
+      ]
+    },
+    {
+      "id": "phil",
+      "text": [
+        "Филипп сидит на кухне и ест хлеб.",
+        "— Вы не знаете, где ваш дядя? — говорю я.",
+        "— Он ушёл, — говорит Филипп. — Сегодня утром я видел его в окно. Он пошёл в город.",
+        "— В город? Но дорога закрыта!",
+        "— Он часто уходит один. Не беспокойтесь, он скоро вернётся."
+      ],
+      "english": [
+        "Filipp is sitting in the kitchen and eating bread.",
+        "“Do you know where your uncle is?” I say.",
+        "“He left,” says Filipp. “I saw him through the window this morning. He went to town.”",
+        "“To town? But the road is closed!”",
+        "“He often goes off alone. Don't worry, he'll be back soon.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to see his footprints.",
+          "answers": [
+            "Я хочу увидеть его следы.",
+            "Я хочу посмотреть на его следы.",
+            "Хочу посмотреть на его следы."
+          ],
+          "to": "snow2"
+        },
+        {
+          "english": "Say all right, you'll wait.",
+          "answers": [
+            "Хорошо, я буду ждать.",
+            "Ладно, я буду ждать.",
+            "Хорошо, буду ждать."
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "phil_room",
+      "text": [
+        "Филипп сидит на кухне и ест хлеб.",
+        "— Вы не знаете, где ваш дядя? — говорю я.",
+        "— Он ушёл, — говорит Филипп. — Сегодня утром я видел его в окно. Он пошёл в город.",
+        "— А почему он ночью не спал в своей комнате?",
+        "— Я не знаю. Он часто уходит один. Не беспокойтесь, он скоро вернётся."
+      ],
+      "english": [
+        "Filipp is sitting in the kitchen and eating bread.",
+        "“Do you know where your uncle is?” I say.",
+        "“He left,” says Filipp. “I saw him through the window this morning. He went to town.”",
+        "“And why didn't he sleep in his room in the night?”",
+        "“I don't know. He often goes off alone. Don't worry, he'll be back soon.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to see his footprints.",
+          "answers": [
+            "Я хочу увидеть его следы.",
+            "Я хочу посмотреть на его следы.",
+            "Хочу посмотреть на его следы."
+          ],
+          "to": "snow2"
+        },
+        {
+          "english": "Say all right, you'll wait.",
+          "answers": [
+            "Хорошо, я буду ждать.",
+            "Ладно, я буду ждать.",
+            "Хорошо, буду ждать."
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "snow",
+      "text": [
+        "Я вышел на улицу, и Альбина тоже. Там везде снег, и я вижу следы.",
+        "Последний раз снег шёл ночью, в два часа: Альбина видела это в окно. Значит, эти следы кто-то оставил уже после двух.",
+        "Это следы одного человека. Хорошо видно, что он пришёл из леса в отель. Других следов здесь нет.",
+        "— А что там, в лесу? — говорю я Альбине.",
+        "— Только один старый дом. Там давно никто не живёт."
+      ],
+      "english": [
+        "I went outside, and so did Albina. There's snow everywhere, and I see footprints.",
+        "It last snowed in the night, at two o'clock: Albina saw it through the window. So somebody left these footprints after two.",
+        "They're the footprints of one person. It's easy to see that he came from the forest to the hotel. There are no other footprints here.",
+        "“What's out there in the forest?” I ask Albina.",
+        "“Only an old house. Nobody has lived there for a long time.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to the forest.",
+          "answers": [
+            "Я пойду в лес.",
+            "Надо идти в лес.",
+            "Мне надо в лес.",
+            "Я иду в лес."
+          ],
+          "to": "hut"
+        },
+        {
+          "english": "Say that you should look for Rudolf in the hotel.",
+          "answers": [
+            "Надо искать его в отеле.",
+            "Надо искать Рудольфа в отеле.",
+            "Может, он ещё в отеле?",
+            "Может быть, он в отеле."
+          ],
+          "to": "hotel"
+        }
+      ]
+    },
+    {
+      "id": "snow2",
+      "text": [
+        "Я вышел на улицу, и Альбина тоже. Там везде снег, и я вижу следы.",
+        "Последний раз снег шёл ночью, в два часа: Альбина видела это в окно. Значит, эти следы кто-то оставил уже после двух.",
+        "Это следы одного человека. Хорошо видно, что он пришёл из леса в отель. Других следов здесь нет.",
+        "Но Филипп сказал, что утром Рудольф пошёл в город! А где тогда его следы? Филипп не сказал мне правду.",
+        "— А что там, в лесу? — говорю я Альбине.",
+        "— Только один старый дом. Там давно никто не живёт."
+      ],
+      "english": [
+        "I went outside, and so did Albina. There's snow everywhere, and I see footprints.",
+        "It last snowed in the night, at two o'clock: Albina saw it through the window. So somebody left these footprints after two.",
+        "They're the footprints of one person. It's easy to see that he came from the forest to the hotel. There are no other footprints here.",
+        "But Filipp said that Rudolf went to town in the morning! Then where are his footprints? Filipp didn't tell me the truth.",
+        "“What's out there in the forest?” I ask Albina.",
+        "“Only an old house. Nobody has lived there for a long time.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to the forest.",
+          "answers": [
+            "Я пойду в лес.",
+            "Надо идти в лес.",
+            "Мне надо в лес.",
+            "Я иду в лес."
+          ],
+          "to": "hut"
+        },
+        {
+          "english": "Ask Filipp where he was in the night.",
+          "answers": [
+            "Филипп, где вы были ночью?",
+            "Где вы были ночью?",
+            "Филипп, а где вы были ночью?"
+          ],
+          "to": "ask2"
+        }
+      ]
+    },
+    {
+      "id": "hotel",
+      "text": [
+        "Я искал везде: наверху, внизу, на кухне. Рудольфа здесь нет.",
+        "Но у двери я вижу ботинки, и внутри вода.",
+        "— Это ваши ботинки? — говорю я.",
+        "— Нет, это ботинки Филиппа, — говорит Альбина.",
+        "Значит, ночью из леса пришёл Филипп!"
+      ],
+      "english": [
+        "I looked everywhere: upstairs, downstairs, in the kitchen. Rudolf isn't here.",
+        "But I see some boots by the door, and there's water inside them.",
+        "“Are these your boots?” I say.",
+        "“No, they're Filipp's boots,” says Albina.",
+        "So it was Filipp who came from the forest in the night!"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to the forest.",
+          "answers": [
+            "Я пойду в лес.",
+            "Надо идти в лес.",
+            "Мне надо в лес.",
+            "Я иду в лес."
+          ],
+          "to": "hut"
+        },
+        {
+          "english": "Ask Filipp where he was in the night.",
+          "answers": [
+            "Филипп, где вы были ночью?",
+            "Где вы были ночью?",
+            "Филипп, а где вы были ночью?"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "— Ночью? Я спал, — говорит Филипп.",
+        "— Нет. Я видел ваши ботинки, и внутри вода. Вы ночью были в лесу. Где Рудольф?",
+        "Филипп долго ничего не говорит.",
+        "— В лесу есть старый дом. Он там, — говорит Филипп наконец. — Но он живой!"
+      ],
+      "english": [
+        "“In the night? I was asleep,” says Filipp.",
+        "“No. I saw your boots, and there's water inside. You were in the forest in the night. Where's Rudolf?”",
+        "Filipp says nothing for a long time.",
+        "“There's an old house in the forest. He's there,” Filipp says finally. “But he's alive!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going there together.",
+          "answers": [
+            "Мы пойдём туда вместе.",
+            "Мы с вами пойдём туда вместе.",
+            "Мы пойдём вместе."
+          ],
+          "to": "hut_both"
+        },
+        {
+          "english": "Say that you'll go there alone.",
+          "answers": [
+            "Я пойду туда один.",
+            "Я пойду один."
+          ],
+          "to": "hut_alone"
+        }
+      ]
+    },
+    {
+      "id": "ask2",
+      "text": [
+        "— Ночью? Я спал, — говорит Филипп.",
+        "— Нет. Вы сказали, что утром Рудольф пошёл в город. Но таких следов нет! Есть только следы из леса, и это ваши следы. Где Рудольф?",
+        "Филипп долго ничего не говорит.",
+        "— В лесу есть старый дом. Он там, — говорит Филипп наконец. — Но он живой!"
+      ],
+      "english": [
+        "“In the night? I was asleep,” says Filipp.",
+        "“No. You said that Rudolf went to town in the morning. But there are no footprints like that! There are only footprints from the forest, and they're yours. Where's Rudolf?”",
+        "Filipp says nothing for a long time.",
+        "“There's an old house in the forest. He's there,” Filipp says finally. “But he's alive!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going there together.",
+          "answers": [
+            "Мы пойдём туда вместе.",
+            "Мы с вами пойдём туда вместе.",
+            "Мы пойдём вместе."
+          ],
+          "to": "hut_both"
+        },
+        {
+          "english": "Say that you'll go there alone.",
+          "answers": [
+            "Я пойду туда один.",
+            "Я пойду один."
+          ],
+          "to": "hut_alone"
+        }
+      ]
+    },
+    {
+      "id": "hut",
+      "text": [
+        "Я иду в лес. Вот и старый дом. Дверь закрыта снаружи.",
+        "— Есть здесь кто-нибудь? — говорю я.",
+        "— Я здесь! Откройте!",
+        "Я открыл дверь. Рудольф сидит у двери. Ему очень холодно.",
+        "— Дверь закрыл Филипп, — говорит он. — Ночью он пришёл ко мне и сказал, что здесь кому-то нужна помощь. Мы сразу пошли сюда. На улице тогда шёл сильный снег. Когда я был уже внутри, он закрыл дверь снаружи. И ушёл.",
+        "— Из-за денег?",
+        "— Да. Он знает: если я умру, все мои деньги будут его.",
+        "Мы идём назад. Вот уже и отель. Филипп там и ещё не знает, что я нашёл Рудольфа."
+      ],
+      "english": [
+        "I go into the forest. Here's the old house. The door is shut from the outside.",
+        "“Is anybody here?” I say.",
+        "“I'm here! Open up!”",
+        "I opened the door. Rudolf is sitting by the door. He's very cold.",
+        "“It was Filipp who shut the door,” he says. “In the night he came to me and said that somebody here needed help. We came here at once. It was snowing hard then. When I was already inside, he shut the door from the outside. And he left.”",
+        "“Because of the money?”",
+        "“Yes. He knows that if I die, all my money will be his.”",
+        "We walk back. We're already at the hotel. Filipp is there, and he doesn't know yet that I've found Rudolf."
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going in together.",
+          "answers": [
+            "Мы пойдём туда вместе.",
+            "Мы пойдём вместе."
+          ],
+          "to": "front"
+        },
+        {
+          "english": "Ask Rudolf to wait outside for now.",
+          "answers": [
+            "Пока подождите здесь.",
+            "Подождите здесь, пожалуйста.",
+            "Подождите пока на улице.",
+            "Сначала подождите здесь."
+          ],
+          "to": "trap"
+        }
+      ]
+    },
+    {
+      "id": "hut_alone",
+      "text": [
+        "Я иду в лес один. Вот и старый дом. Дверь закрыта снаружи.",
+        "Я открыл дверь. Рудольф сидит у двери. Ему очень холодно.",
+        "— Дверь закрыл Филипп, — говорит он. — Ночью он пришёл ко мне и сказал, что здесь кому-то нужна помощь. Мы сразу пошли сюда. На улице тогда шёл сильный снег. Когда я был уже внутри, он закрыл дверь снаружи. И ушёл.",
+        "— Из-за денег?",
+        "— Да. Он знает: если я умру, все мои деньги будут его.",
+        "И вот мы уже в отеле, а Филиппа там нет: Альбина видела, как он уехал на машине.",
+        "Но дорога закрыта, и скоро он вернулся. Теперь машина стоит у отеля, а Филипп сидит внутри и боится выйти.",
+        "Рудольф уже на кухне. У него есть чай и лекарство. Я позвонил в полицию, но приехать они могут только вечером. А Филиппу в машине очень холодно."
+      ],
+      "english": [
+        "I go into the forest alone. Here's the old house. The door is shut from the outside.",
+        "I opened the door. Rudolf is sitting by the door. He's very cold.",
+        "“It was Filipp who shut the door,” he says. “In the night he came to me and said that somebody here needed help. We came here at once. It was snowing hard then. When I was already inside, he shut the door from the outside. And he left.”",
+        "“Because of the money?”",
+        "“Yes. He knows that if I die, all my money will be his.”",
+        "And now we're at the hotel, and Filipp isn't there: Albina saw him drive away in his car.",
+        "But the road is closed, and soon he came back. Now the car is standing by the hotel, and Filipp is sitting inside and is afraid to get out.",
+        "Rudolf is in the kitchen now. He has tea and his medicine. I phoned the police, but they'll only be able to come in the evening. And Filipp is very cold in the car."
+      ],
+      "choices": [
+        {
+          "english": "Tell Filipp to come into the hotel.",
+          "answers": [
+            "Филипп, идите в отель.",
+            "Идите в отель."
+          ],
+          "to": "end_in"
+        },
+        {
+          "english": "Say that he can sit in the car.",
+          "answers": [
+            "Пусть сидит в машине.",
+            "Он может сидеть в машине.",
+            "Пусть он сидит там.",
+            "Пусть сидит там."
+          ],
+          "to": "end_car"
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "text": [
+        "Филипп увидел нас в окно. Он быстро вышел из отеля и уехал на машине.",
+        "Но дорога закрыта, и скоро он вернулся. Теперь машина стоит у отеля, а Филипп сидит внутри и боится выйти.",
+        "Рудольф уже на кухне. У него есть чай и лекарство. Я позвонил в полицию, но приехать они могут только вечером. А Филиппу в машине очень холодно."
+      ],
+      "english": [
+        "Filipp saw us through the window. He quickly came out of the hotel and drove away in his car.",
+        "But the road is closed, and soon he came back. Now the car is standing by the hotel, and Filipp is sitting inside and is afraid to get out.",
+        "Rudolf is in the kitchen now. He has tea and his medicine. I phoned the police, but they'll only be able to come in the evening. And Filipp is very cold in the car."
+      ],
+      "choices": [
+        {
+          "english": "Tell Filipp to come into the hotel.",
+          "answers": [
+            "Филипп, идите в отель.",
+            "Идите в отель."
+          ],
+          "to": "end_in"
+        },
+        {
+          "english": "Say that he can sit in the car.",
+          "answers": [
+            "Пусть сидит в машине.",
+            "Он может сидеть в машине.",
+            "Пусть он сидит там.",
+            "Пусть сидит там."
+          ],
+          "to": "end_car"
+        }
+      ]
+    },
+    {
+      "id": "trap",
+      "text": [
+        "Рудольф ждёт у двери, а я иду к Филиппу.",
+        "— Вы видели Рудольфа сегодня утром? — говорю я.",
+        "— Да, в окно, — говорит он. — Он пошёл в город.",
+        "И тут Рудольф открыл дверь.",
+        "— Ты никого не видел! — говорит он. — Я был в лесу, потому что ты закрыл дверь!",
+        "— Дядя, я хотел забрать тебя вечером! — говорит Филипп. — Правда! Я просто не хотел, чтобы сегодня ты помог Альбине. Это должны быть мои деньги!",
+        "— Через час я был бы уже мёртв, — говорит Рудольф. И мне: — Вы полицейский. Что теперь с ним будет?"
+      ],
+      "english": [
+        "Rudolf is waiting by the door, and I go to Filipp.",
+        "“Did you see Rudolf this morning?” I say.",
+        "“Yes, through the window,” he says. “He went to town.”",
+        "And just then Rudolf opened the door.",
+        "“You didn't see anybody!” he says. “I was in the forest, because you shut the door!”",
+        "“Uncle, I wanted to come and get you in the evening!” says Filipp. “Really! I just didn't want you to help Albina today. That should be my money!”",
+        "“In an hour I'd have been dead,” says Rudolf. And to me: “You're a policeman. What will happen to him now?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you have to take him to the police.",
+          "answers": [
+            "Я должен забрать его в полицию.",
+            "Он должен ехать в полицию.",
+            "Мы с ним должны ехать в полицию.",
+            "Ему надо в полицию."
+          ],
+          "to": "end_police"
+        },
+        {
+          "english": "Ask Rudolf what he wants.",
+          "answers": [
+            "А вы что хотите?",
+            "А что вы хотите?",
+            "Чего вы хотите?",
+            "А вы чего хотите?"
+          ],
+          "to": "end_family"
+        }
+      ]
+    },
+    {
+      "id": "hut_both",
+      "text": [
+        "Мы идём в лес. Филипп впереди, а я за ним. Вот и старый дом. Дверь закрыта снаружи, и Филипп сам её открыл.",
+        "Рудольф сидит у двери. Ему очень холодно.",
+        "— Это он закрыл дверь! — говорит мне Рудольф. — Ночью он сказал, что здесь кому-то нужна помощь, и мы пришли сюда вместе. Он знает: если я умру, все мои деньги будут его.",
+        "— Дядя, я хотел забрать тебя вечером! — говорит Филипп. — Правда! Я просто не хотел, чтобы сегодня ты помог Альбине. Это должны быть мои деньги!",
+        "— Через час я был бы уже мёртв, — говорит Рудольф. И мне: — Вы полицейский. Что теперь с ним будет?"
+      ],
+      "english": [
+        "We go into the forest. Filipp is in front, and I'm behind him. Here's the old house. The door is shut from the outside, and Filipp opened it himself.",
+        "Rudolf is sitting by the door. He's very cold.",
+        "“He's the one who shut the door!” Rudolf says to me. “In the night he said that somebody here needed help, and we came here together. He knows that if I die, all my money will be his.”",
+        "“Uncle, I wanted to come and get you in the evening!” says Filipp. “Really! I just didn't want you to help Albina today. That should be my money!”",
+        "“In an hour I'd have been dead,” says Rudolf. And to me: “You're a policeman. What will happen to him now?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you have to take him to the police.",
+          "answers": [
+            "Я должен забрать его в полицию.",
+            "Он должен ехать в полицию.",
+            "Мы с ним должны ехать в полицию.",
+            "Ему надо в полицию."
+          ],
+          "to": "end_police"
+        },
+        {
+          "english": "Ask Rudolf what he wants.",
+          "answers": [
+            "А вы что хотите?",
+            "А что вы хотите?",
+            "Чего вы хотите?",
+            "А вы чего хотите?"
+          ],
+          "to": "end_family"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "Мы ждём уже три часа, но Рудольфа всё ещё нет.",
+        "— А его лекарство всё ещё здесь! — говорит Альбина. — Без него он может умереть!",
+        "— Не беспокойтесь, — говорит Филипп. — Он скоро вернётся."
+      ],
+      "english": [
+        "We've been waiting for three hours, but Rudolf still isn't here.",
+        "“And his medicine is still here!” says Albina. “Without it he could die!”",
+        "“Don't worry,” says Filipp. “He'll be back soon.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to see his footprints.",
+          "answers": [
+            "Я хочу увидеть его следы.",
+            "Я хочу посмотреть на его следы.",
+            "Хочу посмотреть на его следы."
+          ],
+          "to": "end_late"
+        },
+        {
+          "english": "Say that you should wait a little more.",
+          "answers": [
+            "Надо ещё подождать.",
+            "Надо ещё немного подождать.",
+            "Мы можем ещё подождать.",
+            "Лучше ещё немного подождать."
+          ],
+          "to": "end_dead"
+        }
+      ]
+    },
+    {
+      "id": "end_in",
+      "text": [
+        "Филипп сидит на кухне. Альбина сделала ему чай.",
+        "— Зачем? — говорю я. — Из-за него вы чуть не остались без отеля!",
+        "— Но теперь у меня есть отель, — говорит Альбина. — А в моём отеле никому не должно быть холодно.",
+        "— Мне ночью никто чаю не дал, — тихо говорит Рудольф. И Филипп больше не может смотреть ему в глаза.",
+        "Вечером приехала полиция, и теперь Филипп в тюрьме. А у Альбины есть деньги, и её отель работает."
+      ],
+      "english": [
+        "Filipp is sitting in the kitchen. Albina made him some tea.",
+        "“Why?” I say. “You were almost left without a hotel because of him!”",
+        "“But I have a hotel now,” says Albina. “And in my hotel nobody should be cold.”",
+        "“Nobody gave me any tea in the night,” Rudolf says quietly. And Filipp can't look him in the eye any more.",
+        "In the evening the police came, and now Filipp is in prison. And Albina has money, and her hotel is running."
+      ]
+    },
+    {
+      "id": "end_car",
+      "text": [
+        "Филипп сидит в машине весь день. Когда вечером наконец приехала полиция, он сразу вышел.",
+        "— Почему так долго? — говорит он. — Здесь очень холодно!",
+        "— Я знаю, — говорит Рудольф. — А мне было холодно всю ночь.",
+        "Теперь Филипп в тюрьме. А у Альбины есть деньги, и её отель работает."
+      ],
+      "english": [
+        "Filipp sits in the car all day. When the police finally came in the evening, he got out at once.",
+        "“What took you so long?” he says. “It's very cold here!”",
+        "“I know,” says Rudolf. “I was cold all night.”",
+        "Now Filipp is in prison. And Albina has money, and her hotel is running."
+      ]
+    },
+    {
+      "id": "end_police",
+      "text": [
+        "Вечером по дороге уже можно было ехать, и мы с Филиппом поехали в полицию.",
+        "— Я правда буду сидеть в тюрьме? — спросил он в машине.",
+        "— Да, — говорю я. — Ваш дядя чуть не умер.",
+        "— Но я хотел его забрать!",
+        "— Скажите это полиции, — говорю я.",
+        "А у Альбины есть деньги, и её отель работает. Она сказала, что я всегда могу приехать туда и ничего не платить."
+      ],
+      "english": [
+        "In the evening it was possible to drive on the road again, and Filipp and I drove to the police.",
+        "“Am I really going to be in prison?” he asked in the car.",
+        "“Yes,” I say. “Your uncle almost died.”",
+        "“But I was going to go and get him!”",
+        "“Tell that to the police,” I say.",
+        "And Albina has money, and her hotel is running. She said that I can always come there and not pay anything."
+      ]
+    },
+    {
+      "id": "end_family",
+      "text": [
+        "— Это моя семья, — говорит Рудольф. — Я не хочу, чтобы он сидел в тюрьме.",
+        "— Хорошо, — говорю я. — Это ваше решение.",
+        "Потом Рудольф говорит Филиппу:",
+        "— Слушай меня. Теперь все мои деньги — для отеля Альбины. Даже если я умру, у тебя ничего не будет. Так что убивать меня больше не нужно.",
+        "Вечером по дороге уже можно было ехать, и Филипп уехал. Никто не сказал ему «до свидания».",
+        "А Рудольф остался. Теперь он живёт в отеле, и каждое утро Альбина говорит ему: «Не забудьте лекарство!»"
+      ],
+      "english": [
+        "“He's my family,” says Rudolf. “I don't want him to be in prison.”",
+        "“All right,” I say. “It's your decision.”",
+        "Then Rudolf says to Filipp:",
+        "“Listen to me. From now on all my money is for Albina's hotel. Even if I die, you won't have anything. So there's no need to kill me any more.”",
+        "In the evening it was possible to drive on the road again, and Filipp left. Nobody said goodbye to him.",
+        "But Rudolf stayed. Now he lives in the hotel, and every morning Albina tells him, “Don't forget your medicine!”"
+      ]
+    },
+    {
+      "id": "end_late",
+      "text": [
+        "На улице следы только одного человека. Он пришёл из леса в отель. А в город никто не ходил! Значит, утром Филипп никого не видел.",
+        "— А что там, в лесу? — говорю я Альбине.",
+        "— Только один старый дом.",
+        "Я сразу иду туда. Дверь закрыта снаружи. Рудольф лежит внутри. Он ещё жив, но уже ничего не говорит.",
+        "Потом он был в больнице три месяца. Филипп сейчас в тюрьме. А отель закрыт: Рудольф был слишком болен, чтобы помочь Альбине.",
+        "— Почему вы так долго ждали? — спросил меня Рудольф в больнице.",
+        "— Филипп сказал, что видел вас утром, — говорю я. — Я думал, что он говорит правду. Простите меня."
+      ],
+      "english": [
+        "Outside there are the footprints of only one person. He came from the forest to the hotel. And nobody went to town! So Filipp didn't see anybody in the morning.",
+        "“What's out there in the forest?” I ask Albina.",
+        "“Only an old house.”",
+        "I go straight there. The door is shut from the outside. Rudolf is lying inside. He's still alive, but he isn't saying anything any more.",
+        "After that he was in the hospital for three months. Filipp is in prison now. And the hotel is closed: Rudolf was too ill to help Albina.",
+        "“Why did you wait so long?” Rudolf asked me in the hospital.",
+        "“Filipp said that he saw you in the morning,” I say. “I thought he was telling the truth. I'm sorry.”"
+      ]
+    },
+    {
+      "id": "end_dead",
+      "text": [
+        "Рудольф не вернулся. Вечером я позвонил в полицию. Ночью опять шёл сильный снег, и они приехали только утром.",
+        "В лесу есть старый дом. Там полиция и нашла Рудольфа. Он был уже мёртв, а дверь была закрыта снаружи.",
+        "— Я думал, что он в городе, — говорит Филипп. — Больше я ничего не знаю.",
+        "Только сейчас я понял, что он не сказал мне правду. Но на улице новый снег, и никаких следов там нет. Полиция ничего не может сделать.",
+        "Теперь у Филиппа очень много денег. А отель закрыт, и Альбина ищет работу."
+      ],
+      "english": [
+        "Rudolf didn't come back. In the evening I phoned the police. In the night it snowed hard again, and they only came in the morning.",
+        "There's an old house in the forest. That's where the police found Rudolf. He was already dead, and the door was shut from the outside.",
+        "“I thought he was in town,” says Filipp. “I don't know anything else.”",
+        "Only now did I realize that he hadn't told me the truth. But there's new snow outside, and there are no footprints there. The police can't do anything.",
+        "Now Filipp has a lot of money. And the hotel is closed, and Albina is looking for work."
+      ]
+    }
+  ]
+}

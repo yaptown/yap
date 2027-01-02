@@ -1,0 +1,440 @@
+{
+  "language": "rus",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "Нижняя полка",
+  "title_english": "The Lower Berth",
+  "genre": "everyday drama",
+  "names": [
+    "Раиса",
+    "Раисы",
+    "Раисе",
+    "Вадим",
+    "Вадима",
+    "Вадимом"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "полка",
+        "полке",
+        "полки"
+      ],
+      "english": "berth, bunk (on a train)"
+    },
+    {
+      "forms": [
+        "нижняя",
+        "нижней"
+      ],
+      "english": "lower"
+    },
+    {
+      "forms": [
+        "верхняя",
+        "верхней"
+      ],
+      "english": "upper"
+    },
+    {
+      "forms": [
+        "упал"
+      ],
+      "english": "fell"
+    },
+    {
+      "forms": [
+        "пожилая"
+      ],
+      "english": "elderly"
+    },
+    {
+      "forms": [
+        "спал"
+      ],
+      "english": "slept"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Вчера ночью у меня родился сын! Жена в больнице, а я работаю далеко от дома. Я всю ночь ждал и не мог спать.",
+        "И вот мой поезд. Он идёт всю ночь, и утром я буду с ними. А сейчас мне очень надо спать. У меня нижняя полка, и это очень хорошо.",
+        "Рядом девушка, и с ней маленький ребёнок. У неё тоже нижняя полка. Ещё здесь Вадим, очень большой мужчина, и Раиса, пожилая женщина. У Вадима верхняя полка, и у Раисы тоже.",
+        "— Простите, — говорит мне Раиса, — можно я буду спать на нижней полке? У меня верхняя, но я старый человек, и мне туда очень трудно."
+      ],
+      "english": [
+        "Last night my son was born! My wife is in hospital, and I work far from home. I waited all night and couldn't sleep.",
+        "And here's my train. It goes all night, and in the morning I'll be with them. But now I really need to sleep. I have a lower berth, and that's very good.",
+        "Next to me is a young woman, with a small child. She has a lower berth too. Vadim is here as well, a very big man, and Raisa, an elderly woman. Vadim has an upper berth, and so does Raisa.",
+        "“Excuse me,” Raisa says to me, “could I sleep on the lower berth? I have an upper one, but I'm an old person, and it's very difficult for me to get up there.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, of course.",
+          "answers": [
+            "Да, конечно.",
+            "Конечно, можно.",
+            "Да, можно.",
+            "Да, конечно, можно."
+          ],
+          "to": "give"
+        },
+        {
+          "english": "Ask her why she has an upper berth.",
+          "answers": [
+            "Почему у вас верхняя полка?",
+            "А почему у вас верхняя полка?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Say sorry, you need to sleep.",
+          "answers": [
+            "Простите, мне нужно спать.",
+            "Простите, но мне надо спать.",
+            "Простите, но я хочу спать.",
+            "Простите, я очень хочу спать."
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "— Моя сестра в больнице, — говорит Раиса. — Мне сказали об этом только сегодня, и я сразу пошла на поезд. Но билет был только один: верхняя полка.",
+        "Ей даже ходить трудно. Но я тоже хочу спать!"
+      ],
+      "english": [
+        "“My sister is in hospital,” says Raisa. “They only told me today, and I went to the train straight away. But there was only one ticket: an upper berth.”",
+        "It's difficult for her even to walk. But I want to sleep too!"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she can sleep here.",
+          "answers": [
+            "Хорошо, вы можете спать здесь.",
+            "Вы можете спать здесь.",
+            "Вы можете спать на нижней полке."
+          ],
+          "to": "give"
+        },
+        {
+          "english": "Say sorry, you need to sleep.",
+          "answers": [
+            "Простите, мне нужно спать.",
+            "Простите, но мне надо спать.",
+            "Простите, но я хочу спать.",
+            "Простите, я очень хочу спать."
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "Раиса ничего не говорит. Она просто стоит рядом.",
+        "А Вадим хочет дать мне деньги. Много денег!",
+        "— Это вам, — говорит он, — а на нижней полке буду спать я. Хорошо? Год назад я ночью упал с верхней и долго не мог работать. Теперь я боюсь там спать.",
+        "Мне нужно много денег: теперь у меня есть сын."
+      ],
+      "english": [
+        "Raisa doesn't say anything. She just stands nearby.",
+        "And Vadim wants to give me money. A lot of money!",
+        "“This is for you,” he says, “and I'll sleep on the lower berth. All right? A year ago I fell off an upper one at night, and I couldn't work for a long time. Now I'm afraid to sleep there.”",
+        "I need a lot of money: I have a son now."
+      ],
+      "choices": [
+        {
+          "english": "Say no, and give the berth to Raisa.",
+          "answers": [
+            "Нет, здесь будет спать Раиса.",
+            "Нет, это место для Раисы.",
+            "Нет, Раиса будет спать здесь."
+          ],
+          "to": "give2"
+        },
+        {
+          "english": "Agree and take his money.",
+          "answers": [
+            "Хорошо, Вадим, вы можете спать здесь.",
+            "Хорошо, вы можете спать здесь.",
+            "Вадим, вы можете спать на нижней полке.",
+            "Хорошо, вы можете спать на нижней полке."
+          ],
+          "to": "sold"
+        },
+        {
+          "english": "Say no to both of them: you're going to sleep here.",
+          "answers": [
+            "Нет, я буду здесь спать.",
+            "Простите, но я буду спать здесь."
+          ],
+          "to": "end_sleep"
+        }
+      ]
+    },
+    {
+      "id": "give",
+      "text": [
+        "— Спасибо! — говорит Раиса. — Вы очень хороший человек.",
+        "Теперь она спит. А я на верхней полке, и спать не могу. Я всё время думаю: какой он, мой сын?",
+        "Вадим тоже не спит. Он стоит рядом и говорит мне:",
+        "— Год назад я ночью упал с верхней полки и долго не мог работать. Теперь я боюсь там спать. Я такой большой, а боюсь!"
+      ],
+      "english": [
+        "“Thank you!” says Raisa. “You're a very good person.”",
+        "Now she's asleep. And I'm on the upper berth, and I can't sleep. I keep thinking: what's he like, my son?",
+        "Vadim isn't sleeping either. He's standing nearby, and he says to me:",
+        "“A year ago I fell off an upper berth at night, and I couldn't work for a long time. Now I'm afraid to sleep there. I'm so big, and I'm afraid!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you'll be near him.",
+          "answers": [
+            "Я буду рядом.",
+            "Я здесь, рядом.",
+            "Я буду здесь, рядом с вами.",
+            "Ничего, я буду рядом."
+          ],
+          "to": "end_near"
+        },
+        {
+          "english": "Tell him that you can't sleep either.",
+          "answers": [
+            "Я тоже не могу спать.",
+            "А я тоже не могу спать."
+          ],
+          "to": "talk"
+        }
+      ]
+    },
+    {
+      "id": "give2",
+      "text": [
+        "Раиса говорит мне «спасибо». Теперь она спит. А я на верхней полке, и спать не могу. Я всё время думаю: какой он, мой сын?",
+        "Вадим тоже не спит. Он стоит рядом, и его деньги всё ещё у него.",
+        "— Я не могу там спать, — тихо говорит он. — Я такой большой, а боюсь!"
+      ],
+      "english": [
+        "Raisa says thank you to me. Now she's asleep. And I'm on the upper berth, and I can't sleep. I keep thinking: what's he like, my son?",
+        "Vadim isn't sleeping either. He's standing nearby, and he still has his money.",
+        "“I can't sleep there,” he says quietly. “I'm so big, and I'm afraid!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you'll be near him.",
+          "answers": [
+            "Я буду рядом.",
+            "Я здесь, рядом.",
+            "Я буду здесь, рядом с вами.",
+            "Ничего, я буду рядом."
+          ],
+          "to": "end_near"
+        },
+        {
+          "english": "Tell him that you can't sleep either.",
+          "answers": [
+            "Я тоже не могу спать.",
+            "А я тоже не могу спать."
+          ],
+          "to": "talk"
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "— А вы почему не можете? — говорит Вадим.",
+        "— Вчера у меня родился сын, а я был на работе, далеко от дома. У меня такая работа: я весь день в машине.",
+        "— Сын — это отлично! У меня есть сын. Раньше я тоже работал далеко. Один раз я приехал домой, а он сказал: «Мама, кто это?»",
+        "Я ничего не говорю. Меня тоже почти никогда нет дома.",
+        "— Теперь у меня в городе свой автобус, — говорит Вадим, — и мне нужен ещё один человек. Денег будет не очень много, но вечером вы всегда дома. Хотите?"
+      ],
+      "english": [
+        "“And why can't you?” says Vadim.",
+        "“Yesterday my son was born, and I was at work, far from home. That's my job: I'm in a truck all day.”",
+        "“A son, that's great! I have a son. I used to work far away too. Once I came home, and he said, ‘Mum, who's that?’”",
+        "I don't say anything. I'm hardly ever at home either.",
+        "“Now I have my own bus in the city,” says Vadim, “and I need one more person. There won't be very much money, but you'll always be home in the evening. Do you want to?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to work with him.",
+          "answers": [
+            "Да, я хочу работать с вами.",
+            "Да, хочу.",
+            "Да, я очень хочу.",
+            "Я хочу работать с вами."
+          ],
+          "to": "end_job"
+        },
+        {
+          "english": "Say thanks, but you already have a job.",
+          "answers": [
+            "Спасибо, но у меня есть работа.",
+            "Спасибо, но у меня уже есть работа.",
+            "Нет, спасибо. У меня есть работа."
+          ],
+          "to": "end_far"
+        }
+      ]
+    },
+    {
+      "id": "sold",
+      "text": [
+        "Теперь Вадим спит на нижней полке. Я наверху, и деньги у меня. А Раиса всё ещё стоит.",
+        "— Туда я не смогу, — говорит она мне. — Но это ничего. Утром я буду в больнице, у меня там сестра.",
+        "Но поезд идёт всю ночь!"
+      ],
+      "english": [
+        "Now Vadim is asleep on the lower berth. I'm up top, and I have the money. And Raisa is still standing.",
+        "“I won't be able to get up there,” she says to me. “But it's all right. In the morning I'll be at the hospital, my sister is there.”",
+        "But the train goes all night!"
+      ],
+      "choices": [
+        {
+          "english": "Give Vadim his money back.",
+          "answers": [
+            "Вот ваши деньги.",
+            "Вадим, вот ваши деньги."
+          ],
+          "to": "end_back"
+        },
+        {
+          "english": "Tell Raisa that you're sorry, but you can't help her.",
+          "answers": [
+            "Простите, я не могу вам помочь.",
+            "Простите, но я не могу вам помочь."
+          ],
+          "to": "end_money"
+        }
+      ]
+    },
+    {
+      "id": "end_near",
+      "text": [
+        "— Правда? — говорит Вадим.",
+        "— Правда. Всё будет хорошо.",
+        "И вот он тоже на верхней полке.",
+        "— Вы ещё здесь? — говорит он.",
+        "— Здесь, здесь.",
+        "Наконец он спит. И я тоже.",
+        "Утром Раиса говорит:",
+        "— Пора, мы уже в городе! А вы, — говорит она мне, — ночью всё время говорили: «Сын, сын»!",
+        "Я этого не помню.",
+        "— У меня родился сын, — говорю я. — Он ждёт меня в больнице.",
+        "— Почему же вы ещё здесь? — говорит Вадим. — У меня машина. Поехали!"
+      ],
+      "english": [
+        "“Really?” says Vadim.",
+        "“Really. Everything will be fine.”",
+        "And so he's on the upper berth too.",
+        "“Are you still here?” he says.",
+        "“I'm here, I'm here.”",
+        "At last he's asleep. And so am I.",
+        "In the morning Raisa says:",
+        "“It's time, we're in the city now! And you,” she says to me, “kept saying ‘my son, my son’ in the night!”",
+        "I don't remember that.",
+        "“My son has been born,” I say. “He's waiting for me at the hospital.”",
+        "“Then why are you still here?” says Vadim. “I have a car. Let's go!”"
+      ]
+    },
+    {
+      "id": "end_job",
+      "text": [
+        "Всю ночь мы с Вадимом говорили о жизни.",
+        "Утром я уже в больнице. Жена даёт мне сына. Он такой маленький!",
+        "— Когда тебе опять на работу? — говорит она.",
+        "— В понедельник.",
+        "— Уже в понедельник?",
+        "— Да. Но теперь я буду работать здесь, в городе. Вечером я всегда буду дома."
+      ],
+      "english": [
+        "Vadim and I talked about life all night.",
+        "In the morning I'm at the hospital. My wife gives me our son. He's so small!",
+        "“When do you have to go to work again?” she says.",
+        "“On Monday.”",
+        "“On Monday already?”",
+        "“Yes. But now I'm going to work here, in the city. I'll always be home in the evening.”"
+      ]
+    },
+    {
+      "id": "end_far",
+      "text": [
+        "— Хорошо, — говорит Вадим. — Но вот мой номер.",
+        "Утром я уже в больнице. Жена даёт мне сына. Он такой маленький! Несколько дней я с ними, и нам очень хорошо. А потом мне опять надо на работу.",
+        "И вот опять поезд. У меня опять нижняя полка, но спать я не могу. Я всё время думаю: а если мой сын тоже не будет знать, кто я?",
+        "Номер Вадима всё ещё у меня. Надо ему позвонить."
+      ],
+      "english": [
+        "“All right,” says Vadim. “But here's my number.”",
+        "In the morning I'm at the hospital. My wife gives me our son. He's so small! I'm with them for a few days, and we're very happy. And then I have to go to work again.",
+        "And here's the train again. I have a lower berth again, but I can't sleep. I keep thinking: what if my son doesn't know who I am either?",
+        "I still have Vadim's number. I should phone him."
+      ]
+    },
+    {
+      "id": "end_back",
+      "text": [
+        "— Что случилось? — говорит Вадим.",
+        "— На нижней полке должна спать Раиса. Деньги — это хорошо, но так нельзя.",
+        "— А она что, всё ещё стоит? — говорит он. — Простите! Идите сюда.",
+        "Теперь Раиса спит, а мы с ним — нет.",
+        "— Почему вы это сделали? — тихо говорит он.",
+        "— Вчера у меня родился сын, — говорю я. — Я хочу, чтобы у него был хороший отец."
+      ],
+      "english": [
+        "“What's happened?” says Vadim.",
+        "“Raisa should be sleeping on the lower berth. Money is a good thing, but this isn't right.”",
+        "“What, is she still standing?” he says. “I'm sorry! Come here.”",
+        "Now Raisa is asleep, and he and I aren't.",
+        "“Why did you do that?” he says quietly.",
+        "“Yesterday my son was born,” I say. “I want him to have a good father.”"
+      ]
+    },
+    {
+      "id": "end_money",
+      "text": [
+        "Всю ночь Раиса сидит у девушки и не спит. Утром я купил цветы на деньги Вадима.",
+        "В больнице я жду. И вот моя жена, а с ней наш сын! И вдруг кто-то рядом говорит:",
+        "— А, это опять вы! Это ваш сын? Какой хороший мальчик!",
+        "Это Раиса. Её сестра тоже в больнице. Раиса очень плохо выглядит: ночью ей было трудно.",
+        "— Откуда ты её знаешь? — говорит мне жена, и я говорю ей правду.",
+        "— Эти цветы не для меня, — говорит жена. — Они для Раисы."
+      ],
+      "english": [
+        "All night Raisa sits with the young woman and doesn't sleep. In the morning I bought flowers with Vadim's money.",
+        "At the hospital I wait. And here's my wife, and our son is with her! And suddenly somebody next to us says:",
+        "“Ah, it's you again! Is that your son? What a lovely boy!”",
+        "It's Raisa. Her sister is in the hospital too. Raisa looks very bad: she had a hard night.",
+        "“How do you know her?” my wife says to me, and I tell her the truth.",
+        "“These flowers aren't for me,” says my wife. “They're for Raisa.”"
+      ]
+    },
+    {
+      "id": "end_sleep",
+      "text": [
+        "И наконец я могу спать.",
+        "Утром мы уже почти в городе. Раиса сидит у девушки, и Вадим тоже там. Кажется, они были там всю ночь.",
+        "— Простите меня, — говорю я. — У меня родился сын, и я уже давно не спал.",
+        "— Сын?! — говорит Раиса. — Почему вы сразу не сказали?",
+        "— Не знаю. Я очень хотел спать.",
+        "— Ничего, — говорит Вадим. — Вам это было нужно.",
+        "— Да, — говорит девушка. — Потому что теперь спать вам долго не придётся!"
+      ],
+      "english": [
+        "And at last I can sleep.",
+        "In the morning we're almost in the city. Raisa is sitting on the young woman's berth, and Vadim is there too. It looks as if they've been there all night.",
+        "“Forgive me,” I say. “My son has been born, and I hadn't slept for a long time.”",
+        "“A son?!” says Raisa. “Why didn't you say so straight away?”",
+        "“I don't know. I really wanted to sleep.”",
+        "“It's all right,” says Vadim. “You needed it.”",
+        "“Yes,” says the young woman. “Because now you won't get to sleep for a long time!”"
+      ]
+    }
+  ]
+}

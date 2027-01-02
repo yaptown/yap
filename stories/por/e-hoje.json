@@ -1,0 +1,413 @@
+{
+  "language": "por",
+  "grams": 300,
+  "choice_grams": 300,
+  "title": "É hoje!",
+  "title_english": "It's Today!",
+  "genre": "family",
+  "names": [
+    "Helena",
+    "Tiago"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "mãe"
+      ],
+      "english": "mother"
+    },
+    {
+      "forms": [
+        "aniversário",
+        "parabéns"
+      ],
+      "english": "birthday (parabéns: happy birthday)"
+    },
+    {
+      "forms": [
+        "bolo"
+      ],
+      "english": "cake"
+    },
+    {
+      "forms": [
+        "diz",
+        "digo",
+        "disse"
+      ],
+      "english": "says (digo: I say; disse: said)"
+    },
+    {
+      "forms": [
+        "chega"
+      ],
+      "english": "comes home, arrives"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Hoje é o meu aniversário. Estou em casa com a minha mãe, Helena, e com o Tiago. Ela também é a mãe dele.",
+        "Meu pai não está em casa agora.",
+        "— Tudo bem? — diz minha mãe.",
+        "— Tudo bem — digo.",
+        "E é só isso. Ninguém me diz nada sobre o meu aniversário."
+      ],
+      "english": [
+        "Today is my birthday. I'm at home with my mother, Helena, and with Tiago. She's his mother too.",
+        "My father isn't at home now.",
+        "“How are you?” says my mother.",
+        "“Fine,” I say.",
+        "And that's all. Nobody says anything to me about my birthday."
+      ],
+      "choices": [
+        {
+          "english": "Tell them that today is your birthday.",
+          "answers": [
+            "Hoje é o meu aniversário.",
+            "Hoje é meu aniversário.",
+            "É o meu aniversário hoje."
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Ask what you're all going to do today.",
+          "answers": [
+            "O que a gente vai fazer hoje?",
+            "O que vamos fazer hoje?",
+            "O que nós vamos fazer hoje?"
+          ],
+          "to": "plans"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "— Hoje? Não, é amanhã! — diz minha mãe. — Amanhã eu vou fazer um bolo para você.",
+        "— É amanhã, sim — diz Tiago."
+      ],
+      "english": [
+        "“Today? No, it's tomorrow!” says my mother. “Tomorrow I'm going to make a cake for you.”",
+        "“Yes, it's tomorrow,” says Tiago."
+      ],
+      "choices": [
+        {
+          "english": "Tell them no, it's today.",
+          "answers": [
+            "Não, é hoje!",
+            "Não, é hoje mesmo!",
+            "É hoje!"
+          ],
+          "to": "sure"
+        },
+        {
+          "english": "Say all right, it's tomorrow.",
+          "answers": [
+            "Está bem, é amanhã.",
+            "Tudo bem, é amanhã."
+          ],
+          "to": "quiet2"
+        }
+      ]
+    },
+    {
+      "id": "plans",
+      "text": [
+        "— Hoje? Nada — diz minha mãe. — Hoje eu tenho muito o que fazer. Mas amanhã é o seu aniversário, e eu vou fazer um bolo!",
+        "Amanhã? Mas é hoje!"
+      ],
+      "english": [
+        "“Today? Nothing,” says my mother. “Today I have a lot to do. But tomorrow is your birthday, and I'm going to make a cake!”",
+        "Tomorrow? But it's today!"
+      ],
+      "choices": [
+        {
+          "english": "Tell them no, it's today.",
+          "answers": [
+            "Não, é hoje!",
+            "Não, é hoje mesmo!",
+            "É hoje!"
+          ],
+          "to": "sure"
+        },
+        {
+          "english": "Just say all right.",
+          "answers": [
+            "Está bem.",
+            "Tudo bem.",
+            "Então está bem."
+          ],
+          "to": "quiet"
+        }
+      ]
+    },
+    {
+      "id": "sure",
+      "text": [
+        "— Hoje? Não, hoje é… É hoje! É hoje mesmo! — diz minha mãe. — Para mim era amanhã! Que mãe eu sou!"
+      ],
+      "english": [
+        "“Today? No, today is… It's today! It really is today!” says my mother. “I thought it was tomorrow! What a mother I am!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that everything's all right.",
+          "answers": [
+            "Está tudo bem, mãe.",
+            "Está tudo bem.",
+            "Tudo bem, mãe.",
+            "Tudo bem."
+          ],
+          "to": "kind"
+        },
+        {
+          "english": "Tell her that everything isn't all right.",
+          "answers": [
+            "Não está tudo bem.",
+            "Não está tudo bem, mãe.",
+            "Não, não está tudo bem."
+          ],
+          "to": "hurt"
+        }
+      ]
+    },
+    {
+      "id": "quiet",
+      "text": [
+        "Eu não digo mais nada, mas não estou bem.",
+        "— Por que essa cara? — diz Tiago."
+      ],
+      "english": [
+        "I don't say anything more, but I'm not OK.",
+        "“Why the long face?” says Tiago."
+      ],
+      "choices": [
+        {
+          "english": "Tell Tiago that your birthday is today.",
+          "answers": [
+            "O meu aniversário é hoje.",
+            "Meu aniversário é hoje.",
+            "Hoje é o meu aniversário.",
+            "É hoje o meu aniversário."
+          ],
+          "to": "tiago"
+        },
+        {
+          "english": "Tell him that it's nothing.",
+          "answers": [
+            "Não é nada.",
+            "Não é nada, não.",
+            "Nada."
+          ],
+          "to": "dad"
+        }
+      ]
+    },
+    {
+      "id": "quiet2",
+      "text": [
+        "Eu não digo mais nada, mas não estou bem.",
+        "— Por que essa cara? — diz Tiago. — Amanhã você vai ter um bolo!"
+      ],
+      "english": [
+        "I don't say anything more, but I'm not OK.",
+        "“Why the long face?” says Tiago. “Tomorrow you're going to have a cake!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Tiago that your birthday is today.",
+          "answers": [
+            "O meu aniversário é hoje.",
+            "Meu aniversário é hoje.",
+            "Hoje é o meu aniversário.",
+            "É hoje o meu aniversário."
+          ],
+          "to": "tiago"
+        },
+        {
+          "english": "Tell him that it's nothing.",
+          "answers": [
+            "Não é nada.",
+            "Não é nada, não.",
+            "Nada."
+          ],
+          "to": "dad2"
+        }
+      ]
+    },
+    {
+      "id": "tiago",
+      "text": [
+        "— Mas não é amanhã? — diz Tiago.",
+        "— Não. Eu sei quando é o meu aniversário. É hoje!",
+        "— Mãe! O aniversário é hoje! — diz Tiago.",
+        "— Hoje? Não, hoje é… É hoje! É hoje mesmo! — diz minha mãe. — Para mim era amanhã! Que mãe eu sou!"
+      ],
+      "english": [
+        "“But isn't it tomorrow?” says Tiago.",
+        "“No. I know when my birthday is. It's today!”",
+        "“Mom! The birthday's today!” says Tiago.",
+        "“Today? No, today is… It's today! It really is today!” says my mother. “I thought it was tomorrow! What a mother I am!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that everything's all right.",
+          "answers": [
+            "Está tudo bem, mãe.",
+            "Está tudo bem.",
+            "Tudo bem, mãe.",
+            "Tudo bem."
+          ],
+          "to": "kind"
+        },
+        {
+          "english": "Tell her that everything isn't all right.",
+          "answers": [
+            "Não está tudo bem.",
+            "Não está tudo bem, mãe.",
+            "Não, não está tudo bem."
+          ],
+          "to": "hurt"
+        }
+      ]
+    },
+    {
+      "id": "kind",
+      "text": [
+        "— Não está, não! — diz minha mãe. — Hoje não tem bolo, não tem nada. O que você quer fazer?"
+      ],
+      "english": [
+        "“No, it isn't!” says my mother. “There's no cake today, there's nothing. What do you want to do?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to make a cake.",
+          "answers": [
+            "Quero fazer um bolo.",
+            "Eu quero fazer um bolo."
+          ],
+          "to": "bake"
+        },
+        {
+          "english": "Say that you just want them here with you.",
+          "answers": [
+            "Só quero vocês aqui comigo.",
+            "Eu só quero vocês aqui comigo.",
+            "Só quero vocês aqui."
+          ],
+          "to": "together"
+        }
+      ]
+    },
+    {
+      "id": "hurt",
+      "text": [
+        "— Eu sei — diz minha mãe.",
+        "— Hoje é você que diz o que a gente vai fazer! — diz Tiago.",
+        "— Só eu? — digo. Agora eu já estou bem.",
+        "— Só você! — diz Tiago. — Então, o que você quer fazer?"
+      ],
+      "english": [
+        "“I know,” says my mother.",
+        "“Today you're the one who says what we're going to do!” says Tiago.",
+        "“Only me?” I say. Now I'm OK.",
+        "“Only you!” says Tiago. “So what do you want to do?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to make a cake.",
+          "answers": [
+            "Quero fazer um bolo.",
+            "Eu quero fazer um bolo."
+          ],
+          "to": "bake"
+        },
+        {
+          "english": "Say that you just want them here with you.",
+          "answers": [
+            "Só quero vocês aqui comigo.",
+            "Eu só quero vocês aqui comigo.",
+            "Só quero vocês aqui."
+          ],
+          "to": "together"
+        }
+      ]
+    },
+    {
+      "id": "bake",
+      "text": [
+        "— Vamos lá! — diz minha mãe. — Vamos fazer o bolo, eu, você e o Tiago!",
+        "E depois, o meu pai chega.",
+        "— Isso é um bolo de aniversário? — diz ele.",
+        "— É, sim! É o meu! — digo.",
+        "— Então parabéns! — diz ele.",
+        "Não é bem um bolo, mas eu gosto muito dele!"
+      ],
+      "english": [
+        "“Let's go!” says my mother. “Let's make the cake, you, Tiago and I!”",
+        "And later, my father comes home.",
+        "“Is that a birthday cake?” he says.",
+        "“Yes, it is! It's mine!” I say.",
+        "“Then happy birthday!” he says.",
+        "It isn't exactly a cake, but I like it a lot!"
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "— Com você? — diz Tiago. — Então eu não vou fazer mais nada hoje!",
+        "— Nem eu — diz minha mãe.",
+        "E depois, o meu pai chega com um bolo! Ele sabe que é hoje!",
+        "— Parabéns! — diz ele.",
+        "Agora está todo mundo aqui comigo. É um bom aniversário."
+      ],
+      "english": [
+        "“With you?” says Tiago. “Then I'm not going to do anything else today!”",
+        "“Me neither,” says my mother.",
+        "And later, my father comes home with a cake! He knows that it's today!",
+        "“Happy birthday!” he says.",
+        "Now everybody is here with me. It's a good birthday."
+      ]
+    },
+    {
+      "id": "dad",
+      "text": [
+        "E depois, o meu pai chega.",
+        "— E aí? Como foi o aniversário? — diz ele.",
+        "— Mas é amanhã! — diz minha mãe.",
+        "— Não, Helena. É hoje!",
+        "— Hoje? E por que você não me disse nada? — diz ela para mim. — Vou fazer o bolo agora!",
+        "Então hoje tem bolo, sim. E todo mundo me diz “parabéns!”"
+      ],
+      "english": [
+        "And later, my father comes home.",
+        "“So? How was the birthday?” he says.",
+        "“But it's tomorrow!” says my mother.",
+        "“No, Helena. It's today!”",
+        "“Today? And why didn't you say anything to me?” she says to me. “I'm going to make the cake now!”",
+        "So there is cake today. And everybody says “happy birthday!” to me."
+      ]
+    },
+    {
+      "id": "dad2",
+      "text": [
+        "E depois, o meu pai chega.",
+        "— E aí? Como foi o aniversário? — diz ele.",
+        "— Mas é amanhã! — diz minha mãe.",
+        "— Não, Helena. É hoje!",
+        "— Hoje? Você me disse que era hoje! — diz ela para mim. — Vou fazer o bolo agora!",
+        "Então hoje tem bolo, sim. E todo mundo me diz “parabéns!”"
+      ],
+      "english": [
+        "And later, my father comes home.",
+        "“So? How was the birthday?” he says.",
+        "“But it's tomorrow!” says my mother.",
+        "“No, Helena. It's today!”",
+        "“Today? You told me that it was today!” she says to me. “I'm going to make the cake now!”",
+        "So there is cake today. And everybody says “happy birthday!” to me."
+      ]
+    }
+  ]
+}

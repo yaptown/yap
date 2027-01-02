@@ -1,0 +1,387 @@
+{
+  "language": "por",
+  "grams": 300,
+  "choice_grams": 300,
+  "title": "O cavaquinho do vizinho",
+  "title_english": "The Neighbor's Cavaquinho",
+  "genre": "comedy",
+  "names": [
+    "Evandro"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "vizinho"
+      ],
+      "english": "neighbor"
+    },
+    {
+      "forms": [
+        "cavaquinho"
+      ],
+      "english": "cavaquinho (a very small guitar)"
+    },
+    {
+      "forms": [
+        "tocar",
+        "toca",
+        "toco",
+        "tocando"
+      ],
+      "english": "to play (music)"
+    },
+    {
+      "forms": [
+        "dormir"
+      ],
+      "english": "to sleep"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "O Evandro é meu vizinho. Ele tem um cavaquinho.",
+        "Eu quero dormir, mas o Evandro está tocando de novo, e ele não toca bem.",
+        "Eu também tenho um cavaquinho, mas não toco quando todo mundo quer dormir!",
+        "Vou lá falar com ele.",
+        "E o Evandro:",
+        "— Tudo bem? Você acha que eu toco bem?"
+      ],
+      "english": [
+        "Evandro is my neighbor. He has a cavaquinho.",
+        "I want to sleep, but Evandro is playing again, and he doesn't play well.",
+        "I have a cavaquinho too, but I don't play when everybody wants to sleep!",
+        "I go over to talk to him.",
+        "And Evandro:",
+        "“How are you? Do you think I play well?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, he plays well.",
+          "answers": [
+            "Sim, você toca bem.",
+            "Você toca bem, sim.",
+            "Toca, sim."
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell him no, he doesn't play well.",
+          "answers": [
+            "Não, você não toca bem.",
+            "Você não toca bem."
+          ],
+          "to": "bad"
+        },
+        {
+          "english": "Tell him that you want to sleep.",
+          "answers": [
+            "Eu quero dormir.",
+            "Quero dormir.",
+            "Evandro, eu quero dormir."
+          ],
+          "to": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "— Eu sei! O cavaquinho é do meu pai. Ele toca muito bem, e eu quero tocar como ele.",
+        "O Evandro toca mais um pouco. Ele não toca bem, não!",
+        "— Amanhã eu vou tocar para o meu pai! Ele ainda não sabe que eu toco."
+      ],
+      "english": [
+        "“I know! The cavaquinho is my father's. He plays very well, and I want to play like him.”",
+        "Evandro plays a little more. He doesn't play well at all!",
+        "“Tomorrow I'm going to play for my father! He doesn't know yet that I play.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he doesn't play well yet.",
+          "answers": [
+            "Você ainda não toca bem.",
+            "Mas você ainda não toca bem."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell him all right, but now you want to sleep.",
+          "answers": [
+            "Está bem, mas agora eu quero dormir.",
+            "Tudo bem, mas agora eu quero dormir.",
+            "Está bem, mas agora quero dormir."
+          ],
+          "to": "father"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "— Não? Então amanhã eu não vou tocar para o meu pai. Mas eu tenho que tocar mais!",
+        "— E tem que ser agora?",
+        "— Tem. O meu pai não está em casa agora."
+      ],
+      "english": [
+        "“I don't? Then tomorrow I'm not going to play for my father. But I have to play more!”",
+        "“And does it have to be now?”",
+        "“Yes. My father isn't at home now.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him not to play any more today.",
+          "answers": [
+            "Não toca mais hoje, por favor.",
+            "Por favor, não toca mais hoje.",
+            "Não toca mais hoje."
+          ],
+          "to": "stop"
+        },
+        {
+          "english": "Tell him that you're going to play with him.",
+          "answers": [
+            "Vou tocar com você.",
+            "Eu vou tocar com você."
+          ],
+          "to": "lesson"
+        }
+      ]
+    },
+    {
+      "id": "bad",
+      "text": [
+        "— Não? Então eu tenho que tocar mais! O cavaquinho é do meu pai. Ele toca muito bem, e eu quero tocar como ele.",
+        "— E tem que ser agora?",
+        "— Tem. O meu pai não está em casa agora. Ele não sabe que eu toco."
+      ],
+      "english": [
+        "“I don't? Then I have to play more! The cavaquinho is my father's. He plays very well, and I want to play like him.”",
+        "“And does it have to be now?”",
+        "“Yes. My father isn't at home now. He doesn't know that I play.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him not to play any more today.",
+          "answers": [
+            "Não toca mais hoje, por favor.",
+            "Por favor, não toca mais hoje.",
+            "Não toca mais hoje."
+          ],
+          "to": "stop"
+        },
+        {
+          "english": "Tell him that you're going to play with him.",
+          "answers": [
+            "Vou tocar com você.",
+            "Eu vou tocar com você."
+          ],
+          "to": "lesson"
+        }
+      ]
+    },
+    {
+      "id": "sleep",
+      "text": [
+        "— Mas eu tenho que tocar agora! O cavaquinho é do meu pai, e agora ele não está em casa. Ele não sabe que eu toco.",
+        "— E por que ele não sabe?",
+        "— Porque ele toca muito bem, e eu ainda não. Eu quero tocar como ele!"
+      ],
+      "english": [
+        "“But I have to play now! The cavaquinho is my father's, and he isn't at home now. He doesn't know that I play.”",
+        "“And why doesn't he know?”",
+        "“Because he plays very well, and I don't yet. I want to play like him!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him not to play any more today.",
+          "answers": [
+            "Não toca mais hoje, por favor.",
+            "Por favor, não toca mais hoje.",
+            "Não toca mais hoje."
+          ],
+          "to": "stop"
+        },
+        {
+          "english": "Tell him that you're going to play with him.",
+          "answers": [
+            "Vou tocar com você.",
+            "Eu vou tocar com você."
+          ],
+          "to": "lesson"
+        }
+      ]
+    },
+    {
+      "id": "stop",
+      "text": [
+        "— Hoje não? Então quando? Eu tenho que tocar!"
+      ],
+      "english": [
+        "“Not today? Then when? I have to play!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him tomorrow, with you.",
+          "answers": [
+            "Amanhã, comigo.",
+            "Amanhã você toca comigo.",
+            "Você pode tocar comigo amanhã."
+          ],
+          "to": "deal"
+        },
+        {
+          "english": "Tell him never.",
+          "answers": [
+            "Nunca!",
+            "Nunca mais!"
+          ],
+          "to": "never"
+        }
+      ]
+    },
+    {
+      "id": "never",
+      "text": [
+        "— Nunca? Mas eu quero tocar como o meu pai! Está bem. Então eu não toco mais."
+      ],
+      "english": [
+        "“Never? But I want to play like my father! All right. Then I won't play any more.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he can play with you tomorrow.",
+          "answers": [
+            "Você pode tocar comigo amanhã.",
+            "Amanhã você pode tocar comigo."
+          ],
+          "to": "deal"
+        },
+        {
+          "english": "Tell him that you're going to sleep.",
+          "answers": [
+            "Eu vou dormir.",
+            "Vou dormir.",
+            "Agora eu vou dormir."
+          ],
+          "to": "quiet"
+        }
+      ]
+    },
+    {
+      "id": "lesson",
+      "text": [
+        "— Você também toca?",
+        "— Toco. É assim.",
+        "Agora o cavaquinho está comigo, e eu toco um pouco. Depois, ele toca assim também.",
+        "— Assim?",
+        "— É! É isso mesmo!"
+      ],
+      "english": [
+        "“You play too?”",
+        "“Yes. It's like this.”",
+        "Now I have the cavaquinho, and I play a little. Then he plays like that too.",
+        "“Like this?”",
+        "“Yes! That's exactly it!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him: again!",
+          "answers": [
+            "De novo!",
+            "Toca de novo!"
+          ],
+          "to": "night"
+        },
+        {
+          "english": "Tell him that now you're going to sleep.",
+          "answers": [
+            "Agora eu vou dormir.",
+            "Agora vou dormir."
+          ],
+          "to": "later"
+        }
+      ]
+    },
+    {
+      "id": "father",
+      "text": [
+        "Hoje ele não toca mais.",
+        "Mas depois ele está aqui de novo.",
+        "— Eu estava tocando para o meu pai, e ele disse que eu não toco nada bem! E você disse que eu toco bem!",
+        "Agora o Evandro não quer mais falar comigo."
+      ],
+      "english": [
+        "He doesn't play any more today.",
+        "But later he's here again.",
+        "“I was playing for my father, and he said that I don't play well at all! And you said that I play well!”",
+        "Now Evandro doesn't want to talk to me any more."
+      ]
+    },
+    {
+      "id": "deal",
+      "text": [
+        "— Com você? Você também toca?",
+        "— Toco. Mas hoje eu quero dormir!",
+        "— Está bem. Amanhã, então!",
+        "Depois disso, ele sempre toca comigo, antes de todo mundo dormir. Ele já toca bem!",
+        "E o Evandro:",
+        "— Meu pai já sabe que eu toco. Agora ele também quer tocar com a gente!"
+      ],
+      "english": [
+        "“With you? You play too?”",
+        "“Yes. But today I want to sleep!”",
+        "“All right. Tomorrow, then!”",
+        "After that, he always plays with me, before everybody goes to sleep. He plays well now!",
+        "And Evandro:",
+        "“My father knows now that I play. Now he wants to play with us too!”"
+      ]
+    },
+    {
+      "id": "later",
+      "text": [
+        "— Está bem. Você toca comigo amanhã também?",
+        "— Toco, mas antes de todo mundo dormir!",
+        "Depois disso, ele sempre toca comigo. Ele já toca bem!",
+        "E o Evandro:",
+        "— Meu pai já sabe que eu toco. Agora ele também quer tocar com a gente!"
+      ],
+      "english": [
+        "“All right. Will you play with me tomorrow too?”",
+        "“Yes, but before everybody goes to sleep!”",
+        "After that, he always plays with me. He plays well now!",
+        "And Evandro:",
+        "“My father knows now that I play. Now he wants to play with us too!”"
+      ]
+    },
+    {
+      "id": "night",
+      "text": [
+        "Ele toca um pouco, eu toco um pouco, ele toca de novo. Ele ainda não toca bem, mas eu gosto de tocar com ele! Eu não quero mais dormir.",
+        "— Ei, vocês! Eu quero dormir!",
+        "Quem é? É mais um vizinho.",
+        "Hoje não é só o Evandro. Eu também não quero parar de tocar!"
+      ],
+      "english": [
+        "He plays a little, I play a little, he plays again. He still doesn't play well, but I like playing with him! I don't want to sleep any more.",
+        "“Hey, you two! I want to sleep!”",
+        "Who is it? It's one more neighbor.",
+        "Today it isn't just Evandro. I don't want to stop playing either!"
+      ]
+    },
+    {
+      "id": "quiet",
+      "text": [
+        "Agora eu vou dormir. O Evandro não toca mais.",
+        "Hoje ele não toca, amanhã também não.",
+        "Ninguém vai saber que ele quer tocar. Só eu."
+      ],
+      "english": [
+        "Now I'm going to sleep. Evandro isn't playing any more.",
+        "He doesn't play today, and he doesn't play tomorrow either.",
+        "Nobody is going to know that he wants to play. Only me."
+      ]
+    }
+  ]
+}

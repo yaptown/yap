@@ -1,0 +1,326 @@
+{
+  "language": "tha",
+  "grams": 150,
+  "choice_grams": 150,
+  "title": "ไม่ใช่หนู",
+  "title_english": "It Wasn't Me",
+  "genre": "family comedy",
+  "names": [
+    "บีม",
+    "พลอย"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "แก้ว"
+      ],
+      "english": "glass (for drinking)"
+    },
+    {
+      "forms": [
+        "แตก"
+      ],
+      "english": "to break, broken"
+    },
+    {
+      "forms": [
+        "ขนม"
+      ],
+      "english": "sweets, snacks"
+    },
+    {
+      "forms": [
+        "ขอโทษ"
+      ],
+      "english": "to say sorry"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "ฉันเป็นแม่ของบีมกับพลอย ฉันกลับมาบ้าน แล้วก็เห็นว่าแก้วของฉันแตก",
+        "“ใครทำแก้วแม่แตก”",
+        "บีมบอกว่า “ไม่ใช่หนูครับ พลอยทำ”",
+        "พลอยบอกว่า “ไม่ใช่หนูค่ะ บีมทำ”"
+      ],
+      "english": [
+        "I'm Beam and Ploy's mum. I come home and see that my glass is broken.",
+        "“Who broke my glass?”",
+        "Beam says, “It wasn't me. Ploy did it.”",
+        "Ploy says, “It wasn't me. Beam did it.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Beam if he saw Ploy do it.",
+          "answers": [
+            "บีมเห็นพลอยทำไหม",
+            "บีม ลูกเห็นพลอยทำไหม",
+            "บีมเห็นพลอยทำเหรอ"
+          ],
+          "to": "beam"
+        },
+        {
+          "english": "Ask Ploy if she saw Beam do it.",
+          "answers": [
+            "พลอยเห็นบีมทำไหม",
+            "พลอย ลูกเห็นบีมทำไหม",
+            "พลอยเห็นบีมทำเหรอ"
+          ],
+          "to": "ploy"
+        }
+      ]
+    },
+    {
+      "id": "beam",
+      "text": [
+        "“ไม่เห็นครับ แต่ไม่ใช่หนู งั้นก็ต้องเป็นพลอยแน่ๆ ครับ”",
+        "พลอยบอกว่า “แต่หนูไม่ได้ทำจริงๆ ค่ะ”"
+      ],
+      "english": [
+        "“No. But it wasn't me, so it was Ploy for sure.”",
+        "Ploy says, “But I really didn't do it.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them: if nobody tells you, nobody gets sweets.",
+          "answers": [
+            "ถ้าไม่มีใครบอก ก็ไม่มีใครได้กินขนม",
+            "ถ้าไม่บอกแม่ ก็ไม่ได้กินขนม",
+            "ถ้าไม่บอก แม่ไม่ให้ขนมนะ"
+          ],
+          "to": "threat"
+        },
+        {
+          "english": "Tell them to tell you, you won't do anything to them.",
+          "answers": [
+            "บอกแม่เถอะ แม่ไม่ทำอะไรลูกหรอก",
+            "บอกแม่สิ แม่ไม่ทำอะไรลูกหรอก",
+            "บอกมาเถอะ แม่ไม่ทำอะไรลูกหรอก"
+          ],
+          "to": "gentle"
+        }
+      ]
+    },
+    {
+      "id": "ploy",
+      "text": [
+        "“ไม่เห็นค่ะ แต่หนูเห็นบีมดูแก้วที่แตกอยู่ค่ะ”",
+        "บีมบอกว่า “หนูแค่ดูครับ แก้วแตกอยู่แล้ว หนูไม่ได้ทำ”"
+      ],
+      "english": [
+        "“No. But I saw Beam looking at the broken glass.”",
+        "Beam says, “I was just looking. The glass was already broken. I didn't do it.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Beam to say sorry to you.",
+          "answers": [
+            "บีม ขอโทษแม่สิ",
+            "บีมต้องขอโทษแม่นะ",
+            "ขอโทษแม่สิบีม"
+          ],
+          "to": "blamed"
+        },
+        {
+          "english": "Tell them to tell you, you won't do anything to them.",
+          "answers": [
+            "บอกแม่เถอะ แม่ไม่ทำอะไรลูกหรอก",
+            "บอกแม่สิ แม่ไม่ทำอะไรลูกหรอก",
+            "บอกมาเถอะ แม่ไม่ทำอะไรลูกหรอก"
+          ],
+          "to": "gentle"
+        }
+      ]
+    },
+    {
+      "id": "threat",
+      "text": [
+        "บีมบอกว่า “ขนมเหรอ! งั้นหนูเป็นคนทำครับ”",
+        "พลอยบอกว่า “ไม่ใช่ หนูเป็นคนทำค่ะ หนูจะเอาขนมด้วย”",
+        "แล้วพ่อก็กลับมาบ้าน ฉันบอกพ่อว่า “แก้วของแม่แตก แต่แม่ไม่รู้ว่าใครทำ”",
+        "“พ่อทำแตกน่ะ” พ่อบอก"
+      ],
+      "english": [
+        "Beam says, “Sweets! Then I did it.”",
+        "Ploy says, “No, I did it. I want sweets too.”",
+        "Then Dad comes home. I tell him, “My glass is broken, but I don't know who did it.”",
+        "“I broke it,” Dad says."
+      ],
+      "choices": [
+        {
+          "english": "Tell Dad that he doesn't get any sweets.",
+          "answers": [
+            "งั้นพ่อก็ไม่ได้กินขนม",
+            "พ่อไม่ได้กินขนมนะ",
+            "แม่ไม่ให้ขนมพ่อนะ"
+          ],
+          "to": "nosweets"
+        },
+        {
+          "english": "Ask the children why they said they did it.",
+          "answers": [
+            "ทำไมลูกบอกว่าลูกทำ",
+            "แล้วทำไมบอกว่าหนูทำล่ะ",
+            "ทำไมบอกแม่ว่าลูกทำล่ะ"
+          ],
+          "to": "whykids"
+        }
+      ]
+    },
+    {
+      "id": "gentle",
+      "text": [
+        "“แต่หนูไม่ได้ทำจริงๆ ครับ” บีมบอก",
+        "“หนูก็ไม่ได้ทำค่ะ” พลอยบอก",
+        "แล้วพ่อก็กลับมาบ้าน ฉันบอกพ่อว่า “แก้วของแม่แตก แต่แม่ไม่รู้ว่าใครทำ”",
+        "“พ่อทำแตกน่ะ” พ่อบอก",
+        "“หนูบอกแล้วว่าไม่ใช่หนู แต่แม่คิดว่าหนูทำ” บีมบอก"
+      ],
+      "english": [
+        "“But I really didn't do it,” Beam says.",
+        "“I didn't do it either,” Ploy says.",
+        "Then Dad comes home. I tell him, “My glass is broken, but I don't know who did it.”",
+        "“I broke it,” Dad says.",
+        "“I told you it wasn't me, but you thought I did it,” Beam says."
+      ],
+      "choices": [
+        {
+          "english": "Ask Dad why he didn't tell you.",
+          "answers": [
+            "ทำไมพ่อไม่บอกแม่",
+            "ทำไมไม่บอกแม่ล่ะ",
+            "แล้วทำไมพ่อไม่บอกล่ะ"
+          ],
+          "to": "whydad"
+        },
+        {
+          "english": "Tell the children you're sorry.",
+          "answers": [
+            "แม่ขอโทษนะ",
+            "แม่ขอโทษนะลูก",
+            "แม่ขอโทษลูกๆ นะ"
+          ],
+          "to": "sorry"
+        }
+      ]
+    },
+    {
+      "id": "blamed",
+      "text": [
+        "“ขอโทษครับแม่ แต่หนูไม่ได้ทำจริงๆ”",
+        "แล้วพ่อก็กลับมาบ้าน ฉันบอกพ่อว่า “บีมทำแก้วของแม่แตก”",
+        "“ไม่ใช่บีมหรอก พ่อทำแตกน่ะ”",
+        "“เห็นไหมครับแม่ ไม่ใช่หนู!”"
+      ],
+      "english": [
+        "“Sorry, Mum. But I really didn't do it.”",
+        "Then Dad comes home. I tell him, “Beam broke my glass.”",
+        "“It wasn't Beam. I broke it.”",
+        "“You see, Mum? It wasn't me!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Beam you're sorry.",
+          "answers": [
+            "แม่ขอโทษนะบีม",
+            "บีม แม่ขอโทษนะ",
+            "แม่ขอโทษนะลูก"
+          ],
+          "to": "sorrybeam"
+        },
+        {
+          "english": "Tell Dad to say sorry to Beam.",
+          "answers": [
+            "พ่อขอโทษบีมสิ",
+            "พ่อต้องขอโทษบีมนะ",
+            "พ่อ ขอโทษลูกสิ"
+          ],
+          "to": "dadsorry"
+        }
+      ]
+    },
+    {
+      "id": "nosweets",
+      "text": [
+        "พ่อบอกว่า “ก็ได้ พ่อขอโทษนะ”",
+        "เรากินขนมกัน แต่พ่อไม่ได้กิน พ่อดูเรากิน",
+        "“พ่อเอาของหนูไปกินก็ได้ครับ” บีมบอก"
+      ],
+      "english": [
+        "Dad says, “All right. I'm sorry.”",
+        "We eat the sweets. But Dad doesn't get any. He watches us eat.",
+        "“You can have mine, Dad,” Beam says."
+      ]
+    },
+    {
+      "id": "whykids",
+      "text": [
+        "“ก็หนูชอบขนมครับ” บีมบอก",
+        "“หนูก็ชอบค่ะ” พลอยบอก",
+        "“พ่อก็ชอบ” พ่อบอก",
+        "ฉันบอกพ่อว่า “พ่อต้องขอโทษแม่นะ แล้วเราจะกินขนมกันทุกคน”"
+      ],
+      "english": [
+        "“Because I like sweets,” Beam says.",
+        "“I like them too,” Ploy says.",
+        "“So do I,” Dad says.",
+        "I tell Dad, “You have to say sorry to me. Then we'll all have sweets.”"
+      ]
+    },
+    {
+      "id": "whydad",
+      "text": [
+        "“พ่อคิดว่า ถ้าบอกแม่ แม่จะไม่ทำขนมให้พ่อกิน”",
+        "“แม่ทำให้สิ แต่พ่อต้องบอกแม่นะ”",
+        "“ได้ พ่อขอโทษนะทุกคน”"
+      ],
+      "english": [
+        "“I thought that if I told you, you wouldn't make me sweets.”",
+        "“Of course I'll make you some. But you have to tell me.”",
+        "“OK. I'm sorry, everyone.”"
+      ]
+    },
+    {
+      "id": "sorry",
+      "text": [
+        "พลอยบอกว่า “หนูก็บอกแล้วค่ะ พ่อก็ต้องขอโทษด้วย”",
+        "พ่อก็เลยขอโทษทุกคน แล้วบีมกับพลอยก็ขอโทษกัน"
+      ],
+      "english": [
+        "Ploy says, “I told you too. And Dad has to say sorry too.”",
+        "So Dad says sorry to everyone, and Beam and Ploy say sorry to each other."
+      ]
+    },
+    {
+      "id": "sorrybeam",
+      "text": [
+        "“หนูบอกแม่แล้วนะครับ ว่าไม่ใช่หนู”",
+        "“แม่ขอโทษจริงๆ เดี๋ยวแม่ให้ขนมนะ”",
+        "“ให้พ่อด้วยสิ” พ่อบอก",
+        "“ไม่ให้ครับ!” บีมบอก"
+      ],
+      "english": [
+        "“I told you it wasn't me, Mum.”",
+        "“I'm really sorry. I'll give you some sweets.”",
+        "“Give me some too,” Dad says.",
+        "“No!” Beam says."
+      ]
+    },
+    {
+      "id": "dadsorry",
+      "text": [
+        "“พ่อขอโทษนะบีม”",
+        "“แล้วแม่ล่ะครับ แม่คิดว่าหนูทำ แต่หนูไม่ได้ทำ”",
+        "“แม่ก็ขอโทษนะลูก”",
+        "“ขอโทษนะบีม” พลอยบอก"
+      ],
+      "english": [
+        "“I'm sorry, Beam.”",
+        "“And you, Mum? You thought I did it, but I didn't do it.”",
+        "“I'm sorry too, sweetheart.”",
+        "“I'm sorry, Beam,” Ploy says."
+      ]
+    }
+  ]
+}

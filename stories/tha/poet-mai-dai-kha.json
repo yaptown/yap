@@ -1,0 +1,485 @@
+{
+  "language": "tha",
+  "grams": 2500,
+  "choice_grams": 1500,
+  "title": "เปิดไม่ได้ค่ะ",
+  "title_english": "I Can't Open It",
+  "genre": "science fiction",
+  "names": [
+    "ดารา",
+    "กวิน"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "อวกาศ"
+      ],
+      "english": "space"
+    },
+    {
+      "forms": [
+        "คอมพิวเตอร์"
+      ],
+      "english": "computer"
+    },
+    {
+      "forms": [
+        "ยาน"
+      ],
+      "english": "spaceship"
+    },
+    {
+      "forms": [
+        "ป่วย"
+      ],
+      "english": "sick, ill"
+    },
+    {
+      "forms": [
+        "ปลุก"
+      ],
+      "english": "to wake someone up"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "ผมทำงานอยู่ในอวกาศมาหกเดือนแล้ว ที่สถานีนี้มีแค่ผมกับดารา ดาราเป็นคอมพิวเตอร์ ดาราทำอาหารให้ผม ดูแลผม แล้วก็เปิดปิดประตู",
+        "วันนี้ผมจะได้กลับบ้าน เมียผมกำลังจะมีลูกคนแรก หมอบอกว่าอีกไม่กี่วันลูกก็จะเกิดแล้ว",
+        "กวิน เพื่อนของผม ขับยานจากโลกมารับผม ตอนนี้ยานจอดอยู่หลังประตูนี้แล้ว",
+        "“ดารา เปิดประตูให้หน่อยครับ”",
+        "“เปิดไม่ได้ค่ะ” ดาราตอบ “ขอโทษนะคะ”"
+      ],
+      "english": [
+        "I've been working in space for six months. At this station there's only me and Dara. Dara is a computer. She makes my food, looks after me, and opens and closes the doors.",
+        "Today I get to go home. My wife is about to have our first child. The doctor says it'll be born in just a few days.",
+        "Kawin, my friend, has flown a spaceship here from Earth to pick me up. It's parked right behind this door now.",
+        "“Dara, open the door for me, please.”",
+        "“I can't open it,” answers Dara. “I'm sorry.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why she can't open it.",
+          "answers": [
+            "ทำไมเปิดไม่ได้ครับ",
+            "ทำไมล่ะครับ",
+            "ทำไมถึงเปิดไม่ได้ครับ"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell her to open it right now.",
+          "answers": [
+            "เปิดเดี๋ยวนี้ครับ",
+            "เปิดประตูเดี๋ยวนี้",
+            "เปิดเดี๋ยวนี้เลยครับ"
+          ],
+          "to": "order"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“เช้านี้ฉันตรวจเลือดของคุณ แล้วก็เพิ่งรู้ผลค่ะ” ดาราตอบ “คุณป่วยค่ะ ตอนนี้คุณยังไม่รู้สึกอะไร แต่อีกสองวันคุณจะตัวร้อนมาก แล้วคนที่อยู่ใกล้คุณก็จะป่วยด้วยค่ะ”",
+        "“ป่วยหนักไหมครับ”",
+        "“จะป่วยหนักสองสามวันค่ะ แต่คุณแข็งแรง พักสักสิบวันก็หาย แต่ถ้าเป็นเด็กที่เพิ่งเกิด อาจจะตายได้ค่ะ”",
+        "แล้วกวินก็โทรเข้ามา “อยู่ไหนแล้ว เราต้องไปกันแล้วนะ ถ้าไม่ไปวันนี้ ต้องรออีกสองเดือนเลย”"
+      ],
+      "english": [
+        "“I tested your blood this morning, and I've only just got the result,” answers Dara. “You're sick. You don't feel anything yet, but in two days you'll have a high fever. And the people near you will get sick too.”",
+        "“Will I be very sick?”",
+        "“You'll be very sick for two or three days. But you're strong. If you rest for about ten days, you'll get better. But a newborn baby could die.”",
+        "Then Kawin calls. “Where are you? We have to go now. If we don't go today, you'll have to wait another two months.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Kawin that you're sick.",
+          "answers": [
+            "ผมป่วยครับ",
+            "กวิน ผมป่วย",
+            "กวิน ดาราบอกว่าผมป่วย"
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Hide it: tell Kawin that the door is broken.",
+          "answers": [
+            "ประตูเสียครับ",
+            "กวิน ประตูเสีย",
+            "ประตูมันเสีย เปิดไม่ได้"
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Ask Dara to test your blood again.",
+          "answers": [
+            "ตรวจเลือดอีกครั้งได้ไหมครับ",
+            "ช่วยตรวจเลือดผมอีกครั้งครับ",
+            "ตรวจอีกครั้งได้ไหมครับ"
+          ],
+          "to": "retest"
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "text": [
+        "“เปิดไม่ได้ค่ะ” ดาราพูดเหมือนเดิม “รับชาร้อนไหมคะ”",
+        "“ไม่เอาชา! ผมจะกลับบ้าน!”",
+        "“เช้านี้ฉันตรวจเลือดของคุณ แล้วก็เพิ่งรู้ผลค่ะ คุณป่วย อีกสองวันคุณจะตัวร้อน แล้วก็ป่วยหนัก แต่คุณแข็งแรง พักสักสิบวันก็หาย แต่คนที่อยู่ใกล้คุณก็จะป่วยด้วย ถ้าเป็นเด็กที่เพิ่งเกิด อาจจะตายได้ค่ะ”",
+        "แล้วกวินก็โทรเข้ามา “อยู่ไหนแล้ว เราต้องไปกันแล้วนะ ถ้าไม่ไปวันนี้ ต้องรออีกสองเดือนเลย”"
+      ],
+      "english": [
+        "“I can't open it,” says Dara, just as before. “Would you like some hot tea?”",
+        "“I don't want tea! I want to go home!”",
+        "“I tested your blood this morning, and I've only just got the result. You're sick. In two days you'll have a fever, and you'll be very sick. But you're strong, and if you rest for about ten days, you'll get better. But the people near you will get sick too, and a newborn baby could die.”",
+        "Then Kawin calls. “Where are you? We have to go now. If we don't go today, you'll have to wait another two months.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Kawin that you're sick.",
+          "answers": [
+            "ผมป่วยครับ",
+            "กวิน ผมป่วย",
+            "กวิน ดาราบอกว่าผมป่วย"
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Hide it: tell Kawin that the door is broken.",
+          "answers": [
+            "ประตูเสียครับ",
+            "กวิน ประตูเสีย",
+            "ประตูมันเสีย เปิดไม่ได้"
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Ask Dara to test your blood again.",
+          "answers": [
+            "ตรวจเลือดอีกครั้งได้ไหมครับ",
+            "ช่วยตรวจเลือดผมอีกครั้งครับ",
+            "ตรวจอีกครั้งได้ไหมครับ"
+          ],
+          "to": "retest"
+        }
+      ]
+    },
+    {
+      "id": "retest",
+      "text": [
+        "ผมบอกกวินว่าเดี๋ยวโทรกลับ แล้วดาราก็ตรวจเลือดของผมอีกครั้ง ผมยืนรอ แล้วก็คิดถึงเมีย",
+        "“เหมือนเดิมค่ะ” ดาราบอก “คุณป่วยจริงๆ ฉันตรวจไปสามครั้ง เพราะฉันก็อยากให้คุณได้กลับบ้านค่ะ”",
+        "ผมโทรหากวิน “ว่าไง” เขาถาม “เกิดอะไรขึ้น”"
+      ],
+      "english": [
+        "I tell Kawin that I'll call him back, and Dara tests my blood again. I stand there waiting, and I think of my wife.",
+        "“It's the same,” says Dara. “You really are sick. I checked it three times, because I want you to get home too.”",
+        "I call Kawin. “Well?” he asks. “What's going on?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Kawin that you're sick.",
+          "answers": [
+            "ผมป่วยครับ",
+            "กวิน ผมป่วย",
+            "กวิน ดาราบอกว่าผมป่วย"
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Hide it: tell Kawin that the door is broken.",
+          "answers": [
+            "ประตูเสียครับ",
+            "กวิน ประตูเสีย",
+            "ประตูมันเสีย เปิดไม่ได้"
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "“ประตูเสียเหรอ ไม่เป็นไร ผมมีกุญแจ เปิดจากข้างนอกได้” กวินบอก “รอเดี๋ยวนะ” แล้วสายก็เงียบไป",
+        "“คุณยังไม่ได้บอกเขาว่าคุณป่วยนะคะ” ดาราบอกผม “ถ้าเขาเปิดประตู เขาก็จะป่วยด้วยค่ะ”",
+        "“แล้วคุณจะบอกเขาไหม”",
+        "“ไม่ได้ค่ะ ผลเลือดเป็นเรื่องส่วนตัวของคุณ คุณต้องบอกเองค่ะ”",
+        "ผมได้ยินเสียงกุญแจแล้ว กวินอยู่หลังประตูนี้เอง"
+      ],
+      "english": [
+        "“The door's broken? No problem. I have a key. I can open it from the outside,” says Kawin. “Just a moment.” Then the line goes quiet.",
+        "“You haven't told him that you're sick,” Dara tells me. “If he opens the door, he'll get sick too.”",
+        "“Are you going to tell him?”",
+        "“I'm not allowed to. Your blood test is your private business. You have to tell him yourself.”",
+        "I can hear the key now. Kawin is right behind this door."
+      ],
+      "choices": [
+        {
+          "english": "Tell Kawin not to open the door, because you're sick.",
+          "answers": [
+            "อย่าเปิดประตู ผมป่วย",
+            "กวิน อย่าเปิดนะ ผมป่วย",
+            "อย่าเปิดครับ ผมป่วย"
+          ],
+          "to": "told_late"
+        },
+        {
+          "english": "Say nothing and go with Kawin.",
+          "answers": [
+            "ผมจะไม่พูดอะไร ผมจะไปกับกวิน",
+            "ไม่พูดอะไร แล้วไปกับกวิน",
+            "ไม่บอก แล้วก็ไปกับกวิน"
+          ],
+          "to": "ship"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "ผมบอกกวินด้วยว่าใครอยู่ใกล้ผมก็จะป่วยเหมือนกัน เขาเงียบไปพักหนึ่ง",
+        "“ขอบคุณที่บอกนะ” เขาพูด “ในยานมีห้องเล็กๆ ห้องหนึ่ง ถ้าคุณอยู่ในนั้น แล้วไม่ออกมาเลยจนถึงโลก ผมก็พาคุณไปได้”",
+        "“ใช้เวลาสามวันค่ะ” ดาราบอก “คุณจะป่วยหนักบนยาน ที่นั่นไม่มีใครดูแลคุณได้ แต่ที่นี่ฉันดูแลคุณได้ค่ะ”"
+      ],
+      "english": [
+        "I also tell Kawin that anybody near me will get sick as well. He's quiet for a while.",
+        "“Thanks for telling me,” he says. “There's a small room on the ship. If you stay in there, and don't come out at all until we get to Earth, I can take you.”",
+        "“It takes three days,” says Dara. “You'll be very sick on the ship, and nobody there can take care of you. But here, I can take care of you.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Kawin that you'll stay in the small room.",
+          "answers": [
+            "ผมจะอยู่ในห้องเล็กครับ",
+            "กวิน ผมจะอยู่ในห้องเล็กนั้น",
+            "ผมจะไป ผมจะอยู่ในห้องเล็ก"
+          ],
+          "to": "promise"
+        },
+        {
+          "english": "Tell Kawin to go without you.",
+          "answers": [
+            "คุณไปก่อนเลย",
+            "กวิน ไปก่อนเลย ผมจะอยู่ที่นี่",
+            "คุณไปเถอะ ผมไม่ไปครับ"
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "told_late",
+      "text": [
+        "เสียงกุญแจหยุด “ป่วยเหรอ” กวินถามจากหลังประตู “แล้วทำไมบอกว่าประตูเสีย”",
+        "“ขอโทษครับ ผมอยากกลับบ้านมาก แต่ถ้าคุณอยู่ใกล้ผม คุณก็จะป่วยด้วย”",
+        "“ดีนะที่บอกก่อนผมเปิด” เขาพูด “ในยานมีห้องเล็กๆ ห้องหนึ่ง ถ้าคุณอยู่ในนั้น แล้วไม่ออกมาเลยจนถึงโลก ผมก็พาคุณไปได้”",
+        "“ใช้เวลาสามวันค่ะ” ดาราบอก “คุณจะป่วยหนักบนยาน ที่นั่นไม่มีใครดูแลคุณได้ แต่ที่นี่ฉันดูแลคุณได้ค่ะ”"
+      ],
+      "english": [
+        "The sound of the key stops. “You're sick?” asks Kawin from behind the door. “Then why did you say the door was broken?”",
+        "“I'm sorry. I really want to go home. But if you're near me, you'll get sick too.”",
+        "“It's a good thing you told me before I opened it,” he says. “There's a small room on the ship. If you stay in there, and don't come out at all until we get to Earth, I can take you.”",
+        "“It takes three days,” says Dara. “You'll be very sick on the ship, and nobody there can take care of you. But here, I can take care of you.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Kawin that you'll stay in the small room.",
+          "answers": [
+            "ผมจะอยู่ในห้องเล็กครับ",
+            "กวิน ผมจะอยู่ในห้องเล็กนั้น",
+            "ผมจะไป ผมจะอยู่ในห้องเล็ก"
+          ],
+          "to": "promise"
+        },
+        {
+          "english": "Tell Kawin to go without you.",
+          "answers": [
+            "คุณไปก่อนเลย",
+            "กวิน ไปก่อนเลย ผมจะอยู่ที่นี่",
+            "คุณไปเถอะ ผมไม่ไปครับ"
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "promise",
+      "text": [
+        "“ถ้าคุณกวินไม่เข้ามาใกล้คุณ แล้วคุณไม่ออกจากห้องนั้น ฉันก็เปิดประตูได้ค่ะ” ดาราบอก “แต่เมื่อถึงโลกแล้ว คุณต้องไปอยู่โรงพยาบาล จนกว่าจะหายนะคะ”",
+        "“แล้วลูกผมล่ะ”",
+        "“คุณจะได้กอดลูกตอนที่คุณหายแล้วค่ะ ทำได้ไหมคะ”"
+      ],
+      "english": [
+        "“If Khun Kawin doesn't come near you, and you don't leave that room, I can open the door,” says Dara. “But when you get to Earth, you have to go into hospital until you're better.”",
+        "“And what about my baby?”",
+        "“You can hold your baby when you're better. Can you do that?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, you won't leave the room.",
+          "answers": [
+            "ได้ครับ ผมจะไม่ออกจากห้อง",
+            "ได้ครับ ผมจะไม่ออกมา",
+            "ผมจะไม่ออกจากห้องครับ"
+          ],
+          "to": "end_room"
+        },
+        {
+          "english": "Say no, you'll stay here.",
+          "answers": [
+            "ไม่ได้ครับ ผมจะอยู่ที่นี่",
+            "ทำไม่ได้ครับ ผมจะอยู่ที่นี่",
+            "ผมจะอยู่ที่นี่กับคุณครับ"
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "กวินบอกว่าเขาเข้าใจ แล้วยานก็ออกไปจากสถานี ผมยืนมองจนไม่เห็นมันแล้ว",
+        "“คุณทำถูกแล้วค่ะ” ดาราบอก “แต่ภรรยาคุณยังรอคุณอยู่นะคะ คุณควรโทรไปบอกเขาค่ะ”",
+        "ผมโทรหาเมีย “ออกมาหรือยัง” เมียผมถาม เสียงดีใจมาก ผมไม่อยากให้เขากลัว"
+      ],
+      "english": [
+        "Kawin says he understands, and the ship leaves the station. I stand and watch until I can't see it anymore.",
+        "“You did the right thing,” says Dara. “But your wife is still waiting for you. You should call and tell her.”",
+        "I call my wife. “Have you left yet?” my wife asks. She sounds so happy. I don't want to frighten her."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're sick and can't come home yet.",
+          "answers": [
+            "ผมป่วย ยังกลับบ้านไม่ได้",
+            "ผมป่วย ผมยังกลับไม่ได้",
+            "ผมป่วย ก็เลยยังกลับบ้านไม่ได้"
+          ],
+          "to": "end_wife"
+        },
+        {
+          "english": "Tell her that the ship hasn't come.",
+          "answers": [
+            "ยานยังไม่มา",
+            "ยานยังไม่มาเลย",
+            "ยานไม่มา ผมเลยยังกลับไม่ได้"
+          ],
+          "to": "end_wife_lie"
+        }
+      ]
+    },
+    {
+      "id": "ship",
+      "text": [
+        "ประตูเปิด “อย่าเพิ่งเข้ามาค่ะ คุณกวิน” ดาราบอก แต่กวินไม่ฟัง เขาวิ่งเข้ามากอดผม “กลับบ้านกัน! คุณจะได้เป็นพ่อแล้ว!”",
+        "“อย่าเพิ่งกอดลูกนะคะ” ดาราบอกผม กวินหัวเราะ เขานึกว่าดาราล้อเล่น",
+        "ใช้เวลาสามวันกว่าจะถึงโลก วันแรกเรากินข้าวด้วยกัน คุยกันเรื่องลูก กวินก็มีลูกเล็กๆ คนหนึ่ง วันที่สองผมเริ่มตัวร้อน กวินเอาน้ำมาให้ผม “คุณเป็นอะไรหรือเปล่า”"
+      ],
+      "english": [
+        "The door opens. “Please don't come in yet, Khun Kawin,” says Dara. But Kawin doesn't listen. He runs in and hugs me. “Let's go home! You're going to be a father!”",
+        "“Don't hug your baby yet,” Dara tells me. Kawin laughs. He thinks Dara is joking.",
+        "It takes three days to get to Earth. The first day, we eat together and talk about the baby. Kawin has a small child too. The second day, I start to get a fever. Kawin brings me some water. “Are you all right?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: you're sick.",
+          "answers": [
+            "ผมป่วยครับ ดาราบอกผมแล้ว",
+            "จริงๆ แล้วผมป่วย",
+            "ผมป่วยครับ ผมรู้ตั้งแต่ก่อนมา"
+          ],
+          "to": "end_late"
+        },
+        {
+          "english": "Tell him that you're just tired.",
+          "answers": [
+            "ผมแค่เหนื่อยครับ",
+            "ผมไม่เป็นไร แค่เหนื่อย",
+            "แค่เหนื่อยครับ"
+          ],
+          "to": "end_sick"
+        }
+      ]
+    },
+    {
+      "id": "end_room",
+      "text": [
+        "“ขอบคุณค่ะ” ดาราบอก แล้วประตูก็เปิด",
+        "สามวันในห้องเล็กนั้นนานมาก ผมตัวร้อน นอนไม่หลับ กวินคุยกับผมผ่านประตูทุกคืน เขาไม่ป่วยเลย",
+        "ลูกสาวผมเกิดตอนที่ผมอยู่โรงพยาบาล เมียพาลูกมายืนอยู่ข้างนอก ให้ผมดูจากหน้าต่าง ผมร้องไห้ แต่ผมไม่ได้ออกไป",
+        "เมื่อหมอบอกว่าผมหายแล้ว ผมก็วิ่งลงไปหาลูกทันที ลูกตัวเล็กมาก แล้วก็แข็งแรงดี"
+      ],
+      "english": [
+        "“Thank you,” says Dara, and the door opens.",
+        "The three days in that small room are very long. I have a fever, and I can't sleep. Kawin talks to me through the door every night. He doesn't get sick at all.",
+        "My daughter is born while I'm in hospital. My wife brings her and stands outside, so I can see her from the window. I cry, but I don't go out.",
+        "When the doctor says that I'm better, I run straight down to my daughter. She's very small, and very healthy."
+      ]
+    },
+    {
+      "id": "end_wife",
+      "text": [
+        "เมียผมเงียบไปนาน “ป่วยหนักไหม ใครดูแลคุณ”",
+        "“ฉันดูแลเองค่ะ” ดาราตอบ “เขาจะหายค่ะ เขาไม่กลับวันนี้ เพราะเขาไม่อยากให้ลูกป่วยค่ะ”",
+        "หลังจากนั้นสองวัน ผมตัวร้อนมาก ดาราปลุกผมมากินยาทั้งวันทั้งคืน แล้วเช้าวันหนึ่งเมียก็โทรมาให้ผมดูหน้าลูกสาว ผมมองลูกแล้วก็ร้องไห้",
+        "สองเดือนผ่านไป กวินก็กลับมารับผม ผมหายป่วยแล้ว “ดารา เปิดประตูให้หน่อยครับ”",
+        "“เปิดแล้วค่ะ” ดาราตอบ “กอดลูกแทนฉันด้วยนะคะ”"
+      ],
+      "english": [
+        "My wife is quiet for a long time. “Are you very sick? Who's taking care of you?”",
+        "“I am,” answers Dara. “He'll get better. He isn't coming home today because he doesn't want the baby to get sick.”",
+        "Two days later, I have a high fever. Dara wakes me up day and night to take my medicine. And then one morning my wife calls, and shows me our daughter's face. I look at her and cry.",
+        "Two months go by, and Kawin comes back for me. I'm not sick anymore. “Dara, open the door for me, please.”",
+        "“It's open,” answers Dara. “Hug your daughter for me.”"
+      ]
+    },
+    {
+      "id": "end_wife_lie",
+      "text": [
+        "เมียเชื่อผม เขาบอกว่าไม่เป็นไร เขาจะรอ",
+        "หลังจากนั้นสองวัน ผมตัวร้อนมาก ผมนอนทั้งวัน เมียโทรมาหลายครั้ง ดาราก็ปลุกผม แต่ผมไม่ตื่น แล้วกวินก็กลับไปถึงโลก เขาเล่าทุกอย่างให้เมียผมฟัง",
+        "ตอนที่ผมตื่นมารับโทรศัพท์ เมียก็ร้องไห้ไปด้วย โกรธไปด้วย “ตอนคุณไม่รับโทรศัพท์ ฉันนึกว่าคุณตายไปแล้ว ฉันกำลังจะมีลูก แล้วคุณยังโกหกฉันอีก”",
+        "ผมหายป่วย ลูกสาวก็เกิดมาแข็งแรง สองเดือนผ่านไป ผมก็ได้กลับบ้าน เมียดีใจที่ผมกลับมา แต่ตอนนี้ไม่ว่าผมจะบอกอะไร เขาก็ถามว่า “จริงหรือเปล่า”"
+      ],
+      "english": [
+        "My wife believes me. She says it's all right, she'll wait.",
+        "Two days later, I have a high fever. I sleep all day. My wife calls many times, and Dara tries to wake me, but I don't wake up. Then Kawin gets back to Earth. He tells my wife everything.",
+        "When I finally wake up and answer the phone, my wife is crying and angry at the same time. “When you didn't answer, I thought you were dead. I'm about to have a baby, and you go and lie to me.”",
+        "I get well, and our daughter is born healthy. Two months go by, and I get to go home. My wife is glad that I'm back, but now, whatever I tell her, she asks, “Is that true?”"
+      ]
+    },
+    {
+      "id": "end_late",
+      "text": [
+        "ผมเล่าทุกอย่างให้กวินฟัง เขาโกรธมาก “คุณรู้อยู่แล้ว แล้วยังให้ผมกอดอีกเหรอ!”",
+        "ผมย้ายไปอยู่คนเดียวในห้องเล็กๆ ห้องหนึ่ง แต่ก็ช้าไปแล้ว กวินก็ตัวร้อนเหมือนกัน เขาป่วย แต่ก็ยังต้องขับยาน",
+        "เขาโทรบอกโรงพยาบาลก่อนที่เราจะถึงโลก หมอมารอรับเรา ไม่มีใครป่วยเพิ่ม แล้วลูกสาวผมก็เกิดมาแข็งแรง",
+        "ผมกับกวินนอนโรงพยาบาลห้องเดียวกันสิบวัน สามวันแรกเขาไม่พูดกับผมเลย"
+      ],
+      "english": [
+        "I tell Kawin everything. He's very angry. “You knew, and you still let me hug you?”",
+        "I move into a small room by myself, but it's too late. Kawin gets a fever as well. He's sick, but he still has to fly the ship.",
+        "He calls the hospital before we get to Earth. Doctors are waiting for us. Nobody else gets sick, and my daughter is born healthy.",
+        "Kawin and I spend ten days in the same hospital room. For the first three days, he doesn't speak to me at all."
+      ]
+    },
+    {
+      "id": "end_sick",
+      "text": [
+        "กวินเชื่อผม แล้วเราก็ถึงโลก ผมรีบไปหาเมียที่โรงพยาบาล ลูกสาวเพิ่งเกิดวันนี้ ผมอยากกอดลูกมาก",
+        "แต่ผมนึกถึงคำที่ดาราบอก เด็กที่เพิ่งเกิดอาจจะตายได้ ผมหยุดอยู่หน้าห้อง แล้วก็บอกหมอว่าผมป่วย",
+        "ลูกไม่เป็นไร แต่กวินป่วยหนัก แล้วเมียกับลูกของกวินก็ป่วยด้วย เพราะตอนที่กวินกลับบ้าน เขายังไม่รู้ว่าตัวเองป่วย",
+        "ตอนนี้ทุกคนหายแล้ว แต่กวินไม่ใช่เพื่อนของผมแล้ว"
+      ],
+      "english": [
+        "Kawin believes me. Then we reach Earth. I hurry to my wife at the hospital. Our daughter was born today. I want to hold her so much.",
+        "But I remember what Dara said: a newborn baby could die. I stop in front of the room, and I tell the doctor that I'm sick.",
+        "Our baby is fine. But Kawin gets very sick, and so do his wife and child, because when he went home, he didn't know yet that he was sick.",
+        "Everyone is better now. But Kawin isn't my friend anymore."
+      ]
+    }
+  ]
+}

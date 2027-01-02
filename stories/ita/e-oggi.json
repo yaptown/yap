@@ -1,0 +1,313 @@
+{
+  "language": "ita",
+  "grams": 300,
+  "choice_grams": 300,
+  "title": "È oggi",
+  "title_english": "It's Today",
+  "genre": "family",
+  "names": [
+    "Lidia",
+    "Piero"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "compleanno"
+      ],
+      "english": "birthday"
+    },
+    {
+      "forms": [
+        "regalo"
+      ],
+      "english": "present"
+    },
+    {
+      "forms": [
+        "cane"
+      ],
+      "english": "dog"
+    },
+    {
+      "forms": [
+        "dice",
+        "dico"
+      ],
+      "english": "says"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Io sono il papà di Piero, e Lidia è la sua mamma.",
+        "Oggi è il mio compleanno. Siamo tutti a casa, ma nessuno mi ha detto niente."
+      ],
+      "english": [
+        "I'm Piero's dad, and Lidia is his mom.",
+        "Today is my birthday. We're all at home, but nobody has said anything to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell them that today is your birthday.",
+          "answers": [
+            "Oggi è il mio compleanno."
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Ask them if there's something for you.",
+          "answers": [
+            "C'è qualcosa per me?",
+            "Non c'è niente per me?"
+          ],
+          "to": "hint"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "«Oggi?» dice Lidia. «No, è domani!»",
+        "«Sì, papà, è domani!» dice Piero. «E domani c'è un regalo per te!»"
+      ],
+      "english": [
+        "“Today?” says Lidia. “No, it's tomorrow!”",
+        "“Yes, Dad, it's tomorrow!” says Piero. “And tomorrow there's a present for you!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them no, it's today.",
+          "answers": [
+            "No, è oggi.",
+            "No, il mio compleanno è oggi.",
+            "No, è oggi il mio compleanno."
+          ],
+          "to": "insist"
+        },
+        {
+          "english": "Ask what present it is.",
+          "answers": [
+            "Che regalo è?",
+            "E che regalo è?"
+          ],
+          "to": "what"
+        }
+      ]
+    },
+    {
+      "id": "hint",
+      "text": [
+        "«Per te? No, oggi no» dice Lidia.",
+        "«Ma domani sì, papà!» dice Piero. «Domani è il tuo compleanno, e c'è un regalo per te!»",
+        "Domani? Ma il mio compleanno è oggi!"
+      ],
+      "english": [
+        "“For you? No, not today,” says Lidia.",
+        "“But tomorrow, yes, Dad!” says Piero. “Tomorrow's your birthday, and there's a present for you!”",
+        "Tomorrow? But my birthday is today!"
+      ],
+      "choices": [
+        {
+          "english": "Tell them no, it's today.",
+          "answers": [
+            "No, è oggi.",
+            "No, il mio compleanno è oggi.",
+            "No, è oggi il mio compleanno."
+          ],
+          "to": "insist"
+        },
+        {
+          "english": "Ask what present it is.",
+          "answers": [
+            "Che regalo è?",
+            "E che regalo è?"
+          ],
+          "to": "what"
+        }
+      ]
+    },
+    {
+      "id": "what",
+      "text": [
+        "«No, papà, oggi no!» dice Piero. «È per domani!»",
+        "Ma ora qui con noi c'è un cane. E noi non abbiamo un cane!",
+        "«Oh no!» dice Lidia. «Non adesso! Era per domani!»"
+      ],
+      "english": [
+        "“No, Dad, not today!” says Piero. “It's for tomorrow!”",
+        "But now there's a dog here with us. And we don't have a dog!",
+        "“Oh no!” says Lidia. “Not now! It was for tomorrow!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask if the dog is for you.",
+          "answers": [
+            "Il cane è per me?",
+            "È per me il cane?",
+            "Questo cane è per me?"
+          ],
+          "to": "forme"
+        },
+        {
+          "english": "Pretend that you don't know anything: “I don't know anything.”",
+          "answers": [
+            "Io non so niente.",
+            "Non so niente."
+          ],
+          "to": "pretend"
+        }
+      ]
+    },
+    {
+      "id": "insist",
+      "text": [
+        "«Ma no, oggi è… Oh no, è vero!» dice Lidia. «È oggi! E non è pronto niente!»",
+        "«Ma il regalo c'è, mamma!» dice Piero.",
+        "E ora Piero è qui con un cane!",
+        "«È per te, papà! Lo vuoi?»"
+      ],
+      "english": [
+        "“No, today is… Oh no, it's true!” says Lidia. “It's today! And nothing's ready!”",
+        "“But we have the present, Mom!” says Piero.",
+        "And now Piero is here with a dog!",
+        "“It's for you, Dad! Do you want it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you want it.",
+          "answers": [
+            "Sì, lo voglio."
+          ],
+          "to": "keep"
+        },
+        {
+          "english": "Tell him no, you don't want a dog.",
+          "answers": [
+            "No, non voglio un cane.",
+            "Non voglio un cane."
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "forme",
+      "text": [
+        "«Sì, papà, è il tuo regalo» dice Piero. «Ma è per domani. Oggi non è il tuo compleanno!»"
+      ],
+      "english": [
+        "“Yes, Dad, it's your present,” says Piero. “But it's for tomorrow. Today isn't your birthday!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that your birthday is today.",
+          "answers": [
+            "Il mio compleanno è oggi.",
+            "No, il mio compleanno è oggi.",
+            "Ma il mio compleanno è oggi."
+          ],
+          "to": "insist2"
+        },
+        {
+          "english": "Tell him that you want it tomorrow, then.",
+          "answers": [
+            "Allora lo voglio domani.",
+            "Allora il regalo lo voglio domani."
+          ],
+          "to": "tomorrow"
+        }
+      ]
+    },
+    {
+      "id": "insist2",
+      "text": [
+        "«Ma no, oggi è… Oh no, è vero!» dice Lidia. «È oggi! E non è pronto niente!»",
+        "«Ma il cane è già qui, mamma!» dice Piero. «Papà, lo vuoi adesso?»"
+      ],
+      "english": [
+        "“No, today is… Oh no, it's true!” says Lidia. “It's today! And nothing's ready!”",
+        "“But the dog's already here, Mom!” says Piero. “Dad, do you want it now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you want it.",
+          "answers": [
+            "Sì, lo voglio."
+          ],
+          "to": "keep"
+        },
+        {
+          "english": "Tell him no, you don't want a dog.",
+          "answers": [
+            "No, non voglio un cane.",
+            "Non voglio un cane."
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "keep",
+      "text": [
+        "E così adesso ho un cane!",
+        "«E domani?» dice Piero. «Domani cosa c'è per papà?»",
+        "«Niente, Piero» dico io. «Domani non è più il mio compleanno».",
+        "«Ma il cane c'è anche domani!» dice Piero."
+      ],
+      "english": [
+        "And so now I have a dog!",
+        "“And tomorrow?” says Piero. “What is there for Dad tomorrow?”",
+        "“Nothing, Piero,” I say. “Tomorrow it isn't my birthday anymore.”",
+        "“But the dog will still be here tomorrow!” says Piero."
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "«No?» dice Piero. «Allora lo voglio io!»",
+        "«Ma è il regalo di papà!» dice Lidia.",
+        "«Papà non lo vuole, mamma! E io sì!»",
+        "E così oggi è il mio compleanno, ma il regalo è per Piero."
+      ],
+      "english": [
+        "“No?” says Piero. “Then I want it!”",
+        "“But it's Dad's present!” says Lidia.",
+        "“Dad doesn't want it, Mom! And I do!”",
+        "And so today is my birthday, but the present is for Piero."
+      ]
+    },
+    {
+      "id": "tomorrow",
+      "text": [
+        "«Bene!» dice Piero. «Allora oggi il cane è con me, e domani è con te!»",
+        "E ora è già domani.",
+        "«Adesso il cane è per te, papà!» dice Piero.",
+        "Il mio compleanno era ieri. Ma adesso ho il mio regalo: un cane tutto per me!"
+      ],
+      "english": [
+        "“Good!” says Piero. “Then the dog's with me today, and tomorrow he's with you!”",
+        "And now it's tomorrow already.",
+        "“Now the dog's for you, Dad!” says Piero.",
+        "My birthday was yesterday. But now I have my present: a dog all to myself!"
+      ]
+    },
+    {
+      "id": "pretend",
+      "text": [
+        "«Bene!» dice Piero. «Perché è per domani!»",
+        "E ora è già domani.",
+        "«Papà, oggi è il tuo compleanno, e questo è per te!» dice Piero.",
+        "«Un cane? Per me? Davvero?» dico io.",
+        "Il mio compleanno era ieri. Ma ora ho un cane, e non dico niente."
+      ],
+      "english": [
+        "“Good!” says Piero. “Because it's for tomorrow!”",
+        "And now it's tomorrow already.",
+        "“Dad, today's your birthday, and this is for you!” says Piero.",
+        "“A dog? For me? Really?” I say.",
+        "My birthday was yesterday. But now I have a dog, and I don't say anything."
+      ]
+    }
+  ]
+}

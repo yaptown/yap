@@ -1,0 +1,376 @@
+{
+  "language": "tha",
+  "grams": 300,
+  "choice_grams": 300,
+  "title": "ไปทางไหน",
+  "title_english": "Which Way?",
+  "genre": "comedy",
+  "names": [
+    "เดช"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "ทางไหน",
+        "ทาง",
+        "ทางนี้",
+        "ทางนั้น"
+      ],
+      "english": "which way (ทาง: way; ทางนี้: this way; ทางนั้น: that way)"
+    },
+    {
+      "forms": [
+        "หลงทาง"
+      ],
+      "english": "to be lost, to lose your way"
+    },
+    {
+      "forms": [
+        "วัด"
+      ],
+      "english": "temple"
+    },
+    {
+      "forms": [
+        "ขอบคุณ"
+      ],
+      "english": "thank you"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "เพื่อนรอผมอยู่ที่วัด แต่ผมหลงทาง ไม่รู้ว่าวัดอยู่ทางไหน",
+        "มีพี่คนหนึ่งเดินมา “หลงทางเหรอ ถามพี่เดชได้เลย พี่รู้ทุกอย่าง”"
+      ],
+      "english": [
+        "My friend is waiting for me at the temple. But I'm lost. I don't know which way the temple is.",
+        "A man a little older than me walks up. “Are you lost? Just ask me, Det. I know everything.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him which way the temple is.",
+          "answers": [
+            "วัดอยู่ทางไหนครับ",
+            "วัดไปทางไหนครับ",
+            "ไปวัดทางไหนครับ"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Ask him if he's from here.",
+          "answers": [
+            "พี่เป็นคนที่นี่เหรอครับ",
+            "พี่เป็นคนที่นี่ไหมครับ",
+            "พี่เป็นคนที่นี่หรือเปล่าครับ"
+          ],
+          "to": "local"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "“วัดเหรอ… วัด… อยู่ทางนี้! เดินไปเลย เดี๋ยวก็เจอ”",
+        "ผมว่าพี่เดชไม่รู้หรอก แต่เขาไม่อยากบอกว่าไม่รู้"
+      ],
+      "english": [
+        "“The temple? The temple… It's this way! Just keep walking, you'll find it.”",
+        "I don't think Det knows. But he doesn't want to say that he doesn't know."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you'll go this way.",
+          "answers": [
+            "งั้นผมไปทางนี้นะครับ",
+            "ผมจะไปทางนี้ครับ",
+            "ผมไปทางนี้นะครับ"
+          ],
+          "to": "walk"
+        },
+        {
+          "english": "Ask him if he really knows.",
+          "answers": [
+            "พี่รู้จริงๆ เหรอครับ",
+            "พี่รู้จริงๆ หรือเปล่าครับ",
+            "พี่รู้ทางจริงๆ เหรอครับ"
+          ],
+          "to": "really"
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "text": [
+        "“เป็นสิ! บ้านพี่อยู่ที่นี่ จะไปไหนล่ะ”",
+        "“ไปวัดครับ”",
+        "“วัดเหรอ… วัด… อยู่ทางนี้! เดินไปเลย เดี๋ยวก็เจอ”",
+        "ผมว่าพี่เดชไม่รู้หรอก แต่เขาไม่อยากบอกว่าไม่รู้"
+      ],
+      "english": [
+        "“Of course I am! My house is here. Where are you going?”",
+        "“To the temple.”",
+        "“The temple? The temple… It's this way! Just keep walking, you'll find it.”",
+        "I don't think Det knows. But he doesn't want to say that he doesn't know."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you'll go this way.",
+          "answers": [
+            "งั้นผมไปทางนี้นะครับ",
+            "ผมจะไปทางนี้ครับ",
+            "ผมไปทางนี้นะครับ"
+          ],
+          "to": "walk"
+        },
+        {
+          "english": "Ask him if he really knows.",
+          "answers": [
+            "พี่รู้จริงๆ เหรอครับ",
+            "พี่รู้จริงๆ หรือเปล่าครับ",
+            "พี่รู้ทางจริงๆ เหรอครับ"
+          ],
+          "to": "really"
+        }
+      ]
+    },
+    {
+      "id": "walk",
+      "text": [
+        "ผมเดินไปทางนี้ เดินไป เดินไปอีก แล้วก็เดินไปอีก แต่ไม่เจอวัดเลย",
+        "ผมก็เลยเดินกลับมา พี่เดชยังไม่ไปไหน",
+        "“เจอวัดไหม”",
+        "“ไม่เจอครับ”",
+        "“งั้นก็ต้องอยู่ทางนั้น เดินไปเลย เดี๋ยวก็เจอ”"
+      ],
+      "english": [
+        "I go this way. I walk, and walk some more, and walk some more. But I don't find any temple.",
+        "So I walk back. Det hasn't gone anywhere.",
+        "“Did you find the temple?”",
+        "“No.”",
+        "“Then it must be that way. Just keep walking, you'll find it.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him to go with you.",
+          "answers": [
+            "พี่ไปกับผมได้ไหมครับ",
+            "ไปกับผมได้ไหมครับ",
+            "พี่ไปด้วยได้ไหมครับ"
+          ],
+          "to": "car"
+        },
+        {
+          "english": "Tell him that you'll ask someone else.",
+          "answers": [
+            "ผมจะถามคนอื่นครับ",
+            "งั้นผมจะไปถามคนอื่นครับ",
+            "ผมไปถามคนอื่นนะครับ"
+          ],
+          "to": "other"
+        },
+        {
+          "english": "Tell him that if he doesn't know, he can say so.",
+          "answers": [
+            "ถ้าไม่รู้ ก็บอกได้นะครับ",
+            "ถ้าพี่ไม่รู้ ก็บอกผมได้นะครับ",
+            "ไม่รู้ก็บอกได้นะครับ"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "really",
+      "text": [
+        "“รู้สิ! พี่ไม่เคยหลงทางเลยนะ วัดอยู่ทางนี้แน่ๆ”",
+        "พี่เดชดูทางนี้ แล้วก็ดูทางนั้น",
+        "“หรือว่าอยู่ทางนั้นนะ…”"
+      ],
+      "english": [
+        "“Of course I know! I've never been lost. The temple is this way for sure.”",
+        "Det looks this way, and then he looks that way.",
+        "“Or is it that way…”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him to go with you.",
+          "answers": [
+            "พี่ไปกับผมได้ไหมครับ",
+            "ไปกับผมได้ไหมครับ",
+            "พี่ไปด้วยได้ไหมครับ"
+          ],
+          "to": "car"
+        },
+        {
+          "english": "Tell him that you'll ask someone else.",
+          "answers": [
+            "ผมจะถามคนอื่นครับ",
+            "งั้นผมจะไปถามคนอื่นครับ",
+            "ผมไปถามคนอื่นนะครับ"
+          ],
+          "to": "other"
+        },
+        {
+          "english": "Tell him that if he doesn't know, he can say so.",
+          "answers": [
+            "ถ้าไม่รู้ ก็บอกได้นะครับ",
+            "ถ้าพี่ไม่รู้ ก็บอกผมได้นะครับ",
+            "ไม่รู้ก็บอกได้นะครับ"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "car",
+      "text": [
+        "“ได้เลย! ไปรถพี่สิ”",
+        "เราไปทางนี้ แล้วก็ไปทางนั้น แล้วก็กลับมาทางนี้อีก",
+        "“พี่ครับ ทางนี้เรามาแล้วนะครับ”",
+        "“เหรอ พี่ว่าไม่ใช่นะ ไปอีกหน่อย เดี๋ยวก็เจอ”"
+      ],
+      "english": [
+        "“Sure! Let's take my car.”",
+        "We go this way, and then we go that way, and then we come back this way again.",
+        "“We've already been this way.”",
+        "“Have we? I don't think so. A bit further, and we'll find it.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if you're lost.",
+          "answers": [
+            "เราหลงทางใช่ไหมครับ",
+            "เราหลงทางหรือเปล่าครับ",
+            "เราหลงทางแล้วใช่ไหมครับ"
+          ],
+          "to": "lost"
+        },
+        {
+          "english": "Tell him OK, a bit further.",
+          "answers": [
+            "ได้ครับ ไปอีกหน่อย",
+            "ก็ได้ครับ ไปอีกหน่อย",
+            "ครับ ไปอีกหน่อยก็ได้"
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "lost",
+      "text": [
+        "“ไม่ได้หลงทาง พี่แค่… ก็ได้ เราหลงทางแล้ว จริงๆ แล้วพี่ไม่รู้ว่าวัดอยู่ทางไหน”",
+        "แล้วพี่เดชก็ไปถามคนอื่น “เราหลงทางครับ วัดไปทางไหนครับ”",
+        "คนนั้นรู้ทาง เราก็เลยเจอวัด เพื่อนผมยังรออยู่",
+        "“ขอบคุณครับพี่”",
+        "“เห็นไหม พี่บอกแล้ว เดี๋ยวก็เจอ!”"
+      ],
+      "english": [
+        "“We're not lost. I just… All right, we're lost. Actually, I don't know which way the temple is.”",
+        "Then Det goes and asks someone else, “We're lost. Which way is the temple?”",
+        "That person knows the way, so we find the temple. My friend is still waiting.",
+        "“Thank you.”",
+        "“You see? I told you we'd find it!”"
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "เราไปอีกหน่อย “นี่ไง! ทางนี้พี่รู้!”",
+        "แต่เราไม่เจอวัด เจอแต่บ้าน",
+        "“พี่ครับ นี่ไม่ใช่วัดนะครับ”",
+        "“ไม่ใช่วัดหรอก นี่บ้านพี่ จริงๆ แล้วพี่รู้แค่ทางกลับบ้าน”",
+        "ตอนนี้ผมกินน้ำอยู่ที่บ้านพี่เดช แต่เพื่อนยังรอผมอยู่ที่วัด"
+      ],
+      "english": [
+        "We go a bit further. “Here! I know this way!”",
+        "But we don't find the temple. We only find a house.",
+        "“This isn't the temple.”",
+        "“No, it isn't. It's my house. Actually, the only way I know is the way home.”",
+        "Now I'm having some water at Det's house. But my friend is still waiting for me at the temple."
+      ]
+    },
+    {
+      "id": "other",
+      "text": [
+        "ผมไปถามคนอื่น พี่เดชก็มาด้วย",
+        "“วัดเหรอ ที่นี่ไม่มีวัดนะ” คนนั้นบอก",
+        "“มีสิ!” พี่เดชบอก",
+        "“ไม่มี!”",
+        "“มี!”",
+        "แล้วเพื่อนผมก็เดินมา “หลงทางใช่ไหม วัดอยู่ทางนี้ ไปกันเถอะ”",
+        "“เห็นไหม มีวัด! พี่รู้ทุกอย่าง!” พี่เดชบอก"
+      ],
+      "english": [
+        "I go and ask someone else. Det comes along too.",
+        "“A temple? There's no temple here,” that person says.",
+        "“Yes, there is!” says Det.",
+        "“No, there isn't!”",
+        "“Yes, there is!”",
+        "Then my friend walks up. “You got lost, right? The temple is this way. Let's go.”",
+        "“You see? There is a temple! I know everything!” says Det."
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "“ก็ได้… พี่ไม่รู้หรอก แต่พี่อยากช่วย ก็เลยไม่ได้บอกว่าไม่รู้”"
+      ],
+      "english": [
+        "“All right… I don't know. But I wanted to help, so I didn't say that I don't know.”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest going together to ask someone else.",
+          "answers": [
+            "ไปถามคนอื่นด้วยกันไหมครับ",
+            "เราไปถามคนอื่นกันเถอะครับ",
+            "งั้นเราไปถามคนอื่นด้วยกันนะครับ"
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Thank him and say that you'll go and ask someone else.",
+          "answers": [
+            "ขอบคุณครับ ผมจะไปถามคนอื่น",
+            "ขอบคุณครับพี่ ผมไปถามคนอื่นนะครับ",
+            "ขอบคุณครับ งั้นผมไปถามคนอื่นนะครับ"
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "เราไปถามคนอื่นด้วยกัน",
+        "“วัดเหรอ… วัด… อยู่ทางนั้น! เดินไปเลย เดี๋ยวก็เจอ”",
+        "“คนนี้ก็ไม่รู้เหมือนกัน” พี่เดชบอกผม “พี่ดูก็รู้”",
+        "เราก็เลยไปถามอีกคน คนนี้รู้ทางจริงๆ แล้วเราก็เจอวัด"
+      ],
+      "english": [
+        "We go and ask someone else together.",
+        "“The temple? The temple… It's that way! Just keep walking, you'll find it.”",
+        "“This one doesn't know either,” Det tells me. “I can tell just by looking.”",
+        "So we go and ask another person. This one really knows the way, and we find the temple."
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "“ได้ๆ เดี๋ยวก็เจอ!”",
+        "ผมไปถามคนอื่น คนนี้รู้ทางจริงๆ แล้วผมก็เจอวัด",
+        "“หลงทางเหรอ ทำไมไม่ถามใครล่ะ” เพื่อนถาม",
+        "“ถามพี่คนหนึ่งแล้ว เขาบอกว่ารู้ทุกอย่าง แต่เขาไม่รู้ทางไปวัด”"
+      ],
+      "english": [
+        "“OK, OK. You'll find it!”",
+        "I go and ask someone else. This one really knows the way, and I find the temple.",
+        "“Did you get lost? Why didn't you ask anyone?” my friend asks.",
+        "“I did ask one man. He said he knew everything. But he didn't know the way to the temple.”"
+      ]
+    }
+  ]
+}

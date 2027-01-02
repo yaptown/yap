@@ -1,0 +1,620 @@
+{
+  "language": "por",
+  "grams": 5000,
+  "choice_grams": 2500,
+  "title": "O farol",
+  "title_english": "The Lighthouse",
+  "genre": "drama",
+  "names": [
+    "Amadeu",
+    "Inácio"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "farol"
+      ],
+      "english": "lighthouse"
+    },
+    {
+      "forms": [
+        "máquina"
+      ],
+      "english": "machine"
+    },
+    {
+      "forms": [
+        "lâmpada"
+      ],
+      "english": "lamp"
+    },
+    {
+      "forms": [
+        "barco"
+      ],
+      "english": "boat"
+    },
+    {
+      "forms": [
+        "levando"
+      ],
+      "english": "carrying, taking"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "inicio",
+      "text": [
+        "O meu nome é Inácio. O Amadeu trabalha neste farol há mais de vinte anos, e eu, há dez. Amanhã a gente vai embora para sempre.",
+        "O farol fica no meio do mar. O governo comprou uma máquina que faz o nosso trabalho sozinha, e ninguém mais precisa de nós. Amanhã cedo, a nossa chefe vem nos buscar.",
+        "Hoje está chovendo muito. Às dez da noite, a máquina tem um problema, e o farol fica escuro.",
+        "— Alô, farol! — diz um homem no rádio. — Estou num barco com o meu filho, e não estou vendo a luz! Onde está o farol?",
+        "O mar está muito forte. Se o barco bater no farol, os dois podem morrer."
+      ],
+      "english": [
+        "My name is Inácio. Amadeu has worked in this lighthouse for more than twenty years, and I’ve worked here for ten. Tomorrow we’re leaving for good.",
+        "The lighthouse is in the middle of the sea. The government bought a machine that does our work by itself, and nobody needs us anymore. Early tomorrow, our boss is coming to get us.",
+        "It’s raining hard today. At ten at night, the machine has a problem, and the lighthouse goes dark.",
+        "“Hello, lighthouse!” says a man on the radio. “I’m on a boat with my son, and I can’t see the light! Where’s the lighthouse?”",
+        "The sea is very rough. If the boat hits the lighthouse, the two of them could die."
+      ],
+      "choices": [
+        {
+          "english": "Tell the man to stop the boat.",
+          "answers": [
+            "Pare o barco!",
+            "Para o barco!",
+            "O senhor tem que parar o barco."
+          ],
+          "to": "para"
+        },
+        {
+          "english": "Ask Amadeu what you two can do.",
+          "answers": [
+            "Amadeu, o que a gente pode fazer?",
+            "O que a gente faz, Amadeu?",
+            "O que podemos fazer?"
+          ],
+          "to": "amadeu"
+        }
+      ]
+    },
+    {
+      "id": "para",
+      "text": [
+        "— Está bem, o barco não está mais andando — diz o homem no rádio. — Mas o mar está muito forte e está me levando para o farol. Eu preciso da luz!",
+        "— Amadeu, podemos usar a lâmpada antiga? — digo.",
+        "— Ela ainda funciona. Mas o governo vai vender a lâmpada para um hotel. Ela está na sala lá embaixo, a porta está fechada, e nós não temos a chave.",
+        "— A gente pode quebrar a porta.",
+        "— Pode. Mas a chefe disse que, se alguém entrar lá, nós dois vamos ficar sem o nosso dinheiro.",
+        "Amanhã, o governo vai nos dar o dinheiro de um ano de trabalho. A gente não tem mais nada.",
+        "— Também podemos abrir a máquina e procurar o problema — diz Amadeu. — Mas isso vai demorar."
+      ],
+      "english": [
+        "“All right, the boat isn’t moving anymore,” says the man on the radio. “But the sea is very strong, and it’s carrying me towards the lighthouse. I need the light!”",
+        "“Amadeu, can we use the old lamp?” I say.",
+        "“It still works. But the government is going to sell the lamp to a hotel. It’s in the room downstairs, the door is locked, and we don’t have the key.”",
+        "“We can break down the door.”",
+        "“We can. But the boss said that if anyone goes in there, we’ll both be left without our money.”",
+        "Tomorrow, the government is going to give us a year’s pay. We don’t have anything else.",
+        "“We can also open the machine and look for the problem,” says Amadeu. “But that’s going to take a while.”"
+      ],
+      "choices": [
+        {
+          "english": "Say you're going to get the old lamp.",
+          "answers": [
+            "Vou buscar a lâmpada.",
+            "Vou pegar a lâmpada.",
+            "Vamos buscar a lâmpada."
+          ],
+          "to": "porta"
+        },
+        {
+          "english": "Say you're going to open the machine.",
+          "answers": [
+            "Vou abrir a máquina.",
+            "Vamos abrir a máquina."
+          ],
+          "to": "maquina"
+        }
+      ]
+    },
+    {
+      "id": "amadeu",
+      "text": [
+        "— A lâmpada antiga ainda funciona — diz Amadeu. — Mas o governo vai vender a lâmpada para um hotel. Ela está na sala lá embaixo, a porta está fechada, e nós não temos a chave.",
+        "— A gente pode quebrar a porta.",
+        "— Pode. Mas a chefe disse que, se alguém entrar lá, nós dois vamos ficar sem o nosso dinheiro.",
+        "Amanhã, o governo vai nos dar o dinheiro de um ano de trabalho. A gente não tem mais nada.",
+        "— Também podemos abrir a máquina e procurar o problema — diz Amadeu. — Mas isso vai demorar.",
+        "— Vocês estão me ouvindo? — diz o homem no rádio. — O mar está muito forte e está me levando para o farol! Eu preciso da luz!"
+      ],
+      "english": [
+        "“The old lamp still works,” says Amadeu. “But the government is going to sell the lamp to a hotel. It’s in the room downstairs, the door is locked, and we don’t have the key.”",
+        "“We can break down the door.”",
+        "“We can. But the boss said that if anyone goes in there, we’ll both be left without our money.”",
+        "Tomorrow, the government is going to give us a year’s pay. We don’t have anything else.",
+        "“We can also open the machine and look for the problem,” says Amadeu. “But that’s going to take a while.”",
+        "“Can you hear me?” says the man on the radio. “The sea is very strong, and it’s carrying me towards the lighthouse! I need the light!”"
+      ],
+      "choices": [
+        {
+          "english": "Say you're going to get the old lamp.",
+          "answers": [
+            "Vou buscar a lâmpada.",
+            "Vou pegar a lâmpada.",
+            "Vamos buscar a lâmpada."
+          ],
+          "to": "porta"
+        },
+        {
+          "english": "Say you're going to open the machine.",
+          "answers": [
+            "Vou abrir a máquina.",
+            "Vamos abrir a máquina."
+          ],
+          "to": "maquina"
+        }
+      ]
+    },
+    {
+      "id": "maquina",
+      "text": [
+        "A gente abre a máquina. Ela está cheia de água.",
+        "— Foi a chuva — diz Amadeu. — A lâmpada antiga nunca teve esse problema.",
+        "Ele tira o casaco e começa a limpar a máquina com ele.",
+        "— Quanto tempo vai demorar? — digo.",
+        "— Uma hora, talvez mais.",
+        "Então o homem fala outra vez no rádio:",
+        "— Estou ouvindo o mar bater no farol! Está muito perto!",
+        "O Amadeu conhece o mar muito bem. Mesmo sem luz, ele sabe o que fazer."
+      ],
+      "english": [
+        "We open the machine. It’s full of water.",
+        "“It was the rain,” says Amadeu. “The old lamp never had this problem.”",
+        "He takes off his coat and starts to clean the machine with it.",
+        "“How long is it going to take?” I say.",
+        "“An hour, maybe more.”",
+        "Then the man speaks on the radio again:",
+        "“I can hear the sea hitting the lighthouse! It’s very close!”",
+        "Amadeu knows the sea very well. Even without the light, he knows what to do."
+      ],
+      "choices": [
+        {
+          "english": "Ask Amadeu to talk to the man.",
+          "answers": [
+            "Amadeu, fala com ele.",
+            "Fala com ele, Amadeu.",
+            "Amadeu, você tem que falar com ele."
+          ],
+          "to": "guia"
+        },
+        {
+          "english": "Tell the man to wait one hour.",
+          "answers": [
+            "Espere uma hora.",
+            "O senhor tem que esperar uma hora.",
+            "Espera uma hora."
+          ],
+          "to": "batida"
+        },
+        {
+          "english": "Say you're going to get the old lamp after all.",
+          "answers": [
+            "Então vou buscar a lâmpada.",
+            "Vou buscar a lâmpada.",
+            "Vou pegar a lâmpada."
+          ],
+          "to": "porta2"
+        }
+      ]
+    },
+    {
+      "id": "porta",
+      "text": [
+        "A porta é velha, mas é forte. A gente bate nela dez, vinte vezes. Finalmente, ela abre.",
+        "A lâmpada é enorme, e não é fácil subir com ela.",
+        "— Deixa comigo — diz Amadeu, já lá em cima. Ele fez isso toda noite, por mais de vinte anos. E a luz volta.",
+        "— Estou vendo a luz! — diz o homem no rádio. — Agora eu sei onde está o farol! Vou para longe daqui!",
+        "A gente passa a noite toda ao lado da lâmpada. Enquanto isso, o Amadeu tenta limpar a máquina com o casaco dele. Ela está cheia de água, e a chuva não para.",
+        "De manhã cedo, a chefe chega. Ela vê a porta e pergunta:",
+        "— Quem fez isso? E por quê?"
+      ],
+      "english": [
+        "The door is old, but it’s strong. We hit it ten, twenty times. In the end, it opens.",
+        "The lamp is enormous, and it isn’t easy to go up with it.",
+        "“Leave it to me,” says Amadeu, once we’re at the top. He did this every night, for more than twenty years. And the light comes back.",
+        "“I can see the light!” says the man on the radio. “Now I know where the lighthouse is! I’m getting far away from here!”",
+        "We spend the whole night beside the lamp. Meanwhile, Amadeu tries to clean the machine with his coat. It’s full of water, and the rain doesn’t stop.",
+        "Early in the morning, the boss arrives. She sees the door and asks:",
+        "“Who did this? And why?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that the machine doesn't work.",
+          "answers": [
+            "A máquina não funciona.",
+            "Essa máquina não funciona."
+          ],
+          "to": "manha_maquina"
+        },
+        {
+          "english": "Tell her that there was a boat out there.",
+          "answers": [
+            "Tinha um barco lá fora.",
+            "Havia um barco lá fora."
+          ],
+          "to": "manha_barco"
+        }
+      ]
+    },
+    {
+      "id": "porta2",
+      "text": [
+        "A porta é velha, mas é forte. A gente bate nela dez, vinte vezes. Finalmente, ela abre.",
+        "A lâmpada é enorme, e não é fácil subir com ela.",
+        "— Deixa comigo — diz Amadeu, já lá em cima. Ele fez isso toda noite, por mais de vinte anos. E a luz volta.",
+        "— Estou vendo a luz! — diz o homem no rádio. — Agora eu sei onde está o farol! Vou para longe daqui!",
+        "A gente passa a noite toda ao lado da lâmpada. A chuva não para, e a máquina ainda está cheia de água.",
+        "De manhã cedo, a chefe chega. Ela vê a porta e pergunta:",
+        "— Quem fez isso? E por quê?"
+      ],
+      "english": [
+        "The door is old, but it’s strong. We hit it ten, twenty times. In the end, it opens.",
+        "The lamp is enormous, and it isn’t easy to go up with it.",
+        "“Leave it to me,” says Amadeu, once we’re at the top. He did this every night, for more than twenty years. And the light comes back.",
+        "“I can see the light!” says the man on the radio. “Now I know where the lighthouse is! I’m getting far away from here!”",
+        "We spend the whole night beside the lamp. The rain doesn’t stop, and the machine is still full of water.",
+        "Early in the morning, the boss arrives. She sees the door and asks:",
+        "“Who did this? And why?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that the machine doesn't work.",
+          "answers": [
+            "A máquina não funciona.",
+            "Essa máquina não funciona."
+          ],
+          "to": "manha_maquina"
+        },
+        {
+          "english": "Tell her that there was a boat out there.",
+          "answers": [
+            "Tinha um barco lá fora.",
+            "Havia um barco lá fora."
+          ],
+          "to": "manha_barco"
+        }
+      ]
+    },
+    {
+      "id": "manha_maquina",
+      "text": [
+        "— A máquina é nova! — diz ela. — O que vocês queriam com a lâmpada?",
+        "— Ontem à noite, tinha um barco muito perto daqui — digo. — Um homem e o filho dele. A gente precisava da luz.",
+        "Ela abre a máquina e vê que ainda tem água dentro.",
+        "— Está bem — diz ela. — Vocês vão receber o dinheiro. Vou pedir para alguém consertar a máquina, mas a lâmpada fica aqui também. O hotel pode comprar outra.",
+        "Depois, ela pensa um pouco.",
+        "— Alguém precisa ficar aqui para cuidar da luz — diz ela. — Mas só posso pagar uma pessoa. Quem vai ser?",
+        "O Amadeu não diz nada. Eu sei que ele não quer ir embora. Eu também não quero."
+      ],
+      "english": [
+        "“The machine is new!” she says. “What did you want with the lamp?”",
+        "“Last night, there was a boat very near here,” I say. “A man and his son. We needed the light.”",
+        "She opens the machine and sees that there’s still water inside.",
+        "“All right,” she says. “You’ll get the money. I’m going to ask someone to fix the machine, but the lamp is staying here too. The hotel can buy another one.”",
+        "Then she thinks for a bit.",
+        "“Somebody needs to stay here to look after the light,” she says. “But I can only pay one person. Who’s it going to be?”",
+        "Amadeu says nothing. I know he doesn’t want to leave. Neither do I."
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to stay.",
+          "answers": [
+            "Eu quero ficar.",
+            "Eu vou ficar.",
+            "Eu vou ficar aqui."
+          ],
+          "to": "fim_eu"
+        },
+        {
+          "english": "Say that Amadeu is going to stay.",
+          "answers": [
+            "O Amadeu vai ficar.",
+            "O Amadeu fica."
+          ],
+          "to": "fim_amadeu"
+        },
+        {
+          "english": "Say that you're both going to stay.",
+          "answers": [
+            "Nós dois vamos ficar.",
+            "Vamos ficar os dois."
+          ],
+          "to": "fim_dois"
+        }
+      ]
+    },
+    {
+      "id": "manha_barco",
+      "text": [
+        "— Um barco? — diz ela.",
+        "— Um homem e o filho dele, muito perto daqui — digo. — A máquina teve um problema, e a gente precisava da luz.",
+        "Ela abre a máquina e vê que ainda tem água dentro.",
+        "— Está bem — diz ela. — Vocês vão receber o dinheiro. Vou pedir para alguém consertar a máquina, mas a lâmpada fica aqui também. O hotel pode comprar outra.",
+        "Depois, ela pensa um pouco.",
+        "— Alguém precisa ficar aqui para cuidar da luz — diz ela. — Mas só posso pagar uma pessoa. Quem vai ser?",
+        "O Amadeu não diz nada. Eu sei que ele não quer ir embora. Eu também não quero."
+      ],
+      "english": [
+        "“A boat?” she says.",
+        "“A man and his son, very near here,” I say. “The machine had a problem, and we needed the light.”",
+        "She opens the machine and sees that there’s still water inside.",
+        "“All right,” she says. “You’ll get the money. I’m going to ask someone to fix the machine, but the lamp is staying here too. The hotel can buy another one.”",
+        "Then she thinks for a bit.",
+        "“Somebody needs to stay here to look after the light,” she says. “But I can only pay one person. Who’s it going to be?”",
+        "Amadeu says nothing. I know he doesn’t want to leave. Neither do I."
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to stay.",
+          "answers": [
+            "Eu quero ficar.",
+            "Eu vou ficar.",
+            "Eu vou ficar aqui."
+          ],
+          "to": "fim_eu"
+        },
+        {
+          "english": "Say that Amadeu is going to stay.",
+          "answers": [
+            "O Amadeu vai ficar.",
+            "O Amadeu fica."
+          ],
+          "to": "fim_amadeu"
+        },
+        {
+          "english": "Say that you're both going to stay.",
+          "answers": [
+            "Nós dois vamos ficar.",
+            "Vamos ficar os dois."
+          ],
+          "to": "fim_dois"
+        }
+      ]
+    },
+    {
+      "id": "guia",
+      "text": [
+        "O Amadeu pega o rádio.",
+        "— Fique calmo — diz ele. — O senhor está ouvindo o mar bater no farol à esquerda ou à direita?",
+        "— À direita!",
+        "— Então vá para longe do barulho, bem devagar. E agora?",
+        "— Agora o barulho está atrás de mim.",
+        "— Muito bem. Agora o mar vai levar o senhor para longe de nós. É só esperar a luz.",
+        "O Amadeu conversa com ele durante uma hora, enquanto eu trabalho na máquina. Finalmente, a chuva para, e a luz volta.",
+        "— Estou vendo a luz! Obrigado, farol! — diz o homem. — Nunca vou esquecer a voz do senhor.",
+        "De manhã cedo, a chefe chega com o nosso dinheiro.",
+        "— Tudo certo com a máquina? — pergunta ela."
+      ],
+      "english": [
+        "Amadeu picks up the radio.",
+        "“Stay calm,” he says. “Do you hear the sea hitting the lighthouse on the left or on the right?”",
+        "“On the right!”",
+        "“Then go away from the noise, nice and slow. And now?”",
+        "“Now the noise is behind me.”",
+        "“Very good. Now the sea will carry you away from us. You just have to wait for the light.”",
+        "Amadeu talks with him for an hour, while I work on the machine. At last, the rain stops, and the light comes back.",
+        "“I can see the light! Thank you, lighthouse!” says the man. “I’ll never forget your voice.”",
+        "Early in the morning, the boss arrives with our money.",
+        "“Everything all right with the machine?” she asks."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that the machine had a problem.",
+          "answers": [
+            "A máquina teve um problema.",
+            "Não, a máquina teve um problema."
+          ],
+          "to": "manha_guia"
+        },
+        {
+          "english": "Say yes, everything is fine.",
+          "answers": [
+            "Sim, está tudo bem.",
+            "Está tudo bem.",
+            "Sim, tudo certo."
+          ],
+          "to": "fim_adeus"
+        }
+      ]
+    },
+    {
+      "id": "manha_guia",
+      "text": [
+        "Eu falo da chuva, da máquina cheia de água, do homem e do filho dele. E digo que o Amadeu ajudou os dois pelo rádio.",
+        "— Nenhuma máquina faz isso — diz ela.",
+        "Ela pensa um pouco.",
+        "— Alguém precisa ficar aqui — diz ela. — Mas só posso pagar uma pessoa. Quem vai ser?",
+        "O Amadeu não diz nada. Eu sei que ele não quer ir embora. Eu também não quero."
+      ],
+      "english": [
+        "I tell her about the rain, the machine full of water, the man and his son. And I say that Amadeu helped the two of them over the radio.",
+        "“No machine can do that,” she says.",
+        "She thinks for a bit.",
+        "“Somebody needs to stay here,” she says. “But I can only pay one person. Who’s it going to be?”",
+        "Amadeu says nothing. I know he doesn’t want to leave. Neither do I."
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to stay.",
+          "answers": [
+            "Eu quero ficar.",
+            "Eu vou ficar.",
+            "Eu vou ficar aqui."
+          ],
+          "to": "fim_eu"
+        },
+        {
+          "english": "Say that Amadeu is going to stay.",
+          "answers": [
+            "O Amadeu vai ficar.",
+            "O Amadeu fica."
+          ],
+          "to": "fim_amadeu"
+        },
+        {
+          "english": "Say that you're both going to stay.",
+          "answers": [
+            "Nós dois vamos ficar.",
+            "Vamos ficar os dois."
+          ],
+          "to": "fim_dois"
+        }
+      ]
+    },
+    {
+      "id": "batida",
+      "text": [
+        "— Uma hora? — diz o homem. — Eu não tenho uma hora!",
+        "E aí a gente escuta um barulho enorme. O barco bateu no farol.",
+        "A gente corre para fora e entra na água. Está muito frio, mas a gente tira o menino e o pai dele de lá. Ninguém morreu, mas o barco está no fundo do mar.",
+        "— Esse barco era o meu trabalho — diz o homem. — Era tudo o que a gente tinha.",
+        "De manhã cedo, a chefe chega com o nosso dinheiro. A máquina já está funcionando. A gente fala do barco, e ela diz que vai pedir uma máquina melhor.",
+        "O homem e o menino ainda estão aqui. Eles não têm nem dinheiro para comer."
+      ],
+      "english": [
+        "“An hour?” says the man. “I don’t have an hour!”",
+        "And then we hear an enormous noise. The boat has hit the lighthouse.",
+        "We run outside and go into the water. It’s very cold, but we get the boy and his father out of there. Nobody died, but the boat is at the bottom of the sea.",
+        "“That boat was my work,” says the man. “It was all we had.”",
+        "Early in the morning, the boss arrives with our money. The machine is working by now. We tell her about the boat, and she says she’s going to ask for a better machine.",
+        "The man and the boy are still here. They don’t even have money for food."
+      ],
+      "choices": [
+        {
+          "english": "Give the man your money.",
+          "answers": [
+            "O meu dinheiro é seu.",
+            "O senhor pode ficar com o meu dinheiro.",
+            "Vou dar o meu dinheiro para o senhor."
+          ],
+          "to": "fim_metade"
+        },
+        {
+          "english": "Just tell the man you're sorry.",
+          "answers": [
+            "Desculpe.",
+            "Sinto muito.",
+            "Eu sinto muito."
+          ],
+          "to": "fim_culpa"
+        }
+      ]
+    },
+    {
+      "id": "fim_eu",
+      "text": [
+        "— Eu fico — digo.",
+        "O Amadeu vai buscar as coisas dele. É só uma caixa pequena.",
+        "— Fica com o casaco — diz ele. — Você vai precisar dele quando a chuva entrar na máquina outra vez.",
+        "Ele vai morar na cidade, com a irmã. Eu fico no farol com a máquina.",
+        "Mas toda noite, às dez, alguém fala comigo no rádio:",
+        "— Alô, farol! Aqui é o Amadeu. Estou vendo a luz daqui. Está chovendo aí?"
+      ],
+      "english": [
+        "“I’ll stay,” I say.",
+        "Amadeu goes to get his things. It’s just one small box.",
+        "“Keep the coat,” he says. “You’ll need it when the rain gets into the machine again.”",
+        "He goes to live in the city, with his sister. I stay at the lighthouse with the machine.",
+        "But every night, at ten, someone talks to me on the radio:",
+        "“Hello, lighthouse! This is Amadeu. I can see the light from here. Is it raining over there?”"
+      ]
+    },
+    {
+      "id": "fim_amadeu",
+      "text": [
+        "— O Amadeu fica — digo. — Ninguém conhece este farol como ele.",
+        "O Amadeu não sabe o que dizer. Então ele me dá o casaco.",
+        "— Está frio lá fora — diz ele.",
+        "Agora eu tenho um barco pequeno e vou pescar todos os dias. Às vezes, a chuva é tão forte que eu não vejo nem as minhas mãos. Mas sempre vejo a luz do farol.",
+        "E, se um dia a máquina parar, eu sei que o Amadeu está lá."
+      ],
+      "english": [
+        "“Amadeu is staying,” I say. “Nobody knows this lighthouse like he does.”",
+        "Amadeu doesn’t know what to say. So he gives me his coat.",
+        "“It’s cold out there,” he says.",
+        "Now I have a small boat, and I go fishing every day. Sometimes the rain is so heavy that I can’t even see my own hands. But I always see the light of the lighthouse.",
+        "And if the machine stops one day, I know that Amadeu is there."
+      ]
+    },
+    {
+      "id": "fim_dois",
+      "text": [
+        "— Nós dois vamos ficar — digo. — A senhora só precisa pagar um. Metade para mim e metade para ele.",
+        "— Mas é muito pouco dinheiro — diz ela.",
+        "— Aqui não tem nem loja — diz Amadeu. — O que eu vou comprar?",
+        "A chefe vai embora sozinha.",
+        "Agora a máquina trabalha a noite toda, e a gente pode dormir. Mas o Amadeu não consegue confiar nela. Ele dorme ao lado da máquina, com o casaco na mão."
+      ],
+      "english": [
+        "“The two of us are going to stay,” I say. “You only need to pay for one. Half for me and half for him.”",
+        "“But that’s very little money,” she says.",
+        "“There isn’t even a shop here,” says Amadeu. “What am I going to buy?”",
+        "The boss leaves on her own.",
+        "Now the machine works all night, and we can sleep. But Amadeu can’t bring himself to trust it. He sleeps next to the machine, with his coat in his hand."
+      ]
+    },
+    {
+      "id": "fim_adeus",
+      "text": [
+        "Ela nos dá o dinheiro, e a gente vai embora no barco dela.",
+        "— Por que você não disse a verdade? — pergunta Amadeu.",
+        "— Porque a máquina está funcionando agora — digo. — E eu não quero mais problemas. Só quero ir para casa.",
+        "— Agora está — diz ele. — E quando a chuva voltar?",
+        "Eu vou morar numa casa pequena, perto do mar. À noite, posso ver a luz do farol.",
+        "Tenho dinheiro e posso dormir a noite toda. Mas, quando está chovendo, não consigo. Fico acordado até de manhã, para ver se a luz ainda está lá."
+      ],
+      "english": [
+        "She gives us the money, and we leave in her boat.",
+        "“Why didn’t you tell the truth?” asks Amadeu.",
+        "“Because the machine is working now,” I say. “And I don’t want any more problems. I just want to go home.”",
+        "“Now it is,” he says. “And when the rain comes back?”",
+        "I go to live in a small house, near the sea. At night, I can see the light of the lighthouse.",
+        "I have money, and I can sleep all night. But when it’s raining, I can’t. I stay awake until morning, to see if the light is still there."
+      ]
+    },
+    {
+      "id": "fim_metade",
+      "text": [
+        "— Não posso aceitar tudo isso — diz o homem. — O senhor também precisa viver.",
+        "Ele pega só metade. Então o Amadeu também dá metade do dinheiro dele.",
+        "— É para o barco — diz Amadeu.",
+        "A gente vai embora do farol com pouco dinheiro. Eu vou trabalhar na cidade, e o Amadeu vai morar com a irmã.",
+        "Agora o homem tem um barco velho, mas bom. Todo domingo, o filho dele traz um peixe para mim e um para o Amadeu."
+      ],
+      "english": [
+        "“I can’t accept all this,” says the man. “You need to live too.”",
+        "He takes only half. So Amadeu gives him half of his money too.",
+        "“It’s for the boat,” says Amadeu.",
+        "We leave the lighthouse with little money. I go to work in the city, and Amadeu goes to live with his sister.",
+        "Now the man has a boat that’s old, but good. Every Sunday, his son brings a fish for me and one for Amadeu."
+      ]
+    },
+    {
+      "id": "fim_culpa",
+      "text": [
+        "— O senhor me disse para esperar uma hora — diz o homem. — O mar não espera ninguém.",
+        "Cada um de nós pega o seu dinheiro, e a chefe nos leva para a cidade. O homem e o filho vão com a gente, sem barco e sem trabalho.",
+        "— A gente devia ter aberto aquela porta — diz Amadeu depois.",
+        "Eu sei que ele tem razão. Para nós, o dinheiro foi mais importante, e o homem perdeu tudo."
+      ],
+      "english": [
+        "“You told me to wait an hour,” says the man. “The sea doesn’t wait for anyone.”",
+        "Each of us takes our own money, and the boss takes us to the city. The man and his son go with us, without a boat and without work.",
+        "“We should have opened that door,” says Amadeu afterwards.",
+        "I know he’s right. For us, the money was more important, and the man lost everything."
+      ]
+    }
+  ]
+}

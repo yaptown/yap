@@ -1,0 +1,442 @@
+{
+  "language": "zho-hans",
+  "grams": 5000,
+  "choice_grams": 2500,
+  "title": "最后一家",
+  "title_english": "The Last House",
+  "genre": "social drama",
+  "names": [
+    "石桥",
+    "桂芬",
+    "潘"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "水库"
+      ],
+      "english": "reservoir"
+    },
+    {
+      "forms": [
+        "经理"
+      ],
+      "english": "manager"
+    },
+    {
+      "forms": [
+        "签字",
+        "签"
+      ],
+      "english": "to sign"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "石桥是个小村子，也是我长大的地方。因为要修水库，明年整个村子都会在水下面。",
+        "村子里有一百多个人，他们都签了字，搬走了。只有桂芬还没走。她很老了，一个人住。",
+        "我在修水库的公司工作。今天早上，潘经理把我叫进了他的办公室。",
+        "“桂芬是你奶奶，对吧？”他说，“你去让她签字。要是她星期五还没签，警察就会去把她带走。你也不想看到那种事吧？”",
+        "我开了三个小时的车，下午到了石桥。外面没有人，也没有狗，安静得让人害怕。",
+        "奶奶正坐在门口洗菜，旁边有几只鸡。“你是来看我的，”她问，“还是来让我签字的？”"
+      ],
+      "english": [
+        "Shiqiao is a small village, and it's where I grew up. A reservoir is being built, so next year the whole village will be under water.",
+        "There were more than a hundred people in the village. They've all signed and moved away. Only Guifen hasn't left. She's very old, and she lives alone.",
+        "I work for the company that's building the reservoir. This morning Mr. Pan, the manager, called me into his office.",
+        "“Guifen is your grandmother, right?” he said. “Go and get her to sign. If she still hasn't signed by Friday, the police will go and take her away. You don't want to see that either, do you?”",
+        "I drove for three hours and got to Shiqiao in the afternoon. There were no people outside, and no dogs. It was so quiet it was frightening.",
+        "Grandma was sitting at her door washing vegetables, with a few chickens beside her. “Have you come to see me,” she asked, “or have you come to make me sign?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you've come to see her.",
+          "answers": [
+            "我是来看你的。",
+            "我来看你。",
+            "我来看看你。"
+          ],
+          "to": "see"
+        },
+        {
+          "english": "Tell her you've come to get her to sign.",
+          "answers": [
+            "我是来让你签字的。",
+            "我来让你签字。",
+            "我想让你签字。"
+          ],
+          "to": "honest"
+        }
+      ]
+    },
+    {
+      "id": "see",
+      "text": [
+        "“那今晚别走了，”奶奶高兴地站起来，“我给你做鸡汤。”",
+        "她刚抓住一只鸡，潘经理就给我打电话了。",
+        "“怎么样？”他大声问，“你奶奶签字了没有？”",
+        "奶奶都听见了。她放开手，鸡跑了。",
+        "“鸡汤没有了，”她说，“你说吧。”"
+      ],
+      "english": [
+        "“Then stay tonight,” Grandma said, getting up happily. “I'll make you chicken soup.”",
+        "She had just caught a chicken when Mr. Pan phoned me.",
+        "“Well?” he asked loudly. “Has your grandmother signed yet?”",
+        "Grandma heard it all. She let go, and the chicken ran away.",
+        "“No more chicken soup,” she said. “Go on, talk.”"
+      ],
+      "choices": [
+        {
+          "english": "Say you're sorry, and ask why she won't sign.",
+          "answers": [
+            "对不起。你为什么不签字？",
+            "对不起，奶奶。你为什么不签字？",
+            "对不起，你为什么不想签字？"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Warn her: if she doesn't sign, the police will come.",
+          "answers": [
+            "你不签字，警察会来的。",
+            "如果你不签字，警察就会来。",
+            "你不签，警察就会来。"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "text": [
+        "“好，至少你没骗我。”奶奶说。她让我进去坐，给了我一杯茶。",
+        "“修水库，我不反对，”她说，“城里那么多人没有水喝，我知道。”"
+      ],
+      "english": [
+        "“Good. At least you didn't lie to me,” said Grandma. She had me come in and sit down, and gave me a cup of tea.",
+        "“I'm not against the reservoir,” she said. “All those people in the city have no water to drink. I know that.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why she won't sign, then.",
+          "answers": [
+            "那你为什么不签字？",
+            "你为什么不签字？",
+            "那你为什么不想签字？"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Warn her: if she doesn't sign, the police will come.",
+          "answers": [
+            "你不签字，警察会来的。",
+            "如果你不签字，警察就会来。",
+            "你不签，警察就会来。"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“谁来我都不签，”奶奶说，“去年，潘经理说，石桥的人以后还会住在一起，大家就都签了字。后来才发现，文件上根本没写。现在，大家住在三个城市里，谁也见不到谁。”",
+        "“你小时候，你爸妈在外面工作，是邻居帮我照顾你。去年冬天我生病了，也是他们照顾我。到了城里，我能找谁？”",
+        "“他们要是叫警察来带走一个老人，报纸上会怎么写？潘经理也怕这个，所以才叫你来。只要石桥的人能住在一起，我马上就签。”",
+        "我知道一件奶奶不知道的事：公司在旁边的山上修了很多新房子，还没有人住。潘经理打算把它们卖给有钱的人。"
+      ],
+      "english": [
+        "“I won't sign, no matter who comes,” said Grandma. “Last year Mr. Pan said the people of Shiqiao would still live together, so everyone signed. Only later did they find out that the document didn't say so at all. Now they live in three different cities, and nobody gets to see anybody.”",
+        "“When you were little and your parents were away working, it was the neighbors who helped me look after you. When I was ill last winter, they looked after me, too. In the city, who could I turn to?”",
+        "“If they get the police to take an old woman away, what will the newspapers say? Mr. Pan is afraid of that, too. That's why he sent you. As long as the people of Shiqiao can live together, I'll sign right away.”",
+        "I know something Grandma doesn't: the company has built a lot of new houses on the mountain nearby, and nobody lives in them yet. Mr. Pan is planning to sell them to rich people."
+      ],
+      "choices": [
+        {
+          "english": "Tell her there are new houses on the mountain.",
+          "answers": [
+            "山上有很多新房子。",
+            "山上有新房子。",
+            "山上有很多新房子，还没有人住。"
+          ],
+          "to": "calls"
+        },
+        {
+          "english": "Tell her you'll go and talk to Mr. Pan.",
+          "answers": [
+            "我去跟潘经理谈谈。",
+            "我去找潘经理谈谈。",
+            "我去跟他谈谈。"
+          ],
+          "to": "pan"
+        },
+        {
+          "english": "Tell her it's no use, and she should sign.",
+          "answers": [
+            "没有用的，你签字吧。",
+            "没有用，签字吧。",
+            "这没有用，你签吧。"
+          ],
+          "to": "giveup"
+        }
+      ]
+    },
+    {
+      "id": "giveup",
+      "text": [
+        "“没有用？”奶奶看着我，“你在那个公司工作。文件上没写，你早就知道，对不对？”",
+        "我确实知道。大家签字以前，我就看过那份文件。可是我谁都没告诉。",
+        "“你怕丢了工作，”奶奶说，“那现在呢？还有什么事你没告诉我？”"
+      ],
+      "english": [
+        "“No use?” Grandma looked at me. “You work for that company. You knew all along that it wasn't in the document, didn't you?”",
+        "I did know. I'd read that document before everyone signed. But I didn't tell anyone.",
+        "“You were afraid of losing your job,” said Grandma. “And now? What else haven't you told me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her there are new houses on the mountain.",
+          "answers": [
+            "山上有很多新房子。",
+            "山上有新房子，还没有人住。",
+            "山上有新房子。"
+          ],
+          "to": "calls"
+        },
+        {
+          "english": "Tell her you need this job.",
+          "answers": [
+            "我需要这个工作。",
+            "我不能没有工作。",
+            "我很需要这个工作。"
+          ],
+          "to": "e_key"
+        }
+      ]
+    },
+    {
+      "id": "pan",
+      "text": [
+        "晚上，我回到了公司。潘经理还在办公室。",
+        "“您答应过，石桥的人以后还会住在一起，”我说，“让他们住山上的新房子吧。这样，我奶奶就会签字。”",
+        "“那些房子是要卖的，”他说，“不过，我可以给你奶奶最大的那个，门口还能养鸡。只要她签字，我就给你安排一份更好的工作。”",
+        "“那别人呢？”",
+        "“别人已经签过字了，”他说，“你别管他们，也别告诉他们。”"
+      ],
+      "english": [
+        "That evening I went back to the company. Mr. Pan was still in his office.",
+        "“You promised that the people of Shiqiao would still live together,” I said. “Let them have the new houses on the mountain. Then my grandmother will sign.”",
+        "“Those houses are for sale,” he said. “But I can give your grandmother the biggest one. She can even keep chickens by the door. If she signs, I'll find you a better job.”",
+        "“And the others?”",
+        "“The others have already signed,” he said. “Don't worry about them. And don't tell them.”"
+      ],
+      "choices": [
+        {
+          "english": "Say you'll ask your grandmother.",
+          "answers": [
+            "我去问问我奶奶。",
+            "我问问奶奶。",
+            "我回去问问她。"
+          ],
+          "to": "offer"
+        },
+        {
+          "english": "Say no: you're going to tell everyone.",
+          "answers": [
+            "不行，我要告诉大家。",
+            "不，我会告诉大家。",
+            "不行，我会告诉他们的。"
+          ],
+          "to": "defy"
+        }
+      ]
+    },
+    {
+      "id": "offer",
+      "text": [
+        "第二天早上，我又回到石桥，把新房子的事和潘经理的话都告诉了奶奶。",
+        "“最大的房子？还能养鸡？”她问，“那别人呢？”",
+        "“别人没有，只给你一个人。”",
+        "“那以后我见到他们，该怎么说？”奶奶坐下来，看着自己的手，“你呢？你想让我签吗？”"
+      ],
+      "english": [
+        "The next morning I went back to Shiqiao again and told Grandma about the new houses, and what Mr. Pan had said.",
+        "“The biggest house? And I could keep chickens?” she asked. “And the others?”",
+        "“No others. It's only for you.”",
+        "“Then what am I supposed to say when I see them?” Grandma sat down and looked at her hands. “What about you? Do you want me to sign?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to sign, because you don't want the police to take her away.",
+          "answers": [
+            "签吧，我不想让警察带走你。",
+            "你签字吧，我不想看到警察带走你。",
+            "签字吧，我不想让警察把你带走。"
+          ],
+          "to": "e_big"
+        },
+        {
+          "english": "Tell her not to sign, and suggest phoning everyone.",
+          "answers": [
+            "别签，我们给大家打电话吧。",
+            "不要签字，我们给大家打电话吧。",
+            "别签字，我们打电话给大家。"
+          ],
+          "to": "calls"
+        }
+      ]
+    },
+    {
+      "id": "calls",
+      "text": [
+        "“那么多新房子，石桥的人都住得下。”奶奶说。",
+        "“潘经理不会同意的。”我说。",
+        "“那就让大家都回来。一个人说话，潘经理可以不听。一百个人一起说，他就得听了。”",
+        "我们给石桥的每一家都打了电话。",
+        "两天以后，他们都回来了，有人开车，有人坐火车。他们打开自己家的门，开始打扫，做晚饭。孩子们在外面玩，跟以前一样。",
+        "星期五，潘经理来了，还带来了两个警察。",
+        "“你们不是都签过字了吗？”他对大家喊。",
+        "“我还没签呢。”奶奶说。她坐在门口，石桥的人都站在她后面。",
+        "潘经理看见了我。“你到底在帮谁？”他问。"
+      ],
+      "english": [
+        "“With that many new houses, there's room for everyone from Shiqiao,” said Grandma.",
+        "“Mr. Pan won't agree,” I said.",
+        "“Then let's get them all to come back. If one person talks, Mr. Pan can ignore it. If a hundred people talk together, he'll have to listen.”",
+        "We phoned every family from Shiqiao.",
+        "Two days later they all came back, some by car, some by train. They opened the doors of their own homes and started cleaning and making dinner. The children played outside, just like before.",
+        "On Friday Mr. Pan came, and he brought two policemen with him.",
+        "“Haven't you all signed already?” he shouted at everyone.",
+        "“I haven't,” said Grandma. She was sitting at her own door, and the people of Shiqiao were all standing behind her.",
+        "Mr. Pan saw me. “Who exactly are you helping?” he asked."
+      ],
+      "choices": [
+        {
+          "english": "Tell him you're helping the people of Shiqiao.",
+          "answers": [
+            "我在帮石桥的人。",
+            "我帮石桥的人。",
+            "我要帮石桥的人。"
+          ],
+          "to": "e_job"
+        },
+        {
+          "english": "Tell him that if he gives them the houses, she'll sign.",
+          "answers": [
+            "您给他们房子，她就签字。",
+            "如果您给他们房子，她就会签字。",
+            "只要给他们房子，我奶奶就签字。"
+          ],
+          "to": "e_deal"
+        }
+      ]
+    },
+    {
+      "id": "e_deal",
+      "text": [
+        "潘经理看着那一百多个人，走到旁边，打了很久的电话。",
+        "“好吧，”他回来以后说，“山上的房子给你们。”",
+        "“你先写下来，”奶奶说，“这次，我们看清楚了再签。”",
+        "可是，不是每一家都想搬到山上。有些年轻人说，他们在城里有工作，孩子也在那里上学。",
+        "奶奶有点难过。“没关系，”她说，“至少这次有人问过他们。”",
+        "她签了字。现在她住在山上，旁边住的还是以前的邻居。从她家的窗户看出去，下面都是水。潘经理再也没跟我说过话，我也换了一个工作。"
+      ],
+      "english": [
+        "Mr. Pan looked at those hundred-odd people, walked off to one side, and was on the phone for a long time.",
+        "“All right,” he said when he came back. “You can have the houses on the mountain.”",
+        "“Write it down first,” said Grandma. “This time we'll read it carefully before we sign.”",
+        "But not every family wanted to move to the mountain. Some of the young people said they had jobs in the city, and their children were at school there.",
+        "Grandma was a little sad. “That's all right,” she said. “At least this time somebody asked them.”",
+        "She signed. Now she lives on the mountain, next door to the same neighbors as before. When you look out of her window, it's all water down below. Mr. Pan has never spoken to me again, and I've changed jobs."
+      ]
+    },
+    {
+      "id": "e_job",
+      "text": [
+        "“那你以后不用来上班了。”潘经理说。然后他对警察说：“把这个老人带走！”",
+        "两个警察看看奶奶，又看看她后面的一百多个人。",
+        "“还是您自己来吧。”一个警察对他说。",
+        "潘经理也不敢。他生气地走了。",
+        "我们在石桥等了一个月，后来，记者也来了。这件事上了报纸，公司终于同意把山上的房子给我们，奶奶也签了字。",
+        "我没了工作，就跟奶奶一起住在山上。每天早上她都叫我起床。“我老了，不用工作，”她说，“你也老了吗？快去找工作！”"
+      ],
+      "english": [
+        "“Then you needn't come to work anymore,” said Mr. Pan. Then he told the policemen, “Take this old woman away!”",
+        "The two policemen looked at Grandma, and then at the hundred-odd people behind her.",
+        "“Maybe you'd better do it yourself,” one of them told him.",
+        "Mr. Pan didn't dare to, either. He left in a rage.",
+        "We waited in Shiqiao for a month, and then reporters came as well. The story was in the newspaper, and the company finally agreed to give us the houses on the mountain, and Grandma signed.",
+        "I had no job anymore, so I live on the mountain with Grandma. Every morning she gets me out of bed. “I'm old, I don't have to work,” she says. “Are you old, too? Go and find a job!”"
+      ]
+    },
+    {
+      "id": "e_big",
+      "text": [
+        "“好，”奶奶说，“我不是为了房子，我是为了你。”她签了字，潘经理也给了我更好的工作。",
+        "现在，她住在山上最大的房子里，门口养着六只鸡。旁边的房子都卖给了有钱的人，他们只有夏天才来。",
+        "石桥的人听说了这件事。没有人骂她，可是也没有人给她打电话了。",
+        "我每个周末都去看她。她一个人吃不完那么多鸡蛋，总是让我带走一些。",
+        "“在石桥的时候，”她说，“我把鸡蛋送给邻居，一天就送完了。”"
+      ],
+      "english": [
+        "“All right,” said Grandma. “It's not for the house. It's for you.” She signed, and Mr. Pan gave me the better job.",
+        "Now she lives in the biggest house on the mountain, with six chickens by the door. The houses around hers were all sold to rich people, who only come in the summer.",
+        "The people of Shiqiao heard about it. Nobody said anything mean to her, but nobody phoned her anymore, either.",
+        "I go to see her every weekend. She can't eat all those eggs by herself, so she always has me take some with me.",
+        "“In Shiqiao,” she says, “I used to give the eggs to the neighbors, and they'd all be gone in a day.”"
+      ]
+    },
+    {
+      "id": "e_key",
+      "text": [
+        "“我知道了，”奶奶说，“那你回去工作吧。”",
+        "她没有签字。星期五，警察来了，我也在。奶奶不让他们碰她，自己走了出来。报纸上没有人写这件事。",
+        "然后，她把门锁上了。在石桥，大家出门的时候从来不锁门。我第一次看到她用钥匙。",
+        "她把钥匙给了我。“这也是你的家，”她说，“你拿着吧。”",
+        "现在，石桥已经在水下面了。奶奶住在城里，谁都不认识。我还在那个公司工作，可是我每天都会看到那把钥匙。"
+      ],
+      "english": [
+        "“I see,” said Grandma. “Then go back to your work.”",
+        "She didn't sign. On Friday the police came, and I was there, too. Grandma wouldn't let them touch her. She walked out by herself. Nobody wrote about it in the newspapers.",
+        "Then she locked the door. In Shiqiao nobody ever locked the door when they went out. It was the first time I'd seen her use a key.",
+        "She gave me the key. “It's your home, too,” she said. “You keep it.”",
+        "Now Shiqiao is under water. Grandma lives in the city, where she doesn't know anyone. I still work for that company, but every day I see that key."
+      ]
+    },
+    {
+      "id": "defy",
+      "text": [
+        "“你要是敢告诉他们，就别回来上班了！”潘经理说。",
+        "第二天早上，我开车回到石桥，把新房子的事和潘经理的话都告诉了奶奶。",
+        "“那你的工作怎么办？”她问。"
+      ],
+      "english": [
+        "“If you dare tell them, don't bother coming back to work!” said Mr. Pan.",
+        "The next morning I drove back to Shiqiao and told Grandma about the new houses, and what Mr. Pan had said.",
+        "“Then what about your job?” she asked."
+      ],
+      "choices": [
+        {
+          "english": "Tell her it's OK, and suggest phoning everyone.",
+          "answers": [
+            "没关系，我们给大家打电话吧。",
+            "没事，我们给大家打电话吧。",
+            "没关系，我们打电话给大家吧。"
+          ],
+          "to": "calls"
+        },
+        {
+          "english": "Tell her you need this job, and she should sign.",
+          "answers": [
+            "我需要这个工作，你签字吧。",
+            "我不能没有工作，你签字吧。",
+            "我需要这个工作，你签吧。"
+          ],
+          "to": "e_big"
+        }
+      ]
+    }
+  ]
+}

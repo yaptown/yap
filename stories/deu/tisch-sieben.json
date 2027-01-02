@@ -1,0 +1,663 @@
+{
+  "language": "deu",
+  "grams": 1500,
+  "choice_grams": 1000,
+  "title": "Kannst du kochen?",
+  "title_english": "Can You Cook?",
+  "genre": "workplace comedy",
+  "names": [
+    "Bernd",
+    "Bernds",
+    "Fatma"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Küche"
+      ],
+      "english": "kitchen"
+    },
+    {
+      "forms": [
+        "kochen",
+        "kocht",
+        "koche",
+        "kochst",
+        "gekocht",
+        "Koch"
+      ],
+      "english": "to cook"
+    },
+    {
+      "forms": [
+        "Suppe"
+      ],
+      "english": "soup"
+    },
+    {
+      "forms": [
+        "Abwasch"
+      ],
+      "english": "washing-up"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Ich arbeite bei Fatma. Bernd kocht, Fatma bringt das Essen raus, und ich mache den Abwasch.",
+        "Heute ist Bernd sehr wütend. „Drei Jahre koche ich schon hier!“, sagt er zu Fatma. „Und du hast noch nie danke gesagt! Nie! Ich gehe!“ Und dann ist er weg.",
+        "Ein bisschen später kommt Fatma zu mir in die Küche.",
+        "„Oh Gott! Da ist ein Mann, der hat schon viele Bücher geschrieben: wo man gut essen kann und wo nicht. Alle lesen seine Bücher! Und jetzt möchte er bei uns eine Suppe essen. Aber ich kann nicht kochen! Kannst du kochen?“"
+      ],
+      "english": [
+        "I work at Fatma’s. Bernd cooks, Fatma takes the food out, and I do the washing-up.",
+        "Today Bernd is very angry. “I’ve been cooking here for three years!” he says to Fatma. “And you’ve never said thank you! Never! I’m leaving!” And then he’s gone.",
+        "A little later Fatma comes to me in the kitchen.",
+        "“Oh God! There’s a man here who has written lots of books: where you can eat well and where you can’t. Everybody reads his books! And now he’d like to have some soup here. But I can’t cook! Can you cook?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, you can make a soup.",
+          "answers": [
+            "Ja, ich kann eine Suppe kochen.",
+            "Ja, ich kann Suppe kochen."
+          ],
+          "to": "cook"
+        },
+        {
+          "english": "Say no, but you'll get Bernd back.",
+          "answers": [
+            "Nein, aber ich kann Bernd holen.",
+            "Nein. Wir müssen Bernd holen."
+          ],
+          "to": "bernd"
+        },
+        {
+          "english": "Say that you have to tell the man the truth.",
+          "answers": [
+            "Wir müssen dem Mann die Wahrheit sagen.",
+            "Wir müssen ihm die Wahrheit sagen."
+          ],
+          "to": "tell"
+        }
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "„Die Wahrheit?“, sagt Fatma. „Dann geht er doch sofort!“ Aber ich gehe schon zu ihm hin.",
+        "„Es tut mir leid. Unser Koch ist weg. Ich mache hier nur den Abwasch.“",
+        "„Ach so“, sagt der Mann. „Und was essen Sie so, wenn Sie zu Hause sind?“",
+        "„Oft eine Suppe, die von meiner Mutter. Die kann ich auch kochen.“",
+        "„Gut“, sagt er. „Die möchte ich auch.“"
+      ],
+      "english": [
+        "“The truth?” says Fatma. “But then he’ll leave right away!” But I’m already going over to him.",
+        "“I’m sorry. Our cook is gone. I only do the washing-up here.”",
+        "“I see,” says the man. “And what do you eat when you’re at home?”",
+        "“Often a soup, my mother’s. I can make it too.”",
+        "“Good,” he says. “I’d like that one too.”"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, you'll make the soup.",
+          "answers": [
+            "Gut, ich koche die Suppe.",
+            "In Ordnung, ich koche die Suppe."
+          ],
+          "to": "known"
+        },
+        {
+          "english": "Say that Bernd cooks better, and you'll get him.",
+          "answers": [
+            "Bernd kocht besser. Ich kann ihn holen.",
+            "Bernd kann besser kochen. Wir müssen ihn holen."
+          ],
+          "to": "bernd"
+        }
+      ]
+    },
+    {
+      "id": "cook",
+      "text": [
+        "„Wirklich?“, sagt Fatma. „Was für eine Suppe denn?“",
+        "„Die von meiner Mutter. Ich kann nur diese Suppe kochen, sonst nichts.“",
+        "Aber dann sieht Fatma, dass von gestern noch Suppe da ist. Bernd hat sie gekocht.",
+        "„Die können wir ihm geben!“, sagt sie. „Bernds Suppe ist sehr gut, und es geht schnell.“"
+      ],
+      "english": [
+        "“Really?” says Fatma. “What kind of soup?”",
+        "“My mother’s. I can only cook this soup, nothing else.”",
+        "But then Fatma sees that there’s still some soup from yesterday. Bernd made it.",
+        "“We can give him that!” she says. “Bernd’s soup is very good, and it’s quick.”"
+      ],
+      "choices": [
+        {
+          "english": "Say OK, give him yesterday's soup.",
+          "answers": [
+            "Gut, wir geben ihm die Suppe von gestern.",
+            "Ja, geben wir ihm die Suppe von gestern."
+          ],
+          "to": "old"
+        },
+        {
+          "english": "Say no, you'd rather cook your own soup.",
+          "answers": [
+            "Nein, ich koche lieber meine Suppe.",
+            "Nein, ich möchte lieber selbst kochen."
+          ],
+          "to": "mine"
+        }
+      ]
+    },
+    {
+      "id": "old",
+      "text": [
+        "Fatma bringt dem Mann die Suppe, und ich gehe mit.",
+        "Aber schon bald hört er auf zu essen.",
+        "„Gestern war ich auch hier“, sagt er.",
+        "„Oh!“, sagt Fatma. „Gestern waren so viele Leute hier!“",
+        "„Da habe ich diese Suppe schon mal gegessen“, sagt der Mann. „Sie war sehr gut. Heute ist sie nicht mehr so gut. Wann haben Sie die gekocht?“"
+      ],
+      "english": [
+        "Fatma takes the man the soup, and I go along.",
+        "But he soon stops eating.",
+        "“I was here yesterday too,” he says.",
+        "“Oh!” says Fatma. “There were so many people here yesterday!”",
+        "“I already ate this soup then,” says the man. “It was very good. Today it isn’t so good anymore. When did you make it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you've just made it.",
+          "answers": [
+            "Ich habe sie gerade gekocht.",
+            "Wir haben sie gerade gekocht.",
+            "Gerade erst."
+          ],
+          "to": "end_lie"
+        },
+        {
+          "english": "Tell him that it's from yesterday.",
+          "answers": [
+            "Die Suppe ist von gestern.",
+            "Sie ist von gestern."
+          ],
+          "to": "honest"
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "text": [
+        "„Danke“, sagt der Mann. „Sie sagen wenigstens die Wahrheit. Aber warum kocht heute keiner?“",
+        "„Unser Koch ist weg“, sagt Fatma. „Er war wütend und ist einfach gegangen.“",
+        "„Und Sie?“, sagt der Mann zu mir. „Was machen Sie hier?“",
+        "„Den Abwasch. Aber ich kann auch eine Suppe kochen, die von meiner Mutter.“",
+        "„Die möchte ich gern mal essen“, sagt er."
+      ],
+      "english": [
+        "“Thank you,” says the man. “At least you tell the truth. But why isn’t anybody cooking today?”",
+        "“Our cook is gone,” says Fatma. “He was angry and just left.”",
+        "“And you?” the man says to me. “What do you do here?”",
+        "“The washing-up. But I can also make a soup, my mother’s.”",
+        "“I’d like to try that one,” he says."
+      ],
+      "choices": [
+        {
+          "english": "Say all right, you'll make the soup.",
+          "answers": [
+            "Gut, ich koche die Suppe.",
+            "In Ordnung, ich koche die Suppe."
+          ],
+          "to": "known"
+        },
+        {
+          "english": "Say that Bernd cooks better, and you'll get him.",
+          "answers": [
+            "Bernd kocht besser. Ich kann ihn holen.",
+            "Bernd kann besser kochen. Wir müssen ihn holen."
+          ],
+          "to": "bernd"
+        }
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "Ich koche, so schnell ich kann. Dann bringt Fatma dem Mann die Suppe.",
+        "Schon bald ist nichts mehr davon da, und er will noch mehr. Und dann kommt er zu uns in die Küche.",
+        "„So gut habe ich schon lange nicht mehr gegessen!“, sagt er. „Wer hat die gekocht?“"
+      ],
+      "english": [
+        "I cook as fast as I can. Then Fatma takes the man the soup.",
+        "Soon there’s none of it left, and he wants more. And then he comes to us in the kitchen.",
+        "“I haven’t eaten this well in a long time!” he says. “Who made it?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you made it.",
+          "answers": [
+            "Ich habe sie gekocht.",
+            "Das war ich."
+          ],
+          "to": "itwasme"
+        },
+        {
+          "english": "Say that it was Bernd.",
+          "answers": [
+            "Das war Bernd.",
+            "Bernd hat sie gekocht."
+          ],
+          "to": "end_bernd"
+        }
+      ]
+    },
+    {
+      "id": "itwasme",
+      "text": [
+        "„Und wo haben Sie kochen gelernt?“, will er wissen.",
+        "„Zu Hause, bei meiner Mutter. Hier mache ich nur den Abwasch. Unser Koch ist nicht mehr da.“",
+        "„Nur den Abwasch?“, sagt der Mann. „Darüber muss ich schreiben! Oder wollen Sie das nicht?“"
+      ],
+      "english": [
+        "“And where did you learn to cook?” he wants to know.",
+        "“At home, from my mother. Here I only do the washing-up. Our cook isn’t here anymore.”",
+        "“Only the washing-up?” says the man. “I have to write about that! Or would you rather I didn’t?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, he can write about it.",
+          "answers": [
+            "Doch, Sie können darüber schreiben.",
+            "Doch, schreiben Sie darüber.",
+            "Ja, Sie können darüber schreiben."
+          ],
+          "to": "end_me"
+        },
+        {
+          "english": "Ask him to come back tomorrow, because you have to get the cook back first.",
+          "answers": [
+            "Kommen Sie bitte morgen wieder. Zuerst müssen wir Bernd holen.",
+            "Kommen Sie morgen wieder. Wir müssen zuerst den Koch holen."
+          ],
+          "to": "end_both"
+        }
+      ]
+    },
+    {
+      "id": "known",
+      "text": [
+        "Ich koche, so schnell ich kann. Dann bringe ich dem Mann die Suppe.",
+        "Schon bald ist nichts mehr davon da, und er will noch mehr.",
+        "„So gut habe ich schon lange nicht mehr gegessen!“, sagt er. „Und Sie machen hier nur den Abwasch? Darüber muss ich schreiben! Oder wollen Sie das nicht?“"
+      ],
+      "english": [
+        "I cook as fast as I can. Then I take the man the soup.",
+        "Soon there’s none of it left, and he wants more.",
+        "“I haven’t eaten this well in a long time!” he says. “And you only do the washing-up here? I have to write about that! Or would you rather I didn’t?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, he can write about it.",
+          "answers": [
+            "Doch, Sie können darüber schreiben.",
+            "Doch, schreiben Sie darüber.",
+            "Ja, Sie können darüber schreiben."
+          ],
+          "to": "end_me"
+        },
+        {
+          "english": "Ask him to come back tomorrow, because you have to get the cook back first.",
+          "answers": [
+            "Kommen Sie bitte morgen wieder. Zuerst müssen wir Bernd holen.",
+            "Kommen Sie morgen wieder. Wir müssen zuerst den Koch holen."
+          ],
+          "to": "end_both"
+        }
+      ]
+    },
+    {
+      "id": "bernd",
+      "text": [
+        "Bernd ist noch ganz in der Nähe.",
+        "„Bernd, komm bitte zurück! Bei uns ist ein Mann, der hat viele Bücher über das Essen geschrieben. Er möchte bei uns essen, und wir haben keinen Koch!“",
+        "„Ich komme nur zurück, wenn Fatma danke sagt“, sagt Bernd. „Mehr will ich gar nicht. Nur ein Mal danke!“"
+      ],
+      "english": [
+        "Bernd is still very near.",
+        "“Bernd, please come back! There’s a man here who has written lots of books about food. He’d like to eat here, and we don’t have a cook!”",
+        "“I’m only coming back if Fatma says thank you,” says Bernd. “That’s all I want. Just one thank you!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Fatma said thank you. (It isn't true.)",
+          "answers": [
+            "Fatma hat danke gesagt.",
+            "Fatma sagt danke."
+          ],
+          "to": "back_lie"
+        },
+        {
+          "english": "Tell him you'll fetch Fatma.",
+          "answers": [
+            "Ich kann Fatma holen.",
+            "Warte, ich gehe zu Fatma."
+          ],
+          "to": "back_fatma"
+        },
+        {
+          "english": "Thank him yourself.",
+          "answers": [
+            "Danke für das Essen, Bernd.",
+            "Danke für alles, Bernd.",
+            "Danke, Bernd."
+          ],
+          "to": "back_me"
+        }
+      ]
+    },
+    {
+      "id": "back_lie",
+      "text": [
+        "„Wirklich?“, sagt Bernd. „Fatma hat das gesagt? Endlich!“",
+        "Er kommt mit und kocht eine Suppe, und bald hat der Mann alles gegessen.",
+        "Dann geht Bernd zu Fatma. „Schön, dass du danke gesagt hast!“, sagt er.",
+        "„Was?“, sagt Fatma. „Ich habe nichts gesagt.“",
+        "Und jetzt sehen mich beide an."
+      ],
+      "english": [
+        "“Really?” says Bernd. “Fatma said that? Finally!”",
+        "He comes along and makes a soup, and soon the man has eaten everything.",
+        "Then Bernd goes to Fatma. “It’s nice that you said thank you!” he says.",
+        "“What?” says Fatma. “I didn’t say anything.”",
+        "And now they both look at me."
+      ],
+      "choices": [
+        {
+          "english": "Tell Bernd that it wasn't the truth.",
+          "answers": [
+            "Das war nicht die Wahrheit.",
+            "Ich habe nicht die Wahrheit gesagt."
+          ],
+          "to": "end_truth"
+        },
+        {
+          "english": "Tell Fatma that she has to say thank you now.",
+          "answers": [
+            "Fatma, du musst jetzt danke sagen.",
+            "Dann musst du es jetzt sagen, Fatma.",
+            "Fatma, kannst du bitte danke sagen?"
+          ],
+          "to": "end_thanks_lie"
+        }
+      ]
+    },
+    {
+      "id": "back_fatma",
+      "text": [
+        "Ich hole Fatma, und sie kommt mit raus.",
+        "„Bernd“, sagt sie, „du kochst sehr gut.“",
+        "„Und?“, sagt Bernd.",
+        "„Und ohne dich geht hier gar nichts.“",
+        "„Und?“",
+        "„Und … danke, Bernd. Danke für alles!“",
+        "Jetzt ist Bernd glücklich. Er kommt mit und kocht eine Suppe. Bald hat der Mann alles gegessen und kommt zu uns in die Küche.",
+        "„Sie kochen sehr gut!“, sagt er zu Bernd. „Ein Freund von mir braucht einen Koch. Bei ihm bekommen Sie sehr viel Geld.“",
+        "„Sehr viel Geld?“, sagt Bernd. Dann sieht er mich an. „Was soll ich machen?“",
+        "Fatma hat Angst, aber sie sagt nichts."
+      ],
+      "english": [
+        "I get Fatma, and she comes out with me.",
+        "“Bernd,” she says, “you cook very well.”",
+        "“And?” says Bernd.",
+        "“And without you nothing works here.”",
+        "“And?”",
+        "“And … thank you, Bernd. Thank you for everything!”",
+        "Now Bernd is happy. He comes along and makes a soup. Soon the man has eaten everything and comes to us in the kitchen.",
+        "“You cook very well!” he says to Bernd. “A friend of mine needs a cook. With him you’ll get a great deal of money.”",
+        "“A great deal of money?” says Bernd. Then he looks at me. “What should I do?”",
+        "Fatma is afraid, but she says nothing."
+      ],
+      "choices": [
+        {
+          "english": "Tell him to stay with you all.",
+          "answers": [
+            "Du musst bei uns bleiben, Bernd.",
+            "Du solltest bleiben.",
+            "Bitte geh nicht!"
+          ],
+          "to": "end_stay"
+        },
+        {
+          "english": "Tell him to go; it's good for him.",
+          "answers": [
+            "Geh, Bernd. Das ist gut für dich.",
+            "Du solltest gehen. Das ist gut für dich."
+          ],
+          "to": "end_go"
+        }
+      ]
+    },
+    {
+      "id": "back_me",
+      "text": [
+        "„Du?“, sagt Bernd.",
+        "„Ja. Du kochst jeden Tag auch für mich, und es ist immer sehr gut.“",
+        "„Das hat hier noch nie jemand zu mir gesagt. Also gut, ich komme mit. Aber nur für dich!“",
+        "Bernd kocht eine Suppe. Bald hat der Mann alles gegessen und kommt zu uns in die Küche.",
+        "„Sie kochen sehr gut!“, sagt er zu Bernd. „Ein Freund von mir braucht einen Koch. Bei ihm bekommen Sie sehr viel Geld.“",
+        "„Sehr viel Geld?“, sagt Bernd. Dann sieht er mich an. „Was soll ich machen?“",
+        "Fatma hat Angst, aber sie sagt nichts."
+      ],
+      "english": [
+        "“You?” says Bernd.",
+        "“Yes. You cook for me every day too, and it’s always very good.”",
+        "“Nobody here has ever said that to me before. All right then, I’ll come. But only for you!”",
+        "Bernd makes a soup. Soon the man has eaten everything and comes to us in the kitchen.",
+        "“You cook very well!” he says to Bernd. “A friend of mine needs a cook. With him you’ll get a great deal of money.”",
+        "“A great deal of money?” says Bernd. Then he looks at me. “What should I do?”",
+        "Fatma is afraid, but she says nothing."
+      ],
+      "choices": [
+        {
+          "english": "Tell him to stay with you all.",
+          "answers": [
+            "Du musst bei uns bleiben, Bernd.",
+            "Du solltest bleiben.",
+            "Bitte geh nicht!"
+          ],
+          "to": "end_stay"
+        },
+        {
+          "english": "Tell him to go; it's good for him.",
+          "answers": [
+            "Geh, Bernd. Das ist gut für dich.",
+            "Du solltest gehen. Das ist gut für dich."
+          ],
+          "to": "end_go_me"
+        },
+        {
+          "english": "Tell Fatma that she has to say thank you now.",
+          "answers": [
+            "Fatma, du musst jetzt danke sagen.",
+            "Fatma, kannst du bitte danke sagen?"
+          ],
+          "to": "end_thanks"
+        }
+      ]
+    },
+    {
+      "id": "end_me",
+      "text": [
+        "Bald können es alle lesen: „Bei Fatma kocht jemand, der sonst nur den Abwasch macht. So gut habe ich noch nie gegessen!“",
+        "Jetzt kommen so viele Leute, dass wir kaum genug Suppe haben.",
+        "„Danke“, sagt Fatma jetzt jeden Tag zu mir. Den Fehler mit Bernd will sie nicht noch einmal machen.",
+        "Und der Abwasch? Den macht jetzt Fatma."
+      ],
+      "english": [
+        "Soon everybody can read it: “At Fatma’s, somebody cooks who otherwise only does the washing-up. I’ve never eaten so well!”",
+        "Now so many people come that we hardly have enough soup.",
+        "“Thank you,” Fatma says to me every day now. She doesn’t want to repeat the mistake she made with Bernd.",
+        "And the washing-up? Fatma does that now."
+      ]
+    },
+    {
+      "id": "end_both",
+      "text": [
+        "„Gut, dann komme ich morgen wieder“, sagt der Mann und geht.",
+        "„Aber Bernd kommt doch nicht mehr!“, sagt Fatma.",
+        "„Doch. Du musst nur danke sagen.“",
+        "Noch heute Abend gehen Fatma und ich zu Bernd nach Hause. „Danke für alles“, sagt Fatma. „Und bitte komm zurück!“",
+        "Am Morgen ist Bernd wieder da, und später kommt auch der Mann. Jetzt gibt es für ihn die Suppe von Bernd und die Suppe von mir.",
+        "„Und? Welche ist besser?“, will Bernd wissen.",
+        "„Das kann ich noch nicht sagen“, sagt der Mann. „Ich muss morgen noch einmal kommen.“"
+      ],
+      "english": [
+        "“Good, then I’ll come back tomorrow,” says the man, and he leaves.",
+        "“But Bernd isn’t coming anymore!” says Fatma.",
+        "“Yes, he is. You only have to say thank you.”",
+        "This very evening, Fatma and I go to Bernd’s home. “Thank you for everything,” says Fatma. “And please come back!”",
+        "In the morning Bernd is back, and later the man comes too. Now there’s Bernd’s soup for him, and my soup.",
+        "“Well? Which is better?” Bernd wants to know.",
+        "“I can’t say yet,” says the man. “I’ll have to come again tomorrow.”"
+      ]
+    },
+    {
+      "id": "end_bernd",
+      "text": [
+        "„Dann muss ich über Bernd schreiben!“, sagt der Mann.",
+        "Und das macht er auch. Schon bald kommt Bernd zu uns in die Küche, und das Buch hat er dabei.",
+        "„Habt ihr das gelesen?“, sagt er. „Hier steht, dass ich sehr gut kochen kann! Endlich sagt das mal jemand!“",
+        "Dann erzählt ihm Fatma, wer die Suppe wirklich gekocht hat.",
+        "„Oh“, sagt Bernd. „Aber das muss ja keiner wissen, oder?“",
+        "Jetzt kocht er wieder bei uns. Nur die Suppe koche ich. Und alle sagen: „Danke, Bernd!“"
+      ],
+      "english": [
+        "“Then I have to write about Bernd!” says the man.",
+        "And he does. Before long Bernd comes to us in the kitchen, and he has the book with him.",
+        "“Have you read this?” he says. “It says here that I can cook very well! Finally somebody says so!”",
+        "Then Fatma tells him who really made the soup.",
+        "“Oh,” says Bernd. “But nobody needs to know that, right?”",
+        "Now he cooks for us again. Only the soup is made by me. And everybody says: “Thank you, Bernd!”"
+      ]
+    },
+    {
+      "id": "end_lie",
+      "text": [
+        "„Ach ja?“, sagt der Mann. Er gibt Fatma das Geld für die Suppe und geht.",
+        "Bald können es alle lesen: „Bei Fatma ist die Suppe von gestern, und keiner sagt die Wahrheit.“",
+        "Jetzt kommt fast niemand mehr zu uns. Ich habe nicht mehr viel Abwasch."
+      ],
+      "english": [
+        "“Oh really?” says the man. He gives Fatma the money for the soup and leaves.",
+        "Soon everybody can read it: “At Fatma’s the soup is from yesterday, and nobody tells the truth.”",
+        "Now hardly anybody comes to us anymore. I don’t have much washing-up left."
+      ]
+    },
+    {
+      "id": "end_truth",
+      "text": [
+        "„Dann hat sie also nie danke gesagt?“, sagt Bernd. „Und du hast mir nicht die Wahrheit gesagt? Jetzt gehe ich wirklich!“",
+        "Der Mann hat alles gehört. „Und wer kocht morgen bei Ihnen?“, will er wissen.",
+        "Fatma und ich wissen es auch nicht.",
+        "„Dann kann ich leider nicht über Sie schreiben“, sagt er und geht.",
+        "Später spricht Fatma mit Bernd und sagt endlich danke. Aber jetzt will Bernd nicht mehr zurück."
+      ],
+      "english": [
+        "“So she never said thank you?” says Bernd. “And you didn’t tell me the truth? Now I’m really leaving!”",
+        "The man has heard everything. “And who’s going to cook here tomorrow?” he wants to know.",
+        "Fatma and I don’t know either.",
+        "“Then unfortunately I can’t write about you,” he says, and he leaves.",
+        "Later Fatma talks to Bernd and finally says thank you. But now Bernd doesn’t want to come back anymore."
+      ]
+    },
+    {
+      "id": "end_thanks",
+      "text": [
+        "„Ich weiß“, sagt Fatma. „Es ist nur nicht so einfach für mich.“",
+        "Dann sagt sie: „Du kochst sehr gut, Bernd. Danke! Danke für alles!“",
+        "„Na endlich!“, sagt Bernd. „Jetzt will ich auch bleiben.“",
+        "Jetzt sagt Fatma jeden Tag danke, zu ihm und zu mir.",
+        "„Ist ja gut, Fatma“, sagt Bernd dann. „Wir wissen es jetzt.“"
+      ],
+      "english": [
+        "“I know,” says Fatma. “It’s just not so easy for me.”",
+        "Then she says: “You cook very well, Bernd. Thank you! Thank you for everything!”",
+        "“At last!” says Bernd. “Now I really do want to stay here.”",
+        "Now Fatma says thank you every day, to him and to me.",
+        "“It’s all right, Fatma,” Bernd always says. “We know now.”"
+      ]
+    },
+    {
+      "id": "end_stay",
+      "text": [
+        "„Na gut“, sagt Bernd. „Geld ist schön. Aber hier habe ich heute endlich ein Danke bekommen. Ich will bleiben.“",
+        "Fatma ist sehr glücklich, und sie will ihm jetzt auch mehr Geld geben.",
+        "„Gut für Sie, und gut für mich“, sagt der Mann. „Dann komme ich morgen wieder, und meine Freunde kommen auch.“",
+        "Und er hat viele Freunde! So viele Leute waren noch nie bei uns. Und ich hatte noch nie so viel Abwasch."
+      ],
+      "english": [
+        "“All right,” says Bernd. “Money is nice. But today I finally got a thank-you here. I want to stay here.”",
+        "Fatma is very happy, and now she wants to give him more money too.",
+        "“Good for you, and good for me,” says the man. “Then I’ll come back tomorrow, and my friends will come too.”",
+        "And he has a lot of friends! We’ve never had so many people. And I’ve never had so much washing-up."
+      ]
+    },
+    {
+      "id": "end_go",
+      "text": [
+        "„Du hast recht“, sagt Bernd. „Ich war lange genug hier.“",
+        "„Dann danke für alles, Bernd“, sagt Fatma. „Und wer kocht jetzt bei uns?“",
+        "Bernd sieht mich an. „Du“, sagt er. „Ich komme euch oft besuchen, und dann kochen wir zusammen.“",
+        "Und so habe ich richtig kochen gelernt. Fatma sagt jetzt jeden Tag danke zu mir. Und den Abwasch machen wir zusammen."
+      ],
+      "english": [
+        "“You’re right,” says Bernd. “I’ve been here long enough.”",
+        "“Then thank you for everything, Bernd,” says Fatma. “And who’s going to cook for us now?”",
+        "Bernd looks at me. “You,” he says. “I’ll come and visit you often, and then we’ll cook together.”",
+        "And so I learned to cook properly. Fatma says thank you to me every day now. And we do the washing-up together."
+      ]
+    },
+    {
+      "id": "end_thanks_lie",
+      "text": [
+        "„Es war also nicht die Wahrheit?“, sagt Bernd zu mir.",
+        "„Nein. Tut mir leid, Bernd.“",
+        "„Es stimmt“, sagt Fatma. „Ich habe nie danke gesagt. Das ist nicht so einfach für mich.“",
+        "Dann sagt sie: „Du kochst sehr gut, Bernd. Danke! Danke für alles!“",
+        "„Na endlich!“, sagt Bernd. „Jetzt will ich auch bleiben.“",
+        "Jetzt sagt Fatma jeden Tag danke, zu ihm und zu mir.",
+        "„Ist ja gut, Fatma“, sagt Bernd dann. „Wir wissen es jetzt.“"
+      ],
+      "english": [
+        "“So it wasn’t the truth?” Bernd says to me.",
+        "“No. I’m sorry, Bernd.”",
+        "“It’s true,” says Fatma. “I never said thank you. It’s not so easy for me.”",
+        "Then she says: “You cook very well, Bernd. Thank you! Thank you for everything!”",
+        "“At last!” says Bernd. “Now I really do want to stay here.”",
+        "Now Fatma says thank you every day, to him and to me.",
+        "“It’s all right, Fatma,” Bernd always says. “We know now.”"
+      ]
+    },
+    {
+      "id": "end_go_me",
+      "text": [
+        "„Du hast recht“, sagt Bernd. „Ich war lange genug hier.“",
+        "„Danke für alles, Bernd“, sagt Fatma.",
+        "„Na endlich!“, sagt Bernd. „Das wollte ich drei Jahre lang hören.“",
+        "„Und wer kocht jetzt bei uns?“, sagt sie.",
+        "Bernd sieht mich an. „Du“, sagt er. „Ich komme euch oft besuchen, und dann kochen wir zusammen.“",
+        "Und so habe ich richtig kochen gelernt. Fatma sagt jetzt jeden Tag danke zu mir. Und den Abwasch machen wir zusammen."
+      ],
+      "english": [
+        "“You’re right,” says Bernd. “I’ve been here long enough.”",
+        "“Thank you for everything, Bernd,” says Fatma.",
+        "“At last!” says Bernd. “I’ve wanted to hear that for three years.”",
+        "“And who’s going to cook for us now?” she says.",
+        "Bernd looks at me. “You,” he says. “I’ll come and visit you often, and then we’ll cook together.”",
+        "And so I learned to cook properly. Fatma says thank you to me every day now. And we do the washing-up together."
+      ]
+    }
+  ]
+}

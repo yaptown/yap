@@ -1,0 +1,397 @@
+{
+  "language": "zho-hans",
+  "grams": 250,
+  "choice_grams": 250,
+  "title": "就剪一点",
+  "title_english": "Just a Little Off",
+  "genre": "comedy",
+  "names": [
+    "托尼"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "剪"
+      ],
+      "english": "to cut"
+    },
+    {
+      "forms": [
+        "头发"
+      ],
+      "english": "hair"
+    },
+    {
+      "forms": [
+        "短"
+      ],
+      "english": "short"
+    },
+    {
+      "forms": [
+        "一点"
+      ],
+      "english": "a little"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "我今天来剪头发。我不喜欢短头发，所以就想剪一点。",
+        "给我剪头发的人是托尼。他自己的头发不短。",
+        "“您想怎么剪？”托尼说。"
+      ],
+      "english": [
+        "I'm here to get my hair cut today. I don't like short hair, so I only want a little off.",
+        "The person cutting my hair is Tony. His own hair isn't short.",
+        "“How would you like it cut?” says Tony."
+      ],
+      "choices": [
+        {
+          "english": "Tell him to cut just a little.",
+          "answers": [
+            "就剪一点。",
+            "我就想剪一点。",
+            "剪一点就好。"
+          ],
+          "to": "little"
+        },
+        {
+          "english": "Tell him you don't want short hair.",
+          "answers": [
+            "我不要短头发。",
+            "我不想要短头发。",
+            "我不喜欢短头发。"
+          ],
+          "to": "noshort"
+        },
+        {
+          "english": "Ask him how he would cut it.",
+          "answers": [
+            "你说怎么剪？",
+            "你说呢？",
+            "你会怎么剪？"
+          ],
+          "to": "his"
+        }
+      ]
+    },
+    {
+      "id": "noshort",
+      "text": [
+        "“好的，不要短的。”托尼剪了一下。“剪好了！”",
+        "我的头发和我来的时候一样。",
+        "“你剪了吗？”",
+        "“剪了啊！您不要短的，我就剪了一下。”"
+      ],
+      "english": [
+        "“OK, not short.” Tony makes one cut. “All done!”",
+        "My hair is the same as when I came.",
+        "“Did you cut it?”",
+        "“I did! You don't want it short, so I made just one cut.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him it's good like this.",
+          "answers": [
+            "这样很好。",
+            "这样就很好。",
+            "很好，我喜欢这样。"
+          ],
+          "to": "pay"
+        },
+        {
+          "english": "Ask him if he can cut a little more.",
+          "answers": [
+            "还能剪一点吗？",
+            "你还能剪一点吗？"
+          ],
+          "to": "more"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "text": [
+        "“好的！您还没给我钱呢。”",
+        "“你就剪了一下，也要钱？”",
+        "“要啊！剪一下也是剪。”"
+      ],
+      "english": [
+        "“OK! You haven't paid me yet.”",
+        "“You made just one cut, and you want money?”",
+        "“Of course! One cut is still a haircut.”"
+      ],
+      "choices": [
+        {
+          "english": "Give him the money: “Here you are.”",
+          "answers": [
+            "给你。",
+            "好，给你。",
+            "好吧，给你钱。"
+          ],
+          "to": "same"
+        },
+        {
+          "english": "Ask him if he can cut a little more, then.",
+          "answers": [
+            "那还能剪一点吗？",
+            "那你还能剪一点吗？",
+            "还能剪一点吗？"
+          ],
+          "to": "more"
+        }
+      ]
+    },
+    {
+      "id": "his",
+      "text": [
+        "“剪短吧！来我这里的人，剪的都是短头发。”",
+        "“那你自己的头发怎么不短？”",
+        "“这里就我一个人会剪，没有人给我剪啊。”"
+      ],
+      "english": [
+        "“Let's cut it short! Everybody who comes to me gets short hair.”",
+        "“Then how come your own hair isn't short?”",
+        "“I'm the only one here who can cut hair. There's nobody to cut mine.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, cut it short.",
+          "answers": [
+            "好，剪短吧。",
+            "好吧，剪短吧。",
+            "那就剪短吧。"
+          ],
+          "to": "short"
+        },
+        {
+          "english": "Tell him you only want a little off.",
+          "answers": [
+            "我就想剪一点。",
+            "就剪一点。",
+            "剪一点就好。"
+          ],
+          "to": "little"
+        }
+      ]
+    },
+    {
+      "id": "little",
+      "text": [
+        "“好的，一点！”托尼开始剪了。一下，又一下，又一下……",
+        "我的头发，这里已经很短了，那里还没剪。",
+        "“我说的是剪一点！”",
+        "“啊？剪一点？您不是就要一点头发吗？”"
+      ],
+      "english": [
+        "“OK, a little!” Tony starts cutting. One cut, then another, then another…",
+        "My hair is already very short here, and there it hasn't been cut yet.",
+        "“I said to cut a little!”",
+        "“Huh? Cut a little? Didn't you want just a little hair?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him not to cut any more.",
+          "answers": [
+            "别剪了！",
+            "不要剪了！",
+            "你别剪了！"
+          ],
+          "to": "stop"
+        },
+        {
+          "english": "Tell him to cut it short there too.",
+          "answers": [
+            "那里也剪短吧。",
+            "那里也剪吧。",
+            "都剪短吧。"
+          ],
+          "to": "short"
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "text": [
+        "“能啊！”托尼又开始剪了。一下，又一下，又一下……",
+        "我的头发，这里已经很短了，那里还没剪。",
+        "“我说了，我不要短头发！”",
+        "“可是您说还要剪啊！”"
+      ],
+      "english": [
+        "“Sure I can!” Tony starts cutting again. One cut, then another, then another…",
+        "My hair is already very short here, and there it hasn't been cut yet.",
+        "“I told you, I don't want short hair!”",
+        "“But you said you wanted more cut!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him not to cut any more.",
+          "answers": [
+            "别剪了！",
+            "不要剪了！",
+            "你别剪了！"
+          ],
+          "to": "stop"
+        },
+        {
+          "english": "Tell him to cut it short there too.",
+          "answers": [
+            "那里也剪短吧。",
+            "那里也剪吧。",
+            "都剪短吧。"
+          ],
+          "to": "short"
+        }
+      ]
+    },
+    {
+      "id": "stop",
+      "text": [
+        "“不剪了？可是您的头发，这里短，那里不短啊！”",
+        "这是真的。我不能这样出去。",
+        "“那里也剪短吧？”托尼说。"
+      ],
+      "english": [
+        "“No more? But your hair is short here, and not short there!”",
+        "That's true. I can't go out like this.",
+        "“Shall we cut it short there too?” says Tony."
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, cut it short.",
+          "answers": [
+            "好，剪短吧。",
+            "好吧，剪短吧。",
+            "好的，剪吧。"
+          ],
+          "to": "short"
+        },
+        {
+          "english": "Tell him no, you'll cut it yourself.",
+          "answers": [
+            "不，我自己剪。",
+            "不，我自己来剪。",
+            "不要，我自己剪。"
+          ],
+          "to": "self"
+        }
+      ]
+    },
+    {
+      "id": "short",
+      "text": [
+        "托尼剪啊，剪啊，剪了又剪。",
+        "“剪好了！”",
+        "现在我的头发真的很短。我都不知道这是不是我了。",
+        "“您喜欢吗？”托尼说。"
+      ],
+      "english": [
+        "Tony cuts, and cuts, and cuts some more.",
+        "“All done!”",
+        "Now my hair is really short. I can't even tell if this is me.",
+        "“Do you like it?” says Tony."
+      ],
+      "choices": [
+        {
+          "english": "Tell him you like it a lot.",
+          "answers": [
+            "我很喜欢。",
+            "喜欢，我很喜欢。",
+            "很喜欢。"
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Tell him you don't like it.",
+          "answers": [
+            "我不喜欢。",
+            "不喜欢。",
+            "我不喜欢这样。"
+          ],
+          "to": "free"
+        },
+        {
+          "english": "Tell him that now you'll cut his hair.",
+          "answers": [
+            "现在我给你剪。",
+            "现在我来给你剪头发。",
+            "那我给你剪。"
+          ],
+          "to": "cut"
+        }
+      ]
+    },
+    {
+      "id": "same",
+      "text": [
+        "然后我就回来了。",
+        "“你今天不是要去剪头发吗？”妈妈说，“怎么还没去？”",
+        "“我剪了啊！”",
+        "“剪了？我怎么不知道？”"
+      ],
+      "english": [
+        "Then I come home.",
+        "“Weren't you getting your hair cut today?” says Mom. “How come you haven't gone yet?”",
+        "“I did!”",
+        "“You did? How come I can't tell?”"
+      ]
+    },
+    {
+      "id": "self",
+      "text": [
+        "“您自己剪？”托尼说，“好，您来吧。”",
+        "我开始剪了。那里剪一下，这里也剪一下。",
+        "那里很短了，和这里又不一样了。我还要剪！",
+        "现在我没有头发了。",
+        "“您看，”托尼说，“就剪一点，不好剪吧？”"
+      ],
+      "english": [
+        "“You'll cut it yourself?” says Tony. “OK, go ahead.”",
+        "I start cutting. One cut there, and one cut here too.",
+        "Now it's very short there, and it doesn't match here again. I have to cut more!",
+        "Now I have no hair.",
+        "“You see?” says Tony. “It isn't easy to cut just a little, is it?”"
+      ]
+    },
+    {
+      "id": "like",
+      "text": [
+        "“我就知道！”托尼说，“短头发就是好！您还会来吧？”",
+        "“会，有头发的时候就来。”"
+      ],
+      "english": [
+        "“I knew it!” says Tony. “Short hair is the best! You'll be back, won't you?”",
+        "“Yes, when I have hair.”"
+      ]
+    },
+    {
+      "id": "cut",
+      "text": [
+        "“您给我剪？好啊！还没有人给我剪过呢！”托尼说，“可是就剪一点啊，就一点！”",
+        "“好的，一点！”我开始剪了。一下，又一下，又一下……"
+      ],
+      "english": [
+        "“You'll cut mine? Great! Nobody has ever cut mine!” says Tony. “But just a little off, just a little!”",
+        "“OK, a little!” I start cutting. One cut, then another, then another…"
+      ]
+    },
+    {
+      "id": "free",
+      "text": [
+        "“不喜欢啊……那我不要您的钱了。”托尼说，“您还会来吗？”",
+        "“明天我来，也不要钱吗？”",
+        "“明天？明天要。”",
+        "“那我不来了！”"
+      ],
+      "english": [
+        "“Oh, you don't like it… Then I don't want your money,” says Tony. “Will you come back?”",
+        "“If I come tomorrow, will it be free too?”",
+        "“Tomorrow? No, tomorrow you pay.”",
+        "“Then I'm not coming back!”"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,318 @@
+{
+  "language": "zho-hans",
+  "grams": 100,
+  "choice_grams": 100,
+  "title": "给谁的？",
+  "title_english": "Who Is It For?",
+  "genre": "everyday",
+  "names": [
+    "豆豆"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "礼物"
+      ],
+      "english": "present, gift"
+    },
+    {
+      "forms": [
+        "给"
+      ],
+      "english": "to give; for"
+    },
+    {
+      "forms": [
+        "生日"
+      ],
+      "english": "birthday"
+    },
+    {
+      "forms": [
+        "妹妹"
+      ],
+      "english": "little sister"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "今天是妈妈的生日。我有一个礼物，是给妈妈的。",
+        "我妹妹豆豆来了。",
+        "“礼物！这是给谁的？”"
+      ],
+      "english": [
+        "Today is Mom's birthday. I have a present, and it's for Mom.",
+        "My little sister Doudou comes along.",
+        "“A present! Who is it for?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it's for Mom.",
+          "answers": [
+            "给妈妈的。",
+            "这是给妈妈的。",
+            "是给妈妈的。"
+          ],
+          "to": "mum"
+        },
+        {
+          "english": "Tell her that you can't say.",
+          "answers": [
+            "我不能说。",
+            "不能说。"
+          ],
+          "to": "cant"
+        }
+      ]
+    },
+    {
+      "id": "cant",
+      "text": [
+        "“你不能说？我知道了，是给我的！”"
+      ],
+      "english": [
+        "“You can't say? I get it, it's for me!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her no, it's for Mom.",
+          "answers": [
+            "不是，是给妈妈的。",
+            "不，这是给妈妈的。",
+            "不是给你的，是给妈妈的。"
+          ],
+          "to": "mum"
+        },
+        {
+          "english": "Tell her yes, it's for her.",
+          "answers": [
+            "是，是给你的。",
+            "是的，是给你的。",
+            "是给你的。"
+          ],
+          "to": "hers"
+        }
+      ]
+    },
+    {
+      "id": "mum",
+      "text": [
+        "“为什么给妈妈？”",
+        "“因为今天是她的生日。”",
+        "“但是我没有礼物给妈妈……”"
+      ],
+      "english": [
+        "“Why for Mom?”",
+        "“Because today is her birthday.”",
+        "“But I don't have a present for Mom…”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that this is from both of you.",
+          "answers": [
+            "这是我们给妈妈的。",
+            "是我们给妈妈的。",
+            "这是我们给妈妈的礼物。"
+          ],
+          "to": "ours"
+        },
+        {
+          "english": "Tell her that she is the present.",
+          "answers": [
+            "你就是礼物。",
+            "你是礼物。",
+            "礼物就是你。"
+          ],
+          "to": "youare"
+        }
+      ]
+    },
+    {
+      "id": "ours",
+      "text": [
+        "“是我们给妈妈的？”",
+        "“是啊。妈妈不知道，你别说。”",
+        "妈妈来了。",
+        "“妈妈，我们没有礼物！”豆豆说。",
+        "“什么礼物？”"
+      ],
+      "english": [
+        "“It's from both of us?”",
+        "“That's right. Mom doesn't know, so don't say anything.”",
+        "Mom comes.",
+        "“Mom, we don't have a present!” says Doudou.",
+        "“What present?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Mom that this is for her.",
+          "answers": [
+            "妈妈，这是给你的。",
+            "这是给你的。",
+            "这个是给你的。"
+          ],
+          "to": "give"
+        },
+        {
+          "english": "Tell Mom that there's no present.",
+          "answers": [
+            "没有礼物。",
+            "我们没有礼物。",
+            "妈妈，没有礼物。"
+          ],
+          "to": "nothing"
+        }
+      ]
+    },
+    {
+      "id": "youare",
+      "text": [
+        "“我是给妈妈的礼物？”",
+        "“是啊！”",
+        "妈妈来了。豆豆说：“妈妈，今天有礼物！”",
+        "“是什么？”"
+      ],
+      "english": [
+        "“I'm a present for Mom?”",
+        "“That's right!”",
+        "Mom comes. Doudou says, “Mom, there's a present today!”",
+        "“What is it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Mom that the present is Doudou.",
+          "answers": [
+            "礼物是豆豆。",
+            "礼物就是豆豆。",
+            "是豆豆。"
+          ],
+          "to": "doudou"
+        },
+        {
+          "english": "Tell Mom that this is for her.",
+          "answers": [
+            "妈妈，这是给你的。",
+            "这是给你的。",
+            "这个是给你的。"
+          ],
+          "to": "both"
+        }
+      ]
+    },
+    {
+      "id": "hers",
+      "text": [
+        "“是我的！是我的礼物！”",
+        "妈妈来了。",
+        "“妈妈，这是给我的礼物！”豆豆说。",
+        "“给你的？今天不是我的生日吗？”"
+      ],
+      "english": [
+        "“It's mine! It's my present!”",
+        "Mom comes.",
+        "“Mom, this is a present for me!” says Doudou.",
+        "“For you? Isn't today my birthday?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Mom the truth: the present is for her.",
+          "answers": [
+            "妈妈，礼物是给你的。",
+            "这是给你的。",
+            "这个礼物是给你的。"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell Mom that there's no present for her.",
+          "answers": [
+            "没有给你的礼物。",
+            "没有你的礼物。",
+            "妈妈，没有给你的礼物。"
+          ],
+          "to": "none"
+        }
+      ]
+    },
+    {
+      "id": "give",
+      "text": [
+        "“给我的？”",
+        "“是我和豆豆给你的。今天是你的生日！”",
+        "“啊！我要的就是这个！”"
+      ],
+      "english": [
+        "“For me?”",
+        "“It's from me and Doudou. Today's your birthday!”",
+        "“Oh! This is just what I wanted!”"
+      ]
+    },
+    {
+      "id": "nothing",
+      "text": [
+        "“有！”豆豆说，“有礼物！是我们给你的！”",
+        "“豆豆，我不是说了吗？别说！”",
+        "“但是妈妈的生日不能没有礼物！”"
+      ],
+      "english": [
+        "“Yes, there is!” says Doudou. “There is a present! It's from us!”",
+        "“Doudou, didn't I tell you? Don't say anything!”",
+        "“But Mom can't have a birthday without a present!”"
+      ]
+    },
+    {
+      "id": "doudou",
+      "text": [
+        "“是我！我是给你的！”豆豆说。",
+        "“是你？我要这个礼物！”妈妈说。",
+        "“我也有一个礼物给你。”我说。"
+      ],
+      "english": [
+        "“It's me! I'm for you!” says Doudou.",
+        "“It's you? I want this present!” says Mom.",
+        "“I have a present for you too,” I say."
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "“我也是给你的！”豆豆说。",
+        "“都是给我的？这个礼物，和你？”",
+        "“是啊，因为今天是你的生日！”我说。"
+      ],
+      "english": [
+        "“I'm for you too!” says Doudou.",
+        "“It's all for me? This present, and you?”",
+        "“Yes, because today's your birthday!” I say."
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "“不是给我的吗？”豆豆说。",
+        "“不是，今天是妈妈的生日。”我说。",
+        "“是给我的，也是给你的。”妈妈说，“来，这是我们的礼物！”"
+      ],
+      "english": [
+        "“Isn't it for me?” says Doudou.",
+        "“No, today's Mom's birthday,” I say.",
+        "“It's for me, and it's for you too,” says Mom. “Come here, this is our present!”"
+      ]
+    },
+    {
+      "id": "none",
+      "text": [
+        "“没有？”妈妈说。",
+        "今天是她的生日，但是她没有礼物。",
+        "“妈妈，这个给你。”豆豆说，“我的就是你的。”"
+      ],
+      "english": [
+        "“There isn't one?” says Mom.",
+        "Today is her birthday, but she has no present.",
+        "“Mom, this is for you,” says Doudou. “What's mine is yours.”"
+      ]
+    }
+  ]
+}

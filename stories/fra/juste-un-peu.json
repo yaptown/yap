@@ -1,0 +1,390 @@
+{
+  "language": "fra",
+  "grams": 300,
+  "choice_grams": 300,
+  "title": "Juste un peu",
+  "title_english": "Just a Little",
+  "genre": "everyday",
+  "names": [
+    "Antoine"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "coiffeur"
+      ],
+      "english": "hairdresser"
+    },
+    {
+      "forms": [
+        "cheveux"
+      ],
+      "english": "hair"
+    },
+    {
+      "forms": [
+        "couper",
+        "coupe",
+        "coupez"
+      ],
+      "english": "to cut"
+    },
+    {
+      "forms": [
+        "court",
+        "courts"
+      ],
+      "english": "short"
+    },
+    {
+      "forms": [
+        "trop"
+      ],
+      "english": "too, too much"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Antoine est mon coiffeur. J'aime bien Antoine, mais il coupe toujours trop.",
+        "Aujourd'hui, je ne veux pas ça.",
+        "— Alors, monsieur, qu'est-ce que vous voulez ?"
+      ],
+      "english": [
+        "Antoine is my hairdresser. I like him, but he always cuts too much.",
+        "Today, I don't want that.",
+        "“So, sir, what would you like?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him for just a little.",
+          "answers": [
+            "Juste un peu, s'il vous plaît.",
+            "Juste un peu."
+          ],
+          "to": "little"
+        },
+        {
+          "english": "Tell him to do as he likes.",
+          "answers": [
+            "Comme vous voulez.",
+            "C'est comme vous voulez."
+          ],
+          "to": "free"
+        }
+      ]
+    },
+    {
+      "id": "free",
+      "text": [
+        "— Comme je veux ? Merci, monsieur ! Je sais ce que je vais faire.",
+        "— Qu'est-ce que vous allez faire ?",
+        "— Je vais couper beaucoup. Très court, d'accord ?"
+      ],
+      "english": [
+        "“As I like? Thank you, sir! I know what I'm going to do.”",
+        "“What are you going to do?”",
+        "“I'm going to cut a lot. Very short, all right?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, just a little.",
+          "answers": [
+            "Non, juste un peu.",
+            "Non, juste un peu, s'il vous plaît."
+          ],
+          "to": "there"
+        },
+        {
+          "english": "Agree to very short.",
+          "answers": [
+            "D'accord, très court.",
+            "Oui, très court."
+          ],
+          "to": "short"
+        }
+      ]
+    },
+    {
+      "id": "little",
+      "text": [
+        "— Juste un peu ? D'accord.",
+        "Il coupe un peu. Maintenant, j'ai les cheveux un peu plus courts. C'est bien.",
+        "— C'est tout ? Je peux couper un peu plus, si vous voulez."
+      ],
+      "english": [
+        "“Just a little? All right.”",
+        "He cuts a little. Now my hair is a little shorter. It's good.",
+        "“Is that all? I can cut a little more, if you want.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, it's good like this.",
+          "answers": [
+            "Non, c'est bien comme ça.",
+            "Non merci, c'est bien comme ça."
+          ],
+          "to": "enough"
+        },
+        {
+          "english": "Tell him all right, a little more.",
+          "answers": [
+            "D'accord, un peu plus.",
+            "Oui, un peu plus.",
+            "Un peu plus, s'il vous plaît."
+          ],
+          "to": "more"
+        }
+      ]
+    },
+    {
+      "id": "enough",
+      "text": [
+        "Mais pour Antoine, ce n'est pas bien.",
+        "— Ici, c'est court. Mais là, ce n'est pas très court. Je dois couper là aussi, non ?"
+      ],
+      "english": [
+        "But for Antoine, it isn't good.",
+        "“Here, it's short. But there, it isn't very short. I should cut there too, shouldn't I?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, that's all, thank you.",
+          "answers": [
+            "Non, c'est tout, merci.",
+            "Non merci, c'est tout."
+          ],
+          "to": "end_little"
+        },
+        {
+          "english": "Tell him to cut there too.",
+          "answers": [
+            "Oui, coupez là aussi.",
+            "D'accord, coupez là aussi."
+          ],
+          "to": "more"
+        }
+      ]
+    },
+    {
+      "id": "there",
+      "text": [
+        "— Juste un peu ? D'accord.",
+        "Il coupe un peu. Maintenant, j'ai les cheveux un peu plus courts. C'est bien.",
+        "— Ici, c'est court. Mais là, ce n'est pas très court. Je dois couper là aussi, non ?"
+      ],
+      "english": [
+        "“Just a little? All right.”",
+        "He cuts a little. Now my hair is a little shorter. It's good.",
+        "“Here, it's short. But there, it isn't very short. I should cut there too, shouldn't I?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, that's all, thank you.",
+          "answers": [
+            "Non, c'est tout, merci.",
+            "Non merci, c'est tout."
+          ],
+          "to": "end_little"
+        },
+        {
+          "english": "Tell him to cut there too.",
+          "answers": [
+            "Oui, coupez là aussi.",
+            "D'accord, coupez là aussi."
+          ],
+          "to": "more"
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "text": [
+        "Antoine coupe. Il coupe, il coupe, il coupe.",
+        "Et maintenant, je n'ai plus beaucoup de cheveux.",
+        "— C'est très court !",
+        "— Oui, monsieur. Et c'est très bien, non ?"
+      ],
+      "english": [
+        "Antoine cuts. He cuts, he cuts, he cuts.",
+        "And now I don't have much hair left.",
+        "“It's very short!”",
+        "“Yes, sir. And it's very good, isn't it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you like it.",
+          "answers": [
+            "Oui, j'aime bien.",
+            "Oui, j'aime beaucoup.",
+            "Oui, c'est très bien."
+          ],
+          "to": "end_short"
+        },
+        {
+          "english": "Tell him no, you don't like it.",
+          "answers": [
+            "Non, j'aime pas ça.",
+            "Non, j'aime pas."
+          ],
+          "to": "dislike"
+        }
+      ]
+    },
+    {
+      "id": "dislike",
+      "text": [
+        "— Non ? Mais pourquoi ?",
+        "— Parce que c'est trop court ! Un peu, ce n'est pas ça !",
+        "— Alors, je peux tout couper, si vous voulez."
+      ],
+      "english": [
+        "“No? But why?”",
+        "“Because it's too short! This isn't a little!”",
+        "“Then I can cut it all off, if you want.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to cut everything.",
+          "answers": [
+            "Coupez tout.",
+            "Oui, coupez tout, s'il vous plaît.",
+            "Coupez tout, s'il vous plaît."
+          ],
+          "to": "end_all"
+        },
+        {
+          "english": "Tell him no, you have to go.",
+          "answers": [
+            "Non, je dois y aller.",
+            "Non merci, je dois y aller."
+          ],
+          "to": "end_leave"
+        }
+      ]
+    },
+    {
+      "id": "short",
+      "text": [
+        "Antoine coupe. Il coupe, il coupe, il coupe.",
+        "Et maintenant, je n'ai plus beaucoup de cheveux.",
+        "— C'est vraiment très court !",
+        "— Oui, monsieur. Et c'est très bien, non ?"
+      ],
+      "english": [
+        "Antoine cuts. He cuts, he cuts, he cuts.",
+        "And now I don't have much hair left.",
+        "“It's really very short!”",
+        "“Yes, sir. And it's very good, isn't it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you like it.",
+          "answers": [
+            "Oui, j'aime bien.",
+            "Oui, j'aime beaucoup.",
+            "Oui, c'est très bien."
+          ],
+          "to": "end_short"
+        },
+        {
+          "english": "Tell him no, you don't like it.",
+          "answers": [
+            "Non, j'aime pas ça.",
+            "Non, j'aime pas."
+          ],
+          "to": "dislike_short"
+        }
+      ]
+    },
+    {
+      "id": "dislike_short",
+      "text": [
+        "— Non ? Mais très court, c'est ce que vous voulez, non ?",
+        "— Oui, mais pas comme ça ! J'aime pas ça du tout.",
+        "— Alors, je peux tout couper, si vous voulez."
+      ],
+      "english": [
+        "“No? But very short is what you want, isn't it?”",
+        "“Yes, but not like this! I don't like it at all.”",
+        "“Then I can cut it all off, if you want.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to cut everything.",
+          "answers": [
+            "Coupez tout.",
+            "Oui, coupez tout, s'il vous plaît.",
+            "Coupez tout, s'il vous plaît."
+          ],
+          "to": "end_all"
+        },
+        {
+          "english": "Tell him no, you have to go.",
+          "answers": [
+            "Non, je dois y aller.",
+            "Non merci, je dois y aller."
+          ],
+          "to": "end_leave"
+        }
+      ]
+    },
+    {
+      "id": "end_little",
+      "text": [
+        "— D'accord, monsieur. C'est comme vous voulez.",
+        "Et il ne coupe plus.",
+        "J'ai toujours beaucoup de cheveux. C'est ce que je veux !",
+        "— Merci, Antoine. C'est vraiment très bien."
+      ],
+      "english": [
+        "“All right, sir. It's up to you.”",
+        "And he stops cutting.",
+        "I still have a lot of hair. That's what I want!",
+        "“Thank you, Antoine. It's really very good.”"
+      ]
+    },
+    {
+      "id": "end_short",
+      "text": [
+        "— Moi aussi, monsieur, j'aime beaucoup !",
+        "J'ai les cheveux très courts, maintenant. Et tout le monde est d'accord : c'est très bien !"
+      ],
+      "english": [
+        "“Me too, sir, I like it a lot!”",
+        "My hair is very short now. And everyone agrees: it's very good!"
+      ]
+    },
+    {
+      "id": "end_all",
+      "text": [
+        "— Tout ? Vraiment tout ?",
+        "— Oui, coupez !",
+        "Alors, Antoine coupe tout. Maintenant, je n'ai plus de cheveux.",
+        "— Et comme ça, monsieur ?",
+        "— C'est bien. Comme ça, je n'ai plus besoin de coiffeur !"
+      ],
+      "english": [
+        "“All of it? Really all of it?”",
+        "“Yes, cut!”",
+        "So Antoine cuts it all off. Now I have no hair left.",
+        "“And like this, sir?”",
+        "“It's good. This way, I don't need a hairdresser anymore!”"
+      ]
+    },
+    {
+      "id": "end_leave",
+      "text": [
+        "— D'accord, monsieur. Merci.",
+        "J'ai les cheveux très courts, et ce n'est pas bien du tout.",
+        "Antoine, ce n'est plus mon coiffeur."
+      ],
+      "english": [
+        "“All right, sir. Thank you.”",
+        "My hair is very short, and it isn't good at all.",
+        "Antoine isn't my hairdresser anymore."
+      ]
+    }
+  ]
+}

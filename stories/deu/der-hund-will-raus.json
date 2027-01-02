@@ -1,0 +1,305 @@
+{
+  "language": "deu",
+  "grams": 150,
+  "choice_grams": 150,
+  "title": "Der Hund will raus",
+  "title_english": "The Dog Wants to Go Out",
+  "genre": "everyday",
+  "names": [
+    "Bruno",
+    "Jonas"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Hund"
+      ],
+      "english": "dog"
+    },
+    {
+      "forms": [
+        "will raus",
+        "will",
+        "raus"
+      ],
+      "english": "wants to go out"
+    },
+    {
+      "forms": [
+        "regnet"
+      ],
+      "english": "is raining"
+    },
+    {
+      "forms": [
+        "dran"
+      ],
+      "english": "(it's someone's) turn"
+    },
+    {
+      "forms": [
+        "nass"
+      ],
+      "english": "wet"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Bruno ist der Hund. Er will raus.",
+        "Aber es regnet. Ich will nicht raus, und Jonas will auch nicht.",
+        "„Jonas, Bruno will raus!“",
+        "„Ich weiß. Aber heute bist du dran.“"
+      ],
+      "english": [
+        "Bruno is the dog. He wants to go out.",
+        "But it's raining. I don't want to go out, and Jonas doesn't want to either.",
+        "“Jonas, Bruno wants to go out!”",
+        "“I know. But today it's your turn.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, it's his turn.",
+          "answers": [
+            "Nein, du bist dran.",
+            "Nein, heute bist du dran."
+          ],
+          "to": "argue"
+        },
+        {
+          "english": "Tell him yes, it's your turn.",
+          "answers": [
+            "Ja, ich bin dran.",
+            "Ja, heute bin ich dran."
+          ],
+          "to": "door"
+        },
+        {
+          "english": "Ask him if he wants to come along.",
+          "answers": [
+            "Willst du mit?",
+            "Willst du auch mit?",
+            "Willst du nicht mit?"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "argue",
+      "text": [
+        "„Ich? Nein! Ich bin immer dran!“",
+        "„Nein, ich bin immer dran!“",
+        "Bruno ist immer noch hier. Und er will immer noch raus."
+      ],
+      "english": [
+        "“Me? No! It's always my turn!”",
+        "“No, it's always my turn!”",
+        "Bruno is still here. And he still wants to go out."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you can't today.",
+          "answers": [
+            "Ich kann heute nicht.",
+            "Heute kann ich nicht.",
+            "Bitte, Jonas, ich kann heute nicht."
+          ],
+          "to": "cant"
+        },
+        {
+          "english": "Tell him that it's your turn, then.",
+          "answers": [
+            "Dann bin ich dran.",
+            "Dann bin ich heute dran."
+          ],
+          "to": "door"
+        },
+        {
+          "english": "Ask him if he wants to come along.",
+          "answers": [
+            "Willst du mit?",
+            "Willst du auch mit?",
+            "Willst du nicht mit?"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "cant",
+      "text": [
+        "„Warum nicht? Was hast du?“"
+      ],
+      "english": [
+        "“Why not? What's wrong?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: you don't want to go out.",
+          "answers": [
+            "Ich will nicht raus.",
+            "Ich will heute nicht raus."
+          ],
+          "to": "honest"
+        },
+        {
+          "english": "Tell him that you don't know what's wrong with you.",
+          "answers": [
+            "Ich weiß nicht, was ich habe.",
+            "Ich weiß es nicht."
+          ],
+          "to": "jonasgoes"
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "text": [
+        "„Ich will auch nicht raus! Aber Bruno will raus. Und er ist immer für uns da.“",
+        "Ja, das ist er."
+      ],
+      "english": [
+        "“I don't want to go out either! But Bruno wants to. And he's always there for us.”",
+        "Yes, he is."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's your turn, then.",
+          "answers": [
+            "Dann bin ich dran.",
+            "Dann bin ich heute dran."
+          ],
+          "to": "door"
+        },
+        {
+          "english": "Ask him if he wants to come along.",
+          "answers": [
+            "Willst du mit?",
+            "Willst du auch mit?",
+            "Willst du nicht mit?"
+          ],
+          "to": "together"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "„Mit dir und Bruno? Aber es regnet!“"
+      ],
+      "english": [
+        "“With you and Bruno? But it's raining!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, but Bruno wants to go out.",
+          "answers": [
+            "Ja, aber Bruno will raus.",
+            "Ja, aber der Hund will raus."
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Tell him that it's your turn, then.",
+          "answers": [
+            "Dann bin ich dran.",
+            "Dann bin ich heute dran."
+          ],
+          "to": "door"
+        }
+      ]
+    },
+    {
+      "id": "door",
+      "text": [
+        "Dann bin ich heute dran. Ich muss mit Bruno raus!",
+        "„Bruno, willst du raus?“",
+        "Aber Bruno ist immer noch hier. Es regnet, und jetzt will er nicht mehr raus!"
+      ],
+      "english": [
+        "So today it's my turn. I have to go out with Bruno!",
+        "“Bruno, do you want to go out?”",
+        "But Bruno is still here. It's raining, and now he doesn't want to go out anymore!"
+      ],
+      "choices": [
+        {
+          "english": "Tell Bruno: please, out now!",
+          "answers": [
+            "Bitte, Bruno, raus jetzt!",
+            "Bruno, bitte raus jetzt!",
+            "Raus jetzt, bitte!"
+          ],
+          "to": "rain"
+        },
+        {
+          "english": "Tell Bruno that you don't want to go out either.",
+          "answers": [
+            "Ich will auch nicht raus.",
+            "Ich auch nicht, Bruno."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "rain",
+      "text": [
+        "Ja, jetzt will er wieder raus!",
+        "Bruno wird nass, und ich werde auch nass.",
+        "„Bruno, ich will zurück!“",
+        "Aber Bruno will nicht zurück. Noch nicht!"
+      ],
+      "english": [
+        "Yes, now he wants to go out again!",
+        "Bruno gets wet, and I get wet too.",
+        "“Bruno, I want to go back!”",
+        "But Bruno doesn't want to go back. Not yet!"
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "Und Jonas: „Du bist noch hier? Und Bruno auch?“",
+        "„Ja. Bruno will nicht mehr raus. Es regnet!“",
+        "„Dann ist er wie wir!“"
+      ],
+      "english": [
+        "And Jonas: “You're still here? And Bruno too?”",
+        "“Yes. Bruno doesn't want to go out anymore. It's raining!”",
+        "“Then he's like us!”"
+      ]
+    },
+    {
+      "id": "jonasgoes",
+      "text": [
+        "„Dann bin ich dran. Bruno, willst du raus?“",
+        "Jetzt sind Jonas und Bruno nicht mehr hier. Nur ich bin noch da.",
+        "Und dann regnet es nicht mehr!",
+        "Jetzt will ich auch raus. Aber wo ist Bruno? Und wo ist Jonas?"
+      ],
+      "english": [
+        "“Then it's my turn. Bruno, do you want to go out?”",
+        "Now Jonas and Bruno aren't here anymore. Only I'm still here.",
+        "And then it stops raining!",
+        "Now I want to go out too. But where is Bruno? And where is Jonas?"
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "„Ja, ja. Dann bist du dran, und ich bin auch dran. Für Bruno!“",
+        "Bruno wird nass, Jonas wird nass, und ich werde auch nass.",
+        "„Willst du zurück, Jonas?“",
+        "„Nein, noch nicht. Und jetzt regnet es nicht mehr!“"
+      ],
+      "english": [
+        "“All right, all right. Then it's your turn, and it's my turn too. For Bruno!”",
+        "Bruno gets wet, Jonas gets wet, and I get wet too.",
+        "“Do you want to go back, Jonas?”",
+        "“No, not yet. And now it isn't raining anymore!”"
+      ]
+    }
+  ]
+}

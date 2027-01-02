@@ -1,0 +1,400 @@
+{
+  "language": "ita",
+  "grams": 200,
+  "choice_grams": 200,
+  "title": "C'è un posto",
+  "title_english": "There's a Seat",
+  "genre": "everyday",
+  "names": [
+    "Olga"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "autobus"
+      ],
+      "english": "bus"
+    },
+    {
+      "forms": [
+        "posto"
+      ],
+      "english": "seat, place"
+    },
+    {
+      "forms": [
+        "stanca",
+        "stanco",
+        "stanchi",
+        "stanche"
+      ],
+      "english": "tired"
+    },
+    {
+      "forms": [
+        "signora",
+        "signore"
+      ],
+      "english": "lady, ma'am (signore: gentleman, sir)"
+    },
+    {
+      "forms": [
+        "davanti"
+      ],
+      "english": "in front"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Sono in autobus, e sono molto stanca.",
+        "In autobus con me c'è sempre la signora Olga. Oggi c'è anche un signore.",
+        "Anche loro sono molto stanchi.",
+        "E c'è solo un posto."
+      ],
+      "english": [
+        "I'm on the bus, and I'm very tired.",
+        "Signora Olga is always on the bus with me. Today there's a gentleman too.",
+        "They're very tired as well.",
+        "And there's only one seat."
+      ],
+      "choices": [
+        {
+          "english": "Tell the lady that there's a seat for her.",
+          "answers": [
+            "Signora, c'è un posto per lei.",
+            "C'è un posto per lei, signora."
+          ],
+          "to": "olga"
+        },
+        {
+          "english": "Tell the gentleman that there's a seat for him.",
+          "answers": [
+            "Signore, c'è un posto per lei.",
+            "C'è un posto per lei, signore."
+          ],
+          "to": "man"
+        },
+        {
+          "english": "Say that the seat is for you.",
+          "answers": [
+            "Il posto è per me.",
+            "È per me."
+          ],
+          "to": "me"
+        }
+      ]
+    },
+    {
+      "id": "olga",
+      "text": [
+        "«Per me? Davvero?»",
+        "Il signore: «E io? Io sono più stanco di tutti!»"
+      ],
+      "english": [
+        "“For me? Really?”",
+        "The gentleman: “What about me? I'm more tired than anyone!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that the seat is for the lady.",
+          "answers": [
+            "Il posto è per la signora.",
+            "Il posto è per la signora Olga."
+          ],
+          "to": "olgasits"
+        },
+        {
+          "english": "Ask him why he's so tired.",
+          "answers": [
+            "Perché è così stanco?",
+            "Perché lei è così stanco?"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "«Perché? Non lo so. Oggi non ho fatto niente. Sono sempre così!»",
+        "La signora Olga: «Niente? Io ho sempre molto da fare!»"
+      ],
+      "english": [
+        "“Why? I don't know. I haven't done anything today. I'm always like this!”",
+        "Signora Olga: “Nothing? I always have a lot to do!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that the seat is for the lady.",
+          "answers": [
+            "Il posto è per la signora.",
+            "Il posto è per la signora Olga."
+          ],
+          "to": "olgasits"
+        },
+        {
+          "english": "Say that the seat is for the gentleman.",
+          "answers": [
+            "Il posto è per il signore."
+          ],
+          "to": "mansits"
+        }
+      ]
+    },
+    {
+      "id": "man",
+      "text": [
+        "«Per me? Sì! Sono così stanco!»",
+        "Ora il signore ha il posto.",
+        "La signora Olga: «Sono molto stanca anche io! Ho sempre molto da fare»."
+      ],
+      "english": [
+        "“For me? Yes! I'm so tired!”",
+        "Now the gentleman has the seat.",
+        "Signora Olga: “I'm very tired too! I always have a lot to do.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the lady is more tired than him.",
+          "answers": [
+            "La signora è più stanca di lei.",
+            "Signore, la signora è più stanca di lei."
+          ],
+          "to": "gives"
+        },
+        {
+          "english": "Ask him why he's so tired.",
+          "answers": [
+            "Perché è così stanco?",
+            "Perché lei è così stanco?"
+          ],
+          "to": "whyman"
+        }
+      ]
+    },
+    {
+      "id": "whyman",
+      "text": [
+        "«Perché? Non lo so. Oggi non ho fatto niente. Sono sempre così!»",
+        "La signora Olga: «Niente? Niente di niente?»"
+      ],
+      "english": [
+        "“Why? I don't know. I haven't done anything today. I'm always like this!”",
+        "Signora Olga: “Nothing? Nothing at all?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the lady is more tired than him.",
+          "answers": [
+            "La signora è più stanca di lei.",
+            "Signore, la signora è più stanca di lei."
+          ],
+          "to": "gives"
+        },
+        {
+          "english": "Say that the seat is for the gentleman.",
+          "answers": [
+            "Il posto è per il signore."
+          ],
+          "to": "manstays"
+        }
+      ]
+    },
+    {
+      "id": "gives",
+      "text": [
+        "«Più stanca di me? Sì, forse è vero. Signora, il posto è per lei!»",
+        "Così ora la signora Olga ha il posto. Io e il signore no.",
+        "E ora siamo davanti a casa della signora.",
+        "«Sono a casa! Ora il posto è per voi».",
+        "Per noi? Ma c'è solo un posto!"
+      ],
+      "english": [
+        "“More tired than me? Yes, maybe that's true. Ma'am, the seat is for you!”",
+        "So now Signora Olga has the seat. The gentleman and I don't.",
+        "And now we're in front of the lady's house.",
+        "“I'm home! Now the seat is for you two.”",
+        "For us? But there's only one seat!"
+      ],
+      "choices": [
+        {
+          "english": "Say that now the seat is for the gentleman.",
+          "answers": [
+            "Ora il posto è per il signore.",
+            "Il posto è per il signore."
+          ],
+          "to": "endman"
+        },
+        {
+          "english": "Say that now the seat is for you.",
+          "answers": [
+            "Ora il posto è per me.",
+            "Il posto è per me."
+          ],
+          "to": "endme"
+        }
+      ]
+    },
+    {
+      "id": "me",
+      "text": [
+        "Ora ho io il posto.",
+        "La signora Olga: «Ma io sono molto stanca!»",
+        "Il signore: «E io sono più stanco di tutti!»"
+      ],
+      "english": [
+        "Now I have the seat.",
+        "Signora Olga: “But I'm very tired!”",
+        "The gentleman: “And I'm more tired than anyone!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that the seat is for the lady.",
+          "answers": [
+            "Il posto è per la signora.",
+            "Il posto è per la signora Olga."
+          ],
+          "to": "olgasits"
+        },
+        {
+          "english": "Tell them that you're tired too.",
+          "answers": [
+            "Sono stanca anche io.",
+            "Anche io sono stanca."
+          ],
+          "to": "argue"
+        }
+      ]
+    },
+    {
+      "id": "argue",
+      "text": [
+        "La signora Olga: «Anche lei? Ma io ho sempre molto da fare!»"
+      ],
+      "english": [
+        "Signora Olga: “You too? But I always have a lot to do!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you always have a lot to do too.",
+          "answers": [
+            "Anche io ho sempre molto da fare.",
+            "Ho sempre molto da fare anche io."
+          ],
+          "to": "keep"
+        },
+        {
+          "english": "Tell her that the seat is for her.",
+          "answers": [
+            "Il posto è per lei.",
+            "Il posto è per lei, signora.",
+            "Signora, il posto è per lei."
+          ],
+          "to": "olgasits"
+        }
+      ]
+    },
+    {
+      "id": "olgasits",
+      "text": [
+        "Così ora la signora Olga ha il posto. Io e il signore no.",
+        "E ora siamo davanti a casa della signora.",
+        "«Sono a casa! Ora il posto è per voi».",
+        "Per noi? Ma c'è solo un posto!"
+      ],
+      "english": [
+        "So now Signora Olga has the seat. The gentleman and I don't.",
+        "And now we're in front of the lady's house.",
+        "“I'm home! Now the seat is for you two.”",
+        "For us? But there's only one seat!"
+      ],
+      "choices": [
+        {
+          "english": "Say that now the seat is for the gentleman.",
+          "answers": [
+            "Ora il posto è per il signore.",
+            "Il posto è per il signore."
+          ],
+          "to": "endman"
+        },
+        {
+          "english": "Say that now the seat is for you.",
+          "answers": [
+            "Ora il posto è per me.",
+            "Il posto è per me."
+          ],
+          "to": "endme"
+        }
+      ]
+    },
+    {
+      "id": "mansits",
+      "text": [
+        "Così il posto è per il signore.",
+        "«Bene! Ora non sono più stanco!»",
+        "E io e la signora Olga? Noi siamo ancora molto stanche, e senza posto."
+      ],
+      "english": [
+        "So the seat is for the gentleman.",
+        "“Good! Now I'm not tired anymore!”",
+        "And Signora Olga and I? We're still very tired, and without a seat."
+      ]
+    },
+    {
+      "id": "manstays",
+      "text": [
+        "«Bene! Oggi non ho fatto niente, ma sono molto stanco!»",
+        "Così il posto è ancora per il signore.",
+        "E io e la signora Olga? Noi siamo ancora più stanche di lui, e senza posto."
+      ],
+      "english": [
+        "“Good! I haven't done anything today, but I'm very tired!”",
+        "So the seat is still for the gentleman.",
+        "And Signora Olga and I? We're even more tired than him, and without a seat."
+      ]
+    },
+    {
+      "id": "keep",
+      "text": [
+        "Così io ho il posto, e loro no.",
+        "La signora Olga: «Io non voglio più parlare con lei!»",
+        "Ho un posto, ma ora per la signora Olga non sono più nessuno."
+      ],
+      "english": [
+        "So I have the seat, and they don't.",
+        "Signora Olga: “I don't want to talk to you anymore!”",
+        "I have a seat, but now I'm nobody to Signora Olga."
+      ]
+    },
+    {
+      "id": "endman",
+      "text": [
+        "«Per me? Ma lei non è stanca?»",
+        "«Sì, ma lei è più stanco di me».",
+        "Ora il signore ha il posto, e non è più così stanco."
+      ],
+      "english": [
+        "“For me? But aren't you tired?”",
+        "“Yes, but you're more tired than me.”",
+        "Now the gentleman has the seat, and he isn't so tired anymore."
+      ]
+    },
+    {
+      "id": "endme",
+      "text": [
+        "«E io?»",
+        "«Lei è stanco, lo so. Ma sono stanca anche io».",
+        "Ma ora c'è un posto anche per il signore.",
+        "E noi non siamo più così stanchi."
+      ],
+      "english": [
+        "“What about me?”",
+        "“You're tired, I know. But I'm tired too.”",
+        "But now there's a seat for the gentleman too.",
+        "And we aren't so tired anymore."
+      ]
+    }
+  ]
+}

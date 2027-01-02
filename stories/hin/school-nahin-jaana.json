@@ -1,0 +1,538 @@
+{
+  "language": "hin",
+  "grams": 400,
+  "choice_grams": 400,
+  "title": "मुझे स्कूल नहीं जाना है!",
+  "title_english": "I Don't Want to Go to School!",
+  "genre": "family",
+  "names": [
+    "आरव"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "डर"
+      ],
+      "english": "fear (मुझे डर लग रहा है: I'm scared)"
+    },
+    {
+      "forms": [
+        "घड़ी"
+      ],
+      "english": "watch, clock"
+    },
+    {
+      "forms": [
+        "बजे"
+      ],
+      "english": "o'clock (तीन बजे: at three o'clock)"
+    },
+    {
+      "forms": [
+        "नहीं गया"
+      ],
+      "english": "did not go (कभी नहीं गया: has never been)"
+    },
+    {
+      "forms": [
+        "होंगे"
+      ],
+      "english": "will be (आप होंगे: you will be)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "आरव मेरा बेटा है। वह पहले कभी स्कूल नहीं गया, लेकिन आज उसे स्कूल जाना है।",
+        "हम स्कूल के बाहर हैं, और उसका हाथ मेरे हाथ में है। मैडम भी बाहर हैं।",
+        "“मुझे स्कूल नहीं जाना है!”"
+      ],
+      "english": [
+        "Aarav is my son. He has never been to school before, but today he has to go to school.",
+        "We're outside the school, and his hand is in mine. The teacher is outside too.",
+        "“I don't want to go to school!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why not.",
+          "answers": [
+            "क्यों नहीं?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him that he has to go.",
+          "answers": [
+            "तुम्हें जाना है।",
+            "तुम्हें स्कूल जाना है।"
+          ],
+          "to": "must"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“क्योंकि मुझे डर लग रहा है। वहाँ मेरा कोई दोस्त नहीं है। और आप भी वहाँ नहीं हैं!”"
+      ],
+      "english": [
+        "“Because I'm scared. I don't have any friends there. And you're not there either!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that at three o'clock you're both going home.",
+          "answers": [
+            "तीन बजे हम घर जा रहे हैं।",
+            "हम तीन बजे घर जा रहे हैं।"
+          ],
+          "to": "watch"
+        },
+        {
+          "english": "Tell him to talk to the teacher.",
+          "answers": [
+            "मैडम से बात करो।"
+          ],
+          "to": "madam"
+        },
+        {
+          "english": "Tell him that you're both going in.",
+          "answers": [
+            "हम अंदर जा रहे हैं।",
+            "चलो, हम अंदर जा रहे हैं।"
+          ],
+          "to": "inside"
+        }
+      ]
+    },
+    {
+      "id": "must",
+      "text": [
+        "“नहीं! मुझे डर लग रहा है!”"
+      ],
+      "english": [
+        "“No! I'm scared!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why.",
+          "answers": [
+            "क्यों?",
+            "डर क्यों लग रहा है?"
+          ],
+          "to": "afraid"
+        },
+        {
+          "english": "Tell him that you have to go to work too.",
+          "answers": [
+            "मुझे भी काम पर जाना है।"
+          ],
+          "to": "work"
+        },
+        {
+          "english": "Tell him OK, let's go home.",
+          "answers": [
+            "ठीक है, घर चलो।",
+            "ठीक है, चलो घर।"
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "text": [
+        "“काम पर? वहाँ आपको डर लगता है?”"
+      ],
+      "english": [
+        "“To work? Do you get scared there?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, sometimes.",
+          "answers": [
+            "हाँ, कभी-कभी।",
+            "हाँ, कभी-कभी लगता है।"
+          ],
+          "to": "scared"
+        },
+        {
+          "english": "Tell him no, you have friends there.",
+          "answers": [
+            "नहीं, वहाँ मेरे दोस्त हैं।"
+          ],
+          "to": "friends"
+        }
+      ]
+    },
+    {
+      "id": "scared",
+      "text": [
+        "“तो आपको भी घर पर रहना है?”",
+        "“हाँ! लेकिन मुझे काम पर जाना है, और तुम्हें स्कूल जाना है।”",
+        "“ठीक है। लेकिन अंदर आप नहीं होंगे! और घर कब जाना है?”"
+      ],
+      "english": [
+        "“So do you want to stay at home too?”",
+        "“Yes! But I have to go to work, and you have to go to school.”",
+        "“All right. But you won't be inside! And when do we go home?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that at three o'clock you're both going home.",
+          "answers": [
+            "तीन बजे हम घर जा रहे हैं।",
+            "हम तीन बजे घर जा रहे हैं।"
+          ],
+          "to": "watch"
+        },
+        {
+          "english": "Tell him that you're both going in.",
+          "answers": [
+            "हम अंदर जा रहे हैं।",
+            "चलो, हम अंदर जा रहे हैं।"
+          ],
+          "to": "inside"
+        }
+      ]
+    },
+    {
+      "id": "friends",
+      "text": [
+        "“हमेशा से?”",
+        "“नहीं। पहले वहाँ मेरा कोई दोस्त नहीं था। फिर एक मिल गया, और फिर एक और।”",
+        "“ठीक है। लेकिन अंदर आप नहीं होंगे! और घर कब जाना है?”"
+      ],
+      "english": [
+        "“Have you always had them?”",
+        "“No. At first I didn't have any friends there. Then I made one, and then another.”",
+        "“All right. But you won't be inside! And when do we go home?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that at three o'clock you're both going home.",
+          "answers": [
+            "तीन बजे हम घर जा रहे हैं।",
+            "हम तीन बजे घर जा रहे हैं।"
+          ],
+          "to": "watch"
+        },
+        {
+          "english": "Tell him that you're both going in.",
+          "answers": [
+            "हम अंदर जा रहे हैं।",
+            "चलो, हम अंदर जा रहे हैं।"
+          ],
+          "to": "inside"
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "text": [
+        "“तीन बजे? वह कब है?”",
+        "“देखो, यह मेरी घड़ी है। आज के लिए यह तुम्हारी है। घड़ी में तीन बजे, और मैं यहीं!”",
+        "“सच में?”",
+        "“सच में।”",
+        "अब घड़ी आरव के हाथ में है। वह अंदर जा रहा है!"
+      ],
+      "english": [
+        "“Three o'clock? When is that?”",
+        "“Look, this is my watch. For today it's yours. Three o'clock on the watch, and I'm right here!”",
+        "“Really?”",
+        "“Really.”",
+        "Now the watch is in Aarav's hand. He's going in!"
+      ],
+      "choices": [
+        {
+          "english": "Say to yourself that you have to go to work now.",
+          "answers": [
+            "अब मुझे काम पर जाना है।",
+            "मुझे अब काम पर जाना है।"
+          ],
+          "to": "gone"
+        },
+        {
+          "english": "Say to yourself that you want to stay right here.",
+          "answers": [
+            "मुझे यहीं रहना है।",
+            "मुझे तो यहीं रहना है।"
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "gone",
+      "text": [
+        "तीन बजे मैं स्कूल के बाहर हूँ। आरव भी बाहर आ रहा है।",
+        "“घड़ी में तीन बजे हैं, और आप यहीं हैं!”",
+        "“हाँ। अभी भी डर लग रहा है?”",
+        "“नहीं! मुझे एक दोस्त मिल गया!”",
+        "“बहुत अच्छा! अब मेरी घड़ी…”",
+        "“नहीं, नहीं! कल भी तो स्कूल है!”"
+      ],
+      "english": [
+        "At three o'clock I'm outside the school. Aarav is coming out too.",
+        "“It's three o'clock on the watch, and you're right here!”",
+        "“Yes. Are you still scared?”",
+        "“No! I made a friend!”",
+        "“Very good! Now, my watch…”",
+        "“No, no! There's school tomorrow too!”"
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "मैं अभी भी स्कूल के बाहर हूँ। और… अरे! आरव बाहर आ रहा है!",
+        "“मैंने अंदर से देखा, आप यहीं हैं! अभी तीन नहीं बजे हैं! आपको काम पर नहीं जाना है?”",
+        "“जाना है। लेकिन मुझे लगा कि तुम्हें डर लग रहा है।”",
+        "“नहीं, अंदर तो बहुत अच्छा है! आपको डर लग रहा है?”",
+        "“हाँ, बहुत!”",
+        "“तो आज के लिए यह घड़ी आपकी है। तीन बजे हम घर जा रहे हैं!”"
+      ],
+      "english": [
+        "I'm still outside the school. And… hey! Aarav is coming out!",
+        "“I saw from inside that you're right here! It isn't three o'clock yet! Don't you have to go to work?”",
+        "“I do. But I thought you were scared.”",
+        "“No, it's really nice inside! Are you scared?”",
+        "“Yes, very!”",
+        "“Then for today this watch is yours. At three o'clock we're going home!”"
+      ]
+    },
+    {
+      "id": "madam",
+      "text": [
+        "अब मैडम हमारे पास हैं।",
+        "“क्या हुआ, बेटा?”",
+        "“यहाँ मेरा कोई दोस्त नहीं है।”",
+        "“कोई बात नहीं। पहले यहाँ किसी का कोई दोस्त नहीं था, और अब सब दोस्त हैं। चलो, देखो!”",
+        "आरव मुझे देख रहा है। “सच में?”"
+      ],
+      "english": [
+        "Now the teacher is with us.",
+        "“What's wrong, dear?”",
+        "“I don't have any friends here.”",
+        "“That's all right. At first nobody here had any friends, and now everyone is friends. Come and see!”",
+        "Aarav is looking at me. “Really?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to go with the teacher.",
+          "answers": [
+            "मैडम के साथ जाओ।",
+            "तुम मैडम के साथ जाओ।"
+          ],
+          "to": "withmadam"
+        },
+        {
+          "english": "Tell him that you're both going in.",
+          "answers": [
+            "हम अंदर जा रहे हैं।",
+            "चलो, हम अंदर जा रहे हैं।"
+          ],
+          "to": "inside"
+        }
+      ]
+    },
+    {
+      "id": "withmadam",
+      "text": [
+        "अब उसका हाथ मैडम के हाथ में है, और वे अंदर जा रहे हैं।",
+        "तीन बजे मैं फिर से स्कूल के बाहर हूँ।",
+        "“बेटा, आज कोई दोस्त मिल गया?”",
+        "“एक नहीं, तीन! और मैडम को मेरा नाम पता है!”"
+      ],
+      "english": [
+        "Now his hand is in the teacher's hand, and they're going in.",
+        "At three o'clock I'm outside the school again.",
+        "“Did you make a friend today, dear?”",
+        "“Not one, three! And the teacher knows my name!”"
+      ]
+    },
+    {
+      "id": "inside",
+      "text": [
+        "अब हम स्कूल के अंदर हैं। यहाँ बहुत बच्चे हैं, और सब हमें देख रहे हैं।",
+        "बच्चे आरव से बात कर रहे हैं। “तुम्हारा नाम क्या है?”",
+        "“आरव।”",
+        "“आरव, इधर आओ! यहाँ, मेरे पास!”",
+        "अब उसका हाथ मेरे हाथ में नहीं है। वह एक बच्चे के साथ है।",
+        "“यह मेरा दोस्त है! अब आपको जाना है!”"
+      ],
+      "english": [
+        "Now we're inside the school. There are a lot of children here, and they're all looking at us.",
+        "The children are talking to Aarav. “What's your name?”",
+        "“Aarav.”",
+        "“Aarav, come here! Over here, by me!”",
+        "Now his hand isn't in mine. He's with one of the children.",
+        "“This is my friend! Now you have to go!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, at three o'clock you're both going home.",
+          "answers": [
+            "ठीक है, तीन बजे हम घर जा रहे हैं।",
+            "ठीक है। हम तीन बजे घर जा रहे हैं।"
+          ],
+          "to": "left"
+        },
+        {
+          "english": "Tell him no, you want to stay right here.",
+          "answers": [
+            "नहीं, मुझे यहीं रहना है।",
+            "नहीं, मुझे भी यहीं रहना है।"
+          ],
+          "to": "sit"
+        }
+      ]
+    },
+    {
+      "id": "left",
+      "text": [
+        "तीन बजे मैं स्कूल के बाहर हूँ। सब बच्चे बाहर आ रहे हैं, लेकिन आरव नहीं।",
+        "वह अभी भी अंदर है!",
+        "“आरव, चलो! घर जाना है।”",
+        "“अभी नहीं! मुझे स्कूल में रहना है!”"
+      ],
+      "english": [
+        "At three o'clock I'm outside the school. All the children are coming out, but not Aarav.",
+        "He's still inside!",
+        "“Aarav, come on! We have to go home.”",
+        "“Not yet! I want to stay at school!”"
+      ]
+    },
+    {
+      "id": "sit",
+      "text": [
+        "“लेकिन यहाँ तो बस बच्चे हैं!”",
+        "अब मैडम हमारे पास हैं। “आपको काम पर नहीं जाना है?”",
+        "“जाना है, मैडम। लेकिन आज नहीं!”",
+        "“बहुत अच्छा! मुझे मदद चाहिए!”",
+        "अब मुझे बहुत काम करना है: पानी देना है, खाना देना है, और फिर से पानी देना है…",
+        "और आरव? वह अपने दोस्त के साथ है। उसे अब डर नहीं लग रहा है।"
+      ],
+      "english": [
+        "“But there are only children here!”",
+        "Now the teacher is with us. “Don't you have to go to work?”",
+        "“I do, ma'am. But not today!”",
+        "“Very good! I need help!”",
+        "Now I have a lot of work to do: I have to give out water, give out food, and then give out water again…",
+        "And Aarav? He's with his friend. He isn't scared now."
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "अब हम घर पर हैं। आरव बाहर देख रहा है।",
+        "“बाहर कोई नहीं है!”",
+        "“हाँ, सब बच्चे तो स्कूल में हैं।”",
+        "“तो यहाँ बस आप हैं?”"
+      ],
+      "english": [
+        "Now we're at home. Aarav is looking outside.",
+        "“There's nobody outside!”",
+        "“Yes, all the children are at school.”",
+        "“So there's only you here?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to come on, to school.",
+          "answers": [
+            "चलो, स्कूल चलो।",
+            "तो चलो, स्कूल चलो।"
+          ],
+          "to": "back"
+        },
+        {
+          "english": "Tell him that he has to go to school tomorrow.",
+          "answers": [
+            "कल तुम्हें स्कूल जाना है।",
+            "तुम्हें कल स्कूल जाना है।"
+          ],
+          "to": "later"
+        }
+      ]
+    },
+    {
+      "id": "later",
+      "text": [
+        "अब फ़ोन पर मेरी माँ हैं। आरव माँ से बात कर रहा है।",
+        "“कल मुझे स्कूल जाना है! घर पर तो कोई नहीं है!”",
+        "“आरव, मैं हूँ ना!”",
+        "“हाँ, लेकिन वहाँ बच्चे हैं! वहाँ मुझे बहुत दोस्त चाहिए!”"
+      ],
+      "english": [
+        "Now my mother is on the phone. Aarav is talking to her.",
+        "“I want to go to school tomorrow! There's nobody at home!”",
+        "“Aarav, I'm here!”",
+        "“Yes, but there are children there! I want lots of friends there!”"
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "हम फिर से स्कूल के बाहर हैं।",
+        "“अभी भी डर लग रहा है?”",
+        "“हाँ। लेकिन मुझे अंदर जाना है। घर कब जाना है?”"
+      ],
+      "english": [
+        "We're outside the school again.",
+        "“Are you still scared?”",
+        "“Yes. But I want to go in. When do we go home?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that at three o'clock you're both going home.",
+          "answers": [
+            "तीन बजे हम घर जा रहे हैं।",
+            "हम तीन बजे घर जा रहे हैं।"
+          ],
+          "to": "watch"
+        },
+        {
+          "english": "Tell him that you're both going in.",
+          "answers": [
+            "हम अंदर जा रहे हैं।",
+            "चलो, हम अंदर जा रहे हैं।"
+          ],
+          "to": "inside"
+        }
+      ]
+    },
+    {
+      "id": "afraid",
+      "text": [
+        "“क्योंकि वहाँ मेरा कोई दोस्त नहीं है। और आप भी वहाँ नहीं हैं!”"
+      ],
+      "english": [
+        "“Because I don't have any friends there. And you're not there either!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that at three o'clock you're both going home.",
+          "answers": [
+            "तीन बजे हम घर जा रहे हैं।",
+            "हम तीन बजे घर जा रहे हैं।"
+          ],
+          "to": "watch"
+        },
+        {
+          "english": "Tell him to talk to the teacher.",
+          "answers": [
+            "मैडम से बात करो।"
+          ],
+          "to": "madam"
+        },
+        {
+          "english": "Tell him that you're both going in.",
+          "answers": [
+            "हम अंदर जा रहे हैं।",
+            "चलो, हम अंदर जा रहे हैं।"
+          ],
+          "to": "inside"
+        }
+      ]
+    }
+  ]
+}

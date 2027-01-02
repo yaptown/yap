@@ -1,0 +1,340 @@
+{
+  "language": "zho-hans",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "孟婆汤",
+  "title_english": "Meng Po's Soup",
+  "genre": "fantasy",
+  "names": [
+    "孟婆",
+    "阿青"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "汤"
+      ],
+      "english": "soup"
+    },
+    {
+      "forms": [
+        "碗"
+      ],
+      "english": "bowl"
+    },
+    {
+      "forms": [
+        "桥"
+      ],
+      "english": "bridge"
+    },
+    {
+      "forms": [
+        "歌"
+      ],
+      "english": "song"
+    },
+    {
+      "forms": [
+        "老奶奶"
+      ],
+      "english": "old lady"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "人死了以后，都要过桥。桥的那边，是新的生活。",
+        "过桥之前，孟婆给每个人一碗汤。喝了汤，以前的事就全都忘了。今天我第一次来这里帮她。",
+        "“记住，”孟婆说，“不喝汤的人，不能过桥。还记得以前的事，就过不好新的生活。”然后她就去做汤了。",
+        "大家都喝得很快。可是有个叫阿青的女人，看了看汤，又把碗还给了我。",
+        "“我不喝。”她说。"
+      ],
+      "english": [
+        "After people die, they all have to cross the bridge. On the other side is a new life.",
+        "Before they cross, Meng Po gives everybody a bowl of soup. Once you've drunk it, you forget everything that came before. Today is my first time here helping her.",
+        "“Remember,” says Meng Po, “nobody crosses the bridge without drinking the soup. People who still remember the old life can't live the new one well.” Then she goes off to make soup.",
+        "Everybody drinks up quickly. But a woman named A-Qing looks at the soup and hands the bowl back to me.",
+        "“I won't drink it,” she says."
+      ],
+      "choices": [
+        {
+          "english": "Ask her why she won't drink it.",
+          "answers": [
+            "您为什么不喝？",
+            "为什么不喝？",
+            "您为什么不想喝汤？"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell her that everybody has to drink it.",
+          "answers": [
+            "每个人都要喝。",
+            "大家都要喝。",
+            "您必须喝。"
+          ],
+          "to": "must"
+        }
+      ]
+    },
+    {
+      "id": "must",
+      "text": [
+        "“别人是别人，”阿青说，“我有个女儿，她还很小。每天晚上，我都唱自己写的歌给她听。喝了这碗汤，我会忘记她吗？”",
+        "后面的人都在等。“快点吧！”一个男人说，“我已经死了两天了！”"
+      ],
+      "english": [
+        "“Other people are other people,” says A-Qing. “I have a daughter, and she's still very little. Every night I sing her a song I wrote myself. If I drink this soup, will I forget her?”",
+        "The people behind her are waiting. “Hurry up!” says a man. “I've been dead for two days already!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: yes, she'll forget her.",
+          "answers": [
+            "会，您会忘了她。",
+            "对，您会忘了她。",
+            "会的，您会忘了她。"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Lie: tell her no, she won't forget her daughter.",
+          "answers": [
+            "不会，您不会忘了她。",
+            "不会，您喝吧。",
+            "您不会忘了她的。"
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“我有个女儿，她还很小，”阿青说，“每天晚上，我都唱歌给她听，她听着听着就睡着了。那是我自己写的歌，别人都不会。”",
+        "“现在她没有妈妈了。大家都说，喝了汤，以前的事就全都忘了。如果我也忘了她，忘了我的歌，那我们就真的什么都没有了。”",
+        "我不知道说什么好。她的汤还在我这里。"
+      ],
+      "english": [
+        "“I have a daughter, and she's still very little,” says A-Qing. “Every night I sing to her, and she falls asleep listening. It's a song I wrote myself, and nobody else knows it.”",
+        "“Now she has no mother. Everybody says that when you drink the soup, you forget everything that came before. If I forget her too, and forget my song, then we'll really have nothing left.”",
+        "I don't know what to say. I still have her soup."
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll go and ask Meng Po.",
+          "answers": [
+            "我去问孟婆。",
+            "我帮您问孟婆。",
+            "我去问一下孟婆。"
+          ],
+          "to": "meng"
+        },
+        {
+          "english": "Tell her she can wait here for her daughter.",
+          "answers": [
+            "您可以在这里等她。",
+            "您在这里等她吧。",
+            "您可以在这里等您的孩子。"
+          ],
+          "to": "stay"
+        },
+        {
+          "english": "Tell her you'll give her water, not soup.",
+          "answers": [
+            "我给您水，不给您汤。",
+            "我给您一碗水。",
+            "您喝水吧，别喝汤。"
+          ],
+          "to": "water"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "“谢谢你告诉我，”阿青说，“那我更不能喝了。女儿听着我的歌，才能睡着。别人都不会唱，如果我也忘了，那我们就真的什么都没有了。”",
+        "我让后面的人先喝。那个男人喝了汤，马上就忘了自己为什么要快点。",
+        "可是阿青还站在我前面，等着我说话。"
+      ],
+      "english": [
+        "“Thank you for telling me,” says A-Qing. “That's all the more reason not to drink it. My daughter can only fall asleep listening to my song. Nobody else can sing it. If I forget it too, then we'll really have nothing left.”",
+        "I let the people behind her drink first. The man drinks his soup, and at once he forgets why he was in a hurry.",
+        "But A-Qing is still standing in front of me, waiting for me to say something."
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll go and ask Meng Po.",
+          "answers": [
+            "我去问孟婆。",
+            "我帮您问孟婆。",
+            "我去问一下孟婆。"
+          ],
+          "to": "meng"
+        },
+        {
+          "english": "Tell her she can wait here for her daughter.",
+          "answers": [
+            "您可以在这里等她。",
+            "您在这里等她吧。",
+            "您可以在这里等您的孩子。"
+          ],
+          "to": "stay"
+        },
+        {
+          "english": "Tell her you'll give her water, not soup.",
+          "answers": [
+            "我给您水，不给您汤。",
+            "我给您一碗水。",
+            "您喝水吧，别喝汤。"
+          ],
+          "to": "water"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "“那就好。”阿青笑了。她相信我，把汤都喝了。",
+        "然后她看着碗，问我：“我刚才在说什么？”",
+        "“您在说您的女儿。”我说。",
+        "“我有女儿吗？”她把碗还给我，唱着歌走上了桥。真奇怪，她忘了女儿，可是还会唱给女儿写的歌。",
+        "“我很喜欢，”她停了一下，问我，“这是谁写的歌？”",
+        "我不敢回答。她走过了桥，我就再也听不到她的声音了。",
+        "“你做得很快。”孟婆回来以后对我说。可是我一点也不高兴。从那天开始，有人问我汤的事，我再也不说谎了。"
+      ],
+      "english": [
+        "“That's good, then,” says A-Qing with a smile. She believes me, and drinks all the soup.",
+        "Then she looks at the bowl and asks me, “What was I just saying?”",
+        "“You were talking about your daughter,” I say.",
+        "“Do I have a daughter?” She gives me back the bowl and walks onto the bridge, singing. How strange: she has forgotten her daughter, but she can still sing the song she wrote for her.",
+        "“I really like this,” she says, stopping for a moment. “Who wrote this song?”",
+        "I don't dare answer. She crosses the bridge, and I never hear her voice again.",
+        "“You work fast,” Meng Po says to me when she comes back. But I'm not happy at all. From that day on, when people ask me about the soup, I never lie again."
+      ]
+    },
+    {
+      "id": "water",
+      "text": [
+        "我给了她一碗水。“大家都会以为您喝了汤。”我说。阿青喝了，走过了桥。她什么都还记得。",
+        "过了很久，孟婆才回来。她什么都知道。“你给阿青的是水。”她说。",
+        "“对不起，”我说，“她现在怎么样了？”",
+        "“她现在是个小宝宝，刚到一个新的家。她想唱歌，可是还不会说话；她想去找女儿，可是还不会走路。所以她每天都哭。”",
+        "“那怎么办？”我问。",
+        "“没办法，只能等，”孟婆说，“等她会说话了，以前的事也就慢慢忘了。你想帮她，可是没有汤，她要哭很久才能忘记。”"
+      ],
+      "english": [
+        "I give her a bowl of water. “Everybody will think you drank the soup,” I say. A-Qing drinks it and walks across the bridge. She still remembers everything.",
+        "It's a long time before Meng Po comes back. She knows everything. “You gave A-Qing water,” she says.",
+        "“I'm sorry,” I say. “How is she now?”",
+        "“She's a baby now, just arrived in a new home. She wants to sing, but she can't talk yet. She wants to go and find her daughter, but she can't walk yet. So she cries every day.”",
+        "“What can we do?” I ask.",
+        "“Nothing. We can only wait,” says Meng Po. “By the time she can talk, she'll have slowly forgotten the old life. You wanted to help her, but without the soup, she has to cry for a long time before she can forget.”"
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "“我可以等吗？”阿青问。",
+        "“不喝汤的人不能过桥，”我说，“可是孟婆没说过不能在这里等。只是，您女儿还很小，您得等很久。”",
+        "“那最好，”阿青说，“我希望她很久以后才来。”",
+        "孟婆回来以后，我把阿青的事告诉了她。她给了阿青一个工作：洗碗。",
+        "阿青洗了很久很久的碗。她每天都唱自己写的歌，来喝汤的人听了，就不那么害怕了。",
+        "有一天，来了一位老奶奶。她听到阿青唱歌，就不走了。",
+        "“这是我妈妈的歌，”她说，“我小的时候，她每天晚上都唱给我听。”",
+        "阿青放下了碗。女儿已经是奶奶了，可是阿青一看就知道是她。",
+        "她们坐在桥旁边，说了一天的话。然后，她们喝了汤，一起走过了桥。"
+      ],
+      "english": [
+        "“Am I allowed to wait?” asks A-Qing.",
+        "“Nobody crosses the bridge without drinking the soup,” I say. “But Meng Po never said that you can't wait here. It's just that your daughter is still very little. You'll have to wait a long time.”",
+        "“All the better,” says A-Qing. “I hope it's a very long time before she comes.”",
+        "When Meng Po comes back, I tell her about A-Qing. She gives A-Qing a job: washing the bowls.",
+        "A-Qing washes bowls for a very, very long time. Every day she sings the song she wrote, and when the people who come for soup hear it, they aren't so afraid.",
+        "One day an old woman comes. She hears A-Qing singing, and stops walking.",
+        "“This is my mother's song,” she says. “When I was little, she sang it to me every night.”",
+        "A-Qing puts down the bowl. Her daughter is a grandmother now, but A-Qing knows at once that it's her.",
+        "They sit beside the bridge and talk all day. Then they drink their soup and walk across the bridge together."
+      ]
+    },
+    {
+      "id": "meng",
+      "text": [
+        "孟婆听了以后，对阿青说：“你可以去女儿的梦里，再看她一次。可是她醒来之前，你必须回来喝汤。她一醒来，你就不能回来了，永远都是鬼，也没有新的生活了。”",
+        "“好！”阿青马上说。",
+        "孟婆给我一碗水。我往碗里看，看到了女儿的梦：阿青坐在床上，拉着女儿的手，正在唱歌。女儿也跟着她唱。",
+        "“她马上就要醒来了，”孟婆说，“你现在叫阿青，她还能听到。”",
+        "可是阿青还在唱歌，没有停。"
+      ],
+      "english": [
+        "Meng Po hears the story and says to A-Qing, “You may go into your daughter's dream and see her once more. But you must come back and drink the soup before she wakes up. Once she wakes, you can't come back. You'll be a ghost forever, and there'll be no new life for you.”",
+        "“Yes!” says A-Qing at once.",
+        "Meng Po gives me a bowl of water. I look into the bowl and see the daughter's dream: A-Qing is sitting on the bed, holding her daughter's hand and singing. Her daughter is singing along.",
+        "“The girl is about to wake up,” says Meng Po. “If you call A-Qing now, she can still hear you.”",
+        "But A-Qing is still singing, and hasn't stopped."
+      ],
+      "choices": [
+        {
+          "english": "Call A-Qing back now.",
+          "answers": [
+            "阿青，快回来！",
+            "阿青，回来吧！",
+            "阿青，您回来吧！"
+          ],
+          "to": "back"
+        },
+        {
+          "english": "Tell Meng Po you should wait a bit longer.",
+          "answers": [
+            "再等一下吧。",
+            "我们再等一下。",
+            "我们等一下吧。"
+          ],
+          "to": "ghost"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "阿青听到了，就不唱了。可是女儿没有停，她自己继续唱，唱到了最后。",
+        "她醒来之前，阿青回来了。",
+        "“她会唱！”她高兴地告诉我，“原来她都记住了！”",
+        "“现在您可以忘了，”我说，“她会记得的。”",
+        "阿青把汤都喝了，然后问我：“桥的那边怎么样？”",
+        "“我也不知道，”我说，“我没去过。”",
+        "“那我去看看。”她说。她走上桥，没有再看我们。"
+      ],
+      "english": [
+        "A-Qing hears me and stops singing. But her daughter doesn't stop. She goes on singing by herself, right to the end.",
+        "Before she wakes up, A-Qing is back.",
+        "“She can sing it!” she tells me happily. “She's remembered it all!”",
+        "“Now you can forget,” I say. “She'll remember.”",
+        "A-Qing drinks all the soup, and then asks me, “What's it like on the other side of the bridge?”",
+        "“I don't know either,” I say. “I've never been.”",
+        "“Then I'll go and see,” she says. She walks onto the bridge and doesn't look at us again."
+      ]
+    },
+    {
+      "id": "ghost",
+      "text": [
+        "阿青唱到了最后，女儿在梦里笑了。可是就在那时，她醒来了。",
+        "阿青没有回来。她是鬼，永远不能走到桥的那边了。",
+        "我每天都看那碗水。女儿看不到她，也听不到她说话。阿青跟着她去上学，跟着她回家，可是什么都不能帮她做。",
+        "“是我不好，”我对孟婆说，“我应该叫她的。”",
+        "“你看看她。”孟婆说。",
+        "碗里，又是晚上了。女儿睡在床上，阿青坐在旁边，开始唱歌。她看起来很幸福。"
+      ],
+      "english": [
+        "A-Qing sings right to the end, and her daughter smiles in her dream. But at that very moment, she wakes up.",
+        "A-Qing doesn't come back. She's a ghost, and she can never cross to the other side of the bridge.",
+        "I look into that bowl of water every day. Her daughter can't see her or hear her. A-Qing follows her to school and follows her home, but can't do anything to help her.",
+        "“It's my fault,” I say to Meng Po. “I should have called her.”",
+        "“Look at her,” says Meng Po.",
+        "In the bowl, it's night again. The daughter is asleep in bed, and A-Qing sits beside her and starts to sing. She looks happy."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,500 @@
+{
+  "language": "rus",
+  "grams": 1250,
+  "choice_grams": 1000,
+  "title": "Звонок из завтра",
+  "title_english": "A Call from Tomorrow",
+  "genre": "science fiction",
+  "names": [
+    "Олег",
+    "Олега",
+    "Олегу",
+    "Олегом"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "море",
+        "моря",
+        "морю"
+      ],
+      "english": "sea"
+    },
+    {
+      "forms": [
+        "поезд",
+        "поезде"
+      ],
+      "english": "train"
+    },
+    {
+      "forms": [
+        "звонок",
+        "звонит",
+        "звоню"
+      ],
+      "english": "phone call"
+    },
+    {
+      "forms": [
+        "отец",
+        "отцу",
+        "отцом"
+      ],
+      "english": "father"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Мой друг Олег купил дом у моря. Он хочет жить и работать там вместе со мной.",
+        "Поезд сегодня вечером, а я ещё не решил, что делать. Я люблю море. Но мой отец живёт здесь. Он уже старик, и он один.",
+        "Звонит телефон.",
+        "— Кто это?",
+        "— Это я. То есть ты. Я — это ты, только завтра.",
+        "Этот человек говорит точно как я!",
+        "— Послушай, — говорит он. — Я сказал Олегу «нет», и теперь мне очень плохо. Ты должен поехать с ним!"
+      ],
+      "english": [
+        "My friend Oleg has bought a house by the sea. He wants to live and work there together with me.",
+        "The train is this evening, and I still haven't decided what to do. I love the sea. But my father lives here. He's an old man now, and he's alone.",
+        "The phone rings.",
+        "“Who is this?”",
+        "“It's me. That is, you. I'm you, only tomorrow.”",
+        "This person talks exactly like me!",
+        "“Listen,” he says. “I told Oleg no, and now I feel terrible. You have to go with him!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you don't believe him.",
+          "answers": [
+            "Я тебе не верю.",
+            "Не верю.",
+            "Я не верю тебе."
+          ],
+          "to": "proof"
+        },
+        {
+          "english": "Ask him why he feels so bad.",
+          "answers": [
+            "Почему тебе так плохо?",
+            "А почему тебе плохо?",
+            "Почему тебе плохо?"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "proof",
+      "text": [
+        "— Хорошо, — говорит он. — Сейчас придёт письмо от Олега. Он опять забыл, во сколько поезд.",
+        "Письмо уже здесь: «Прости, я опять забыл! Во сколько у нас поезд?»",
+        "Значит, это правда. Этот человек — действительно я, только завтра!",
+        "— Почему тебе так плохо? — говорю я.",
+        "— Потому что Олег уже у моря, а я дома, — говорит он. — Он мой друг, и теперь его здесь нет. Я всегда хотел жить у моря, а Олегу сказал «нет»!",
+        "— А что сказал отец?",
+        "— Ничего. Он ещё ничего не знает. Ну всё, мне пора. Пока!",
+        "И что мне теперь делать?"
+      ],
+      "english": [
+        "“All right,” he says. “An email is about to come from Oleg. He's forgotten again what time the train is.”",
+        "The email is already here: “Sorry, I forgot again! What time is our train?”",
+        "So it's true. This person really is me, only tomorrow!",
+        "“Why do you feel so bad?” I say.",
+        "“Because Oleg is already at the sea, and I'm at home,” he says. “He's my friend, and now he isn't here. I always wanted to live by the sea, and I told Oleg no!”",
+        "“And what did Father say?”",
+        "“Nothing. He doesn't know anything yet. Right, I have to go. Bye!”",
+        "And what am I supposed to do now?"
+      ],
+      "choices": [
+        {
+          "english": "Decide to go with Oleg.",
+          "answers": [
+            "Я хочу ехать с Олегом.",
+            "Мне надо ехать с Олегом.",
+            "Я должен ехать с Олегом."
+          ],
+          "to": "yes"
+        },
+        {
+          "english": "Decide to stay here with your father.",
+          "answers": [
+            "Я хочу остаться с отцом.",
+            "Мне надо остаться с отцом.",
+            "Я должен остаться здесь с отцом."
+          ],
+          "to": "no"
+        },
+        {
+          "english": "Decide to talk to your father first.",
+          "answers": [
+            "Сначала мне надо поговорить с отцом.",
+            "Мне надо поговорить с отцом.",
+            "Сначала я должен поговорить с отцом."
+          ],
+          "to": "father"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "— Потому что Олег уже у моря, а я дома, — говорит он. — Он мой друг, и теперь его здесь нет. Я всегда хотел жить у моря, а Олегу сказал «нет»!",
+        "— А что сказал отец?",
+        "— Ничего. Он ещё ничего не знает. Ну всё, мне пора. Пока!",
+        "И что мне теперь делать?"
+      ],
+      "english": [
+        "“Because Oleg is already at the sea, and I'm at home,” he says. “He's my friend, and now he isn't here. I always wanted to live by the sea, and I told Oleg no!”",
+        "“And what did Father say?”",
+        "“Nothing. He doesn't know anything yet. Right, I have to go. Bye!”",
+        "And what am I supposed to do now?"
+      ],
+      "choices": [
+        {
+          "english": "Decide to go with Oleg.",
+          "answers": [
+            "Я хочу ехать с Олегом.",
+            "Мне надо ехать с Олегом.",
+            "Я должен ехать с Олегом."
+          ],
+          "to": "yes"
+        },
+        {
+          "english": "Decide to stay here with your father.",
+          "answers": [
+            "Я хочу остаться с отцом.",
+            "Мне надо остаться с отцом.",
+            "Я должен остаться здесь с отцом."
+          ],
+          "to": "no"
+        },
+        {
+          "english": "Decide to talk to your father first.",
+          "answers": [
+            "Сначала мне надо поговорить с отцом.",
+            "Мне надо поговорить с отцом.",
+            "Сначала я должен поговорить с отцом."
+          ],
+          "to": "father"
+        }
+      ]
+    },
+    {
+      "id": "yes",
+      "text": [
+        "Я говорю Олегу «да».",
+        "— Отлично! — говорит он. — Теперь мы будем работать вместе!",
+        "Я уже готов ехать, а отец ещё ничего не знает. И опять звонит телефон.",
+        "— Это я. То есть ты, только завтра.",
+        "— Знаю. Ты дома, и тебе плохо.",
+        "— Нет, я у моря, и мне плохо! Ты сказал Олегу «да», и теперь отец там один. Тебе нельзя ехать!",
+        "Значит, если я дома, завтра мне плохо. А если я у моря, завтра мне тоже плохо!"
+      ],
+      "english": [
+        "I tell Oleg yes.",
+        "“Great!” he says. “Now we'll be working together!”",
+        "I'm ready to go now, but my father still doesn't know anything. And the phone is ringing again.",
+        "“It's me. That is, you, only tomorrow.”",
+        "“I know. You're at home, and you feel bad.”",
+        "“No, I'm at the sea, and I feel bad! You told Oleg yes, and now Father is there alone. You mustn't go!”",
+        "So if I'm at home, tomorrow I feel bad. And if I'm at the sea, tomorrow I feel bad too!"
+      ],
+      "choices": [
+        {
+          "english": "Go to your father and talk to him.",
+          "answers": [
+            "Мне надо поговорить с отцом.",
+            "Я хочу поговорить с отцом.",
+            "Я должен поговорить с отцом."
+          ],
+          "to": "father"
+        },
+        {
+          "english": "Go with Oleg.",
+          "answers": [
+            "Я хочу ехать с Олегом.",
+            "Мне надо ехать с Олегом."
+          ],
+          "to": "end_train"
+        },
+        {
+          "english": "Stay at home.",
+          "answers": [
+            "Я хочу остаться дома.",
+            "Мне надо остаться дома.",
+            "Я должен остаться дома."
+          ],
+          "to": "end_stay"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "Я говорю Олегу «нет».",
+        "— Я понимаю, — говорит он. — У тебя здесь отец. Но если что, поезд сегодня вечером.",
+        "И опять звонит телефон.",
+        "— Это опять я, только позже, — говорит он. — Мне всё ещё плохо! Сегодня утром ко мне пришёл отец, и я ему всё сказал. А он говорит, что сначала надо было поговорить с ним."
+      ],
+      "english": [
+        "I tell Oleg no.",
+        "“I understand,” he says. “You have your father here. But if you change your mind, the train is this evening.”",
+        "And the phone rings again.",
+        "“It's me again, only later,” he says. “I still feel bad! Father came to see me this morning, and I told him everything. And he says I should have talked to him first.”"
+      ],
+      "choices": [
+        {
+          "english": "Go to your father and talk to him.",
+          "answers": [
+            "Мне надо поговорить с отцом.",
+            "Я хочу поговорить с отцом.",
+            "Я должен поговорить с отцом."
+          ],
+          "to": "father"
+        },
+        {
+          "english": "Stay at home.",
+          "answers": [
+            "Я хочу остаться дома.",
+            "Мне надо остаться дома."
+          ],
+          "to": "end_stay"
+        }
+      ]
+    },
+    {
+      "id": "father",
+      "text": [
+        "Отец живёт рядом. Он дома.",
+        "— Иди сюда! — говорит он. — Тут фильм про море!",
+        "Но сначала мне надо всё ему рассказать: про Олега, про дом у моря и про поезд сегодня вечером. Только про звонок из завтра я ничего не говорю.",
+        "— А чего хочешь ты? — говорит отец."
+      ],
+      "english": [
+        "My father lives nearby. He's at home.",
+        "“Come here!” he says. “There's a film about the sea on!”",
+        "But first I need to tell him everything: about Oleg, about the house by the sea and about the train this evening. I just don't say anything about the call from tomorrow.",
+        "“And what do you want?” says my father."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to go to the sea.",
+          "answers": [
+            "Я хочу к морю.",
+            "Я хочу на море.",
+            "Я хочу ехать к морю."
+          ],
+          "to": "want"
+        },
+        {
+          "english": "Tell him that you want to stay with him.",
+          "answers": [
+            "Я хочу остаться с тобой.",
+            "Я хочу быть здесь с тобой.",
+            "Я хочу остаться здесь, с тобой."
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "want",
+      "text": [
+        "— Тогда почему ты ещё здесь? — говорит отец.",
+        "— Потому что ты здесь один.",
+        "— Один? У меня есть друзья! Завтра мы с ними пойдём в кино. Я старик, но я не ребёнок.",
+        "Теперь можно посмотреть фильм.",
+        "— Какое море! — говорит отец. — А я никогда не был на море."
+      ],
+      "english": [
+        "“Then why are you still here?” says my father.",
+        "“Because you're alone here.”",
+        "“Alone? I have friends! Tomorrow I'm going to the cinema with them. I'm an old man, but I'm not a child.”",
+        "Now we can watch the film.",
+        "“What a sea!” says my father. “And I've never been to the sea.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he wants to come with you.",
+          "answers": [
+            "Хочешь с нами?",
+            "Ты хочешь с нами?",
+            "Хочешь ехать с нами?"
+          ],
+          "to": "end_together"
+        },
+        {
+          "english": "Tell him that you'll call him tomorrow.",
+          "answers": [
+            "Я позвоню тебе завтра.",
+            "Завтра я позвоню тебе."
+          ],
+          "to": "end_phone"
+        }
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "— Со мной? — говорит отец. — Это из-за меня? Не надо! У меня есть друзья, и мне здесь хорошо.",
+        "А я думал, что ему здесь плохо!",
+        "— А теперь скажи правду, — говорит он. — Чего ты хочешь?"
+      ],
+      "english": [
+        "“With me?” says my father. “Is it because of me? Don't! I have friends, and I'm happy here.”",
+        "And I thought he was unhappy here!",
+        "“And now tell the truth,” he says. “What do you want?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: you want to go to the sea.",
+          "answers": [
+            "Я хочу к морю.",
+            "Я хочу на море.",
+            "Я хочу ехать к морю."
+          ],
+          "to": "want_after"
+        },
+        {
+          "english": "Tell him that you're happy here too.",
+          "answers": [
+            "Мне тоже здесь хорошо.",
+            "Мне здесь тоже хорошо.",
+            "Мне тоже здесь нравится."
+          ],
+          "to": "end_home"
+        }
+      ]
+    },
+    {
+      "id": "want_after",
+      "text": [
+        "— Вот это правда! — говорит отец. — Значит, тебе надо ехать. За меня не волнуйся: завтра я буду в кино, и все мои друзья тоже.",
+        "Теперь можно посмотреть фильм.",
+        "— Какое море! — говорит отец. — А я никогда не был на море."
+      ],
+      "english": [
+        "“Now that's the truth!” says my father. “So you have to go. Don't worry about me: tomorrow I'll be at the cinema, and so will all my friends.”",
+        "Now we can watch the film.",
+        "“What a sea!” says my father. “And I've never been to the sea.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he wants to come with you.",
+          "answers": [
+            "Хочешь с нами?",
+            "Ты хочешь с нами?",
+            "Хочешь ехать с нами?"
+          ],
+          "to": "end_together"
+        },
+        {
+          "english": "Tell him that you'll call him tomorrow.",
+          "answers": [
+            "Я позвоню тебе завтра.",
+            "Завтра я позвоню тебе."
+          ],
+          "to": "end_phone"
+        }
+      ]
+    },
+    {
+      "id": "end_together",
+      "text": [
+        "— Я? К морю? — говорит отец. — Конечно! Друзья могут пойти в кино и без меня. Где мои вещи?",
+        "И вот мы в поезде: Олег, отец и я.",
+        "Сегодня мы уже у моря. У нас с Олегом много работы, а отец весь день на улице.",
+        "— Вот это море! — говорит он. — Это лучше, чем в кино!",
+        "Себе я не звоню. Зачем? Мне очень хорошо."
+      ],
+      "english": [
+        "“Me? To the sea?” says my father. “Of course! My friends can go to the cinema without me. Where are my things?”",
+        "And here we are on the train: Oleg, my father and me.",
+        "Today we're already at the sea. Oleg and I have a lot of work, and my father is outside all day.",
+        "“Now that's a sea!” he says. “It's better than at the cinema!”",
+        "I'm not calling myself. What for? I'm very happy."
+      ]
+    },
+    {
+      "id": "end_phone",
+      "text": [
+        "— Завтра? — говорит отец. — Хорошо. Только не когда я в кино!",
+        "И вот я у моря, вместе с Олегом. Здесь очень хорошо, и работы много. Я звоню отцу.",
+        "— Я не могу говорить, я в кино! — говорит он. — Здесь все мои друзья. Пока!",
+        "Ему хорошо, и мне хорошо. Себе я сегодня не звоню."
+      ],
+      "english": [
+        "“Tomorrow?” says my father. “All right. Only not when I'm at the cinema!”",
+        "And here I am at the sea, together with Oleg. It's very nice here, and there's a lot of work. I call my father.",
+        "“I can't talk, I'm at the cinema!” he says. “All my friends are here. Bye!”",
+        "He's happy, and I'm happy. Today I'm not calling myself."
+      ]
+    },
+    {
+      "id": "end_home",
+      "text": [
+        "— Отлично! — говорит отец. — Тогда иди сюда. Посмотри, какое море! А я никогда там не был.",
+        "Олегу я сказал правду: мне здесь хорошо, и я хочу остаться.",
+        "Сегодня опять звонит телефон. Это снова я? Нет, это Олег.",
+        "— Я уже у моря! — говорит он. — Ты должен это увидеть!",
+        "— Хорошо, — говорю я. — Мы с отцом скоро будем у тебя. Он тоже хочет увидеть море."
+      ],
+      "english": [
+        "“Great!” says my father. “Then come here. Look at that sea! And I've never been there.”",
+        "I told Oleg the truth: I'm happy here, and I want to stay.",
+        "Today the phone is ringing again. Is it me again? No, it's Oleg.",
+        "“I'm already at the sea!” he says. “You have to see this!”",
+        "“All right,” I say. “My father and I will be at your place soon. He wants to see the sea too.”"
+      ]
+    },
+    {
+      "id": "end_train",
+      "text": [
+        "Отцу я ничего не сказал. Теперь я у моря, вместе с Олегом. Здесь очень хорошо.",
+        "Звонит телефон. Это отец.",
+        "— Я у тебя дома, а тебя нет, — говорит он. — Где ты?",
+        "— У моря, с Олегом. Я буду жить здесь.",
+        "— И ты мне ничего не сказал?",
+        "Теперь ему плохо, и мне тоже. Вчера я сказал себе не то, но теперь я знаю, что надо сказать. Я звоню себе.",
+        "— Кто это? — говорит кто-то. Он говорит точно как я.",
+        "— Это я. То есть ты, только завтра. Послушай, сначала ты должен поговорить с отцом!"
+      ],
+      "english": [
+        "I didn't tell my father anything. Now I'm at the sea, together with Oleg. It's very nice here.",
+        "The phone rings. It's my father.",
+        "“I'm at your place, and you're not here,” he says. “Where are you?”",
+        "“At the sea, with Oleg. I'm going to live here.”",
+        "“And you didn't tell me anything?”",
+        "Now he feels bad, and so do I. Yesterday I told myself the wrong thing, but now I know what I have to say. I call myself.",
+        "“Who is this?” says somebody. He talks exactly like me.",
+        "“It's me. That is, you, only tomorrow. Listen, first you have to talk to Father!”"
+      ]
+    },
+    {
+      "id": "end_stay",
+      "text": [
+        "Олегу я сказал, что не могу ехать. А отцу я ничего не сказал.",
+        "Теперь Олег у моря, а я дома. Сегодня утром ко мне пришёл отец.",
+        "— Как ты? — говорит он.",
+        "— Плохо. Олег теперь живёт у моря. Я тоже хотел жить там, но ты здесь один.",
+        "— Так это из-за меня? А почему ты мне ничего не сказал? У меня здесь друзья, и мне хорошо!",
+        "Теперь мне очень плохо. Вчера я сказал себе не то, но теперь я знаю, что надо сказать. Я звоню себе.",
+        "— Кто это? — говорит кто-то. Он говорит точно как я.",
+        "— Это я. То есть ты, только завтра. Послушай, сначала ты должен поговорить с отцом!"
+      ],
+      "english": [
+        "I told Oleg that I couldn't go. And I didn't tell my father anything.",
+        "Now Oleg is at the sea, and I'm at home. This morning my father came to see me.",
+        "“How are you?” he says.",
+        "“Bad. Oleg lives by the sea now. I wanted to live there too, but you're alone here.”",
+        "“So it's because of me? Then why didn't you tell me anything? I have friends here, and I'm happy!”",
+        "Now I feel terrible. Yesterday I told myself the wrong thing, but now I know what I have to say. I call myself.",
+        "“Who is this?” says somebody. He talks exactly like me.",
+        "“It's me. That is, you, only tomorrow. Listen, first you have to talk to Father!”"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,509 @@
+{
+  "language": "zho-hans",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "两个包子",
+  "title_english": "Two Buns",
+  "genre": "romance",
+  "names": [
+    "阿兰"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "包子"
+      ],
+      "english": "steamed bun"
+    },
+    {
+      "forms": [
+        "每天早上",
+        "早上"
+      ],
+      "english": "every morning (早上: morning)"
+    },
+    {
+      "forms": [
+        "卖"
+      ],
+      "english": "to sell"
+    },
+    {
+      "forms": [
+        "好吃"
+      ],
+      "english": "tasty"
+    },
+    {
+      "forms": [
+        "上班"
+      ],
+      "english": "to go to work, to be at work"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "每天早上，我都去买两个包子。",
+        "其实我不喜欢吃包子。我喜欢阿兰。",
+        "阿兰是卖包子的，她还不知道我喜欢她。我买的包子，都是我朋友吃的。",
+        "今天来买包子的人很多。",
+        "“你来了！”阿兰说，“今天还是要两个吗？”"
+      ],
+      "english": [
+        "Every morning I go and buy two buns.",
+        "Actually, I don't like eating buns. I like Ah Lan.",
+        "Ah Lan sells the buns, and she doesn't know yet that I like her. It's my friend who eats the buns I buy.",
+        "Today there are a lot of people here to buy buns.",
+        "“You're here!” says Ah Lan. “Do you want two again today?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, two.",
+          "answers": [
+            "对，两个。",
+            "是的，我要两个。",
+            "我要两个。"
+          ],
+          "to": "two"
+        },
+        {
+          "english": "Tell her you only want one today.",
+          "answers": [
+            "今天我只要一个。",
+            "我只要一个。",
+            "今天只要一个。"
+          ],
+          "to": "one"
+        },
+        {
+          "english": "Ask her if she likes eating buns.",
+          "answers": [
+            "你喜欢吃包子吗？",
+            "你喜欢包子吗？",
+            "你自己喜欢吃包子吗？"
+          ],
+          "to": "likes"
+        }
+      ]
+    },
+    {
+      "id": "two",
+      "text": [
+        "“你真喜欢吃包子！”阿兰说，“我做的包子好吃吗？”",
+        "我怎么知道呢？我没吃过她做的包子。"
+      ],
+      "english": [
+        "“You really like buns!” says Ah Lan. “Are the ones I make tasty?”",
+        "How would I know? I've never eaten her buns."
+      ],
+      "choices": [
+        {
+          "english": "Tell her they're very tasty.",
+          "answers": [
+            "很好吃。",
+            "你做的包子很好吃。",
+            "好吃。"
+          ],
+          "to": "tasty"
+        },
+        {
+          "english": "Tell her you've never eaten them.",
+          "answers": [
+            "我没吃过。",
+            "我不知道，我没吃过。",
+            "我没吃过你做的包子。"
+          ],
+          "to": "never"
+        }
+      ]
+    },
+    {
+      "id": "one",
+      "text": [
+        "“你每天早上都买两个，今天怎么只要一个？”阿兰问，“是我做的包子不好吃吗？”"
+      ],
+      "english": [
+        "“You buy two every morning. Why only one today?” asks Ah Lan. “Don't my buns taste good?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her they're very tasty.",
+          "answers": [
+            "很好吃。",
+            "你做的包子很好吃。",
+            "好吃。"
+          ],
+          "to": "tasty"
+        },
+        {
+          "english": "Tell her you don't like eating buns.",
+          "answers": [
+            "我不喜欢吃包子。",
+            "其实我不喜欢吃包子。",
+            "我不喜欢包子。"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "likes",
+      "text": [
+        "“我？”阿兰说，“我每天早上都做包子，卖包子，吃包子。我已经不想吃了！你呢？你一定很喜欢吃吧？”"
+      ],
+      "english": [
+        "“Me?” says Ah Lan. “Every morning I make buns, sell buns and eat buns. I don't want to eat them anymore! What about you? You must really like them, right?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you like them a lot.",
+          "answers": [
+            "我很喜欢。",
+            "我很喜欢吃包子。",
+            "是的，我很喜欢吃。"
+          ],
+          "to": "tasty"
+        },
+        {
+          "english": "Tell her you don't like eating buns either.",
+          "answers": [
+            "我也不喜欢吃包子。",
+            "我也不喜欢吃。",
+            "我也不喜欢。"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "tasty",
+      "text": [
+        "阿兰听了很高兴。",
+        "“那你现在就吃一个吧，”她说，“我想看着你吃。”",
+        "她拿了一个包子给我。买包子的人也都在看我。"
+      ],
+      "english": [
+        "Ah Lan is very happy to hear it.",
+        "“Then eat one right now,” she says. “I want to watch you eat it.”",
+        "She gives me a bun. The people buying buns are all watching me too."
+      ],
+      "choices": [
+        {
+          "english": "Tell her OK, you'll eat it.",
+          "answers": [
+            "好，我吃。",
+            "好的，我吃。",
+            "好，我现在就吃。"
+          ],
+          "to": "eat"
+        },
+        {
+          "english": "Tell her that actually you don't like eating buns.",
+          "answers": [
+            "其实我不喜欢吃包子。",
+            "我不喜欢吃包子。",
+            "其实我不喜欢包子。"
+          ],
+          "to": "truth2"
+        }
+      ]
+    },
+    {
+      "id": "eat",
+      "text": [
+        "我吃了。我还是不喜欢包子。",
+        "“好吃吧？”阿兰说，“来，再吃一个！”"
+      ],
+      "english": [
+        "I eat it. I still don't like buns.",
+        "“Tasty, isn't it?” says Ah Lan. “Here, have another one!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you have to go to work.",
+          "answers": [
+            "我得去上班了。",
+            "我要去上班了。",
+            "我该去上班了。"
+          ],
+          "to": "everyday"
+        },
+        {
+          "english": "Tell her that actually you don't like eating buns.",
+          "answers": [
+            "其实我不喜欢吃包子。",
+            "我不喜欢吃包子。",
+            "其实我不喜欢包子。"
+          ],
+          "to": "truth2"
+        }
+      ]
+    },
+    {
+      "id": "everyday",
+      "text": [
+        "“那你明天再来吃吧！”阿兰说，“我喜欢看着你吃。”",
+        "现在，每天早上我都在阿兰那里吃两个包子。她看着我吃，我也看着她。",
+        "我朋友问我：“我的包子呢？”",
+        "我还是不喜欢包子，可是我更喜欢阿兰了。这些，阿兰都不知道。"
+      ],
+      "english": [
+        "“Then come and eat again tomorrow!” says Ah Lan. “I like watching you eat.”",
+        "Now every morning I eat two buns at Ah Lan's. She watches me eat, and I watch her.",
+        "My friend asks me, “Where are my buns?”",
+        "I still don't like buns, but I like Ah Lan even more. Ah Lan doesn't know any of this."
+      ]
+    },
+    {
+      "id": "never",
+      "text": [
+        "“没吃过？”阿兰说，“你买了那么多包子，都是谁吃的？”"
+      ],
+      "english": [
+        "“Never?” says Ah Lan. “You've bought so many buns. Who ate them all?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her your friend ate them.",
+          "answers": [
+            "都是我朋友吃的。",
+            "是我朋友吃的。",
+            "我朋友吃了。"
+          ],
+          "to": "friend"
+        },
+        {
+          "english": "Tell her that actually you don't like eating buns.",
+          "answers": [
+            "其实我不喜欢吃包子。",
+            "我不喜欢吃包子。",
+            "其实我不喜欢包子。"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "“你不喜欢吃包子？”阿兰说，“那你为什么每天早上都来买？”",
+        "买包子的人都想知道，他们都在听。"
+      ],
+      "english": [
+        "“You don't like eating buns?” says Ah Lan. “Then why do you come and buy them every morning?”",
+        "The people buying buns all want to know. They're all listening."
+      ],
+      "choices": [
+        {
+          "english": "Tell her it's because you like her.",
+          "answers": [
+            "因为我喜欢你。",
+            "我喜欢你。",
+            "是因为我喜欢你。"
+          ],
+          "to": "love"
+        },
+        {
+          "english": "Tell her your friend likes eating them.",
+          "answers": [
+            "我朋友喜欢吃。",
+            "因为我朋友喜欢吃。",
+            "我朋友喜欢吃包子。"
+          ],
+          "to": "friend"
+        },
+        {
+          "english": "Tell her you want to talk to her.",
+          "answers": [
+            "我想跟你说话。",
+            "因为我想跟你说话。",
+            "我想和你说话。"
+          ],
+          "to": "talk"
+        }
+      ]
+    },
+    {
+      "id": "truth2",
+      "text": [
+        "“不喜欢？那你为什么不告诉我？”阿兰说，“你每天早上都来买呢！为什么？”",
+        "买包子的人都想知道，他们都在听。"
+      ],
+      "english": [
+        "“You don't? Then why didn't you tell me?” says Ah Lan. “And you come and buy them every morning! Why?”",
+        "The people buying buns all want to know. They're all listening."
+      ],
+      "choices": [
+        {
+          "english": "Tell her it's because you like her.",
+          "answers": [
+            "因为我喜欢你。",
+            "我喜欢你。",
+            "是因为我喜欢你。"
+          ],
+          "to": "love"
+        },
+        {
+          "english": "Tell her your friend likes eating them.",
+          "answers": [
+            "我朋友喜欢吃。",
+            "因为我朋友喜欢吃。",
+            "我朋友喜欢吃包子。"
+          ],
+          "to": "friend"
+        },
+        {
+          "english": "Tell her you want to talk to her.",
+          "answers": [
+            "我想跟你说话。",
+            "因为我想跟你说话。",
+            "我想和你说话。"
+          ],
+          "to": "talk"
+        }
+      ]
+    },
+    {
+      "id": "friend",
+      "text": [
+        "“是你朋友喜欢吃啊，”阿兰说，“那他怎么不自己来买？”"
+      ],
+      "english": [
+        "“Oh, it's your friend who likes them,” says Ah Lan. “Then why doesn't he come and buy them himself?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her he doesn't have time.",
+          "answers": [
+            "他没有时间。",
+            "他没时间。",
+            "我朋友没有时间。"
+          ],
+          "to": "good"
+        },
+        {
+          "english": "Tell her it's because you like her.",
+          "answers": [
+            "因为我喜欢你。",
+            "我喜欢你。",
+            "是因为我喜欢你。"
+          ],
+          "to": "love"
+        }
+      ]
+    },
+    {
+      "id": "good",
+      "text": [
+        "“你对朋友真好。”阿兰说。",
+        "她拿了一个包子给我。“这个不要钱，是给你朋友的！”",
+        "我买了包子，走了。我朋友吃得很高兴。",
+        "阿兰还是不知道我喜欢她。明天早上，我再去买包子吧。"
+      ],
+      "english": [
+        "“You're really good to your friend,” says Ah Lan.",
+        "She gives me a bun. “This one's free. It's for your friend!”",
+        "I buy my buns and leave. My friend enjoys them very much.",
+        "Ah Lan still doesn't know that I like her. Tomorrow morning I'll go and buy buns again."
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "“跟我说话？好啊，”阿兰说，“你想说什么？”",
+        "“快点说吧！”有个男人说，“我们还要买包子呢！”"
+      ],
+      "english": [
+        "“Talk to me? Sure,” says Ah Lan. “What do you want to say?”",
+        "“Say it quickly!” says a man. “We still want to buy buns!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you like her.",
+          "answers": [
+            "我喜欢你。",
+            "我很喜欢你。",
+            "我想说，我喜欢你。"
+          ],
+          "to": "love"
+        },
+        {
+          "english": "Ask her to go out with you tonight.",
+          "answers": [
+            "今晚我们一起出去吧。",
+            "今晚你想跟我出去吗？",
+            "今晚跟我一起出去，好吗？"
+          ],
+          "to": "date"
+        }
+      ]
+    },
+    {
+      "id": "love",
+      "text": [
+        "“所以你不是来买包子的，”阿兰说，“你是来看我的？”",
+        "没有人买包子了，大家都看着我们。我很想离开这里！"
+      ],
+      "english": [
+        "“So you don't come to buy buns,” says Ah Lan. “You come to see me?”",
+        "Nobody is buying buns anymore. Everyone is watching us. I really want to get out of here!"
+      ],
+      "choices": [
+        {
+          "english": "Ask her to go out with you tonight.",
+          "answers": [
+            "今晚我们一起出去吧。",
+            "今晚你想跟我出去吗？",
+            "今晚跟我一起出去，好吗？"
+          ],
+          "to": "date"
+        },
+        {
+          "english": "Tell her you're sorry and you have to go.",
+          "answers": [
+            "对不起，我得走了。",
+            "对不起，我要走了。",
+            "对不起，我走了。"
+          ],
+          "to": "gone"
+        }
+      ]
+    },
+    {
+      "id": "date",
+      "text": [
+        "“好啊！”阿兰说，“我喜欢跟你说话，可是早上人太多了。”",
+        "“那我们今晚吃什么？”我问。",
+        "“什么都可以，”阿兰说，“就是不要吃包子！”",
+        "“太好了！”有个男人说，“现在我们可以买包子了吗？”"
+      ],
+      "english": [
+        "“Sure!” says Ah Lan. “I like talking to you, but there are too many people in the morning.”",
+        "“So what shall we eat tonight?” I ask.",
+        "“Anything,” says Ah Lan, “just not buns!”",
+        "“Great!” says a man. “Can we buy our buns now?”"
+      ]
+    },
+    {
+      "id": "gone",
+      "text": [
+        "我走了，我朋友的包子也没拿。",
+        "上班的时候，我朋友问我：“今天怎么没有包子？”",
+        "“我告诉阿兰我喜欢她了。”",
+        "“真的？那她说什么了？”",
+        "“不知道。她还没说，我就走了。”",
+        "“那你快回去问她啊！”我朋友说，“还有，别忘了我的包子！”"
+      ],
+      "english": [
+        "I leave, without my friend's buns.",
+        "At work, my friend asks me, “Why are there no buns today?”",
+        "“I told Ah Lan that I like her.”",
+        "“Really? And what did she say?”",
+        "“I don't know. I left before she said anything.”",
+        "“Then hurry back and ask her!” says my friend. “And don't forget my buns!”"
+      ]
+    }
+  ]
+}

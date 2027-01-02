@@ -1,0 +1,470 @@
+{
+  "language": "fra",
+  "grams": 4000,
+  "choice_grams": 2000,
+  "title": "La bouteille vide",
+  "title_english": "The Empty Bottle",
+  "genre": "whodunit",
+  "names": [
+    "Beaulieu",
+    "Édouard",
+    "Clémence",
+    "1811"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "bouteille"
+      ],
+      "english": "bottle"
+    },
+    {
+      "forms": [
+        "vin"
+      ],
+      "english": "wine"
+    },
+    {
+      "forms": [
+        "verre",
+        "verres"
+      ],
+      "english": "glass"
+    },
+    {
+      "forms": [
+        "anniversaire"
+      ],
+      "english": "birthday"
+    },
+    {
+      "forms": [
+        "mariage"
+      ],
+      "english": "wedding"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "La bouteille est de 1811. Ce soir, je dois vendre ce vin à des gens qui ont beaucoup d'argent.",
+        "Elle est à monsieur Beaulieu. Il a une grande maison, mais quand il pleut dehors, il pleut aussi dans sa chambre. Son fils, Édouard, veut réparer la maison avec l'argent de la bouteille.",
+        "Tout le monde arrive dans deux heures. Édouard me donne la clé, et j'ouvre la boîte devant lui. La bouteille est vide.",
+        "— Quelqu'un a tout bu ! dit Édouard. Hier, j'ai ouvert la boîte, et il y avait encore du vin dans la bouteille !",
+        "— Qui peut ouvrir la boîte ?",
+        "— Moi. J'ai la clé, et mon père a la même.",
+        "— Et qui était dans la maison hier soir ?",
+        "— Mon père et Clémence. C'est elle qui fait la cuisine."
+      ],
+      "english": [
+        "The bottle is from 1811. Tonight I have to sell this wine to people who have a lot of money.",
+        "It belongs to Monsieur Beaulieu. He has a big house, but when it rains outside, it rains in his bedroom too. His son, Édouard, wants to repair the house with the money from the bottle.",
+        "Everyone's arriving in two hours. Édouard gives me the key, and I open the box in front of him. The bottle is empty.",
+        "“Somebody's drunk it all!” says Édouard. “Yesterday I opened the box, and there was still wine in the bottle!”",
+        "“Who can open the box?”",
+        "“Me. I have the key, and my father has the same one.”",
+        "“And who was in the house last night?”",
+        "“My father and Clémence. She does the cooking.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Édouard where he was last night.",
+          "answers": [
+            "Vous étiez où hier soir ?",
+            "Et vous, vous étiez où hier soir ?"
+          ],
+          "to": "ed"
+        },
+        {
+          "english": "Say you want to talk to Clémence.",
+          "answers": [
+            "Je veux parler à Clémence.",
+            "Je voudrais parler à Clémence."
+          ],
+          "to": "clem"
+        }
+      ]
+    },
+    {
+      "id": "ed",
+      "text": [
+        "— Hier soir, je suis allé en ville, chez des amis, dit Édouard. Je suis ici depuis ce matin, et j'avais la clé sur moi.",
+        "— Et votre père ?",
+        "— Il ne voulait pas vendre la bouteille, c'est vrai. Mais il est vieux et malade, et il n'a pas le droit de boire. Non, c'est Clémence ! Elle a pris la clé de mon père pendant la nuit. Je vais appeler la police !",
+        "— Pas encore, dis-je."
+      ],
+      "english": [
+        "“Last night I went into town, to some friends' house,” says Édouard. “I've been here since this morning, and I had the key with me.”",
+        "“And your father?”",
+        "“He didn't want to sell the bottle, that's true. But he's old and ill, and he isn't allowed to drink. No, it's Clémence! She took my father's key during the night. I'm going to call the police!”",
+        "“Not yet,” I say."
+      ],
+      "choices": [
+        {
+          "english": "Say you want to talk to Clémence.",
+          "answers": [
+            "Je veux parler à Clémence.",
+            "Je voudrais parler à Clémence."
+          ],
+          "to": "clem"
+        },
+        {
+          "english": "Say you want to talk to his father.",
+          "answers": [
+            "Je veux parler à votre père.",
+            "Je voudrais parler à votre père."
+          ],
+          "to": "confess"
+        }
+      ]
+    },
+    {
+      "id": "clem",
+      "text": [
+        "Clémence est dans la cuisine. Elle fait à manger pour ce soir.",
+        "— La bouteille de 1811 est vide, dis-je. C'est vous ?",
+        "— Moi ? dit-elle. Mais je n'aime même pas le vin !",
+        "— Vous avez vu quelque chose hier soir ?",
+        "— Non, mais j'ai entendu de la musique. Et j'ai entendu monsieur Beaulieu parler à quelqu'un. Ce matin, il y avait deux verres sur la table.",
+        "— Il était avec Édouard ?",
+        "— Je ne sais pas. Édouard dit qu'il était en ville."
+      ],
+      "english": [
+        "Clémence is in the kitchen. She's cooking for tonight.",
+        "“The 1811 bottle is empty,” I say. “Was it you?”",
+        "“Me?” she says. “But I don't even like wine!”",
+        "“Did you see anything last night?”",
+        "“No, but I heard music. And I heard Monsieur Beaulieu talking to someone. This morning there were two glasses on the table.”",
+        "“Was he with Édouard?”",
+        "“I don't know. Édouard says he was in town.”"
+      ],
+      "choices": [
+        {
+          "english": "Say you want to talk to Monsieur Beaulieu.",
+          "answers": [
+            "Je veux parler à monsieur Beaulieu.",
+            "Je voudrais parler à monsieur Beaulieu."
+          ],
+          "to": "confess"
+        },
+        {
+          "english": "Go and tell Édouard you know it was him.",
+          "answers": [
+            "Édouard, je sais que c'est vous.",
+            "Je sais que c'est vous, Édouard."
+          ],
+          "to": "accuse"
+        }
+      ]
+    },
+    {
+      "id": "confess",
+      "text": [
+        "Monsieur Beaulieu est assis devant une photo de sa femme. Elle est morte il y a trois ans.",
+        "— Monsieur, savez-vous qui a bu le vin ?",
+        "— Oui, dit-il. C'est moi.",
+        "Il me montre la photo.",
+        "— Cette bouteille, c'était un cadeau de mariage de son père. On voulait la boire ensemble. Mais on disait toujours : « Plus tard. » Et puis, elle est morte. Hier, c'était son anniversaire. J'ai mis de la musique, et j'ai pris deux verres, un pour elle et un pour moi. Je lui ai parlé, et j'ai tout bu.",
+        "— Et votre fils ?",
+        "— Il ne sait rien. J'ai honte de lui dire."
+      ],
+      "english": [
+        "Monsieur Beaulieu is sitting in front of a photo of his wife. She died three years ago.",
+        "“Monsieur, do you know who drank the wine?”",
+        "“Yes,” he says. “I did.”",
+        "He shows me the photo.",
+        "“This bottle was a wedding present from her father. We wanted to drink it together. But we always said, ‘Later.’ And then she died. Yesterday was her birthday. I put on some music, and I took two glasses, one for her and one for me. I talked to her, and I drank it all.”",
+        "“And your son?”",
+        "“He doesn't know anything. I'm ashamed to tell him.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he has to tell his son the truth.",
+          "answers": [
+            "Vous devez dire la vérité à votre fils.",
+            "Il faut dire la vérité à votre fils."
+          ],
+          "to": "family"
+        },
+        {
+          "english": "Say you won't tell his son anything.",
+          "answers": [
+            "Votre fils ne va rien savoir.",
+            "On ne va rien dire à votre fils."
+          ],
+          "to": "secret"
+        }
+      ]
+    },
+    {
+      "id": "accuse",
+      "text": [
+        "— Moi ? dit Édouard. Mais j'étais en ville, chez des amis ! Vous pouvez les appeler !",
+        "Son père a tout entendu, et il entre.",
+        "— Ce n'est pas lui, dit-il, c'est moi. Cette bouteille, c'était un cadeau de mariage. Ma femme et moi, on voulait la boire ensemble, mais elle est morte il y a trois ans. Hier, c'était son anniversaire. J'ai pris deux verres, un pour elle et un pour moi. Je lui ai parlé, et j'ai tout bu.",
+        "— Papa ! dit Édouard. C'était l'argent de la maison !",
+        "Puis il me dit :",
+        "— On a encore une heure. Il y a du vin rouge dans la cuisine. On va le mettre dans la vieille bouteille, et vous allez la vendre. Personne ne va le savoir. D'accord ?"
+      ],
+      "english": [
+        "“Me?” says Édouard. “But I was in town, at some friends' house! You can call them!”",
+        "His father has heard everything, and he comes in.",
+        "“It wasn't him,” he says, “it was me. This bottle was a wedding present. My wife and I wanted to drink it together, but she died three years ago. Yesterday was her birthday. I took two glasses, one for her and one for me. I talked to her, and I drank it all.”",
+        "“Dad!” says Édouard. “That was the money for the house!”",
+        "Then he says to me:",
+        "“We still have an hour. There's some red wine in the kitchen. We'll put it in the old bottle, and you'll sell it. Nobody will know. All right?”"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, you'll do it.",
+          "answers": [
+            "D'accord, on va le faire.",
+            "D'accord, je vais le faire."
+          ],
+          "to": "fake"
+        },
+        {
+          "english": "Say no, you're going to tell everyone the truth.",
+          "answers": [
+            "Non, je vais dire la vérité à tout le monde.",
+            "Non, je vais dire la vérité."
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "text": [
+        "— Vous avez raison, dit monsieur Beaulieu.",
+        "Il appelle Édouard et il lui dit tout : la musique, les deux verres, l'anniversaire.",
+        "— Papa ! dit Édouard. C'était l'argent de la maison !",
+        "— Je sais. Mais c'était le vin de ta mère.",
+        "Édouard regarde la photo, et il n'est plus en colère. Mais il a toujours besoin d'argent.",
+        "— On a encore une heure, me dit-il. Il y a du vin rouge dans la cuisine. On va le mettre dans la vieille bouteille, et vous allez la vendre. Personne ne va le savoir. D'accord ?"
+      ],
+      "english": [
+        "“You're right,” says Monsieur Beaulieu.",
+        "He calls Édouard and tells him everything: the music, the two glasses, the birthday.",
+        "“Dad!” says Édouard. “That was the money for the house!”",
+        "“I know. But it was your mother's wine.”",
+        "Édouard looks at the photo, and he isn't angry any more. But he still needs money.",
+        "“We still have an hour,” he tells me. “There's some red wine in the kitchen. We'll put it in the old bottle, and you'll sell it. Nobody will know. All right?”"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, you'll do it.",
+          "answers": [
+            "D'accord, on va le faire.",
+            "D'accord, je vais le faire."
+          ],
+          "to": "fake"
+        },
+        {
+          "english": "Say no, you're going to tell everyone the truth.",
+          "answers": [
+            "Non, je vais dire la vérité à tout le monde.",
+            "Non, je vais dire la vérité."
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "secret",
+      "text": [
+        "— Merci, dit monsieur Beaulieu.",
+        "Mais Édouard arrive avec Clémence, et il est très en colère.",
+        "— Hier soir, il n'y avait que mon père et elle dans la maison ! dit-il. C'est elle qui a tout bu ! J'appelle la police !",
+        "— Non ! dit monsieur Beaulieu. Clémence n'a rien fait. C'est moi.",
+        "Et il lui dit tout : la musique, les deux verres, l'anniversaire. Édouard demande pardon à Clémence. Mais il a toujours besoin d'argent pour la maison.",
+        "— On a encore une heure, me dit-il. Il y a du vin rouge dans la cuisine. On va le mettre dans la vieille bouteille, et vous allez la vendre. Personne ne va le savoir. D'accord ?"
+      ],
+      "english": [
+        "“Thank you,” says Monsieur Beaulieu.",
+        "But Édouard arrives with Clémence, and he's very angry.",
+        "“Last night there was only my father and her in the house!” he says. “She's the one who drank it all! I'm calling the police!”",
+        "“No!” says Monsieur Beaulieu. “Clémence hasn't done anything. It was me.”",
+        "And he tells him everything: the music, the two glasses, the birthday. Édouard says sorry to Clémence. But he still needs money for the house.",
+        "“We still have an hour,” he tells me. “There's some red wine in the kitchen. We'll put it in the old bottle, and you'll sell it. Nobody will know. All right?”"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, you'll do it.",
+          "answers": [
+            "D'accord, on va le faire.",
+            "D'accord, je vais le faire."
+          ],
+          "to": "fake"
+        },
+        {
+          "english": "Say no, you're going to tell everyone the truth.",
+          "answers": [
+            "Non, je vais dire la vérité à tout le monde.",
+            "Non, je vais dire la vérité."
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "fake",
+      "text": [
+        "Une heure après, la salle est pleine de gens. Tout le monde regarde la vieille bouteille, et personne ne voit que ce n'est pas le bon vin.",
+        "Un homme l'achète. Il va donner beaucoup d'argent, assez pour réparer toute la maison.",
+        "Mais il ne part pas. Il demande un verre à Clémence.",
+        "— Je ne veux pas attendre, dit-il. Je vais boire ce vin maintenant, devant vous tous !"
+      ],
+      "english": [
+        "An hour later, the room is full of people. Everyone looks at the old bottle, and nobody sees that it isn't the right wine.",
+        "A man buys it. He's going to give a lot of money, enough to repair the whole house.",
+        "But he doesn't leave. He asks Clémence for a glass.",
+        "“I don't want to wait,” he says. “I'm going to drink this wine now, in front of you all!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him he mustn't drink it: it's too old.",
+          "answers": [
+            "Il ne faut pas le boire, il est trop vieux.",
+            "Ne faites pas ça, il est trop vieux."
+          ],
+          "to": "end_fake"
+        },
+        {
+          "english": "Tell him the truth: this isn't the right wine.",
+          "answers": [
+            "Ce n'est pas le bon vin.",
+            "La vérité, c'est que ce n'est pas le bon vin."
+          ],
+          "to": "end_late"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "Une heure après, la salle est pleine de gens. Je leur montre la bouteille vide, et je leur dis la vérité. La moitié des gens s'en vont tout de suite.",
+        "Alors, monsieur Beaulieu parle de sa femme, de la musique et des deux verres. Tous les autres veulent l'écouter.",
+        "— Et ce vin, il était bon ? demande une vieille femme.",
+        "— Non, dit-il. Il était horrible ! Mais c'était une belle soirée.",
+        "Même Édouard trouve ça drôle.",
+        "— J'aime beaucoup l'histoire de cette bouteille, me dit la vieille femme. Je peux l'acheter vide ?",
+        "Monsieur Beaulieu ne dit rien, mais il prend la bouteille et il la regarde. Il a envie de la garder."
+      ],
+      "english": [
+        "An hour later, the room is full of people. I show them the empty bottle, and I tell them the truth. Half of the people leave right away.",
+        "Then Monsieur Beaulieu talks about his wife, the music and the two glasses. All the others want to listen to him.",
+        "“And was the wine good?” asks an old woman.",
+        "“No,” he says. “It was horrible! But it was a lovely evening.”",
+        "Even Édouard finds that funny.",
+        "“I like the story of this bottle very much,” the old woman says to me. “Can I buy it empty?”",
+        "Monsieur Beaulieu says nothing, but he takes the bottle and looks at it. He'd like to keep it."
+      ],
+      "choices": [
+        {
+          "english": "Say yes, she can buy it.",
+          "answers": [
+            "Oui, vous pouvez l'acheter.",
+            "Oui, bien sûr."
+          ],
+          "to": "end_sold"
+        },
+        {
+          "english": "Say no, it belongs to Monsieur Beaulieu.",
+          "answers": [
+            "Non, elle est à monsieur Beaulieu.",
+            "Non, c'est la bouteille de monsieur Beaulieu."
+          ],
+          "to": "end_kept"
+        }
+      ]
+    },
+    {
+      "id": "end_fake",
+      "text": [
+        "— Trop vieux ? dit l'homme. C'est pour ça que je l'ai acheté !",
+        "Il ouvre la bouteille, et il prend un verre.",
+        "— Mais je connais ce vin ! dit-il. J'en ai chez moi. Il n'est pas de 1811, il est de cette année !",
+        "Il appelle la police.",
+        "— C'était son idée ! dis-je.",
+        "— Et vous, vous avez dit oui ! dit Édouard.",
+        "On part tous les deux avec la police. Dans la voiture, Édouard me dit :",
+        "— Au moins, mon père, lui, il a bu le bon."
+      ],
+      "english": [
+        "“Too old?” says the man. “That's why I bought it!”",
+        "He opens the bottle, and has a glass.",
+        "“But I know this wine!” he says. “I have some at home. It isn't from 1811, it's from this year!”",
+        "He calls the police.",
+        "“It was his idea!” I say.",
+        "“And you said yes!” says Édouard.",
+        "We both leave with the police. In the car, Édouard says to me:",
+        "“At least my father drank the right one.”"
+      ]
+    },
+    {
+      "id": "end_late",
+      "text": [
+        "— Attendez ! dis-je. Ce n'est pas le bon vin. Monsieur Beaulieu a bu le vrai hier soir, et moi, j'ai menti.",
+        "L'homme pose son verre.",
+        "— Vous avez dit la vérité à temps, dit-il, alors je n'appelle pas la police. Mais je ne veux plus de cette bouteille.",
+        "Et il s'en va. Tous les autres s'en vont avec lui.",
+        "À la porte, monsieur Beaulieu me donne la vieille bouteille.",
+        "— C'est pour vous, dit-il. Vous avez dit la vérité. Un peu tard, comme moi.",
+        "Le jour d'après, je dis tout à mon patron, et je n'ai plus de travail. Mais j'ai toujours la bouteille."
+      ],
+      "english": [
+        "“Wait!” I say. “This isn't the right wine. Monsieur Beaulieu drank the real one last night, and I lied.”",
+        "The man puts down his glass.",
+        "“You told the truth in time,” he says, “so I'm not calling the police. But I don't want this bottle any more.”",
+        "And he leaves. All the others leave with him.",
+        "At the door, Monsieur Beaulieu gives me the old bottle.",
+        "“This is for you,” he says. “You told the truth. A bit late, like me.”",
+        "The next day, I tell my boss everything, and I don't have a job any more. But I still have the bottle."
+      ]
+    },
+    {
+      "id": "end_sold",
+      "text": [
+        "La vieille femme me donne beaucoup d'argent.",
+        "— C'est pour la maison, dit monsieur Beaulieu, et il lui donne la bouteille vide. Mais il garde les deux verres.",
+        "— Et moi, dit-elle, je ne paie pas pour la bouteille. Je paie pour l'histoire.",
+        "Quand tout le monde est parti, Édouard compte l'argent.",
+        "— On ne peut pas tout réparer, dit-il. On commence par quoi, papa ?",
+        "— Par ma chambre ! dit monsieur Beaulieu.",
+        "— Non, par la cuisine ! dit Clémence."
+      ],
+      "english": [
+        "The old woman gives me a lot of money.",
+        "“It's for the house,” says Monsieur Beaulieu, and he gives her the empty bottle. But he keeps the two glasses.",
+        "“And I'm not paying for the bottle,” she says. “I'm paying for the story.”",
+        "When everyone has left, Édouard counts the money.",
+        "“We can't repair everything,” he says. “What do we start with, Dad?”",
+        "“With my bedroom!” says Monsieur Beaulieu.",
+        "“No, with the kitchen!” says Clémence."
+      ]
+    },
+    {
+      "id": "end_kept",
+      "text": [
+        "— Vous avez raison, dit la vieille femme. Elle est à lui, il doit la garder.",
+        "Tout le monde s'en va, et nous n'avons pas d'argent. Dehors, il pleut, et dans la salle aussi. Mais Édouard n'est pas en colère.",
+        "Monsieur Beaulieu pose la bouteille vide au milieu de la salle, sous la pluie.",
+        "— Elle est encore utile, dit-il.",
+        "Puis Édouard va chercher le vin rouge pour Clémence, lui et moi, et de l'eau pour son père.",
+        "— Papa, dit-il, parle-moi encore de maman.",
+        "On reste là toute la nuit pour l'écouter."
+      ],
+      "english": [
+        "“You're right,” says the old woman. “It's his, he should keep it.”",
+        "Everyone leaves, and we have no money. It's raining outside, and in the room too. But Édouard isn't angry.",
+        "Monsieur Beaulieu puts the empty bottle in the middle of the room, where the rain is coming in.",
+        "“It's still useful,” he says.",
+        "Then Édouard goes to get the red wine for Clémence, himself and me, and some water for his father.",
+        "“Dad,” he says, “tell me more about Mum.”",
+        "We stay there all night to listen to him."
+      ]
+    }
+  ]
+}

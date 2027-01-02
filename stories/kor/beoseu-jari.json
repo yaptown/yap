@@ -1,0 +1,360 @@
+{
+  "language": "kor",
+  "grams": 200,
+  "choice_grams": 200,
+  "title": "버스에 자리가 없어요",
+  "title_english": "There Are No Seats on the Bus",
+  "genre": "everyday",
+  "names": [
+    "태오"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "버스"
+      ],
+      "english": "bus"
+    },
+    {
+      "forms": [
+        "자리"
+      ],
+      "english": "seat"
+    },
+    {
+      "forms": [
+        "할머니"
+      ],
+      "english": "grandmother, old lady"
+    },
+    {
+      "forms": [
+        "앉아",
+        "앉아요",
+        "앉으세요",
+        "앉을"
+      ],
+      "english": "sit"
+    },
+    {
+      "forms": [
+        "괜찮으세요"
+      ],
+      "english": "are you OK? (to an older person)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "나는 버스에 있어요. 버스에 자리가 없어요. 아, 여기 자리가 있어요!",
+        "하지만 할머니가 이 자리를 봐요. 할머니는 자리가 없어요. 나도 없어요.",
+        "“엄마, 자리가 있어! 나 저기 앉을 거야!”",
+        "“태오야, 안 돼!”"
+      ],
+      "english": [
+        "I'm on the bus. There are no seats on the bus. Oh, there's a seat here!",
+        "But an old lady is looking at this seat. She doesn't have a seat. Neither do I.",
+        "“Mum, there's a seat! I'm going to sit there!”",
+        "“Taeo, no!”"
+      ],
+      "choices": [
+        {
+          "english": "Offer the seat to the old lady.",
+          "answers": [
+            "할머니, 여기 앉으세요.",
+            "할머니, 앉으세요."
+          ],
+          "to": "gran"
+        },
+        {
+          "english": "Tell Taeo to sit here.",
+          "answers": [
+            "태오야, 여기 앉아.",
+            "태오야, 앉아."
+          ],
+          "to": "taeo"
+        },
+        {
+          "english": "Say that this is your seat.",
+          "answers": [
+            "여긴 제 자리예요.",
+            "이건 제 자리예요.",
+            "여기는 제 자리예요."
+          ],
+          "to": "me"
+        }
+      ]
+    },
+    {
+      "id": "gran",
+      "text": [
+        "“나요? 정말 괜찮아요?”",
+        "“네, 어서 앉으세요.”",
+        "이제 할머니가 여기 앉아요. 하지만 태오가 엄마를 봐요.",
+        "“엄마, 나는? 나는 왜 자리가 없어?”"
+      ],
+      "english": [
+        "“Me? Is it really OK?”",
+        "“Yes, please, sit down.”",
+        "Now the old lady sits here. But Taeo looks at his mum.",
+        "“Mum, what about me? Why don't I have a seat?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Taeo that this is the old lady's seat.",
+          "answers": [
+            "태오야, 여긴 할머니 자리야.",
+            "태오야, 이건 할머니 자리야.",
+            "여기는 할머니 자리야."
+          ],
+          "to": "granseat"
+        },
+        {
+          "english": "Tell Taeo that you don't have a seat either.",
+          "answers": [
+            "나도 자리가 없어.",
+            "태오야, 나도 자리가 없어.",
+            "나도 자리 없어."
+          ],
+          "to": "metoo"
+        }
+      ]
+    },
+    {
+      "id": "taeo",
+      "text": [
+        "이제 태오가 여기 앉아요.",
+        "“엄마, 봐! 내 자리야!”",
+        "“태오야, 할머니는 자리가 없어. 할머니, 괜찮으세요?”"
+      ],
+      "english": [
+        "Now Taeo sits here.",
+        "“Mum, look! It's my seat!”",
+        "“Taeo, the old lady doesn't have a seat. Ma'am, are you OK?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Taeo that this is the old lady's seat.",
+          "answers": [
+            "태오야, 여긴 할머니 자리야.",
+            "태오야, 이건 할머니 자리야.",
+            "여기는 할머니 자리야."
+          ],
+          "to": "granseat"
+        },
+        {
+          "english": "Ask the old lady if it’s really OK.",
+          "answers": [
+            "할머니, 정말 괜찮으세요?",
+            "정말 괜찮으세요?",
+            "정말 괜찮으세요, 할머니?"
+          ],
+          "to": "waits"
+        }
+      ]
+    },
+    {
+      "id": "me",
+      "text": [
+        "나는 여기 앉아요.",
+        "“엄마, 저 사람은 왜 앉아 있어? 할머니도 나도 자리가 없어!”",
+        "이제 다들 나를 봐요. 할머니도 나를 봐요."
+      ],
+      "english": [
+        "I sit down here.",
+        "“Mum, why is that person sitting? The old lady and I don't have seats!”",
+        "Now everyone looks at me. The old lady looks at me too."
+      ],
+      "choices": [
+        {
+          "english": "Offer the seat to the old lady.",
+          "answers": [
+            "할머니, 여기 앉으세요.",
+            "할머니, 앉으세요."
+          ],
+          "to": "gran"
+        },
+        {
+          "english": "Tell Taeo that this is your seat.",
+          "answers": [
+            "여긴 내 자리야.",
+            "태오야, 이건 내 자리야.",
+            "여기는 내 자리야."
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "granseat",
+      "text": [
+        "“네…”",
+        "이제 태오는 엄마와 같이 있어요. 할머니는 여기 앉아 있어요.",
+        "버스가 계속 가요. 아, 이제 저기도 자리가 있어요!"
+      ],
+      "english": [
+        "“OK…”",
+        "Now Taeo is with his mum. The old lady is sitting here.",
+        "The bus keeps going. Oh, now there's a seat over there too!"
+      ],
+      "choices": [
+        {
+          "english": "Tell Taeo to sit there.",
+          "answers": [
+            "태오야, 저기 앉아.",
+            "태오야, 저기 자리 있어. 앉아."
+          ],
+          "to": "taeo2"
+        },
+        {
+          "english": "Say that you're going to sit there.",
+          "answers": [
+            "제가 저기 앉을게요.",
+            "제가 앉을게요.",
+            "제가 저기 앉을 거예요."
+          ],
+          "to": "me2"
+        }
+      ]
+    },
+    {
+      "id": "metoo",
+      "text": [
+        "버스가 계속 가요. 아, 이제 저기도 자리가 있어요!",
+        "태오가 저 자리를 봐요. 그리고 나를 봐요.",
+        "“저기 자리가 있어요! 저기 앉으세요!”"
+      ],
+      "english": [
+        "The bus keeps going. Oh, now there's a seat over there too!",
+        "Taeo looks at that seat. And he looks at me.",
+        "“There's a seat over there! Sit there!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Taeo to sit there.",
+          "answers": [
+            "태오야, 저기 앉아.",
+            "태오야, 네가 앉아.",
+            "네가 저기 앉아."
+          ],
+          "to": "taeo2"
+        },
+        {
+          "english": "Tell Taeo OK, you'll sit there.",
+          "answers": [
+            "그래, 내가 앉을게.",
+            "그래, 내가 저기 앉을게.",
+            "그래, 저기 앉을게."
+          ],
+          "to": "me2"
+        }
+      ]
+    },
+    {
+      "id": "waits",
+      "text": [
+        "“네, 나는 괜찮아요. 태오야, 그냥 앉아 있어.”",
+        "할머니는 자리가 없어요. 나도 없어요.",
+        "버스가 계속 가요. 아, 이제 저기도 자리가 있어요!"
+      ],
+      "english": [
+        "“Yes, I'm fine. Taeo, just stay in your seat.”",
+        "The old lady doesn't have a seat. Neither do I.",
+        "The bus keeps going. Oh, now there's a seat over there too!"
+      ],
+      "choices": [
+        {
+          "english": "Offer that seat to the old lady.",
+          "answers": [
+            "할머니, 저기 앉으세요.",
+            "할머니, 저기 자리가 있어요. 앉으세요."
+          ],
+          "to": "gran2"
+        },
+        {
+          "english": "Say that you're going to sit there.",
+          "answers": [
+            "제가 저기 앉을게요.",
+            "제가 앉을게요.",
+            "제가 저기 앉을 거예요."
+          ],
+          "to": "me4"
+        }
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "버스가 계속 가요. 나는 여기 앉아 있어요. 할머니는 자리가 없어요.",
+        "“엄마, 저 사람은 계속 앉아 있어!”",
+        "다들 계속 나를 봐요. 나는 아무도 안 봐요."
+      ],
+      "english": [
+        "The bus keeps going. I'm sitting here. The old lady doesn't have a seat.",
+        "“Mum, that person is still sitting!”",
+        "Everyone keeps looking at me. I don't look at anyone."
+      ]
+    },
+    {
+      "id": "taeo2",
+      "text": [
+        "태오가 빨리 저기로 가요. 그리고 앉아요.",
+        "“엄마, 봐! 이제 나도 자리가 있어!”",
+        "이제 할머니도 태오도 앉아 있어요. 나는 자리가 없어요. 하지만 괜찮아요."
+      ],
+      "english": [
+        "Taeo goes over there quickly. And he sits down.",
+        "“Mum, look! Now I have a seat too!”",
+        "Now the old lady and Taeo are both sitting. I don't have a seat. But that's OK."
+      ]
+    },
+    {
+      "id": "me2",
+      "text": [
+        "나는 저기로 가서 앉아요. 이제 나도 자리가 있어요!",
+        "“엄마, 저 사람은 이제 자리가 있어.”",
+        "“응, 태오야. 이제 우리만 자리가 없어.”",
+        "“나는 괜찮아. 엄마는?”",
+        "“엄마도 괜찮아.”"
+      ],
+      "english": [
+        "I go over there and sit down. Now I have a seat too!",
+        "“Mum, that person has a seat now.”",
+        "“Yes, Taeo. Now we're the only ones without a seat.”",
+        "“I'm OK. What about you, Mum?”",
+        "“I'm OK too.”"
+      ]
+    },
+    {
+      "id": "gran2",
+      "text": [
+        "할머니가 저기로 가서 앉아요. 이제 할머니도 태오도 자리가 있어요.",
+        "태오가 나를 봐요.",
+        "“왜 안 앉아요?”",
+        "“이제 자리가 없어. 하지만 나는 괜찮아.”"
+      ],
+      "english": [
+        "The old lady goes over there and sits down. Now she and Taeo both have a seat.",
+        "Taeo looks at me.",
+        "“Why aren't you sitting down?”",
+        "“There are no seats now. But I'm fine.”"
+      ]
+    },
+    {
+      "id": "me4",
+      "text": [
+        "나는 저기로 가서 앉아요. 하지만 할머니는 자리가 없어요.",
+        "이제 태오가 할머니를 봐요.",
+        "“할머니, 여기 앉으세요!”",
+        "할머니는 태오 자리에 앉아요. 태오는 엄마한테 가요. 그리고 다들 나를 봐요."
+      ],
+      "english": [
+        "I go over there and sit down. But the old lady doesn't have a seat.",
+        "Now Taeo looks at the old lady.",
+        "“Ma'am, sit here!”",
+        "The old lady sits in Taeo's seat. Taeo goes to his mum. And everyone looks at me."
+      ]
+    }
+  ]
+}

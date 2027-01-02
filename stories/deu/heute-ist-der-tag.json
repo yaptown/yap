@@ -1,0 +1,360 @@
+{
+  "language": "deu",
+  "grams": 300,
+  "choice_grams": 300,
+  "title": "Heute ist mein Geburtstag",
+  "title_english": "Today Is My Birthday",
+  "genre": "family",
+  "names": [
+    "Nina",
+    "Paul"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Geburtstag",
+        "Alles Gute zum Geburtstag"
+      ],
+      "english": "birthday"
+    },
+    {
+      "forms": [
+        "Kinder"
+      ],
+      "english": "children"
+    },
+    {
+      "forms": [
+        "Küche"
+      ],
+      "english": "kitchen"
+    },
+    {
+      "forms": [
+        "sagt",
+        "sagen",
+        "sage"
+      ],
+      "english": "says"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Heute ist mein Geburtstag. Ich bin zu Hause, und meine Kinder Nina und Paul sind auch da.",
+        "Aber niemand sagt „Alles Gute zum Geburtstag“. Nina nicht, und Paul auch nicht."
+      ],
+      "english": [
+        "Today is my birthday. I'm at home, and my children Nina and Paul are here too.",
+        "But nobody says “Happy birthday.” Not Nina, and not Paul either."
+      ],
+      "choices": [
+        {
+          "english": "Tell them that today is your birthday.",
+          "answers": [
+            "Heute ist mein Geburtstag.",
+            "Heute ist mein Geburtstag!"
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Ask them what today is.",
+          "answers": [
+            "Was ist heute?",
+            "Was ist denn heute?"
+          ],
+          "to": "hint"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "„Heute? Oh!“, sagt Nina. „Aber wir haben nichts für dich.“",
+        "„Doch, Nina!“, sagt Paul. „In der Küche!“",
+        "„Nein, Paul! In der Küche ist nichts“, sagt Nina."
+      ],
+      "english": [
+        "“Today? Oh!” says Nina. “But we don't have anything for you.”",
+        "“Yes, we do, Nina!” says Paul. “In the kitchen!”",
+        "“No, Paul! There's nothing in the kitchen,” says Nina."
+      ],
+      "choices": [
+        {
+          "english": "Ask Paul what's in the kitchen.",
+          "answers": [
+            "Was ist in der Küche?",
+            "Paul, was ist in der Küche?",
+            "Was ist denn in der Küche?"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Say that you're going into the kitchen.",
+          "answers": [
+            "Ich gehe in die Küche.",
+            "Ich gehe jetzt in die Küche."
+          ],
+          "to": "try"
+        },
+        {
+          "english": "Say fine, you're leaving.",
+          "answers": [
+            "Gut, ich gehe.",
+            "Gut, ich gehe jetzt."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "hint",
+      "text": [
+        "„Heute? Nichts“, sagt Nina.",
+        "„Doch, Nina!“, sagt Paul. „Und in der Küche …“",
+        "„Nein, Paul! In der Küche ist auch nichts“, sagt Nina."
+      ],
+      "english": [
+        "“Today? Nothing,” says Nina.",
+        "“Yes, there is, Nina!” says Paul. “And in the kitchen…”",
+        "“No, Paul! There's nothing in the kitchen either,” says Nina."
+      ],
+      "choices": [
+        {
+          "english": "Ask Paul what's in the kitchen.",
+          "answers": [
+            "Was ist in der Küche?",
+            "Paul, was ist in der Küche?",
+            "Was ist denn in der Küche?"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Say that you're going into the kitchen.",
+          "answers": [
+            "Ich gehe in die Küche.",
+            "Ich gehe jetzt in die Küche."
+          ],
+          "to": "try"
+        },
+        {
+          "english": "Say fine, you're leaving.",
+          "answers": [
+            "Gut, ich gehe.",
+            "Gut, ich gehe jetzt."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "„Da sind schon ein paar …“, sagt Paul.",
+        "„Paul!“, sagt Nina. „Gut, jetzt weißt du es. Heute kommen alle zu uns, für dich. Ein paar sind schon in der Küche, aber es sind noch nicht alle da.“"
+      ],
+      "english": [
+        "“There are already a few…” says Paul.",
+        "“Paul!” says Nina. “All right, now you know. Everyone's coming to our place today, for you. A few are already in the kitchen, but not everyone is here yet.”"
+      ],
+      "choices": [
+        {
+          "english": "Promise to act as if you knew nothing: “I know nothing.”",
+          "answers": [
+            "Ich weiß von nichts.",
+            "Gut, ich weiß von nichts."
+          ],
+          "to": "pretend"
+        },
+        {
+          "english": "Say that you want to see them now.",
+          "answers": [
+            "Ich will sie jetzt sehen.",
+            "Ich möchte sie jetzt sehen."
+          ],
+          "to": "see"
+        }
+      ]
+    },
+    {
+      "id": "try",
+      "text": [
+        "„Nein, nicht in die Küche!“, sagt Paul. „Es sind noch nicht alle da!“",
+        "„Alle?“",
+        "„Paul!“, sagt Nina. „Gut, jetzt weißt du es. Heute kommen alle zu uns, für dich. Und ein paar sind schon in der Küche.“"
+      ],
+      "english": [
+        "“No, not into the kitchen!” says Paul. “Not everyone is here yet!”",
+        "“Everyone?”",
+        "“Paul!” says Nina. “All right, now you know. Everyone's coming to our place today, for you. And a few are already in the kitchen.”"
+      ],
+      "choices": [
+        {
+          "english": "Promise to act as if you knew nothing: “I know nothing.”",
+          "answers": [
+            "Ich weiß von nichts.",
+            "Gut, ich weiß von nichts."
+          ],
+          "to": "pretend"
+        },
+        {
+          "english": "Say that you want to see them now.",
+          "answers": [
+            "Ich will sie jetzt sehen.",
+            "Ich möchte sie jetzt sehen."
+          ],
+          "to": "see"
+        }
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "„Nein!“, sagt Paul. „Du musst doch hier sein! Heute kommen alle zu uns! Für dich!“",
+        "„Alle?“",
+        "„Ja“, sagt Nina. „Zum Geburtstag. Ein paar sind schon in der Küche, aber es sind noch nicht alle da.“"
+      ],
+      "english": [
+        "“No!” says Paul. “But you have to be here! Everyone's coming to our place today! For you!”",
+        "“Everyone?”",
+        "“Yes,” says Nina. “For your birthday. A few are already in the kitchen, but not everyone is here yet.”"
+      ],
+      "choices": [
+        {
+          "english": "Promise to act as if you knew nothing: “I know nothing.”",
+          "answers": [
+            "Ich weiß von nichts.",
+            "Gut, ich weiß von nichts."
+          ],
+          "to": "pretend"
+        },
+        {
+          "english": "Say that you want to see them now.",
+          "answers": [
+            "Ich will sie jetzt sehen.",
+            "Ich möchte sie jetzt sehen."
+          ],
+          "to": "see"
+        }
+      ]
+    },
+    {
+      "id": "pretend",
+      "text": [
+        "„Sehr gut!“, sagt Nina.",
+        "Dann kommt jemand. Und noch jemand. Und noch jemand. Sie gehen alle in die Küche. Ich gehe nicht mit. Ich weiß ja von nichts!",
+        "„Jetzt kannst du in die Küche!“, sagt Paul.",
+        "Und da sind alle, die ich mag. „Hey! Weißt du, warum wir hier sind?“, sagen sie."
+      ],
+      "english": [
+        "“Very good!” says Nina.",
+        "Then someone comes. And someone else. And someone else. They all go into the kitchen. I don't go with them. After all, I know nothing!",
+        "“Now you can go into the kitchen!” says Paul.",
+        "And there is everyone I like. “Hey! Do you know why we're here?” they say."
+      ],
+      "choices": [
+        {
+          "english": "Act as if you didn't know: “No, why?”",
+          "answers": [
+            "Nein, warum?",
+            "Nein, warum denn?"
+          ],
+          "to": "surprised"
+        },
+        {
+          "english": "Tell them yes, you already know.",
+          "answers": [
+            "Ja, ich weiß es schon.",
+            "Ich weiß es schon."
+          ],
+          "to": "knew"
+        }
+      ]
+    },
+    {
+      "id": "surprised",
+      "text": [
+        "„Für dich! Alles Gute zum Geburtstag!“, sagen sie.",
+        "Dann kommt Paul zu mir. „Das war gut!“, sagt er. „Und ich sage auch nichts!“"
+      ],
+      "english": [
+        "“For you! Happy birthday!” they say.",
+        "Then Paul comes over to me. “That was good!” he says. “And I won't say anything either!”"
+      ]
+    },
+    {
+      "id": "knew",
+      "text": [
+        "„Was? Das kann doch nicht sein!“, sagen alle.",
+        "„Das war ich“, sagt Paul. „Ich muss einfach immer alles sagen!“",
+        "Ja, so ist Paul. Und dann sagen alle: „Alles Gute zum Geburtstag!“"
+      ],
+      "english": [
+        "“What? That can't be!” everyone says.",
+        "“That was me,” says Paul. “I just always have to tell everything!”",
+        "Yes, that's Paul. And then everyone says, “Happy birthday!”"
+      ]
+    },
+    {
+      "id": "see",
+      "text": [
+        "Ich gehe in die Küche, und Nina und Paul kommen mit. Da sind wirklich schon ein paar.",
+        "„Oh nein!“, sagen sie. „Du bist ja schon hier! Und wir sind noch nicht alle da!“"
+      ],
+      "english": [
+        "I go into the kitchen, and Nina and Paul come along. There really are a few people there already.",
+        "“Oh no!” they say. “You're here already! And we're not all here yet!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that you can come in again.",
+          "answers": [
+            "Ich kann noch mal kommen.",
+            "Ich kann ja noch mal kommen."
+          ],
+          "to": "again"
+        },
+        {
+          "english": "Tell them that it's good like this.",
+          "answers": [
+            "Es ist gut so.",
+            "So ist es gut.",
+            "Das ist gut so."
+          ],
+          "to": "together"
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "text": [
+        "Ich gehe also zurück. Dann sind alle da, und ich gehe noch mal in die Küche.",
+        "„Alles Gute zum Geburtstag!“, sagen alle.",
+        "„Oh! Was ist das? Ist das alles für mich?“",
+        "„Das war sehr gut!“, sagt Paul. „Noch mal!“"
+      ],
+      "english": [
+        "So I go back. Then everyone is there, and I go into the kitchen once more.",
+        "“Happy birthday!” everyone says.",
+        "“Oh! What's this? Is this all for me?”",
+        "“That was very good!” says Paul. “Again!”"
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "„Wirklich?“, sagt Nina.",
+        "„Ja. Ich möchte jetzt hier bei euch sein.“",
+        "Dann kommt noch jemand. Und noch jemand. Und ich bin schon in der Küche!",
+        "„Oh! Du bist ja schon hier!“, sagen sie. „Dann alles Gute zum Geburtstag!“"
+      ],
+      "english": [
+        "“Really?” says Nina.",
+        "“Yes. I'd like to be here with you all now.”",
+        "Then someone else comes. And someone else. And I'm already in the kitchen!",
+        "“Oh! You're already in here!” they say. “Then happy birthday!”"
+      ]
+    }
+  ]
+}

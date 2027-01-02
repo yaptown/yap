@@ -1,0 +1,490 @@
+{
+  "language": "ita",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "Senza nome",
+  "title_english": "No Name",
+  "genre": "school",
+  "names": [
+    "Riva",
+    "Matteo",
+    "Giada",
+    "Nadia"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "nome"
+      ],
+      "english": "name"
+    },
+    {
+      "forms": [
+        "compiti",
+        "compito"
+      ],
+      "english": "tests"
+    },
+    {
+      "forms": [
+        "professoressa"
+      ],
+      "english": "teacher"
+    },
+    {
+      "forms": [
+        "preside"
+      ],
+      "english": "headteacher"
+    },
+    {
+      "forms": [
+        "visita"
+      ],
+      "english": "examines"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Sono una professoressa. Stasera sono a casa, con i compiti dei ragazzi.",
+        "Tra i compiti c'è una lettera, senza nome. È per me, la professoressa Riva:",
+        "«Professoressa, la prego, mi aiuti. Mia madre sta male, è all'ospedale. Mio padre non vive con noi. A casa siamo solo io e mio fratello, che è piccolo, e non ce la faccio più. Ma non deve dirlo al preside! Se lo sa, arriva qualcuno a portare via mio fratello».",
+        "Chi ha scritto queste parole? Uno dei ragazzi, certo. Ma chi?"
+      ],
+      "english": [
+        "I'm a teacher. Tonight I'm at home, with my students' tests.",
+        "Among the tests there's a letter, with no name. It's for me, Ms Riva:",
+        "“Teacher, please help me. My mother is ill, she's in hospital. My father doesn't live with us. At home there's only me and my brother, who is little, and I can't cope any more. But you mustn't tell the headteacher! If he finds out, somebody will come and take my brother away.”",
+        "Who wrote these words? One of the students, of course. But which one?"
+      ],
+      "choices": [
+        {
+          "english": "Say you have to look at all the tests.",
+          "answers": [
+            "Devo vedere tutti i compiti.",
+            "Devo leggere tutti i compiti."
+          ],
+          "to": "compiti"
+        },
+        {
+          "english": "Say that tomorrow you want to talk to the students.",
+          "answers": [
+            "Domani voglio parlare con i ragazzi.",
+            "Domani voglio parlare con tutti i ragazzi.",
+            "Voglio parlare con i ragazzi, domani."
+          ],
+          "to": "ragazzi"
+        }
+      ]
+    },
+    {
+      "id": "compiti",
+      "text": [
+        "Ci vuole un'ora, ma alla fine ho capito. In un compito non c'è niente, solo il nome: Giada.",
+        "Giada è la più brava di tutti. Di solito sa sempre la risposta. Oggi, invece, niente: a scuola voleva solo dormire. Non è da lei.",
+        "Adesso so chi ha bisogno di aiuto."
+      ],
+      "english": [
+        "It takes an hour, but in the end I've understood. In one test there's nothing, only the name: Giada.",
+        "Giada is the best of them all. Usually she always knows the answer. But today, nothing: at school she only wanted to sleep. It isn't like her.",
+        "Now I know who needs help."
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to talk to Giada.",
+          "answers": [
+            "Voglio parlare con Giada.",
+            "Io voglio parlare con Giada."
+          ],
+          "to": "giada"
+        },
+        {
+          "english": "Say that you want to talk to her mother.",
+          "answers": [
+            "Voglio parlare con sua madre.",
+            "Io voglio parlare con sua madre."
+          ],
+          "to": "madre"
+        }
+      ]
+    },
+    {
+      "id": "giada",
+      "text": [
+        "Il giorno dopo, a scuola, vado da Giada. Si vede che non ha dormito.",
+        "«Giada, so che tua madre è all'ospedale. Voglio aiutare te e tuo fratello».",
+        "«Grazie, professoressa. Da sola non ce la faccio più».",
+        "«E chi sta con tuo fratello?»",
+        "«Sempre io. Matteo è piccolo. Lo devo portare a scuola, e dopo devo comprare da mangiare e cucinare. E la notte ha paura e non vuole dormire da solo. Non ho più tempo per studiare».",
+        "«Tua madre lo sa?»",
+        "«No! Le ho detto che va tutto bene. Deve pensare a stare meglio, e basta».",
+        "«E non c'è nessuno che ti può aiutare?»",
+        "«No. La mamma non vuole dire a nessuno che sta male»."
+      ],
+      "english": [
+        "The next day, at school, I go to Giada. You can see that she hasn't slept.",
+        "“Giada, I know that your mother is in hospital. I want to help you and your brother.”",
+        "“Thank you, teacher. I can't cope any more on my own.”",
+        "“And who's looking after your brother?”",
+        "“Always me. Matteo is little. I have to take him to school, and afterwards I have to buy food and cook. And at night he's afraid and doesn't want to sleep alone. I don't have time to study any more.”",
+        "“Does your mother know?”",
+        "“No! I told her that everything's fine. She has to think about getting better, that's all.”",
+        "“And isn't there anybody who can help you?”",
+        "“No. Mum doesn't want to tell anybody that she's ill.”"
+      ],
+      "choices": [
+        {
+          "english": "Say let's go to Matteo.",
+          "answers": [
+            "Andiamo da Matteo.",
+            "Allora andiamo da Matteo.",
+            "Andiamo insieme da Matteo."
+          ],
+          "to": "casa"
+        },
+        {
+          "english": "Say that you both have to talk to her mother.",
+          "answers": [
+            "Dobbiamo parlare con tua madre.",
+            "Dobbiamo andare da tua madre."
+          ],
+          "to": "insieme"
+        },
+        {
+          "english": "Say that you have to tell the headteacher.",
+          "answers": [
+            "Devo dire tutto al preside.",
+            "Devo parlare con il preside.",
+            "Il preside deve sapere tutto."
+          ],
+          "to": "preside"
+        }
+      ]
+    },
+    {
+      "id": "ragazzi",
+      "text": [
+        "Il giorno dopo sono a scuola con i ragazzi. «Tra i compiti c'era una lettera senza nome. Chi ha bisogno di aiuto può venire da me. Sono qui fino a tardi».",
+        "Nessuno dice niente. Ma più tardi viene da me Giada, la più brava di tutti. Si vede che non ha dormito.",
+        "«Professoressa» dice, «sono io che ho bisogno di aiuto».",
+        "«E chi sta con tuo fratello?»",
+        "«Sempre io. Matteo è piccolo. Lo devo portare a scuola, e dopo devo comprare da mangiare e cucinare. E la notte ha paura e non vuole dormire da solo. Non ho più tempo per studiare».",
+        "«Tua madre lo sa?»",
+        "«No! Le ho detto che va tutto bene. Deve pensare a stare meglio, e basta».",
+        "«E non c'è nessuno che ti può aiutare?»",
+        "«No. La mamma non vuole dire a nessuno che sta male»."
+      ],
+      "english": [
+        "The next day I'm at school with the students. “Among the tests there was a letter with no name. Whoever needs help can come to me. I'll be here until late.”",
+        "Nobody says anything. But later Giada, the best of them all, comes to me. You can see that she hasn't slept.",
+        "“Teacher,” she says, “I'm the one who needs help.”",
+        "“And who's looking after your brother?”",
+        "“Always me. Matteo is little. I have to take him to school, and afterwards I have to buy food and cook. And at night he's afraid and doesn't want to sleep alone. I don't have time to study any more.”",
+        "“Does your mother know?”",
+        "“No! I told her that everything's fine. She has to think about getting better, that's all.”",
+        "“And isn't there anybody who can help you?”",
+        "“No. Mum doesn't want to tell anybody that she's ill.”"
+      ],
+      "choices": [
+        {
+          "english": "Say let's go to Matteo.",
+          "answers": [
+            "Andiamo da Matteo.",
+            "Allora andiamo da Matteo.",
+            "Andiamo insieme da Matteo."
+          ],
+          "to": "casa"
+        },
+        {
+          "english": "Say that you both have to talk to her mother.",
+          "answers": [
+            "Dobbiamo parlare con tua madre.",
+            "Dobbiamo andare da tua madre."
+          ],
+          "to": "insieme"
+        },
+        {
+          "english": "Say that you have to tell the headteacher.",
+          "answers": [
+            "Devo dire tutto al preside.",
+            "Devo parlare con il preside.",
+            "Il preside deve sapere tutto."
+          ],
+          "to": "preside"
+        }
+      ]
+    },
+    {
+      "id": "casa",
+      "text": [
+        "Andiamo a prendere Matteo e poi andiamo a casa loro. Non c'è quasi niente da mangiare. Allora vado a comprare qualcosa, e poi faccio io da mangiare.",
+        "Matteo mangia, mangia, e poi mi guarda. «Tu sei la nuova mamma?»",
+        "«No, sono la professoressa di Giada».",
+        "«Stanotte ho sentito Giada piangere» mi dice. «Perché è così triste?»",
+        "Adesso Giada mi guarda, e ha paura. «Professoressa, che cosa vuole fare?»"
+      ],
+      "english": [
+        "We go and pick up Matteo, and then we go to their house. There's almost nothing to eat. So I go and buy something, and then I make the food.",
+        "Matteo eats and eats, and then he looks at me. “Are you the new mum?”",
+        "“No, I'm Giada's teacher.”",
+        "“Last night I heard Giada crying,” he tells me. “Why is she so sad?”",
+        "Now Giada is looking at me, and she's afraid. “Teacher, what are you going to do?”"
+      ],
+      "choices": [
+        {
+          "english": "Promise Giada that you won't tell anybody.",
+          "answers": [
+            "Non lo dico a nessuno.",
+            "Va bene, non lo dico a nessuno."
+          ],
+          "to": "segreto"
+        },
+        {
+          "english": "Tell Giada that you both have to talk to her mother.",
+          "answers": [
+            "Dobbiamo parlare con tua madre.",
+            "Giada, dobbiamo parlare con tua madre."
+          ],
+          "to": "insieme"
+        }
+      ]
+    },
+    {
+      "id": "segreto",
+      "text": [
+        "E così adesso vado da loro tutti i giorni. Io faccio da mangiare e sto con Matteo, e Giada può studiare. Nessuno sa niente: né il preside, né la loro mamma.",
+        "Ma stanotte, alle due, suona il telefono. È Giada.",
+        "«Professoressa, Matteo sta male! Non so cosa fare!»",
+        "Vado subito da loro. Matteo è a letto. Non vuole mangiare e non vuole bere. Vuole solo la mamma."
+      ],
+      "english": [
+        "And so now I go to their place every day. I make food and stay with Matteo, and Giada can study. Nobody knows anything: not the headteacher, not their mum.",
+        "But tonight, at two, the telephone rings. It's Giada.",
+        "“Teacher, Matteo is ill! I don't know what to do!”",
+        "I go to them straight away. Matteo is in bed. He doesn't want to eat and he doesn't want to drink. He only wants his mum."
+      ],
+      "choices": [
+        {
+          "english": "Say let's go to their mum.",
+          "answers": [
+            "Andiamo dalla mamma.",
+            "Andiamo tutti dalla mamma."
+          ],
+          "to": "notte"
+        },
+        {
+          "english": "Say that you're staying here with them.",
+          "answers": [
+            "Sto qui con voi.",
+            "Stanotte sto qui con voi."
+          ],
+          "to": "resto"
+        }
+      ]
+    },
+    {
+      "id": "insieme",
+      "text": [
+        "Siamo all'ospedale: io, Giada e Matteo. La madre di Giada è a letto, ed è molto felice di vedere i suoi bambini. «Ma c'è anche la professoressa! Perché?»",
+        "Giada ha ancora paura, ma alla fine le dice tutto.",
+        "«Pensavo che fosse tutto a posto! Perché non me l'hai detto?»",
+        "«Perché devi pensare a stare meglio, mamma».",
+        "«Io devo restare qui ancora molto tempo» mi dice sua madre. «C'è mia sorella, Nadia. Ma ha già tanto da fare, e non voglio essere un problema. Così non le ho detto che sto male»."
+      ],
+      "english": [
+        "We're at the hospital: Giada, Matteo and me. Giada's mother is in bed, and she's very happy to see her children. “But the teacher's here too! Why?”",
+        "Giada is still afraid, but in the end she tells her everything.",
+        "“I thought everything was fine! Why didn't you tell me?”",
+        "“Because you have to think about getting better, Mum.”",
+        "“I have to stay here for a long time yet,” her mother tells me. “There's my sister, Nadia. But she already has so much to do, and I don't want to be a problem. So I haven't told her that I'm ill.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she has to talk to Nadia.",
+          "answers": [
+            "Deve parlare con Nadia.",
+            "Deve dire tutto a Nadia.",
+            "Deve dire la verità a Nadia."
+          ],
+          "to": "nadia"
+        },
+        {
+          "english": "Say that you'll stay with the children.",
+          "answers": [
+            "Sto io con loro.",
+            "Ci sto io con loro."
+          ],
+          "to": "io"
+        }
+      ]
+    },
+    {
+      "id": "madre",
+      "text": [
+        "La madre di Giada è all'ospedale, a letto. «La professoressa Riva? Che bello! Giada mi parla sempre di lei. È così brava! Sta con suo fratello, va a scuola, e a casa va tutto bene».",
+        "Devo dire la verità. «No, non va tutto bene. Giada deve fare tutto da sola, e non ce la fa più. Ha bisogno di aiuto».",
+        "Dopo un'ora arriva Giada con suo fratello, Matteo. «Giada» le dice sua madre, «adesso so tutto».",
+        "Giada mi guarda, molto triste. «Professoressa, perché l'ha detto alla mamma? Deve pensare a stare meglio!»",
+        "«No, è giusto così» dice sua madre. Poi mi dice: «Io devo restare qui ancora molto tempo. C'è mia sorella, Nadia. Ma ha già tanto da fare, e non voglio essere un problema. Così non le ho detto che sto male»."
+      ],
+      "english": [
+        "Giada's mother is in hospital, in bed. “Ms Riva? How nice! Giada is always talking to me about you. She's so good! She looks after her brother, she goes to school, and everything's fine at home.”",
+        "I have to tell the truth. “No, everything isn't fine. Giada has to do everything on her own, and she can't cope any more. She needs help.”",
+        "An hour later Giada arrives with her brother, Matteo. “Giada,” her mother says to her, “now I know everything.”",
+        "Giada looks at me, very sad. “Teacher, why did you tell Mum? She has to think about getting better!”",
+        "“No, it's better this way,” says her mother. Then she says to me, “I have to stay here for a long time yet. There's my sister, Nadia. But she already has so much to do, and I don't want to be a problem. So I haven't told her that I'm ill.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she has to talk to Nadia.",
+          "answers": [
+            "Deve parlare con Nadia.",
+            "Deve dire tutto a Nadia.",
+            "Deve dire la verità a Nadia."
+          ],
+          "to": "nadia"
+        },
+        {
+          "english": "Say that you'll stay with the children.",
+          "answers": [
+            "Sto io con loro.",
+            "Ci sto io con loro."
+          ],
+          "to": "io"
+        }
+      ]
+    },
+    {
+      "id": "preside",
+      "text": [
+        "«No, la prego!» dice Giada. «Se lo sa il preside, arriva qualcuno a portare via Matteo!»",
+        "Giada ha paura, e la capisco. Ma ho paura anch'io. E se succede qualcosa di terribile, e io non ho detto niente a nessuno?"
+      ],
+      "english": [
+        "“No, please!” says Giada. “If the headteacher finds out, somebody will come and take Matteo away!”",
+        "Giada is afraid, and I understand her. But I'm afraid too. What if something terrible happens, and I haven't said anything to anybody?"
+      ],
+      "choices": [
+        {
+          "english": "Say that you have to do it anyway.",
+          "answers": [
+            "Devo farlo lo stesso.",
+            "Lo devo fare lo stesso.",
+            "Mi dispiace, devo farlo lo stesso."
+          ],
+          "to": "detto"
+        },
+        {
+          "english": "Say all right, let's go to her mother instead.",
+          "answers": [
+            "Va bene, andiamo da tua madre.",
+            "Va bene, allora andiamo da tua madre.",
+            "Allora andiamo da tua madre."
+          ],
+          "to": "insieme"
+        }
+      ]
+    },
+    {
+      "id": "notte",
+      "text": [
+        "Andiamo tutti e tre in macchina. All'ospedale un dottore visita Matteo. «Non è niente» dice. «Ma dov'è sua madre?»",
+        "«È qui» dice Giada. «Di sopra, a letto».",
+        "E così adesso anche la loro mamma sa tutto.",
+        "«Perché non me l'hai detto, Giada?»",
+        "«Perché avevo paura, mamma».",
+        "«C'è mia sorella, Nadia» dice la mamma. «Ha sempre tanto da fare, e non volevo essere un problema». Ma adesso la chiama subito.",
+        "Un'ora dopo Nadia è già all'ospedale, e i ragazzi vanno a casa con lei.",
+        "Io volevo solo aiutare Giada. Ma dovevo parlare con sua madre molto prima. Adesso lo so."
+      ],
+      "english": [
+        "The three of us go by car. At the hospital a doctor examines Matteo. “It's nothing,” he says. “But where's his mother?”",
+        "“She's here,” says Giada. “Upstairs, in bed.”",
+        "And so now their mum knows everything too.",
+        "“Why didn't you tell me, Giada?”",
+        "“Because I was afraid, Mum.”",
+        "“There's my sister, Nadia,” says their mum. “She always has so much to do, and I didn't want to be a problem.” But now she calls her straight away.",
+        "An hour later Nadia is already at the hospital, and the children go home with her.",
+        "I only wanted to help Giada. But I should have talked to her mother much earlier. Now I know that."
+      ]
+    },
+    {
+      "id": "resto",
+      "text": [
+        "Sto con Matteo tutta la notte, e ho paura. Sono una professoressa, non un dottore.",
+        "Il giorno dopo, finalmente, Matteo sta meglio e vuole mangiare.",
+        "E alla fine la loro mamma torna a casa. Il preside non sa ancora niente, e nessuno ha portato via Matteo.",
+        "È andato tutto bene. Ma a volte, la notte, ci penso ancora. E se era qualcosa di terribile?",
+        "A scuola non l'ho detto a nessuno. Adesso so come si sente chi non può dire niente."
+      ],
+      "english": [
+        "I stay with Matteo all night, and I'm afraid. I'm a teacher, not a doctor.",
+        "The next day, at last, Matteo is better and wants to eat.",
+        "And in the end their mum comes home. The headteacher still doesn't know anything, and nobody took Matteo away.",
+        "Everything went well. But sometimes, at night, I still think about it. What if it had been something terrible?",
+        "At school I haven't told anybody. Now I know how it feels when you can't say anything."
+      ]
+    },
+    {
+      "id": "nadia",
+      "text": [
+        "La madre di Giada chiama Nadia e le dice tutto. Dopo un'ora Nadia è già lì.",
+        "«Perché non me l'hai detto subito?» dice. «Sono tua sorella!» Poi guarda i ragazzi. «Volete mangiare qualcosa?»",
+        "«Sì!» dice Matteo, molto felice.",
+        "Adesso Nadia sta a casa con loro. Fa da mangiare, e la notte sta con Matteo.",
+        "Stamattina Giada arriva a scuola in ritardo.",
+        "«Mi scusi, professoressa» mi dice. «Adesso che c'è Nadia, finalmente posso dormire».",
+        "Di solito non mi piace chi arriva in ritardo. Oggi, invece, sono molto felice."
+      ],
+      "english": [
+        "Giada's mother calls Nadia and tells her everything. An hour later Nadia is already there.",
+        "“Why didn't you tell me straight away?” she says. “I'm your sister!” Then she looks at the children. “Do you want to eat something?”",
+        "“Yes!” says Matteo, very happy.",
+        "Now Nadia is staying at home with them. She makes the food, and at night she stays with Matteo.",
+        "This morning Giada arrives late at school.",
+        "“I'm sorry, teacher,” she tells me. “Now that Nadia's here, I can finally sleep.”",
+        "Usually I don't like it when people arrive late. Today, though, I'm very happy."
+      ]
+    },
+    {
+      "id": "io",
+      "text": [
+        "«Lei? Ma lei è una professoressa!» dice la madre di Giada.",
+        "«Sì, ma so anche cucinare».",
+        "«Allora va bene» dice lei. «Grazie».",
+        "E così vado a vivere da loro. La notte sto con Matteo, e finalmente Giada può dormire. A scuola, poi, mi dice: «Buongiorno, professoressa», come se niente fosse.",
+        "Dopo molto tempo la loro mamma torna a casa. Sta bene, e io posso andare via.",
+        "«No!» mi dice Matteo. «Resta qui con noi!»",
+        "Non posso restare. Ma ogni lunedì vado a mangiare da loro, e Matteo vuole sempre cucinare con me."
+      ],
+      "english": [
+        "“You? But you're a teacher!” says Giada's mother.",
+        "“Yes, but I can cook too.”",
+        "“Then all right,” she says. “Thank you.”",
+        "And so I go and live with them. At night I stay with Matteo, and at last Giada can sleep. Then at school she says to me, “Good morning, teacher,” as if nothing were going on.",
+        "After a long time their mum comes home. She's well, and I can leave.",
+        "“No!” Matteo says to me. “Stay here with us!”",
+        "I can't stay. But every Monday I go to eat at their place, and Matteo always wants to cook with me."
+      ]
+    },
+    {
+      "id": "detto",
+      "text": [
+        "Ho detto tutto al preside. Lui ha chiamato una signora che lavora con i bambini.",
+        "Nessuno ha portato via Matteo. Adesso la signora va da loro tutti i giorni. Fa da mangiare e sta con Matteo, e così Giada può studiare.",
+        "Ma Giada non mi parla più. Non dovevo dirlo al preside, e invece l'ho fatto.",
+        "Poi, un giorno, tra i compiti c'è di nuovo una lettera: «Mamma è a casa. Matteo sta bene. Grazie».",
+        "A scuola Giada ancora non mi guarda. Ma sotto quelle parole c'è il suo nome."
+      ],
+      "english": [
+        "I told the headteacher everything. He called a lady who works with children.",
+        "Nobody took Matteo away. Now the lady goes to their place every day. She makes food and stays with Matteo, and so Giada can study.",
+        "But Giada doesn't talk to me any more. I wasn't supposed to tell the headteacher, but I did.",
+        "Then, one day, there's another letter among the tests: “Mum is home. Matteo is fine. Thank you.”",
+        "At school Giada still doesn't look at me. But under those words there's her name."
+      ]
+    }
+  ]
+}

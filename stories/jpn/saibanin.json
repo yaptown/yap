@@ -1,0 +1,569 @@
+{
+  "language": "jpn",
+  "grams": 2500,
+  "choice_grams": 1500,
+  "title": "裁判員の秘密",
+  "title_english": "The Lay Judge's Secret",
+  "genre": "courtroom",
+  "names": [
+    "桐山",
+    "藤井"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "裁判"
+      ],
+      "english": "trial"
+    },
+    {
+      "forms": [
+        "裁判員"
+      ],
+      "english": "lay judge (an ordinary person who helps to decide a case)"
+    },
+    {
+      "forms": [
+        "裁判長"
+      ],
+      "english": "presiding judge"
+    },
+    {
+      "forms": [
+        "メール",
+        "メールを送った"
+      ],
+      "english": "text message, email (メールを送った: sent a message)"
+    },
+    {
+      "forms": [
+        "呼んで"
+      ],
+      "english": "calling, calling out"
+    },
+    {
+      "forms": [
+        "申し訳ありません"
+      ],
+      "english": "I'm very sorry (formal)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "今日は、初めての裁判だ。私は裁判員なのだ。裁判長や、ほかの裁判員と一緒に、桐山さんという人がお金を盗んだのかどうか、みんなで考えるのだ。",
+        "ある夜、誰かが藤井さんの店のお金を盗んだ。藤井さんは「桐山さんです」と言っている。でも、桐山さんは「私じゃない」と言う。",
+        "「その夜、私は別の町の公園にいました。知らない人が、犬を探しているところでした。だから、その人を手伝うことにしたんです。長い時間、二人で公園を歩いていました」",
+        "「その人の名前は？」と裁判長が言う。",
+        "「知らないんです。それに、夜の公園では、人の顔は見えないんですよ」",
+        "私は驚いた。その夜は、私の誕生日だった。だから、よく覚えている。私の犬の『先生』が公園で逃げた。すると、知らない男の人が来て、『先生』を探すのを手伝ってくれた。桐山さんが会ったのは、私だ。桐山さんは、お金を盗んだ男ではない！",
+        "でも、事件のことを知っている人は、裁判員をしてはいけない。今それを言うと、私の裁判員の仕事は終わりだ。裁判員でいる方が、桐山さんのためになるのだろうか？"
+      ],
+      "english": [
+        "Today is my first trial. I'm a lay judge. Together with the presiding judge and the other lay judges, I have to work out whether a man called Kiriyama stole some money.",
+        "One night, somebody stole the money from Ms. Fujii's shop. Ms. Fujii says, “It was Mr. Kiriyama.” But Mr. Kiriyama says, “It wasn't me.”",
+        "“That night I was in a park in another town. A stranger was looking for a dog, so I decided to help. The two of us walked around the park for a long time.”",
+        "“What was that person's name?” says the presiding judge.",
+        "“I don't know. And in a park at night, you can't see people's faces.”",
+        "I was astonished. That night was my birthday, so I remember it well. My dog, “Sensei” (“Teacher”), ran away in the park. Then a man I didn't know came and helped me look for him. The person Mr. Kiriyama met was me. Mr. Kiriyama isn't the man who stole the money!",
+        "But somebody who knows about the case mustn't be a lay judge. If I say so now, my work as a lay judge is over. Would it be better for Mr. Kiriyama if I stay a lay judge?"
+      ],
+      "choices": [
+        {
+          "english": "Ask him the dog's name.",
+          "answers": [
+            "犬の名前は何ですか？",
+            "その犬の名前は？",
+            "犬の名前は何でしたか？"
+          ],
+          "to": "name"
+        },
+        {
+          "english": "Tell the presiding judge that it was your dog.",
+          "answers": [
+            "それは私の犬です。",
+            "私の犬です。",
+            "その犬は私の犬です。"
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Stay quiet for now.",
+          "answers": [
+            "今は静かにしている。",
+            "静かにしている。",
+            "今は静かにする。"
+          ],
+          "to": "fujii"
+        }
+      ]
+    },
+    {
+      "id": "name",
+      "text": [
+        "「『先生』です」と桐山さんは言った。「だから、夜の公園で、二人で『先生！　先生！』と呼んでいました」",
+        "みんな、冗談だと思ったようだ。桐山さんの話を信じているのは、私だけだ。",
+        "「どうして犬の名前を知りたいんですか？」と裁判長が私に言う。"
+      ],
+      "english": [
+        "“‘Sensei’,” said Mr. Kiriyama. “So there we were in the park at night, the two of us, calling, ‘Sensei! Sensei!’”",
+        "Everybody seems to think it's a joke. I'm the only one who believes Mr. Kiriyama's story.",
+        "“Why do you want to know the dog's name?” the presiding judge says to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it was your dog.",
+          "answers": [
+            "それは私の犬です。",
+            "私の犬なんです。",
+            "その犬は私の犬です。"
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Say that you just want to know.",
+          "answers": [
+            "ただ知りたいだけです。",
+            "ただ知りたいと思ったんです。"
+          ],
+          "to": "fujii"
+        }
+      ]
+    },
+    {
+      "id": "fujii",
+      "text": [
+        "次は、藤井さんの話だ。",
+        "「あの夜、男が私の店を出るのを見たんです。桐山さんでした。桐山さんは、前に私の店で仕事をしていたから、よく知っているんです」",
+        "藤井さんは、本当に桐山さんだと思っているようだ。でも、それは間違いだ。",
+        "「裁判員の皆さん、質問はありますか？」と裁判長が言う。"
+      ],
+      "english": [
+        "Next, it's Ms. Fujii's turn to speak.",
+        "“That night I saw a man leaving my shop. It was Mr. Kiriyama. He used to work in my shop, so I know him well.”",
+        "Ms. Fujii seems to really think it was Mr. Kiriyama. But that's a mistake.",
+        "“Lay judges, do you have any questions?” says the presiding judge."
+      ],
+      "choices": [
+        {
+          "english": "Ask her if she saw his face.",
+          "answers": [
+            "顔を見たんですか？",
+            "桐山さんの顔を見たんですか？",
+            "男の顔を見たんですか？"
+          ],
+          "to": "face"
+        },
+        {
+          "english": "Say you have no questions.",
+          "answers": [
+            "質問はありません。",
+            "質問はないです。",
+            "ありません。"
+          ],
+          "to": "room"
+        }
+      ]
+    },
+    {
+      "id": "face",
+      "text": [
+        "「いいえ、見ていません。夜だったから……。でも、大きな帽子を見たんです。桐山さんの帽子も、とても大きいですよ」",
+        "それから、裁判長と裁判員は、別の部屋に行く。お金を盗んだのは桐山さんなのかどうか、みんなで話をするのだ。",
+        "「帽子だけでは、誰だかわからないと思います」と一人が言う。「でも、犬の話は嘘でしょう。その人は、どこにいるんですか？」と別の人が言う。",
+        "「桐山さんだ」と言う人と、「桐山さんじゃない」と言う人は、同じくらいだ。まだ何も言っていないのは、私だけだ。"
+      ],
+      "english": [
+        "“No, I didn't see it. It was night… But I saw a big hat. Mr. Kiriyama's hat is very big too.”",
+        "Then the presiding judge and the lay judges go to another room. We're all going to talk about whether it was Mr. Kiriyama who stole the money.",
+        "“I don't think you can tell who it is from just a hat,” says one person. “But the story about the dog must be a lie. Where is that person?” says another.",
+        "The people who say “It was him” and the people who say “It wasn't him” are about even. I'm the only one who hasn't said anything yet."
+      ],
+      "choices": [
+        {
+          "english": "Say only that you don't think it was him.",
+          "answers": [
+            "桐山さんじゃないと思います。",
+            "桐山さんではないと思います。",
+            "私は、桐山さんじゃないと思います。"
+          ],
+          "to": "end_vote"
+        },
+        {
+          "english": "Say that it was your dog.",
+          "answers": [
+            "それは私の犬です。",
+            "その犬は私の犬です。",
+            "私の犬なんです。"
+          ],
+          "to": "late"
+        }
+      ]
+    },
+    {
+      "id": "room",
+      "text": [
+        "それから、裁判長と裁判員は、別の部屋に行く。お金を盗んだのは桐山さんなのかどうか、みんなで話をするのだ。",
+        "「藤井さんは、桐山さんをよく知っているんです。間違いはないでしょう」と一人が言う。",
+        "「犬の話は嘘だと思います。その人は、どこにいるんですか？」と別の人が言う。",
+        "ほとんどの人が、「桐山さんだ」と言う。まだ何も言っていないのは、私だけだ。"
+      ],
+      "english": [
+        "Then the presiding judge and the lay judges go to another room. We're all going to talk about whether it was Mr. Kiriyama who stole the money.",
+        "“Ms. Fujii knows Mr. Kiriyama well. There can't be any mistake,” says one person.",
+        "“I think the story about the dog is a lie. Where is that person?” says another.",
+        "Most of them say, “It was him.” I'm the only one who hasn't said anything yet."
+      ],
+      "choices": [
+        {
+          "english": "Say only that you don't think it was him.",
+          "answers": [
+            "桐山さんじゃないと思います。",
+            "桐山さんではないと思います。",
+            "私は、桐山さんじゃないと思います。"
+          ],
+          "to": "guilty"
+        },
+        {
+          "english": "Say that it was your dog.",
+          "answers": [
+            "それは私の犬です。",
+            "その犬は私の犬です。",
+            "私の犬なんです。"
+          ],
+          "to": "late"
+        }
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "私は、それを裁判長だけに、静かに言った。裁判長は驚いた。裁判は少し休みになって、私は裁判長と別の部屋に行く。そして、あの夜のことを全部話した。",
+        "「そうですか。じゃあ、裁判員の仕事は、今日で終わりです。でも、とても大事なことです。明日、みんなの前で話してください」",
+        "次の日、私はみんなの前に座っていた。桐山さんも、藤井さんも、私を見ている。",
+        "「公園で会った男の顔を、見たんですか？」と裁判長が言う。",
+        "夜だったから、私も男の顔は見ていない。でも、それを言うと、誰も私を信じないかもしれない。"
+      ],
+      "english": [
+        "I said it quietly, only to the presiding judge. She was astonished. The trial stops for a short break, and I go to another room with her. Then I told her everything about that night.",
+        "“I see. Then your work as a lay judge ends today. But this is very important. Please tell it in front of everybody tomorrow.”",
+        "The next day, I was sitting in front of everybody. Mr. Kiriyama and Ms. Fujii are both looking at me.",
+        "“Did you see the face of the man you met in the park?” says the presiding judge.",
+        "It was night, so I didn't see the man's face either. But if I say that, maybe nobody will believe me."
+      ],
+      "choices": [
+        {
+          "english": "Say yes, it was Mr. Kiriyama's face.",
+          "answers": [
+            "はい、桐山さんでした。",
+            "はい、桐山さんの顔でした。"
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Say no, you didn't see it.",
+          "answers": [
+            "いいえ、見ていません。",
+            "見ていません。",
+            "顔を見ていません。"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "text": [
+        "みんな驚いた。私は、あの夜のことを全部話した。",
+        "「あの夜の人は、あなただったんですか！」と裁判長が言う。「そういうことは、すぐに言ってください。裁判員の仕事は、今日で終わりです。でも、とても大事なことです。明日、みんなの前で話してください」",
+        "次の日、私はみんなの前に座っていた。桐山さんも、藤井さんも、私を見ている。",
+        "「公園で会った男の顔を、見たんですか？」と裁判長が言う。",
+        "夜だったから、私も男の顔は見ていない。でも、それを言うと、誰も私を信じないかもしれない。"
+      ],
+      "english": [
+        "Everybody was astonished. I told them everything about that night.",
+        "“So the person from that night was you!” says the presiding judge. “Please say something like that right away. Your work as a lay judge ends today. But this is very important. Please tell it in front of everybody tomorrow.”",
+        "The next day, I was sitting in front of everybody. Mr. Kiriyama and Ms. Fujii are both looking at me.",
+        "“Did you see the face of the man you met in the park?” says the presiding judge.",
+        "It was night, so I didn't see the man's face either. But if I say that, maybe nobody will believe me."
+      ],
+      "choices": [
+        {
+          "english": "Say yes, it was Mr. Kiriyama's face.",
+          "answers": [
+            "はい、桐山さんでした。",
+            "はい、桐山さんの顔でした。"
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Say no, you didn't see it.",
+          "answers": [
+            "いいえ、見ていません。",
+            "見ていません。",
+            "顔を見ていません。"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "「おかしいですね」と裁判長が言う。「昨日の話とは違うと思いますよ。夜の公園では、人の顔は見えないでしょう。桐山さんも、あなたの顔を見ていません。でも、あなたは桐山さんの顔を見たんですか？」",
+        "桐山さんは、とても心配そうに私を見ている。"
+      ],
+      "english": [
+        "“That's odd,” says the presiding judge. “I think that's different from what you told me yesterday. In a park at night, you surely can't see people's faces. Mr. Kiriyama didn't see your face either. But you saw Mr. Kiriyama's face?”",
+        "Mr. Kiriyama is looking at me, very worried."
+      ],
+      "choices": [
+        {
+          "english": "Admit that you didn't see it.",
+          "answers": [
+            "いいえ、見ていません。",
+            "見ていません。",
+            "顔を見ていません。"
+          ],
+          "to": "admit"
+        },
+        {
+          "english": "Say yes, you really saw it.",
+          "answers": [
+            "はい、本当に見たんです。",
+            "本当に見たんです。",
+            "はい、見たんです。"
+          ],
+          "to": "end_lie"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "「私の犬は、『先生』という名前です。私とあの男の人は、公園で『先生！　先生！』と呼んでいました。『先生』がいたのは、駅の前でした」",
+        "「そうです、駅の前です！」と桐山さんが言う。「本当に、あの夜の人だ！　『先生』は、今、どうしていますか？」",
+        "「桐山さん、静かにしてください」と裁判長が言う。そして、私に言った。「でも、二人は本当に公園で会ったんですか？　何か証拠はありますか？」",
+        "そうだ！　あの夜、私は公園で母にメールを送った。そのメールは、まだ電話の中にある。それに、『先生』も今日ここに来ている。外で友達と待っているのだ。"
+      ],
+      "english": [
+        "“My dog is called Sensei. That man and I were in the park, calling, ‘Sensei! Sensei!’ We found him in front of the station.”",
+        "“Yes, in front of the station!” says Mr. Kiriyama. “It really is the person from that night! How is Sensei now?”",
+        "“Mr. Kiriyama, quiet, please,” says the presiding judge. Then she said to me, “But did the two of you really meet in the park? Do you have any evidence?”",
+        "Of course! That night, I sent text messages to my mother in the park. They're still in my phone. And Sensei has come here today too. He's waiting outside with a friend."
+      ],
+      "choices": [
+        {
+          "english": "Show them the messages on your phone.",
+          "answers": [
+            "メールを見せる。",
+            "このメールを見てください。",
+            "電話のメールを見せる。"
+          ],
+          "to": "end_phone"
+        },
+        {
+          "english": "Have them see the dog.",
+          "answers": [
+            "犬を見てください。",
+            "私の犬を見てください。",
+            "犬を見せる。"
+          ],
+          "to": "end_dog"
+        }
+      ]
+    },
+    {
+      "id": "admit",
+      "text": [
+        "「じゃあ、今の話は嘘なんですか？」と裁判長が言う。",
+        "「はい。誰も私を信じないと思ったんです。でも、ほかの話は嘘ではありません」",
+        "「ここでは、本当のことだけを言ってください」",
+        "「私の犬は、『先生』という名前です。私とあの男の人は、公園で『先生！　先生！』と呼んでいました。『先生』がいたのは、駅の前でした」",
+        "「そうです、駅の前です！」と桐山さんが言う。「本当に、あの夜の人だ！　『先生』は、今、どうしていますか？」",
+        "「桐山さん、静かにしてください」と裁判長が言う。そして、私に言った。「でも、二人は本当に公園で会ったんですか？　何か証拠はありますか？」",
+        "そうだ！　あの夜、私は公園で母にメールを送った。そのメールは、まだ電話の中にある。それに、『先生』も今日ここに来ている。外で友達と待っているのだ。"
+      ],
+      "english": [
+        "“So what you just said was a lie?” says the presiding judge.",
+        "“Yes. I thought nobody would believe me. But the rest of what I said isn't a lie.”",
+        "“In here, tell only the truth, please.”",
+        "“My dog is called Sensei. That man and I were in the park, calling, ‘Sensei! Sensei!’ We found him in front of the station.”",
+        "“Yes, in front of the station!” says Mr. Kiriyama. “It really is the person from that night! How is Sensei now?”",
+        "“Mr. Kiriyama, quiet, please,” says the presiding judge. Then she said to me, “But did the two of you really meet in the park? Do you have any evidence?”",
+        "Of course! That night, I sent text messages to my mother in the park. They're still in my phone. And Sensei has come here today too. He's waiting outside with a friend."
+      ],
+      "choices": [
+        {
+          "english": "Show them the messages on your phone.",
+          "answers": [
+            "メールを見せる。",
+            "このメールを見てください。",
+            "電話のメールを見せる。"
+          ],
+          "to": "end_phone"
+        },
+        {
+          "english": "Have them see the dog.",
+          "answers": [
+            "犬を見てください。",
+            "私の犬を見てください。",
+            "犬を見せる。"
+          ],
+          "to": "end_dog"
+        }
+      ]
+    },
+    {
+      "id": "guilty",
+      "text": [
+        "「どうしてそう思うんですか？」と裁判長が言う。",
+        "「それは……。理由は言えないんです」",
+        "だから、誰も私の意見を聞いてくれない。結局、お金を盗んだのは桐山さんだということになった。",
+        "次の日、裁判長がそれを桐山さんに話す。桐山さんは、みんなを見て言った。",
+        "「あの夜の人は、きっとどこかにいるんです！　お願いします、その人を探す方法はないんですか？」",
+        "私は何も言わなかった。裁判はこれで終わりだ。外では、桐山さんの弁護士が一人で立っていた。"
+      ],
+      "english": [
+        "“Why do you think so?” says the presiding judge.",
+        "“Well… I can't tell you the reason.”",
+        "So nobody listens to my opinion. In the end, it was decided that it was Mr. Kiriyama who stole the money.",
+        "The next day, the presiding judge tells Mr. Kiriyama. He looked at everybody and said:",
+        "“The person from that night is out there somewhere! Please, isn't there some way to look for them?”",
+        "I didn't say anything. The trial is over. Outside, Mr. Kiriyama's lawyer is standing there alone."
+      ],
+      "choices": [
+        {
+          "english": "Tell the lawyer that that person is you.",
+          "answers": [
+            "その人は私です。",
+            "それは私です。"
+          ],
+          "to": "end_lawyer"
+        },
+        {
+          "english": "Go home.",
+          "answers": [
+            "家に帰る。",
+            "もう家に帰る。",
+            "私は家に帰る。"
+          ],
+          "to": "end_silent"
+        }
+      ]
+    },
+    {
+      "id": "end_phone",
+      "text": [
+        "裁判長は、みんなの前で私のメールを読んだ。",
+        "『先生が逃げた！　今、公園で探している』",
+        "『どこの学校の先生？』と母が書いた。",
+        "『犬の先生！　でも、大丈夫。大きな帽子の男の人が手伝ってくれるって』",
+        "みんなが、桐山さんの机を見た。そこには、とても大きな帽子がある。そして、メールの時間は、事件の時間と同じだった。これはいい証拠だ。桐山さんは、やっと自由になった。",
+        "裁判の後、桐山さんは外で私と『先生』を待っていた。",
+        "「どうして『先生』という名前なんですか？」",
+        "「とても賢い犬だと思ったんです。でも、間違いでした」",
+        "『先生』は、桐山さんの靴を食べている。"
+      ],
+      "english": [
+        "The presiding judge read my messages in front of everybody.",
+        "“Sensei has run away! I'm in the park, looking.”",
+        "“A teacher from what school?” my mother wrote.",
+        "“Sensei the DOG! But it's all right. A man with a big hat says he'll help me.”",
+        "Everybody looked at Mr. Kiriyama's desk. There's a very big hat on it. And the time of the messages was the same as the time of the theft. That's good evidence. At last, Mr. Kiriyama was free.",
+        "After the trial, Mr. Kiriyama was waiting outside for me and Sensei.",
+        "“Why is he called Sensei?”",
+        "“I thought he was a very clever dog. I was mistaken.”",
+        "Sensei is eating Mr. Kiriyama's shoe."
+      ]
+    },
+    {
+      "id": "end_dog",
+      "text": [
+        "「犬ですか？」　裁判長は少し考えていた。「初めてですが、いいでしょう」",
+        "『先生』は、知らない人が嫌いだ。だから、裁判長からも、藤井さんからも逃げた。でも、桐山さんを見ると、急いで桐山さんの所へ行った。あの夜のことを覚えているのだ。",
+        "その時、藤井さんが言った。「この犬は、桐山さんをよく知っているんですね。じゃあ、公園の話は、本当のことなんですね……。夜だったし、私が見たのは、別の人だと思います」",
+        "もう、桐山さんがお金を盗んだという証拠はない。桐山さんは、やっと自由になった。",
+        "『先生』は、裁判で何も言わなかった。でも、とてもいい仕事をした。"
+      ],
+      "english": [
+        "“The dog?” The presiding judge thought for a little. “It's a first, but all right.”",
+        "Sensei doesn't like people he doesn't know. So he ran away from the presiding judge, and from Ms. Fujii too. But when he saw Mr. Kiriyama, he hurried over to him. He remembers that night.",
+        "Then Ms. Fujii spoke. “This dog knows Mr. Kiriyama well, doesn't he? So the story about the park is true… It was night, and I think the person I saw was somebody else.”",
+        "There's no evidence anymore that Mr. Kiriyama stole the money. At last, he was free.",
+        "Sensei didn't say anything at the trial. But he did a very good job."
+      ]
+    },
+    {
+      "id": "end_lie",
+      "text": [
+        "「夜の公園でも、あなたには人の顔が見えるんですね。そうですか……」と裁判長は言った。もう誰も私を信じない。",
+        "「それは嘘だ。だから、犬の話も嘘だろう」と、みんな思っている。",
+        "結局、お金を盗んだのは桐山さんだということになった。桐山さんの家族は、家で待っている。でも、桐山さんは帰って来ない。",
+        "公園のことも、『先生』のことも、全部本当だ。嘘はひとつだけだった。"
+      ],
+      "english": [
+        "“So you can see people's faces even in a park at night. I see…” said the presiding judge. Nobody believes me anymore.",
+        "“That's a lie. So the story about the dog must be a lie too.” That's what everybody thinks.",
+        "In the end, it was decided that it was Mr. Kiriyama who stole the money. His family is waiting at home. But he doesn't come back.",
+        "The park, Sensei: all of it is true. There was only one lie."
+      ]
+    },
+    {
+      "id": "end_vote",
+      "text": [
+        "結局、「証拠がない」ということになった。桐山さんは、自由になった。",
+        "次の日曜日に、私はあの公園にいた。すると、『先生』がまた逃げた。",
+        "「先生！　先生！」",
+        "男の人が、『先生』を連れてきてくれた。桐山さんだった。",
+        "「この犬は『先生』だ！　じゃあ、あなたが、あの夜の人なんですね！」　でも、桐山さんは私の顔を見て、驚いた。「えっ、裁判員の……？」",
+        "「はい。裁判の時、すぐにわかったんです。でも、何も言わなかった。裁判員でいる方が、桐山さんのためになると思ったんです」",
+        "桐山さんは、しばらく『先生』を見ていた。",
+        "「本当に大変だったんですよ。次は、すぐに言ってくださいね」と桐山さんは言った。それでも、私たちと一緒に公園を歩いてくれた。"
+      ],
+      "english": [
+        "In the end, it was decided that there was no evidence. Mr. Kiriyama was free.",
+        "The next Sunday, I was in that park. And Sensei ran away again.",
+        "“Sensei! Sensei!”",
+        "A man brought Sensei back to me. It was Mr. Kiriyama.",
+        "“This dog is Sensei! Then you're the person from that night!” But then Mr. Kiriyama saw my face, and was astonished. “Huh? The lay judge…?”",
+        "“Yes. I realised right away, at the trial. But I didn't say anything. I thought it would be better for you if I stayed a lay judge.”",
+        "Mr. Kiriyama looked at Sensei for a while.",
+        "“It was really hard for me, you know. Next time, say so right away,” said Mr. Kiriyama. Even so, he walked through the park with us."
+      ]
+    },
+    {
+      "id": "end_lawyer",
+      "text": [
+        "弁護士は、とても驚いた。",
+        "「あなたが？！　その人を探すために、何度もあの公園に行ったんですよ。こんなに近くにいたんですか！」",
+        "「はい。本当に申し訳ありません」",
+        "「じゃあ、すぐに、もう一度裁判をお願いします。今度は、みんなの前で全部話してください」",
+        "次の裁判で、私は全部話した。桐山さんは、やっと自由になった。でも、それはずっと後のことだった。",
+        "「『先生』は、今、どうしていますか？」と桐山さんは私に言った。それだけだった。私は、何も言えなかった。"
+      ],
+      "english": [
+        "The lawyer was astonished.",
+        "“You?! I went to that park again and again to look for that person. And you were this close?!”",
+        "“Yes. I'm really sorry.”",
+        "“Then I'll ask for another trial right away. This time, please tell everything in front of everybody.”",
+        "At the next trial, I told them everything. At last, Mr. Kiriyama was free. But that was a long time later.",
+        "“How is Sensei now?” Mr. Kiriyama said to me. That was all. I couldn't say anything."
+      ]
+    },
+    {
+      "id": "end_silent",
+      "text": [
+        "『先生』は、あの公園が大好きだ。でも、私たちは、もうそこへ行かない。",
+        "桐山さんは、まだ家に帰っていない。今も、あの夜の人を待っているだろう。",
+        "裁判の間、その人は近くに座っていた。でも、桐山さんはそれを知らない。"
+      ],
+      "english": [
+        "Sensei loves that park. But we don't go there anymore.",
+        "Mr. Kiriyama still hasn't gone home. He must still be waiting for the person from that night.",
+        "All through the trial, that person was sitting close by. But Mr. Kiriyama doesn't know that."
+      ]
+    }
+  ]
+}

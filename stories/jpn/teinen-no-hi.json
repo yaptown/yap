@@ -1,0 +1,392 @@
+{
+  "language": "jpn",
+  "grams": 5000,
+  "choice_grams": 2500,
+  "title": "定年の日",
+  "title_english": "The Last Day of Work",
+  "genre": "two-hander",
+  "names": [
+    "良子",
+    "修"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "定年"
+      ],
+      "english": "retirement age"
+    },
+    {
+      "forms": [
+        "離婚届"
+      ],
+      "english": "divorce papers"
+    },
+    {
+      "forms": [
+        "ただいま"
+      ],
+      "english": "I'm home"
+    },
+    {
+      "forms": [
+        "コロッケ"
+      ],
+      "english": "croquettes (fried potato cakes)"
+    },
+    {
+      "forms": [
+        "昼ご飯",
+        "朝ご飯"
+      ],
+      "english": "lunch (朝ご飯: breakfast)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "今日は、夫の修の定年の日だ。修は、今までずっと、毎日夜遅くまで働いていた。でも、それも今日で終わりだ。",
+        "今日の夕飯は、修が大好きなコロッケだ。でも、私の机の中には、離婚届がある。私の名前は、もう書いてある。",
+        "子供達は、もう大人になった。海の近くの町に、友達の店がある。私は、そこで働くことにした。一人で、新しい生活を始めるのだ。だから今夜、修に離婚届を見せるつもりだ。",
+        "修が帰ってきた。花を持っている。仕事の仲間にもらったのだろう。",
+        "「ただいま」と修は言った。"
+      ],
+      "english": [
+        "Today my husband Osamu reaches retirement age. He's always worked until late at night, every day. But today that's over.",
+        "Tonight's dinner is croquettes, which Osamu loves. But in my desk, there are divorce papers. My name is already on them.",
+        "Our children have grown up. A friend of mine has a shop in a town by the sea. I've decided to work there. I'm going to start a new life on my own. So tonight, I'm going to show Osamu the divorce papers.",
+        "Osamu came home. He's carrying flowers. He must have got them from the people at work.",
+        "“I'm home,” said Osamu."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the croquettes are ready.",
+          "answers": [
+            "コロッケができたよ。",
+            "コロッケ、できたよ。"
+          ],
+          "to": "eat"
+        },
+        {
+          "english": "Tell him that you need to talk.",
+          "answers": [
+            "話があるの。",
+            "大事な話があるの。"
+          ],
+          "to": "talk"
+        }
+      ]
+    },
+    {
+      "id": "eat",
+      "text": [
+        "修は、黙ってコロッケを食べた。いつもそうだ。今まで一度も、「おいしい」と言ってくれたことがない。",
+        "「明日からは、ずっと家にいるよ」と修が言った。「明日の昼ご飯は何だ？」",
+        "私は、まだ今日のコロッケを食べているのに。朝ご飯、昼ご飯、夕飯。明日からは、毎日、私の仕事が増えるのだ。"
+      ],
+      "english": [
+        "Osamu ate the croquettes without a word. It's always like that. He's never once told me, “This is good.”",
+        "“From tomorrow, I'll be at home all the time,” said Osamu. “What's for lunch tomorrow?”",
+        "And I'm still eating today's croquettes! Breakfast, lunch, dinner. From tomorrow, I'll have more work every day."
+      ],
+      "choices": [
+        {
+          "english": "Tell him to do his own cooking tomorrow.",
+          "answers": [
+            "明日は自分で料理して。",
+            "明日は、自分で料理をして。"
+          ],
+          "to": "cook"
+        },
+        {
+          "english": "Show him the divorce papers.",
+          "answers": [
+            "離婚届を見せる。",
+            "修に離婚届を見せる。"
+          ],
+          "to": "papers"
+        }
+      ]
+    },
+    {
+      "id": "cook",
+      "text": [
+        "「俺が？」と修は驚いた。「料理なんて、一度もしたことがないよ。でも、そうだな……。一人になるなら、料理もしないとな」",
+        "「一人になるって、どういうこと？」",
+        "修は、黙って机の所に行った。そして、離婚届を持ってきた！",
+        "「先週、ペンを探している時に、机の中で見つけたんだ」と修は言った。",
+        "「知っていたのに、『明日の昼ご飯は何だ？』と聞いたの？」",
+        "「良子が話してくれるのを待っていたんだ。良子が離婚したいなら、俺は反対しないよ」",
+        "離婚届をよく見ると、修の名前も、もう書いてあった。"
+      ],
+      "english": [
+        "“Me?” said Osamu, surprised. “I've never cooked in my life. But yes, I suppose so… If I'm going to be on my own, I'll have to cook.”",
+        "“On your own? What do you mean?”",
+        "Without a word, Osamu went over to the desk. And he brought back the divorce papers!",
+        "“I found them in the desk last week, when I was looking for a pen,” said Osamu.",
+        "“You knew, and you still asked me, ‘What's for lunch tomorrow?’”",
+        "“I was waiting for you to talk to me. If you want a divorce, I won't stand in your way.”",
+        "When I looked closely at the divorce papers, Osamu's name was already on them too."
+      ],
+      "choices": [
+        {
+          "english": "Ask him what he wants to do.",
+          "answers": [
+            "あなたはどうしたいの？",
+            "修はどうしたいの？"
+          ],
+          "to": "wants"
+        },
+        {
+          "english": "Tell him you want a divorce.",
+          "answers": [
+            "離婚したいの。",
+            "私は離婚したい。"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "papers",
+      "text": [
+        "私は、机の中から離婚届を持ってきた。でも、修は驚いた顔をしなかった。",
+        "「先週、ペンを探している時に、机の中で見つけたんだ」と修は言った。",
+        "「知っていたのに、『明日の昼ご飯は何だ？』と聞いたの？」",
+        "「良子が話してくれるのを待っていたんだ。良子が離婚したいなら、俺は反対しないよ」",
+        "離婚届をよく見ると、修の名前も、もう書いてあった。"
+      ],
+      "english": [
+        "I brought the divorce papers from the desk. But Osamu didn't look surprised.",
+        "“I found them in the desk last week, when I was looking for a pen,” said Osamu.",
+        "“You knew, and you still asked me, ‘What's for lunch tomorrow?’”",
+        "“I was waiting for you to talk to me. If you want a divorce, I won't stand in your way.”",
+        "When I looked closely at the divorce papers, Osamu's name was already on them too."
+      ],
+      "choices": [
+        {
+          "english": "Ask him what he wants to do.",
+          "answers": [
+            "あなたはどうしたいの？",
+            "修はどうしたいの？"
+          ],
+          "to": "wants"
+        },
+        {
+          "english": "Tell him you want a divorce.",
+          "answers": [
+            "離婚したいの。",
+            "私は離婚したい。"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "修は、花をテーブルの上に置いて、静かに座った。",
+        "「離婚届のことだろう？　先週、ペンを探している時に、机の中で見つけたんだ」",
+        "私はとても驚いた。急いで、机の中から離婚届を持ってきた。",
+        "「先週から知っていたの？　毎日、普通に『おはよう』と言っていたのに！」",
+        "「良子が話してくれるのを待っていたんだ。良子が離婚したいなら、俺は反対しないよ」",
+        "離婚届をよく見ると、修の名前も、もう書いてあった。"
+      ],
+      "english": [
+        "Osamu put the flowers on the table, and quietly sat down.",
+        "“It's about the divorce papers, isn't it? I found them in the desk last week, when I was looking for a pen.”",
+        "I was very surprised. I hurried to get the divorce papers from the desk.",
+        "“You've known since last week? But you've been saying ‘good morning’ every day, just like normal!”",
+        "“I was waiting for you to talk to me. If you want a divorce, I won't stand in your way.”",
+        "When I looked closely at the divorce papers, Osamu's name was already on them too."
+      ],
+      "choices": [
+        {
+          "english": "Ask him what he wants to do.",
+          "answers": [
+            "あなたはどうしたいの？",
+            "修はどうしたいの？"
+          ],
+          "to": "wants"
+        },
+        {
+          "english": "Tell him you want a divorce.",
+          "answers": [
+            "離婚したいの。",
+            "私は離婚したい。"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "wants",
+      "text": [
+        "修は、しばらく黙っていた。",
+        "「良子のために、名前を書いた。でも、俺は離婚したくない」と修は言った。「仕事は大変だった。でも、家に帰ると、いつも良子がいてくれた。それが、俺の幸せだったんだ。良子のコロッケも、世界で一番好きだ」",
+        "「そんなこと、今まで一度も言わなかったでしょう」",
+        "「知ってると思ってたんだよ」",
+        "「コロッケのことは知ってたよ。でも、ほかのことは、全然知らなかった！」"
+      ],
+      "english": [
+        "Osamu said nothing for a while.",
+        "“I put my name on them for you. But I don't want a divorce,” said Osamu. “Work was hard. But when I got home, you were always there. That was my happiness. And your croquettes are my favourite thing in the world.”",
+        "“You've never once said that until now.”",
+        "“I thought you knew.”",
+        "“I knew about the croquettes. But I didn't know the rest at all!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you won't get divorced.",
+          "answers": [
+            "じゃあ、離婚しない。",
+            "離婚はしないよ。"
+          ],
+          "to": "end_year"
+        },
+        {
+          "english": "Tell him you still want a divorce.",
+          "answers": [
+            "それでも、離婚したいの。",
+            "それでも私は離婚したい。"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "「そうか……。どうしてだ？」と修が聞いた。",
+        "「海の近くの町に、友達の店があるの。私は、そこで働くことにしたの。それが、私の夢だから。でも、あなたは一度も聞いてくれなかった。私が何をしたいのかって」",
+        "修は、長い間、窓の外を見ていた。",
+        "「ごめん。その通りだ」と修は言った。「じゃあ、今、聞くよ。俺は、どうすればいい？」"
+      ],
+      "english": [
+        "“I see… Why?” asked Osamu.",
+        "“A friend of mine has a shop in a town by the sea. I've decided to work there. Because that's my dream. But you never once asked me what I wanted to do.”",
+        "Osamu looked out of the window for a long time.",
+        "“I'm sorry. You're right,” said Osamu. “Then I'm asking now. What should I do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you'll hand in the divorce papers tomorrow.",
+          "answers": [
+            "明日、離婚届を出すよ。",
+            "明日、離婚届を出すつもりだよ。"
+          ],
+          "to": "end_divorce"
+        },
+        {
+          "english": "Tell him you won't get divorced, but you'll go alone.",
+          "answers": [
+            "離婚はしない。でも、一人で行く。",
+            "離婚しないけど、一人で行くよ。"
+          ],
+          "to": "end_alone"
+        },
+        {
+          "english": "Tell him to come with you.",
+          "answers": [
+            "一緒に来て。",
+            "私と一緒に来て。"
+          ],
+          "to": "end_together"
+        }
+      ]
+    },
+    {
+      "id": "end_year",
+      "text": [
+        "「本当に？」と修が言った。",
+        "「うん。でも、明日からは、あなたも料理をしてね。それから、夏は、友達の店で働くからね。海の近くの店だよ」",
+        "「わかった」",
+        "次の日、修は初めてコロッケを作った。外は黒い。でも、中はまだ冷たい。",
+        "「おいしい？」と修が聞いた。",
+        "「ひどい」と私は言った。そして、二人で笑った。",
+        "離婚届は、今も机の中に入っている。でも、その上には、修の料理の本がある。"
+      ],
+      "english": [
+        "“Really?” said Osamu.",
+        "“Yes. But from tomorrow, you'll do some cooking too. And in the summer, I'm going to work in my friend's shop. It's by the sea.”",
+        "“All right.”",
+        "The next day, Osamu made croquettes for the first time. They're black on the outside. But they're still cold on the inside.",
+        "“Are they good?” asked Osamu.",
+        "“They're awful,” I said. And we both laughed.",
+        "The divorce papers are still in the desk. But on top of them is Osamu's cookery book."
+      ]
+    },
+    {
+      "id": "end_divorce",
+      "text": [
+        "次の朝、離婚届を出すために、二人で町を歩いた。朝、こんなにゆっくり二人で歩くのは、初めてだった。",
+        "その後で、一緒にコーヒーを飲んだ。",
+        "「今まで、ありがとう」と修が言った。",
+        "「私も、ありがとう。元気でね」と私は言った。",
+        "今、私は海の近くの町で、一人で暮らしている。友達の店は忙しい。でも、毎日が楽しい。",
+        "ある夜、修から電話があった。",
+        "「コロッケを作ったんだ。でも、味がひどいんだよ」",
+        "私は笑った。それから、電話でゆっくり教えてあげた。"
+      ],
+      "english": [
+        "The next morning, we walked through the town together to hand in the divorce papers. It was the first time we'd walked so slowly together in the morning.",
+        "Afterwards, we had a coffee together.",
+        "“Thank you for everything,” said Osamu.",
+        "“Thank you, too. Take care,” I said.",
+        "Now I live on my own in the town by the sea. My friend's shop is busy. But every day is fun.",
+        "One night, there was a call from Osamu.",
+        "“I made croquettes. But they taste awful.”",
+        "I laughed. Then I slowly talked him through it over the phone."
+      ]
+    },
+    {
+      "id": "end_alone",
+      "text": [
+        "「離婚しないで、一人で行くのか？」",
+        "「うん。私には、自分の時間が必要なの」",
+        "今、私は海の近くの町で、一人で暮らしている。毎日、友達の店で働いている。",
+        "毎週日曜日に、修が電車で店に来る。いつも同じ席に座って、コーヒーを飲む。そして、夕方の電車で帰る。",
+        "「あの男の人、毎週来るね。誰？」と、店によく来るおばあちゃんが聞いた。",
+        "「私の夫だよ」",
+        "今日は、修が小さな箱を持ってきた。中には、黒いコロッケが入っている。",
+        "「俺が作ったんだ」と修が言った。",
+        "私は、すぐに一つ食べた。",
+        "「おいしいよ」と私は言った。もちろん、嘘だ。"
+      ],
+      "english": [
+        "“You're going alone, without getting divorced?”",
+        "“Yes. I need time of my own.”",
+        "Now I live on my own in the town by the sea. I work in my friend's shop every day.",
+        "Every Sunday, Osamu comes to the shop by train. He always sits in the same seat and drinks coffee. Then he goes home on the evening train.",
+        "“That man comes every week. Who is he?” asked an old lady who often comes to the shop.",
+        "“He's my husband.”",
+        "Today, Osamu brought a small box. Inside, there are black croquettes.",
+        "“I made them,” said Osamu.",
+        "I ate one right away.",
+        "“It's good,” I said. A lie, of course."
+      ]
+    },
+    {
+      "id": "end_together",
+      "text": [
+        "「俺も行っていいのか？」と修は驚いた。",
+        "「いいよ。でも、あなたも働くんだよ」",
+        "夏に、私たちは海の近くの町に家を買った。修も、友達の店で働いている。コーヒーを入れるのは下手だ。でも、掃除はとても上手だ。",
+        "夕方になると、修は必ず言う。",
+        "「良子、もう帰ろう」",
+        "前は、いつも夜遅くまで、一人で修を待っていた。今は、毎日二人で家に帰る。",
+        "離婚届は、もうどこにもない。"
+      ],
+      "english": [
+        "“I can come too?” said Osamu, surprised.",
+        "“Yes. But you'll be working too.”",
+        "In the summer, we bought a house in the town by the sea. Osamu works in my friend's shop too. He's bad at making coffee. But he's very good at cleaning.",
+        "When evening comes, Osamu always says,",
+        "“Let's go home now, Ryoko.”",
+        "Before, I always waited for Osamu alone until late at night. Now we go home together every day.",
+        "The divorce papers are gone."
+      ]
+    }
+  ]
+}

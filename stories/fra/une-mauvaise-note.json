@@ -1,0 +1,402 @@
+{
+  "language": "fra",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "Une mauvaise note",
+  "title_english": "A Bad Mark",
+  "genre": "school",
+  "names": [
+    "Théo",
+    "Marchand",
+    "Domino",
+    "18",
+    "20"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "note"
+      ],
+      "english": "mark"
+    },
+    {
+      "forms": [
+        "mauvaise"
+      ],
+      "english": "bad"
+    },
+    {
+      "forms": [
+        "devoir",
+        "devoirs"
+      ],
+      "english": "homework"
+    },
+    {
+      "forms": [
+        "chien"
+      ],
+      "english": "dog"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Je suis professeur. L'école est finie pour aujourd'hui, et je suis tout seul. Puis monsieur Marchand, le père de Théo, arrive, très en colère. Théo, lui, est resté dans la voiture avec le chien.",
+        "— Quatre sur 20 ! me dit-il. Vous avez mis quatre à mon fils !",
+        "Voici le devoir : « Parle de quelqu'un que tu aimes. » Et Théo a écrit : « J'aime mon père. Il est beau, il est riche, et il a toujours raison. » C'est tout.",
+        "— Je suis désolé, monsieur, mais ce n'est pas très bien.",
+        "— Pas très bien ? Mais ça m'a pris toute la nuit !"
+      ],
+      "english": [
+        "I'm a teacher. School is over for today, and I'm all alone. Then Mr. Marchand, Théo's father, arrives, very angry. Théo has stayed in the car with the dog.",
+        "“Four out of 20!” he says to me. “You gave my son four!”",
+        "Here's the homework: “Talk about somebody you love.” And Théo wrote: “I love my father. He's handsome, he's rich, and he's always right.” That's all.",
+        "“I'm sorry, sir, but it isn't very good.”",
+        "“Not very good? But it took me all night!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he did this homework himself.",
+          "answers": [
+            "Vous avez fait ce devoir vous-même ?",
+            "Vous l'avez fait vous-même ?"
+          ],
+          "to": "admit"
+        },
+        {
+          "english": "Say that you want to talk to Théo.",
+          "answers": [
+            "Je veux parler à Théo.",
+            "Je voudrais parler à Théo."
+          ],
+          "to": "tells"
+        },
+        {
+          "english": "Ask him what mark he wants.",
+          "answers": [
+            "Quelle note vous voulez ?",
+            "Vous voulez quelle note ?"
+          ],
+          "to": "change"
+        }
+      ]
+    },
+    {
+      "id": "admit",
+      "text": [
+        "— Oui, bon, d'accord, me dit-il. C'est moi.",
+        "— Et pourquoi pas Théo ?",
+        "— Théo a fait un devoir, lui aussi. Mais il a écrit qu'il aime le chien ! Le chien, et pas moi ! Alors, je lui ai dit que ce n'était pas bien, et j'ai fait un autre devoir."
+      ],
+      "english": [
+        "“Yes, well, all right,” he says to me. “It was me.”",
+        "“And why not Théo?”",
+        "“Théo did a piece of homework too. But he wrote that he loves the dog! The dog, and not me! So I told him that it wasn't good, and I did another one.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he has time to talk with Théo.",
+          "answers": [
+            "Vous avez le temps de parler avec Théo ?",
+            "Vous avez le temps de parler à Théo ?"
+          ],
+          "to": "time"
+        },
+        {
+          "english": "Say that you want to read Théo's homework.",
+          "answers": [
+            "Je veux lire le devoir de Théo.",
+            "Je voudrais lire le devoir de Théo."
+          ],
+          "to": "comes"
+        }
+      ]
+    },
+    {
+      "id": "change",
+      "text": [
+        "— 18 ! me dit-il. Je l'ai très bien écrit, ce devoir, non ?",
+        "— Alors, c'est vous, et pas Théo ?",
+        "— Oui, c'est moi. Et alors ? Théo est petit. Moi, je fais ça beaucoup mieux que lui."
+      ],
+      "english": [
+        "“18!” he says to me. “I wrote this homework very well, didn't I?”",
+        "“So it was you, and not Théo?”",
+        "“Yes, it was me. So what? Théo is little. I do it much better than he does.”"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, he can have 18.",
+          "answers": [
+            "D'accord, vous avez 18.",
+            "D'accord, 18."
+          ],
+          "to": "end_tired"
+        },
+        {
+          "english": "Say that it's up to Théo to do his homework.",
+          "answers": [
+            "C'est à Théo de faire ses devoirs."
+          ],
+          "to": "dog"
+        }
+      ]
+    },
+    {
+      "id": "dog",
+      "text": [
+        "— Mais il a fait un devoir ! me dit monsieur Marchand. Il a écrit qu'il aime le chien ! Le chien, et pas moi ! Alors, je lui ai dit que ce n'était pas bien, et j'ai fait un autre devoir."
+      ],
+      "english": [
+        "“But he did do a piece of homework!” Mr. Marchand tells me. “He wrote that he loves the dog! The dog, and not me! So I told him that it wasn't good, and I did another one.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he has time to talk with Théo.",
+          "answers": [
+            "Vous avez le temps de parler avec Théo ?",
+            "Vous avez le temps de parler à Théo ?"
+          ],
+          "to": "time"
+        },
+        {
+          "english": "Say that you want to read Théo's homework.",
+          "answers": [
+            "Je veux lire le devoir de Théo.",
+            "Je voudrais lire le devoir de Théo."
+          ],
+          "to": "comes"
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "text": [
+        "— Pas vraiment, me dit-il. Je travaille tout le temps. Quand j'arrive à la maison, Théo est déjà au lit. Aujourd'hui, je suis là à cause de cette note, mais après, je dois aller au travail.",
+        "— Et la nuit, le chien, il est où ?",
+        "— Au lit, avec Théo. Ils sont toujours ensemble, ces deux-là.",
+        "Il n'est plus en colère.",
+        "— Le chien est toujours avec Théo, me dit-il, et moi, jamais. Je crois que je comprends."
+      ],
+      "english": [
+        "“Not really,” he tells me. “I work all the time. When I get home, Théo is already in bed. Today, I'm here because of this mark, but afterwards, I have to go to work.”",
+        "“And at night, where's the dog?”",
+        "“In bed, with Théo. They're always together, those two.”",
+        "He isn't angry any more.",
+        "“The dog is always with Théo,” he tells me, “and I never am. I think I understand.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he has to stay with Théo today.",
+          "answers": [
+            "Vous devez rester avec Théo aujourd'hui.",
+            "Il faut rester avec Théo aujourd'hui."
+          ],
+          "to": "end_home"
+        },
+        {
+          "english": "Say that you want to read Théo's homework.",
+          "answers": [
+            "Je veux lire le devoir de Théo.",
+            "Je voudrais lire le devoir de Théo."
+          ],
+          "to": "comes"
+        }
+      ]
+    },
+    {
+      "id": "comes",
+      "text": [
+        "— D'accord, me dit monsieur Marchand. Je vais lui dire de venir.",
+        "Une minute après, il est de retour avec son fils. Théo a toujours son devoir avec lui.",
+        "— Papa m'a dit que ce n'était pas bien, me dit-il."
+      ],
+      "english": [
+        "“All right,” Mr. Marchand says to me. “I'll go and tell him to come.”",
+        "A minute later, he's back with his son. Théo still has his homework with him.",
+        "“Dad told me that it wasn't good,” he tells me."
+      ],
+      "choices": [
+        {
+          "english": "Ask him to read his homework.",
+          "answers": [
+            "Tu peux nous lire ton devoir ?",
+            "Tu peux lire ton devoir, s'il te plaît ?"
+          ],
+          "to": "read"
+        },
+        {
+          "english": "Ask him why he talks about the dog.",
+          "answers": [
+            "Pourquoi tu parles du chien ?",
+            "Pourquoi le chien ?"
+          ],
+          "to": "reason"
+        }
+      ]
+    },
+    {
+      "id": "tells",
+      "text": [
+        "— D'accord, me dit monsieur Marchand. Je vais lui dire de venir.",
+        "Une minute après, il est de retour avec son fils.",
+        "— Ce devoir, dis-je à Théo, il est de toi ?",
+        "— Non, il est de papa. Moi, j'ai fait un autre devoir. J'ai écrit que j'aime Domino. C'est notre chien. Mais papa m'a dit que ce n'était pas bien.",
+        "— Il aime le chien ! me dit monsieur Marchand. Le chien, et pas moi !"
+      ],
+      "english": [
+        "“All right,” Mr. Marchand says to me. “I'll go and tell him to come.”",
+        "A minute later, he's back with his son.",
+        "“This homework,” I say to Théo, “is it yours?”",
+        "“No, it's Dad's. I did another one. I wrote that I love Domino. He's our dog. But Dad told me that it wasn't good.”",
+        "“He loves the dog!” Mr. Marchand tells me. “The dog, and not me!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Théo to read his homework.",
+          "answers": [
+            "Tu peux nous lire ton devoir ?",
+            "Tu peux lire ton devoir, s'il te plaît ?"
+          ],
+          "to": "read"
+        },
+        {
+          "english": "Ask Théo why he talks about the dog.",
+          "answers": [
+            "Pourquoi tu parles du chien ?",
+            "Pourquoi le chien ?"
+          ],
+          "to": "reason"
+        }
+      ]
+    },
+    {
+      "id": "reason",
+      "text": [
+        "— Parce qu'il est toujours avec moi, me dit Théo. Papa, lui, il n'est jamais à la maison.",
+        "— Mais je travaille pour toi ! dit son père.",
+        "— Je sais, papa. Mais tu n'as jamais le temps de jouer."
+      ],
+      "english": [
+        "“Because he's always with me,” Théo tells me. “Dad is never at home.”",
+        "“But I work for you!” says his father.",
+        "“I know, Dad. But you never have time to play.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Théo to read his homework.",
+          "answers": [
+            "Tu peux nous lire ton devoir ?",
+            "Tu peux lire ton devoir, s'il te plaît ?"
+          ],
+          "to": "read"
+        },
+        {
+          "english": "Tell Mr. Marchand that he has to stay with Théo today.",
+          "answers": [
+            "Vous devez rester avec Théo aujourd'hui.",
+            "Il faut rester avec Théo aujourd'hui."
+          ],
+          "to": "end_home"
+        }
+      ]
+    },
+    {
+      "id": "read",
+      "text": [
+        "Voici ce que Théo a écrit :",
+        "« J'aime Domino, notre chien. Après l'école, il est toujours très heureux de me voir. La nuit, il a peur, alors il vient dormir avec moi. J'aime papa aussi. Mais je ne peux pas parler de papa, parce que je ne sais pas ce qu'il fait toute la journée. »",
+        "— Tu parles de moi aussi ! dit monsieur Marchand à son fils. J'aurais dû tout lire. C'est beaucoup mieux que mon devoir."
+      ],
+      "english": [
+        "Here's what Théo wrote:",
+        "“I love Domino, our dog. After school, he's always very happy to see me. At night, he's scared, so he comes to sleep with me. I love Dad too. But I can't talk about Dad, because I don't know what he does all day.”",
+        "“You talk about me too!” Mr. Marchand says to his son. “I should have read it all. It's much better than my homework.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Théo that he has 18.",
+          "answers": [
+            "Tu as 18, Théo.",
+            "Théo, tu as 18."
+          ],
+          "to": "end_eighteen"
+        },
+        {
+          "english": "Tell Mr. Marchand that he has to do another assignment, about Théo.",
+          "answers": [
+            "Vous devez faire un autre devoir, sur Théo.",
+            "Vous devez faire un devoir sur Théo."
+          ],
+          "to": "end_father"
+        }
+      ]
+    },
+    {
+      "id": "end_tired",
+      "text": [
+        "Après ça, Théo a toujours 18, et je sais bien qui fait ses devoirs.",
+        "Mais un jour, monsieur Marchand est de retour. Il a l'air malade.",
+        "— À l'école, il y a trop de devoirs ! me dit-il. Je travaille toute la journée, et la nuit, je fais des devoirs. Je suis fatigué !",
+        "— Et Théo, qu'est-ce qu'il fait ?",
+        "— Lui ? Il est dehors, en train de jouer avec le chien !"
+      ],
+      "english": [
+        "After that, Théo always gets 18, and I know very well who does his homework.",
+        "But one day, Mr. Marchand is back. He looks ill.",
+        "“There's too much homework at school!” he tells me. “I work all day, and at night, I do homework. I'm tired!”",
+        "“And Théo, what's he doing?”",
+        "“Him? He's outside, playing with the dog!”"
+      ]
+    },
+    {
+      "id": "end_home",
+      "text": [
+        "— Aujourd'hui ? me dit-il. Mais je dois aller au travail !",
+        "Puis il appelle son chef.",
+        "— Je ne peux pas venir. Je suis avec mon fils.",
+        "Une semaine après, il y a un nouveau devoir. Il faut parler d'un moment important.",
+        "Théo a écrit : « Un jour, papa est resté avec moi après l'école. On était dehors avec Domino, notre chien, et papa est tombé dans l'eau. J'étais très heureux. »"
+      ],
+      "english": [
+        "“Today?” he says to me. “But I have to go to work!”",
+        "Then he calls his boss.",
+        "“I can't come. I'm with my son.”",
+        "A week later, there's new homework. They have to talk about an important moment.",
+        "Théo wrote: “One day, Dad stayed with me after school. We were outside with Domino, our dog, and Dad fell in the water. I was very happy.”"
+      ]
+    },
+    {
+      "id": "end_eighteen",
+      "text": [
+        "— 18 ! dit Théo. Tu as vu, papa ?",
+        "— Oui. Et moi, j'ai toujours quatre, dit monsieur Marchand.",
+        "— C'est pas mal, papa. Et si tu veux, je peux t'aider."
+      ],
+      "english": [
+        "“18!” says Théo. “Did you see, Dad?”",
+        "“Yes. And I still have four,” says Mr. Marchand.",
+        "“That's not bad, Dad. And if you want, I can help you.”"
+      ]
+    },
+    {
+      "id": "end_father",
+      "text": [
+        "— Un devoir ? me dit-il. Moi ?",
+        "— Oui, vous. Et cette fois, il faut parler de quelqu'un d'autre, pas de vous.",
+        "Une semaine après, il est de retour avec son devoir.",
+        "Il a écrit : « J'aime mon fils. Il veut être docteur. Il a peur de l'eau. Il aime chanter, mais pas quand on le regarde. C'est lui qui me l'a dit. »",
+        "— Alors ? me dit-il. J'ai combien ?"
+      ],
+      "english": [
+        "“Homework?” he says to me. “Me?”",
+        "“Yes, you. And this time, you have to talk about somebody else, not about yourself.”",
+        "A week later, he's back with his homework.",
+        "He wrote: “I love my son. He wants to be a doctor. He's afraid of water. He likes singing, but not when people are looking at him. He's the one who told me.”",
+        "“So?” he says to me. “What did I get?”"
+      ]
+    }
+  ]
+}

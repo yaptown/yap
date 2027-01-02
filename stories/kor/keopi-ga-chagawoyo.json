@@ -1,0 +1,770 @@
+{
+  "language": "kor",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "커피가 차가워요",
+  "title_english": "The Coffee Is Cold",
+  "genre": "spy comedy",
+  "names": [
+    "창민"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "암호"
+      ],
+      "english": "password"
+    },
+    {
+      "forms": [
+        "만들어요",
+        "만들게요"
+      ],
+      "english": "make"
+    },
+    {
+      "forms": [
+        "차가워요"
+      ],
+      "english": "is cold"
+    },
+    {
+      "forms": [
+        "맛있어요"
+      ],
+      "english": "is delicious"
+    },
+    {
+      "forms": [
+        "마셔",
+        "마셔요"
+      ],
+      "english": "drink"
+    },
+    {
+      "forms": [
+        "누구세요"
+      ],
+      "english": "who are you? (polite)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "나는 지금 커피집에 있어요. 오늘은 커피집에 사람이 정말 많이 왔어요. 그래서 어떤 남자가 내 앞에 앉아요. 나는 이 남자를 몰라요.",
+        "나는 내 커피를 조금 마셔 봐요. 아, 정말 차가워요! 그래서 나는 그 남자한테 그냥 이렇게 말해요.",
+        "“여기 커피가 차가워요.”",
+        "남자가 나를 봐요. “지금 뭐라고 했어요?”"
+      ],
+      "english": [
+        "I’m in a coffee shop. A whole lot of people have come to the coffee shop today. So a man sits down in front of me. I don’t know this man.",
+        "I try a little of my coffee. Oh, it’s really cold! So I just say to the man:",
+        "“The coffee here is cold.”",
+        "The man looks at me. “What did you just say?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him again that the coffee is cold.",
+          "answers": [
+            "커피가 차가워요.",
+            "여기 커피가 차가워요.",
+            "커피가 차가워요, 라고 했어요."
+          ],
+          "to": "again"
+        },
+        {
+          "english": "Tell him that it’s nothing.",
+          "answers": [
+            "아무것도 아니에요.",
+            "아니에요, 아무것도 아니에요."
+          ],
+          "to": "never"
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "text": [
+        "“역시! ‘커피가 차가워요.’ 그게 우리 암호예요!”",
+        "“암호요?”",
+        "“네. 저는 창민이에요. 아, 안 돼! 우리는 이름을 말 안 해요. 죄송해요. 저는 오늘부터 이 일을 해요.”",
+        "그리고 창민 씨가 나한테 가방을 보여 줘요. “자, 이 가방이에요. 빨리요!”"
+      ],
+      "english": [
+        "“I knew it! ‘The coffee is cold.’ That’s our password!”",
+        "“Password?”",
+        "“Yes. I’m Changmin. Oh no! We don’t tell people our names. Sorry. Today is my first day in this job.”",
+        "And Changmin shows me a bag. “Here, this is the bag. Quick!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to give you the bag.",
+          "answers": [
+            "가방을 주세요.",
+            "네, 가방 주세요.",
+            "그 가방을 주세요."
+          ],
+          "to": "take"
+        },
+        {
+          "english": "Tell him that you’re just a customer.",
+          "answers": [
+            "저는 그냥 손님이에요.",
+            "아니에요, 저는 그냥 손님이에요.",
+            "전 그냥 손님이에요."
+          ],
+          "to": "customer"
+        }
+      ]
+    },
+    {
+      "id": "never",
+      "text": [
+        "“아니에요! 방금 ‘커피가 차가워요’라고 했어요. 그게 우리 암호예요!”",
+        "“암호요?”",
+        "“네. 저는 창민이에요. 아, 안 돼! 우리는 이름을 말 안 해요. 죄송해요. 저는 오늘부터 이 일을 해요.”",
+        "그리고 창민 씨가 나한테 가방을 보여 줘요. “자, 이 가방이에요. 빨리요!”"
+      ],
+      "english": [
+        "“No! You just said, ‘The coffee is cold.’ That’s our password!”",
+        "“Password?”",
+        "“Yes. I’m Changmin. Oh no! We don’t tell people our names. Sorry. Today is my first day in this job.”",
+        "And Changmin shows me a bag. “Here, this is the bag. Quick!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to give you the bag.",
+          "answers": [
+            "가방을 주세요.",
+            "네, 가방 주세요.",
+            "그 가방을 주세요."
+          ],
+          "to": "take"
+        },
+        {
+          "english": "Tell him that you’re just a customer.",
+          "answers": [
+            "저는 그냥 손님이에요.",
+            "아니에요, 저는 그냥 손님이에요.",
+            "전 그냥 손님이에요."
+          ],
+          "to": "customer"
+        }
+      ]
+    },
+    {
+      "id": "take",
+      "text": [
+        "이제 가방이 나한테 있어요. “가방 안에 뭐가 있어요?”",
+        "“우리 사람들 사진이요.” 창민 씨가 말해요. “다 이 커피집에 있어요. 저 아저씨도, 저 여자도 우리 사람이에요. 다른 사람들은 진짜 손님이에요.”",
+        "“진짜 손님이요?”",
+        "“네. 여기는 진짜 커피집이 아니에요. 그런데 손님이 매일 와요! 우리는 커피를 잘 못 만들어요. 그래서 커피가 항상 차가워요.”",
+        "“손님이 그 사진을 보면 안 돼요. 절대 안 돼요!”",
+        "하지만 나는 진짜 손님이에요!"
+      ],
+      "english": [
+        "Now I have the bag. “What’s in the bag?”",
+        "“Photos of our people,” says Changmin. “They’re all in this coffee shop. That man and that woman are our people. The others are real customers.”",
+        "“Real customers?”",
+        "“Yes. This isn’t a real coffee shop. But customers come every day! We aren’t good at making coffee. That’s why the coffee is always cold.”",
+        "“The customers mustn’t see those photos. They absolutely mustn’t!”",
+        "But I’m a real customer!"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you’re just a customer.",
+          "answers": [
+            "저는 그냥 손님이에요.",
+            "사실 저는 그냥 손님이에요.",
+            "전 그냥 손님이에요."
+          ],
+          "to": "customer2"
+        },
+        {
+          "english": "Leave the coffee shop with the bag.",
+          "answers": [
+            "가방을 갖고 나가요.",
+            "그냥 가방을 갖고 나가요.",
+            "가방을 갖고 커피집에서 나가요."
+          ],
+          "to": "out"
+        }
+      ]
+    },
+    {
+      "id": "customer",
+      "text": [
+        "“네, 네. 알아요. 우리는 다 그렇게 말해요.”",
+        "“아니에요, 진짜예요! 이 커피 좀 마셔 봐요.”",
+        "창민 씨가 내 커피를 마셔 봐요. “아, 정말 차가워요! 그래서 그 말을 했어요? 그럼 진짜 손님이에요?”",
+        "“네!”",
+        "“어떡해! 벌써 암호를 알아요! 그럼 그냥 다 말해 줄게요. 사실 여기는 진짜 커피집이 아니에요. 그래서 커피가 항상 차가워요. 우리는 커피를 잘 못 만들어요.”",
+        "“가방 안에는 우리 사람들 사진이 있어요. 다른 사람이 그걸 보면 안 돼요. 저는 이 가방을 어떤 사람한테 꼭 줘야 해요. 그런데 그 사람을 본 적이 없어요. 암호만 알아요.”",
+        "그때 우리 뒤에 있는 할머니가 말해요. “여기요! 커피가 차가워요!”",
+        "창민 씨가 나를 봐요. “저 할머니예요? 아니면 저 할머니도 그냥 손님이에요?”"
+      ],
+      "english": [
+        "“Yes, yes, I know. That’s what we all say.”",
+        "“No, it’s true! Try this coffee.”",
+        "Changmin tries my coffee. “Oh, it really is cold! Is that why you said it? Then you’re a real customer?”",
+        "“Yes!”",
+        "“Oh no! You already know the password! Then I’ll just tell you everything. The truth is, this isn’t a real coffee shop. That’s why the coffee is always cold. We aren’t good at making coffee.”",
+        "“In the bag there are photos of our people. Other people mustn’t see them. I have to give this bag to someone. But I’ve never seen that person. I only know the password.”",
+        "Just then a grandma sitting behind us says, “Excuse me! The coffee is cold!”",
+        "Changmin looks at me. “Is it that grandma? Or is she just a customer, too?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to give the grandma the bag.",
+          "answers": [
+            "할머니한테 가방을 주세요.",
+            "저 할머니한테 가방을 주세요.",
+            "가방을 할머니한테 주세요."
+          ],
+          "to": "panic"
+        },
+        {
+          "english": "Tell him that you’ll talk to the grandma first.",
+          "answers": [
+            "제가 먼저 할머니랑 얘기할게요.",
+            "먼저 제가 할머니랑 얘기할게요.",
+            "제가 할머니랑 먼저 얘기할게요."
+          ],
+          "to": "woman"
+        },
+        {
+          "english": "Tell him that this password isn’t good.",
+          "answers": [
+            "이 암호는 안 좋아요.",
+            "이건 좋은 암호가 아니에요.",
+            "그 암호는 안 좋아요."
+          ],
+          "to": "newpw"
+        }
+      ]
+    },
+    {
+      "id": "customer2",
+      "text": [
+        "“네? 진짜 손님이요? 어떡해! 저는 사진 얘기도 다 했어요!”",
+        "나는 창민 씨한테 가방을 줘요.",
+        "“저는 이 가방을 어떤 사람한테 꼭 줘야 해요. 그런데 그 사람을 본 적이 없어요. 암호만 알아요.”",
+        "그때 우리 뒤에 있는 할머니가 말해요. “여기요! 커피가 차가워요!”",
+        "창민 씨가 나를 봐요. “저 할머니예요? 아니면 저 할머니도 그냥 손님이에요?”"
+      ],
+      "english": [
+        "“What? A real customer? Oh no! I even told you all about the photos!”",
+        "I give Changmin the bag.",
+        "“I have to give this bag to someone. But I’ve never seen that person. I only know the password.”",
+        "Just then a grandma sitting behind us says, “Excuse me! The coffee is cold!”",
+        "Changmin looks at me. “Is it that grandma? Or is she just a customer, too?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to give the grandma the bag.",
+          "answers": [
+            "할머니한테 가방을 주세요.",
+            "저 할머니한테 가방을 주세요.",
+            "가방을 할머니한테 주세요."
+          ],
+          "to": "panic"
+        },
+        {
+          "english": "Tell him that you’ll talk to the grandma first.",
+          "answers": [
+            "제가 먼저 할머니랑 얘기할게요.",
+            "먼저 제가 할머니랑 얘기할게요.",
+            "제가 할머니랑 먼저 얘기할게요."
+          ],
+          "to": "woman"
+        },
+        {
+          "english": "Tell him that this password isn’t good.",
+          "answers": [
+            "이 암호는 안 좋아요.",
+            "이건 좋은 암호가 아니에요.",
+            "그 암호는 안 좋아요."
+          ],
+          "to": "newpw"
+        }
+      ]
+    },
+    {
+      "id": "panic",
+      "text": [
+        "창민 씨가 할머니한테 가방을 줘요. “이게 뭐야? 이거 내 가방 아니야.” 할머니가 말해요. 할머니도 그냥 손님이에요!",
+        "그런데 할머니는 벌써 가방 안을 보고 있어요. “어? 사진이네! 이거 저기 저 아저씨 아니야? 이 사진은 저 여자야! 다들 와서 이 사진 좀 봐요!”",
+        "이제 손님이 다들 와서 사진을 봐요. 그 아저씨는 빨리 나가요. 그 여자도 빨리 나가요.",
+        "“저는 오늘부터 이 일을 해요.” 창민 씨가 말해요. “그런데 이제는 이 일을 못 할 것 같아요.”",
+        "“그런데 내 커피는?” 할머니가 말해요. “아직도 차가워요!”"
+      ],
+      "english": [
+        "Changmin gives the grandma the bag. “What’s this? This isn’t my bag,” says the grandma. She’s just a customer, too!",
+        "But the grandma is already looking inside the bag. “Oh? Photos! Isn’t this that man over there? And this photo is that woman! Everybody, come and look at these photos!”",
+        "Now all the customers come and look at the photos. The man leaves quickly. The woman leaves quickly, too.",
+        "“I only started this job today,” says Changmin. “But I don’t think I can do it any more.”",
+        "“And what about my coffee?” says the grandma. “It’s still cold!”"
+      ]
+    },
+    {
+      "id": "woman",
+      "text": [
+        "나는 할머니한테 가요. “혹시 저 가방이 할머니 거예요?”",
+        "“아니야. 난 그냥 커피 때문에 왔어. 그런데 여기 커피는 왜 이래?” 할머니도 그냥 손님이에요.",
+        "나는 다시 창민 씨한테 가요. 그때 어떤 여자가 와서 우리 뒤에 앉아요. 그 여자는 커피가 없어요. 물도 없어요. 그런데 이렇게 말해요. “커피가 차가워요.”",
+        "창민 씨가 나를 봐요. “저 여자예요? 아니면 또 손님이에요?”"
+      ],
+      "english": [
+        "I go to the grandma. “Is that bag yours, by any chance?”",
+        "“No. I just came for the coffee. But what’s wrong with the coffee here?” The grandma is just a customer, too.",
+        "I go back to Changmin. Just then a woman comes and sits down behind us. She has no coffee. She has no water either. But she says, “The coffee is cold.”",
+        "Changmin looks at me. “Is it that woman? Or is it another customer?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him it’s her: she has no coffee.",
+          "answers": [
+            "저 여자예요. 커피가 없어요.",
+            "저 사람이에요. 커피가 없어요.",
+            "저 사람이에요. 저 사람은 커피가 없어요."
+          ],
+          "to": "right"
+        },
+        {
+          "english": "Tell him that she’s just a customer, too.",
+          "answers": [
+            "저 여자도 그냥 손님이에요.",
+            "저 사람도 그냥 손님이에요.",
+            "저 여자도 손님이에요."
+          ],
+          "to": "wrong"
+        }
+      ]
+    },
+    {
+      "id": "right",
+      "text": [
+        "“정말 커피가 없어요! 그럼 그건 암호예요!” 창민 씨는 바로 여자한테 가방을 줘요.",
+        "“고마워요.” 여자가 말해요. “그런데 이 사람은 누구예요?”",
+        "“진짜 손님이에요. 그런데 우리 일을 다 알아요.”",
+        "여자가 나를 봐요. “그럼 이제 어떻게 하고 싶어요?”"
+      ],
+      "english": [
+        "“She really has no coffee! Then that was the password!” Changmin gives the woman the bag right away.",
+        "“Thank you,” says the woman. “But who is this?”",
+        "“A real customer. But one who knows all about our work.”",
+        "The woman looks at me. “So what do you want to do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want to work with them, too.",
+          "answers": [
+            "저도 같이 일하고 싶어요.",
+            "저도 여기서 일하고 싶어요.",
+            "저도 이 일을 하고 싶어요."
+          ],
+          "to": "job"
+        },
+        {
+          "english": "Tell her that you’ll make the coffee here.",
+          "answers": [
+            "여기 커피는 제가 만들게요.",
+            "제가 여기 커피를 만들게요.",
+            "커피는 제가 만들게요."
+          ],
+          "to": "coffee"
+        },
+        {
+          "english": "Tell her that you’re just going home.",
+          "answers": [
+            "저는 그냥 집에 갈게요.",
+            "저는 집에 갈게요.",
+            "그냥 집에 갈게요."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "wrong",
+      "text": [
+        "“네, 그럼 우리는 더 기다려야 해요.”",
+        "그런데 여자는 우리를 보고 다시 말해요. “커피가 차가워요. 정말, 정말 차가워요!”",
+        "“네, 네. 알아요. 죄송해요.” 창민 씨가 말해요.",
+        "여자가 일어나요. 그리고 문으로 가요."
+      ],
+      "english": [
+        "“OK, then we have to wait some more.”",
+        "But the woman looks at us and says again, “The coffee is cold. Really, really cold!”",
+        "“Yes, yes. I know. I’m sorry,” says Changmin.",
+        "The woman gets up. And she goes to the door."
+      ],
+      "choices": [
+        {
+          "english": "Tell him: wait, that woman has no coffee!",
+          "answers": [
+            "잠깐만요! 저 여자는 커피가 없어요!",
+            "잠깐만요, 저 사람은 커피가 없어요!",
+            "잠깐만요! 저 사람 커피가 없어요!"
+          ],
+          "to": "stop"
+        },
+        {
+          "english": "Tell him it’s OK: she’s just a customer.",
+          "answers": [
+            "괜찮아요. 그냥 손님이에요.",
+            "괜찮아요. 저 여자는 그냥 손님이에요.",
+            "괜찮아요, 그냥 손님이에요."
+          ],
+          "to": "fail"
+        }
+      ]
+    },
+    {
+      "id": "stop",
+      "text": [
+        "“네? 정말 커피가 없어요! 그럼 그건 암호예요!”",
+        "창민 씨가 빨리 여자한테 가요. “잠깐만요! 이 가방이요!”",
+        "“이제 알았어요? 저는 그 말을 계속 했어요!” 여자가 말해요. “그런데 이 사람은 누구예요?”",
+        "“진짜 손님이에요. 그런데 우리 일을 다 알아요.”",
+        "여자가 나를 봐요. “그럼 이제 어떻게 하고 싶어요?”"
+      ],
+      "english": [
+        "“What? She really has no coffee! Then that was the password!”",
+        "Changmin quickly goes to the woman. “Wait! This bag!”",
+        "“Now you get it? I kept saying it!” says the woman. “But who is this?”",
+        "“A real customer. But one who knows all about our work.”",
+        "The woman looks at me. “So what do you want to do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want to work with them, too.",
+          "answers": [
+            "저도 같이 일하고 싶어요.",
+            "저도 여기서 일하고 싶어요.",
+            "저도 이 일을 하고 싶어요."
+          ],
+          "to": "job"
+        },
+        {
+          "english": "Tell her that you’ll make the coffee here.",
+          "answers": [
+            "여기 커피는 제가 만들게요.",
+            "제가 여기 커피를 만들게요.",
+            "커피는 제가 만들게요."
+          ],
+          "to": "coffee"
+        },
+        {
+          "english": "Tell her that you’re just going home.",
+          "answers": [
+            "저는 그냥 집에 갈게요.",
+            "저는 집에 갈게요.",
+            "그냥 집에 갈게요."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "fail",
+      "text": [
+        "여자가 나가요. 그리고 곧 창민 씨한테 전화가 와요.",
+        "“가방은 어디 있어? 우리 사람이 거기 갔어! 그런데 네가 ‘죄송해요’라고 했어!”",
+        "“그 여자가 우리 사람이었어요!” 창민 씨가 나한테 말해요. “그 여자는 커피가 없었어요!”",
+        "우리는 계속 커피집에 앉아 있어요. 어떤 손님이 와서 말해요. “커피가 차가워요.” 또 다른 손님이 와요. “커피가 차가워요.”",
+        "다들 커피가 있어요. 그 여자는 다시 안 와요."
+      ],
+      "english": [
+        "The woman leaves. And soon Changmin gets a phone call.",
+        "“Where’s the bag? Our agent went there! And you said, ‘I’m sorry’!”",
+        "“That woman was one of our people!” Changmin says to me. “She had no coffee!”",
+        "We go on sitting in the coffee shop. A customer comes and says, “The coffee is cold.” Another customer comes. “The coffee is cold.”",
+        "They all have coffee. The woman doesn’t come back."
+      ]
+    },
+    {
+      "id": "newpw",
+      "text": [
+        "“왜요? 정말 좋은 암호예요!”",
+        "“여기 커피는 항상 차가워요. 그래서 손님이 다 그 말을 해요.”",
+        "“아! 그래서 저 할머니도 그 말을 했어요!” 창민 씨가 바로 전화를 해요. “저예요. 우리 암호가 안 좋아요. 네, 다른 암호요. 네, 그럼 내일이요.”",
+        "그리고 창민 씨가 나를 봐요. “우리 사람은 내일 와요. 그런데 다른 암호가 있어야 해요. 어떤 말이 좋아요?”"
+      ],
+      "english": [
+        "“Why? It’s a really good password!”",
+        "“The coffee here is always cold. So all the customers say that.”",
+        "“Ah! So that’s why that grandma said it, too!” Changmin makes a phone call right away. “It’s me. Our password isn’t good. Yes, another password. Yes, tomorrow then.”",
+        "And Changmin looks at me. “Our agent is coming tomorrow. But we need another password. What would be good?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that ‘The coffee is delicious’ would be good.",
+          "answers": [
+            "'커피가 맛있어요'가 좋아요.",
+            "'커피가 맛있어요'는 어때요?",
+            "커피가 맛있어요."
+          ],
+          "to": "delicious"
+        },
+        {
+          "english": "Tell him that you’ll make the coffee here.",
+          "answers": [
+            "여기 커피는 제가 만들게요.",
+            "제가 여기 커피를 만들게요.",
+            "커피는 제가 만들게요."
+          ],
+          "to": "coffee"
+        }
+      ]
+    },
+    {
+      "id": "delicious",
+      "text": [
+        "“‘커피가 맛있어요’요? 여기서는 아무도 그 말을 안 해요! 정말 좋은 암호예요!”",
+        "다음 날, 나는 다시 그 커피집에 가요. 창민 씨가 가방을 갖고 앉아 있어요.",
+        "어떤 여자가 와서 커피를 마셔 봐요. 여자는 기분이 정말 안 좋아 보여요. 그래도 이렇게 말해요.",
+        "“커피가… 아주 맛있어요.”",
+        "“이 사람이에요!” 창민 씨가 바로 여자한테 가방을 줘요. 그리고 나한테 커피를 하나 줘요. “정말 고마워요! 커피 돈은 괜찮아요.”",
+        "물론 그 커피도 차가워요."
+      ],
+      "english": [
+        "“‘The coffee is delicious’? Nobody ever says that here! It’s a really good password!”",
+        "The next day, I go to that coffee shop again. Changmin is sitting there with the bag.",
+        "A woman comes and tries the coffee. She looks really unhappy. But she says:",
+        "“The coffee is… very delicious.”",
+        "“That’s the one!” Changmin gives the woman the bag right away. And he gives me a coffee. “Thank you so much! No need to pay for the coffee.”",
+        "Of course, that coffee is cold, too."
+      ]
+    },
+    {
+      "id": "out",
+      "text": [
+        "나는 커피집에서 나와요. 그런데 문 앞에 어떤 여자가 있어요.",
+        "여자가 가방을 봐요. 그리고 나한테 말해요. “커피가 차가워요.”",
+        "“네? 하지만 커피가 없어요.”",
+        "“네, 저는 커피가 없어요. 그래도 그 말을 했어요. 그럼 그건 암호예요! 저는 그 가방 때문에 왔어요. 그런데 누구세요? 왜 그 가방을 갖고 있어요?”"
+      ],
+      "english": [
+        "I come out of the coffee shop. But there’s a woman in front of the door.",
+        "The woman looks at the bag. And she says to me, “The coffee is cold.”",
+        "“What? But you don’t have any coffee.”",
+        "“No, I have no coffee. But I said it anyway. So it’s the password! I came for that bag. But who are you? Why do you have that bag?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you’re just a customer.",
+          "answers": [
+            "저는 그냥 손님이에요.",
+            "사실 저는 그냥 손님이에요.",
+            "전 그냥 손님이에요."
+          ],
+          "to": "give"
+        },
+        {
+          "english": "Tell her that this is your bag.",
+          "answers": [
+            "이건 제 가방이에요.",
+            "이거 제 가방이에요.",
+            "이 가방은 제 거예요."
+          ],
+          "to": "mine"
+        }
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "“그래요? 그럼 가방 안에 뭐가 있어요?”",
+        "“우리 사람들 사진이요.”",
+        "“우리 사람들이요? 그럼 우리 사람이에요? 그런데 여기서 본 적이 없어요. 언제부터 이 일을 했어요?”"
+      ],
+      "english": [
+        "“Really? Then what’s in the bag?”",
+        "“Photos of our people.”",
+        "“Our people? So you’re one of us? But I’ve never seen you here. Since when have you been doing this job?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you started today.",
+          "answers": [
+            "오늘부터 해요.",
+            "오늘부터 이 일을 해요.",
+            "저는 오늘부터 해요."
+          ],
+          "to": "job2"
+        },
+        {
+          "english": "Tell her the truth: you’re just a customer.",
+          "answers": [
+            "사실 저는 그냥 손님이에요.",
+            "사실은 그냥 손님이에요.",
+            "저는 그냥 손님이에요."
+          ],
+          "to": "give2"
+        }
+      ]
+    },
+    {
+      "id": "give",
+      "text": [
+        "나는 여자한테 가방을 줘요. “저는 안에서 어떤 남자한테 ‘커피가 차가워요’라고 했어요. 커피가 진짜 차가워요! 그래서 이 가방이 저한테 있어요.”",
+        "우리는 같이 커피집에 들어가요. 여자가 창민 씨한테 말해요. “이 사람은 그냥 손님이에요!”",
+        "“네? 어떡해!” 창민 씨가 말해요. “그럼 손님이 이제 우리 일을 다 알아요!”",
+        "여자가 나를 봐요. “그럼 이제 어떻게 하고 싶어요?”"
+      ],
+      "english": [
+        "I give the woman the bag. “In there I said to a man, ‘The coffee is cold.’ It really is cold! That’s why I have this bag.”",
+        "We go into the coffee shop together. The woman says to Changmin, “This is just a customer!”",
+        "“What? Oh no!” says Changmin. “Then a customer knows all about our work now!”",
+        "The woman looks at me. “So what do you want to do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want to work with them, too.",
+          "answers": [
+            "저도 같이 일하고 싶어요.",
+            "저도 여기서 일하고 싶어요.",
+            "저도 이 일을 하고 싶어요."
+          ],
+          "to": "job"
+        },
+        {
+          "english": "Tell her that you’ll make the coffee here.",
+          "answers": [
+            "여기 커피는 제가 만들게요.",
+            "제가 여기 커피를 만들게요.",
+            "커피는 제가 만들게요."
+          ],
+          "to": "coffee"
+        },
+        {
+          "english": "Tell her that you’re just going home.",
+          "answers": [
+            "저는 그냥 집에 갈게요.",
+            "저는 집에 갈게요.",
+            "그냥 집에 갈게요."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "give2",
+      "text": [
+        "“네? 그런데 왜 ‘제 가방이에요’라고 했어요?”",
+        "“죄송해요. 거짓말이었어요.”",
+        "나는 여자한테 가방을 줘요. “저는 안에서 어떤 남자한테 ‘커피가 차가워요’라고 했어요. 커피가 진짜 차가워요! 그래서 이 가방이 저한테 있어요.”",
+        "우리는 같이 커피집에 들어가요. 여자가 창민 씨한테 말해요. “이 사람은 그냥 손님이에요!”",
+        "“네? 어떡해!” 창민 씨가 말해요. “그럼 손님이 이제 우리 일을 다 알아요!”",
+        "여자가 나를 봐요. “그럼 이제 어떻게 하고 싶어요?”"
+      ],
+      "english": [
+        "“What? Then why did you say, ‘It’s my bag’?”",
+        "“I’m sorry. That was a lie.”",
+        "I give the woman the bag. “In there I said to a man, ‘The coffee is cold.’ It really is cold! That’s why I have this bag.”",
+        "We go into the coffee shop together. The woman says to Changmin, “This is just a customer!”",
+        "“What? Oh no!” says Changmin. “Then a customer knows all about our work now!”",
+        "The woman looks at me. “So what do you want to do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want to work with them, too.",
+          "answers": [
+            "저도 같이 일하고 싶어요.",
+            "저도 여기서 일하고 싶어요.",
+            "저도 이 일을 하고 싶어요."
+          ],
+          "to": "job"
+        },
+        {
+          "english": "Tell her that you’ll make the coffee here.",
+          "answers": [
+            "여기 커피는 제가 만들게요.",
+            "제가 여기 커피를 만들게요.",
+            "커피는 제가 만들게요."
+          ],
+          "to": "coffee"
+        },
+        {
+          "english": "Tell her that you’re just going home.",
+          "answers": [
+            "저는 그냥 집에 갈게요.",
+            "저는 집에 갈게요.",
+            "그냥 집에 갈게요."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "job",
+      "text": [
+        "“좋아요! 오늘부터 우리 사람이에요.” 여자가 말해요.",
+        "이제 나는 매일 이 커피집에 앉아 있어요. 진짜 손님처럼 커피를 마셔요. 커피는 아직도 차가워요.",
+        "오늘은 어떤 남자가 와서 내 앞에 앉아요. 나를 보고 말해요. “아, 여기 커피가 차가워요.”",
+        "나는 그 사람을 잘 봐요. 커피가 있어요. 그럼 그냥 손님이에요.",
+        "“네, 맞아요.” 내가 말해요. “여기 커피는 항상 그래요.”"
+      ],
+      "english": [
+        "“Good! From today you’re one of us,” says the woman.",
+        "Now I sit in this coffee shop every day. I drink coffee like a real customer. The coffee is still cold.",
+        "Today a man comes and sits down in front of me. He looks at me and says, “Oh, the coffee here is cold.”",
+        "I take a good look at him. He has coffee. So he’s just a customer.",
+        "“Yes, that’s right,” I say. “The coffee here is always like that.”"
+      ]
+    },
+    {
+      "id": "job2",
+      "text": [
+        "“아, 오늘부터요? 그래서 제가 본 적이 없어요! 그럼 이 가방은 저한테 주세요. 내일부터 여기서 일해 주세요.”",
+        "이제 나는 매일 이 커피집에 앉아 있어요. 진짜 손님처럼 커피를 마셔요. 커피는 아직도 차가워요.",
+        "오늘은 어떤 남자가 와서 내 앞에 앉아요. 나를 보고 말해요. “아, 여기 커피가 차가워요.”",
+        "나는 그 사람을 잘 봐요. 커피가 있어요. 그럼 그냥 손님이에요.",
+        "“네, 맞아요.” 내가 말해요. “여기 커피는 항상 그래요.”"
+      ],
+      "english": [
+        "“Oh, today? That’s why I’ve never seen you! Then give me this bag, please. Please work here from tomorrow.”",
+        "Now I sit in this coffee shop every day. I drink coffee like a real customer. The coffee is still cold.",
+        "Today a man comes and sits down in front of me. He looks at me and says, “Oh, the coffee here is cold.”",
+        "I take a good look at him. He has coffee. So he’s just a customer.",
+        "“Yes, that’s right,” I say. “The coffee here is always like that.”"
+      ]
+    },
+    {
+      "id": "coffee",
+      "text": [
+        "이제 이 커피집 커피는 내가 만들어요. 이제 커피는 정말 맛있어요!",
+        "이제 손님은 ‘커피가 차가워요’라고 안 해요. 그래서 이제 그 말은 아주 좋은 암호예요.",
+        "그런데 문제가 하나 있어요. 커피가 맛있어요. 그래서 손님이 너무 많이 와요!",
+        "“여기 커피 하나 더 주세요!” “네, 손님, 지금 가요!” 창민 씨는 매일 손님한테 커피를 줘요.",
+        "“우리 진짜 일은 언제 해요?” 창민 씨가 말해요.",
+        "“나중에요! 먼저 저 할머니한테 커피를 주세요! 저는 더 만들게요!”"
+      ],
+      "english": [
+        "Now I make the coffee in this coffee shop. Now the coffee is really delicious!",
+        "Now the customers don’t say, ‘The coffee is cold.’ So now it’s a very good password.",
+        "But there’s one problem. The coffee is delicious. So too many customers come!",
+        "“One more coffee here, please!” “Yes, coming right now!” Every day Changmin gives the customers their coffee.",
+        "“When do we do our real work?” says Changmin.",
+        "“Later! First give that grandma her coffee! I’ll make some more!”"
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "“네, 그럼 잘 가세요. 그런데 우리 얘기는 절대 하지 마세요!”",
+        "다음 날, 나는 다른 커피집에 가요. 여기 커피는 정말 좋아요! 그래서 나는 내 앞에 있는 남자한테 그냥 이렇게 말해요.",
+        "“여기 커피는 정말 맛있어요.”",
+        "남자가 나를 봐요. “역시! 그게 우리 암호예요! 자, 이 가방이에요. 빨리요!”"
+      ],
+      "english": [
+        "“OK, goodbye then. But never talk about us!”",
+        "The next day, I go to another coffee shop. The coffee here is really good! So I just say to the man in front of me:",
+        "“The coffee here is really delicious.”",
+        "The man looks at me. “I knew it! That’s our password! Here, this is the bag. Quick!”"
+      ]
+    }
+  ]
+}

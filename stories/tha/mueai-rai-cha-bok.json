@@ -1,0 +1,437 @@
+{
+  "language": "tha",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "เมื่อไหร่จะบอก",
+  "title_english": "When Were You Going to Tell Me?",
+  "genre": "drama",
+  "names": [
+    "เต้",
+    "เกาหลี"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "ปี"
+      ],
+      "english": "year"
+    },
+    {
+      "forms": [
+        "โกรธ"
+      ],
+      "english": "angry"
+    },
+    {
+      "forms": [
+        "ขอโทษ"
+      ],
+      "english": "sorry"
+    },
+    {
+      "forms": [
+        "คิดถึง"
+      ],
+      "english": "to miss (someone)"
+    },
+    {
+      "forms": [
+        "กินข้าว"
+      ],
+      "english": "to eat, to have a meal"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "เต้เป็นเพื่อนที่ฉันรักที่สุด เรารู้จักกันตอนเรียน",
+        "วันนี้ฉันเจอแม่ของเต้ “พรุ่งนี้เต้ก็ไปทำงานที่เกาหลีแล้วนะ ไปสองปีเลย” แม่เต้บอก",
+        "ฉันไม่รู้เรื่องนี้เลย เต้ไม่ได้บอกฉัน",
+        "คืนนี้เต้มากินข้าวที่บ้านฉัน เขาพูดเรื่องนั้นเรื่องนี้ แต่ไม่พูดเรื่องเกาหลีเลย"
+      ],
+      "english": [
+        "Te is my best friend. We met at school.",
+        "Today I ran into Te's mum. “So Te's off to work in Korea tomorrow. For two whole years,” she said.",
+        "I had no idea. Te hasn't told me.",
+        "Tonight Te comes to eat at my house. He talks about this and that, but he doesn't say anything about Korea."
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he's going to Korea.",
+          "answers": [
+            "เต้จะไปเกาหลีเหรอ",
+            "เต้จะไปเกาหลีใช่ไหม",
+            "จะไปเกาหลีเหรอ"
+          ],
+          "to": "yes"
+        },
+        {
+          "english": "Ask him if he has something to tell you.",
+          "answers": [
+            "เต้มีอะไรจะบอกเราไหม",
+            "มีอะไรจะบอกเราไหม",
+            "เต้มีอะไรจะบอกเราหรือเปล่า"
+          ],
+          "to": "hint"
+        }
+      ]
+    },
+    {
+      "id": "hint",
+      "text": [
+        "เต้หยุดกิน",
+        "“ไม่มีอะไร” เขาบอก “แค่… พรุ่งนี้เรามาหาไม่ได้นะ เราต้องทำงาน”",
+        "เขาไม่ได้บอกว่าต้องไปทำงานที่เกาหลี"
+      ],
+      "english": [
+        "Te stops eating.",
+        "“It's nothing,” he says. “Just… I can't come over tomorrow. I have to work.”",
+        "He doesn't say that the work is in Korea."
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he's going to Korea.",
+          "answers": [
+            "เต้จะไปเกาหลีเหรอ",
+            "เต้จะไปเกาหลีใช่ไหม",
+            "จะไปเกาหลีเหรอ"
+          ],
+          "to": "yes"
+        },
+        {
+          "english": "Tell him OK.",
+          "answers": [
+            "โอเค",
+            "โอเค ได้",
+            "ได้"
+          ],
+          "to": "leaving"
+        }
+      ]
+    },
+    {
+      "id": "leaving",
+      "text": [
+        "เรากินหมดแล้ว เต้ก็บอกว่า “เรากลับบ้านก่อนนะ” แต่เขายังไม่ไป",
+        "“ดูแลตัวเองดีๆ นะ” เขาบอก เต้ไม่เคยพูดแบบนี้เลย"
+      ],
+      "english": [
+        "When the food is gone, Te says, “I'll head home, then.” But he doesn't go yet.",
+        "“Take good care of yourself,” he says. Te has never talked like this before."
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he's going to Korea.",
+          "answers": [
+            "เต้จะไปเกาหลีเหรอ",
+            "เต้จะไปเกาหลีใช่ไหม",
+            "จะไปเกาหลีเหรอ"
+          ],
+          "to": "yes"
+        },
+        {
+          "english": "Tell him to take care of himself too.",
+          "answers": [
+            "เต้ก็ดูแลตัวเองดีๆ นะ",
+            "เต้ก็ดูแลตัวเองด้วยนะ",
+            "ดูแลตัวเองด้วยนะ"
+          ],
+          "to": "letter"
+        }
+      ]
+    },
+    {
+      "id": "letter",
+      "text": [
+        "เต้มองฉัน แล้วเขาก็กลับบ้านไป",
+        "เมื่อไปเกาหลีแล้ว เขาก็เขียนมาหาฉัน",
+        "“ตอนนี้เราอยู่เกาหลีแล้วนะ เราอยากบอก แต่ไม่รู้ว่าจะบอกยังไง ขอโทษนะ”",
+        "ฉันเขียนไปว่า “เรารู้อยู่แล้ว แต่เราก็ไม่ได้บอกเต้เหมือนกัน ขอโทษนะ”"
+      ],
+      "english": [
+        "Te looks at me, and then he goes home.",
+        "Once he's gone to Korea, he writes to me.",
+        "“I'm in Korea now. I wanted to tell you, but I didn't know how. I'm sorry.”",
+        "I write to him, “I already knew. But I didn't tell you that, either. I'm sorry.”"
+      ]
+    },
+    {
+      "id": "yes",
+      "text": [
+        "เต้มองฉัน “ใครบอก”",
+        "“แม่เต้”",
+        "“เราขอโทษ” เต้บอก “เราจะไปพรุ่งนี้ ไปทำงานสองปี เราอยากบอกเอง แต่เรากลัว”"
+      ],
+      "english": [
+        "Te looks at me. “Who told you?”",
+        "“Your mum.”",
+        "“I'm sorry,” Te says. “I leave tomorrow, to work there for two years. I wanted to tell you myself, but I was afraid.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he didn't tell you.",
+          "answers": [
+            "ทำไมไม่บอกเรา",
+            "ทำไมเต้ไม่บอกเรา",
+            "ทำไมไม่บอกเราก่อน"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him you're angry.",
+          "answers": [
+            "เราโกรธเต้",
+            "เราโกรธมาก",
+            "เราโกรธเต้มากนะ"
+          ],
+          "to": "angry"
+        }
+      ]
+    },
+    {
+      "id": "angry",
+      "text": [
+        "“เรารู้” เต้บอก “โกรธเราได้เลย เราน่าจะบอกเธอก่อนคนอื่น”"
+      ],
+      "english": [
+        "“I know,” Te says. “You can be angry with me. I should have told you before anyone else.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he didn't tell you.",
+          "answers": [
+            "ทำไมไม่บอกเรา",
+            "ทำไมเต้ไม่บอกเรา",
+            "แล้วทำไมไม่บอกล่ะ"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him to go home.",
+          "answers": [
+            "กลับบ้านไปเลย",
+            "เต้กลับบ้านไปเลย",
+            "กลับบ้านไปเถอะ"
+          ],
+          "to": "sent"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“ที่นั่นเงินดีกว่าที่นี่มาก เราอยากช่วยพ่อกับแม่” เต้บอก",
+        "“แต่เราก็ไม่อยากทิ้งเธอไป เรากลัวว่า ถ้าเธอบอกว่าอย่าไป เราก็จะไม่ไป”"
+      ],
+      "english": [
+        "“The money's a lot better there than here. I want to help my mum and dad,” Te says.",
+        "“But I don't want to leave you behind either. I was afraid that if you told me not to go, I wouldn't go.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him not to go.",
+          "answers": [
+            "อย่าไปเลย",
+            "อย่าไป",
+            "อย่าไปเลยนะเต้"
+          ],
+          "to": "dont"
+        },
+        {
+          "english": "Tell him that he should go.",
+          "answers": [
+            "ไปเถอะ",
+            "เต้ไปเถอะ",
+            "เต้ไปเถอะนะ"
+          ],
+          "to": "go"
+        }
+      ]
+    },
+    {
+      "id": "dont",
+      "text": [
+        "เต้ไม่ได้บอกว่าจะไป แล้วก็ไม่ได้บอกว่าจะไม่ไป",
+        "“พ่อเราทำงานไม่ได้แล้ว” เขาบอก “ถ้าเราไม่ไป เงินจะไม่พอ แต่ถ้าเธออยากให้เราอยู่จริงๆ เราจะอยู่”"
+      ],
+      "english": [
+        "Te doesn't say he's going, and he doesn't say he isn't.",
+        "“My dad can't work any more,” he says. “If I don't go, there won't be enough money. But if you really want me to stay, I'll stay.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you want him to stay.",
+          "answers": [
+            "เราอยากให้เต้อยู่",
+            "อยากให้อยู่",
+            "เราอยากให้เต้อยู่ที่นี่"
+          ],
+          "to": "stay"
+        },
+        {
+          "english": "Tell him that he should go.",
+          "answers": [
+            "ไปเถอะ",
+            "งั้นไปเถอะ",
+            "งั้นเต้ไปเถอะ"
+          ],
+          "to": "go"
+        }
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "เต้ไม่ไปเกาหลี เขาอยู่ที่นี่ แล้วก็ทำงานสองที่",
+        "เขาไม่มีเวลามาหาฉันที่บ้านแล้ว ถ้าเจอกัน เขาก็ไม่พูดอะไรมาก เขาแค่อยากนอน",
+        "เขาไม่เคยบอกว่าโกรธฉัน แต่ฉันรู้ว่า ถ้าฉันบอกให้เขาไป ชีวิตเขาคงดีกว่านี้"
+      ],
+      "english": [
+        "Te doesn't go to Korea. He stays here and works two jobs.",
+        "He doesn't have time to come to my house any more. When we do meet, he doesn't say much. He just wants to sleep.",
+        "He has never said that he's angry with me. But I know that if I had told him to go, his life would be better than this."
+      ]
+    },
+    {
+      "id": "go",
+      "text": [
+        "“ให้เราไปจริงๆ เหรอ” เต้ถาม",
+        "“เต้ต้องช่วยพ่อกับแม่นะ สองปีเรารอได้”",
+        "“เรากลัวมาก เราไม่รู้จักใครที่นั่นเลย”"
+      ],
+      "english": [
+        "“You really want me to go?” Te asks.",
+        "“You have to help your mum and dad. I can wait two years.”",
+        "“I'm really scared. I don't know anybody there.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you're going to miss him.",
+          "answers": [
+            "เราจะคิดถึงเต้",
+            "เราจะคิดถึงเต้นะ",
+            "เราคงคิดถึงเต้มาก"
+          ],
+          "to": "miss"
+        },
+        {
+          "english": "Tell him you'll see him off tomorrow.",
+          "answers": [
+            "พรุ่งนี้เราไปส่งนะ",
+            "พรุ่งนี้เราจะไปส่งเต้",
+            "เราจะไปส่งเต้พรุ่งนี้"
+          ],
+          "to": "seeoff"
+        }
+      ]
+    },
+    {
+      "id": "sent",
+      "text": [
+        "เต้กลับบ้านไป เขาไม่ได้พูดอะไรอีกเลย",
+        "แม่ของเต้เขียนมาหาฉัน “พรุ่งนี้ไปส่งเต้ด้วยกันนะลูก”",
+        "ฉันยังโกรธอยู่ แต่เราจะไม่ได้เจอกันสองปี"
+      ],
+      "english": [
+        "Te goes home. He doesn't say another word.",
+        "Te's mum writes to me. “Come and see Te off with us tomorrow, dear.”",
+        "I'm still angry. But we won't see each other for two years."
+      ],
+      "choices": [
+        {
+          "english": "Go to Te's house now.",
+          "answers": [
+            "ฉันจะไปหาเต้ตอนนี้",
+            "ไปหาเต้ที่บ้านตอนนี้",
+            "ไปหาเต้ตอนนี้"
+          ],
+          "to": "house"
+        },
+        {
+          "english": "Decide not to see him off tomorrow.",
+          "answers": [
+            "ฉันจะไม่ไปส่งเต้",
+            "พรุ่งนี้ฉันจะไม่ไปส่งเต้",
+            "ไม่ไปส่งเต้"
+          ],
+          "to": "notgo"
+        }
+      ]
+    },
+    {
+      "id": "house",
+      "text": [
+        "เต้ยังไม่นอน “เราคิดว่าเธอจะไม่มาแล้ว” เขาบอก “ยังโกรธอยู่ไหม”",
+        "“ยังโกรธอยู่ แต่เต้ก็ยังเป็นเพื่อนเรา”",
+        "“ขอโทษนะ เราต้องไปทำงานช่วยพ่อกับแม่ แต่เรากลัวว่า ถ้าเธอบอกว่าอย่าไป เราก็จะไม่ไป เราก็เลยไม่ได้บอก”"
+      ],
+      "english": [
+        "Te hasn't gone to bed. “I thought you weren't going to come,” he says. “Are you still angry?”",
+        "“I am. But you're still my friend.”",
+        "“I'm sorry. I have to go and work, to help my mum and dad. But I was afraid that if you told me not to go, I wouldn't go. So I didn't tell you.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you're going to miss him.",
+          "answers": [
+            "เราจะคิดถึงเต้",
+            "เราจะคิดถึงเต้นะ",
+            "เราคงคิดถึงเต้มาก"
+          ],
+          "to": "miss"
+        },
+        {
+          "english": "Tell him you'll see him off tomorrow.",
+          "answers": [
+            "พรุ่งนี้เราไปส่งนะ",
+            "พรุ่งนี้เราจะไปส่งเต้",
+            "เราจะไปส่งเต้พรุ่งนี้"
+          ],
+          "to": "seeoff"
+        }
+      ]
+    },
+    {
+      "id": "notgo",
+      "text": [
+        "เต้ไปแล้ว แม่ของเขาก็มาหาฉัน “เต้คิดว่าลูกจะไปส่ง เขารอจนต้องไปเลยนะลูก”",
+        "ฉันเขียนไปหาเต้ว่า “ขอโทษนะ” แต่เต้ยังไม่ได้เขียนมาหาฉันเลย"
+      ],
+      "english": [
+        "Once Te has gone, his mum comes to see me. “Te thought you'd come to see him off. He waited until he had to go, dear.”",
+        "I write to Te, “I'm sorry.” But Te hasn't written to me yet."
+      ]
+    },
+    {
+      "id": "miss",
+      "text": [
+        "“เราก็จะคิดถึงเหมือนกัน” เต้บอก",
+        "เราคุยกันจนไม่ได้นอน แล้วเต้ก็ไปเกาหลี",
+        "ตอนนี้เขาเขียนมาหาฉันไม่หยุดเลย เขาบอกทุกเรื่อง กินอะไร เจอใคร จะไปไหน",
+        "วันนี้เขาเขียนมาว่า “วันนี้ไม่มีเรื่องอะไรเลย แต่เราก็อยากบอก”"
+      ],
+      "english": [
+        "“I'll miss you too,” Te says.",
+        "We talk so long that we don't sleep. Then Te goes to Korea.",
+        "Now he writes to me all the time. He tells me everything: what he eats, who he meets, where he's going.",
+        "Today he writes, “Nothing happened today. But I wanted to tell you.”"
+      ]
+    },
+    {
+      "id": "seeoff",
+      "text": [
+        "ตอนเต้จะไป พ่อกับแม่ของเขาไปส่ง ฉันก็ไปส่งเขาด้วย",
+        "“จะกลับมาเมื่อไหร่ ต้องบอกเราก่อนคนอื่นนะ” ฉันบอก",
+        "“ได้ เราจะบอกก่อนบอกแม่เลย”",
+        "“แม่ได้ยินนะ!” แม่เต้บอก"
+      ],
+      "english": [
+        "When it's time for Te to go, his mum and dad see him off. I go to see him off too.",
+        "“When you're coming back, you have to tell me before anyone else,” I say.",
+        "“OK. I'll tell you even before I tell Mum.”",
+        "“I heard that!” says his mum."
+      ]
+    }
+  ]
+}

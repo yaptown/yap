@@ -1,0 +1,560 @@
+{
+  "language": "por",
+  "grams": 750,
+  "choice_grams": 750,
+  "title": "Ainda bem que vocês estão aqui!",
+  "title_english": "Thank Goodness You're Here!",
+  "genre": "crime comedy",
+  "names": [
+    "Juca",
+    "Odete"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "ladrões",
+        "ladrão"
+      ],
+      "english": "thieves"
+    },
+    {
+      "forms": [
+        "chuveiro"
+      ],
+      "english": "shower"
+    },
+    {
+      "forms": [
+        "sopa"
+      ],
+      "english": "soup"
+    },
+    {
+      "forms": [
+        "quente"
+      ],
+      "english": "hot"
+    },
+    {
+      "forms": [
+        "chamar"
+      ],
+      "english": "to call"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "O Juca e eu somos ladrões. A casa é de uma senhora. Ela não está aqui, mas nós estamos.",
+        "— Olha, Juca! Tem muito dinheiro aqui!",
+        "Agora o dinheiro está com o Juca, e a gente quer ir embora. Mas a senhora já chegou!",
+        "— Ainda bem que vocês estão aqui! Eu sou a Odete. O meu filho me disse: “Mãe, o homem do chuveiro vai aí hoje, com o irmão dele. Ele já sabe como entrar.” São vocês, né? Eu estou sem água quente há muito tempo!"
+      ],
+      "english": [
+        "Juca and I are thieves. The house belongs to a lady. She isn't here, but we are.",
+        "“Look, Juca! There's a lot of money here!”",
+        "Now Juca has the money, and we want to leave. But the lady is already back!",
+        "“Thank goodness you're here! I'm Odete. My son told me, ‘Mom, the shower man is coming over today, with his brother. He already knows how to get in.’ That's you, right? I've been without hot water for a long time!”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, you're here to look at the shower.",
+          "answers": [
+            "Sim, a gente veio ver o chuveiro.",
+            "A gente está aqui para ver o chuveiro.",
+            "Sim, somos nós."
+          ],
+          "to": "kitchen"
+        },
+        {
+          "english": "Tell her the truth: you're thieves.",
+          "answers": [
+            "Nós somos ladrões.",
+            "Somos ladrões.",
+            "A gente é ladrão."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Say that you have to go.",
+          "answers": [
+            "A gente tem que ir embora.",
+            "Nós temos que ir.",
+            "A gente tem que ir."
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "— Já? E o meu chuveiro? Eu não posso fazer isso sozinha! Por favor! Vocês vão ver o chuveiro, e eu vou fazer uma sopa para vocês.",
+        "O Juca sempre quer comer.",
+        "— Uma sopa?"
+      ],
+      "english": [
+        "“Already? What about my shower? I can't do it by myself! Please! You'll take a look at the shower, and I'll make you some soup.”",
+        "Juca always wants to eat.",
+        "“Soup?”"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, you're going to look at the shower.",
+          "answers": [
+            "Está bem, a gente vai ver o chuveiro.",
+            "A gente vai ver o chuveiro.",
+            "Está bem, vamos ver o chuveiro."
+          ],
+          "to": "kitchen"
+        },
+        {
+          "english": "Tell her the truth: you're thieves.",
+          "answers": [
+            "Nós somos ladrões.",
+            "Somos ladrões.",
+            "A gente é ladrão."
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "kitchen",
+      "text": [
+        "O pai do Juca sabe tudo de chuveiro, e o Juca também. Ele vai ver o chuveiro, e a Odete vai fazer uma sopa. Eu estou com ela.",
+        "— O meu filho é muito bom para mim. Ele tem que trabalhar muito para me ajudar. O dinheiro dele está ali, com as coisas da minha mãe. É para eu comer e viver. Mas depois um pouco é para vocês, pelo chuveiro.",
+        "Mas o dinheiro não está mais ali. Está com o Juca, e ela ainda não sabe."
+      ],
+      "english": [
+        "Juca's father knows everything about showers, and so does Juca. He goes to look at the shower, and Odete goes to make some soup. I'm with her.",
+        "“My son is very good to me. He has to work a lot to help me. His money is over there, with my mother's things. It's what I eat and live on. But afterwards a little of it is for you, for the shower.”",
+        "But the money isn't there anymore. Juca has it, and she doesn't know yet."
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: you're thieves.",
+          "answers": [
+            "Nós somos ladrões.",
+            "Somos ladrões.",
+            "A gente é ladrão."
+          ],
+          "to": "truth2"
+        },
+        {
+          "english": "Tell Juca that the money has to stay here.",
+          "answers": [
+            "Juca, o dinheiro tem que ficar aqui.",
+            "O dinheiro tem que ficar aqui.",
+            "O dinheiro tem que ficar aqui, Juca."
+          ],
+          "to": "back"
+        },
+        {
+          "english": "Tell Juca: let's leave now.",
+          "answers": [
+            "Juca, vamos sair daqui agora!",
+            "Vamos sair daqui, Juca!",
+            "Juca, a gente tem que ir embora agora."
+          ],
+          "to": "run"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "— Ladrões? Aqui em casa?",
+        "— É. O Juca é meu amigo. O seu dinheiro está com ele.",
+        "— Mas esse dinheiro é para eu comer e viver! O meu filho tem que trabalhar muito para me ajudar!",
+        "O Juca vai até ela com o dinheiro.",
+        "— Aqui está, senhora. Desculpe.",
+        "— E agora, quem vai ver o meu chuveiro? O homem do chuveiro ainda não está aqui!",
+        "O pai do Juca sabe tudo de chuveiro, e o Juca também. Mas a Odete não sabe disso."
+      ],
+      "english": [
+        "“Thieves? Here in my house?”",
+        "“Yes. Juca is my friend. He has your money.”",
+        "“But that money is what I eat and live on! My son has to work a lot to help me!”",
+        "Juca goes up to her with the money.",
+        "“Here it is, ma'am. I'm sorry.”",
+        "“And now who's going to look at my shower? The shower man still isn't here!”",
+        "Juca's father knows everything about showers, and so does Juca. But Odete doesn't know that."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that Juca can look at the shower.",
+          "answers": [
+            "O Juca pode ver o chuveiro.",
+            "O Juca pode fazer isso.",
+            "O Juca sabe fazer isso."
+          ],
+          "to": "work"
+        },
+        {
+          "english": "Tell Juca: let's leave.",
+          "answers": [
+            "Vamos, Juca!",
+            "Vamos sair daqui, Juca!",
+            "Juca, a gente tem que ir embora."
+          ],
+          "to": "end_leave"
+        }
+      ]
+    },
+    {
+      "id": "truth2",
+      "text": [
+        "— Ladrões? Aqui em casa?",
+        "— É. O seu dinheiro não está mais ali. Está com o Juca.",
+        "— Juca! Vem aqui agora!",
+        "O Juca vem com o dinheiro.",
+        "— Aqui está, senhora. Desculpe.",
+        "— E o meu chuveiro? Está pronto?",
+        "— Ainda não."
+      ],
+      "english": [
+        "“Thieves? Here in my house?”",
+        "“Yes. Your money isn't there anymore. Juca has it.”",
+        "“Juca! Come here right now!”",
+        "Juca comes with the money.",
+        "“Here it is, ma'am. I'm sorry.”",
+        "“And my shower? Is it ready?”",
+        "“Not yet.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that Juca can still do the shower.",
+          "answers": [
+            "O Juca ainda pode ver o chuveiro.",
+            "O Juca ainda pode fazer isso.",
+            "O Juca pode ver o chuveiro."
+          ],
+          "to": "work"
+        },
+        {
+          "english": "Tell Juca: let's leave.",
+          "answers": [
+            "Vamos, Juca!",
+            "Vamos sair daqui, Juca!",
+            "Juca, a gente tem que ir embora."
+          ],
+          "to": "end_leave"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "text": [
+        "— Um ladrão no meu chuveiro? Está bem, Juca. Mas eu vou ficar aqui com você!",
+        "O Juca sabe o que faz.",
+        "— Olhe, senhora! Água quente!",
+        "A Odete está muito feliz.",
+        "— O homem do chuveiro ainda não está aqui, e o chuveiro já está pronto! Agora vamos comer. Eu sempre tenho sopa em casa!",
+        "Mas ela ainda quer saber uma coisa.",
+        "— Juca, se você sabe fazer isso, por que você é ladrão?",
+        "— Eu queria trabalhar, senhora. Mas ninguém quer um ladrão em casa."
+      ],
+      "english": [
+        "“A thief in my shower? All right, Juca. But I'm going to stay here with you!”",
+        "Juca knows what he's doing.",
+        "“Look, ma'am! Hot water!”",
+        "Odete is very happy.",
+        "“The shower man still isn't here, and the shower is already done! Now let's eat. I always have soup at home!”",
+        "But there's still one thing she wants to know.",
+        "“Juca, if you know how to do that, why are you a thief?”",
+        "“I wanted to work, ma'am. But nobody wants a thief in their house.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you don't want to be thieves anymore.",
+          "answers": [
+            "A gente não quer mais ser ladrão.",
+            "Não quero mais ser ladrão."
+          ],
+          "to": "end_job"
+        },
+        {
+          "english": "Ask her not to say anything to the police.",
+          "answers": [
+            "Não diga nada para a polícia, por favor.",
+            "Por favor, não fale com a polícia.",
+            "Não fale com a polícia, por favor."
+          ],
+          "to": "end_son"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "Eu vou até o Juca. A Odete não pode ouvir.",
+        "— Ficar aqui? Mas é muito dinheiro!",
+        "— É tudo o que ela tem para viver, Juca. É o dinheiro do filho dela.",
+        "— Está bem, está bem. Aqui está.",
+        "Agora o dinheiro está ali de novo, e a Odete não viu nada.",
+        "Depois de um tempo, o Juca está de volta.",
+        "— Senhora, já tem água quente!",
+        "— Água quente! Muito bem! Agora vamos comer!",
+        "Eu gosto muito da sopa. O Juca também.",
+        "— E pelo chuveiro? Vocês querem um pouco do dinheiro?"
+      ],
+      "english": [
+        "I go to Juca. Odete can't hear.",
+        "“Stay here? But it's a lot of money!”",
+        "“It's all she has to live on, Juca. It's her son's money.”",
+        "“All right, all right. Here it is.”",
+        "Now the money is there again, and Odete didn't see anything.",
+        "After a while, Juca is back.",
+        "“Ma'am, there's hot water now!”",
+        "“Hot water! Well done! Now let's eat!”",
+        "I really like the soup. So does Juca.",
+        "“And for the shower? Do you want a little of the money?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you don't want any money.",
+          "answers": [
+            "A gente não quer dinheiro.",
+            "Não quero dinheiro."
+          ],
+          "to": "friends"
+        },
+        {
+          "english": "Tell her yes, just a little.",
+          "answers": [
+            "Sim, só um pouco.",
+            "Só um pouco.",
+            "A gente só quer um pouco."
+          ],
+          "to": "end_paid"
+        }
+      ]
+    },
+    {
+      "id": "friends",
+      "text": [
+        "— Não? Por que não?",
+        "Mas agora tem mais alguém aqui.",
+        "— Olá! Eu sou o homem do chuveiro, e este é o meu irmão. A senhora está sem água quente, né?",
+        "— O homem do chuveiro? — A Odete vem falar com o Juca e comigo. — Então, quem são vocês?"
+      ],
+      "english": [
+        "“No? Why not?”",
+        "But now there's somebody else here.",
+        "“Hello! I'm the shower man, and this is my brother. You don't have hot water, right?”",
+        "“The shower man?” Odete comes to talk to Juca and me. “Then who are you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: you're thieves.",
+          "answers": [
+            "Nós somos ladrões.",
+            "Somos ladrões.",
+            "A gente é ladrão."
+          ],
+          "to": "end_truth"
+        },
+        {
+          "english": "Tell her that you just want to help.",
+          "answers": [
+            "A gente só quer ajudar.",
+            "Eu só quero ajudar.",
+            "Só quero ajudar."
+          ],
+          "to": "end_friends"
+        }
+      ]
+    },
+    {
+      "id": "run",
+      "text": [
+        "— Já? E a sopa?",
+        "Mas a gente não para. Depois de um tempo, já estamos em casa, com todo o dinheiro.",
+        "O Juca não parece feliz.",
+        "— Ela queria comer com a gente.",
+        "— Eu sei.",
+        "— E ela ainda está sem água quente.",
+        "— Eu sei, Juca!"
+      ],
+      "english": [
+        "“Already? What about the soup?”",
+        "But we don't stop. After a while, we're home, with all the money.",
+        "Juca doesn't seem happy.",
+        "“She wanted to eat with us.”",
+        "“I know.”",
+        "“And she still doesn't have hot water.”",
+        "“I know, Juca!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you have to go back.",
+          "answers": [
+            "A gente tem que voltar.",
+            "Nós temos que voltar.",
+            "Temos que voltar lá."
+          ],
+          "to": "end_return"
+        },
+        {
+          "english": "Tell him: now the money is ours.",
+          "answers": [
+            "Agora o dinheiro é nosso.",
+            "O dinheiro é nosso agora.",
+            "O dinheiro é nosso."
+          ],
+          "to": "end_keep"
+        }
+      ]
+    },
+    {
+      "id": "end_leave",
+      "text": [
+        "Agora a gente está lá fora, sem o dinheiro.",
+        "— Um chuveiro não é difícil. Eu sei fazer isso.",
+        "— Você quer voltar lá, Juca?",
+        "— Não. Acho que ela vai chamar a polícia.",
+        "A gente não tem dinheiro, e a Odete não tem água quente. Hoje ninguém está feliz."
+      ],
+      "english": [
+        "Now we're outside, without the money.",
+        "“A shower isn't difficult. I know how to do that.”",
+        "“Do you want to go back there, Juca?”",
+        "“No. I think she's going to call the police.”",
+        "We don't have any money, and Odete doesn't have any hot water. Nobody is happy today."
+      ]
+    },
+    {
+      "id": "end_job",
+      "text": [
+        "— Muito bem! Então eu vou falar de você para todo mundo, Juca!",
+        "— E o que a senhora vai dizer?",
+        "— Que você sabe tudo de chuveiro. É verdade, não é?",
+        "Agora a gente tem muito o que fazer: um chuveiro aqui, um chuveiro ali. Às vezes a gente também vai ver a Odete, e ela sempre quer fazer sopa para nós."
+      ],
+      "english": [
+        "“Very good! Then I'm going to tell everybody about you, Juca!”",
+        "“And what are you going to say?”",
+        "“That you know everything about showers. It's true, isn't it?”",
+        "Now we have a lot to do: a shower here, a shower there. Sometimes we go to see Odete too, and she always wants to make us soup."
+      ]
+    },
+    {
+      "id": "end_son",
+      "text": [
+        "— Está bem. Eu não vou falar com a polícia. Mas vou falar com o meu filho!",
+        "— E o que ele vai fazer com a gente, senhora?",
+        "— Com vocês? Nada. Mas ele também está sem água quente, e o homem do chuveiro nunca vem. Você pode ir lá amanhã, Juca?",
+        "— Posso, sim, senhora.",
+        "— Muito bem. Quem quer mais sopa?"
+      ],
+      "english": [
+        "“All right. I'm not going to talk to the police. But I'm going to talk to my son!”",
+        "“And what is he going to do to us, ma'am?”",
+        "“To you? Nothing. But he doesn't have hot water either, and the shower man never comes. Can you go there tomorrow, Juca?”",
+        "“Yes, ma'am, I can.”",
+        "“Very good. Who wants more soup?”"
+      ]
+    },
+    {
+      "id": "end_truth",
+      "text": [
+        "— Ladrões? — O homem do chuveiro não está feliz. — A gente tem que chamar a polícia!",
+        "Mas a Odete vai ver se o dinheiro ainda está ali. Está.",
+        "— O meu dinheiro está aqui, e agora eu tenho água quente. Que tipo de ladrões vocês são?",
+        "Eu não sei o que dizer. O Juca também não.",
+        "— Está bem. Mas eu não quero ladrões em casa. A porta é ali.",
+        "O Juca ainda quer mais sopa, mas a gente tem que ir embora."
+      ],
+      "english": [
+        "“Thieves?” The shower man isn't happy. “We have to call the police!”",
+        "But Odete goes to see if the money is still there. It is.",
+        "“My money is here, and now I have hot water. What kind of thieves are you?”",
+        "I don't know what to say. Neither does Juca.",
+        "“All right. But I don't want thieves in my house. The door is over there.”",
+        "Juca still wants more soup, but we have to leave."
+      ]
+    },
+    {
+      "id": "end_friends",
+      "text": [
+        "— Ajudar? Mas eu não sei quem são vocês!",
+        "A Odete vai ver se o dinheiro ainda está ali. Está.",
+        "— Bem, agora eu tenho água quente, e vocês não querem nada por isso. Então está tudo certo.",
+        "O homem do chuveiro também quer saber uma coisa.",
+        "— E eu? O que eu vou fazer aqui?",
+        "— Comer! Tem sopa para todo mundo.",
+        "A Odete não sabe que o Juca e eu somos ladrões. Mas hoje a gente não quer ser ladrão."
+      ],
+      "english": [
+        "“Help? But I don't know who you are!”",
+        "Odete goes to see if the money is still there. It is.",
+        "“Well, now I have hot water, and you don't want anything for it. So everything's all right.”",
+        "There's something the shower man wants to know too.",
+        "“What about me? What am I going to do here?”",
+        "“Eat! There's soup for everybody.”",
+        "Odete doesn't know that Juca and I are thieves. But today we don't want to be thieves."
+      ]
+    },
+    {
+      "id": "end_paid",
+      "text": [
+        "— Só um pouco? Está bem. Aqui está.",
+        "Depois, lá fora, o Juca quer ver o dinheiro.",
+        "— É só isso?",
+        "— É. Mas agora é nosso de verdade.",
+        "— Então a gente não é mais ladrão?",
+        "— Hoje não, Juca.",
+        "O Juca está feliz.",
+        "— Será que mais alguém está sem água quente por aqui?"
+      ],
+      "english": [
+        "“Just a little? All right. Here you are.”",
+        "Afterwards, outside, Juca wants to see the money.",
+        "“Is that all?”",
+        "“Yes. But now it's really ours.”",
+        "“So we aren't thieves anymore?”",
+        "“Not today, Juca.”",
+        "Juca is happy.",
+        "“I wonder if anybody else around here is without hot water.”"
+      ]
+    },
+    {
+      "id": "end_return",
+      "text": [
+        "A Odete está em casa, sozinha.",
+        "— Vocês de novo? E onde está o meu dinheiro?",
+        "— Está aqui, senhora. Está tudo aqui. Nós somos ladrões. Desculpe.",
+        "— E o meu chuveiro?",
+        "— O Juca vai ver o chuveiro agora mesmo!",
+        "— Não, agora não. Primeiro vocês vão comer. A sopa ainda está quente."
+      ],
+      "english": [
+        "Odete is at home, alone.",
+        "“You again? And where's my money?”",
+        "“It's here, ma'am. It's all here. We're thieves. I'm sorry.”",
+        "“And my shower?”",
+        "“Juca is going to look at the shower right now!”",
+        "“No, not now. First you're going to eat. The soup is still hot.”"
+      ]
+    },
+    {
+      "id": "end_keep",
+      "text": [
+        "— É. O dinheiro é nosso.",
+        "Mas o Juca não está feliz. Eu também não.",
+        "À noite, eu quero dormir, mas não posso. Tem alguém lá fora? Será que é a polícia?",
+        "Não, não é ninguém. Mas amanhã pode ser.",
+        "Agora a gente tem muito dinheiro. E a Odete não tem nada: nem dinheiro para comer, nem água quente."
+      ],
+      "english": [
+        "“Yeah. The money is ours.”",
+        "But Juca isn't happy. Neither am I.",
+        "At night, I want to sleep, but I can't. Is there somebody outside? Could it be the police?",
+        "No, it isn't anybody. But tomorrow it could be.",
+        "Now we have a lot of money. And Odete has nothing: no money to eat, and no hot water."
+      ]
+    }
+  ]
+}

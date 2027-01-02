@@ -1,0 +1,544 @@
+{
+  "language": "spa",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "¿Quién quiere hablar?",
+  "title_english": "Who Wants to Speak?",
+  "genre": "school",
+  "names": [
+    "Irene",
+    "París"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "profesor",
+        "profesora",
+        "profesores"
+      ],
+      "english": "teacher"
+    },
+    {
+      "forms": [
+        "inspector"
+      ],
+      "english": "inspector"
+    },
+    {
+      "forms": [
+        "alumno",
+        "alumnos",
+        "alumna"
+      ],
+      "english": "student"
+    },
+    {
+      "forms": [
+        "director"
+      ],
+      "english": "head (of a school)"
+    },
+    {
+      "forms": [
+        "entendí"
+      ],
+      "english": "understood (I understood)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "carta",
+      "text": [
+        "Soy profesor de francés, pero tengo un problema: no sé hablar francés.",
+        "El año pasado yo necesitaba un trabajo, y la escuela necesitaba un profesor. Le dije al director de la escuela: «Sé hablar francés». No era verdad.",
+        "Los alumnos tienen un libro muy bueno, y con él pueden aprender mucho. El examen también está en el libro. Yo sólo tengo que decir «gracias» en francés.",
+        "Pero mañana viene un inspector a ver la clase. Si ve que no sé francés, voy a perder mi trabajo.",
+        "Irene es mi mejor alumna. Hoy, en el examen de Irene, encontré una carta:",
+        "«Profesor, sé que usted no habla francés. Quiero ayudar. Esta tarde voy a estar en el café».",
+        "En la carta no hay ningún nombre, pero creo que es de Irene."
+      ],
+      "english": [
+        "I'm a French teacher, but I have a problem: I can't speak French.",
+        "Last year I needed a job, and the school needed a teacher. I told the head of the school, “I can speak French.” It wasn't true.",
+        "The students have a very good book, and they can learn a lot with it. The exam is in the book too. I only have to say “thank you” in French.",
+        "But tomorrow an inspector is coming to see the class. If he sees that I don't know French, I'm going to lose my job.",
+        "Irene is my best student. Today, in Irene's exam, I found a letter:",
+        "“Sir, I know that you don't speak French. I want to help. This afternoon I'm going to be at the café.”",
+        "There's no name on the letter, but I think it's from Irene."
+      ],
+      "choices": [
+        {
+          "english": "Go and talk to Irene.",
+          "answers": [
+            "Voy a hablar con Irene.",
+            "Quiero hablar con Irene."
+          ],
+          "to": "cafe"
+        },
+        {
+          "english": "Go and tell the head of the school the truth.",
+          "answers": [
+            "Voy a decir la verdad.",
+            "Le voy a decir la verdad."
+          ],
+          "to": "jefe"
+        }
+      ]
+    },
+    {
+      "id": "cafe",
+      "text": [
+        "Irene estaba en el café, con un libro.",
+        "—Encontré una carta en el examen —le dije.",
+        "—Sí, profesor. Fui yo. Pero no le dije nada a nadie.",
+        "—¿Y cómo sabes que no sé hablar francés?",
+        "—Mi madre es de París, y siempre me habla en francés. Un día le hice una pregunta a usted en francés, y usted me dijo: «Buenos días».",
+        "—¿Y por qué quieres ayudar?",
+        "—Porque usted es un buen profesor. Con el profesor de antes, todo el mundo tenía miedo de hablar. Con usted, nadie tiene miedo."
+      ],
+      "english": [
+        "Irene was at the café, with a book.",
+        "“I found a letter in the exam,” I told her.",
+        "“Yes, sir. It was me. But I didn't say anything to anybody.”",
+        "“And how do you know that I can't speak French?”",
+        "“My mother is from Paris, and she always talks to me in French. One day I asked you a question in French, and you said to me, 'Good morning.'”",
+        "“And why do you want to help?”",
+        "“Because you're a good teacher. With the teacher we had before, everybody was afraid to speak. With you, nobody is afraid.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her to help you.",
+          "answers": [
+            "¿Puedes ayudarme?",
+            "¿Puedes ayudarme, por favor?"
+          ],
+          "to": "aprender"
+        },
+        {
+          "english": "Tell her that tomorrow you're going to tell the truth.",
+          "answers": [
+            "Mañana voy a decir la verdad.",
+            "Voy a decir la verdad mañana."
+          ],
+          "to": "decidido"
+        }
+      ]
+    },
+    {
+      "id": "aprender",
+      "text": [
+        "—¡Claro que sí! —dijo Irene—. Mañana el inspector le va a hacer una pregunta en francés. Usted sólo tiene que decir, en francés: «¿Quién quiere hablar?». Es una pregunta para la clase. Entonces yo voy a hablar con el inspector.",
+        "Eran sólo tres palabras, pero para mí era muy difícil. «No, profesor, otra vez», me dijo Irene toda la tarde.",
+        "A las diez de la noche, por fin me dijo:",
+        "—¡Perfecto! Ya está listo para mañana."
+      ],
+      "english": [
+        "“Of course!” said Irene. “Tomorrow the inspector is going to ask you a question in French. You only have to say, in French, 'Who wants to speak?' It's a question for the class. Then I'm going to talk to the inspector.”",
+        "It was only three words in French, but for me it was very difficult. “No, sir, again,” Irene told me all afternoon.",
+        "At ten at night, she finally told me:",
+        "“Perfect! You're ready for tomorrow now.”"
+      ],
+      "choices": [
+        {
+          "english": "Say thank you and see you tomorrow.",
+          "answers": [
+            "Gracias, Irene. Hasta mañana.",
+            "Gracias por todo. Nos vemos mañana."
+          ],
+          "to": "clase"
+        },
+        {
+          "english": "Say you've changed your mind: you can't do it, and you're going to tell the truth.",
+          "answers": [
+            "No puedo hacerlo. Voy a decir la verdad.",
+            "No puedo. Tengo que decir la verdad."
+          ],
+          "to": "decidido"
+        }
+      ]
+    },
+    {
+      "id": "decidido",
+      "text": [
+        "—Si dice la verdad, puede perder el trabajo —dijo Irene.",
+        "—Lo sé. Pero no quiero tener miedo todos los días.",
+        "—Está bien. Pero si mañana no puede decir la verdad, yo puedo hablar con el inspector.",
+        "Por la mañana, el inspector llegó a la clase. No parecía muy feliz. Me dio la mano y me hizo una pregunta en francés.",
+        "Yo no entendí nada."
+      ],
+      "english": [
+        "“If you tell the truth, you could lose your job,” said Irene.",
+        "“I know. But I don't want to be afraid every day.”",
+        "“All right. But if you can't tell the truth tomorrow, I can talk to the inspector.”",
+        "In the morning, the inspector arrived at the class. He didn't seem very happy. He shook my hand and asked me a question in French.",
+        "I didn't understand anything."
+      ],
+      "choices": [
+        {
+          "english": "Tell the inspector that you don't understand.",
+          "answers": [
+            "Lo siento, no entiendo.",
+            "No entiendo nada."
+          ],
+          "to": "verdad"
+        },
+        {
+          "english": "Ask the students who wants to speak.",
+          "answers": [
+            "¿Quién quiere hablar?",
+            "¿Quién quiere hablar con él?"
+          ],
+          "to": "respuesta"
+        }
+      ]
+    },
+    {
+      "id": "jefe",
+      "text": [
+        "Fui a la oficina, a hablar con el director.",
+        "—Tengo que decir la verdad —le dije—. No sé hablar francés.",
+        "—¿Qué? —dijo el director—. ¡Pero mañana viene el inspector! Si ve que no sabes francés, yo también voy a perder el trabajo.",
+        "—Lo siento mucho.",
+        "—Escucha. Mañana vas a estar en casa. Yo le voy a decir al inspector que no puedes venir, y yo voy a dar la clase.",
+        "—¿Sabes hablar francés?",
+        "—No. Pero soy el jefe."
+      ],
+      "english": [
+        "I went to the office to talk to the head.",
+        "“I have to tell the truth,” I said to him. “I can't speak French.”",
+        "“What?” said the head. “But the inspector is coming tomorrow! If he sees that you don't know French, I'm going to lose my job too.”",
+        "“I'm very sorry.”",
+        "“Listen. Tomorrow you're going to be at home. I'm going to tell the inspector that you can't come, and I'm going to teach the class.”",
+        "“Can you speak French?”",
+        "“No. But I'm the boss.”"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, you'll be at home.",
+          "answers": [
+            "Está bien, voy a estar en casa.",
+            "De acuerdo, voy a estar en casa."
+          ],
+          "to": "casa"
+        },
+        {
+          "english": "Say no, it's your job and you're going to do it.",
+          "answers": [
+            "No, es mi trabajo. Lo voy a hacer yo.",
+            "No, quiero hacerlo yo. Es mi trabajo."
+          ],
+          "to": "calle"
+        }
+      ]
+    },
+    {
+      "id": "calle",
+      "text": [
+        "—Está bien —me dijo el director—. Pero si el inspector ve que no sabes francés, los dos vamos a perder el trabajo.",
+        "Después fui al café. Irene ya estaba ahí.",
+        "—Encontró la carta, ¿verdad? —me dijo—. Fui yo, profesor. Mi madre es de París, y siempre me habla en francés. Un día le hice una pregunta a usted en francés, y usted me dijo: «Buenos días». Pero es un buen profesor: con usted, nadie tiene miedo de hablar. Por eso quiero ayudar.",
+        "—¿Y qué puedo hacer mañana?",
+        "—El inspector le va a hacer una pregunta en francés. Usted sólo tiene que decir, en francés: «¿Quién quiere hablar?». Es una pregunta para la clase. Entonces yo voy a hablar con el inspector.",
+        "Eran sólo tres palabras, pero para mí era muy difícil. A las diez de la noche, por fin, ya lo podía decir."
+      ],
+      "english": [
+        "“All right,” the head told me. “But if the inspector sees that you don't know French, we're both going to lose our jobs.”",
+        "Afterwards I went to the café. Irene was already there.",
+        "“You found the letter, right?” she said to me. “It was me, sir. My mother is from Paris, and she always talks to me in French. One day I asked you a question in French, and you said to me, 'Good morning.' But you're a good teacher: with you, nobody is afraid to speak. That's why I want to help.”",
+        "“And what can I do tomorrow?”",
+        "“The inspector is going to ask you a question in French. You only have to say, in French, 'Who wants to speak?' It's a question for the class. Then I'm going to talk to the inspector.”",
+        "It was only three words in French, but for me it was very difficult. At ten at night, finally, I could say it."
+      ],
+      "choices": [
+        {
+          "english": "Say thank you and see you tomorrow.",
+          "answers": [
+            "Gracias, Irene. Hasta mañana.",
+            "Gracias por todo. Nos vemos mañana."
+          ],
+          "to": "clase"
+        },
+        {
+          "english": "Say you've changed your mind: you can't do it, and you're going to tell the truth.",
+          "answers": [
+            "No puedo hacerlo. Voy a decir la verdad.",
+            "No puedo. Tengo que decir la verdad."
+          ],
+          "to": "decidido"
+        }
+      ]
+    },
+    {
+      "id": "casa",
+      "text": [
+        "A las diez de la mañana yo estaba en casa. Entonces, el teléfono: era Irene.",
+        "—Profesor, soy yo. Encontró la carta, ¿verdad? Fui yo. Mi madre es de París, y siempre me habla en francés. Un día le hice una pregunta a usted en francés, y usted me dijo: «Buenos días». Por eso sé la verdad. Pero ahora lo necesitamos en la escuela.",
+        "—¿Qué pasa?",
+        "—El inspector le hizo una pregunta al director en francés, y el director salió corriendo. ¡Ahora está en la cocina de la escuela y no quiere salir!",
+        "—¿Y qué puedo hacer yo?",
+        "—Tiene que venir a la clase. Yo puedo hablar en francés con el inspector, pero necesitamos un profesor."
+      ],
+      "english": [
+        "At ten in the morning I was at home. Then, the telephone: it was Irene.",
+        "“Sir, it's me. You found the letter, right? It was me. My mother is from Paris, and she always talks to me in French. One day I asked you a question in French, and you said to me, 'Good morning.' That's how I know the truth. But now we need you at school.”",
+        "“What's going on?”",
+        "“The inspector asked the head a question in French, and the head ran out. Now he's in the school kitchen and he doesn't want to come out!”",
+        "“And what can I do?”",
+        "“You have to come to the class. I can talk to the inspector in French, but we need a teacher.”"
+      ],
+      "choices": [
+        {
+          "english": "Say you're coming right now.",
+          "answers": [
+            "Voy ahora mismo.",
+            "Está bien, voy ahora."
+          ],
+          "to": "llegada"
+        },
+        {
+          "english": "Say you're sorry, but you can't go.",
+          "answers": [
+            "Lo siento, no puedo ir.",
+            "No puedo ir, lo siento."
+          ],
+          "to": "fin_casa"
+        }
+      ]
+    },
+    {
+      "id": "llegada",
+      "text": [
+        "Fui corriendo a la escuela. El director todavía estaba en la cocina. El inspector estaba con los alumnos, y no parecía muy feliz.",
+        "—Perdón, ya estoy aquí —le dije—. Soy el profesor de francés.",
+        "El inspector me dio la mano y me hizo una pregunta en francés.",
+        "Yo no entendí nada. Pero Irene estaba ahí, y ella sí podía hablar con él."
+      ],
+      "english": [
+        "I ran to the school. The head was still in the kitchen. The inspector was with the students, and he didn't seem very happy.",
+        "“Sorry, I'm here now,” I told him. “I'm the French teacher.”",
+        "The inspector shook my hand and asked me a question in French.",
+        "I didn't understand anything. But Irene was there, and she could talk to him."
+      ],
+      "choices": [
+        {
+          "english": "Ask the students who wants to speak.",
+          "answers": [
+            "¿Quién quiere hablar?",
+            "¿Quién quiere hablar con él?"
+          ],
+          "to": "respuesta"
+        },
+        {
+          "english": "Tell the inspector that you don't understand.",
+          "answers": [
+            "Lo siento, no entiendo.",
+            "No entiendo nada."
+          ],
+          "to": "verdad"
+        }
+      ]
+    },
+    {
+      "id": "clase",
+      "text": [
+        "Por la mañana, el inspector llegó a la clase. No parecía muy feliz. Me dio la mano y me hizo una pregunta en francés.",
+        "Yo no entendí nada, pero Irene sí, y ella quería ayudar. Yo sólo tenía que decir tres palabras en francés."
+      ],
+      "english": [
+        "In the morning, the inspector arrived at the class. He didn't seem very happy. He shook my hand and asked me a question in French.",
+        "I didn't understand anything, but Irene did, and she wanted to help. I only had to say three words in French."
+      ],
+      "choices": [
+        {
+          "english": "Ask the students who wants to speak.",
+          "answers": [
+            "¿Quién quiere hablar?",
+            "¿Quién quiere hablar con él?"
+          ],
+          "to": "respuesta"
+        },
+        {
+          "english": "Tell the inspector that you don't understand.",
+          "answers": [
+            "Lo siento, no entiendo.",
+            "No entiendo nada."
+          ],
+          "to": "verdad"
+        }
+      ]
+    },
+    {
+      "id": "respuesta",
+      "text": [
+        "—¡Yo! —dijo Irene, y empezó a hablar en francés con el inspector.",
+        "Después, un chico. Luego, una chica. Al final, todo el mundo quería hablar con el inspector. Nadie tenía miedo.",
+        "Ahora el inspector sí parecía feliz.",
+        "—¡La clase es increíble! —me dijo—. Usted es el mejor profesor de francés de la ciudad."
+      ],
+      "english": [
+        "“Me!” said Irene, and she started to talk to the inspector in French.",
+        "Then a boy. Then a girl. In the end, everybody wanted to talk to the inspector. Nobody was afraid.",
+        "Now the inspector did seem happy.",
+        "“The class is incredible!” he said to me. “You're the best French teacher in the city.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: you don't understand anything in French.",
+          "answers": [
+            "La verdad es que no entiendo nada.",
+            "No, no entiendo nada."
+          ],
+          "to": "verdad_final"
+        },
+        {
+          "english": "Just say thank you.",
+          "answers": [
+            "Gracias, señor.",
+            "Gracias."
+          ],
+          "to": "fin_mentira"
+        }
+      ]
+    },
+    {
+      "id": "verdad",
+      "text": [
+        "—La verdad es que no sé hablar francés —le dije.",
+        "—¿Qué? —dijo el inspector—. ¿Y usted es el profesor de francés?",
+        "—Sí. Lo siento mucho. Necesitaba el trabajo.",
+        "—¡Pero es un buen profesor! —dijo Irene—. Con él, nadie tiene miedo de hablar.",
+        "Irene empezó a hablar en francés con el inspector. Después, todos los demás alumnos también.",
+        "—Es verdad, la clase es muy buena —me dijo el inspector al final—. Pero la escuela necesita un profesor que pueda hablar francés. ¿Qué vamos a hacer?"
+      ],
+      "english": [
+        "“The truth is that I can't speak French,” I told him.",
+        "“What?” said the inspector. “And you're the French teacher?”",
+        "“Yes. I'm very sorry. I needed the job.”",
+        "“But he's a good teacher!” said Irene. “With him, nobody is afraid to speak.”",
+        "Irene started to talk to the inspector in French. Then all the other students did too.",
+        "“It's true, the class is very good,” the inspector told me in the end. “But the school needs a teacher who can speak French. What are we going to do?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Irene if her mother can do it.",
+          "answers": [
+            "Irene, ¿tu madre puede hacerlo?",
+            "¿Tu madre puede hacerlo?"
+          ],
+          "to": "fin_madre"
+        },
+        {
+          "english": "Tell the inspector that you need more time to learn.",
+          "answers": [
+            "Necesito más tiempo.",
+            "Necesito un poco más de tiempo."
+          ],
+          "to": "fin_aprender"
+        }
+      ]
+    },
+    {
+      "id": "verdad_final",
+      "text": [
+        "—¿No sabe hablar francés? —dijo el inspector—. ¡Pero la clase es muy buena!",
+        "—Es porque con él nadie tiene miedo —dijo Irene—. Es un buen profesor.",
+        "—Gracias por decir la verdad —me dijo el inspector—. Pero la escuela necesita un profesor que pueda hablar francés. ¿Qué vamos a hacer?"
+      ],
+      "english": [
+        "“You can't speak French?” said the inspector. “But the class is very good!”",
+        "“It's because with him nobody is afraid,” said Irene. “He's a good teacher.”",
+        "“Thank you for telling the truth,” the inspector told me. “But the school needs a teacher who can speak French. What are we going to do?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Irene if her mother can do it.",
+          "answers": [
+            "Irene, ¿tu madre puede hacerlo?",
+            "¿Tu madre puede hacerlo?"
+          ],
+          "to": "fin_madre"
+        },
+        {
+          "english": "Tell the inspector that you need more time to learn.",
+          "answers": [
+            "Necesito más tiempo.",
+            "Necesito un poco más de tiempo."
+          ],
+          "to": "fin_aprender"
+        }
+      ]
+    },
+    {
+      "id": "fin_madre",
+      "text": [
+        "—¡Claro que sí! —dijo Irene—. Mi madre es de París, y necesita un trabajo.",
+        "—¡Perfecto! —dijo el inspector.",
+        "El lunes, la madre de Irene empezó a trabajar en la escuela. Es una profesora muy buena.",
+        "Yo ya no soy el profesor de francés. Ahora trabajo en la oficina de la escuela. Tengo menos dinero, pero por la noche puedo dormir muy bien.",
+        "Y todos los días voy a la clase de francés, porque ahora soy un alumno más.",
+        "—¿Quién quiere hablar? —dijo hoy la profesora.",
+        "—¡Yo! —le dije. Y no tenía miedo."
+      ],
+      "english": [
+        "“Of course!” said Irene. “My mother is from Paris, and she needs a job.”",
+        "“Perfect!” said the inspector.",
+        "On Monday, Irene's mother started working at the school. She's a very good teacher.",
+        "I'm not the French teacher anymore. Now I work in the school office. I have less money, but at night I can sleep very well.",
+        "And every day I go to the French class, because now I'm just another student.",
+        "“Who wants to speak?” the teacher said today.",
+        "“Me!” I told her. And I wasn't afraid."
+      ]
+    },
+    {
+      "id": "fin_aprender",
+      "text": [
+        "—Está bien —me dijo el inspector—. Durante un año, la escuela va a tener otro profesor. Usted va a ser un alumno más. Si después de un año sabe hablar francés, puede volver a ser el profesor.",
+        "Fue un año difícil. Tenía que estudiar francés todos los días, pero Irene y su madre siempre estaban ahí para ayudar.",
+        "Hoy vino otra vez el inspector. Me dio la mano y me hizo una pregunta en francés.",
+        "¡Y esta vez lo entendí todo! Hablar con él ya no era difícil.",
+        "—Perfecto —me dijo—. El lunes puede volver a la escuela. ¡Usted es el profesor de francés!"
+      ],
+      "english": [
+        "“All right,” the inspector told me. “For a year, the school is going to have another teacher. You're going to be just another student. If after a year you can speak French, you can be the teacher again.”",
+        "It was a difficult year. I had to study French every day, but Irene and her mother were always there to help.",
+        "Today the inspector came again. He shook my hand and asked me a question in French.",
+        "And this time I understood everything! Talking to him wasn't difficult anymore.",
+        "“Perfect,” he told me. “On Monday you can come back to the school. You're the French teacher!”"
+      ]
+    },
+    {
+      "id": "fin_mentira",
+      "text": [
+        "El inspector se fue muy feliz. Y yo todavía tengo mi trabajo.",
+        "Pero una semana después, el inspector vino otra vez a la escuela.",
+        "—El lunes tiene que ir a París —me dijo—. Va a hablar en francés con un montón de profesores.",
+        "No le dije la verdad al inspector, y ahora tengo un problema más grande.",
+        "—Irene —le dije después—, necesito ayuda otra vez."
+      ],
+      "english": [
+        "The inspector left very happy. And I still have my job.",
+        "But a week later, the inspector came to the school again.",
+        "“On Monday you have to go to Paris,” he told me. “You're going to talk in French with a whole lot of teachers.”",
+        "I didn't tell the inspector the truth, and now I have a bigger problem.",
+        "“Irene,” I told her afterwards, “I need help again.”"
+      ]
+    },
+    {
+      "id": "fin_casa",
+      "text": [
+        "Una hora después, el director salió de la cocina y le dijo la verdad al inspector: él no sabe hablar francés, y yo tampoco.",
+        "Perdí mi trabajo. Ahora la madre de Irene es la profesora de francés.",
+        "Ayer vi a Irene en la calle.",
+        "—La clase va bien —me dijo—. Pero usted también era un buen profesor. ¿Por qué no vino?",
+        "—Porque tenía miedo —le dije."
+      ],
+      "english": [
+        "An hour later, the head came out of the kitchen and told the inspector the truth: he can't speak French, and neither can I.",
+        "I lost my job. Now Irene's mother is the French teacher.",
+        "Yesterday I saw Irene in the street.",
+        "“The class is going well,” she told me. “But you were a good teacher too. Why didn't you come?”",
+        "“Because I was afraid,” I told her."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "language": "por",
+  "grams": 200,
+  "choice_grams": 200,
+  "title": "Esse chinelo é meu!",
+  "title_english": "Those Flip-Flops Are Mine!",
+  "genre": "comedy",
+  "names": [
+    "Tainá"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "chinelo"
+      ],
+      "english": "flip-flops"
+    },
+    {
+      "forms": [
+        "praia"
+      ],
+      "english": "beach"
+    },
+    {
+      "forms": [
+        "igual",
+        "iguais"
+      ],
+      "english": "just like, the same"
+    },
+    {
+      "forms": [
+        "pequeno"
+      ],
+      "english": "small"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "É bom aqui na praia, mas eu já vou.",
+        "Onde está o meu chinelo?",
+        "Tem um chinelo aqui. É igual ao meu, mas é pequeno. Não é o meu!",
+        "E lá vai alguém com o meu chinelo! Eu não sei quem ela é."
+      ],
+      "english": [
+        "It's nice here at the beach, but I'm leaving now.",
+        "Where are my flip-flops?",
+        "There are some flip-flops here. They're just like mine, but they're small. They aren't mine!",
+        "And there goes someone with my flip-flops! I don't know who she is."
+      ],
+      "choices": [
+        {
+          "english": "Call out to her that those flip-flops are yours.",
+          "answers": [
+            "Esse chinelo é meu!",
+            "Você! Esse chinelo é meu!"
+          ],
+          "to": "claim"
+        },
+        {
+          "english": "Say to yourself that you'll go in these, then.",
+          "answers": [
+            "Então eu vou com esse.",
+            "Então vou com esse.",
+            "Eu vou com esse."
+          ],
+          "to": "small"
+        }
+      ]
+    },
+    {
+      "id": "claim",
+      "text": [
+        "— Esse aqui? Não, é meu!"
+      ],
+      "english": [
+        "“These? No, they're mine!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that hers are small.",
+          "answers": [
+            "O seu é pequeno.",
+            "O seu chinelo é pequeno."
+          ],
+          "to": "real"
+        },
+        {
+          "english": "Tell her that hers are here.",
+          "answers": [
+            "O seu está aqui.",
+            "O seu chinelo está aqui."
+          ],
+          "to": "which"
+        },
+        {
+          "english": "Tell her all right, they're hers.",
+          "answers": [
+            "Está bem, é seu.",
+            "Tudo bem, é seu."
+          ],
+          "to": "gone"
+        }
+      ]
+    },
+    {
+      "id": "which",
+      "text": [
+        "— Esse aí? Mas são iguais! Qual é o meu e qual é o seu?"
+      ],
+      "english": [
+        "“Those? But they're the same! Which are mine and which are yours?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that the small ones are hers.",
+          "answers": [
+            "O pequeno é seu.",
+            "O pequeno é o seu.",
+            "O seu é o pequeno."
+          ],
+          "to": "real"
+        },
+        {
+          "english": "Tell her that the small ones are yours.",
+          "answers": [
+            "O pequeno é meu.",
+            "O pequeno é o meu.",
+            "O meu é o pequeno."
+          ],
+          "to": "gone2"
+        }
+      ]
+    },
+    {
+      "id": "real",
+      "text": [
+        "— Pequeno? É, o meu é pequeno. E esse aqui... não é!",
+        "Agora ela está aqui comigo.",
+        "— É mesmo! O pequeno é o meu, e esse é o seu.",
+        "Agora ela tem o chinelo dela, e eu tenho o meu.",
+        "— Eu sou a Tainá. É bom aqui na praia, não é?"
+      ],
+      "english": [
+        "“Small? Yes, mine are small. And these... aren't!”",
+        "Now she's here with me.",
+        "“Oh, you're right! The small ones are mine, and these are yours.”",
+        "Now she has her flip-flops, and I have mine.",
+        "“I'm Tainá. It's nice here at the beach, isn't it?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if she's going to be here tomorrow.",
+          "answers": [
+            "Você vai estar aqui amanhã?",
+            "Amanhã você vai estar aqui?"
+          ],
+          "to": "tomorrow"
+        },
+        {
+          "english": "Ask her if she's with someone.",
+          "answers": [
+            "Você está com alguém?",
+            "Você está aqui com alguém?"
+          ],
+          "to": "now"
+        },
+        {
+          "english": "Tell her that you're going now.",
+          "answers": [
+            "Eu já vou.",
+            "Agora eu vou.",
+            "Agora eu já vou."
+          ],
+          "to": "bye"
+        }
+      ]
+    },
+    {
+      "id": "small",
+      "text": [
+        "Mas é muito pequeno para mim!",
+        "E agora ela está aqui.",
+        "— O meu chinelo é pequeno, e esse aqui não é. O meu é esse aí!"
+      ],
+      "english": [
+        "But they're too small for me!",
+        "And now she's here.",
+        "“My flip-flops are small, and these aren't. Mine are those!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she has yours.",
+          "answers": [
+            "Você está com o meu.",
+            "Você está com o meu chinelo.",
+            "E você está com o meu."
+          ],
+          "to": "swap"
+        },
+        {
+          "english": "Tell her no, they're yours.",
+          "answers": [
+            "Não, é meu.",
+            "Não, esse é meu.",
+            "Não, esse chinelo é meu."
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "swap",
+      "text": [
+        "— É mesmo! São iguais, mas o meu é o pequeno.",
+        "Agora ela tem o chinelo dela, e eu tenho o meu.",
+        "— Eu sou a Tainá. É bom aqui na praia, não é?"
+      ],
+      "english": [
+        "“Oh, you're right! They're the same, but mine are the small ones.”",
+        "Now she has her flip-flops, and I have mine.",
+        "“I'm Tainá. It's nice here at the beach, isn't it?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if she's going to be here tomorrow.",
+          "answers": [
+            "Você vai estar aqui amanhã?",
+            "Amanhã você vai estar aqui?"
+          ],
+          "to": "tomorrow"
+        },
+        {
+          "english": "Ask her if she's with someone.",
+          "answers": [
+            "Você está com alguém?",
+            "Você está aqui com alguém?"
+          ],
+          "to": "now"
+        },
+        {
+          "english": "Tell her that you're going now.",
+          "answers": [
+            "Eu já vou.",
+            "Agora eu vou.",
+            "Agora eu já vou."
+          ],
+          "to": "bye"
+        }
+      ]
+    },
+    {
+      "id": "tomorrow",
+      "text": [
+        "— Vou, sim! E você?",
+        "— Eu também.",
+        "— Então, amanhã, aqui na praia! Eu com o meu chinelo, e você com o seu!",
+        "E lá vai a Tainá, agora com o chinelo dela."
+      ],
+      "english": [
+        "“Yes, I am! And you?”",
+        "“Me too.”",
+        "“Then tomorrow, here at the beach! Me with my flip-flops, and you with yours!”",
+        "And there goes Tainá, now with her own flip-flops."
+      ]
+    },
+    {
+      "id": "now",
+      "text": [
+        "— Não, com ninguém. E você?",
+        "— Eu também não.",
+        "— Então agora você está comigo!",
+        "Então eu ainda não vou. Quero mais praia!"
+      ],
+      "english": [
+        "“No, nobody. And you?”",
+        "“Me neither.”",
+        "“Then now you're with me!”",
+        "So I'm not leaving yet. I want more beach!"
+      ]
+    },
+    {
+      "id": "bye",
+      "text": [
+        "— Já? Então está bem.",
+        "Lá vai a Tainá com o chinelo dela, e eu vou com o meu.",
+        "Agora eu sei quem ela é, mas só isso."
+      ],
+      "english": [
+        "“Already? OK, then.”",
+        "There goes Tainá with her flip-flops, and I go with mine.",
+        "Now I know who she is, but that's all."
+      ]
+    },
+    {
+      "id": "gone",
+      "text": [
+        "— É, sim!",
+        "E lá vai ela com o meu chinelo.",
+        "O chinelo dela ainda está aqui, mas é muito pequeno para mim.",
+        "Então eu vou sem chinelo."
+      ],
+      "english": [
+        "“Yes, they are!”",
+        "And there she goes with my flip-flops.",
+        "Her flip-flops are still here, but they're too small for me.",
+        "So I go without flip-flops."
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "— Seu? Mas é muito pequeno para você!",
+        "— É mesmo. Não é o meu.",
+        "— Eu sei! O seu é esse aqui.",
+        "Agora ela tem o chinelo dela, e eu tenho o meu.",
+        "Mas ela não quer mais nada comigo. Lá vai ela, e eu ainda não sei quem ela é."
+      ],
+      "english": [
+        "“Yours? But they're too small for you!”",
+        "“You're right. They aren't mine.”",
+        "“I know! Yours are these ones here.”",
+        "Now she has her flip-flops, and I have mine.",
+        "But she doesn't want anything more to do with me. There she goes, and I still don't know who she is."
+      ]
+    },
+    {
+      "id": "gone2",
+      "text": [
+        "— O pequeno é seu? Então esse aqui é o meu mesmo!",
+        "E lá vai ela com o meu chinelo.",
+        "Agora eu tenho o chinelo dela, mas ele é muito pequeno para mim!"
+      ],
+      "english": [
+        "“The small ones are yours? Then these really are mine!”",
+        "And there she goes with my flip-flops.",
+        "Now I have her flip-flops, but they're too small for me!"
+      ]
+    }
+  ]
+}

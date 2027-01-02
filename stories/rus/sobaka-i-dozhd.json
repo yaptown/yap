@@ -1,0 +1,389 @@
+{
+  "language": "rus",
+  "grams": 150,
+  "choice_grams": 150,
+  "title": "Собака и дождь",
+  "title_english": "The Dog and the Rain",
+  "genre": "everyday",
+  "names": [
+    "Рекс",
+    "Рекса",
+    "Рексу",
+    "Рексом",
+    "Рексе",
+    "Игорь",
+    "Игорем"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "собака"
+      ],
+      "english": "dog"
+    },
+    {
+      "forms": [
+        "дождь"
+      ],
+      "english": "rain"
+    },
+    {
+      "forms": [
+        "погулять",
+        "гулять",
+        "гуляем"
+      ],
+      "english": "to go for a walk"
+    },
+    {
+      "forms": [
+        "лужа"
+      ],
+      "english": "puddle"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "У нас с Игорем есть собака. Это Рекс.",
+        "— Игорь, Рексу надо погулять!",
+        "— Я знаю. Но там дождь."
+      ],
+      "english": [
+        "Igor and I have a dog. This is Rex.",
+        "“Igor, Rex needs to go for a walk!”",
+        "“I know. But it's raining out there.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he can walk Rex.",
+          "answers": [
+            "Ты можешь с ним погулять?",
+            "Ты можешь погулять с ним?",
+            "Ты можешь погулять с Рексом?"
+          ],
+          "to": "you"
+        },
+        {
+          "english": "Tell him that you can't today.",
+          "answers": [
+            "Сегодня я не могу.",
+            "Я не могу сегодня."
+          ],
+          "to": "cant"
+        },
+        {
+          "english": "Tell him that it's better not to go now.",
+          "answers": [
+            "Лучше не сейчас.",
+            "Сейчас лучше не надо."
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "you",
+      "text": [
+        "— Я? А почему не ты?",
+        "— Там дождь!",
+        "— Для меня там тоже дождь!",
+        "А Рексу очень надо."
+      ],
+      "english": [
+        "“Me? Why not you?”",
+        "“It's raining out there!”",
+        "“It's raining out there for me too!”",
+        "And Rex really needs to go."
+      ],
+      "choices": [
+        {
+          "english": "Suggest him today and you tomorrow.",
+          "answers": [
+            "Сегодня ты, а завтра я.",
+            "Сегодня ты, завтра я.",
+            "Ты сегодня, а я завтра."
+          ],
+          "to": "deal"
+        },
+        {
+          "english": "Tell him that you can walk Rex.",
+          "answers": [
+            "Я могу с ним погулять.",
+            "Я могу погулять с ним.",
+            "Я могу погулять с Рексом."
+          ],
+          "to": "me"
+        },
+        {
+          "english": "Tell him that you want to go for a walk with him and Rex.",
+          "answers": [
+            "Я хочу погулять с тобой и с Рексом.",
+            "Я хочу погулять с тобой и Рексом."
+          ],
+          "to": "both"
+        }
+      ]
+    },
+    {
+      "id": "cant",
+      "text": [
+        "— А почему?",
+        "— Там дождь…",
+        "— Тогда и я не могу!",
+        "А Рексу очень надо."
+      ],
+      "english": [
+        "“Why not?”",
+        "“It's raining out there…”",
+        "“Then I can't either!”",
+        "And Rex really needs to go."
+      ],
+      "choices": [
+        {
+          "english": "Suggest him today and you tomorrow.",
+          "answers": [
+            "Сегодня ты, а завтра я.",
+            "Сегодня ты, завтра я.",
+            "Ты сегодня, а я завтра."
+          ],
+          "to": "deal"
+        },
+        {
+          "english": "Tell him that you can walk Rex.",
+          "answers": [
+            "Я могу с ним погулять.",
+            "Я могу погулять с ним.",
+            "Я могу погулять с Рексом."
+          ],
+          "to": "me"
+        },
+        {
+          "english": "Tell him that you want to go for a walk with him and Rex.",
+          "answers": [
+            "Я хочу погулять с тобой и с Рексом.",
+            "Я хочу погулять с тобой и Рексом."
+          ],
+          "to": "both"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "— Да. Там дождь, а здесь его нет.",
+        "Мы здесь, а там дождь, дождь и дождь. И теперь Рексу уже очень надо."
+      ],
+      "english": [
+        "“Yes. It's raining out there, and in here it isn't.”",
+        "We're in here, and out there it's rain, rain and more rain. And now Rex really needs to go."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you can walk Rex.",
+          "answers": [
+            "Я могу с ним погулять.",
+            "Я могу погулять с ним.",
+            "Я могу погулять с Рексом."
+          ],
+          "to": "me"
+        },
+        {
+          "english": "Tell him that you want to go for a walk with him and Rex.",
+          "answers": [
+            "Я хочу погулять с тобой и с Рексом.",
+            "Я хочу погулять с тобой и Рексом."
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell him again: not now.",
+          "answers": [
+            "Не сейчас.",
+            "Нет, не сейчас."
+          ],
+          "to": "puddle"
+        }
+      ]
+    },
+    {
+      "id": "deal",
+      "text": [
+        "— А если завтра тоже дождь?"
+      ],
+      "english": [
+        "“And if it rains tomorrow too?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's you tomorrow, even if it rains.",
+          "answers": [
+            "Завтра я, даже если дождь.",
+            "Даже если дождь, завтра я.",
+            "Завтра я, даже если завтра дождь."
+          ],
+          "to": "promise"
+        },
+        {
+          "english": "Tell him that if it rains tomorrow, it's him.",
+          "answers": [
+            "Если дождь, тогда ты.",
+            "Если завтра дождь, тогда ты.",
+            "Если завтра тоже дождь, тогда ты."
+          ],
+          "to": "unfair"
+        }
+      ]
+    },
+    {
+      "id": "promise",
+      "text": [
+        "— Ну, тогда да. Сегодня я.",
+        "Теперь Игорь и Рекс там, а я здесь.",
+        "А завтра я… Пожалуйста, только не дождь!"
+      ],
+      "english": [
+        "“Well, OK then. Today it's me.”",
+        "Now Igor and Rex are out there, and I'm in here.",
+        "And tomorrow it's me… Please, anything but rain!"
+      ]
+    },
+    {
+      "id": "unfair",
+      "text": [
+        "— Что? Если дождь, тогда я, а если нет, тогда ты? Нет, нет и нет!",
+        "А Рексу уже очень надо."
+      ],
+      "english": [
+        "“What? If it rains, it's me, and if it doesn't, it's you? No, no and no!”",
+        "And by now Rex really needs to go."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you can walk Rex.",
+          "answers": [
+            "Я могу с ним погулять.",
+            "Я могу погулять с ним.",
+            "Я могу погулять с Рексом."
+          ],
+          "to": "me"
+        },
+        {
+          "english": "Tell him that you want to go for a walk with him and Rex.",
+          "answers": [
+            "Я хочу погулять с тобой и с Рексом.",
+            "Я хочу погулять с тобой и Рексом."
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell him that it's better not to go now.",
+          "answers": [
+            "Тогда лучше не сейчас.",
+            "Лучше не сейчас."
+          ],
+          "to": "puddle"
+        }
+      ]
+    },
+    {
+      "id": "me",
+      "text": [
+        "— Да? Ну, тогда ты!",
+        "Теперь мы с Рексом гуляем.",
+        "Но здесь дождь, и Рекс больше не хочет!"
+      ],
+      "english": [
+        "“Yeah? Well, you then!”",
+        "Now Rex and I are out for a walk.",
+        "But it's raining out here, and Rex doesn't want to anymore!"
+      ],
+      "choices": [
+        {
+          "english": "Tell Rex that he needs to.",
+          "answers": [
+            "Рекс, тебе надо!",
+            "Рекс, надо!",
+            "Тебе надо, Рекс!"
+          ],
+          "to": "done"
+        },
+        {
+          "english": "Tell Rex that it's better not to go now.",
+          "answers": [
+            "Рекс, лучше не сейчас.",
+            "Лучше не сейчас."
+          ],
+          "to": "back"
+        }
+      ]
+    },
+    {
+      "id": "done",
+      "text": [
+        "Мы гуляем и гуляем. Теперь Рексу уже не надо!",
+        "Мы уже не там, где дождь, а здесь, с Игорем.",
+        "— Что это? Здесь лужа! Это Рекс?",
+        "— Нет! Это дождь. Он на мне и на Рексе!"
+      ],
+      "english": [
+        "We walk and walk. Now Rex doesn't need to anymore!",
+        "We aren't out in the rain anymore, but in here, with Igor.",
+        "“What's this? There's a puddle here! Is it Rex?”",
+        "“No! It's the rain. It's all over me and Rex!”"
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "Теперь мы уже не там, где дождь, а здесь, с Игорем.",
+        "— Что это? Здесь лужа! Это дождь?",
+        "— Нет. Это Рекс.",
+        "Теперь Рексу уже не надо гулять."
+      ],
+      "english": [
+        "Now we aren't out in the rain anymore, but in here, with Igor.",
+        "“What's this? There's a puddle here! Is it the rain?”",
+        "“No. It's Rex.”",
+        "Now Rex doesn't need to go for a walk anymore."
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "— Мы все? Ты, я и Рекс?",
+        "— Да. Так лучше.",
+        "— Ну, если с тобой, тогда да.",
+        "Теперь мы гуляем: Игорь, Рекс и я. Здесь дождь. Ну и что? Мы все здесь!",
+        "— Игорь, завтра тоже так?",
+        "— Да! А если завтра тоже дождь, тогда только ты и Рекс!"
+      ],
+      "english": [
+        "“All of us? You, me and Rex?”",
+        "“Yes. It's better like that.”",
+        "“Well, if it's with you, then yes.”",
+        "Now we're out for a walk: Igor, Rex and I. It's raining out here. So what? We're all here!",
+        "“Igor, like this tomorrow too?”",
+        "“Yes! And if it rains tomorrow too, then it's just you and Rex!”"
+      ]
+    },
+    {
+      "id": "puddle",
+      "text": [
+        "— Да, не сейчас.",
+        "Мы с Игорем здесь. И Рекс здесь.",
+        "— Игорь, дождь там, а лужа здесь! Почему?",
+        "— Это не дождь. Это Рекс.",
+        "Теперь Рексу уже не надо гулять."
+      ],
+      "english": [
+        "“Right, not now.”",
+        "Igor and I are in here. And Rex is in here.",
+        "“Igor, the rain is out there, but there's a puddle in here! Why?”",
+        "“It isn't the rain. It's Rex.”",
+        "Now Rex doesn't need to go for a walk anymore."
+      ]
+    }
+  ]
+}

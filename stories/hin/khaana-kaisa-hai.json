@@ -1,0 +1,443 @@
+{
+  "language": "hin",
+  "grams": 400,
+  "choice_grams": 400,
+  "title": "खाना अच्छा है ना?",
+  "title_english": "The Food's Good, Isn't It?",
+  "genre": "comedy",
+  "names": [
+    "मनोज"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "दाल"
+      ],
+      "english": "dal, a lentil dish"
+    },
+    {
+      "forms": [
+        "नमक"
+      ],
+      "english": "salt"
+    },
+    {
+      "forms": [
+        "चीनी"
+      ],
+      "english": "sugar"
+    },
+    {
+      "forms": [
+        "बनाना",
+        "बनाई",
+        "बनाओ"
+      ],
+      "english": "to make, to cook"
+    },
+    {
+      "forms": [
+        "सबको",
+        "सबके लिए"
+      ],
+      "english": "everybody (सबके लिए: for everybody)"
+    },
+    {
+      "forms": [
+        "चखना",
+        "चखो",
+        "चख"
+      ],
+      "english": "to taste"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "मनोज मेरा दोस्त है। उसे अपना काम अच्छा नहीं लगता। उसे वह काम छोड़ देना है, और फिर सबके लिए खाना बनाना है।",
+        "आज मैं उसके घर पर हूँ, और उसने मेरे लिए दाल बनाई है, और चाय भी।",
+        "“यार, यह सब तुम्हारे लिए है। चलो, चखो!”",
+        "अरे! यह क्या है? दाल में नमक नहीं है, चीनी है! बहुत चीनी! और चाय में नमक है!",
+        "“दाल अच्छी है ना?”"
+      ],
+      "english": [
+        "Manoj is my friend. He doesn't like his job. He wants to quit that job, and then cook for everybody.",
+        "Today I'm at his house, and he has made dal for me, and tea too.",
+        "“Hey, this is all for you. Come on, taste it!”",
+        "Oh! What's this? There's no salt in the dal, there's sugar! A lot of sugar! And there's salt in the tea!",
+        "“The dal's good, isn't it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, it's very good.",
+          "answers": [
+            "हाँ, बहुत अच्छी है।",
+            "हाँ, दाल बहुत अच्छी है।"
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell him no, it isn't good.",
+          "answers": [
+            "नहीं, अच्छी नहीं है।",
+            "नहीं, दाल अच्छी नहीं है।"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Ask him what's in the dal.",
+          "answers": [
+            "दाल में क्या है?",
+            "दाल में क्या-क्या है?"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "“दाल है, पानी है, और नमक है।”",
+        "“नमक?”",
+        "“हाँ, बहुत नमक! अच्छी है ना?”"
+      ],
+      "english": [
+        "“There's dal, there's water, and there's salt.”",
+        "“Salt?”",
+        "“Yes, a lot of salt! It's good, isn't it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it isn't salt, it's sugar.",
+          "answers": [
+            "यह नमक नहीं है, चीनी है।",
+            "वह नमक नहीं है, चीनी है।"
+          ],
+          "to": "sugar"
+        },
+        {
+          "english": "Tell him yes, it's very good.",
+          "answers": [
+            "हाँ, बहुत अच्छी है।",
+            "हाँ, दाल बहुत अच्छी है।"
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "“सच में? तो यह भी तुम्हारे लिए है!”",
+        "अब मेरे पास और भी दाल है। और मनोज के हाथ में फ़ोन है।",
+        "“अब मुझे सर को फ़ोन करना है। मुझे काम छोड़ देना है, और अभी!”"
+      ],
+      "english": [
+        "“Really? Then this is for you too!”",
+        "Now I have even more dal. And Manoj has the phone in his hand.",
+        "“Now I have to phone my boss. I want to quit my job, and right now!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, make the call.",
+          "answers": [
+            "ठीक है, करो।",
+            "ठीक है, फ़ोन करो।"
+          ],
+          "to": "quit"
+        },
+        {
+          "english": "Tell him not to phone now.",
+          "answers": [
+            "अभी फ़ोन मत करो।",
+            "अभी मत करो।"
+          ],
+          "to": "stop"
+        }
+      ]
+    },
+    {
+      "id": "stop",
+      "text": [
+        "“क्यों नहीं? तुमने तो कहा कि दाल बहुत अच्छी है!”"
+      ],
+      "english": [
+        "“Why not? You said the dal is very good!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that there's sugar in the dal.",
+          "answers": [
+            "दाल में चीनी है।",
+            "मनोज, दाल में चीनी है।"
+          ],
+          "to": "late"
+        },
+        {
+          "english": "Tell him to take the dal to work first.",
+          "answers": [
+            "पहले यह दाल काम पर ले जाओ।",
+            "पहले दाल काम पर ले जाओ।"
+          ],
+          "to": "office"
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "text": [
+        "“चीनी? तो तुमने क्यों कहा कि दाल अच्छी है?”",
+        "“क्योंकि तुम मेरे दोस्त हो।”",
+        "“दोस्त हो, तो मुझे सब कुछ बताओ!”",
+        "“ठीक है। चाय भी अच्छी नहीं है। चाय में नमक है!”",
+        "“अरे नहीं! अब मैं क्या करूँ?”"
+      ],
+      "english": [
+        "“Sugar? Then why did you say the dal is good?”",
+        "“Because you're my friend.”",
+        "“If you're a friend, tell me everything!”",
+        "“All right. The tea isn't good either. There's salt in the tea!”",
+        "“Oh no! What do I do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to make it again.",
+          "answers": [
+            "फिर से बनाओ।",
+            "दाल फिर से बनाओ।"
+          ],
+          "to": "again"
+        },
+        {
+          "english": "Tell him that the two of you have to eat out.",
+          "answers": [
+            "हमें बाहर खाना है।",
+            "चलो, हमें बाहर खाना है।"
+          ],
+          "to": "out"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "“नहीं? लेकिन मैंने तो सब कुछ सही किया!”"
+      ],
+      "english": [
+        "“No? But I did everything right!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that there's sugar in the dal.",
+          "answers": [
+            "दाल में चीनी है।",
+            "मनोज, दाल में चीनी है।"
+          ],
+          "to": "sugar"
+        },
+        {
+          "english": "Tell him to taste it too.",
+          "answers": [
+            "तुम भी चखो।"
+          ],
+          "to": "taste"
+        }
+      ]
+    },
+    {
+      "id": "taste",
+      "text": [
+        "“ठीक है, मुझे भी चखना है।”",
+        "अब मनोज दाल चख रहा है।",
+        "“अरे! यह क्या है? दाल में चीनी है! तो चाय में क्या है?”",
+        "“नमक।”",
+        "“अरे नहीं! अब मैं क्या करूँ?”"
+      ],
+      "english": [
+        "“All right, let me taste it too.”",
+        "Now Manoj is tasting the dal.",
+        "“Oh! What's this? There's sugar in the dal! Then what's in the tea?”",
+        "“Salt.”",
+        "“Oh no! What do I do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to make it again.",
+          "answers": [
+            "फिर से बनाओ।",
+            "दाल फिर से बनाओ।"
+          ],
+          "to": "again"
+        },
+        {
+          "english": "Tell him that the two of you have to eat out.",
+          "answers": [
+            "हमें बाहर खाना है।",
+            "चलो, हमें बाहर खाना है।"
+          ],
+          "to": "out"
+        }
+      ]
+    },
+    {
+      "id": "sugar",
+      "text": [
+        "“चीनी? नहीं, नहीं, वह तो नमक है! मुझे भी चखना है…”",
+        "अब मनोज दाल चख रहा है।",
+        "“अरे! यह तो सच में चीनी है! तो चाय में क्या है?”",
+        "“नमक।”",
+        "“अरे नहीं! अब मैं क्या करूँ?”"
+      ],
+      "english": [
+        "“Sugar? No, no, that's salt! Let me taste it too…”",
+        "Now Manoj is tasting the dal.",
+        "“Oh! It really is sugar! Then what's in the tea?”",
+        "“Salt.”",
+        "“Oh no! What do I do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to make it again.",
+          "answers": [
+            "फिर से बनाओ।",
+            "दाल फिर से बनाओ।"
+          ],
+          "to": "again"
+        },
+        {
+          "english": "Tell him that the two of you have to eat out.",
+          "answers": [
+            "हमें बाहर खाना है।",
+            "चलो, हमें बाहर खाना है।"
+          ],
+          "to": "out"
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "text": [
+        "मनोज ने फिर से दाल बनाई है।",
+        "“अब बताओ। अच्छी है या नहीं?”",
+        "दाल में नमक है, और चीनी नहीं है।",
+        "“यह सच में बहुत अच्छी है!”",
+        "“तो अब काम छोड़ देना सही है?”"
+      ],
+      "english": [
+        "Manoj has made dal again.",
+        "“Now tell me. Is it good or not?”",
+        "There's salt in the dal, and there's no sugar.",
+        "“This is really very good!”",
+        "“So is it right to quit my job now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, he should cook for everybody.",
+          "answers": [
+            "हाँ, सबके लिए खाना बनाओ।",
+            "हाँ, तुम सबके लिए खाना बनाओ।"
+          ],
+          "to": "yes"
+        },
+        {
+          "english": "Tell him no, not now.",
+          "answers": [
+            "नहीं, अभी नहीं।",
+            "अभी नहीं।"
+          ],
+          "to": "notyet"
+        }
+      ]
+    },
+    {
+      "id": "quit",
+      "text": [
+        "“सर, मुझे यह काम छोड़ देना है!”",
+        "कुछ समय के बाद मनोज का काम खाना बनाना है। बाहर बहुत लोग हैं, और सबको दाल चाहिए।",
+        "लेकिन मनोज को अभी भी नहीं पता है कि दाल में चीनी है।",
+        "“भैया, यह क्या है? दाल में चीनी है! हमारे पैसे वापस करो!”",
+        "अब मनोज मुझे देख रहा है।",
+        "“तुमने तो कहा था कि दाल बहुत अच्छी है!”"
+      ],
+      "english": [
+        "“Sir, I want to quit this job!”",
+        "After some time, cooking is Manoj's job. There are a lot of people outside, and they all want dal.",
+        "But Manoj still doesn't know that there's sugar in the dal.",
+        "“Bhaiya, what is this? There's sugar in the dal! Give us our money back!”",
+        "Now Manoj is looking at me.",
+        "“But you said the dal was very good!”"
+      ]
+    },
+    {
+      "id": "yes",
+      "text": [
+        "कुछ समय के बाद मनोज का काम खाना बनाना है। बाहर बहुत लोग हैं, और सबको दाल चाहिए।",
+        "“यार, पहले तुम बताओ। नमक है या चीनी?”",
+        "“नमक है। और दाल बहुत अच्छी है!”",
+        "“सच में?”",
+        "“सच में!”"
+      ],
+      "english": [
+        "After some time, cooking is Manoj's job. There are a lot of people outside, and they all want dal.",
+        "“Hey, you tell me first. Is it salt or sugar?”",
+        "“It's salt. And the dal is very good!”",
+        "“Really?”",
+        "“Really!”"
+      ]
+    },
+    {
+      "id": "notyet",
+      "text": [
+        "“क्यों नहीं? दाल तो अच्छी है ना!”",
+        "“हाँ, दाल बहुत अच्छी है। लेकिन चाय में अभी भी नमक है! चाय भी फिर से बनाओ।”",
+        "“ठीक है। और मेरा काम?”",
+        "“कल काम पर जाओ, मनोज!”"
+      ],
+      "english": [
+        "“Why not? The dal is good, isn't it!”",
+        "“Yes, the dal is very good. But there's still salt in the tea! Make the tea again too.”",
+        "“All right. And my job?”",
+        "“Go to work tomorrow, Manoj!”"
+      ]
+    },
+    {
+      "id": "out",
+      "text": [
+        "अब हम बाहर हैं। यहाँ भी दाल है, और वह बहुत अच्छी है।",
+        "मनोज दाल वाले भैया से बात कर रहा है। “भैया, आपकी दाल में क्या है?”",
+        "“दाल, पानी और नमक।”",
+        "“और चीनी?”",
+        "“चीनी? दाल में? कभी नहीं!”",
+        "मनोज मुझे देख रहा है। “यार, कल मुझे काम पर जाना है। काम छोड़ देना अभी सही नहीं है।”"
+      ],
+      "english": [
+        "Now we're out. There's dal here too, and it's very good.",
+        "Manoj is talking to the dal man. “Bhaiya, what's in your dal?”",
+        "“Dal, water and salt.”",
+        "“And sugar?”",
+        "“Sugar? In dal? Never!”",
+        "Manoj is looking at me. “Hey, tomorrow I have to go to work. It isn't right to quit my job yet.”"
+      ]
+    },
+    {
+      "id": "office",
+      "text": [
+        "“काम पर? ठीक है! पहले वहाँ सबको मेरी दाल, और फिर फ़ोन!”",
+        "अब मनोज काम पर है, और मैं घर पर हूँ। वह फ़ोन पर है।",
+        "“यार, यहाँ सब कह रहे हैं कि दाल में चीनी है! तुमने क्यों कहा कि दाल अच्छी है?”",
+        "“क्योंकि तुम मेरे दोस्त हो।”",
+        "“दोस्त हो, तो मुझे सब कुछ बताओ!”",
+        "“ठीक है। चाय में नमक था।”"
+      ],
+      "english": [
+        "“To work? All right! First my dal for everybody there, and then the phone call!”",
+        "Now Manoj is at work, and I'm at home. He's on the phone.",
+        "“Hey, everybody here is saying there's sugar in the dal! Why did you say the dal is good?”",
+        "“Because you're my friend.”",
+        "“If you're a friend, tell me everything!”",
+        "“All right. There was salt in the tea.”"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,502 @@
+{
+  "language": "tha",
+  "grams": 5000,
+  "choice_grams": 2500,
+  "title": "เรือลำเดียว",
+  "title_english": "One Boat",
+  "genre": "two-hander",
+  "names": [
+    "สมาน",
+    "ดำรง"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "พาย"
+      ],
+      "english": "paddle; to row"
+    },
+    {
+      "forms": [
+        "คนละ"
+      ],
+      "english": "a different … each (คนละวัน: on different days)"
+    },
+    {
+      "forms": [
+        "ใบพัด"
+      ],
+      "english": "propeller"
+    },
+    {
+      "forms": [
+        "กลั้นหายใจ"
+      ],
+      "english": "to hold your breath"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "ผมชื่อสมาน พี่ดำรงเป็นพี่ชายของผม พ่อของเราเสียชีวิตในทะเล วันนั้นพ่อออกไปคนเดียว มีเชือกมาติดใบพัดเรือ พ่อลงไปตัด แล้วก็จมน้ำ เพราะไม่มีใครช่วยดึงขึ้นมา",
+        "พ่อทิ้งเรือไว้ให้เราสองคน พี่ดำรงอยากขาย แต่ผมไม่ยอม เราทะเลาะกัน แล้วก็ไม่ได้พูดกันอีกเลยหกปี เราใช้เรือกันคนละวัน ตอนนี้เมียผมกำลังจะมีลูก แต่พี่ยังไม่รู้",
+        "เช้านี้พี่ดำรงคิดว่าเป็นวันของเขา ผมก็คิดว่าเป็นวันของผม ไม่มีใครยอมลงจากเรือ เราก็เลยออกทะเลด้วยกันโดยไม่พูดกันสักคำ",
+        "ตอนเย็น เครื่องดับ ผมมองลงไปในน้ำ เห็นเชือกเก่าๆ เส้นใหญ่ติดอยู่ที่ใบพัด ที่นี่ไกลจากบ้านมาก โทรศัพท์ก็โทรหาใครไม่ได้",
+        "บนเรือมีมีดหนึ่งเล่ม เชือกหนึ่งเส้น กับพายหนึ่งอัน พี่ดำรงมองลงไปในน้ำ แล้วก็มองผม"
+      ],
+      "english": [
+        "My name is Saman. Damrong is my older brother. Our father died at sea. He went out alone that day, and a rope got caught in the boat's propeller. He went down to cut it and drowned, because there was nobody to pull him up.",
+        "Father left the boat to the two of us. Damrong wanted to sell it, but I wouldn't. We quarrelled, and we haven't spoken for six years. We use the boat on different days. Now my wife is going to have a baby, but he doesn't know yet.",
+        "This morning Damrong thought it was his day, and I thought it was mine. Neither of us would get off the boat, so we went out to sea together without saying a word.",
+        "In the evening the engine dies. I look down into the water and see a big old rope caught in the propeller. We're very far from home, and we can't reach anyone by phone.",
+        "On the boat there's one knife, one rope and one paddle. Damrong looks down into the water, then at me."
+      ],
+      "choices": [
+        {
+          "english": "Tell Damrong you'll go down and cut the rope.",
+          "answers": [
+            "พี่ เดี๋ยวผมลงไปตัดเชือก",
+            "ผมจะลงไปตัดเชือก",
+            "พี่ ผมจะลงไปตัดเชือกนะ"
+          ],
+          "to": "down_first"
+        },
+        {
+          "english": "Take the paddle and row, without talking to him.",
+          "answers": [
+            "ผมพายเรือโดยไม่พูดกับพี่",
+            "ผมพายเรือ แต่ไม่พูดกับพี่",
+            "ผมหยิบพายมาพายเรือโดยไม่พูดกับพี่"
+          ],
+          "to": "row"
+        }
+      ]
+    },
+    {
+      "id": "row",
+      "text": [
+        "ผมพายอยู่หนึ่งชั่วโมงจนเจ็บมือไปหมด ฟ้าเริ่มมืด มองไปทางไหนก็มีแต่น้ำ ผมไม่แน่ใจแล้วว่าบ้านอยู่ทางไหน",
+        "“บ้านอยู่ทางนั้น” พี่ดำรงพูดขึ้นมา “แกกำลังพายออกทะเล” นั่นเป็นคำแรกที่พี่พูดกับผมในรอบหกปี",
+        "“รู้แล้วทำไมไม่บอกตั้งแต่แรก” “ก็แกไม่ถาม” แล้วพี่ก็เอาพายไปจากมือผม “พอเถอะ ไกลขนาดนี้ พายกลับบ้านไม่ไหวหรอก ตอนเช้าอาจจะมีเรือผ่านมา”"
+      ],
+      "english": [
+        "I row for an hour, until my hands hurt all over. The sky is getting dark. Whichever way I look, there's only water. I'm not sure any more which way home is.",
+        "“Home's that way,” Damrong says suddenly. “You're rowing out to sea.” Those are the first words he's said to me in six years.",
+        "“If you knew, why didn't you say so from the start?” “You didn't ask.” Then he takes the paddle out of my hands. “That's enough. It's too far. We'll never manage to row home. A boat might come by in the morning.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you'll go down and cut the rope.",
+          "answers": [
+            "พี่ เดี๋ยวผมลงไปตัดเชือก",
+            "ผมจะลงไปตัดเชือก",
+            "งั้นผมลงไปตัดเชือกนะ"
+          ],
+          "to": "down"
+        },
+        {
+          "english": "Say it's better to wait until morning.",
+          "answers": [
+            "รอถึงเช้าดีกว่าพี่",
+            "งั้นรอถึงเช้าเถอะ",
+            "เรารอถึงเช้ากันเถอะพี่"
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "down_first",
+      "text": [
+        "“ไม่ได้!” พี่ดำรงจับแขนผมไว้ “พ่อก็ตายแบบนี้ แกลืมแล้วเหรอ” นั่นเป็นคำแรกที่พี่พูดกับผมในรอบหกปี",
+        "“ถ้าไม่ตัดเชือก เครื่องก็ไม่ติด แล้วเราจะกลับบ้านยังไงล่ะพี่” ผมถาม",
+        "พี่มองน้ำที่กำลังมืดลง “ตอนเช้าอาจจะมีเรือผ่านมา รอก่อนก็ได้ แต่ถ้าแกจะลงไปจริงๆ ต้องผูกเชือกของเราไว้กับตัว แล้วพี่จะจับไว้เอง”"
+      ],
+      "english": [
+        "“No!” Damrong grabs my arm. “This is how Father died. Have you forgotten?” Those are the first words he's said to me in six years.",
+        "“If we don't cut the rope, the engine won't start. Then how do we get home?” I ask.",
+        "He looks at the water, which is getting dark. “A boat might come by in the morning. We could wait. But if you're really going down, you have to tie our own rope around yourself, and I'll hold it.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to hold the rope: you're going down.",
+          "answers": [
+            "พี่จับเชือกไว้นะ ผมจะลงไป",
+            "พี่ช่วยจับเชือกไว้หน่อย ผมจะลงแล้ว",
+            "จับเชือกไว้นะพี่ ผมลงละ"
+          ],
+          "to": "dive"
+        },
+        {
+          "english": "Say it's better to wait until morning.",
+          "answers": [
+            "รอถึงเช้าดีกว่าพี่",
+            "งั้นรอถึงเช้าเถอะ",
+            "เรารอถึงเช้ากันเถอะพี่"
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "down",
+      "text": [
+        "“ไม่ได้!” พี่ดำรงจับแขนผมไว้ “พ่อก็ตายแบบนี้ แกลืมแล้วเหรอ”",
+        "“ถ้าไม่ตัดเชือก เครื่องก็ไม่ติด แล้วเราจะกลับบ้านยังไงล่ะพี่” ผมถาม",
+        "พี่มองน้ำที่กำลังมืดลง “ตอนเช้าอาจจะมีเรือผ่านมา รอก่อนก็ได้ แต่ถ้าแกจะลงไปจริงๆ ต้องผูกเชือกของเราไว้กับตัว แล้วพี่จะจับไว้เอง”"
+      ],
+      "english": [
+        "“No!” Damrong grabs my arm. “This is how Father died. Have you forgotten?”",
+        "“If we don't cut the rope, the engine won't start. Then how do we get home?” I ask.",
+        "He looks at the water, which is getting dark. “A boat might come by in the morning. We could wait. But if you're really going down, you have to tie our own rope around yourself, and I'll hold it.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to hold the rope: you're going down.",
+          "answers": [
+            "พี่จับเชือกไว้นะ ผมจะลงไป",
+            "พี่ช่วยจับเชือกไว้หน่อย ผมจะลงแล้ว",
+            "จับเชือกไว้นะพี่ ผมลงละ"
+          ],
+          "to": "dive"
+        },
+        {
+          "english": "Say it's better to wait until morning.",
+          "answers": [
+            "รอถึงเช้าดีกว่าพี่",
+            "งั้นรอถึงเช้าเถอะ",
+            "เรารอถึงเช้ากันเถอะพี่"
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "dive",
+      "text": [
+        "ผมผูกเชือกไว้กับตัว พี่ดำรงจับอีกข้างไว้ “ถ้าอยากขึ้นมา ให้ดึงเชือกสองครั้ง” พี่บอก แล้วก็เปิดไฟโทรศัพท์ให้ผม",
+        "น้ำเย็นมาก ใต้เรือมืดจนแทบไม่เห็นมือตัวเอง ผมตัดเชือกที่ติดใบพัดไปได้ครึ่งหนึ่ง แต่ตอนนี้ผมกลั้นหายใจไม่ไหวแล้ว"
+      ],
+      "english": [
+        "I tie the rope around myself. Damrong holds the other end. “If you want to come up, pull the rope twice,” he says, and he turns on his phone light for me.",
+        "The water is very cold. Under the boat it's so dark that I can hardly see my own hands. I've cut halfway through the rope that's caught in the propeller, but now I can't hold my breath any longer."
+      ],
+      "choices": [
+        {
+          "english": "Pull the rope twice, so Damrong pulls you up.",
+          "answers": [
+            "ผมดึงเชือกสองครั้ง",
+            "ดึงเชือกสองครั้ง",
+            "ผมจะดึงเชือกสองครั้ง"
+          ],
+          "to": "up"
+        },
+        {
+          "english": "Stay down and keep cutting.",
+          "answers": [
+            "ผมตัดเชือกต่อ",
+            "ตัดต่อไป",
+            "ผมจะตัดเชือกต่อไป"
+          ],
+          "to": "cut"
+        }
+      ]
+    },
+    {
+      "id": "up",
+      "text": [
+        "พี่ดำรงดึงผมขึ้นมาทันที ผมนอนหายใจแรงอยู่บนเรือ “พักก่อน ไม่ต้องรีบ” พี่บอก “พี่ไม่ปล่อยเชือกหรอก”",
+        "ผมลงไปอีกครั้ง พี่ก็ดึงผมขึ้นมาอีกครั้ง ครั้งที่สาม เชือกเก่าก็ขาด",
+        "“แกคิดว่าพี่อยากขายเรือเพราะอยากได้เงินใช่ไหม” พี่ถาม “ไม่ใช่หรอก พี่กลัวแกตายเหมือนพ่อ ทุกครั้งที่แกออกทะเล พี่ไปนั่งรอในรถที่ท่าเรือจนแกกลับมา แต่แกไม่เคยเห็นพี่”",
+        "เครื่องติดแล้ว! เรากลับบ้านได้แล้ว พี่ดำรงขับเรือ ส่วนผมนั่งอยู่ข้างๆ “แล้วเรือลำนี้ล่ะ” พี่ถาม “แกอยากทำยังไงกับมัน ครั้งนี้พี่จะฟังแก”"
+      ],
+      "english": [
+        "Damrong pulls me up at once. I lie on the boat, breathing hard. “Rest first. There's no hurry,” he says. “I won't let go of the rope.”",
+        "I go down again, and he pulls me up again. The third time, the old rope comes apart.",
+        "“You thought I wanted to sell the boat for the money, didn't you?” he asks. “It wasn't that. I was afraid you'd die like Father. Every time you went out to sea, I sat in my car at the harbour and waited until you came back. But you never saw me.”",
+        "The engine starts! We can go home. Damrong steers and I sit beside him. “And what about this boat?” he asks. “What do you want to do with it? This time I'll listen to you.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to sell the boat.",
+          "answers": [
+            "ขายเรือเถอะพี่",
+            "ขายเรือกันเถอะ",
+            "ขายเถอะพี่"
+          ],
+          "to": "end_sell"
+        },
+        {
+          "english": "Tell him you want to go out to sea together from now on.",
+          "answers": [
+            "ต่อไปออกทะเลด้วยกันนะพี่",
+            "ต่อไปผมอยากออกทะเลกับพี่",
+            "ต่อไปเราออกทะเลด้วยกันเถอะพี่"
+          ],
+          "to": "end_together"
+        },
+        {
+          "english": "Tell him to keep the boat and use it on different days, like before.",
+          "answers": [
+            "เก็บเรือไว้ แล้วใช้คนละวันเหมือนเดิม",
+            "ใช้เรือคนละวันเหมือนเดิมเถอะพี่",
+            "ใช้คนละวันเหมือนเดิม"
+          ],
+          "to": "end_days"
+        }
+      ]
+    },
+    {
+      "id": "cut",
+      "text": [
+        "ผมตัดต่อจนเชือกเก่าขาด แต่ผมไม่มีแรงเหลือแล้ว ทุกอย่างมืดไปหมด",
+        "ผมรู้สึกตัวอีกทีก็อยู่บนเรือแล้ว พี่ดำรงเปียกไปหมด “พี่บอกให้ดึงสองครั้ง!” พี่ตะโกน “พี่รอ แต่แกก็ไม่ดึง พี่ดึงเชือกเอง มันก็ติดอยู่ใต้เรือ พี่เลยต้องโดดลงไปเอาแกขึ้นมา!”",
+        "พี่นั่งลง มือของพี่ยังไม่ปล่อยแขนผม “ที่พี่อยากขายเรือ ไม่ใช่เพราะเงินหรอกนะ พี่กลัวแกตายเหมือนพ่อ ทุกครั้งที่แกออกทะเล พี่ไปนั่งรอในรถที่ท่าเรือจนแกกลับมา แต่แกไม่เคยเห็นพี่”",
+        "เครื่องติดแล้ว! เรากลับบ้านได้แล้ว พี่ดำรงขับเรือ ส่วนผมนั่งอยู่ข้างๆ “แล้วเรือลำนี้ล่ะ” พี่ถาม “แกอยากทำยังไงกับมัน ครั้งนี้พี่จะฟังแก”"
+      ],
+      "english": [
+        "I keep cutting until the old rope comes apart. But I have no strength left. Everything goes black.",
+        "When I come round, I'm on the boat. Damrong is soaked. “I told you to pull twice!” he shouts. “I waited, but you didn't pull. I pulled the rope myself, and it was stuck under the boat. So I had to jump in and get you out!”",
+        "He sits down. His hand still hasn't let go of my arm. “When I wanted to sell the boat, it wasn't about the money. I was afraid you'd die like Father. Every time you went out to sea, I sat in my car at the harbour and waited until you came back. But you never saw me.”",
+        "The engine starts! We can go home. Damrong steers and I sit beside him. “And what about this boat?” he asks. “What do you want to do with it? This time I'll listen to you.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to sell the boat.",
+          "answers": [
+            "ขายเรือเถอะพี่",
+            "ขายเรือกันเถอะ",
+            "ขายเถอะพี่"
+          ],
+          "to": "end_sell"
+        },
+        {
+          "english": "Tell him you want to go out to sea together from now on.",
+          "answers": [
+            "ต่อไปออกทะเลด้วยกันนะพี่",
+            "ต่อไปผมอยากออกทะเลกับพี่",
+            "ต่อไปเราออกทะเลด้วยกันเถอะพี่"
+          ],
+          "to": "end_together"
+        },
+        {
+          "english": "Tell him to keep the boat and use it on different days, like before.",
+          "answers": [
+            "เก็บเรือไว้ แล้วใช้คนละวันเหมือนเดิม",
+            "ใช้เรือคนละวันเหมือนเดิมเถอะพี่",
+            "ใช้คนละวันเหมือนเดิม"
+          ],
+          "to": "end_days"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "กลางคืนหนาวมาก เรามีน้ำหนึ่งขวดกับข้าวหนึ่งห่อ พี่ดำรงแบ่งข้าวให้ผมมากกว่า เหมือนตอนเรายังเด็ก",
+        "“ลูกสาวพี่เรียนจบแล้วนะ” พี่บอก จากบ้านผมไปบ้านพี่ เดินแค่ห้านาที แต่ผมไม่รู้เรื่องนี้เลย",
+        "กว่าจะเช้าก็อีกหลายชั่วโมง เรามีเวลาคุยกันทั้งคืน"
+      ],
+      "english": [
+        "The night is very cold. We have one bottle of water and one packet of rice. Damrong gives me the bigger share, like when we were children.",
+        "“My daughter's finished school, you know,” he says. It's only a five-minute walk from my house to his, but I knew nothing about it.",
+        "It's still many hours until morning. We have all night to talk."
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he wanted to sell the boat.",
+          "answers": [
+            "ทำไมพี่อยากขายเรือ",
+            "ทำไมตอนนั้นพี่อยากขายเรือ",
+            "พี่อยากขายเรือทำไม"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him your wife is going to have a baby.",
+          "answers": [
+            "เมียผมกำลังจะมีลูก",
+            "เมียผมจะมีลูกแล้วนะพี่",
+            "พี่ เมียผมท้อง"
+          ],
+          "to": "baby"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“แกคิดว่าพี่อยากได้เงินใช่ไหม” พี่ดำรงถาม “ไม่ใช่หรอก พี่กลัวแกตายเหมือนพ่อ ทุกครั้งที่แกออกทะเล พี่ไปนั่งรอในรถที่ท่าเรือจนแกกลับมา แต่แกไม่เคยเห็นพี่ แล้วแกล่ะ ทำไมไม่ยอมขาย”",
+        "“ก็พ่อทิ้งไว้ให้เราแค่เรือลำนี้” ผมตอบ",
+        "“พ่อทิ้งแกไว้ให้พี่ด้วย” พี่บอก แล้วก็ถอดเสื้อให้ผมใส่",
+        "ตอนเช้า มีเรือใหญ่ลำหนึ่งผ่านมา เราตะโกนเรียกจนเขาหยุด “ขึ้นมาได้เลย” กัปตันบอก “แต่ผมต้องรีบไป ลากเรือของคุณไปด้วยไม่ได้นะ”",
+        "ถ้าเราทิ้งเรือของพ่อไว้กลางทะเลแบบนี้ เราคงหามันไม่เจออีก “แกเลือกเลย” พี่ดำรงบอก “แกไปไหน พี่ก็ไปด้วย”"
+      ],
+      "english": [
+        "“You thought I wanted the money, didn't you?” asks Damrong. “It wasn't that. I was afraid you'd die like Father. Every time you went out to sea, I sat in my car at the harbour and waited until you came back. But you never saw me. And you? Why wouldn't you sell?”",
+        "“Because this boat is all Father left us,” I answer.",
+        "“He left me you, too,” he says, and he takes off his shirt and gives it to me to put on.",
+        "In the morning a big ship comes by. We shout until it stops. “You can come aboard,” says the captain. “But I'm in a hurry. I can't tow your boat.”",
+        "If we leave Father's boat in the middle of the sea like this, we'll probably never find it again. “You choose,” says Damrong. “Wherever you go, I'm going too.”"
+      ],
+      "choices": [
+        {
+          "english": "Say you should both get on the big ship.",
+          "answers": [
+            "ขึ้นเรือใหญ่กันเถอะพี่",
+            "ไปกับเรือใหญ่เถอะพี่",
+            "ขึ้นเรือเขาเถอะพี่"
+          ],
+          "to": "end_left"
+        },
+        {
+          "english": "Ask the captain to wait while you cut the rope.",
+          "answers": [
+            "รอผมตัดเชือกก่อนได้ไหมครับ",
+            "กัปตันครับ ขอตัดเชือกก่อนได้ไหม",
+            "ช่วยรอผมตัดเชือกหน่อยครับ"
+          ],
+          "to": "dawn"
+        }
+      ]
+    },
+    {
+      "id": "baby",
+      "text": [
+        "“จริงเหรอ!” พี่ดำรงตบหลังผมแรงมาก “พี่จะได้เป็นลุงแล้วเหรอ ทำไมไม่มีใครบอกพี่”",
+        "“ก็เราไม่พูดกัน” ผมตอบ",
+        "พี่คิดอยู่พักหนึ่ง “ที่พี่อยากขายเรือ ไม่ใช่เพราะเงินนะ พี่กลัวแกตายเหมือนพ่อ ทุกครั้งที่แกออกทะเล พี่ไปนั่งรอในรถที่ท่าเรือจนแกกลับมา แต่แกไม่เคยเห็นพี่” แล้วพี่ก็ถอดเสื้อให้ผมใส่",
+        "ตอนเช้า มีเรือใหญ่ลำหนึ่งผ่านมา เราตะโกนเรียกจนเขาหยุด “ขึ้นมาได้เลย” กัปตันบอก “แต่ผมต้องรีบไป ลากเรือของคุณไปด้วยไม่ได้นะ”",
+        "ถ้าเราทิ้งเรือของพ่อไว้กลางทะเลแบบนี้ เราคงหามันไม่เจออีก “แกเลือกเลย” พี่ดำรงบอก “แกไปไหน พี่ก็ไปด้วย”"
+      ],
+      "english": [
+        "“Really?” Damrong slaps me on the back, very hard. “I'm going to be an uncle? Why did nobody tell me?”",
+        "“Because we don't talk to each other,” I answer.",
+        "He thinks for a while. “When I wanted to sell the boat, it wasn't about the money. I was afraid you'd die like Father. Every time you went out to sea, I sat in my car at the harbour and waited until you came back. But you never saw me.” Then he takes off his shirt and gives it to me to put on.",
+        "In the morning a big ship comes by. We shout until it stops. “You can come aboard,” says the captain. “But I'm in a hurry. I can't tow your boat.”",
+        "If we leave Father's boat in the middle of the sea like this, we'll probably never find it again. “You choose,” says Damrong. “Wherever you go, I'm going too.”"
+      ],
+      "choices": [
+        {
+          "english": "Say you should both get on the big ship.",
+          "answers": [
+            "ขึ้นเรือใหญ่กันเถอะพี่",
+            "ไปกับเรือใหญ่เถอะพี่",
+            "ขึ้นเรือเขาเถอะพี่"
+          ],
+          "to": "end_left"
+        },
+        {
+          "english": "Ask the captain to wait while you cut the rope.",
+          "answers": [
+            "รอผมตัดเชือกก่อนได้ไหมครับ",
+            "กัปตันครับ ขอตัดเชือกก่อนได้ไหม",
+            "ช่วยรอผมตัดเชือกหน่อยครับ"
+          ],
+          "to": "dawn"
+        }
+      ]
+    },
+    {
+      "id": "dawn",
+      "text": [
+        "“ได้ แต่เร็วๆ นะ” กัปตันตอบ พี่ดำรงเอาเชือกของเราผูกตัวผมไว้ แล้วก็จับอีกข้าง",
+        "ตอนเช้ามองเห็นทุกอย่างใต้เรือ ผมลงไปสองครั้ง พี่ก็ดึงผมขึ้นมาสองครั้ง แล้วเชือกเก่าก็ขาด ผมตะโกนขอบคุณกัปตัน",
+        "เครื่องติดแล้ว! เรากลับบ้านได้แล้ว พี่ดำรงขับเรือ ส่วนผมนั่งอยู่ข้างๆ “แล้วเรือลำนี้ล่ะ” พี่ถาม “แกอยากทำยังไงกับมัน ครั้งนี้พี่จะฟังแก”"
+      ],
+      "english": [
+        "“All right, but be quick,” answers the captain. Damrong ties our own rope around me and holds the other end.",
+        "In the morning light I can see everything under the boat. I go down twice, and Damrong pulls me up twice. Then the old rope comes apart. I shout my thanks to the captain.",
+        "The engine starts! We can go home. Damrong steers and I sit beside him. “And what about this boat?” he asks. “What do you want to do with it? This time I'll listen to you.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to sell the boat.",
+          "answers": [
+            "ขายเรือเถอะพี่",
+            "ขายเรือกันเถอะ",
+            "ขายเถอะพี่"
+          ],
+          "to": "end_sell"
+        },
+        {
+          "english": "Tell him you want to go out to sea together from now on.",
+          "answers": [
+            "ต่อไปออกทะเลด้วยกันนะพี่",
+            "ต่อไปผมอยากออกทะเลกับพี่",
+            "ต่อไปเราออกทะเลด้วยกันเถอะพี่"
+          ],
+          "to": "end_together"
+        },
+        {
+          "english": "Tell him to keep the boat and use it on different days, like before.",
+          "answers": [
+            "เก็บเรือไว้ แล้วใช้คนละวันเหมือนเดิม",
+            "ใช้เรือคนละวันเหมือนเดิมเถอะพี่",
+            "ใช้คนละวันเหมือนเดิม"
+          ],
+          "to": "end_days"
+        }
+      ]
+    },
+    {
+      "id": "end_left",
+      "text": [
+        "เราขึ้นไปบนเรือใหญ่ เรือของพ่อเล็กลงเรื่อยๆ จนมองไม่เห็น พี่ดำรงกอดผมไว้",
+        "ที่ท่าเรือ เมียผมกับเมียพี่ยืนรออยู่ด้วยกัน พี่มองท้องใหญ่ๆ ของเมียผม แล้วก็ยิ้มกว้าง",
+        "ไม่มีเรือแล้ว เราก็เลยไปทำงานที่ตลาดปลาด้วยกัน วันแรกหลังเลิกงาน พี่ถามผมว่า “พรุ่งนี้วันของใคร”",
+        "“ของเราทั้งสองคนแหละพี่” ผมตอบ"
+      ],
+      "english": [
+        "We climb aboard the big ship. Father's boat gets smaller and smaller until we can't see it any more. Damrong puts his arms around me.",
+        "At the harbour, my wife and his wife are waiting together. Damrong looks at my wife's big belly and gives a big smile.",
+        "With no boat, we go to work together at the fish market. After work on the first day, he asks me, “Whose day is it tomorrow?”",
+        "“It's both of ours,” I answer."
+      ]
+    },
+    {
+      "id": "end_sell",
+      "text": [
+        "เราขายเรือให้ผู้ชายคนหนึ่งที่มีลูกชายสองคน พี่ดำรงให้เชือกที่เคยผูกตัวผมไปด้วย “อย่าออกทะเลคนเดียวนะ” พี่บอก “ต้องมีคนจับเชือก”",
+        "เราแบ่งเงินกันคนละครึ่ง แล้วก็เปิดร้านอาหารเล็กๆ ใกล้ท่าเรือ พี่ทำอาหาร ผมไปซื้อปลา ส่วนลูกของผมที่เพิ่งเกิด ก็นอนอยู่ข้างๆ โต๊ะ",
+        "ทุกเช้า ผมยืนดูเรือของพ่อออกทะเลไป ผมยังคิดถึงมันอยู่ แต่ตอนเย็นไม่มีใครต้องนั่งรอผมที่ท่าเรือแล้ว"
+      ],
+      "english": [
+        "We sell the boat to a man who has two sons. Damrong also gives him the rope I was tied to. “Don't go out to sea alone,” he says. “You need somebody to hold the rope.”",
+        "We split the money in half and open a little restaurant near the harbour. He cooks and I go and buy the fish, and my newborn baby sleeps beside the table.",
+        "Every morning I stand and watch Father's boat go out to sea. I still miss it. But in the evening, nobody has to sit at the harbour waiting for me."
+      ]
+    },
+    {
+      "id": "end_together",
+      "text": [
+        "“ทุกวันเลยเหรอ” พี่ดำรงถาม “ทุกวันเลย” ผมตอบ “จะได้มีคนจับเชือก”",
+        "เช้าวันต่อมา พี่มาถึงท่าเรือก่อนผม พี่ซื้อพายมาอีกอัน ตอนนี้บนเรือมีพายสองอันแล้ว",
+        "เราทะเลาะกันทุกวัน เรื่องลม เรื่องปลา เรื่องเพลงที่จะฟัง เรากลับถึงบ้านแล้วก็ยังทะเลาะกันไม่จบ",
+        "เดือนต่อมา ลูกของผมก็เกิด “ตอนไม่พูดกัน บ้านเงียบกว่านี้เยอะ” เมียผมบอก แล้วก็ส่งลูกให้พี่ดำรงช่วยอุ้ม"
+      ],
+      "english": [
+        "“Every day?” asks Damrong. “Every day,” I answer. “So there's somebody to hold the rope.”",
+        "The next morning he gets to the harbour before me. He's bought another paddle. Now there are two on the boat.",
+        "We quarrel every day: about the wind, about the fish, about which song to listen to. We get home and we still haven't finished quarrelling.",
+        "The next month my baby is born. “It was a lot quieter here when you two weren't talking,” says my wife, and she hands Damrong our baby to hold."
+      ]
+    },
+    {
+      "id": "end_days",
+      "text": [
+        "“ก็ได้” พี่ดำรงบอก “แต่ก่อนออกทะเล ต้องบอกกัน กลับมาแล้วก็ต้องบอกกันด้วย”",
+        "ในวันของผม พี่ก็ยังมารอที่ท่าเรือทุกเย็น แต่ตอนนี้พี่ไม่ได้นั่งอยู่ในรถแล้ว พี่ยืนให้ผมเห็น",
+        "แล้วลูกของผมก็เกิด คืนหนึ่งในวันของพี่ ลมแรงมาก พี่กลับช้าไปสองชั่วโมง ผมอุ้มลูกยืนมองทะเล ตอนนั้นผมถึงเข้าใจว่าพี่รู้สึกยังไงมาตลอดหกปี",
+        "ในที่สุดผมก็เห็นไฟเรือของพี่ พี่โยนเชือกมาให้ ผมรีบจับไว้"
+      ],
+      "english": [
+        "“All right,” says Damrong. “But before we go out, we tell each other. And when we get back, we tell each other too.”",
+        "On my days, he still comes and waits at the harbour every evening. But he doesn't sit in his car any more. He stands where I can see him.",
+        "Then my baby is born. One night, on one of his days, the wind is very strong, and he's two hours late. I stand there with my baby in my arms, watching the sea. Only then do I understand how he's felt for six years.",
+        "At last I see the light of his boat. He throws me the rope, and I quickly catch hold of it."
+      ]
+    }
+  ]
+}

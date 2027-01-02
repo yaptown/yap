@@ -1,0 +1,386 @@
+{
+  "language": "rus",
+  "grams": 250,
+  "choice_grams": 250,
+  "title": "Только немного",
+  "title_english": "Just a Little",
+  "genre": "comedy",
+  "names": [
+    "Жанна",
+    "Жанны"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "парикмахер"
+      ],
+      "english": "hairdresser"
+    },
+    {
+      "forms": [
+        "волосы",
+        "волос"
+      ],
+      "english": "hair"
+    },
+    {
+      "forms": [
+        "длинные"
+      ],
+      "english": "long"
+    },
+    {
+      "forms": [
+        "короткие",
+        "коротко"
+      ],
+      "english": "short"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Сегодня я у Жанны. Жанна — парикмахер.",
+        "У меня длинные волосы. Я люблю, когда они длинные.",
+        "— Я люблю, когда коротко! Вам так будет лучше."
+      ],
+      "english": [
+        "Today I'm at Zhanna's. Zhanna is a hairdresser.",
+        "I have long hair. I love it long.",
+        "“I love it short! It'll suit you better that way.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask for just a little off.",
+          "answers": [
+            "Только немного, пожалуйста.",
+            "Немного, пожалуйста.",
+            "Пожалуйста, только немного."
+          ],
+          "to": "little"
+        },
+        {
+          "english": "Ask why it's better.",
+          "answers": [
+            "Почему лучше?",
+            "Почему так лучше?",
+            "А почему так лучше?",
+            "Почему коротко лучше?"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "— Потому что это очень просто! У меня всегда короткие волосы, и я никогда об этом не думаю."
+      ],
+      "english": [
+        "“Because it's very simple! I always have short hair, and I never think about it.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask for just a little off.",
+          "answers": [
+            "Только немного, пожалуйста.",
+            "Немного, пожалуйста.",
+            "Пожалуйста, только немного."
+          ],
+          "to": "little"
+        },
+        {
+          "english": "Tell her that you want it short.",
+          "answers": [
+            "Тогда я хочу коротко.",
+            "И я хочу коротко.",
+            "Я хочу короткие волосы.",
+            "Мне тоже коротко, пожалуйста."
+          ],
+          "to": "short"
+        }
+      ]
+    },
+    {
+      "id": "short",
+      "text": [
+        "— Вот это я люблю!",
+        "Немного здесь, немного там, ещё, ещё…",
+        "— Вот и всё! Ну, как вам?",
+        "Волосы теперь очень короткие!"
+      ],
+      "english": [
+        "“Now that's what I love!”",
+        "A little here, a little there, more, more…",
+        "“All done! Well, what do you think?”",
+        "My hair is very short now!"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it's better this way.",
+          "answers": [
+            "Так лучше.",
+            "Да, так лучше.",
+            "Мне так лучше."
+          ],
+          "to": "shortend"
+        },
+        {
+          "english": "Ask her where your hair is.",
+          "answers": [
+            "Где волосы?",
+            "А где волосы?",
+            "Где все волосы?"
+          ],
+          "to": "where"
+        }
+      ]
+    },
+    {
+      "id": "little",
+      "text": [
+        "— Немного? Конечно!",
+        "Немного здесь, немного там…",
+        "— И ещё немного вот тут. И ещё…"
+      ],
+      "english": [
+        "“A little? Of course!”",
+        "A little here, a little there…",
+        "“And a little more right here. And more…”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you don't need any more.",
+          "answers": [
+            "Больше не надо.",
+            "Больше не нужно.",
+            "Больше не надо, пожалуйста."
+          ],
+          "to": "stop"
+        },
+        {
+          "english": "Tell her that a little more is OK.",
+          "answers": [
+            "Можно ещё немного.",
+            "Ещё немного можно.",
+            "Да, можно ещё немного."
+          ],
+          "to": "more"
+        }
+      ]
+    },
+    {
+      "id": "stop",
+      "text": [
+        "— Уже всё? Но волосы ещё длинные!",
+        "— Да, длинные.",
+        "— Ну можно ещё немного? Пожалуйста!"
+      ],
+      "english": [
+        "“That's it already? But your hair's still long!”",
+        "“Yes, it's long.”",
+        "“Oh, can't I do a little more? Please!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her no, you love it long.",
+          "answers": [
+            "Нет, я люблю, когда они длинные.",
+            "Нет, я люблю длинные волосы.",
+            "Нет, я люблю, когда волосы длинные."
+          ],
+          "to": "long"
+        },
+        {
+          "english": "Tell her OK, but only a little.",
+          "answers": [
+            "Да, но только немного.",
+            "Можно, но только немного."
+          ],
+          "to": "more"
+        }
+      ]
+    },
+    {
+      "id": "long",
+      "text": [
+        "— Ну, тогда всё.",
+        "Теперь я дома. Волосы у меня всё ещё длинные.",
+        "Всё так, как я люблю!"
+      ],
+      "english": [
+        "“Well, that's it, then.”",
+        "Now I'm at home. My hair is still long.",
+        "Everything's just the way I love it!"
+      ]
+    },
+    {
+      "id": "more",
+      "text": [
+        "— Да-да, ещё немного!",
+        "Немного здесь, немного там, и ещё, и ещё…",
+        "— Вот и всё! Ну, как вам?",
+        "Волосы теперь очень короткие!"
+      ],
+      "english": [
+        "“Yes, yes, a little more!”",
+        "A little here, a little there, and more, and more…",
+        "“All done! Well, what do you think?”",
+        "My hair is very short now!"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that this isn't “a little”.",
+          "answers": [
+            "Это не «немного»!",
+            "Но это не «немного»!",
+            "Это уже не «немного»!"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell her that it's better this way.",
+          "answers": [
+            "Так лучше.",
+            "Да, так лучше.",
+            "Мне так лучше."
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Ask her where your hair is.",
+          "answers": [
+            "Где волосы?",
+            "А где волосы?",
+            "Где все волосы?"
+          ],
+          "to": "where"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "text": [
+        "— Вот они, все здесь.",
+        "— Все?!",
+        "— Ну, не все. Немного волос у вас ещё есть."
+      ],
+      "english": [
+        "“Here it is, it's all here.”",
+        "“All of it?!”",
+        "“Well, not all of it. You still have a little hair.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her what happens now.",
+          "answers": [
+            "И что теперь?",
+            "А что теперь?",
+            "Что теперь будет?",
+            "И что теперь будет?"
+          ],
+          "to": "now"
+        },
+        {
+          "english": "Tell her that it's better this way.",
+          "answers": [
+            "Так лучше.",
+            "Да, так лучше.",
+            "Мне так лучше."
+          ],
+          "to": "like"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "— Но вам так лучше!",
+        "— Нет, не лучше. Я люблю, когда они длинные.",
+        "— Да… Это уже не «немного»."
+      ],
+      "english": [
+        "“But it suits you better this way!”",
+        "“No, it doesn't. I love it long.”",
+        "“Yes… This isn't ‘a little’ anymore.”"
+      ],
+      "choices": [
+        {
+          "english": "Give her the money.",
+          "answers": [
+            "Вот деньги.",
+            "Вот вам деньги."
+          ],
+          "to": "pay"
+        },
+        {
+          "english": "Ask her what happens now.",
+          "answers": [
+            "И что теперь?",
+            "А что теперь?",
+            "Что теперь будет?",
+            "И что теперь будет?"
+          ],
+          "to": "now"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "text": [
+        "— Нет-нет, не надо! Вам нужно было только немного, а теперь очень коротко.",
+        "Теперь я дома. Деньги у меня, а волосы у Жанны."
+      ],
+      "english": [
+        "“No, no, don't! You only needed a little off, and now it's very short.”",
+        "Now I'm at home. I have the money, and Zhanna has the hair."
+      ]
+    },
+    {
+      "id": "now",
+      "text": [
+        "— Теперь? Ничего! Это просто волосы. Сегодня они короткие, а потом — длинные.",
+        "И вот я дома. А дома мама.",
+        "— Кто это?",
+        "— Мама, это я!",
+        "— Ты?! А где волосы?",
+        "— У Жанны."
+      ],
+      "english": [
+        "“Now? Nothing! It's just hair. Today it's short, and later it's long.”",
+        "And now I'm at home. And Mum's at home.",
+        "“Who's that?”",
+        "“Mum, it's me!”",
+        "“You?! And where's your hair?”",
+        "“At Zhanna's.”"
+      ]
+    },
+    {
+      "id": "like",
+      "text": [
+        "— Вот! Я знаю, что вам нужно!",
+        "— Да, мне так даже лучше.",
+        "— Завтра можно ещё немного!",
+        "— Нет-нет, больше не надо! Уже и так очень коротко!"
+      ],
+      "english": [
+        "“There! I know what you need!”",
+        "“Yes, I actually like it better this way.”",
+        "“Tomorrow we can do a little more!”",
+        "“No, no, no more! It's very short as it is!”"
+      ]
+    },
+    {
+      "id": "shortend",
+      "text": [
+        "— Да! И это очень просто!",
+        "Теперь я дома. У меня короткие волосы, как у Жанны. И я об этом даже не думаю!"
+      ],
+      "english": [
+        "“Yes! And it's very simple!”",
+        "Now I'm at home. I have short hair, like Zhanna. And I don't even think about it!"
+      ]
+    }
+  ]
+}

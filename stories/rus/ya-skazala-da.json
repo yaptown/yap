@@ -1,0 +1,436 @@
+{
+  "language": "rus",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "Я сказала «да»",
+  "title_english": "I Said Yes",
+  "genre": "comedy",
+  "names": [
+    "Тамара",
+    "Тамары",
+    "Тамаре",
+    "Тамару",
+    "Тамарой",
+    "Захар",
+    "Захара",
+    "Захару",
+    "Захаром"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "козёл"
+      ],
+      "english": "goat"
+    },
+    {
+      "forms": [
+        "деревня",
+        "деревне"
+      ],
+      "english": "village"
+    },
+    {
+      "forms": [
+        "слышу",
+        "слышит",
+        "слышала"
+      ],
+      "english": "to hear"
+    },
+    {
+      "forms": [
+        "кричит"
+      ],
+      "english": "to shout, to make a loud noise"
+    },
+    {
+      "forms": [
+        "расслышала"
+      ],
+      "english": "heard clearly, caught"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Это маленькая деревня, и я здесь новый человек. Мне здесь очень нравится, но у меня есть проблема: я плохо слышу.",
+        "Утром я иду в магазин. Там все, и Тамара тоже там. Она что-то мне говорит, долго и очень быстро, а потом ждёт. Наверное, это вопрос. Но я слышала только «Захар» и «пожалуйста».",
+        "Я не люблю говорить людям: «Что? Ещё раз, пожалуйста». Поэтому я говорю «да».",
+        "— Она сказала «да»! — говорит Тамара всем.",
+        "Какой-то старик даёт мне хлеб, а девочка — цветы. И все говорят мне «спасибо»! Но за что?"
+      ],
+      "english": [
+        "This is a small village, and I'm new here. I really like it here, but I have a problem: I don't hear well.",
+        "In the morning I go to the shop. Everybody's there, and Tamara is there too. She tells me something, for a long time and very fast, and then she waits. It's probably a question. But I only heard “Zakhar” and “please”.",
+        "I don't like saying to people, “What? Once more, please.” So I say yes.",
+        "“She said yes!” Tamara tells everybody.",
+        "An old man gives me bread, and a girl gives me flowers. And everybody says thank you to me! But what for?"
+      ],
+      "choices": [
+        {
+          "english": "Ask what you have to do now.",
+          "answers": [
+            "Что мне теперь делать?",
+            "А что мне теперь делать?",
+            "Что мне нужно делать?",
+            "Что мне надо делать?"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Say thank you and go home.",
+          "answers": [
+            "Спасибо, я пойду домой.",
+            "Спасибо! Я пойду домой.",
+            "Спасибо. Мне надо домой."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "— Как что? — говорит Тамара. Она стоит совсем рядом, и теперь я хорошо её слышу. — Теперь Захар будет жить у вас!",
+        "— А кто это — Захар?",
+        "— Мой козёл! Завтра утром я поеду в город. Там живёт мой сын, и я буду жить с ним. А в городе козёл никому не нужен.",
+        "— И никто в деревне не хотел его взять?",
+        "— Никто. Он хороший, но всё время хочет есть. И ещё он кричит ночью. А вы сказали «да»!"
+      ],
+      "english": [
+        "“What do you mean, what?” says Tamara. She's standing right next to me, and now I can hear her well. “Zakhar is going to live with you now!”",
+        "“And who is Zakhar?”",
+        "“My goat! Tomorrow morning I'm going to the city. My son lives there, and I'm going to live with him. And in the city nobody needs a goat.”",
+        "“And nobody in the village wanted to take him?”",
+        "“Nobody. He's a good goat, but he always wants to eat. And he makes a lot of noise at night. But you said yes!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: you didn't catch the question.",
+          "answers": [
+            "Простите, я не расслышала вопрос.",
+            "Я не расслышала вопрос.",
+            "Я не расслышала ваш вопрос.",
+            "Простите, но я не расслышала вопрос."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Say all right, Zakhar can stay with you.",
+          "answers": [
+            "Хорошо, Захар может остаться у меня.",
+            "Захар может остаться у меня.",
+            "Ладно, он может остаться у меня.",
+            "Хорошо, он может остаться у меня."
+          ],
+          "to": "keep"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "Я уже дома. Хлеб и цветы на столе. Но что я им сказала?",
+        "И вдруг на улице кто-то кричит. Это я слышу очень хорошо!",
+        "Там стоит Тамара, а с ней — большой козёл.",
+        "— Вот и мы! — говорит она. — Это Захар. Теперь он будет жить у вас. Завтра утром я поеду в город. Там живёт мой сын, и я буду жить с ним. А в городе козёл никому не нужен.",
+        "— И никто в деревне не хотел его взять?",
+        "— Никто. Он хороший, но всё время хочет есть. И ещё он кричит ночью. А вы сказали «да»!"
+      ],
+      "english": [
+        "I'm home now. The bread and the flowers are on the table. But what did I say to them?",
+        "And suddenly somebody outside is making a lot of noise. That I can hear very well!",
+        "Tamara is standing there, and with her is a big goat.",
+        "“Here we are!” she says. “This is Zakhar. He's going to live with you now. Tomorrow morning I'm going to the city. My son lives there, and I'm going to live with him. And in the city nobody needs a goat.”",
+        "“And nobody in the village wanted to take him?”",
+        "“Nobody. He's a good goat, but he always wants to eat. And he makes a lot of noise at night. But you said yes!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: you didn't catch the question.",
+          "answers": [
+            "Простите, я не расслышала вопрос.",
+            "Я не расслышала вопрос.",
+            "Я не расслышала ваш вопрос.",
+            "Простите, но я не расслышала вопрос."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Say all right, Zakhar can stay with you.",
+          "answers": [
+            "Хорошо, Захар может остаться у меня.",
+            "Захар может остаться у меня.",
+            "Ладно, он может остаться у меня.",
+            "Хорошо, он может остаться у меня."
+          ],
+          "to": "keep"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "— Как это? — говорит Тамара. — Но вы же сказали «да»!",
+        "— Я плохо слышу. Простите меня, пожалуйста.",
+        "— Ничего, — говорит она. — Спасибо, что сказали правду. Но что мне теперь делать? У моего сына маленький ребёнок, и я должна ему помочь. А Захар не может жить здесь один.",
+        "Я очень хочу ей помочь."
+      ],
+      "english": [
+        "“What do you mean?” says Tamara. “But you said yes!”",
+        "“I don't hear well. Please forgive me.”",
+        "“It's all right,” she says. “Thank you for telling the truth. But what am I supposed to do now? My son has a small child, and I have to help him. And Zakhar can't live here on his own.”",
+        "I really want to help her."
+      ],
+      "choices": [
+        {
+          "english": "Say that you have to ask people in the village again.",
+          "answers": [
+            "Надо ещё раз спросить у людей.",
+            "Надо спросить у всех ещё раз.",
+            "Нам надо ещё раз спросить у людей."
+          ],
+          "to": "shop"
+        },
+        {
+          "english": "Say that Zakhar should go to the city too.",
+          "answers": [
+            "Захар тоже должен поехать в город.",
+            "Захару тоже надо поехать в город.",
+            "Захару тоже нужно поехать в город."
+          ],
+          "to": "city"
+        }
+      ]
+    },
+    {
+      "id": "keep",
+      "text": [
+        "— Спасибо! — говорит Тамара. — Вы очень хороший человек!",
+        "И вот Захар живёт у меня. Сначала он съел мой хлеб. Потом он съел мои цветы. А ночью он так кричит, что я не могу спать.",
+        "Утром Захар уже на кухне! На столе была моя книга, а теперь её нет. Книгу он тоже съел.",
+        "Тамара ещё в деревне. Я ещё могу сказать ей «нет»."
+      ],
+      "english": [
+        "“Thank you!” says Tamara. “You're a very good person!”",
+        "And so Zakhar lives with me. First he ate my bread. Then he ate my flowers. And at night he makes so much noise that I can't sleep.",
+        "In the morning Zakhar is already in the kitchen! My book was on the table, and now it's gone. He ate the book too.",
+        "Tamara is still in the village. I can still tell her no."
+      ],
+      "choices": [
+        {
+          "english": "Go to Tamara and say Zakhar can't stay with you.",
+          "answers": [
+            "Захар не может остаться у меня.",
+            "Простите, Захар не может остаться у меня.",
+            "Простите, но он не может остаться у меня.",
+            "Он не может остаться у меня."
+          ],
+          "to": "back"
+        },
+        {
+          "english": "Tell Zakhar that from now on he sleeps outside.",
+          "answers": [
+            "Теперь ты будешь спать на улице.",
+            "Ты будешь спать на улице.",
+            "Теперь тебе надо спать на улице."
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "Я иду к Тамаре, и Захар идёт со мной.",
+        "— Простите, — говорю я. — Я хотела вам помочь, но ночью Захар так кричит, что я не могу спать.",
+        "— Я знаю, — говорит Тамара. — У меня так каждый день. Но что мне делать? У моего сына маленький ребёнок, и я должна ему помочь. А Захар не может жить здесь один.",
+        "Я очень хочу ей помочь."
+      ],
+      "english": [
+        "I go to Tamara's, and Zakhar comes with me.",
+        "“I'm sorry,” I say. “I wanted to help you, but at night Zakhar makes so much noise that I can't sleep.”",
+        "“I know,” says Tamara. “It's like that for me every day. But what am I supposed to do? My son has a small child, and I have to help him. And Zakhar can't live here on his own.”",
+        "I really want to help her."
+      ],
+      "choices": [
+        {
+          "english": "Say that you have to ask people in the village again.",
+          "answers": [
+            "Надо ещё раз спросить у людей.",
+            "Надо спросить у всех ещё раз.",
+            "Нам надо ещё раз спросить у людей."
+          ],
+          "to": "shop"
+        },
+        {
+          "english": "Say that Zakhar should go to the city too.",
+          "answers": [
+            "Захар тоже должен поехать в город.",
+            "Захару тоже надо поехать в город.",
+            "Захару тоже нужно поехать в город."
+          ],
+          "to": "city"
+        }
+      ]
+    },
+    {
+      "id": "shop",
+      "text": [
+        "— Давайте, — говорит Тамара, и вот уже все здесь. Захар тоже с нами.",
+        "— Я не могу взять Захара, — говорю я всем. — Кто хочет помочь Тамаре?",
+        "Все говорят сразу, и я ничего не слышу. Потом старик, который дал мне хлеб, что-то мне говорит. Это опять вопрос, и опять нужен мой ответ!"
+      ],
+      "english": [
+        "“Let's do that,” says Tamara, and now everybody is here. Zakhar is with us too.",
+        "“I can't take Zakhar,” I tell everybody. “Who wants to help Tamara?”",
+        "Everybody talks at once, and I can't hear anything. Then the old man who gave me bread says something to me. It's a question again, and again I have to answer!"
+      ],
+      "choices": [
+        {
+          "english": "Ask him to say it again: you don't hear well.",
+          "answers": [
+            "Ещё раз, пожалуйста. Я плохо слышу.",
+            "Простите, я плохо слышу. Ещё раз, пожалуйста.",
+            "Ещё раз, пожалуйста!"
+          ],
+          "to": "end_all"
+        },
+        {
+          "english": "Just say yes.",
+          "answers": [
+            "Да.",
+            "Да!",
+            "Да, хорошо.",
+            "Да, конечно."
+          ],
+          "to": "end_yes"
+        }
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "Тамара уже в городе. А Захар теперь спит на улице. Там ему нравится, и ночью он почти не кричит.",
+        "Вечером я иду домой, и Захар со мной. И вдруг он кричит! Что случилось? Чего он хочет?",
+        "Прямо за мной — машина! Я её не слышала. А Захар слышал, и он мне помог.",
+        "А дома — сообщение от Тамары: «Мой друг спросил про Захара: ему нужен козёл. Он живёт далеко отсюда. Где теперь будет Захар: у вас или у него?»"
+      ],
+      "english": [
+        "Tamara is in the city now. And Zakhar sleeps outside now. He likes it there, and he hardly makes any noise at night.",
+        "In the evening I'm walking home, and Zakhar is with me. And suddenly he makes a lot of noise! What's happened? What does he want?",
+        "Right behind me there's a car! I didn't hear it. But Zakhar did, and he helped me.",
+        "And at home there's a message from Tamara: “A friend of mine asked me about Zakhar: he needs a goat. He lives far from here. Where is Zakhar going to be now, with you or with him?”"
+      ],
+      "choices": [
+        {
+          "english": "Write that Zakhar should stay with you.",
+          "answers": [
+            "Захар должен остаться у меня.",
+            "Пусть Захар будет у меня.",
+            "У меня.",
+            "Он должен остаться у меня."
+          ],
+          "to": "end_keep"
+        },
+        {
+          "english": "Write that Zakhar can be with her friend.",
+          "answers": [
+            "Пусть Захар будет у него.",
+            "Хорошо, пусть Захар будет у него.",
+            "Захар может быть у него.",
+            "У него."
+          ],
+          "to": "end_give"
+        }
+      ]
+    },
+    {
+      "id": "city",
+      "text": [
+        "— Но в городе он никому не нужен! — говорит Тамара. — Никому... А мне? Мне он нужен! Я ведь его люблю.",
+        "И вот Тамара с Захаром пошли на поезд. А вечером — сообщение от Тамары:",
+        "«Сын сначала сказал: „Нет, козёл здесь жить не будет!“ Потом он увидел, как ребёнок играет с Захаром. Теперь Захар живёт с нами. Он уже съел пальто сына».",
+        "А я сказала всем в деревне, что плохо слышу. Теперь со мной говорят не так быстро."
+      ],
+      "english": [
+        "“But nobody needs him in the city!” says Tamara. “Nobody... What about me? I need him! I do love him, after all.”",
+        "And so Tamara and Zakhar went to catch the train. And in the evening there's a message from Tamara:",
+        "“First my son said, ‘No, a goat isn't going to live here!’ Then he saw the child playing with Zakhar. Now Zakhar lives with us. He's already eaten my son's coat.”",
+        "And I told everybody in the village that I don't hear well. Now people don't talk to me so fast."
+      ]
+    },
+    {
+      "id": "end_all",
+      "text": [
+        "Теперь старик говорит не так быстро:",
+        "— Я спросил: может, Захар будет жить у вас, а есть он будет наш хлеб?",
+        "— Нет, — говорю я. — Он кричит всю ночь. Но один день — это легко. Может, он будет жить у всех? Один день у меня, один день у вас, один день в школе.",
+        "Это очень хороший план, и все говорят «да».",
+        "Теперь Тамара живёт в городе, у сына. Сегодня Захар у меня, и он съел мой хлеб. Но это ничего: завтра он будет в школе. Там дети, и им он очень нравится."
+      ],
+      "english": [
+        "Now the old man doesn't talk so fast:",
+        "“I asked: maybe Zakhar could live with you, and eat our bread?”",
+        "“No,” I say. “He makes noise all night. But one day is easy. Maybe he could live with everybody? One day at my place, one day at yours, one day at the school.”",
+        "It's a very good plan, and everybody says yes.",
+        "Now Tamara lives in the city, at her son's. Today Zakhar is at my place, and he's eaten my bread. But it's all right: tomorrow he'll be at the school. There are children there, and they like him very much."
+      ]
+    },
+    {
+      "id": "end_yes",
+      "text": [
+        "Старик очень рад, и все опять говорят мне «спасибо».",
+        "— Очень хороший план! — говорит мне Тамара.",
+        "— Какой план?",
+        "— Но вы же сказали «да»! Старик спросил: «Может, Захар будет жить у вас, а есть он будет наш хлеб?»",
+        "Теперь Тамара живёт в городе, у сына, а Захар — у меня. Каждый день старик даёт мне хлеб для Захара. Но ночью Захар всё ещё кричит.",
+        "И если я не расслышала вопрос, я больше не говорю «да». Я говорю: «Ещё раз, пожалуйста»."
+      ],
+      "english": [
+        "The old man is very happy, and everybody says thank you to me again.",
+        "“A very good plan!” Tamara says to me.",
+        "“What plan?”",
+        "“But you said yes! The old man asked, ‘Maybe Zakhar could live with you, and eat our bread?’”",
+        "Now Tamara lives in the city, at her son's, and Zakhar lives with me. Every day the old man gives me bread for Zakhar. But at night Zakhar still makes a lot of noise.",
+        "And if I didn't catch a question, I don't say yes any more. I say, “Once more, please.”"
+      ]
+    },
+    {
+      "id": "end_keep",
+      "text": [
+        "Теперь мы с Захаром всегда вместе. Он всё ещё хочет есть, и он всё ещё кричит.",
+        "Но если за мной машина, Захар слышит её и кричит. Людей я слышу плохо, а Захара — очень хорошо!",
+        "А вот и сообщение от Тамары: «Как там Захар?»",
+        "Мой ответ: «Очень хорошо. Спасибо вам за него!»"
+      ],
+      "english": [
+        "Now Zakhar and I are always together. He still wants to eat, and he still makes a lot of noise.",
+        "But if there's a car behind me, Zakhar hears it and makes a noise. I don't hear people well, but I hear Zakhar very well!",
+        "And here's a message from Tamara: “How's Zakhar?”",
+        "My answer: “Very well. Thank you for him!”"
+      ]
+    },
+    {
+      "id": "end_give",
+      "text": [
+        "Утром друг Тамары был здесь, и теперь Захара нет. Дома очень тихо. Еда на столе, и никто её не съел.",
+        "Но вечером я иду домой одна, и я боюсь. А если за мной опять машина?",
+        "Поэтому я иду в магазин и говорю всем:",
+        "— Я плохо слышу. Мне нужно, чтобы вечером кто-то был со мной на улице. Кто может мне помочь?",
+        "— Я! — говорит девочка. Цветы были от неё.",
+        "Теперь вечером она всегда со мной. Она слышит всё, и я больше ничего не боюсь."
+      ],
+      "english": [
+        "In the morning Tamara's friend was here, and now Zakhar is gone. It's very quiet at home. The food is on the table, and nobody has eaten it.",
+        "But in the evening I walk home alone, and I'm afraid. What if there's a car behind me again?",
+        "So I go to the shop and tell everybody:",
+        "“I don't hear well. I need somebody to be with me in the street in the evening. Who can help me?”",
+        "“I can!” says the girl. The flowers were from her.",
+        "Now she's always with me in the evening. She hears everything, and I'm not afraid of anything any more."
+      ]
+    }
+  ]
+}

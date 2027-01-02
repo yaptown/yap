@@ -1,0 +1,430 @@
+{
+  "language": "rus",
+  "grams": 400,
+  "choice_grams": 400,
+  "title": "Не хочу в школу",
+  "title_english": "I Don't Want to Go to School",
+  "genre": "family",
+  "names": [
+    "Ваня",
+    "Вани",
+    "Ване"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "сын"
+      ],
+      "english": "son"
+    },
+    {
+      "forms": [
+        "школу",
+        "школы"
+      ],
+      "english": "school"
+    },
+    {
+      "forms": [
+        "учительница",
+        "учительницы",
+        "учительнице"
+      ],
+      "english": "teacher (a woman)"
+    },
+    {
+      "forms": [
+        "цветы"
+      ],
+      "english": "flowers"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Ваня — мой сын. Раньше он всегда был дома, со мной. А сегодня ему надо в школу.",
+        "Вот мы и у школы. У Вани цветы для учительницы.",
+        "— Я не хочу в школу!"
+      ],
+      "english": [
+        "Vanya is my son. Until now he was always at home with me. But today he has to go to school.",
+        "Here we are outside the school. Vanya has flowers for the teacher.",
+        "“I don't want to go to school!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why.",
+          "answers": [
+            "Почему?",
+            "А почему?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him that he has to.",
+          "answers": [
+            "Надо.",
+            "Тебе надо в школу.",
+            "Ты должен.",
+            "Тебе нужно в школу."
+          ],
+          "to": "must"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "— Потому что я там ничего не знаю! Где там что? Кто там? Я не знаю!"
+      ],
+      "english": [
+        "“Because I don't know anything there! Where is everything? Who's there? I don't know!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you'll go with him.",
+          "answers": [
+            "Я пойду с тобой.",
+            "Я пойду туда с тобой.",
+            "Я пойду в школу с тобой."
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Suggest going to see the teacher.",
+          "answers": [
+            "Давай к учительнице!",
+            "Давай к учительнице.",
+            "Давай сначала к учительнице."
+          ],
+          "to": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "must",
+      "text": [
+        "— Нет, нет и нет! Дома я знаю всё, а в школе — ничего!",
+        "— А цветы?",
+        "— Они для учительницы. А я хочу домой!"
+      ],
+      "english": [
+        "“No, no and no! At home I know everything, and at school, nothing!”",
+        "“And the flowers?”",
+        "“They're for the teacher. But I want to go home!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you'll go with him.",
+          "answers": [
+            "Я пойду с тобой.",
+            "Я пойду туда с тобой.",
+            "Я пойду в школу с тобой."
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Suggest the flowers first, and then home.",
+          "answers": [
+            "Сначала цветы, а потом домой.",
+            "Давай сначала цветы, а потом домой.",
+            "Сначала цветы, потом домой."
+          ],
+          "to": "deal"
+        },
+        {
+          "english": "Tell him OK, home then.",
+          "answers": [
+            "Ладно, давай домой.",
+            "Хорошо, давай домой.",
+            "Ладно, тогда домой."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "— Со мной? Ну ладно.",
+        "Теперь мы вместе в школе.",
+        "— А куда нам теперь?",
+        "— Я не знаю.",
+        "— И ты тоже? Тогда я сам. Эй! Где тут учительница?",
+        "— Я здесь! Привет! А ты кто?",
+        "— Я Ваня. Это вам!",
+        "Теперь цветы у учительницы. А Ваня — мне:",
+        "— Вот теперь я знаю, кто тут кто! А ты? Ты здесь или домой?"
+      ],
+      "english": [
+        "“With me? Oh, all right.”",
+        "Now we are in the school together.",
+        "“Where do we go now?”",
+        "“I don't know.”",
+        "“You don't either? Then I'll do it myself. Hey! Where's the teacher?”",
+        "“I'm here! Hello! And who are you?”",
+        "“I'm Vanya. These are for you!”",
+        "Now the teacher has the flowers. And Vanya says to me:",
+        "“Now I know who's who here! And you? Are you staying here or going home?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you'll be here.",
+          "answers": [
+            "Я буду здесь.",
+            "Я буду тут."
+          ],
+          "to": "stay"
+        },
+        {
+          "english": "Tell him that you'll go home.",
+          "answers": [
+            "Я пойду домой.",
+            "Тогда я пойду домой.",
+            "Я домой."
+          ],
+          "to": "gohome"
+        }
+      ]
+    },
+    {
+      "id": "teacher",
+      "text": [
+        "Мы у школы. А вот и учительница.",
+        "— Привет! Ты кто?",
+        "— Я Ваня. Это вам!",
+        "— Цветы! Спасибо! Но куда же их? Ваня, ты можешь мне помочь?",
+        "А Ваня — мне:",
+        "— Ей надо помочь! Можно?"
+      ],
+      "english": [
+        "We're outside the school. And here's the teacher.",
+        "“Hello! Who are you?”",
+        "“I'm Vanya. These are for you!”",
+        "“Flowers! Thank you! But where should I put them? Vanya, can you help me?”",
+        "And Vanya says to me:",
+        "“She needs help! May I?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him of course, go.",
+          "answers": [
+            "Конечно, иди.",
+            "Конечно, иди!",
+            "Да, конечно, иди."
+          ],
+          "to": "help"
+        },
+        {
+          "english": "Tell him yes, but you'll go with them.",
+          "answers": [
+            "Да, но я пойду с вами.",
+            "Можно, но я пойду с вами."
+          ],
+          "to": "inside"
+        }
+      ]
+    },
+    {
+      "id": "inside",
+      "text": [
+        "Теперь мы в школе: Ваня, учительница и я.",
+        "Ваня:",
+        "— Цветы вот сюда!",
+        "— Очень хорошо! Спасибо, Ваня!",
+        "Потом Ваня — мне:",
+        "— Теперь я знаю, где тут цветы и где учительница. А ты? Ты здесь или домой?"
+      ],
+      "english": [
+        "Now we are in the school: Vanya, the teacher and I.",
+        "Vanya:",
+        "“The flowers go here!”",
+        "“Very good! Thank you, Vanya!”",
+        "Then Vanya says to me:",
+        "“Now I know where the flowers are and where the teacher is. And you? Are you staying here or going home?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you'll be here.",
+          "answers": [
+            "Я буду здесь.",
+            "Я буду тут."
+          ],
+          "to": "stay"
+        },
+        {
+          "english": "Tell him that you'll go home.",
+          "answers": [
+            "Я пойду домой.",
+            "Тогда я пойду домой.",
+            "Я домой."
+          ],
+          "to": "gohome"
+        }
+      ]
+    },
+    {
+      "id": "deal",
+      "text": [
+        "— Цветы — и домой? Точно?",
+        "— Точно. А вот и учительница!",
+        "— Привет! Ты кто?",
+        "— Я Ваня. Это вам! А я домой.",
+        "— Цветы! Спасибо! Но куда же их? Ваня, ты можешь мне помочь?",
+        "А Ваня — мне:",
+        "— Ей надо помочь! Можно?"
+      ],
+      "english": [
+        "“The flowers, and then home? For sure?”",
+        "“For sure. And here's the teacher!”",
+        "“Hello! Who are you?”",
+        "“I'm Vanya. These are for you! And I'm going home.”",
+        "“Flowers! Thank you! But where should I put them? Vanya, can you help me?”",
+        "And Vanya says to me:",
+        "“She needs help! May I?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him of course, go.",
+          "answers": [
+            "Конечно, иди.",
+            "Конечно, иди!",
+            "Да, конечно, иди."
+          ],
+          "to": "help"
+        },
+        {
+          "english": "Ask him: what about home?",
+          "answers": [
+            "А домой?",
+            "Ну а домой?"
+          ],
+          "to": "later"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "Мы опять дома.",
+        "— А где сейчас учительница?",
+        "— В школе.",
+        "— Но цветы у нас! А они для учительницы! Что же делать?"
+      ],
+      "english": [
+        "We're at home again.",
+        "“Where is the teacher now?”",
+        "“At school.”",
+        "“But we have the flowers! And they're for the teacher! What do we do?”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest going to school.",
+          "answers": [
+            "Давай в школу!",
+            "Давай в школу.",
+            "Тогда давай в школу!"
+          ],
+          "to": "teacher"
+        },
+        {
+          "english": "Tell him not today, tomorrow.",
+          "answers": [
+            "Не сегодня, завтра.",
+            "Не сегодня. Завтра.",
+            "Сегодня нет, завтра."
+          ],
+          "to": "tomorrow"
+        }
+      ]
+    },
+    {
+      "id": "help",
+      "text": [
+        "Ваня в школе, а я дома. Когда его нет, дома не так хорошо.",
+        "Потом Ваня опять дома.",
+        "— Ну как там, в школе?",
+        "— Хорошо! Но завтра мне опять надо туда.",
+        "— И ты хочешь?",
+        "— Конечно! Я должен помочь учительнице!"
+      ],
+      "english": [
+        "Vanya is at school, and I'm at home. When he's away, it isn't as nice at home.",
+        "Later Vanya is home again.",
+        "“So how was it at school?”",
+        "“Good! But I have to go there again tomorrow.”",
+        "“And do you want to?”",
+        "“Of course! I have to help the teacher!”"
+      ]
+    },
+    {
+      "id": "later",
+      "text": [
+        "— Домой? Нет, потом! Сначала цветы!",
+        "И вот он уже в школе.",
+        "Потом Ваня опять со мной.",
+        "— Ну что, теперь домой?",
+        "— Да. Но завтра — опять сюда. Мне нравится в школе!"
+      ],
+      "english": [
+        "“Home? No, later! The flowers first!”",
+        "And now he's already in the school.",
+        "Later Vanya is with me again.",
+        "“So, home now?”",
+        "“Yes. But tomorrow we come here again. I like it at school!”"
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "— Здесь? Каждый день?",
+        "— Нет, только сегодня.",
+        "— Ладно. Тогда я пойду!",
+        "Потом Ваня опять со мной.",
+        "— Ну что, домой?",
+        "— Уже? Нет! Можно ещё немного? Пожалуйста!"
+      ],
+      "english": [
+        "“Here? Every day?”",
+        "“No, only today.”",
+        "“OK. Then I'm off!”",
+        "Later Vanya is with me again.",
+        "“So, home?”",
+        "“Already? No! Can I have a little longer? Please!”"
+      ]
+    },
+    {
+      "id": "gohome",
+      "text": [
+        "— Домой? Без меня?",
+        "— Да. А потом опять сюда, к тебе.",
+        "— А что тебе там делать?",
+        "— Ещё не знаю.",
+        "— Это же просто! Там есть кофе.",
+        "Я дома, и у меня кофе. Но я думаю только о Ване: как он там, в школе?"
+      ],
+      "english": [
+        "“Home? Without me?”",
+        "“Yes. And later I'll come back here, to you.”",
+        "“And what is there for you to do there?”",
+        "“I don't know yet.”",
+        "“That's easy! There's coffee there.”",
+        "I'm at home, and I have my coffee. But I'm only thinking about Vanya: how is he doing, there at school?"
+      ]
+    },
+    {
+      "id": "tomorrow",
+      "text": [
+        "— Завтра? Ну ладно.",
+        "Сегодня мы дома. Но Ваня уже не хочет быть дома.",
+        "— Ну когда же завтра? Мне надо в школу!"
+      ],
+      "english": [
+        "“Tomorrow? Oh, all right.”",
+        "Today we're at home. But Vanya doesn't want to be at home any more.",
+        "“So when is it going to be tomorrow? I have to go to school!”"
+      ]
+    }
+  ]
+}

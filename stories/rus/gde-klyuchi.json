@@ -1,0 +1,305 @@
+{
+  "language": "rus",
+  "grams": 150,
+  "choice_grams": 150,
+  "title": "Где ключи?",
+  "title_english": "Where Are the Keys?",
+  "genre": "family comedy",
+  "names": [
+    "Лена",
+    "Лены",
+    "Леной"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "ключи"
+      ],
+      "english": "keys"
+    },
+    {
+      "forms": [
+        "магазин",
+        "магазине"
+      ],
+      "english": "shop"
+    },
+    {
+      "forms": [
+        "дочка"
+      ],
+      "english": "daughter"
+    },
+    {
+      "forms": [
+        "бабушка",
+        "бабушкой"
+      ],
+      "english": "grandma"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "У меня есть дочка. Это Лена.",
+        "Сегодня у нас бабушка.",
+        "Мне надо в магазин. Но где ключи?"
+      ],
+      "english": [
+        "I have a daughter. This is Lena.",
+        "Grandma is at our place today.",
+        "I need to go to the shop. But where are the keys?"
+      ],
+      "choices": [
+        {
+          "english": "Ask Lena if she knows where the keys are.",
+          "answers": [
+            "Лена, ты знаешь, где ключи?",
+            "Ты знаешь, где ключи?",
+            "Ты знаешь, где они?"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Ask Lena if she has the keys.",
+          "answers": [
+            "Лена, ключи у тебя?",
+            "Ключи у тебя?",
+            "Лена, они у тебя?"
+          ],
+          "to": "have"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "— Да, я знаю! Они там!",
+        "— Где там?",
+        "— Там, там!",
+        "Но там их нет.",
+        "— Тогда они здесь!",
+        "Но и здесь их нет."
+      ],
+      "english": [
+        "“Yes, I know! They're over there!”",
+        "“Where over there?”",
+        "“There, there!”",
+        "But they aren't there.",
+        "“Then they're here!”",
+        "But they aren't here either."
+      ],
+      "choices": [
+        {
+          "english": "Ask Lena if she has the keys.",
+          "answers": [
+            "Лена, ключи у тебя?",
+            "Ключи у тебя?",
+            "Лена, они у тебя?"
+          ],
+          "to": "have"
+        },
+        {
+          "english": "Ask Grandma where the keys are.",
+          "answers": [
+            "Бабушка, где ключи?",
+            "Бабушка, а где ключи?"
+          ],
+          "to": "gran"
+        }
+      ]
+    },
+    {
+      "id": "have",
+      "text": [
+        "— У меня? Нет, не у меня!",
+        "— Лена, а что это у тебя?",
+        "— Это… Это ключи."
+      ],
+      "english": [
+        "“Me? No, I don't have them!”",
+        "“Lena, what's that you've got?”",
+        "“It's… It's the keys.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why she has them.",
+          "answers": [
+            "Почему они у тебя?",
+            "Почему ключи у тебя?",
+            "А почему они у тебя?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell her that you need to go to the shop.",
+          "answers": [
+            "Мне надо в магазин.",
+            "Мне сейчас надо в магазин."
+          ],
+          "to": "need"
+        }
+      ]
+    },
+    {
+      "id": "gran",
+      "text": [
+        "— Ключи? А что это у Лены?",
+        "— Лена, это ключи?",
+        "— Да… Это ключи."
+      ],
+      "english": [
+        "“The keys? So what's that Lena's got?”",
+        "“Lena, are those the keys?”",
+        "“Yes… They're the keys.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why she has them.",
+          "answers": [
+            "Почему они у тебя?",
+            "Почему ключи у тебя?",
+            "А почему они у тебя?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell her that you need to go to the shop.",
+          "answers": [
+            "Мне надо в магазин.",
+            "Мне сейчас надо в магазин."
+          ],
+          "to": "need"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "— Когда ключи у тебя, ты в магазине, а я здесь.",
+        "— И что?",
+        "— А я хочу с тобой!"
+      ],
+      "english": [
+        "“When you have the keys, you're at the shop and I'm here.”",
+        "“So?”",
+        "“But I want to go with you!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she can go to the shop too.",
+          "answers": [
+            "Тебе тоже можно в магазин.",
+            "Тебе в магазин тоже можно."
+          ],
+          "to": "take"
+        },
+        {
+          "english": "Tell her not today, tomorrow.",
+          "answers": [
+            "Не сегодня. Завтра.",
+            "Не сегодня, завтра.",
+            "Сегодня нет. Завтра."
+          ],
+          "to": "tomorrow"
+        },
+        {
+          "english": "Tell her that it's better for her here, with Grandma.",
+          "answers": [
+            "Тебе лучше здесь, с бабушкой.",
+            "Лучше здесь, с бабушкой."
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "need",
+      "text": [
+        "— Нет! Когда ключи у тебя, тебя здесь нет!",
+        "— Лена, мне очень надо.",
+        "— Тогда я хочу с тобой!"
+      ],
+      "english": [
+        "“No! When you have the keys, you're not here!”",
+        "“Lena, I really need to.”",
+        "“Then I want to go with you!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she can go to the shop too.",
+          "answers": [
+            "Тебе тоже можно в магазин.",
+            "Тебе в магазин тоже можно."
+          ],
+          "to": "take"
+        },
+        {
+          "english": "Tell her not today, tomorrow.",
+          "answers": [
+            "Не сегодня. Завтра.",
+            "Не сегодня, завтра.",
+            "Сегодня нет. Завтра."
+          ],
+          "to": "tomorrow"
+        },
+        {
+          "english": "Tell her that it's better for her here, with Grandma.",
+          "answers": [
+            "Тебе лучше здесь, с бабушкой.",
+            "Лучше здесь, с бабушкой."
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "take",
+      "text": [
+        "— Можно? Да! Да! Да!",
+        "Теперь ключи у меня, и мы с Леной в магазине.",
+        "— Я хочу это! И это! И это тоже!",
+        "— Лена, это у нас уже есть.",
+        "— Я знаю. Но я хочу и это!"
+      ],
+      "english": [
+        "“I can? Yes! Yes! Yes!”",
+        "Now I have the keys, and Lena and I are at the shop.",
+        "“I want this! And this! And this too!”",
+        "“Lena, we already have that.”",
+        "“I know. But I want this too!”"
+      ]
+    },
+    {
+      "id": "tomorrow",
+      "text": [
+        "— А завтра можно? Да?",
+        "— Да, завтра можно.",
+        "— Тогда сегодня ключи у тебя, а завтра — у меня!",
+        "Теперь ключи у меня, и я в магазине. А завтра ключи у Лены!"
+      ],
+      "english": [
+        "“But I can tomorrow? Yes?”",
+        "“Yes, tomorrow you can.”",
+        "“Then today you have the keys, and tomorrow I have them!”",
+        "Now I have the keys, and I'm at the shop. And tomorrow Lena has the keys!"
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "— Нет! В магазине лучше!",
+        "— А бабушка? Она здесь только сегодня!",
+        "— Только сегодня? Тогда я с ней!",
+        "Теперь ключи у меня. Я в магазине, а Лена с бабушкой."
+      ],
+      "english": [
+        "“No! It's better at the shop!”",
+        "“What about Grandma? She's only here today!”",
+        "“Only today? Then I'm staying with her!”",
+        "Now I have the keys. I'm at the shop, and Lena is with Grandma."
+      ]
+    }
+  ]
+}

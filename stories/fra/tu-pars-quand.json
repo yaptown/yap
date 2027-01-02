@@ -1,0 +1,420 @@
+{
+  "language": "fra",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "Tu pars quand ?",
+  "title_english": "When Are You Leaving?",
+  "genre": "drama",
+  "names": [
+    "Sami",
+    "Montréal"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "pars",
+        "part"
+      ],
+      "english": "leave"
+    },
+    {
+      "forms": [
+        "ami"
+      ],
+      "english": "friend"
+    },
+    {
+      "forms": [
+        "loin"
+      ],
+      "english": "far"
+    },
+    {
+      "forms": [
+        "jour",
+        "jours"
+      ],
+      "english": "day"
+    },
+    {
+      "forms": [
+        "chez"
+      ],
+      "english": "at (someone's) home"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Sami est mon ami. À l'école, après l'école, on est toujours ensemble.",
+        "Mais hier, sa mère m'a dit : « On va partir à Montréal, Sami et moi. C'est pour toujours. »",
+        "Montréal, c'est très loin d'ici. Et Sami, lui, ne m'a rien dit.",
+        "Aujourd'hui, après l'école, il est là, avec moi, comme toujours.",
+        "— Alors, ça va ? me dit-il."
+      ],
+      "english": [
+        "Sami is my friend. At school, after school, we're always together.",
+        "But yesterday, his mother told me: “We're going to leave for Montreal, Sami and I. It's for good.”",
+        "Montreal is very far from here. And Sami hasn't told me anything.",
+        "Today, after school, he's here with me, as always.",
+        "“So, how's it going?” he says to me."
+      ],
+      "choices": [
+        {
+          "english": "Ask him when he's leaving.",
+          "answers": [
+            "Tu pars quand ?",
+            "Quand est-ce que tu pars ?"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Ask him if he has something to tell you.",
+          "answers": [
+            "Tu as quelque chose à me dire ?",
+            "Est-ce que tu as quelque chose à me dire ?"
+          ],
+          "to": "hint"
+        }
+      ]
+    },
+    {
+      "id": "hint",
+      "text": [
+        "— Moi ? Non, rien, me dit Sami.",
+        "Mais il ne me regarde pas. Je sais qu'il y a quelque chose, et il ne veut pas me le dire.",
+        "— Et toi ? me dit-il. Tu as quelque chose à me dire ?"
+      ],
+      "english": [
+        "“Me? No, nothing,” Sami says to me.",
+        "But he doesn't look at me. I know there's something, and he doesn't want to tell me.",
+        "“And you?” he says to me. “Do you have something to tell me?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him when he's leaving.",
+          "answers": [
+            "Tu pars quand ?",
+            "Oui. Tu pars quand ?",
+            "Quand est-ce que tu pars ?"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Tell him no, nothing.",
+          "answers": [
+            "Non, rien.",
+            "Non, rien du tout."
+          ],
+          "to": "silent"
+        }
+      ]
+    },
+    {
+      "id": "silent",
+      "text": [
+        "— D'accord, me dit Sami.",
+        "On est là, tous les deux, comme hier. Mais ce n'est plus comme hier. Je pense à Montréal, et je crois que lui aussi.",
+        "— Je dois y aller, me dit-il. À demain ?"
+      ],
+      "english": [
+        "“All right,” Sami says to me.",
+        "We're here, the two of us, like yesterday. But it isn't like yesterday anymore. I'm thinking about Montreal, and I believe he is too.",
+        "“I have to go,” he says to me. “See you tomorrow?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him when he's leaving for Montreal.",
+          "answers": [
+            "Tu pars quand pour Montréal ?",
+            "Quand est-ce que tu pars pour Montréal ?"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Say see you tomorrow.",
+          "answers": [
+            "À demain !",
+            "Oui, à demain."
+          ],
+          "to": "endsilent"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "— Quoi ? Qui t'a dit ça ?",
+        "— Ta maman, hier.",
+        "— Oh non… C'était à moi de te le dire, pas à ma mère. Oui, on part à Montréal. Je pars dans deux jours."
+      ],
+      "english": [
+        "“What? Who told you that?”",
+        "“Your mom, yesterday.”",
+        "“Oh no... It was up to me to tell you, not my mother. Yes, we're leaving for Montreal. I leave in two days.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why it's his mom who told you.",
+          "answers": [
+            "Pourquoi c'est ta maman qui me l'a dit ?",
+            "Pourquoi est-ce que c'est ta maman qui me l'a dit ?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him that you don't want to be without him.",
+          "answers": [
+            "Je ne veux pas être sans toi.",
+            "Moi, je ne veux pas être sans toi."
+          ],
+          "to": "without"
+        },
+        {
+          "english": "Tell him to go away.",
+          "answers": [
+            "Va-t'en !",
+            "Alors, va-t'en !"
+          ],
+          "to": "angry"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "— Parce que je ne veux pas en parler, me dit Sami. En parler, c'est comme si j'étais déjà là-bas. Tu es mon ami, et je ne veux pas partir. Mais mon père est déjà là-bas, et on va y aller aussi, ma mère et moi.",
+        "— On a encore deux jours.",
+        "— Oui. Qu'est-ce que tu veux faire ? me dit-il."
+      ],
+      "english": [
+        "“Because I don't want to talk about it,” Sami says to me. “When I talk about it, it's as if I were already there. You're my friend, and I don't want to leave. But my father is already there, and we're going to go too, my mother and I.”",
+        "“We still have two days.”",
+        "“Yes. What do you want to do?” he says to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to do the same as always.",
+          "answers": [
+            "Comme toujours.",
+            "Je veux faire comme toujours."
+          ],
+          "to": "endalways"
+        },
+        {
+          "english": "Tell him that you want to do something with everybody.",
+          "answers": [
+            "Je veux faire quelque chose avec tout le monde.",
+            "On va faire quelque chose avec tout le monde."
+          ],
+          "to": "endall"
+        },
+        {
+          "english": "Tell him that you're going to go to Montreal too.",
+          "answers": [
+            "Moi aussi, je vais aller à Montréal.",
+            "Je vais aller à Montréal aussi."
+          ],
+          "to": "endgo"
+        }
+      ]
+    },
+    {
+      "id": "without",
+      "text": [
+        "— Moi non plus, je ne veux pas être sans toi, me dit Sami. Mais mon père est déjà là-bas, et on va y aller aussi, ma mère et moi.",
+        "— On a encore deux jours.",
+        "— Oui. Qu'est-ce que tu veux faire ? me dit-il."
+      ],
+      "english": [
+        "“I don't want to be without you either,” Sami says to me. “But my father is already there, and we're going to go too, my mother and I.”",
+        "“We still have two days.”",
+        "“Yes. What do you want to do?” he says to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to do the same as always.",
+          "answers": [
+            "Comme toujours.",
+            "Je veux faire comme toujours."
+          ],
+          "to": "endalways"
+        },
+        {
+          "english": "Tell him that you want to do something with everybody.",
+          "answers": [
+            "Je veux faire quelque chose avec tout le monde.",
+            "On va faire quelque chose avec tout le monde."
+          ],
+          "to": "endall"
+        },
+        {
+          "english": "Tell him that you're going to go to Montreal too.",
+          "answers": [
+            "Moi aussi, je vais aller à Montréal.",
+            "Je vais aller à Montréal aussi."
+          ],
+          "to": "endgo"
+        }
+      ]
+    },
+    {
+      "id": "angry",
+      "text": [
+        "Sami ne dit rien. Il s'en va.",
+        "Maintenant, je suis à la maison. Je pense à Sami. C'est mon ami, et il part dans deux jours."
+      ],
+      "english": [
+        "Sami doesn't say anything. He goes away.",
+        "Now I'm at home. I think about Sami. He's my friend, and he leaves in two days."
+      ],
+      "choices": [
+        {
+          "english": "Say that you have to talk to him.",
+          "answers": [
+            "Je dois lui parler.",
+            "Je dois parler à Sami."
+          ],
+          "to": "sorry"
+        },
+        {
+          "english": "Say that you don't want to talk to him.",
+          "answers": [
+            "Je ne veux pas lui parler.",
+            "Moi, je ne veux pas lui parler."
+          ],
+          "to": "endangry"
+        }
+      ]
+    },
+    {
+      "id": "sorry",
+      "text": [
+        "Je vais chez Sami. Il est là, à la porte.",
+        "— Toi et moi, je ne veux pas que ce soit comme ça.",
+        "— Moi non plus, me dit Sami. Et je ne veux pas partir. Mais mon père est déjà là-bas, et on va y aller aussi, ma mère et moi.",
+        "— On a encore deux jours.",
+        "— Oui. Qu'est-ce que tu veux faire ? me dit-il."
+      ],
+      "english": [
+        "I go to Sami's house. He's there, at the door.",
+        "“I don't want it to be like this between us.”",
+        "“Neither do I,” Sami says to me. “And I don't want to leave. But my father is already there, and we're going to go too, my mother and I.”",
+        "“We still have two days.”",
+        "“Yes. What do you want to do?” he says to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to do the same as always.",
+          "answers": [
+            "Comme toujours.",
+            "Je veux faire comme toujours."
+          ],
+          "to": "endalways"
+        },
+        {
+          "english": "Tell him that you want to do something with everybody.",
+          "answers": [
+            "Je veux faire quelque chose avec tout le monde.",
+            "On va faire quelque chose avec tout le monde."
+          ],
+          "to": "endall"
+        },
+        {
+          "english": "Tell him that you're going to go to Montreal too.",
+          "answers": [
+            "Moi aussi, je vais aller à Montréal.",
+            "Je vais aller à Montréal aussi."
+          ],
+          "to": "endgo"
+        }
+      ]
+    },
+    {
+      "id": "endalways",
+      "text": [
+        "— D'accord, me dit Sami.",
+        "Alors, on fait comme toujours. On va à l'école. Après l'école, on est ensemble. On ne fait rien, et c'est très bien.",
+        "Et deux jours après, Sami part.",
+        "Maintenant, il est très loin. Mais je peux toujours lui parler, et c'est toujours mon ami."
+      ],
+      "english": [
+        "“All right,” Sami says to me.",
+        "So we do the same as always. We go to school. After school, we're together. We don't do anything, and it's very nice.",
+        "And two days later, Sami leaves.",
+        "Now he's very far away. But I can still talk to him, and he's still my friend."
+      ]
+    },
+    {
+      "id": "endall",
+      "text": [
+        "— Avec tout le monde ? Tout le monde de l'école ?",
+        "— Oui. On est tous là pour toi.",
+        "Et le jour d'après, tout le monde est chez Sami. Tout le monde a quelque chose pour lui.",
+        "— Tout ça pour moi ? me dit Sami.",
+        "— Oui. Demain, tu pars, mais tu es toujours notre ami.",
+        "— Merci, me dit-il. Merci à tous."
+      ],
+      "english": [
+        "“With everybody? Everybody from school?”",
+        "“Yes. We're all here for you.”",
+        "And the next day, everyone is at Sami's house. Everyone has something for him.",
+        "“All this for me?” Sami says to me.",
+        "“Yes. Tomorrow you're leaving, but you're still our friend.”",
+        "“Thank you,” he says to me. “Thank you all.”"
+      ]
+    },
+    {
+      "id": "endgo",
+      "text": [
+        "— À Montréal ? Toi ? me dit Sami. Quand ?",
+        "— Je ne sais pas. J'ai de l'argent, mais pas encore assez.",
+        "Et deux jours après, Sami part.",
+        "Mais un jour, je suis à Montréal, moi aussi, avec ma mère. Juste pour deux jours.",
+        "— C'est toi ! C'est vraiment toi ! me dit Sami.",
+        "— Oui ! Alors, qu'est-ce que tu veux faire ?",
+        "— Avec toi ? Tout !"
+      ],
+      "english": [
+        "“To Montreal? You?” Sami says to me. “When?”",
+        "“I don't know. I have some money, but not enough yet.”",
+        "And two days later, Sami leaves.",
+        "But one day, I'm in Montreal too, with my mother. Just for two days.",
+        "“It's you! It's really you!” Sami says to me.",
+        "“Yes! So, what do you want to do?”",
+        "“With you? Everything!”"
+      ]
+    },
+    {
+      "id": "endangry",
+      "text": [
+        "Deux jours après, je vais à l'école sans Sami. Il n'est plus là.",
+        "Maintenant, je pense à lui. Mais il est déjà très loin.",
+        "« Va-t'en ! » Après ça, je n'ai plus rien dit à mon ami."
+      ],
+      "english": [
+        "Two days later, I go to school without Sami. He isn't there anymore.",
+        "Now I think about him. But he's already very far away.",
+        "“Go away!” After that, I didn't say anything more to my friend."
+      ]
+    },
+    {
+      "id": "endsilent",
+      "text": [
+        "Deux jours après, Sami n'est plus à l'école. Il est à Montréal.",
+        "Ce soir, je peux lui parler, mais il n'est plus là, avec moi.",
+        "— Je suis à Montréal, me dit-il. Et c'est pour toujours.",
+        "— Je sais. Ta maman me l'a dit.",
+        "On était ensemble, et on n'a rien dit. Et maintenant, il est loin."
+      ],
+      "english": [
+        "Two days later, Sami isn't at school anymore. He's in Montreal.",
+        "Tonight, I can talk to him, but he isn't here with me anymore.",
+        "“I'm in Montreal,” he says to me. “And it's for good.”",
+        "“I know. Your mom told me.”",
+        "We were together, and we didn't say anything. And now he's far away."
+      ]
+    }
+  ]
+}

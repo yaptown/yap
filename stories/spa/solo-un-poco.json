@@ -1,0 +1,319 @@
+{
+  "language": "spa",
+  "grams": 250,
+  "choice_grams": 250,
+  "title": "Solo un poco",
+  "title_english": "Just a Little",
+  "genre": "comedy",
+  "names": [
+    "Rafael"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "peluquero",
+        "peluquera"
+      ],
+      "english": "hairdresser"
+    },
+    {
+      "forms": [
+        "pelo"
+      ],
+      "english": "hair"
+    },
+    {
+      "forms": [
+        "largo"
+      ],
+      "english": "long"
+    },
+    {
+      "forms": [
+        "corto"
+      ],
+      "english": "short"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Rafael es mi peluquero. Hoy tengo el pelo muy largo.",
+        "—Solo un poco, Rafael, por favor.",
+        "—¿Solo un poco? ¿Y por qué no más? El pelo corto está muy bien."
+      ],
+      "english": [
+        "Rafael is my hairdresser. Today my hair is very long.",
+        "“Just a little, Rafael, please.”",
+        "“Just a little? Why not more? Short hair is very nice.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you like long hair.",
+          "answers": [
+            "Me gusta el pelo largo.",
+            "Es que me gusta el pelo largo."
+          ],
+          "to": "little"
+        },
+        {
+          "english": "Tell him that a little more is fine.",
+          "answers": [
+            "Un poco más está bien.",
+            "Está bien, un poco más."
+          ],
+          "to": "more"
+        }
+      ]
+    },
+    {
+      "id": "little",
+      "text": [
+        "—De acuerdo. Un poco aquí, un poco ahí… ¡Ya está!",
+        "Pero no está bien. Por aquí tengo el pelo largo, y por allí lo tengo corto.",
+        "—¿Está bien así?"
+      ],
+      "english": [
+        "“All right. A little here, a little there… Done!”",
+        "But it isn't right. My hair is long here, and it's short there.",
+        "“Is it all right like this?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him for a little more here.",
+          "answers": [
+            "Un poco más por aquí, por favor.",
+            "Por aquí un poco más, por favor."
+          ],
+          "to": "even"
+        },
+        {
+          "english": "Tell him that it's fine like this.",
+          "answers": [
+            "Así está bien.",
+            "Está bien así."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "even",
+      "text": [
+        "—¿Por aquí? Muy bien. Un poco más, y un poco más… ¡Ya está!",
+        "¡Pero ahora por aquí lo tengo más corto que por allí!",
+        "—Entonces, ¿un poco más por allí?"
+      ],
+      "english": [
+        "“Here? Very well. A little more, and a little more… Done!”",
+        "But now it's shorter here than there!",
+        "“So, a little more there?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, a little more there.",
+          "answers": [
+            "Sí, un poco más por allí.",
+            "Sí, por allí un poco más."
+          ],
+          "to": "bald"
+        },
+        {
+          "english": "Tell him that you want it all very short.",
+          "answers": [
+            "Lo quiero todo muy corto.",
+            "Quiero todo el pelo muy corto.",
+            "Todo muy corto, por favor."
+          ],
+          "to": "short"
+        },
+        {
+          "english": "Ask him not to cut any more.",
+          "answers": [
+            "Ya no más, por favor.",
+            "No más, por favor."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "text": [
+        "—¡Muy bien! Un poco más, y más, y más…",
+        "¡Eso no es un poco! ¡Ya no tengo el pelo largo!",
+        "—Y ahora, ¿todo muy corto?"
+      ],
+      "english": [
+        "“Very good! A little more, and more, and more…”",
+        "That's not a little! My hair isn't long anymore!",
+        "“And now, all of it very short?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want it all very short.",
+          "answers": [
+            "Lo quiero todo muy corto.",
+            "Quiero todo el pelo muy corto.",
+            "Todo muy corto, por favor."
+          ],
+          "to": "short"
+        },
+        {
+          "english": "Ask him not to cut any more.",
+          "answers": [
+            "Ya no más, por favor.",
+            "No más, por favor."
+          ],
+          "to": "uneven"
+        }
+      ]
+    },
+    {
+      "id": "uneven",
+      "text": [
+        "—¿No más? Pero mira: por aquí está más largo que por allí.",
+        "Es verdad. No está muy bien."
+      ],
+      "english": [
+        "“No more? But look: it's longer here than there.”",
+        "It's true. It doesn't look very good."
+      ],
+      "choices": [
+        {
+          "english": "Ask him for a little more here.",
+          "answers": [
+            "Un poco más por aquí, por favor.",
+            "Por aquí un poco más, por favor."
+          ],
+          "to": "bald"
+        },
+        {
+          "english": "Tell him that it's fine like this.",
+          "answers": [
+            "Así está bien.",
+            "Está bien así."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "short",
+      "text": [
+        "—¡Muy bien! ¡Todo muy corto!",
+        "Un poco más, y más, y más… Ahora tengo el pelo muy, muy corto.",
+        "—A ver… Yo creo que está muy bien. ¿Y tú?"
+      ],
+      "english": [
+        "“Very good! All of it very short!”",
+        "A little more, and more, and more… Now my hair is very, very short.",
+        "“Let's see… I think it looks very good. What about you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the truth is you like it.",
+          "answers": [
+            "La verdad es que me gusta.",
+            "La verdad es que sí me gusta."
+          ],
+          "to": "shortgood"
+        },
+        {
+          "english": "Ask him for a little more.",
+          "answers": [
+            "Un poco más, por favor.",
+            "Un poco más."
+          ],
+          "to": "bald"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "Ahora estoy en casa. Mi mamá me mira.",
+        "—¿Y tu pelo? ¡No está bien! ¿Quién te lo hizo?"
+      ],
+      "english": [
+        "Now I'm at home. My mom looks at me.",
+        "“What about your hair? It isn't right! Who did that to you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it was Rafael.",
+          "answers": [
+            "Fue Rafael.",
+            "Lo hizo Rafael."
+          ],
+          "to": "mom"
+        },
+        {
+          "english": "Tell her that you like it like this.",
+          "answers": [
+            "Me gusta así.",
+            "Mi pelo me gusta así."
+          ],
+          "to": "proud"
+        }
+      ]
+    },
+    {
+      "id": "shortgood",
+      "text": [
+        "Ahora estoy en casa, y todos dicen que está muy bien.",
+        "Ya no quiero el pelo largo. ¡Me gusta corto!"
+      ],
+      "english": [
+        "Now I'm at home, and everyone says it looks very good.",
+        "I don't want long hair anymore. I like it short!"
+      ]
+    },
+    {
+      "id": "bald",
+      "text": [
+        "—Entonces, un poco más por aquí, y un poco más por allí. Y más, y más… ¡Ya está!",
+        "—Rafael, ¿dónde está mi pelo?",
+        "—Ya no hay.",
+        "Ahora no tengo el pelo ni largo ni corto. ¡No tengo pelo!"
+      ],
+      "english": [
+        "“Then a little more here, and a little more there. And more, and more… Done!”",
+        "“Rafael, where is my hair?”",
+        "“There isn't any left.”",
+        "Now my hair is neither long nor short. I have no hair!"
+      ]
+    },
+    {
+      "id": "mom",
+      "text": [
+        "—¿Rafael? ¡Con Rafael, nunca más!",
+        "Ahora mi mamá es mi peluquera.",
+        "—Un poco aquí, un poco ahí… ¡Ya está!",
+        "Y ahora sí, mi pelo está muy bien."
+      ],
+      "english": [
+        "“Rafael? Never again with Rafael!”",
+        "Now my mom is my hairdresser.",
+        "“A little here, a little there… Done!”",
+        "And now my hair really does look very good."
+      ]
+    },
+    {
+      "id": "proud",
+      "text": [
+        "—¿Así? Bueno…",
+        "Mi mamá no está de acuerdo.",
+        "Ahora ya no estoy en casa, y alguien mira mi pelo.",
+        "—¡Me gusta! ¿Quién es tu peluquero? ¡Yo también quiero el pelo así!"
+      ],
+      "english": [
+        "“Like this? Well…”",
+        "My mom doesn't agree.",
+        "Now I'm not at home anymore, and someone is looking at my hair.",
+        "“I like it! Who's your hairdresser? I want my hair like that too!”"
+      ]
+    }
+  ]
+}

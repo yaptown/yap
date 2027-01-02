@@ -1,0 +1,565 @@
+{
+  "language": "hin",
+  "grams": 750,
+  "choice_grams": 750,
+  "title": "एसी वाले भैया",
+  "title_english": "The AC Men",
+  "genre": "crime comedy",
+  "names": [
+    "सुलोचना",
+    "छोटू"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "चोर",
+        "चोरों"
+      ],
+      "english": "thief, thieves"
+    },
+    {
+      "forms": [
+        "एसी"
+      ],
+      "english": "air conditioner (AC)"
+    },
+    {
+      "forms": [
+        "गर्मी"
+      ],
+      "english": "heat"
+    },
+    {
+      "forms": [
+        "पति"
+      ],
+      "english": "husband"
+    },
+    {
+      "forms": [
+        "नहीं रहे"
+      ],
+      "english": "is no longer alive (respectful)"
+    },
+    {
+      "forms": [
+        "पूछा"
+      ],
+      "english": "asked"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "मैं और मेरा दोस्त छोटू चोर हैं। आज हम किसी के घर में थे। घर बंद नहीं था, और अंदर कोई नहीं था।",
+        "“पैसे मिल गए?” मैंने पूछा।",
+        "“नहीं, यहाँ पैसे नहीं हैं,” छोटू ने कहा। “और इतनी गर्मी है!”",
+        "तब कोई अंदर आया। ये सुलोचना जी थीं, और यह उनका घर था। उन्होंने हमें देखा!",
+        "“एसी वाले भैया! आप लोग आ गए!” उन्होंने कहा। “मैं सुलोचना हूँ। कई दिन पहले मैंने आपको फ़ोन किया था, लेकिन आपने कहा कि काम बहुत है, और लोग नहीं हैं। मेरा एसी नहीं चल रहा है, और घर में इतनी गर्मी है!”"
+      ],
+      "english": [
+        "My friend Chhotu and I are thieves. Today we were in somebody's house. The house wasn't locked, and there was nobody inside.",
+        "“Did you find any money?” I asked.",
+        "“No, there's no money here,” said Chhotu. “And it's so hot!”",
+        "Then somebody came in. It was Sulochana-ji, and this was her house. She saw us!",
+        "“The AC men! You've come!” she said. “I'm Sulochana. I phoned you days ago, but you said that there was a lot of work, and nobody to do it. My AC isn't working, and it's so hot in the house!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you're the AC men.",
+          "answers": [
+            "हाँ, हम एसी वाले हैं।",
+            "जी, हम एसी वाले हैं।"
+          ],
+          "to": "room"
+        },
+        {
+          "english": "Tell her the truth: you're thieves.",
+          "answers": [
+            "हम चोर हैं।",
+            "नहीं, हम चोर हैं।"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell her you're in the wrong house.",
+          "answers": [
+            "हम गलत घर में हैं।",
+            "हम गलत घर में आ गए हैं।"
+          ],
+          "to": "wrong"
+        }
+      ]
+    },
+    {
+      "id": "wrong",
+      "text": [
+        "“गलत घर? नहीं, भैया, यही सही घर है!” सुलोचना जी ने कहा। “मेरा ही एसी नहीं चल रहा है। क्या आपको चाय भी चाहिए?”",
+        "“चाय!” छोटू ने मुझसे कहा।"
+      ],
+      "english": [
+        "“The wrong house? No, this is the right house!” said Sulochana-ji. “I'm the one whose AC isn't working. Would you like some tea, too?”",
+        "“Tea!” Chhotu said to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell her all right, you'll do the job.",
+          "answers": [
+            "ठीक है, हम यह काम करेंगे।",
+            "ठीक है, हम काम करेंगे।"
+          ],
+          "to": "room"
+        },
+        {
+          "english": "Tell her no, you have to go.",
+          "answers": [
+            "नहीं, हमें जाना है।",
+            "हमें जाना है।"
+          ],
+          "to": "end_leave"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "“चोर?” सुलोचना जी ने पूछा। “आप एसी वाले नहीं हैं?”",
+        "“नहीं। हम यहाँ पैसे के लिए आए हैं।”",
+        "“लेकिन मेरे पास पैसे नहीं हैं, भैया। मेरे पास बस एक एसी है, और वह भी नहीं चल रहा है। क्या आप लोग उसे ठीक कर सकते हैं?”"
+      ],
+      "english": [
+        "“Thieves?” asked Sulochana-ji. “You're not the AC men?”",
+        "“No. We're here for money.”",
+        "“But I don't have any money. All I have is an AC, and even that isn't working. Can you two fix it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her all right, you'll do the job.",
+          "answers": [
+            "ठीक है, हम यह काम करेंगे।",
+            "ठीक है, हम काम करेंगे।"
+          ],
+          "to": "room_known"
+        },
+        {
+          "english": "Tell her no, you have to go.",
+          "answers": [
+            "नहीं, हमें जाना है।",
+            "हमें जाना है।"
+          ],
+          "to": "end_leave"
+        }
+      ]
+    },
+    {
+      "id": "room",
+      "text": [
+        "“बहुत अच्छा! एसी ऊपर है, मेरे कमरे में,” सुलोचना जी ने कहा। “आप काम शुरू करें। चाय आ रही है।”",
+        "हम दोनों ऊपर गए।",
+        "“तुझे एसी के बारे में कुछ पता है?” मैंने पूछा।",
+        "“कुछ नहीं,” छोटू ने कहा। “और तुझे?”",
+        "“मुझे भी नहीं।”"
+      ],
+      "english": [
+        "“Very good! The AC is upstairs, in my room,” said Sulochana-ji. “You start work. The tea is coming.”",
+        "The two of us went upstairs.",
+        "“Do you know anything about ACs?” I asked.",
+        "“Nothing,” said Chhotu. “And you?”",
+        "“Me neither.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Chhotu to look inside the AC.",
+          "answers": [
+            "एसी के अंदर देख।",
+            "छोटू, एसी के अंदर देख।"
+          ],
+          "to": "found"
+        },
+        {
+          "english": "Tell Chhotu: come on, run!",
+          "answers": [
+            "चल, भाग!",
+            "छोटू, भाग!"
+          ],
+          "to": "end_leave"
+        }
+      ]
+    },
+    {
+      "id": "room_known",
+      "text": [
+        "“बहुत अच्छा! एसी ऊपर है, मेरे कमरे में,” सुलोचना जी ने कहा। “आप काम शुरू करें। चाय आ रही है।”",
+        "हम दोनों ऊपर गए।",
+        "“चोरों के लिए चाय?” छोटू ने पूछा। “वे बहुत अच्छी हैं।”",
+        "“हाँ। लेकिन तुझे एसी के बारे में कुछ पता है?”",
+        "“नहीं, कुछ नहीं।”"
+      ],
+      "english": [
+        "“Very good! The AC is upstairs, in my room,” said Sulochana-ji. “You start work. The tea is coming.”",
+        "The two of us went upstairs.",
+        "“Tea for thieves?” asked Chhotu. “She's very nice.”",
+        "“Yes. But do you know anything about ACs?”",
+        "“No, nothing.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Chhotu to look inside the AC.",
+          "answers": [
+            "एसी के अंदर देख।",
+            "छोटू, एसी के अंदर देख।"
+          ],
+          "to": "found_known"
+        },
+        {
+          "english": "Tell Chhotu: come on, run!",
+          "answers": [
+            "चल, भाग!",
+            "छोटू, भाग!"
+          ],
+          "to": "end_leave"
+        }
+      ]
+    },
+    {
+      "id": "found",
+      "text": [
+        "छोटू ने एसी के अंदर देखा।",
+        "“अरे, अंदर तो पैसे हैं! बहुत पैसे!”",
+        "इसलिए एसी नहीं चल रहा था! अब पैसे मेरे हाथ में थे, और एसी फिर से चल रहा था।",
+        "“शायद सुलोचना जी को नहीं पता कि यहाँ पैसे हैं,” छोटू ने कहा। “अब क्या करें?”"
+      ],
+      "english": [
+        "Chhotu looked inside the AC.",
+        "“Hey, there's money in here! Lots of money!”",
+        "That was why the AC wasn't working. Now the money was in my hand, and the AC was running again.",
+        "“Maybe Sulochana-ji doesn't know that there's money here,” said Chhotu. “What do we do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Chhotu to run with the money.",
+          "answers": [
+            "पैसे लेकर भाग!",
+            "चल, पैसे लेकर भाग।"
+          ],
+          "to": "caught"
+        },
+        {
+          "english": "Tell Chhotu that this is Sulochana-ji's money.",
+          "answers": [
+            "ये पैसे सुलोचना जी के हैं।",
+            "यह सुलोचना जी का पैसा है।"
+          ],
+          "to": "give"
+        }
+      ]
+    },
+    {
+      "id": "found_known",
+      "text": [
+        "छोटू ने एसी के अंदर देखा।",
+        "“अरे, अंदर तो पैसे हैं! बहुत पैसे!”",
+        "इसलिए एसी नहीं चल रहा था! अब पैसे मेरे हाथ में थे, और एसी फिर से चल रहा था।",
+        "“सुलोचना जी को नहीं पता कि यहाँ पैसे हैं,” छोटू ने कहा। “अब क्या करें?”"
+      ],
+      "english": [
+        "Chhotu looked inside the AC.",
+        "“Hey, there's money in here! Lots of money!”",
+        "That was why the AC wasn't working. Now the money was in my hand, and the AC was running again.",
+        "“Sulochana-ji doesn't know that there's money here,” said Chhotu. “What do we do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Chhotu to run with the money.",
+          "answers": [
+            "पैसे लेकर भाग!",
+            "चल, पैसे लेकर भाग।"
+          ],
+          "to": "end_run_known"
+        },
+        {
+          "english": "Tell Chhotu that this is Sulochana-ji's money.",
+          "answers": [
+            "ये पैसे सुलोचना जी के हैं।",
+            "यह सुलोचना जी का पैसा है।"
+          ],
+          "to": "give_known"
+        }
+      ]
+    },
+    {
+      "id": "caught",
+      "text": [
+        "हम जल्दी से नीचे आए। लेकिन सुलोचना जी वहीं थीं, और उनके हाथ में चाय थी। उन्हें नहीं पता था कि पैसे मेरे पास हैं।",
+        "“इतनी जल्दी? एसी ठीक हो गया?”",
+        "“हाँ, ठीक हो गया,” मैंने कहा।",
+        "“बहुत अच्छा! तो यह आपकी चाय, और यह आपके दोस्त की।”"
+      ],
+      "english": [
+        "We quickly came downstairs. But Sulochana-ji was right there, with tea in her hand. She didn't know that I had the money.",
+        "“So soon? Is the AC fixed?”",
+        "“Yes, it's fixed,” I said.",
+        "“Very good! Then this is your tea, and this is your friend's.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you have to go right now.",
+          "answers": [
+            "हमें अभी जाना है।",
+            "हमें अभी जाना होगा।"
+          ],
+          "to": "end_run"
+        },
+        {
+          "english": "Tell her there was money in the AC.",
+          "answers": [
+            "एसी के अंदर पैसे थे।",
+            "आपके एसी के अंदर पैसे थे।"
+          ],
+          "to": "give"
+        }
+      ]
+    },
+    {
+      "id": "give",
+      "text": [
+        "मैंने सुलोचना जी को पैसे के बारे में बताया। अब पैसे उनके हाथ में थे।",
+        "“ये मेरे एसी के अंदर थे?” उन्होंने पूछा। “ये मेरे पति के पैसे हैं! मेरे पति अब नहीं रहे। उन्होंने मुझे बताया था कि घर में पैसे हैं, लेकिन यह नहीं बताया कि कहाँ। मैंने हर कमरे में देखा, लेकिन कुछ नहीं मिला!”",
+        "“आप लोग बहुत अच्छे हैं, भैया! आपको काम के कितने पैसे चाहिए?”"
+      ],
+      "english": [
+        "I told Sulochana-ji about the money. Now it was in her hands.",
+        "“This was inside my AC?” she asked. “This is my husband's money! My husband is dead now. He told me that there was money in the house, but he didn't tell me where. I looked in every room, but I didn't find anything!”",
+        "“You're very good people! How much do you want for the work?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you just want tea.",
+          "answers": [
+            "हमें बस चाय चाहिए।",
+            "बस चाय चाहिए।"
+          ],
+          "to": "phone"
+        },
+        {
+          "english": "Tell her the truth: you're thieves.",
+          "answers": [
+            "हम चोर हैं।",
+            "हम एसी वाले नहीं हैं, हम चोर हैं।"
+          ],
+          "to": "confess"
+        }
+      ]
+    },
+    {
+      "id": "phone",
+      "text": [
+        "चाय बहुत अच्छी थी। तब सुलोचना जी का फ़ोन आया।",
+        "“हैलो? एसी वाले? आप लोग आज नहीं आ रहे हैं?”",
+        "फिर उन्होंने हमें देखा।",
+        "“एसी वाले आज नहीं आ रहे हैं,” उन्होंने कहा। “तो आप लोग कौन हैं?”"
+      ],
+      "english": [
+        "The tea was very good. Then Sulochana-ji got a phone call.",
+        "“Hello? The AC men? You're not coming today?”",
+        "Then she looked at us.",
+        "“The AC men aren't coming today,” she said. “So who are you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: you're thieves.",
+          "answers": [
+            "हम चोर हैं।",
+            "सच यह है कि हम चोर हैं।"
+          ],
+          "to": "confess"
+        },
+        {
+          "english": "Tell her you're her friends.",
+          "answers": [
+            "हम आपके दोस्त हैं।",
+            "हम तो आपके दोस्त हैं।"
+          ],
+          "to": "end_friends"
+        }
+      ]
+    },
+    {
+      "id": "confess",
+      "text": [
+        "“चोर?” सुलोचना जी ने पूछा।",
+        "“हाँ। हम यहाँ पैसे के लिए आए थे।”",
+        "“लेकिन पैसे तो अब मेरे पास हैं! आप अच्छे लोग हैं। फिर आप चोर क्यों हैं?”",
+        "“काम नहीं है,” छोटू ने कहा।",
+        "“काम तो बहुत है! इतनी गर्मी है, और एसी वाले कई दिन से नहीं आए, क्योंकि काम करने के लिए लोग नहीं हैं। उन्हें आप जैसे लोग चाहिए!”",
+        "“लेकिन हमें एसी के बारे में कुछ नहीं पता!”",
+        "“तो क्या हुआ? मेरा एसी तो अब चल रहा है!”"
+      ],
+      "english": [
+        "“Thieves?” asked Sulochana-ji.",
+        "“Yes. We came here for money.”",
+        "“But I'm the one who has the money now! You're good people. So why are you thieves?”",
+        "“We don't have any work,” said Chhotu.",
+        "“But there's plenty of work! It's so hot, and the AC men haven't come for days, because there's nobody to do the work. They need people like you!”",
+        "“But we don't know anything about ACs!”",
+        "“So what? My AC is running now!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you want this job.",
+          "answers": [
+            "हाँ, हमें यह काम चाहिए।",
+            "हमें यह काम चाहिए।"
+          ],
+          "to": "end_job"
+        },
+        {
+          "english": "Tell her no, you don't want this job.",
+          "answers": [
+            "नहीं, हमें यह काम नहीं चाहिए।",
+            "हमें यह काम नहीं चाहिए।"
+          ],
+          "to": "end_tea"
+        }
+      ]
+    },
+    {
+      "id": "give_known",
+      "text": [
+        "मैंने सुलोचना जी को पैसे के बारे में बताया। अब पैसे उनके हाथ में थे।",
+        "“ये मेरे एसी के अंदर थे?” उन्होंने पूछा। “ये मेरे पति के पैसे हैं! मेरे पति अब नहीं रहे। उन्होंने मुझे बताया था कि घर में पैसे हैं, लेकिन यह नहीं बताया कि कहाँ। मैंने हर कमरे में देखा, लेकिन कुछ नहीं मिला!”",
+        "“आप चोर हैं, लेकिन पैसे तो अब मेरे पास हैं! आप अच्छे लोग हैं। फिर आप चोर क्यों हैं?”",
+        "“काम नहीं है,” छोटू ने कहा।",
+        "“काम तो बहुत है! इतनी गर्मी है, और एसी वाले कई दिन से नहीं आए, क्योंकि काम करने के लिए लोग नहीं हैं। उन्हें आप जैसे लोग चाहिए!”",
+        "“लेकिन हमें एसी के बारे में कुछ नहीं पता!”",
+        "“तो क्या हुआ? मेरा एसी तो अब चल रहा है!”"
+      ],
+      "english": [
+        "I told Sulochana-ji about the money. Now it was in her hands.",
+        "“This was inside my AC?” she asked. “This is my husband's money! My husband is dead now. He told me that there was money in the house, but he didn't tell me where. I looked in every room, but I didn't find anything!”",
+        "“You're thieves, but I'm the one who has the money now! You're good people. So why are you thieves?”",
+        "“We don't have any work,” said Chhotu.",
+        "“But there's plenty of work! It's so hot, and the AC men haven't come for days, because there's nobody to do the work. They need people like you!”",
+        "“But we don't know anything about ACs!”",
+        "“So what? My AC is running now!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you want this job.",
+          "answers": [
+            "हाँ, हमें यह काम चाहिए।",
+            "हमें यह काम चाहिए।"
+          ],
+          "to": "end_job"
+        },
+        {
+          "english": "Tell her no, you don't want this job.",
+          "answers": [
+            "नहीं, हमें यह काम नहीं चाहिए।",
+            "हमें यह काम नहीं चाहिए।"
+          ],
+          "to": "end_tea"
+        }
+      ]
+    },
+    {
+      "id": "end_leave",
+      "text": [
+        "हम घर से बाहर आ गए। हमारे पास कुछ नहीं था।",
+        "“सुलोचना जी का एसी अभी भी नहीं चल रहा है,” छोटू ने कहा। “और घर में इतनी गर्मी है!”",
+        "“हम चोर हैं, छोटू। एसी वाले नहीं।”",
+        "“हाँ। लेकिन हम अच्छे चोर भी नहीं हैं।”"
+      ],
+      "english": [
+        "We came out of the house. We had nothing.",
+        "“Sulochana-ji's AC still isn't working,” said Chhotu. “And it's so hot in the house!”",
+        "“We're thieves, Chhotu. Not AC men.”",
+        "“Yes. But we're not good thieves either.”"
+      ]
+    },
+    {
+      "id": "end_run",
+      "text": [
+        "हम जल्दी से बाहर भाग गए। सुलोचना जी के हाथ में अभी भी हमारी चाय थी।",
+        "“अब हमारे पास बहुत पैसे हैं!” मैंने कहा।",
+        "“हाँ,” छोटू ने कहा। “लेकिन ये सुलोचना जी के पैसे हैं।”",
+        "अब मेरे घर में भी एक एसी है, और अब मेरे घर में गर्मी नहीं है। लेकिन छोटू अब मेरा दोस्त नहीं है।"
+      ],
+      "english": [
+        "We quickly ran outside. Sulochana-ji still had our tea in her hand.",
+        "“Now we have lots of money!” I said.",
+        "“Yes,” said Chhotu. “But this is Sulochana-ji's money.”",
+        "Now there's an AC in my house too, and it isn't hot in my house any more. But Chhotu isn't my friend any more."
+      ]
+    },
+    {
+      "id": "end_run_known",
+      "text": [
+        "हम पैसे लेकर नीचे आए। सुलोचना जी के हाथ में चाय थी।",
+        "“ये पैसे कहाँ से आए?” उन्होंने पूछा।",
+        "हमने जवाब नहीं दिया। हम बाहर भाग गए।",
+        "हमने उन्हें पहले ही बता दिया था कि हम चोर हैं। फिर भी उनके हाथ में हमारी चाय थी।",
+        "अब मेरे पास बहुत पैसे हैं। “मुझे ये पैसे नहीं चाहिए,” छोटू ने मुझसे कहा।"
+      ],
+      "english": [
+        "We came downstairs with the money. Sulochana-ji had tea in her hand.",
+        "“Where did this money come from?” she asked.",
+        "We didn't answer. We ran outside.",
+        "We had already told her that we were thieves. Even so, she had our tea in her hand.",
+        "Now I have lots of money. “I don't want this money,” Chhotu told me."
+      ]
+    },
+    {
+      "id": "end_friends",
+      "text": [
+        "“दोस्त? मुझे तो आपका नाम भी नहीं पता!” सुलोचना जी ने कहा।",
+        "“मेरा नाम छोटू है।”",
+        "“अच्छा, छोटू भैया। आप लोग कौन हैं, यह मुझे नहीं पता। लेकिन एसी ठीक है, और पैसे मेरे पास हैं। तो आप मेरे दोस्त हैं।”",
+        "बाद में, बाहर, छोटू ने कहा, “हमने उन्हें सच नहीं बताया।”",
+        "“नहीं,” मैंने कहा। “और यह मुझे अच्छा नहीं लग रहा है।”"
+      ],
+      "english": [
+        "“Friends? I don't even know your names!” said Sulochana-ji.",
+        "“My name is Chhotu.”",
+        "“All right, Chhotu. Who you two are, I don't know. But the AC is fixed, and I have the money. So you're my friends.”",
+        "Later, outside, Chhotu said, “We didn't tell her the truth.”",
+        "“No,” I said. “And I don't feel good about it.”"
+      ]
+    },
+    {
+      "id": "end_job",
+      "text": [
+        "सुलोचना जी ने एसी वाले भैया से हमारे बारे में बात की। अब मैं और छोटू भी एसी वाले हैं। हर दिन हमारे पास काम होता है, और कई लोग हमें चाय भी देते हैं।",
+        "“छोटू, इस एसी के अंदर क्या है?”",
+        "“बस पानी।”",
+        "“पैसे नहीं?”",
+        "“नहीं, पैसे नहीं।”",
+        "कोई बात नहीं। अब हमारे पास काम के पैसे हैं।"
+      ],
+      "english": [
+        "Sulochana-ji talked to the AC man about us. Now Chhotu and I are AC men too. Every day we have work, and many people give us tea, too.",
+        "“Chhotu, what's inside this AC?”",
+        "“Just water.”",
+        "“No money?”",
+        "“No, no money.”",
+        "That's all right. Now we have the money from our work."
+      ]
+    },
+    {
+      "id": "end_tea",
+      "text": [
+        "“ठीक है,” सुलोचना जी ने कहा। “लेकिन फिर से आइए। पैसे के लिए नहीं!”",
+        "“नहीं, चाय के लिए,” छोटू ने कहा।",
+        "बाहर उसने मुझसे कहा, “अब हम क्या करेंगे?”",
+        "“हमें कोई और काम देखना है,” मैंने कहा। “अब हम चोर नहीं हैं।”"
+      ],
+      "english": [
+        "“All right,” said Sulochana-ji. “But come again. Not for money!”",
+        "“No, for tea,” said Chhotu.",
+        "Outside he said to me, “What are we going to do now?”",
+        "“We have to look for some other work,” I said. “We're not thieves any more.”"
+      ]
+    }
+  ]
+}

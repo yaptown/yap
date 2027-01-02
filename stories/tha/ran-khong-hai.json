@@ -1,0 +1,495 @@
+{
+  "language": "tha",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "ร้านของหาย",
+  "title_english": "The Shop of Lost Things",
+  "genre": "fantasy",
+  "names": [
+    "กาหลง"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "ตลาด"
+      ],
+      "english": "market"
+    },
+    {
+      "forms": [
+        "แหวน",
+        "แหวนวงนี้"
+      ],
+      "english": "ring (แหวนวงนี้: this ring; วง counts rings)"
+    },
+    {
+      "forms": [
+        "ยาย"
+      ],
+      "english": "grandmother (your mother's mother)"
+    },
+    {
+      "forms": [
+        "ยืม"
+      ],
+      "english": "to borrow"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "คืนนี้ฉันมาเดินที่ตลาด แล้วก็เจอร้านเล็กๆ ที่ฉันไม่เคยเห็น หน้าร้านเขียนไว้ว่า “ของหาย อยู่ที่นี่”",
+        "ในร้านมีของเก่าเยอะมาก รองเท้า กุญแจ กล้อง ตั๋วรถไฟ แล้วฉันก็เห็นแหวนของยาย!",
+        "ยายให้แหวนวงนี้กับฉัน แต่ฉันทำมันหายเมื่อสองปีก่อน ฉันไม่กล้าบอกยาย ก็เลยไม่ได้ไปหายายอีกเลย",
+        "“สวัสดีค่ะ ฉันชื่อกาหลง เจอของของคุณแล้วใช่ไหมคะ” เจ้าของร้านถาม"
+      ],
+      "english": [
+        "Tonight I'm walking around the market when I come across a little shop I've never seen before. The sign says, “Lost things are here.”",
+        "The shop is full of old things: shoes, keys, cameras, train tickets. And then I see my grandmother's ring!",
+        "She gave me this ring, but I lost it two years ago. I didn't dare to tell her, so I've never gone to see her since.",
+        "“Good evening. My name is Kaalong. You've found something of yours, haven't you?” asks the owner of the shop."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that the ring is yours.",
+          "answers": [
+            "แหวนวงนี้เป็นของผมครับ",
+            "แหวนวงนี้ของฉันค่ะ",
+            "นี่แหวนของผมครับ"
+          ],
+          "to": "mine"
+        },
+        {
+          "english": "Ask her how much the ring is.",
+          "answers": [
+            "แหวนวงนี้เท่าไหร่ครับ",
+            "แหวนวงนี้เท่าไหร่คะ",
+            "แหวนวงนี้ราคาเท่าไหร่ครับ",
+            "แหวนวงนี้ราคาเท่าไหร่คะ"
+          ],
+          "to": "price"
+        }
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "“ฉันรู้ค่ะ แต่ถ้าอยากได้คืน ก็ต้องซื้อนะคะ แล้วคุณก็ไม่ได้ทำหายแค่แหวน”",
+        "กาหลงเอาของสามอย่างมาวางบนโต๊ะ มีแหวนของยาย มีกล่องเล็กๆ แล้วก็มีรูปของเพื่อนเก่าของฉัน “ในกล่องนี้คือเสียงของคุณ ตอนที่คุณยังกล้าร้องเพลง แล้วคนในรูป คุณก็ทำหายไปเหมือนกัน”",
+        "“คุณซื้อได้แค่อย่างเดียว ที่นี่ไม่ใช้เงินค่ะ คุณต้องทำเรื่องหนึ่งที่คุณไม่เคยกล้าทำ”"
+      ],
+      "english": [
+        "“I know. But if you want it back, you have to buy it. And the ring isn't the only thing you've lost.”",
+        "Kaalong puts three things on the table: my grandmother's ring, a small box, and a photo of an old friend of mine. “In this box is your voice, from when you still dared to sing. And the person in the photo, you've lost them too.”",
+        "“You can only buy one. We don't use money here. You have to do one thing that you've never dared to do.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you want your grandmother's ring.",
+          "answers": [
+            "อยากได้แหวนของยายครับ",
+            "อยากได้แหวนของยายค่ะ",
+            "ขอแหวนครับ",
+            "ขอแหวนค่ะ"
+          ],
+          "to": "ring"
+        },
+        {
+          "english": "Tell her you want your singing voice.",
+          "answers": [
+            "อยากได้เสียงร้องเพลงครับ",
+            "อยากได้เสียงร้องเพลงค่ะ",
+            "ขอเสียงของผมครับ",
+            "ขอเสียงของฉันค่ะ"
+          ],
+          "to": "voice"
+        },
+        {
+          "english": "Tell her you want your friend back.",
+          "answers": [
+            "อยากได้เพื่อนคืนครับ",
+            "อยากได้เพื่อนคืนค่ะ",
+            "ขอเพื่อนคืนครับ",
+            "ขอเพื่อนคืนค่ะ"
+          ],
+          "to": "friend"
+        }
+      ]
+    },
+    {
+      "id": "price",
+      "text": [
+        "“ที่นี่ไม่ใช้เงินค่ะ ถ้าอยากได้ของคืน คุณต้องทำเรื่องหนึ่งที่คุณไม่เคยกล้าทำ”",
+        "“แล้วคุณก็ไม่ได้ทำหายแค่แหวนนะคะ” กาหลงวางแหวนไว้บนโต๊ะ แล้วก็เอากล่องเล็กๆ กับรูปของเพื่อนเก่าของฉันมาวางด้วย “ในกล่องนี้คือเสียงของคุณ ตอนที่คุณยังกล้าร้องเพลง แล้วคนในรูป คุณก็ทำหายไปเหมือนกัน”",
+        "“แต่คุณซื้อได้แค่อย่างเดียวค่ะ จะเอาอะไรดีคะ”"
+      ],
+      "english": [
+        "“We don't use money here. If you want something back, you have to do one thing that you've never dared to do.”",
+        "“And the ring isn't the only thing you've lost.” Kaalong puts the ring on the table, and next to it a small box and a photo of an old friend of mine. “In this box is your voice, from when you still dared to sing. And the person in the photo, you've lost them too.”",
+        "“But you can only buy one. Which will it be?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you want your grandmother's ring.",
+          "answers": [
+            "อยากได้แหวนของยายครับ",
+            "อยากได้แหวนของยายค่ะ",
+            "ขอแหวนครับ",
+            "ขอแหวนค่ะ"
+          ],
+          "to": "ring"
+        },
+        {
+          "english": "Tell her you want your singing voice.",
+          "answers": [
+            "อยากได้เสียงร้องเพลงครับ",
+            "อยากได้เสียงร้องเพลงค่ะ",
+            "ขอเสียงของผมครับ",
+            "ขอเสียงของฉันค่ะ"
+          ],
+          "to": "voice"
+        },
+        {
+          "english": "Tell her you want your friend back.",
+          "answers": [
+            "อยากได้เพื่อนคืนครับ",
+            "อยากได้เพื่อนคืนค่ะ",
+            "ขอเพื่อนคืนครับ",
+            "ขอเพื่อนคืนค่ะ"
+          ],
+          "to": "friend"
+        }
+      ]
+    },
+    {
+      "id": "ring",
+      "text": [
+        "“ราคาของแหวนคือความจริงค่ะ คุณต้องโทรหายาย แล้วบอกว่าคุณทำแหวนหาย”",
+        "ฉันหยิบโทรศัพท์ขึ้นมา แล้วก็วางลง ฉันกลัวว่ายายจะเสียใจ"
+      ],
+      "english": [
+        "“The price of the ring is the truth. You have to call your grandmother and tell her that you lost it.”",
+        "I pick up my phone, then put it down again. I'm afraid she'll be sad."
+      ],
+      "choices": [
+        {
+          "english": "Call your grandmother.",
+          "answers": [
+            "โทรหายาย",
+            "ฉันจะโทรหายาย",
+            "โทรหายายเลย"
+          ],
+          "to": "ring_call"
+        },
+        {
+          "english": "Tell Kaalong you'd rather have your singing voice.",
+          "answers": [
+            "ขอเสียงร้องเพลงดีกว่าครับ",
+            "ขอเสียงร้องเพลงดีกว่าค่ะ",
+            "เปลี่ยนเป็นเสียงร้องเพลงได้ไหมครับ",
+            "เปลี่ยนเป็นเสียงร้องเพลงได้ไหมคะ"
+          ],
+          "to": "voice"
+        }
+      ]
+    },
+    {
+      "id": "ring_call",
+      "text": [
+        "“หลานเหรอ!” ยายดีใจมาก “หายไปตั้งนาน เป็นยังไงบ้าง กินข้าวหรือยัง”",
+        "แล้วยายก็ถามว่า “แหวนของยายยังอยู่ไหม”",
+        "กาหลงยืนฟังอยู่ แหวนก็อยู่บนโต๊ะตรงนี้เอง"
+      ],
+      "english": [
+        "“Is that you?” Grandma is overjoyed. “I haven't heard from you for so long! How are you? Have you eaten?”",
+        "Then she asks, “Do you still have my ring?”",
+        "Kaalong stands listening. The ring is right here on the table."
+      ],
+      "choices": [
+        {
+          "english": "Tell Grandma that you lost the ring.",
+          "answers": [
+            "ทำแหวนหายไปแล้วครับ",
+            "ทำแหวนหายไปแล้วค่ะ",
+            "ยายครับ ผมทำแหวนหาย",
+            "ยายคะ หนูทำแหวนหาย"
+          ],
+          "to": "end_ring"
+        },
+        {
+          "english": "Tell Grandma that you still have it.",
+          "answers": [
+            "ยังอยู่ครับยาย",
+            "ยังอยู่ค่ะยาย",
+            "แหวนยังอยู่ครับ",
+            "แหวนยังอยู่ค่ะ"
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "“ยังอยู่จริงๆ เหรอ” ยายถาม “ทำไมเสียงหลานแปลกๆ ล่ะ มีอะไรก็บอกยายได้นะ ยายไม่โกรธหรอก”",
+        "กาหลงหยิบแหวนขึ้นมาจากโต๊ะ แล้วก็กำลังจะเก็บมันไป"
+      ],
+      "english": [
+        "“Do you really?” asks Grandma. “Why do you sound so strange? You can tell me anything, you know. I won't be angry.”",
+        "Kaalong picks up the ring from the table, and is about to put it away."
+      ],
+      "choices": [
+        {
+          "english": "Tell Grandma the truth: you lost the ring.",
+          "answers": [
+            "จริงๆ แล้วทำแหวนหายครับ",
+            "จริงๆ แล้วทำแหวนหายค่ะ",
+            "ยายครับ จริงๆ แล้วผมทำแหวนหาย",
+            "ยายคะ จริงๆ แล้วหนูทำแหวนหาย"
+          ],
+          "to": "end_ring"
+        },
+        {
+          "english": "Tell Grandma that you have to go now.",
+          "answers": [
+            "ต้องไปแล้วครับยาย",
+            "ต้องไปแล้วค่ะยาย",
+            "แค่นี้ก่อนนะครับยาย",
+            "แค่นี้ก่อนนะคะยาย"
+          ],
+          "to": "end_nothing"
+        }
+      ]
+    },
+    {
+      "id": "voice",
+      "text": [
+        "กาหลงเปิดกล่อง ฉันได้ยินเสียงเด็กร้องเพลง นั่นเสียงของฉันเอง! ตอนเป็นเด็กฉันชอบร้องเพลงมาก แต่วันหนึ่งเพื่อนที่โรงเรียนหัวเราะ ฉันก็เลยไม่เคยร้องให้ใครฟังอีกเลย",
+        "“ราคาคือหนึ่งเพลงค่ะ คุณต้องร้องตรงนี้ ให้คนทั้งตลาดฟัง”",
+        "ฉันมองออกไปข้างนอก คืนนี้คนเยอะมาก"
+      ],
+      "english": [
+        "Kaalong opens the box. I hear a child singing. It's my own voice! When I was little I loved singing. But one day the other kids at school laughed, and I've never sung for anyone since.",
+        "“The price is one song. You have to sing it right here, for the whole market to hear.”",
+        "I look outside. There are so many people tonight."
+      ],
+      "choices": [
+        {
+          "english": "Sing.",
+          "answers": [
+            "ร้องเพลง",
+            "ฉันจะร้องเพลง"
+          ],
+          "to": "sing"
+        },
+        {
+          "english": "Tell Kaalong you'd rather have your friend back.",
+          "answers": [
+            "ขอเพื่อนคืนดีกว่าครับ",
+            "ขอเพื่อนคืนดีกว่าค่ะ",
+            "อยากได้เพื่อนคืนมากกว่าครับ",
+            "อยากได้เพื่อนคืนมากกว่าค่ะ"
+          ],
+          "to": "friend"
+        }
+      ]
+    },
+    {
+      "id": "sing",
+      "text": [
+        "ฉันยืนอยู่หน้าร้าน แล้วก็เริ่มร้องเพลงที่ฉันชอบที่สุดตอนเป็นเด็ก ฉันกลัวจนเสียงแทบไม่ออก",
+        "ร้องไปได้หน่อย คนก็เริ่มหยุดเดินแล้วมองมาที่ฉัน แต่ฉันร้องผิดไปหนึ่งคำ เด็กคนหนึ่งก็หัวเราะ เหมือนที่โรงเรียนวันนั้นเลย"
+      ],
+      "english": [
+        "I stand in front of the shop and start to sing the song I loved most as a child. I'm so afraid that my voice hardly comes out.",
+        "After I've sung a little, people start to stop and look at me. But I get a word wrong, and a child laughs. It's just like that day at school."
+      ],
+      "choices": [
+        {
+          "english": "Keep singing.",
+          "answers": [
+            "ร้องต่อ",
+            "ฉันจะร้องต่อ",
+            "ร้องเพลงต่อ"
+          ],
+          "to": "end_song"
+        },
+        {
+          "english": "Stop singing.",
+          "answers": [
+            "หยุดร้อง",
+            "ไม่ร้องแล้ว",
+            "หยุดร้องเพลง",
+            "ฉันไม่ร้องแล้ว"
+          ],
+          "to": "end_nothing"
+        }
+      ]
+    },
+    {
+      "id": "friend",
+      "text": [
+        "คนในรูปเคยเป็นเพื่อนที่ฉันรักที่สุด เมื่อสามปีก่อน ฉันยืมเงินเพื่อน แล้วบอกว่าจะคืน แต่ฉันไม่มีเงินคืน ฉันก็เลยไม่กล้าโทรหาอีก",
+        "“ราคาของเพื่อนคือคำว่า ‘ขอโทษ’ ค่ะ” กาหลงบอก “คุณต้องโทรหาเพื่อนตอนนี้”"
+      ],
+      "english": [
+        "The person in the photo was once my dearest friend. Three years ago I borrowed some money from my friend, and said I'd pay it back. But I didn't have the money, so I didn't dare to call again.",
+        "“The price of a friend is the word ‘sorry’,” says Kaalong. “You have to call your friend now.”"
+      ],
+      "choices": [
+        {
+          "english": "Call your friend.",
+          "answers": [
+            "โทรหาเพื่อน",
+            "ฉันจะโทรหาเพื่อน",
+            "โทรหาเพื่อนเลย"
+          ],
+          "to": "friend_call"
+        },
+        {
+          "english": "Tell her you don't want anything, and go home.",
+          "answers": [
+            "ไม่เอาอะไรแล้วครับ จะกลับบ้าน",
+            "ไม่เอาอะไรแล้วค่ะ จะกลับบ้าน",
+            "ไม่เอาแล้วครับ กลับบ้านดีกว่า",
+            "ไม่เอาแล้วค่ะ กลับบ้านดีกว่า"
+          ],
+          "to": "end_home"
+        }
+      ]
+    },
+    {
+      "id": "friend_call",
+      "text": [
+        "“เธอเหรอ” เพื่อนตกใจ แล้วก็เงียบไปนาน “หายไปไหนมาตั้งสามปี”",
+        "ฉันไม่รู้จะเริ่มยังไง ก็เลยบอกแค่ว่าตอนนี้ฉันอยู่ที่ตลาด",
+        "“แล้วโทรมาทำไม” เพื่อนถาม"
+      ],
+      "english": [
+        "“Is that you?” My friend is startled, then goes quiet for a long time. “Where have you been for three years?”",
+        "I don't know how to begin, so I only say that I'm at the market.",
+        "“So why are you calling?” asks my friend."
+      ],
+      "choices": [
+        {
+          "english": "Say that you're sorry.",
+          "answers": [
+            "ฉันขอโทษ",
+            "ขอโทษนะ",
+            "ผมขอโทษ",
+            "ฉันโทรมาขอโทษ"
+          ],
+          "to": "end_friend"
+        },
+        {
+          "english": "Say that you'll pay the money back.",
+          "answers": [
+            "ฉันจะคืนเงินให้",
+            "จะคืนเงินให้นะ",
+            "ผมจะคืนเงินให้"
+          ],
+          "to": "money"
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "text": [
+        "“เงินเหรอ เรื่องเงินฉันไม่ได้โกรธเลย” เพื่อนบอก “แต่ปีที่แล้วฉันแต่งงาน ฉันโทรหาเธอตั้งหลายครั้ง เธอก็ไม่รับ เรื่องนั้นต่างหากที่ฉันโกรธ”",
+        "ฉันจำได้ ฉันเห็นว่าเพื่อนโทรมา แต่ฉันไม่กล้ารับ"
+      ],
+      "english": [
+        "“The money? I was never angry about the money,” says my friend. “But I got married last year. I called you so many times, and you never answered. That's what I'm angry about.”",
+        "I remember. I saw that my friend was calling, but I didn't dare to answer."
+      ],
+      "choices": [
+        {
+          "english": "Say that you're sorry.",
+          "answers": [
+            "ฉันขอโทษ",
+            "ขอโทษนะ",
+            "ผมขอโทษ",
+            "ฉันขอโทษนะ"
+          ],
+          "to": "end_friend"
+        },
+        {
+          "english": "Say that you have to go now.",
+          "answers": [
+            "ฉันต้องไปแล้ว",
+            "ต้องไปแล้วนะ",
+            "ผมต้องไปแล้ว",
+            "แค่นี้ก่อนนะ"
+          ],
+          "to": "end_nothing"
+        }
+      ]
+    },
+    {
+      "id": "end_ring",
+      "text": [
+        "ยายเงียบไป “แหวนหายก็ไม่เป็นไรหรอก แต่หลานไม่มาหายายตั้งสองปี ยายนึกว่าหลานโกรธยาย”",
+        "ฉันบอกยายว่าฉันไม่เคยโกรธเลย ฉันแค่กลัวว่ายายจะถามเรื่องแหวน",
+        "กาหลงยิ้ม แล้วก็ใส่แหวนให้ฉัน “คุณจ่ายแล้วค่ะ”",
+        "คืนนั้นฉันไม่ได้กลับบ้าน ฉันนั่งรถไฟไปหายายเลย"
+      ],
+      "english": [
+        "Grandma goes quiet. “It doesn't matter about the ring. But you haven't come to see me for two years. I thought you were angry with me.”",
+        "I tell her that I was never angry. I was only afraid that she'd ask about the ring.",
+        "Kaalong smiles and puts the ring on my finger. “You've paid.”",
+        "I don't go home that night. I take the train straight to my grandmother's."
+      ]
+    },
+    {
+      "id": "end_song",
+      "text": [
+        "ฉันร้องต่อจนจบเพลง แล้วฉันก็เห็นว่าเด็กคนนั้นไม่ได้หัวเราะเพราะฉันร้องผิด เขากำลังเต้นอยู่กับแม่ พี่คนขายปลาก็ร้องเพลงไปกับฉันด้วย",
+        "กาหลงเอากล่องให้ฉัน แต่ข้างในไม่มีเสียงแล้ว “คุณกล้าร้องแล้ว เสียงก็เลยกลับไปอยู่กับคุณค่ะ”",
+        "“ร้องอีกเพลงสิ!” เด็กคนนั้นตะโกน ฉันก็เลยร้องอีกสามเพลง"
+      ],
+      "english": [
+        "I keep singing right to the end of the song. And then I see that the child wasn't laughing because I'd got it wrong: he's dancing with his mother. The fish seller is singing along with me too.",
+        "Kaalong gives me the box, but there's no sound in it now. “You dared to sing, so your voice has gone back to you.”",
+        "“Sing another one!” shouts the child. So I sing three more songs."
+      ]
+    },
+    {
+      "id": "end_friend",
+      "text": [
+        "เพื่อนเงียบไปนาน แล้วก็ถามว่า “ตอนนี้ยังอยู่ที่ตลาดไหม รออยู่ตรงนั้นนะ ฉันจะไปหา”",
+        "กาหลงเอารูปให้ฉัน “คุณจ่ายแล้วค่ะ”",
+        "คืนนั้นเรานั่งกินข้าวกันที่ตลาด มีเรื่องตั้งสามปีที่ต้องเล่าให้กันฟัง เราคุยกันจนทุกร้านปิดหมด ฉันจ่ายค่าข้าว แล้วก็คืนเงินที่ยืมไปด้วย"
+      ],
+      "english": [
+        "My friend says nothing for a long time, then asks, “Are you still at the market? Wait there. I'm coming.”",
+        "Kaalong gives me the photo. “You've paid.”",
+        "That night we sit and eat together at the market. We have three years to tell each other about. We talk until every stall has closed. I pay for the food, and I pay back what I borrowed too."
+      ]
+    },
+    {
+      "id": "end_nothing",
+      "text": [
+        "“เสียใจด้วยนะคะ คุณยังไม่ได้จ่าย” กาหลงเก็บของทั้งสามอย่างไป ฉันเดินไปได้นิดหน่อย แล้วมองกลับไป ร้านก็หายไปแล้ว",
+        "ฉันกลับบ้านโดยไม่ได้อะไรคืนมาเลย ฉันไม่ต้องเสียเงินด้วยซ้ำ แค่ต้องกล้ากว่านี้อีกหน่อยเท่านั้นเอง"
+      ],
+      "english": [
+        "“I'm sorry. You haven't paid.” Kaalong takes all three things away. I walk a little way, and when I look back, the shop is gone.",
+        "I go home without getting anything back. It wouldn't even have cost me any money. I only had to be a little braver."
+      ]
+    },
+    {
+      "id": "end_home",
+      "text": [
+        "“ไม่เป็นไรค่ะ หลายคนก็มาดูเฉยๆ” กาหลงบอก แล้วก็เก็บของทั้งสามอย่างไป",
+        "ฉันเดินกลับบ้าน ในโทรศัพท์ฉันยังมีเบอร์ของเพื่อนอยู่ ฉันนั่งมองชื่อเพื่อนอยู่นาน แต่ก็ไม่ได้โทร",
+        "หลังจากวันนั้น ฉันไปที่ตลาดอีกหลายครั้ง แต่ก็ไม่เคยเจอร้านของกาหลงอีกเลย"
+      ],
+      "english": [
+        "“That's all right. A lot of people only come to look,” says Kaalong, and she puts all three things away.",
+        "I walk home. My friend's number is still in my phone. I sit looking at the name for a long time, but I don't call.",
+        "After that day I go to the market many more times, but I never find Kaalong's shop again."
+      ]
+    }
+  ]
+}

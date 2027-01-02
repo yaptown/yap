@@ -1,0 +1,642 @@
+{
+  "language": "rus",
+  "grams": 5000,
+  "choice_grams": 2500,
+  "title": "Голос с того света",
+  "title_english": "A Voice from the Other World",
+  "genre": "con story",
+  "names": [
+    "Ростислав",
+    "Ростислава",
+    "Ростиславу",
+    "Нелли"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "с того света"
+      ],
+      "english": "from the other world (where the dead are)"
+    },
+    {
+      "forms": [
+        "медиум"
+      ],
+      "english": "medium (someone who talks to the dead)"
+    },
+    {
+      "forms": [
+        "голосом"
+      ],
+      "english": "in the voice (of)"
+    },
+    {
+      "forms": [
+        "подписать",
+        "подписала",
+        "подписывай"
+      ],
+      "english": "to sign"
+    },
+    {
+      "forms": [
+        "разговаривали"
+      ],
+      "english": "talked (to each other)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Я медиум. Когда кто-то умирает, его семья приходит ко мне, чтобы услышать голос с того света. На самом деле я ничего не слышу. Я просто могу говорить голосом мужчины, женщины или ребёнка. А ещё у меня всегда горит огонь: людям это нравится.",
+        "Сегодня пришла Нелли. Её муж Ростислав умер месяц назад.",
+        "— Через час здесь будет его дочь, — говорит она. — Я не её мать, и она не хочет меня слушать. Но услышать отца она хочет. Скажите ей голосом Ростислава, что его дом теперь мой. Потом она должна подписать документы.",
+        "Нелли даёт мне деньги и пальто мужа.",
+        "— Он всегда ходил в этом пальто, — говорит она и идёт на улицу курить.",
+        "Я смотрю на пальто и вдруг вижу, что в кармане лежит письмо:",
+        "«Мой маленький капитан! Прости, что мы так долго не разговаривали друг с другом. Мой дом теперь твой. Нелли это знает. Твой папа».",
+        "Это письмо для дочери. Значит, это её дом, и Нелли всё знает!"
+      ],
+      "english": [
+        "I'm a medium. When somebody dies, their family comes to me to hear a voice from the other world. In fact I don't hear anything. I can just talk in the voice of a man, a woman or a child. And I always have a fire burning: people like that.",
+        "Today Nelli came. Her husband Rostislav died a month ago.",
+        "“In an hour his daughter will be here,” she says. “I'm not her mother, and she doesn't want to listen to me. But she does want to hear her father. Tell her in Rostislav's voice that his house is mine now. Then she has to sign the documents.”",
+        "Nelli gives me money and her husband's coat.",
+        "“He always wore this coat,” she says, and goes outside to smoke.",
+        "I look at the coat and suddenly I see that there's a letter in the pocket:",
+        "“My little captain! I'm sorry that we didn't talk to each other for so long. My house is yours now. Nelli knows this. Your dad.”",
+        "This letter is for his daughter. So it's her house, and Nelli knows everything!"
+      ],
+      "choices": [
+        {
+          "english": "Say nothing to Nelli about the letter.",
+          "answers": [
+            "Я ничего не скажу Нелли.",
+            "Нелли не должна об этом знать.",
+            "Я не скажу об этом Нелли."
+          ],
+          "to": "seance"
+        },
+        {
+          "english": "Tell Nelli that you found the letter and want more money.",
+          "answers": [
+            "Я нашла письмо. Я хочу больше денег.",
+            "Я нашла письмо. Дайте мне больше денег.",
+            "Я нашла письмо и хочу больше денег."
+          ],
+          "to": "nelly"
+        }
+      ]
+    },
+    {
+      "id": "seance",
+      "text": [
+        "Вот и дочь Ростислава. Она сидит рядом с Нелли, а на мне пальто её отца.",
+        "— Здравствуй, дочка, — говорю я голосом Ростислава.",
+        "— Папа? Это правда ты? Тогда скажи, как меня звали дома в детстве.",
+        "Нелли смотрит на меня. Она не знает ответа, и ей страшно."
+      ],
+      "english": [
+        "Here is Rostislav's daughter. She's sitting next to Nelli, and I have her father's coat on.",
+        "“Hello, daughter,” I say in Rostislav's voice.",
+        "“Dad? Is it really you? Then tell me what they called me at home when I was a child.”",
+        "Nelli looks at me. She doesn't know the answer, and she's scared."
+      ],
+      "choices": [
+        {
+          "english": "Say: “My little captain.”",
+          "answers": [
+            "Мой маленький капитан.",
+            "Ты мой маленький капитан."
+          ],
+          "to": "bird"
+        },
+        {
+          "english": "Say that you don't remember.",
+          "answers": [
+            "Я не помню.",
+            "Я забыл.",
+            "Извини, я не помню."
+          ],
+          "to": "forgot"
+        }
+      ]
+    },
+    {
+      "id": "forgot",
+      "text": [
+        "— Мой папа не мог это забыть! — говорит дочь. — Это не он!",
+        "Она хочет уйти.",
+        "— Подожди немного! — говорит ей Нелли. — Ему нужно время!",
+        "Нелли нужны эти документы, и она очень боится, что ничего не получится."
+      ],
+      "english": [
+        "“My dad couldn't have forgotten that!” says his daughter. “It isn't him!”",
+        "She wants to leave.",
+        "“Wait a little!” Nelli tells her. “He needs time!”",
+        "Nelli needs those documents, and she's very afraid that it won't work out."
+      ],
+      "choices": [
+        {
+          "english": "Say: “My little captain.”",
+          "answers": [
+            "Мой маленький капитан.",
+            "Ты мой маленький капитан."
+          ],
+          "to": "bird"
+        },
+        {
+          "english": "Give the daughter her father's letter.",
+          "answers": [
+            "Вот письмо от вашего отца.",
+            "Это письмо от вашего отца.",
+            "Ваш отец написал вам письмо."
+          ],
+          "to": "letter_n"
+        }
+      ]
+    },
+    {
+      "id": "bird",
+      "text": [
+        "Дочь плачет.",
+        "— Папа, это ты! Только ты и мама это знали!",
+        "А Нелли теперь очень страшно. Она не видела письмо и думает, что Ростислав правда здесь.",
+        "— Папа, Нелли говорит, что это теперь её дом, — говорит дочь. — Это правда?"
+      ],
+      "english": [
+        "The daughter cries.",
+        "“Dad, it's you! Only you and Mum knew that!”",
+        "And now Nelli is very scared. She hasn't seen the letter, and she thinks that Rostislav really is here.",
+        "“Dad, Nelli says that it's her house now,” says the daughter. “Is that true?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, the house is Nelli's now.",
+          "answers": [
+            "Да, это правда.",
+            "Да, теперь это её дом.",
+            "Да, это дом Нелли."
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Say no, the house is the daughter's.",
+          "answers": [
+            "Нет, это твой дом.",
+            "Нет, это не её дом.",
+            "Нет, это не так."
+          ],
+          "to": "yours"
+        },
+        {
+          "english": "Tell Nelli to answer that herself.",
+          "answers": [
+            "Нелли, скажи ей правду.",
+            "Нелли, ты знаешь ответ.",
+            "Пусть Нелли сама скажет."
+          ],
+          "to": "confess"
+        }
+      ]
+    },
+    {
+      "id": "nelly",
+      "text": [
+        "— Это было в кармане, — говорю я. — Теперь я хочу больше денег.",
+        "Нелли читает письмо у меня в руках. Ей страшно.",
+        "— Хорошо, — говорит она. — Вот ещё деньги. А письмо дайте мне."
+      ],
+      "english": [
+        "“This was in the pocket,” I say. “Now I want more money.”",
+        "Nelli reads the letter in my hands. She's scared.",
+        "“All right,” she says. “Here's more money. And give me the letter.”"
+      ],
+      "choices": [
+        {
+          "english": "Agree and let her have the letter.",
+          "answers": [
+            "Хорошо, возьмите письмо.",
+            "Хорошо, возьмите его.",
+            "Ладно, вот письмо."
+          ],
+          "to": "given"
+        },
+        {
+          "english": "Say no, the letter isn't hers.",
+          "answers": [
+            "Нет, это не ваше письмо.",
+            "Нет, это письмо не для вас.",
+            "Нет, я не могу."
+          ],
+          "to": "kept"
+        }
+      ]
+    },
+    {
+      "id": "kept",
+      "text": [
+        "— Тогда денег больше не будет! — говорит Нелли. Но она не уходит. Ей очень нужны эти документы, а дочь уже едет сюда.",
+        "Через час дочь Ростислава уже здесь. На мне пальто её отца, а письмо всё ещё у меня.",
+        "— Папа здесь? — говорит она мне. — Нелли говорит, что это теперь её дом и что я должна подписать документы. Это правда?",
+        "Нелли смотрит на меня, но при дочери она ничего не может сделать."
+      ],
+      "english": [
+        "“Then there won't be any more money!” says Nelli. But she doesn't leave. She really needs those documents, and the daughter is already on her way here.",
+        "An hour later Rostislav's daughter is here. I have her father's coat on, and I still have the letter.",
+        "“Is Dad here?” she says to me. “Nelli says that it's her house now and that I have to sign the documents. Is that true?”",
+        "Nelli is looking at me, but in front of the daughter there's nothing she can do."
+      ],
+      "choices": [
+        {
+          "english": "Give the daughter her father's letter.",
+          "answers": [
+            "Вот письмо от вашего отца.",
+            "Это письмо от вашего отца.",
+            "Ваш отец написал вам письмо."
+          ],
+          "to": "letter_n"
+        },
+        {
+          "english": "Say, in Rostislav's voice, that the house is hers.",
+          "answers": [
+            "Это твой дом.",
+            "Теперь это твой дом.",
+            "Мой дом теперь твой."
+          ],
+          "to": "yours_k"
+        }
+      ]
+    },
+    {
+      "id": "given",
+      "text": [
+        "Нелли взяла письмо и бросила его в огонь. Теперь только мы с ней знаем правду.",
+        "И вот дочь Ростислава сидит рядом с Нелли, а на мне пальто её отца.",
+        "— Здравствуй, мой маленький капитан, — говорю я голосом Ростислава.",
+        "Дочь плачет.",
+        "— Папа, это ты! Только ты и мама это знали! Скажи, это теперь дом Нелли?"
+      ],
+      "english": [
+        "Nelli took the letter and threw it into the fire. Now only she and I know the truth.",
+        "And now Rostislav's daughter is sitting next to Nelli, and I have her father's coat on.",
+        "“Hello, my little captain,” I say in Rostislav's voice.",
+        "The daughter cries.",
+        "“Dad, it's you! Only you and Mum knew that! Tell me, is it Nelli's house now?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, the house is Nelli's now.",
+          "answers": [
+            "Да, это правда.",
+            "Да, теперь это её дом.",
+            "Да, это дом Нелли."
+          ],
+          "to": "lie_g"
+        },
+        {
+          "english": "Say no, the house is the daughter's.",
+          "answers": [
+            "Нет, это твой дом.",
+            "Нет, это не её дом.",
+            "Нет, это не так."
+          ],
+          "to": "burned"
+        }
+      ]
+    },
+    {
+      "id": "confess",
+      "text": [
+        "— Нелли, ты сама всё знаешь, — говорю я голосом Ростислава. — Скажи ей.",
+        "— Прости меня, Ростислав! — говорит Нелли. — Да, ты хотел, чтобы это был её дом! Он мне не нужен! Только не приходи ко мне ночью!",
+        "Она взяла документы и ушла.",
+        "— Спасибо, папа, — говорит дочь. — Я смогу ещё поговорить с тобой?"
+      ],
+      "english": [
+        "“Nelli, you know everything yourself,” I say in Rostislav's voice. “Tell her.”",
+        "“Forgive me, Rostislav!” says Nelli. “Yes, you wanted it to be her house! I don't need it! Just don't come to me at night!”",
+        "She took the documents and left.",
+        "“Thank you, Dad,” says the daughter. “Will I be able to talk to you again?”"
+      ],
+      "choices": [
+        {
+          "english": "Give her her father's letter.",
+          "answers": [
+            "Вот письмо от вашего отца.",
+            "Это письмо от вашего отца.",
+            "Ваш отец написал вам письмо."
+          ],
+          "to": "letter"
+        },
+        {
+          "english": "Say yes, he's always here.",
+          "answers": [
+            "Да, я всегда здесь.",
+            "Да, конечно.",
+            "Конечно, я всегда буду здесь."
+          ],
+          "to": "weekly"
+        }
+      ]
+    },
+    {
+      "id": "yours",
+      "text": [
+        "— Нет, это твой дом, — говорю я голосом Ростислава. — Ничего не подписывай.",
+        "Нелли так страшно, что она не может говорить. Она взяла документы и ушла.",
+        "— Спасибо, папа, — говорит дочь. — Я смогу ещё поговорить с тобой?"
+      ],
+      "english": [
+        "“No, it's your house,” I say in Rostislav's voice. “Don't sign anything.”",
+        "Nelli is so scared that she can't speak. She took the documents and left.",
+        "“Thank you, Dad,” says the daughter. “Will I be able to talk to you again?”"
+      ],
+      "choices": [
+        {
+          "english": "Give her her father's letter.",
+          "answers": [
+            "Вот письмо от вашего отца.",
+            "Это письмо от вашего отца.",
+            "Ваш отец написал вам письмо."
+          ],
+          "to": "letter"
+        },
+        {
+          "english": "Say yes, he's always here.",
+          "answers": [
+            "Да, я всегда здесь.",
+            "Да, конечно.",
+            "Конечно, я всегда буду здесь."
+          ],
+          "to": "weekly"
+        }
+      ]
+    },
+    {
+      "id": "yours_k",
+      "text": [
+        "— Это твой дом, мой маленький капитан, — говорю я голосом Ростислава. — Ничего не подписывай.",
+        "Нелли забыла, что дочь тоже здесь.",
+        "— Это неправда! — говорит она мне. — Вы взяли мои деньги, чтобы сказать, что это мой дом!",
+        "Дочь смотрит на неё. Теперь она понимает, что Нелли хотела сделать.",
+        "Нелли взяла документы и ушла.",
+        "— Но только папа и мама знали, как меня звали дома, — говорит дочь. — Кто мне сейчас ответил, вы или папа?"
+      ],
+      "english": [
+        "“It's your house, my little captain,” I say in Rostislav's voice. “Don't sign anything.”",
+        "Nelli forgot that the daughter is here too.",
+        "“That's not true!” she says to me. “You took my money to say that it's my house!”",
+        "The daughter looks at her. Now she understands what Nelli wanted to do.",
+        "Nelli took the documents and left.",
+        "“But only Dad and Mum knew what they called me at home,” says the daughter. “Who answered me just now, you or Dad?”"
+      ],
+      "choices": [
+        {
+          "english": "Admit it was you, and give her her father's letter.",
+          "answers": [
+            "Это я. А вот письмо от вашего отца.",
+            "Это была я. Вот письмо от вашего отца.",
+            "Я. Но ваш отец написал вам письмо."
+          ],
+          "to": "letter"
+        },
+        {
+          "english": "Say that it was her father.",
+          "answers": [
+            "Это был ваш отец.",
+            "Ваш отец.",
+            "Это был папа."
+          ],
+          "to": "weekly"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "Дочь всё подписала. Нелли взяла документы и сразу ушла.",
+        "— Папа, ты любил меня? — говорит дочь. — Мы ведь так долго не разговаривали друг с другом."
+      ],
+      "english": [
+        "The daughter has signed everything. Nelli took the documents and left straight away.",
+        "“Dad, did you love me?” says the daughter. “We didn't talk to each other for so long.”"
+      ],
+      "choices": [
+        {
+          "english": "Give her her father's letter.",
+          "answers": [
+            "Вот письмо от вашего отца.",
+            "Это письмо от вашего отца.",
+            "Ваш отец написал вам письмо."
+          ],
+          "to": "late"
+        },
+        {
+          "english": "Say yes, he loved her very much.",
+          "answers": [
+            "Да, я очень тебя любил.",
+            "Да, очень.",
+            "Конечно, очень."
+          ],
+          "to": "end_lie"
+        }
+      ]
+    },
+    {
+      "id": "lie_g",
+      "text": [
+        "Дочь всё подписала. Нелли взяла документы и сразу ушла.",
+        "— Папа, ты любил меня? — говорит дочь. — Мы ведь так долго не разговаривали друг с другом."
+      ],
+      "english": [
+        "The daughter has signed everything. Nelli took the documents and left straight away.",
+        "“Dad, did you love me?” says the daughter. “We didn't talk to each other for so long.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that there was a letter.",
+          "answers": [
+            "Ваш отец написал вам письмо.",
+            "Было письмо от вашего отца."
+          ],
+          "to": "late_burned"
+        },
+        {
+          "english": "Say yes, he loved her very much.",
+          "answers": [
+            "Да, я очень тебя любил.",
+            "Да, очень.",
+            "Конечно, очень."
+          ],
+          "to": "end_lie"
+        }
+      ]
+    },
+    {
+      "id": "burned",
+      "text": [
+        "— Это твой дом, — говорю я голосом Ростислава. — Ничего не подписывай.",
+        "Нелли забыла, что дочь тоже здесь.",
+        "— Это неправда! — говорит она мне. — Вы взяли мои деньги, чтобы сказать, что это мой дом!",
+        "Дочь смотрит на неё. Теперь она понимает, что Нелли хотела сделать.",
+        "Нелли взяла документы и ушла.",
+        "— Но только папа и мама знали, как меня звали дома, — говорит дочь. — Кто мне сейчас ответил, вы или папа?"
+      ],
+      "english": [
+        "“It's your house,” I say in Rostislav's voice. “Don't sign anything.”",
+        "Nelli forgot that the daughter is here too.",
+        "“That's not true!” she says to me. “You took my money to say that it's my house!”",
+        "The daughter looks at her. Now she understands what Nelli wanted to do.",
+        "Nelli took the documents and left.",
+        "“But only Dad and Mum knew what they called me at home,” says the daughter. “Who answered me just now, you or Dad?”"
+      ],
+      "choices": [
+        {
+          "english": "Admit it was you, but say there was a letter from her father.",
+          "answers": [
+            "Это я. Но было письмо от вашего отца.",
+            "Это была я, но ваш отец написал письмо.",
+            "Я. Но ваш отец написал вам письмо."
+          ],
+          "to": "end_burned"
+        },
+        {
+          "english": "Say that it was her father.",
+          "answers": [
+            "Это был ваш отец.",
+            "Ваш отец.",
+            "Это был папа."
+          ],
+          "to": "weekly"
+        }
+      ]
+    },
+    {
+      "id": "letter",
+      "text": [
+        "— Ваш отец не говорит со мной, — говорю я. — Но он написал вам. Это письмо было в его пальто.",
+        "— Значит, моего отца здесь не было?",
+        "— Не было. Простите меня.",
+        "Дочь долго читает. Она плачет, а потом улыбается.",
+        "— Это он, — говорит она. — Только он так говорил. Спасибо вам.",
+        "Теперь она живёт в доме отца, а Нелли там больше никто не видел.",
+        "А я больше не медиум. Я нашла работу на радио. Там тоже нужен хороший голос, но люди знают, что он мой."
+      ],
+      "english": [
+        "“Your father doesn't talk to me,” I say. “But he wrote to you. This letter was in his coat.”",
+        "“So my father wasn't here?”",
+        "“He wasn't. Forgive me.”",
+        "The daughter reads for a long time. She cries, and then she smiles.",
+        "“It's him,” she says. “Only he talked like that. Thank you.”",
+        "Now she lives in her father's house, and nobody has seen Nelli there again.",
+        "And I'm not a medium any more. I've found a job on the radio. They need a good voice there too, but people know that it's mine."
+      ]
+    },
+    {
+      "id": "letter_n",
+      "text": [
+        "— Ваш отец не говорит со мной, — говорю я. — Но он написал вам. Это письмо было в его пальто.",
+        "Нелли хочет взять письмо, но дочь уже читает его. Она плачет, а потом улыбается.",
+        "— Это он, — говорит она. — Только он так говорил. Спасибо вам. А ты, Нелли, уходи!",
+        "Теперь она живёт в доме отца, а Нелли там больше никто не видел.",
+        "А я больше не медиум. Я нашла работу на радио. Там тоже нужен хороший голос, но люди знают, что он мой."
+      ],
+      "english": [
+        "“Your father doesn't talk to me,” I say. “But he wrote to you. This letter was in his coat.”",
+        "Nelli wants to take the letter, but the daughter is already reading it. She cries, and then she smiles.",
+        "“It's him,” she says. “Only he talked like that. Thank you. And you, Nelli, go away!”",
+        "Now she lives in her father's house, and nobody has seen Nelli there again.",
+        "And I'm not a medium any more. I've found a job on the radio. They need a good voice there too, but people know that it's mine."
+      ]
+    },
+    {
+      "id": "weekly",
+      "text": [
+        "Теперь дом принадлежит дочери. Она очень счастлива.",
+        "Два раза в неделю она приходит ко мне и говорит с отцом. Она хочет рассказать ему всю свою жизнь. Я говорю с ней голосом Ростислава. Это стоит много денег.",
+        "— Папа, — говорит она однажды, — я решила продать твой дом. У меня больше нет денег, а говорить с тобой для меня важно.",
+        "Она ждёт ответа. А я не знаю, что сказать."
+      ],
+      "english": [
+        "Now the house belongs to the daughter. She's very happy.",
+        "Twice a week she comes to me and talks to her father. She wants to tell him about her whole life. I talk to her in Rostislav's voice. It costs a lot of money.",
+        "“Dad,” she says one day, “I've decided to sell your house. I have no money left, and talking to you is important to me.”",
+        "She's waiting for an answer. And I don't know what to say."
+      ]
+    },
+    {
+      "id": "late",
+      "text": [
+        "Дочь долго читает. Потом она смотрит на меня.",
+        "— Здесь написано, что дом мой. А вы сказали, что это дом Нелли. Почему?",
+        "— Она дала мне деньги, — говорю я.",
+        "Она взяла у меня пальто отца и ушла.",
+        "У неё было письмо отца, и Нелли пришлось отдать ей дом. А ко мне больше никто не приходит: все знают, что я сделала.",
+        "Но письмо теперь у неё, и это хорошо."
+      ],
+      "english": [
+        "The daughter reads for a long time. Then she looks at me.",
+        "“It says here that the house is mine. And you said that it's Nelli's house. Why?”",
+        "“She gave me money,” I say.",
+        "She took her father's coat from me and left.",
+        "She had her father's letter, and Nelli had to give her the house. And nobody comes to me any more: everyone knows what I did.",
+        "But she has the letter now, and that's good."
+      ]
+    },
+    {
+      "id": "late_burned",
+      "text": [
+        "— Где оно? — говорит дочь.",
+        "— Его больше нет. Нелли бросила его в огонь. Ваш отец хотел, чтобы это был ваш дом. А я взяла деньги Нелли и сказала, что дом её.",
+        "Дочь пошла в суд, и я тоже была там. Я сказала там всю правду.",
+        "— Вы медиум, — сказали мне. — Вы за деньги можете сказать что угодно. Почему мы должны вам верить?",
+        "Письма нет, и дом остался у Нелли."
+      ],
+      "english": [
+        "“Where is it?” says the daughter.",
+        "“It's gone. Nelli threw it into the fire. Your father wanted this house to be yours. And I took Nelli's money and said that the house was hers.”",
+        "The daughter went to court, and I was there too. I told the whole truth there.",
+        "“You're a medium,” they told me. “You can say anything at all for money. Why should we believe you?”",
+        "There's no letter, and the house stayed with Nelli."
+      ]
+    },
+    {
+      "id": "end_lie",
+      "text": [
+        "— Спасибо, папа, — говорит дочь. Она плачет и улыбается.",
+        "Дом теперь принадлежит Нелли, и она уже хочет его продать.",
+        "А дочь часто приходит ко мне и говорит с отцом. Она думает, что он любил её, но дом хотел отдать Нелли.",
+        "Она не знает, что он написал ей письмо. А я знаю, но ничего не говорю."
+      ],
+      "english": [
+        "“Thank you, Dad,” says the daughter. She's crying and smiling.",
+        "The house belongs to Nelli now, and she already wants to sell it.",
+        "And the daughter often comes to me and talks to her father. She thinks that he loved her, but wanted to give the house to Nelli.",
+        "She doesn't know that he wrote her a letter. And I know, but I say nothing."
+      ]
+    },
+    {
+      "id": "end_burned",
+      "text": [
+        "— Где оно? — говорит дочь.",
+        "— Его больше нет. Нелли бросила его в огонь. Там было написано: «Мой маленький капитан! Прости, что мы так долго не разговаривали друг с другом. Мой дом теперь твой».",
+        "— И вы дали ей моё письмо?",
+        "— Да. За деньги.",
+        "Дочь даёт мне ручку.",
+        "— Вы должны написать всё, что помните, — говорит она.",
+        "И вот я пишу письмо её отца. У неё есть дом, и есть его слова. Но это только моё письмо, а не его, и это моя вина."
+      ],
+      "english": [
+        "“Where is it?” says the daughter.",
+        "“It's gone. Nelli threw it into the fire. It said: ‘My little captain! I'm sorry that we didn't talk to each other for so long. My house is yours now.’”",
+        "“And you gave her my letter?”",
+        "“Yes. For money.”",
+        "The daughter gives me a pen.",
+        "“You have to write down everything you remember,” she says.",
+        "And so I'm writing her father's letter. She has the house, and she has his words. But it's only my letter and not his, and that's my fault."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,626 @@
+{
+  "language": "ita",
+  "grams": 1250,
+  "choice_grams": 1000,
+  "title": "Il rigore",
+  "title_english": "The Penalty",
+  "genre": "sport",
+  "names": [
+    "Tonino",
+    "Montalto",
+    "Roccapiana"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "portiere"
+      ],
+      "english": "goalkeeper"
+    },
+    {
+      "forms": [
+        "partita",
+        "partite"
+      ],
+      "english": "match"
+    },
+    {
+      "forms": [
+        "rigore"
+      ],
+      "english": "penalty kick"
+    },
+    {
+      "forms": [
+        "palla"
+      ],
+      "english": "ball"
+    },
+    {
+      "forms": [
+        "compagni"
+      ],
+      "english": "teammates"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Sono il portiere del Roccapiana da tutta la vita. Ma non sono più un ragazzo, e da domani non sarò più il portiere.",
+        "Oggi c'è la partita contro il Montalto, la più importante di tutte. Dopo un sacco di partite noi siamo avanti, e il Montalto viene subito dopo. Oggi il Montalto deve vincere per forza. A noi va bene anche un uno a uno.",
+        "Un'ora prima della partita, un signore viene a parlare con me. Non lo conosco.",
+        "«Lei è il portiere, vero?» dice. «Io sono del Montalto. Oggi dobbiamo vincere noi. Se lei non fa niente, questi soldi sono per lei».",
+        "Sono un sacco di soldi! Vorrei comprare una casa per me e mia moglie, ma non ho abbastanza soldi. Con questi, sì."
+      ],
+      "english": [
+        "I've been Roccapiana's goalkeeper all my life. But I'm not a boy anymore, and from tomorrow I won't be the goalkeeper.",
+        "Today there's the match against Montalto, the most important one of all. After a whole lot of matches we're ahead, and Montalto is right behind us. Today Montalto absolutely has to win. For us, even one all is enough.",
+        "An hour before the match, a gentleman comes to talk to me. I don't know him.",
+        "“You're the goalkeeper, right?” he says. “I'm from Montalto. Today we have to win. If you don't do anything, this money is for you.”",
+        "It's a whole lot of money! I'd like to buy a house for me and my wife, but I don't have enough money. With this, I do."
+      ],
+      "choices": [
+        {
+          "english": "Say yes: you want the money.",
+          "answers": [
+            "Va bene, voglio i soldi.",
+            "Sì, voglio i soldi.",
+            "D'accordo, voglio i soldi."
+          ],
+          "to": "tonino_money"
+        },
+        {
+          "english": "Say that you don't want his money.",
+          "answers": [
+            "Non voglio i suoi soldi.",
+            "No, non voglio i soldi.",
+            "Non voglio soldi da lei."
+          ],
+          "to": "tonino_clean"
+        }
+      ]
+    },
+    {
+      "id": "tonino_money",
+      "text": [
+        "Ora ho i soldi. Il signore va via, e arriva Tonino.",
+        "Tonino adesso è del Montalto, ma per me è come uno di casa. Quando era un bambino, era sempre con me, con la palla, a imparare.",
+        "«Ciao!» dice. «Da domani non sei più il portiere, eh? Io ho imparato tutto da te. Ma oggi sei contro di me, e io voglio vincere!»",
+        "Lui non sa niente dei soldi."
+      ],
+      "english": [
+        "Now I have the money. The gentleman leaves, and Tonino arrives.",
+        "Tonino is with Montalto now, but to me he's like one of the family. When he was a child, he was always with me, with the ball, learning.",
+        "“Hi!” he says. “From tomorrow you're not the goalkeeper anymore, huh? I learned everything from you. But today you're up against me, and I want to win!”",
+        "He doesn't know anything about the money."
+      ],
+      "choices": [
+        {
+          "english": "Cheer him on.",
+          "answers": [
+            "Forza, Tonino!",
+            "Dai, Tonino!"
+          ],
+          "to": "match_money"
+        },
+        {
+          "english": "Tell him the truth: you have money from Montalto.",
+          "answers": [
+            "Ho i soldi del Montalto.",
+            "Ho dei soldi del Montalto.",
+            "Questi sono soldi del Montalto."
+          ],
+          "to": "told_money"
+        }
+      ]
+    },
+    {
+      "id": "told_money",
+      "text": [
+        "«Soldi del Montalto? E che cosa vogliono da te?»",
+        "«Sono per me, se oggi non faccio niente. Il Montalto vuole vincere così».",
+        "«No!» dice Tonino. «Io voglio vincere sul serio, contro un vero portiere! Perché vuoi i soldi?»"
+      ],
+      "english": [
+        "“Montalto's money? And what do they want from you?”",
+        "“It's for me, if I don't do anything today. That's how Montalto wants to win.”",
+        "“No!” says Tonino. “I want to win for real, against a real goalkeeper! Why do you want that money?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you need money.",
+          "answers": [
+            "Ho bisogno di soldi.",
+            "Ho bisogno di questi soldi.",
+            "Ho bisogno dei soldi."
+          ],
+          "to": "match_knows"
+        },
+        {
+          "english": "Tell him that you don't want the money anymore.",
+          "answers": [
+            "Non voglio più i soldi.",
+            "Non li voglio più."
+          ],
+          "to": "back"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "Il signore del Montalto è ancora qui fuori.",
+        "«Ecco i suoi soldi. Non li voglio più».",
+        "Lui va via con i soldi, e Tonino è felice. Andiamo alla partita!",
+        "Dopo un'ora di partita siamo uno a uno. Per noi va bene così.",
+        "Poi Tonino si fa male e non può andare avanti. La palla adesso è qui con me.",
+        "I miei compagni sono già tutti avanti, e forse possiamo vincere! Ma Tonino sta male."
+      ],
+      "english": [
+        "The gentleman from Montalto is still out here.",
+        "“Here's your money. I don't want it anymore.”",
+        "He leaves with the money, and Tonino is happy. Let's go to the match!",
+        "After an hour of the match, it's one all. For us, that's fine.",
+        "Then Tonino gets hurt and can't go on. The ball is here with me now.",
+        "My teammates are all up ahead already, and maybe we can win! But Tonino is hurt."
+      ],
+      "choices": [
+        {
+          "english": "Help Tonino.",
+          "answers": [
+            "Devo aiutare Tonino.",
+            "Voglio aiutare Tonino."
+          ],
+          "to": "help"
+        },
+        {
+          "english": "Go on with the match.",
+          "answers": [
+            "Andiamo avanti!",
+            "Andiamo avanti con la partita.",
+            "Avanti!"
+          ],
+          "to": "go_on"
+        }
+      ]
+    },
+    {
+      "id": "tonino_clean",
+      "text": [
+        "Il signore va via con i soldi, e arriva Tonino.",
+        "Tonino adesso è del Montalto, ma per me è come uno di casa. Quando era un bambino, era sempre con me, con la palla, a imparare.",
+        "«Ciao!» dice. «Da domani non sei più il portiere, eh? Io ho imparato tutto da te. Ma oggi sei contro di me, e io voglio vincere!»",
+        "Lui non sa niente di quel signore."
+      ],
+      "english": [
+        "The gentleman leaves with the money, and Tonino arrives.",
+        "Tonino is with Montalto now, but to me he's like one of the family. When he was a child, he was always with me, with the ball, learning.",
+        "“Hi!” he says. “From tomorrow you're not the goalkeeper anymore, huh? I learned everything from you. But today you're up against me, and I want to win!”",
+        "He doesn't know anything about that gentleman."
+      ],
+      "choices": [
+        {
+          "english": "Cheer him on.",
+          "answers": [
+            "Forza, Tonino!",
+            "Dai, Tonino!"
+          ],
+          "to": "match"
+        },
+        {
+          "english": "Tell him about the gentleman with the money.",
+          "answers": [
+            "C'era un signore con dei soldi per me.",
+            "Un signore aveva dei soldi per me."
+          ],
+          "to": "told_clean"
+        }
+      ]
+    },
+    {
+      "id": "told_clean",
+      "text": [
+        "«Soldi? E per cosa?»",
+        "«Per non fare niente quando arriva la palla. Ma io non li voglio. Oggi voglio vincere anch'io».",
+        "«Allora, per quel signore, io da solo non posso vincere!» Tonino è molto triste."
+      ],
+      "english": [
+        "“Money? What for?”",
+        "“For doing nothing when the ball comes. But I don't want it. I want to win today too.”",
+        "“So that gentleman thinks I can't win by myself!” Tonino is very sad."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he's the best.",
+          "answers": [
+            "Per me tu sei il migliore.",
+            "Tu sei il migliore.",
+            "Sei il migliore, Tonino."
+          ],
+          "to": "match_told"
+        },
+        {
+          "english": "Say that the two of you have to tell everyone the truth.",
+          "answers": [
+            "Dobbiamo dire la verità a tutti.",
+            "Dobbiamo dire tutto a tutti."
+          ],
+          "to": "end_all"
+        }
+      ]
+    },
+    {
+      "id": "match_told",
+      "text": [
+        "«Grazie» dice Tonino. Adesso non è più triste. «Ma oggi voglio vincere sul serio!»",
+        "Dopo un'ora di partita siamo uno a uno. Per noi va bene così.",
+        "Poi Tonino si fa male e non può andare avanti. La palla adesso è qui con me.",
+        "I miei compagni sono già tutti avanti, e forse possiamo vincere! Ma Tonino sta male."
+      ],
+      "english": [
+        "“Thank you,” says Tonino. He isn't sad anymore. “But today I want to win for real!”",
+        "After an hour of the match, it's one all. For us, that's fine.",
+        "Then Tonino gets hurt and can't go on. The ball is here with me now.",
+        "My teammates are all up ahead already, and maybe we can win! But Tonino is hurt."
+      ],
+      "choices": [
+        {
+          "english": "Help Tonino.",
+          "answers": [
+            "Devo aiutare Tonino.",
+            "Voglio aiutare Tonino."
+          ],
+          "to": "help"
+        },
+        {
+          "english": "Go on with the match.",
+          "answers": [
+            "Andiamo avanti!",
+            "Andiamo avanti con la partita.",
+            "Avanti!"
+          ],
+          "to": "go_on"
+        }
+      ]
+    },
+    {
+      "id": "match",
+      "text": [
+        "Dopo un'ora di partita siamo uno a uno. Per noi va bene così.",
+        "Poi Tonino si fa male e non può andare avanti. La palla adesso è qui con me.",
+        "I miei compagni sono già tutti avanti, e forse possiamo vincere! Ma Tonino sta male."
+      ],
+      "english": [
+        "After an hour of the match, it's one all. For us, that's fine.",
+        "Then Tonino gets hurt and can't go on. The ball is here with me now.",
+        "My teammates are all up ahead already, and maybe we can win! But Tonino is hurt."
+      ],
+      "choices": [
+        {
+          "english": "Help Tonino.",
+          "answers": [
+            "Devo aiutare Tonino.",
+            "Voglio aiutare Tonino."
+          ],
+          "to": "help"
+        },
+        {
+          "english": "Go on with the match.",
+          "answers": [
+            "Andiamo avanti!",
+            "Andiamo avanti con la partita.",
+            "Avanti!"
+          ],
+          "to": "go_on"
+        }
+      ]
+    },
+    {
+      "id": "help",
+      "text": [
+        "«Tonino! Tutto bene?»",
+        "«Mi sono fatto male qui… Ma va già meglio. Grazie».",
+        "Adesso sta bene, e andiamo avanti con la partita.",
+        "Poi, alla fine, c'è un rigore per il Montalto. Io sono da solo contro Tonino. Se la palla va dentro, ha vinto il Montalto.",
+        "Io conosco Tonino molto bene. Prima guarda il portiere. Se il portiere va subito di qua, la palla va di là. Se il portiere aspetta, Tonino non sa cosa fare."
+      ],
+      "english": [
+        "“Tonino! Are you all right?”",
+        "“I hurt myself here… But it's already better. Thank you.”",
+        "Now he's all right, and we go on with the match.",
+        "Then, at the end, there's a penalty for Montalto. I'm alone against Tonino. If the ball goes in, Montalto has won.",
+        "I know Tonino very well. First he looks at the goalkeeper. If the goalkeeper goes this way right away, the ball goes that way. If the goalkeeper waits, Tonino doesn't know what to do."
+      ],
+      "choices": [
+        {
+          "english": "Wait.",
+          "answers": [
+            "Devo aspettare.",
+            "Voglio aspettare."
+          ],
+          "to": "end_won"
+        },
+        {
+          "english": "Go one way right away.",
+          "answers": [
+            "Vado subito di qua.",
+            "Devo andare subito di qua.",
+            "Vado subito."
+          ],
+          "to": "end_lost"
+        }
+      ]
+    },
+    {
+      "id": "go_on",
+      "text": [
+        "I miei compagni hanno la palla, ma la palla va fuori.",
+        "«E Tonino?» dice qualcuno. «Non hai visto che sta male?»",
+        "«Non è niente» dice Tonino. «Va già meglio, e voglio vincere anch'io».",
+        "Poi, alla fine, c'è un rigore per il Montalto. Io sono da solo contro Tonino. Se la palla va dentro, ha vinto il Montalto.",
+        "Io conosco Tonino molto bene. Prima guarda il portiere. Se il portiere va subito di qua, la palla va di là. Se il portiere aspetta, Tonino non sa cosa fare."
+      ],
+      "english": [
+        "My teammates have the ball, but the ball goes out.",
+        "“What about Tonino?” somebody says. “Didn't you see that he's hurt?”",
+        "“It's nothing,” says Tonino. “It's already better, and I want to win too.”",
+        "Then, at the end, there's a penalty for Montalto. I'm alone against Tonino. If the ball goes in, Montalto has won.",
+        "I know Tonino very well. First he looks at the goalkeeper. If the goalkeeper goes this way right away, the ball goes that way. If the goalkeeper waits, Tonino doesn't know what to do."
+      ],
+      "choices": [
+        {
+          "english": "Wait.",
+          "answers": [
+            "Devo aspettare.",
+            "Voglio aspettare."
+          ],
+          "to": "end_won"
+        },
+        {
+          "english": "Go one way right away.",
+          "answers": [
+            "Vado subito di qua.",
+            "Devo andare subito di qua.",
+            "Vado subito."
+          ],
+          "to": "end_lost"
+        }
+      ]
+    },
+    {
+      "id": "match_money",
+      "text": [
+        "Dopo un'ora di partita siamo uno a uno.",
+        "Poi, alla fine, c'è un rigore per il Montalto. Io sono da solo contro Tonino. Se la palla va dentro, ha vinto il Montalto.",
+        "E io posso comprare la casa."
+      ],
+      "english": [
+        "After an hour of the match, it's one all.",
+        "Then, at the end, there's a penalty for Montalto. I'm alone against Tonino. If the ball goes in, Montalto has won.",
+        "And I can buy the house."
+      ],
+      "choices": [
+        {
+          "english": "You don't want to do anything: you want the money.",
+          "answers": [
+            "Non voglio fare niente.",
+            "Voglio i soldi."
+          ],
+          "to": "after"
+        },
+        {
+          "english": "Be a real goalkeeper: you don't want the money.",
+          "answers": [
+            "Non voglio i soldi.",
+            "Non voglio più i soldi.",
+            "Voglio essere un vero portiere."
+          ],
+          "to": "rigore_real"
+        }
+      ]
+    },
+    {
+      "id": "match_knows",
+      "text": [
+        "Tonino va via senza dire niente.",
+        "Dopo un'ora di partita siamo uno a uno.",
+        "Poi, alla fine, c'è un rigore per il Montalto. Io sono da solo contro Tonino. Se la palla va dentro, ha vinto il Montalto.",
+        "«Allora?» dice Tonino. «Sei un portiere o no?»"
+      ],
+      "english": [
+        "Tonino walks off without saying anything.",
+        "After an hour of the match, it's one all.",
+        "Then, at the end, there's a penalty for Montalto. I'm alone against Tonino. If the ball goes in, Montalto has won.",
+        "“Well?” says Tonino. “Are you a goalkeeper or not?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you're a goalkeeper.",
+          "answers": [
+            "Sì, sono un portiere.",
+            "Sono un portiere."
+          ],
+          "to": "rigore_real"
+        },
+        {
+          "english": "Tell him that you're sorry, but you want the money.",
+          "answers": [
+            "Mi dispiace, ma voglio i soldi.",
+            "Mi dispiace, voglio i soldi."
+          ],
+          "to": "end_out"
+        }
+      ]
+    },
+    {
+      "id": "rigore_real",
+      "text": [
+        "Non voglio più i soldi. Dopo la partita quel signore li può avere. Io voglio vincere!",
+        "Io conosco Tonino molto bene. Prima guarda il portiere. Se il portiere va subito di qua, la palla va di là. Se il portiere aspetta, Tonino non sa cosa fare."
+      ],
+      "english": [
+        "I don't want the money anymore. After the match, that gentleman can have it. I want to win!",
+        "I know Tonino very well. First he looks at the goalkeeper. If the goalkeeper goes this way right away, the ball goes that way. If the goalkeeper waits, Tonino doesn't know what to do."
+      ],
+      "choices": [
+        {
+          "english": "Wait.",
+          "answers": [
+            "Devo aspettare.",
+            "Voglio aspettare."
+          ],
+          "to": "end_won"
+        },
+        {
+          "english": "Go one way right away.",
+          "answers": [
+            "Vado subito di qua.",
+            "Devo andare subito di qua.",
+            "Vado subito."
+          ],
+          "to": "end_lost"
+        }
+      ]
+    },
+    {
+      "id": "after",
+      "text": [
+        "La palla arriva verso di me. Io non faccio niente, e la palla va dentro. Il Montalto ha vinto.",
+        "Tonino viene da me. Non è mai stato così felice.",
+        "«Hai visto?» dice. «Era il mio rigore più importante, contro il mio portiere preferito!»"
+      ],
+      "english": [
+        "The ball comes towards me. I don't do anything, and the ball goes in. Montalto has won.",
+        "Tonino comes to me. He has never been so happy.",
+        "“Did you see?” he says. “It was my most important penalty, against my favourite goalkeeper!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he's the best.",
+          "answers": [
+            "Sei il migliore.",
+            "Tu sei il migliore.",
+            "Sei il migliore, Tonino."
+          ],
+          "to": "end_secret"
+        },
+        {
+          "english": "Tell him the truth: you have money from Montalto.",
+          "answers": [
+            "Ho i soldi del Montalto.",
+            "Ho dei soldi del Montalto.",
+            "Questi sono soldi del Montalto."
+          ],
+          "to": "end_truth"
+        }
+      ]
+    },
+    {
+      "id": "end_won",
+      "text": [
+        "Non vado né di qua né di là. Tonino mi guarda, e non sa cosa fare. Poi la palla arriva, e arriva proprio da me: non va dentro!",
+        "La partita è finita uno a uno. Così ha vinto il Roccapiana!",
+        "«Ma come hai fatto?» dice Tonino.",
+        "«Ti conosco».",
+        "Non ho i soldi per la casa. Ma il giorno dopo un uomo viene da me con suo figlio.",
+        "«Vuole essere un portiere come lei» dice. «Lo può aiutare?»",
+        "Così adesso ho un lavoro. Ogni giorno ci sono cinque bambini qui con me, a imparare. La casa? Un giorno, forse."
+      ],
+      "english": [
+        "I don't go this way or that way. Tonino looks at me, and he doesn't know what to do. Then the ball comes, and it comes right to me: it doesn't go in!",
+        "The match ended one all. So Roccapiana has won!",
+        "“But how did you do it?” says Tonino.",
+        "“I know you.”",
+        "I don't have the money for the house. But the next day a man comes to me with his son.",
+        "“He wants to be a goalkeeper like you,” he says. “Can you help him?”",
+        "So now I have a job. Every day there are five children here with me, learning. The house? One day, maybe."
+      ]
+    },
+    {
+      "id": "end_lost",
+      "text": [
+        "Vado subito di qua, e la palla va di là. È dentro.",
+        "Il Montalto ha vinto, e ha vinto sul serio. Tonino non è mai stato così felice.",
+        "A casa, mia moglie mi guarda.",
+        "«Chi ha vinto?»",
+        "«Il Montalto. E io non ho nemmeno i soldi per la casa».",
+        "«E allora perché sei così felice?»",
+        "«Perché è stato un rigore molto bello. E Tonino era un bambino quando gli ho fatto vedere come si fa!»"
+      ],
+      "english": [
+        "I go this way right away, and the ball goes that way. It's in.",
+        "Montalto has won, and it has won for real. Tonino has never been so happy.",
+        "At home, my wife looks at me.",
+        "“Who won?”",
+        "“Montalto. And I don't even have the money for the house.”",
+        "“Then why are you so happy?”",
+        "“Because it was a very beautiful penalty. And Tonino was a child when I showed him how it's done!”"
+      ]
+    },
+    {
+      "id": "end_secret",
+      "text": [
+        "Tonino va via felice. Lui non sa niente.",
+        "Adesso io e mia moglie abbiamo una casa molto bella. Tonino viene spesso a mangiare da noi, e parla sempre di quel rigore.",
+        "«Io, contro di te!» dice. «Che bello!»",
+        "Mia moglie mi guarda. Lei sa dei soldi. Tonino no."
+      ],
+      "english": [
+        "Tonino leaves happy. He doesn't know anything.",
+        "Now my wife and I have a very beautiful house. Tonino often comes to eat with us, and he always talks about that penalty.",
+        "“Me, against you!” he says. “It was so great!”",
+        "My wife looks at me. She knows about the money. Tonino doesn't."
+      ]
+    },
+    {
+      "id": "end_truth",
+      "text": [
+        "«I soldi del Montalto?» dice Tonino. «Allora non era un vero rigore».",
+        "«Mi dispiace».",
+        "Tonino dice la verità a tutti. I soldi li ha la polizia, e bisogna fare un'altra partita, con un altro portiere.",
+        "Per molto tempo Tonino non mi parla. Poi, un giorno, viene da me con una palla.",
+        "«Ancora un rigore» dice. «Ma sul serio»."
+      ],
+      "english": [
+        "“Montalto's money?” says Tonino. “Then it wasn't a real penalty.”",
+        "“I'm sorry.”",
+        "Tonino tells everyone the truth. The police have the money, and another match has to be played, with another goalkeeper.",
+        "For a long time Tonino doesn't talk to me. Then, one day, he comes to me with a ball.",
+        "“One more penalty,” he says. “But for real.”"
+      ]
+    },
+    {
+      "id": "end_out",
+      "text": [
+        "Tonino mi guarda, e la palla va fuori. Non è stato un errore.",
+        "«Io non voglio vincere con i soldi» dice.",
+        "La partita è finita uno a uno, e così ha vinto il Roccapiana. Sono felice? No.",
+        "E quel signore ha chiesto i suoi soldi: io non ho più niente per la casa. E Tonino non mi parla più."
+      ],
+      "english": [
+        "Tonino looks at me, and the ball goes out. It wasn't a mistake.",
+        "“I don't want to win with money,” he says.",
+        "The match ended one all, so Roccapiana has won. Am I happy? No.",
+        "And that gentleman has asked for his money: I have nothing for the house anymore. And Tonino doesn't talk to me anymore."
+      ]
+    },
+    {
+      "id": "end_all",
+      "text": [
+        "Tonino e io andiamo a parlare con tutti, e poi arriva la polizia. Il signore con i soldi deve andare con loro.",
+        "Oggi niente partita. La facciamo lunedì.",
+        "«Allora lunedì sei ancora il portiere del Roccapiana!» dice Tonino.",
+        "«Certo. E voglio vincere!»",
+        "«Anch'io» dice lui. «Sul serio»."
+      ],
+      "english": [
+        "Tonino and I go and talk to everyone, and then the police arrive. The gentleman with the money has to go with them.",
+        "There's no match today. We'll play it on Monday.",
+        "“Then on Monday you're still Roccapiana's goalkeeper!” says Tonino.",
+        "“Of course. And I want to win!”",
+        "“Me too,” he says. “For real.”"
+      ]
+    }
+  ]
+}

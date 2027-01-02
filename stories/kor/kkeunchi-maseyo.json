@@ -1,0 +1,704 @@
+{
+  "language": "kor",
+  "grams": 3000,
+  "choice_grams": 1500,
+  "title": "끊지 마세요",
+  "title_english": "Don’t Hang Up",
+  "genre": "hospital drama",
+  "names": [
+    "아린",
+    "119",
+    "302호"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "끊지",
+        "끊을게요",
+        "끊어도",
+        "끊으면",
+        "끊어요"
+      ],
+      "english": "hang up (the phone)"
+    },
+    {
+      "forms": [
+        "숨",
+        "쉬어요",
+        "쉬고"
+      ],
+      "english": "breath (숨을 쉬어요: is breathing)"
+    },
+    {
+      "forms": [
+        "구급차",
+        "구급대원",
+        "구급대원들"
+      ],
+      "english": "ambulance (구급대원: ambulance crew)"
+    },
+    {
+      "forms": [
+        "옆집"
+      ],
+      "english": "the house next door"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "나는 119에서 일해요. 사람들이 전화를 하면, 내가 구급차를 보내요.",
+        "오늘 밤에 전화가 하나 와요. 아주 작은 목소리예요.",
+        "“여보세요? 엄마가 안 일어나요.”",
+        "“엄마가 안 일어나요? 이름이 뭐예요?”",
+        "“아린이요. 저는 아직 학교에 안 가요.”",
+        "작은 아이예요. “아린아, 지금 집에 누가 있어요?”",
+        "“엄마랑 저만 있어요. 제가 계속 ‘엄마, 엄마’ 했어요. 그런데 엄마가 말을 안 해요. 무서워요. 끊지 마세요.”"
+      ],
+      "english": [
+        "I work at 119, the emergency line. When people call, I send an ambulance.",
+        "Tonight a call comes in. It’s a very small voice.",
+        "“Hello? My mom won’t get up.”",
+        "“Your mom won’t get up? What’s your name?”",
+        "“Arin. I don’t go to school yet.”",
+        "She’s a small child. “Arin, who’s at home right now?”",
+        "“Just my mom and me. I kept saying, ‘Mom, Mom.’ But she doesn’t say anything. I’m scared. Don’t hang up.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if her mom is breathing.",
+          "answers": [
+            "엄마가 숨을 쉬어요?",
+            "엄마 숨 쉬어요?",
+            "엄마가 지금 숨을 쉬어요?"
+          ],
+          "to": "breath"
+        },
+        {
+          "english": "Ask her where her house is.",
+          "answers": [
+            "집이 어디예요?",
+            "아린이 집은 어디예요?",
+            "집은 어디예요?"
+          ],
+          "to": "where"
+        }
+      ]
+    },
+    {
+      "id": "breath",
+      "text": [
+        "“잠깐만요… 네! 숨은 쉬어요.”",
+        "“정말 잘했어요. 엄마한테 물이나 밥은 주지 마요. 이제 구급차가 가야 해요. 집이 어디예요?”",
+        "“우리 집은… 엄마랑 사는 집이요.”",
+        "“주소를 알아요?”",
+        "“주소가 뭐예요?”",
+        "119에서는 전화가 어디서 오는지 조금 알 수 있어요. 그래서 구급차는 벌써 그쪽으로 가고 있어요. 하지만 거기는 집이 아주 많아요. 어느 집인지는 몰라요."
+      ],
+      "english": [
+        "“Just a moment… Yes! She’s breathing.”",
+        "“You did really well. Don’t give your mom any water or food. Now the ambulance has to get to you. Where is your house?”",
+        "“Our house is… the house where I live with my mom.”",
+        "“Do you know the address?”",
+        "“What’s an address?”",
+        "At 119 we can tell a little about where a call is coming from. So the ambulance is already on its way to that area. But there are a lot of houses there. We don’t know which one it is."
+      ],
+      "choices": [
+        {
+          "english": "Ask her what she can see outside.",
+          "answers": [
+            "밖에 뭐가 보여요?",
+            "밖에 뭐가 있어요?",
+            "지금 밖에 뭐가 보여요?"
+          ],
+          "to": "window"
+        },
+        {
+          "english": "Ask her to find a letter in the house.",
+          "answers": [
+            "집에서 편지를 찾아 주세요.",
+            "편지를 찾아 주세요."
+          ],
+          "to": "letter"
+        },
+        {
+          "english": "Tell her to go to the house next door.",
+          "answers": [
+            "옆집에 가요.",
+            "옆집에 가 봐요.",
+            "옆집으로 가요."
+          ],
+          "to": "next"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "text": [
+        "“우리 집은… 엄마랑 사는 집이요.”",
+        "“주소를 알아요?”",
+        "“주소가 뭐예요?”",
+        "“괜찮아요. 아린아, 엄마 얼굴을 봐요. 엄마가 숨을 쉬어요?”",
+        "“네! 숨은 쉬어요.”",
+        "“정말 잘했어요. 엄마한테 물이나 밥은 주지 마요. 구급차가 곧 갈 거예요.”",
+        "119에서는 전화가 어디서 오는지 조금 알 수 있어요. 그래서 구급차는 벌써 그쪽으로 가고 있어요. 하지만 거기는 집이 아주 많아요. 어느 집인지는 몰라요."
+      ],
+      "english": [
+        "“Our house is… the house where I live with my mom.”",
+        "“Do you know the address?”",
+        "“What’s an address?”",
+        "“That’s OK. Arin, look at your mom’s face. Is she breathing?”",
+        "“Yes! She’s breathing.”",
+        "“You did really well. Don’t give your mom any water or food. The ambulance will be there soon.”",
+        "At 119 we can tell a little about where a call is coming from. So the ambulance is already on its way to that area. But there are a lot of houses there. We don’t know which one it is."
+      ],
+      "choices": [
+        {
+          "english": "Ask her what she can see outside.",
+          "answers": [
+            "밖에 뭐가 보여요?",
+            "밖에 뭐가 있어요?",
+            "지금 밖에 뭐가 보여요?"
+          ],
+          "to": "window"
+        },
+        {
+          "english": "Ask her to find a letter in the house.",
+          "answers": [
+            "집에서 편지를 찾아 주세요.",
+            "편지를 찾아 주세요."
+          ],
+          "to": "letter"
+        },
+        {
+          "english": "Tell her to go to the house next door.",
+          "answers": [
+            "옆집에 가요.",
+            "옆집에 가 봐요.",
+            "옆집으로 가요."
+          ],
+          "to": "next"
+        }
+      ]
+    },
+    {
+      "id": "window",
+      "text": [
+        "“빵 가게가 보여요. 엄마랑 저는 그 가게 빵을 제일 좋아해요.”",
+        "“그 가게 앞에 또 뭐가 있어요?”",
+        "“큰 고양이 그림이 있어요! 고양이가 빵을 먹고 있어요.”",
+        "나는 바로 구급대원한테 말해요. “집 앞에 빵 가게가 있어요. 고양이 그림이 있는 가게예요!”",
+        "“아, 거기 알아요! 금방 갈게요. 그런데 거기는 문이 아주 많아요. 어느 문이에요?”",
+        "그런데 그때 다른 전화가 또 와요. 오늘 밤은 전화가 너무 많아요. 다들 지금 전화를 하고 있어요."
+      ],
+      "english": [
+        "“I can see a bread shop. My mom and I like the bread there best.”",
+        "“What else is there at the front of the shop?”",
+        "“There’s a picture of a big cat! The cat is eating bread.”",
+        "Right away I tell the ambulance crew, “There’s a bread shop in front of the house. It’s the one with a picture of a cat!”",
+        "“Oh, I know that place! We’ll be right there. But there are a lot of doors there. Which door is it?”",
+        "But just then another call comes in. There are too many calls tonight. Everyone here is on the phone."
+      ],
+      "choices": [
+        {
+          "english": "Ask her to open the door of the house.",
+          "answers": [
+            "문 열어 주세요.",
+            "집 문 열어 주세요.",
+            "아린아, 문 열어 주세요."
+          ],
+          "to": "door"
+        },
+        {
+          "english": "Ask her to wait just a moment.",
+          "answers": [
+            "잠깐만 기다려요.",
+            "조금만 기다려요.",
+            "잠깐만 기다려 주세요."
+          ],
+          "to": "hold"
+        }
+      ]
+    },
+    {
+      "id": "letter",
+      "text": [
+        "“편지 여기 있어요! 엄마 이름이 있어요.”",
+        "“좋아요. 이름 옆에 또 뭐가 있어요? 좀 읽어 주세요.”",
+        "“네. 저는 매일 엄마랑 책을 읽어요. 그런데 여기는 어려운 말이 많아요…”",
+        "“괜찮아요. 천천히 해요.”",
+        "아린이는 아주 천천히 읽어요. 그리고 마지막에 말해요. “302호!”",
+        "이제 주소를 다 알아요! 나는 바로 구급대원한테 주소를 말해요.",
+        "“정말 잘했어요, 아린아. 구급차가 곧 갈 거예요.”",
+        "그런데 그때 다른 전화가 또 와요. 오늘 밤은 전화가 너무 많아요. 다들 지금 전화를 하고 있어요. “무서워요. 끊지 마세요.” 아린이가 말해요."
+      ],
+      "english": [
+        "“Here’s a letter! It has my mom’s name on it.”",
+        "“Good. What else is there next to the name? Please read it to me.”",
+        "“Yes. I read books with my mom every day. But there are a lot of hard words here…”",
+        "“That’s OK. Take your time.”",
+        "Arin reads very slowly. And at the end she says, “Number 302!”",
+        "Now I know the whole address! I tell the ambulance crew the address right away.",
+        "“You did really well, Arin. The ambulance will be there soon.”",
+        "But just then another call comes in. There are too many calls tonight. Everyone here is on the phone. “I’m scared. Don’t hang up,” says Arin."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you won’t hang up.",
+          "answers": [
+            "안 끊을게요.",
+            "전화 안 끊을게요.",
+            "절대 안 끊을게요."
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Ask her to wait just a moment.",
+          "answers": [
+            "잠깐만 기다려요.",
+            "조금만 기다려요.",
+            "잠깐만 기다려 주세요."
+          ],
+          "to": "hold"
+        }
+      ]
+    },
+    {
+      "id": "next",
+      "text": [
+        "아린이는 전화를 들고 밖으로 나가요. “할머니! 할머니!”",
+        "조금 후에 다른 목소리가 들려요. “여보세요? 저는 옆집 할머니예요. 무슨 일이에요?”",
+        "“119예요. 아린이 엄마가 안 일어나요. 거기 주소 좀 말해 주세요!”",
+        "할머니는 주소를 바로 말해 줘요. 302호예요. 이제 구급차가 어디로 가야 하는지 알아요.",
+        "“할머니, 아린이 엄마 옆에 좀 있어 주세요.”",
+        "“아이고! 그런데 이제 밖에서는 이 집 문을 못 열어요. 번호가 필요한 문이에요. 나는 그 번호를 몰라요.”",
+        "“아린아, 그 번호를 알아요?”",
+        "“몰라요. 엄마가 그건 ‘제일 좋은 날’이라고 했어요.”"
+      ],
+      "english": [
+        "Arin goes outside with the phone in her hand. “Granny! Granny!”",
+        "A little later I hear another voice. “Hello? I’m the granny from next door. What’s going on?”",
+        "“This is 119. Arin’s mom won’t get up. Please tell me the address there!”",
+        "The granny tells me the address right away. It’s number 302. Now the ambulance knows where to go.",
+        "“Please go and stay beside Arin’s mom.”",
+        "“Oh no! But now we can’t open this door from outside. It’s a door that needs a number. I don’t know the number.”",
+        "“Arin, do you know that number?”",
+        "“No. Mom said it’s ‘the best day.’”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her when the best day is.",
+          "answers": [
+            "제일 좋은 날이 언제예요?",
+            "그날이 언제예요?",
+            "제일 좋은 날은 언제예요?"
+          ],
+          "to": "birth"
+        },
+        {
+          "english": "Tell them to wait for the ambulance.",
+          "answers": [
+            "구급차를 기다려요.",
+            "거기서 구급차를 기다려요.",
+            "구급차를 기다려 주세요."
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "birth",
+      "text": [
+        "“제 생일이요!” 아린이가 말해요.",
+        "“아린이 생일은 나도 알아!” 할머니가 말해요. 그리고 바로 문을 열어요.",
+        "“아린이 엄마 옆에 있어요. 숨은 쉬고 있어요. 여기 약이 있네요. 이건 나도 먹는 약이에요. 이 약을 먹고, 밥도 꼭 먹어야 해요. 그런데 여기 밥이 그대로 있어요. 아린아, 엄마 밥 안 먹었어?”",
+        "“네. 약만 먹었어요.” 아린이가 말해요.",
+        "아주 중요한 얘기예요! 나는 바로 구급대원한테 말해요. “약은 먹고 밥은 안 먹었어요.”",
+        "“알겠어요. 이제 뭘 해야 하는지 알아요.”",
+        "곧 구급대원들이 와요. 아린이가 다시 전화를 받아요. “사람들이 왔어요! 이제 전화 끊어요?”"
+      ],
+      "english": [
+        "“My birthday!” says Arin.",
+        "“I know Arin’s birthday!” says the granny. And right away she opens the door.",
+        "“I’m beside Arin’s mom. She’s breathing. There’s some medicine here. I take this medicine too. When you take it, you really have to eat as well. But her food is still here. Arin, didn’t your mom eat?”",
+        "“No. She only took the medicine,” says Arin.",
+        "That’s very important! I tell the ambulance crew right away. “She took her medicine and didn’t eat.”",
+        "“Got it. Now we know what to do.”",
+        "Soon the ambulance crew come. Arin takes the phone again. “The people are here! Do I hang up now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her not to hang up yet.",
+          "answers": [
+            "아직 끊지 마요.",
+            "아직 끊지 마세요.",
+            "아니요, 아직 끊지 마요."
+          ],
+          "to": "voice"
+        },
+        {
+          "english": "Tell her that she can hang up now.",
+          "answers": [
+            "네, 이제 끊어도 돼요.",
+            "이제 끊어도 돼요.",
+            "네, 끊어도 돼요."
+          ],
+          "to": "after"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "“네. 아린아, 이리 와. 할머니 손 잡아.” 할머니가 말해요.",
+        "우리는 기다려요. 아린이는 문 앞에서 계속 말해요. “엄마, 사람들이 곧 올 거야. 조금만 기다려.”",
+        "구급대원들이 왔어요. 하지만 번호를 모르는 문은 빨리 못 열어요. 조금 후에 드디어 안으로 들어가요. 엄마는 아직 숨을 쉬고 있어요. 엄마하고 아린이는 구급차를 타고 병원에 가요.",
+        "우리는 보통 여기까지만 알아요. 전화를 끊으면, 다음 일은 아무도 말해 주지 않아요.",
+        "아침이에요. 이제 내 일은 끝났어요. 하지만 나는 계속 아린이 생각을 해요."
+      ],
+      "english": [
+        "“All right. Arin, come here. Hold my hand,” says the granny.",
+        "We wait. In front of the door, Arin keeps saying, “Mom, the people will come soon. Wait just a little.”",
+        "The ambulance crew have come. But they can’t open a door quickly when they don’t know the number. A while later, they finally go inside. Her mom is still breathing. Her mom and Arin go to the hospital in the ambulance.",
+        "Usually this is all we ever know. Once the call is over, nobody tells us what happens next.",
+        "It’s morning. My work is over now. But I keep thinking about Arin."
+      ],
+      "choices": [
+        {
+          "english": "Go to the hospital.",
+          "answers": [
+            "병원에 가요.",
+            "나는 병원에 가요.",
+            "아린이가 있는 병원에 가요."
+          ],
+          "to": "hosp"
+        },
+        {
+          "english": "Go home.",
+          "answers": [
+            "집에 가요.",
+            "나는 집에 가요.",
+            "그냥 집에 가요."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "“안 끊을게요. 사람들이 올 때까지 우리 계속 얘기해요.” 다른 전화는 조금 후에 다른 사람이 받아요.",
+        "“아린아, 지금 엄마 옆에 뭐가 있어요?”",
+        "“약이 있어요. 엄마는 매일 약을 먹어요. 그리고 제 그림도 있어요. 엄마가 제 그림을 좋아해요.”"
+      ],
+      "english": [
+        "“I won’t hang up. Let’s keep talking until the people come.” A little later, someone else here takes the other call.",
+        "“Arin, what’s there beside your mom right now?”",
+        "“There’s medicine. Mom takes medicine every day. And there’s my picture too. Mom likes my pictures.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her what medicine it is.",
+          "answers": [
+            "무슨 약이에요?",
+            "그건 무슨 약이에요?",
+            "그 약은 무슨 약이에요?"
+          ],
+          "to": "med"
+        },
+        {
+          "english": "Ask her to sing for her mom.",
+          "answers": [
+            "엄마한테 노래를 불러 줘요.",
+            "엄마한테 노래를 불러 주세요.",
+            "엄마한테 노래를 해 줘요."
+          ],
+          "to": "sing"
+        }
+      ]
+    },
+    {
+      "id": "med",
+      "text": [
+        "“이름은 몰라요. 그런데 엄마는 그 약을 먹고, 밥도 꼭 먹어야 해요. 오늘은 일이 많아서 밥을 못 먹었어요. 약만 먹었어요.”",
+        "아주 중요한 얘기예요! 나는 바로 구급대원한테 말해요. “약은 먹고 밥은 안 먹었어요.”",
+        "“알겠어요. 이제 뭘 해야 하는지 알아요. 우리 지금 문 앞에 있어요!”",
+        "“아린아, 문 열어 주세요. 구급대원들이 문 앞에 있어요.”",
+        "조금 후에 아린이가 말해요. “사람들이 왔어요! 이제 전화 끊어요?”"
+      ],
+      "english": [
+        "“I don’t know the name. But when Mom takes her medicine, she has to eat too. Today she had a lot of work, so she couldn’t eat. She only took the medicine.”",
+        "That’s very important! I tell the ambulance crew right away. “She took her medicine and didn’t eat.”",
+        "“Got it. Now we know what to do. We’re at the door now!”",
+        "“Arin, please open the door. The ambulance crew are at the door.”",
+        "A little later Arin says, “The people are here! Do I hang up now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her not to hang up yet.",
+          "answers": [
+            "아직 끊지 마요.",
+            "아직 끊지 마세요.",
+            "아니요, 아직 끊지 마요."
+          ],
+          "to": "voice"
+        },
+        {
+          "english": "Tell her that she can hang up now.",
+          "answers": [
+            "네, 이제 끊어도 돼요.",
+            "이제 끊어도 돼요.",
+            "네, 끊어도 돼요."
+          ],
+          "to": "after"
+        }
+      ]
+    },
+    {
+      "id": "sing",
+      "text": [
+        "“엄마가 제일 좋아하는 노래 할게요.” 아린이가 조용히 노래를 해요. 나는 노래를 들어요. 아린이는 노래를 정말 잘해요.",
+        "그때 큰 소리가 들려요. “119입니다! 문 열어 주세요!”",
+        "“열어도 돼요?” 아린이가 나한테 물어봐요.",
+        "“네, 열어도 돼요. 정말 잘했어요. 이제 전화 끊어도 돼요.”",
+        "엄마하고 아린이는 구급차를 타고 병원에 가요.",
+        "우리는 보통 여기까지만 알아요. 전화를 끊으면, 다음 일은 아무도 말해 주지 않아요.",
+        "아침이에요. 이제 내 일은 끝났어요. 하지만 나는 계속 아린이 생각을 해요."
+      ],
+      "english": [
+        "“I’ll sing Mom’s favorite song.” Arin sings quietly. I listen to the song. Arin is really good at singing.",
+        "Then I hear a loud voice. “This is 119! Please open the door!”",
+        "“Can I open it?” Arin asks me.",
+        "“Yes, you can open it. You did really well. You can hang up now.”",
+        "Her mom and Arin go to the hospital in the ambulance.",
+        "Usually this is all we ever know. Once the call is over, nobody tells us what happens next.",
+        "It’s morning. My work is over now. But I keep thinking about Arin."
+      ],
+      "choices": [
+        {
+          "english": "Go to the hospital.",
+          "answers": [
+            "병원에 가요.",
+            "나는 병원에 가요.",
+            "아린이가 있는 병원에 가요."
+          ],
+          "to": "hosp"
+        },
+        {
+          "english": "Go home.",
+          "answers": [
+            "집에 가요.",
+            "나는 집에 가요.",
+            "그냥 집에 가요."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "door",
+      "text": [
+        "“문 앞에 서서 큰 소리로 말해요. ‘여기예요!’라고요.”",
+        "“여기예요! 우리 엄마 좀 도와주세요! 여기예요!” 와, 정말 큰 소리예요. 다른 전화는 조금 후에 다른 사람이 받아요.",
+        "곧 구급대원 목소리가 들려요. “찾았어요! 302호예요!”",
+        "구급대원이 아린이한테 말해요. “여기 엄마 약이 있네요. 엄마가 오늘 밥도 먹었어요?”",
+        "“아니요. 일이 많아서 못 먹었어요. 약만 먹었어요.”",
+        "“고마워요. 이제 뭘 해야 하는지 알아요.”",
+        "“119 선생님, 사람들이 엄마 옆에 있어요!” 아린이가 나한테 말해요. “이제 전화 끊어요?”"
+      ],
+      "english": [
+        "“Stand in front of the door and say it in a loud voice. Say, ‘Over here!’”",
+        "“Over here! Please help my mom! Over here!” Wow, that really is loud. A little later, someone else here takes the other call.",
+        "Soon I hear the voice of one of the crew. “Found it! It’s number 302!”",
+        "He says to Arin, “Here’s your mom’s medicine. Did she eat today as well?”",
+        "“No. She had a lot of work, so she couldn’t. She only took the medicine.”",
+        "“Thank you. Now we know what to do.”",
+        "“119, the people are with Mom!” Arin says to me. “Do I hang up now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her not to hang up yet.",
+          "answers": [
+            "아직 끊지 마요.",
+            "아직 끊지 마세요.",
+            "아니요, 아직 끊지 마요."
+          ],
+          "to": "voice"
+        },
+        {
+          "english": "Tell her that she can hang up now.",
+          "answers": [
+            "네, 이제 끊어도 돼요.",
+            "이제 끊어도 돼요.",
+            "네, 끊어도 돼요."
+          ],
+          "to": "after"
+        }
+      ]
+    },
+    {
+      "id": "voice",
+      "text": [
+        "“네. 안 끊을게요.” 나는 전화로 다 듣고 있어요. 구급대원들은 뭘 해야 하는지 다 알아요. 다들 빨리 일을 해요.",
+        "“엄마가 아직도 안 일어나요.” 아린이가 말해요. “괜찮아요. 우리 조금만 더 기다려요.”",
+        "그리고 아주 작은 목소리가 들려요. “아린아…”",
+        "“엄마다! 엄마가 말했어요! 엄마, 나 여기 있어!”",
+        "우리는 보통 다음 일을 몰라요. 전화를 끊으면 끝이에요. 그런데 오늘은 알아요.",
+        "“119 선생님.” 아린이가 말해요. “이제 엄마가 있으니까, 전화 끊어도 돼요. 고맙습니다!”"
+      ],
+      "english": [
+        "“OK. I won’t hang up.” I’m listening to everything on the phone. The ambulance crew know just what to do. They all work fast.",
+        "“Mom still isn’t getting up,” says Arin. “It’s OK. Let’s wait just a little longer.”",
+        "And then I hear a very small voice. “Arin…”",
+        "“It’s Mom! Mom talked! Mom, I’m right here!”",
+        "Usually we don’t know what happens next. Once the call is over, that’s it. But today I know.",
+        "“119,” says Arin. “I have Mom now, so you can hang up. Thank you!”"
+      ]
+    },
+    {
+      "id": "after",
+      "text": [
+        "“네. 고맙습니다!” 아린이가 말해요. 그리고 전화를 끊어요.",
+        "엄마하고 아린이는 구급차를 타고 병원에 가요.",
+        "우리는 보통 여기까지만 알아요. 전화를 끊으면, 다음 일은 아무도 말해 주지 않아요.",
+        "아침이에요. 이제 내 일은 끝났어요. 하지만 나는 계속 아린이 생각을 해요."
+      ],
+      "english": [
+        "“OK. Thank you!” says Arin. And she hangs up.",
+        "Her mom and Arin go to the hospital in the ambulance.",
+        "Usually this is all we ever know. Once the call is over, nobody tells us what happens next.",
+        "It’s morning. My work is over now. But I keep thinking about Arin."
+      ],
+      "choices": [
+        {
+          "english": "Go to the hospital.",
+          "answers": [
+            "병원에 가요.",
+            "나는 병원에 가요.",
+            "아린이가 있는 병원에 가요."
+          ],
+          "to": "hosp"
+        },
+        {
+          "english": "Go home.",
+          "answers": [
+            "집에 가요.",
+            "나는 집에 가요.",
+            "그냥 집에 가요."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "hosp",
+      "text": [
+        "나는 구급대원한테 병원 이름을 물어봐요. 그리고 그 병원에 가요. 어떤 침대 옆에 작은 아이가 앉아 있어요. 나는 그 얼굴을 몰라요. 그런데 아이가 엄마한테 말해요. “엄마, 물 줄까?” 아, 그 목소리는 알아요!",
+        "“안녕, 아린아.”",
+        "“어? 119 선생님이다!” 아린이도 내 목소리를 알아요.",
+        "엄마는 이제 괜찮아요. 어제는 일이 많아서 약만 먹고 밥을 안 먹었어요. “우리 아린이가 선생님 얘기를 많이 했어요. 정말 고맙습니다.” 엄마가 말해요.",
+        "아린이가 나한테 그림을 하나 줘요. 그림에는 엄마하고 아린이가 있어요. 그리고 아주 큰 전화가 있어요.",
+        "“이게 선생님이에요.”"
+      ],
+      "english": [
+        "I ask the ambulance crew for the name of the hospital. And I go there. A small child is sitting beside one of the beds. I don’t know her face. But the child says to her mom, “Mom, do you want some water?” Ah, I know that voice!",
+        "“Hello, Arin.”",
+        "“Oh? It’s 119!” Arin knows my voice too.",
+        "Her mom is fine now. Yesterday she had a lot of work, so she took her medicine and didn’t eat. “Arin has told me a lot about you. Thank you so much,” says her mom.",
+        "Arin gives me a picture. In the picture are her mom and Arin. And there’s a very big telephone.",
+        "“This is you.”"
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "한 달 후에, 119에 전화가 와요. 아주 작은 목소리예요.",
+        "“여보세요? 아린이예요.”",
+        "“아린아! 무슨 일이에요? 엄마는요?”",
+        "“엄마는 지금 밥 먹고 있어요. 그날은 약만 먹고 밥을 안 먹었어요. 그런데 이제는 매일 잘 먹어요. 그리고 저 이제 우리 집 주소를 알아요! 들어 보세요!”",
+        "아린이는 주소를 처음부터 끝까지 다 말해요.",
+        "“정말 잘했어요! 그런데 아린아, 119에는 큰일이 있을 때만 전화해야 해요.”",
+        "“네! 그럼 이제 끊을게요.”"
+      ],
+      "english": [
+        "A month later, a call comes in to 119. It’s a very small voice.",
+        "“Hello? It’s Arin.”",
+        "“Arin! What’s wrong? How’s your mom?”",
+        "“Mom’s eating right now. That day she only took her medicine and didn’t eat. But now she eats well every day. And I know our address now! Listen!”",
+        "Arin says the address from beginning to end.",
+        "“Very well done! But Arin, you should only call 119 when it’s an emergency.”",
+        "“OK! Then I’ll hang up now.”"
+      ]
+    },
+    {
+      "id": "hold",
+      "text": [
+        "나는 다른 전화를 받아요. “119죠? 우리 고양이가 나무 위에 있어요. 안 내려와요!”",
+        "“고양이요? 지금은 안 돼요. 아침에 다시 전화해 주세요.”",
+        "나는 바로 아린이한테 돌아와요. “아린아? 여보세요?” 아린이가 말을 안 해요.",
+        "그때 구급대원한테서 전화가 와요. “지금 길에 작은 아이가 혼자 있어요. 신발도 없어요. 우리 구급차를 찾고 있었어요.”",
+        "아린이예요! 아린이는 구급대원들을 데리고 바로 집으로 가요. 아린이는 엄마 약 얘기도 해요. “오늘은 약만 먹고 밥을 안 먹었어요.” 그래서 구급대원들은 뭘 해야 하는지 바로 알아요. 이제 엄마는 구급차 안에 있어요. 말도 할 수 있어요.",
+        "조금 후에 아린이가 구급대원 전화로 나한테 말해요. “왜 갔어요? 저 혼자 있었어요.”"
+      ],
+      "english": [
+        "I take the other call. “Is this 119? Our cat is up in a tree. It won’t come down!”",
+        "“A cat? Not now. Please call again in the morning.”",
+        "I go right back to Arin. “Arin? Hello?” Arin doesn’t answer.",
+        "Then one of the ambulance crew calls me. “There’s a small child alone in the street. She doesn’t even have shoes on. She was looking for our ambulance.”",
+        "It’s Arin! Arin takes the ambulance crew straight to her house. She tells them about her mom’s medicine too. “Today she only took her medicine and didn’t eat.” So the crew know right away what to do. Now her mom is in the ambulance. She can talk, too.",
+        "A little later Arin talks to me on the crew’s phone. “Why did you go? I was all alone.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you’re sorry.",
+          "answers": [
+            "미안해요.",
+            "정말 미안해요.",
+            "아린아, 정말 미안해요."
+          ],
+          "to": "sorry"
+        },
+        {
+          "english": "Tell her that she did really well.",
+          "answers": [
+            "정말 잘했어요.",
+            "아린아, 정말 잘했어요.",
+            "아주 잘했어요."
+          ],
+          "to": "proud"
+        }
+      ]
+    },
+    {
+      "id": "sorry",
+      "text": [
+        "“다른 전화가 왔어요. 하지만 더 중요한 전화는 아린이 전화예요. 제가 잘못했어요.”",
+        "“괜찮아요. 이제 엄마가 옆에 있어요.” 아린이가 말해요. “그런데 다음에는 가지 마세요.”",
+        "“네. 다음에는 안 갈게요.”",
+        "그날부터 우리는 이렇게 해요. 아이가 전화를 하면, 한 사람은 끝까지 그 아이하고 얘기해요. 다른 전화는 다른 사람이 받아요."
+      ],
+      "english": [
+        "“Another call came in. But your call is the more important one, Arin. I was wrong.”",
+        "“It’s OK. Mom’s next to me now,” says Arin. “But next time, don’t go.”",
+        "“OK. Next time I won’t go.”",
+        "From that day on, this is what we do. When a child calls, one person talks with that child to the end. Someone else takes the other calls."
+      ]
+    },
+    {
+      "id": "proud",
+      "text": [
+        "“정말요?”",
+        "“네. 아린이가 119에 전화를 했어요. 그래서 엄마가 이제 괜찮아요.”",
+        "“저 지금 구급차 안에 있어요. 엄마 옆에요. 구급차는 정말 멋진 차예요! 저도 나중에 구급차 운전을 하고 싶어요!”",
+        "“좋아요. 그럼 나중에 우리 같이 해요. 그런데 구급차 운전을 할 때는 신발이 꼭 필요해요!”"
+      ],
+      "english": [
+        "“Really?”",
+        "“Yes. You called 119, Arin. That’s why your mom is OK now.”",
+        "“I’m inside the ambulance now. Next to Mom. An ambulance is a really cool car! I want to drive one later too!”",
+        "“Great. Then let’s do it together one day. But when you drive an ambulance, you really need shoes!”"
+      ]
+    }
+  ]
+}

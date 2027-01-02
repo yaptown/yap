@@ -1,0 +1,502 @@
+{
+  "language": "ita",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "Ho detto di sì",
+  "title_english": "I Said Yes",
+  "genre": "comedy",
+  "names": [
+    "Carmela"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "paese"
+      ],
+      "english": "village"
+    },
+    {
+      "forms": [
+        "canzone"
+      ],
+      "english": "song"
+    },
+    {
+      "forms": [
+        "canta",
+        "canto",
+        "canti",
+        "cantano",
+        "cantiamo"
+      ],
+      "english": "sings"
+    },
+    {
+      "forms": [
+        "ride",
+        "rido",
+        "ridono"
+      ],
+      "english": "laughs"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Sono nuova in questo paese. È un posto molto bello, ma qui la gente parla in fretta, e a volte non capisco quasi niente.",
+        "Stamattina sono da Carmela. Da lei si può comprare di tutto, e c'è sempre un sacco di gente.",
+        "Carmela mi fa una domanda. Io capisco solo «stasera» e «alla festa». Allora faccio quello che faccio sempre quando non capisco.",
+        "«Sì, certo!»",
+        "«Ha detto di sì!» dice Carmela a tutti.",
+        "Adesso sono tutti felici, e io non so perché. E quando voglio pagare, Carmela non vuole i miei soldi: «No, no! Oggi non devi pagare niente!»",
+        "Ma che cosa mi ha chiesto?"
+      ],
+      "english": [
+        "I'm new in this village. It's a lovely place, but people here talk fast, and sometimes I understand almost nothing.",
+        "This morning I'm at Carmela's. You can buy anything at her place, and there are always loads of people.",
+        "Carmela asks me a question. I only understand “tonight” and “at the party”. So I do what I always do when I don't understand.",
+        "“Yes, of course!”",
+        "“She said yes!” Carmela tells everyone.",
+        "Now everyone is happy, and I don't know why. And when I want to pay, Carmela doesn't want my money: “No, no! Today you don't have to pay anything!”",
+        "But what did she ask me?"
+      ],
+      "choices": [
+        {
+          "english": "Ask her what you have to do.",
+          "answers": [
+            "Che cosa devo fare?",
+            "Cosa devo fare?",
+            "Ma io cosa devo fare?"
+          ],
+          "to": "cosa"
+        },
+        {
+          "english": "Say thank you and go home.",
+          "answers": [
+            "Grazie, vado a casa.",
+            "Grazie di tutto. Vado a casa."
+          ],
+          "to": "casa"
+        }
+      ]
+    },
+    {
+      "id": "cosa",
+      "text": [
+        "«Come, che cosa devi fare?» dice Carmela. «Devi cantare! Stasera, alla festa, da sola, davanti a tutto il paese».",
+        "«Io? E perché proprio io?»",
+        "«Perché sei nuova! Qui si fa così da sempre: chi è nuovo canta la canzone del paese, e dopo è uno di noi. L'ultimo è stato il dottore, dieci anni fa. Dopo di lui, nessuno. E adesso, finalmente, ci sei tu! Ecco le parole».",
+        "Adesso capisco. E ho un problema: non so cantare. Quando canto io, mia madre va fuori con il cane."
+      ],
+      "english": [
+        "“What do you mean, what do you have to do?” says Carmela. “You have to sing! Tonight, at the party, alone, in front of the whole village.”",
+        "“Me? And why me?”",
+        "“Because you're new! It's always been done like this here: whoever is new sings the village song, and after that they're one of us. The last one was the doctor, ten years ago. After him, nobody. And now, at last, there's you! Here are the words.”",
+        "Now I understand. And I have a problem: I can't sing. When I sing, my mother goes out with the dog."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you can't sing.",
+          "answers": [
+            "Non so cantare.",
+            "Ma io non so cantare!"
+          ],
+          "to": "nonso"
+        },
+        {
+          "english": "Ask her to sing the song first.",
+          "answers": [
+            "Prima canta tu.",
+            "Puoi cantare tu, prima?",
+            "Prima canta tu la canzone."
+          ],
+          "to": "prova"
+        }
+      ]
+    },
+    {
+      "id": "casa",
+      "text": [
+        "Adesso a casa ho un sacco di cibo, e non so perché.",
+        "Un'ora dopo arriva Carmela. «Ecco le parole della canzone!»",
+        "«Quale canzone?»",
+        "«La canzone del paese! Stasera devi cantare, alla festa, da sola, davanti a tutti. Hai detto di sì!»",
+        "«Ma perché proprio io?»",
+        "«Perché sei nuova! Qui si fa così da sempre: chi è nuovo canta la canzone, e dopo è uno di noi. L'ultimo è stato il dottore, dieci anni fa. Dopo di lui, nessuno. E adesso, finalmente, ci sei tu!»",
+        "Adesso capisco. E ho un problema: non so cantare. Quando canto io, mia madre va fuori con il cane."
+      ],
+      "english": [
+        "Now I have loads of food at home, and I don't know why.",
+        "An hour later Carmela arrives. “Here are the words of the song!”",
+        "“What song?”",
+        "“The village song! Tonight you have to sing, at the party, alone, in front of everyone. You said yes!”",
+        "“But why me?”",
+        "“Because you're new! It's always been done like this here: whoever is new sings the song, and after that they're one of us. The last one was the doctor, ten years ago. After him, nobody. And now, at last, there's you!”",
+        "Now I understand. And I have a problem: I can't sing. When I sing, my mother goes out with the dog."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you can't sing.",
+          "answers": [
+            "Non so cantare.",
+            "Ma io non so cantare!"
+          ],
+          "to": "nonso"
+        },
+        {
+          "english": "Ask her to sing the song first.",
+          "answers": [
+            "Prima canta tu.",
+            "Puoi cantare tu, prima?",
+            "Prima canta tu la canzone."
+          ],
+          "to": "prova"
+        }
+      ]
+    },
+    {
+      "id": "nonso",
+      "text": [
+        "«Non importa!» dice Carmela. «Neanche il dottore sa cantare. È stato terribile! Ma da allora è uno di noi».",
+        "«E se non canto?»",
+        "«Se non canti tu, non canta nessuno. E io amo quella canzone».",
+        "Adesso Carmela è triste. Per lei è una cosa importante."
+      ],
+      "english": [
+        "“It doesn't matter!” says Carmela. “The doctor can't sing either. It was terrible! But since then he's been one of us.”",
+        "“And if I don't sing?”",
+        "“If you don't sing, nobody sings. And I love that song.”",
+        "Now Carmela is sad. For her it's something important."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you didn't mean to say yes.",
+          "answers": [
+            "Non volevo dire di sì.",
+            "Io non volevo dire di sì."
+          ],
+          "to": "verita"
+        },
+        {
+          "english": "Say that you want to talk to him, to the doctor.",
+          "answers": [
+            "Voglio parlare con lui.",
+            "Vado a parlare con lui.",
+            "Prima voglio parlare con lui."
+          ],
+          "to": "dottore"
+        },
+        {
+          "english": "Say all right, you'll sing.",
+          "answers": [
+            "Va bene, canto io.",
+            "Va bene, canto.",
+            "D'accordo, canto io."
+          ],
+          "to": "palco"
+        }
+      ]
+    },
+    {
+      "id": "prova",
+      "text": [
+        "La canzone parla di un uomo che arriva in un paese. È solo, è stanco e non conosce nessuno. Alla fine tutti lo vogliono a casa loro.",
+        "Carmela canta molto bene. «E adesso tu!»",
+        "Io canto. Dopo un attimo alla porta c'è un uomo: «Che succede? Chi sta male?»",
+        "«Nessuno» dice Carmela. «È lei che canta».",
+        "L'uomo mi guarda. «Ah. Come il dottore» dice, e va via."
+      ],
+      "english": [
+        "The song is about a man who arrives in a village. He's alone, he's tired and he doesn't know anybody. In the end everybody wants him at their house.",
+        "Carmela sings very well. “And now you!”",
+        "I sing. A moment later there's a man at the door: “What's going on? Who's ill?”",
+        "“Nobody,” says Carmela. “It's her singing.”",
+        "The man looks at me. “Ah. Like the doctor,” he says, and goes away."
+      ],
+      "choices": [
+        {
+          "english": "Tell Carmela that you'll sing anyway.",
+          "answers": [
+            "Io canto lo stesso.",
+            "Canto lo stesso."
+          ],
+          "to": "palco"
+        },
+        {
+          "english": "Tell her that you didn't mean to say yes.",
+          "answers": [
+            "Non volevo dire di sì.",
+            "Io non volevo dire di sì."
+          ],
+          "to": "verita"
+        }
+      ]
+    },
+    {
+      "id": "verita",
+      "text": [
+        "«E allora perché hai detto di sì?»",
+        "«Perché qui la gente parla in fretta, e io non capisco tutto. E quando non capisco, per me è più facile dire di sì. Mi dispiace tanto».",
+        "Carmela mi guarda. Poi ride. «Va bene» dice. E adesso non parla più in fretta: «Vuoi cantare la canzone del paese? Stasera, alla festa, da sola, davanti a tutti? Puoi anche dire di no»."
+      ],
+      "english": [
+        "“Then why did you say yes?”",
+        "“Because people here talk fast, and I don't understand everything. And when I don't understand, it's easier for me to say yes. I'm so sorry.”",
+        "Carmela looks at me. Then she laughs. “All right,” she says. And now she isn't talking fast any more: “Do you want to sing the village song? Tonight, at the party, alone, in front of everyone? You can say no, too.”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, you want to sing.",
+          "answers": [
+            "Sì, voglio cantare.",
+            "Sì, stasera canto io.",
+            "Sì, la voglio cantare."
+          ],
+          "to": "palco"
+        },
+        {
+          "english": "Say no, you don't want to sing.",
+          "answers": [
+            "No, non voglio cantare.",
+            "No, mi dispiace, non voglio cantare."
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "dottore",
+      "text": [
+        "Sono a casa del dottore, e gli ho detto tutto: di Carmela, del mio sì e della canzone. «E adesso ho paura!»",
+        "Lui ride. «Anch'io ho detto di sì, dieci anni fa. E neanche io so cantare! Ancora oggi, quando sono per strada, i bambini cantano male come me, e ridono».",
+        "«Ma è terribile!»",
+        "«No, è bello. Prima qui non avevo nessuno. Dopo la canzone, avevo tutti»."
+      ],
+      "english": [
+        "I'm at the doctor's house, and I've told him everything: about Carmela, my yes and the song. “And now I'm scared!”",
+        "He laughs. “I said yes too, ten years ago. And I can't sing either! Even today, when I'm in the street, the children sing badly like me, and laugh.”",
+        "“But that's terrible!”",
+        "“No, it's nice. Before, I didn't have anybody here. After the song, I had everybody.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him to sing with you.",
+          "answers": [
+            "Vuoi cantare con me?",
+            "Puoi cantare con me?"
+          ],
+          "to": "duo"
+        },
+        {
+          "english": "Tell him that tonight you're staying at home.",
+          "answers": [
+            "Stasera sto a casa.",
+            "Io stasera sto a casa."
+          ],
+          "to": "finestra"
+        },
+        {
+          "english": "Say all right, you'll sing alone.",
+          "answers": [
+            "Va bene, canto da sola.",
+            "D'accordo, canto da sola."
+          ],
+          "to": "palco"
+        }
+      ]
+    },
+    {
+      "id": "palco",
+      "text": [
+        "Alla festa c'è tutto il paese, anche i bambini, anche i cani. C'è da mangiare e da bere per tutti.",
+        "«E adesso» dice Carmela, «finalmente… la canzone!»",
+        "Nessuno parla più. Ho le parole tra le mani, e ho una paura terribile.",
+        "«Forza!» mi dice il dottore, che è proprio davanti a me. «Io so come ti senti!»"
+      ],
+      "english": [
+        "The whole village is at the party, even the children, even the dogs. There's food and drink for everyone.",
+        "“And now,” says Carmela, “at last… the song!”",
+        "Nobody is talking any more. I have the words in my hands, and I'm terribly scared.",
+        "“Come on!” says the doctor, who is right in front of me. “I know how you feel!”"
+      ],
+      "choices": [
+        {
+          "english": "Sing alone.",
+          "answers": [
+            "Canto da sola.",
+            "Io canto da sola."
+          ],
+          "to": "sola"
+        },
+        {
+          "english": "Ask the doctor to sing with you.",
+          "answers": [
+            "Vuoi cantare con me?",
+            "Puoi cantare con me?",
+            "Vieni a cantare con me?"
+          ],
+          "to": "duo"
+        }
+      ]
+    },
+    {
+      "id": "finestra",
+      "text": [
+        "Stasera sono a letto, ma non riesco a dormire. Dalla strada arriva la musica.",
+        "E poi la musica arriva sotto casa mia. Vado a vedere: in strada c'è tutto il paese!",
+        "«Perché non sei alla festa?» dice Carmela. «Stai male? Allora cantiamo noi per te!»",
+        "Con lei c'è anche il dottore. Lui sa la verità, ma non dice niente."
+      ],
+      "english": [
+        "Tonight I'm in bed, but I can't sleep. Music is coming from the street.",
+        "And then the music comes right outside my house. I go and look: the whole village is in the street!",
+        "“Why aren't you at the party?” says Carmela. “Are you ill? Then we'll sing for you!”",
+        "The doctor is with her too. He knows the truth, but he doesn't say anything."
+      ],
+      "choices": [
+        {
+          "english": "Say yes, you're ill.",
+          "answers": [
+            "Sì, sto male.",
+            "Sì, sto molto male."
+          ],
+          "to": "malata"
+        },
+        {
+          "english": "Tell them the truth: you're scared of singing.",
+          "answers": [
+            "Ho paura di cantare.",
+            "La verità è che ho paura di cantare.",
+            "Ho paura."
+          ],
+          "to": "duo"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "«Va bene» dice Carmela. «Un no è un no».",
+        "Ma adesso non ride più. «Allora niente canzone…» dice.",
+        "Io non voglio cantare. Ma voglio aiutare Carmela."
+      ],
+      "english": [
+        "“All right,” says Carmela. “A no is a no.”",
+        "But now she isn't laughing any more. “So no song…” she says.",
+        "I don't want to sing. But I want to help Carmela."
+      ],
+      "choices": [
+        {
+          "english": "Ask her who is new here.",
+          "answers": [
+            "Chi è nuovo qui?",
+            "E chi è nuovo qui?",
+            "Ma chi è nuovo qui?"
+          ],
+          "to": "bambino"
+        },
+        {
+          "english": "Ask her why she doesn't sing it.",
+          "answers": [
+            "Perché non canti tu?",
+            "E perché non canti tu?",
+            "Perché non la canti tu?"
+          ],
+          "to": "carmela"
+        }
+      ]
+    },
+    {
+      "id": "sola",
+      "text": [
+        "Canto da sola tutta la canzone. È terribile. I cani vanno via, e un bambino vuole andare a casa.",
+        "Alla fine nessuno dice niente. Poi un uomo dice: «Era meglio il dottore!»",
+        "E tutti ridono, e rido anch'io. «Adesso sei una di noi» mi dice Carmela.",
+        "«Adesso siamo in due!» mi dice il dottore. «Quando sono per strada, i bambini cantano male, come me. Da domani cantano male anche come te!»"
+      ],
+      "english": [
+        "I sing the whole song alone. It's terrible. The dogs go away, and a child wants to go home.",
+        "At the end nobody says anything. Then a man says, “The doctor was better!”",
+        "And everybody laughs, and I laugh too. “Now you're one of us,” Carmela tells me.",
+        "“Now there are two of us!” the doctor says to me. “When I'm in the street, the children sing badly, like me. From tomorrow they'll sing badly like you, too!”"
+      ]
+    },
+    {
+      "id": "duo",
+      "text": [
+        "«Da sola non ce la fai?» dice il dottore. «Allora cantiamo insieme».",
+        "E così stasera, davanti a tutto il paese, cantiamo la canzone in due. Lui canta male, e io non canto meglio di lui. Ma insieme a lui non ho più paura.",
+        "Tutti ridono, e alla fine vogliono sentire la canzone di nuovo.",
+        "«Però non è giusto!» dice un uomo. «Lei deve cantare da sola».",
+        "«E chi lo dice?» dice Carmela. «Da oggi si fa così: chi è nuovo non canta più da solo. Il prossimo canta con lei!»",
+        "Adesso sono una di loro. E non vedo l'ora di conoscere il prossimo."
+      ],
+      "english": [
+        "“Can't you do it alone?” says the doctor. “Then let's sing together.”",
+        "And so tonight, in front of the whole village, the two of us sing the song. He sings badly, and I don't sing any better than him. But together with him I'm not scared any more.",
+        "Everybody laughs, and at the end they want to hear the song again.",
+        "“But it's not fair!” says a man. “She has to sing alone.”",
+        "“Says who?” says Carmela. “From today it's done like this: whoever is new doesn't sing alone any more. The next one sings with her!”",
+        "Now I'm one of them. And I can't wait to meet the next one."
+      ]
+    },
+    {
+      "id": "malata",
+      "text": [
+        "«Oh, tesoro!» dice Carmela. E tutto il paese canta per me, sotto casa mia, fino a tardi.",
+        "Il giorno dopo Carmela è già qui con qualcosa da mangiare. Dopo di lei arriva una signora, e poi un'altra. Tutti vogliono aiutare, e io devo stare a letto.",
+        "Alla fine arriva anche il dottore.",
+        "«Tu lo sai che sto bene, vero?»",
+        "«Io sì, ma loro no. Adesso devi stare a letto tutta la settimana. E lo sai che cosa ha detto Carmela? “Allora canta quando sta meglio!”»"
+      ],
+      "english": [
+        "“Oh, sweetheart!” says Carmela. And the whole village sings for me, outside my house, until late.",
+        "The next day Carmela is already here with something to eat. After her comes a lady, and then another one. Everybody wants to help, and I have to stay in bed.",
+        "In the end the doctor comes too.",
+        "“You know that I'm fine, right?”",
+        "“I do, but they don't. Now you have to stay in bed all week. And do you know what Carmela said? ‘Then she'll sing when she's better!’”"
+      ]
+    },
+    {
+      "id": "bambino",
+      "text": [
+        "«Solo tu» dice Carmela. «E il bambino di mia figlia. È nato ieri. Ma lui non può cantare!»",
+        "«Però può piangere!»",
+        "Carmela ride. E così stasera, alla festa, davanti a tutti c'è il bambino. Nessuno parla. Lui vuole solo dormire.",
+        "«Forza, amore!» gli dice Carmela. «Canta!»",
+        "Il bambino non sa cantare. Ma sa piangere, e molto forte, davanti a tutto il paese.",
+        "«È più bravo del dottore!» dice un uomo, e tutti ridono. Anche Carmela, che adesso è molto felice.",
+        "E io? Io posso ballare e mangiare con loro. E quando non capisco qualcosa, adesso lo dico."
+      ],
+      "english": [
+        "“Only you,” says Carmela. “And my daughter's baby. He was born yesterday. But he can't sing!”",
+        "“But he can cry!”",
+        "Carmela laughs. And so tonight, at the party, there's the baby in front of everyone. Nobody talks. He only wants to sleep.",
+        "“Come on, love!” Carmela says to him. “Sing!”",
+        "The baby can't sing. But he can cry, and very loudly, in front of the whole village.",
+        "“He's better than the doctor!” says a man, and everybody laughs. Carmela too, who is very happy now.",
+        "And me? I can dance and eat with them. And when I don't understand something, now I say so."
+      ]
+    },
+    {
+      "id": "carmela",
+      "text": [
+        "«Io? Ma io non sono nuova!»",
+        "«E allora? Per te la canzone è così importante! Vuoi cantare?»",
+        "«Sì» dice Carmela. «Lo voglio fare da sempre. Ma io sono di qui, e qui canta solo chi è nuovo».",
+        "«Da oggi canta chi vuole!»",
+        "Stasera, alla festa, canta Carmela. Canta molto bene, e nessuno vuole più andare a casa.",
+        "Per tutti io sono ancora quella nuova. Ma quando vado da Carmela, lei canta mentre lavora, e io sono felice."
+      ],
+      "english": [
+        "“Me? But I'm not new!”",
+        "“So what? The song is so important to you! Do you want to sing?”",
+        "“Yes,” says Carmela. “I've always wanted to do it. But I'm from here, and here only whoever is new sings.”",
+        "“From today, whoever wants to sings!”",
+        "Tonight, at the party, Carmela sings. She sings very well, and nobody wants to go home any more.",
+        "To everybody I'm still the new one. But when I go to Carmela's, she sings while she works, and I'm happy."
+      ]
+    }
+  ]
+}

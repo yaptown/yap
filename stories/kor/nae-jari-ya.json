@@ -1,0 +1,306 @@
+{
+  "language": "kor",
+  "grams": 100,
+  "choice_grams": 100,
+  "title": "내 자리야",
+  "title_english": "That's My Spot",
+  "genre": "everyday",
+  "names": [
+    "나비"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "고양이"
+      ],
+      "english": "cat"
+    },
+    {
+      "forms": [
+        "자리"
+      ],
+      "english": "spot, place"
+    },
+    {
+      "forms": [
+        "자요",
+        "자",
+        "잘"
+      ],
+      "english": "sleeps, sleep"
+    },
+    {
+      "forms": [
+        "간식"
+      ],
+      "english": "treat, snack"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "난 이제 잘 거예요.",
+        "하지만 내 자리에 고양이가 있어요. 나비예요.",
+        "나비 자리도 있어요. 하지만 나비는 내 자리에서 자요."
+      ],
+      "english": [
+        "I'm going to sleep now.",
+        "But there's a cat in my spot. It's Nabi.",
+        "Nabi has a spot, too. But Nabi is sleeping in my spot."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that this is your spot.",
+          "answers": [
+            "내 자리야.",
+            "여기는 내 자리야.",
+            "이건 내 자리야."
+          ],
+          "to": "mine"
+        },
+        {
+          "english": "Tell her that there are treats.",
+          "answers": [
+            "간식 있어.",
+            "간식이 있어.",
+            "나비야, 간식 있어."
+          ],
+          "to": "snack"
+        }
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "“나비야, 여기는 내 자리야!”",
+        "이제 나비는 안 자요. 하지만 그냥 내 자리에 있어요."
+      ],
+      "english": [
+        "“Nabi, this is my spot!”",
+        "Now Nabi isn't sleeping. But she just stays in my spot."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that there are treats.",
+          "answers": [
+            "간식 있어.",
+            "간식이 있어.",
+            "나비야, 간식 있어."
+          ],
+          "to": "snack"
+        },
+        {
+          "english": "Tell her okay, it's her spot.",
+          "answers": [
+            "그래, 네 자리야.",
+            "그래, 여기는 네 자리야."
+          ],
+          "to": "hers"
+        }
+      ]
+    },
+    {
+      "id": "snack",
+      "text": [
+        "“나비야, 여기 간식 있어!”",
+        "이제 나비는 간식이 있어요. 그리고 내 자리에는 고양이가 없어요!"
+      ],
+      "english": [
+        "“Nabi, there are treats here!”",
+        "Now Nabi has treats. And there's no cat in my spot!"
+      ],
+      "choices": [
+        {
+          "english": "Tell her good night.",
+          "answers": [
+            "잘 자.",
+            "잘 자, 나비야.",
+            "나비야, 잘 자."
+          ],
+          "to": "bed"
+        },
+        {
+          "english": "Tell her that there are treats in her spot, too.",
+          "answers": [
+            "네 자리에도 간식 있어.",
+            "네 자리에도 간식이 있어."
+          ],
+          "to": "plan"
+        }
+      ]
+    },
+    {
+      "id": "bed",
+      "text": [
+        "이제 난 내 자리에 있어요.",
+        "하지만 간식은 이제 없어요. 그래서 나비가 다시 내 자리에 있어요!"
+      ],
+      "english": [
+        "Now I'm in my spot.",
+        "But the treats are all gone now. So Nabi is in my spot again!"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that now it's a spot for both of you: our spot.",
+          "answers": [
+            "이제 우리 자리야.",
+            "여기는 이제 우리 자리야."
+          ],
+          "to": "share"
+        },
+        {
+          "english": "Tell her that she can't be here.",
+          "answers": [
+            "여기는 안 돼.",
+            "여기 안 돼.",
+            "나비야, 여기는 안 돼."
+          ],
+          "to": "notok"
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "text": [
+        "“네 자리에도 간식 있어!”",
+        "이제 나비는 나비 자리에 있어요. 간식은 다 나비 거예요.",
+        "그리고 이제 내 자리에는 나만 있어요."
+      ],
+      "english": [
+        "“There are treats in your spot, too!”",
+        "Now Nabi is in Nabi's spot. The treats are all hers.",
+        "And now I'm the only one in my spot."
+      ],
+      "choices": [
+        {
+          "english": "Tell her good night.",
+          "answers": [
+            "잘 자.",
+            "잘 자, 나비야.",
+            "나비야, 잘 자."
+          ],
+          "to": "good"
+        },
+        {
+          "english": "Tell her that your spot is her spot, too.",
+          "answers": [
+            "내 자리도 네 자리야.",
+            "나비야, 내 자리도 네 자리야."
+          ],
+          "to": "invite"
+        }
+      ]
+    },
+    {
+      "id": "invite",
+      "text": [
+        "“나비야, 내 자리도 네 자리야.”",
+        "간식은 이제 없어요. 그래서 나비는 다시 내 자리에 있어요. 나도 여기 있어요.",
+        "“잘 자, 나비야.”"
+      ],
+      "english": [
+        "“Nabi, my spot is your spot, too.”",
+        "The treats are all gone now. So Nabi is in my spot again. I'm here, too.",
+        "“Good night, Nabi.”"
+      ]
+    },
+    {
+      "id": "hers",
+      "text": [
+        "“그래, 여기는 네 자리야. 그럼 나비 자리는 내 거야!”",
+        "나비는 다시 내 자리에서 자요. 그리고 난 나비 자리에 있어요.",
+        "하지만 여기는 그냥 고양이 자리예요."
+      ],
+      "english": [
+        "“Okay, this is your spot. Then Nabi's spot is mine!”",
+        "Nabi is sleeping in my spot again. And I'm in Nabi's spot.",
+        "But this is only a cat's spot."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're going to sleep in your spot, too.",
+          "answers": [
+            "나도 내 자리에서 잘 거야.",
+            "나비야, 나도 내 자리에서 잘 거야."
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell her good night.",
+          "answers": [
+            "잘 자.",
+            "잘 자, 나비야.",
+            "나비야, 잘 자."
+          ],
+          "to": "catbed"
+        }
+      ]
+    },
+    {
+      "id": "share",
+      "text": [
+        "“나비야, 여기는 이제 우리 자리야.”",
+        "나비는 여기 있어요. 그리고 나도 여기 있어요.",
+        "나비는 잘 자요. 나도 잘 자요."
+      ],
+      "english": [
+        "“Nabi, this is our spot now.”",
+        "Nabi is here. And I'm here, too.",
+        "Nabi sleeps well. I sleep well, too."
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "“나비야, 나도 내 자리에서 잘 거야.”",
+        "이제 나도 내 자리에 있어요. 나비도 그냥 여기 있어요.",
+        "여기는 이제 우리 자리예요. 우리는 잘 자요."
+      ],
+      "english": [
+        "“Nabi, I'm going to sleep in my spot, too.”",
+        "Now I'm in my spot, too. Nabi just stays here, too.",
+        "This is our spot now. We sleep well."
+      ]
+    },
+    {
+      "id": "notok",
+      "text": [
+        "“나비야, 여기는 안 돼!”",
+        "하지만 나비는 그냥 내 자리에서 자요. 이제 여기에 내 자리는 없어요.",
+        "그래서 난 나비 자리에서 자요."
+      ],
+      "english": [
+        "“Nabi, you can't be here!”",
+        "But Nabi just sleeps in my spot. Now there's no spot for me here.",
+        "So I sleep in Nabi's spot."
+      ]
+    },
+    {
+      "id": "good",
+      "text": [
+        "“잘 자, 나비야.”",
+        "나비는 나비 자리에서 자요. 그리고 난 내 자리에서 자요.",
+        "우리는 잘 자요."
+      ],
+      "english": [
+        "“Good night, Nabi.”",
+        "Nabi sleeps in Nabi's spot. And I sleep in my spot.",
+        "We both sleep well."
+      ]
+    },
+    {
+      "id": "catbed",
+      "text": [
+        "“잘 자, 나비야.”",
+        "나비는 내 자리에서 잘 자요. 그리고 난 고양이 자리에서 자요.",
+        "이제 내 자리는 나비 거예요."
+      ],
+      "english": [
+        "“Good night, Nabi.”",
+        "Nabi sleeps well in my spot. And I sleep in the cat's spot.",
+        "Now my spot is Nabi's."
+      ]
+    }
+  ]
+}

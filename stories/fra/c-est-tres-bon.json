@@ -1,0 +1,388 @@
+{
+  "language": "fra",
+  "grams": 400,
+  "choice_grams": 400,
+  "title": "C'est très bon",
+  "title_english": "It's Very Good",
+  "genre": "comedy",
+  "names": [
+    "Mathilde"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "bon"
+      ],
+      "english": "good (to eat)"
+    },
+    {
+      "forms": [
+        "manger",
+        "mange",
+        "manges",
+        "mangé"
+      ],
+      "english": "to eat"
+    },
+    {
+      "forms": [
+        "sel"
+      ],
+      "english": "salt"
+    },
+    {
+      "forms": [
+        "restaurant"
+      ],
+      "english": "restaurant"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "J'aime beaucoup Mathilde. Ce soir, elle a fait à manger pour moi.",
+        "Je mange un peu. Oh non… Il y a beaucoup trop de sel ! Ce n'est pas bon du tout.",
+        "Mais Mathilde n'a pas encore mangé. Elle ne sait pas que ce n'est pas bon.",
+        "— Alors ? C'est bon ?"
+      ],
+      "english": [
+        "I like Mathilde a lot. Tonight she's made me something to eat.",
+        "I eat a little. Oh no… There's far too much salt! It isn't good at all.",
+        "But Mathilde hasn't eaten yet. She doesn't know that it isn't good.",
+        "“So? Is it good?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it's very good.",
+          "answers": [
+            "C'est très bon.",
+            "Oui, c'est très bon."
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell her that there's too much salt.",
+          "answers": [
+            "Il y a trop de sel.",
+            "Il y a beaucoup trop de sel."
+          ],
+          "to": "honest"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "— Vraiment ? Merci ! Regarde, il y en a encore beaucoup. Encore un peu ?"
+      ],
+      "english": [
+        "“Really? Thank you! Look, there's still a lot left. A little more?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, a little more.",
+          "answers": [
+            "Oui, encore un peu.",
+            "Encore un peu, merci."
+          ],
+          "to": "more"
+        },
+        {
+          "english": "Say no thank you, that's all for you.",
+          "answers": [
+            "Non merci, c'est tout pour moi.",
+            "C'est tout pour moi, merci."
+          ],
+          "to": "full"
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "text": [
+        "Je mange encore un peu. Du sel, du sel et encore du sel !",
+        "— Tu manges bien ! dit Mathilde. Tu sais, je veux un restaurant à moi. J'ai l'argent. Et je veux faire ça pour tout le monde !"
+      ],
+      "english": [
+        "I eat a little more. Salt, salt and more salt!",
+        "“You're eating well!” says Mathilde. “You know, I want a restaurant of my own. I have the money. And I want to make this for everyone!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she has to do it.",
+          "answers": [
+            "Tu dois le faire.",
+            "Il faut le faire."
+          ],
+          "to": "end_restaurant"
+        },
+        {
+          "english": "Tell her that there's too much salt.",
+          "answers": [
+            "Il y a trop de sel.",
+            "Il y a beaucoup trop de sel."
+          ],
+          "to": "late"
+        },
+        {
+          "english": "Tell her to eat a little too.",
+          "answers": [
+            "Manges-en un peu, toi aussi.",
+            "Mange un peu, toi aussi."
+          ],
+          "to": "taste_lie"
+        }
+      ]
+    },
+    {
+      "id": "full",
+      "text": [
+        "— D'accord. Il y en a pour toi demain aussi ! Tu sais, je veux un restaurant à moi. J'ai l'argent. Et je veux faire ça pour tout le monde !"
+      ],
+      "english": [
+        "“All right. There's some for you tomorrow too! You know, I want a restaurant of my own. I have the money. And I want to make this for everyone!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she has to do it.",
+          "answers": [
+            "Tu dois le faire.",
+            "Il faut le faire."
+          ],
+          "to": "end_restaurant"
+        },
+        {
+          "english": "Tell her that there's too much salt.",
+          "answers": [
+            "Il y a trop de sel.",
+            "Il y a beaucoup trop de sel."
+          ],
+          "to": "late"
+        },
+        {
+          "english": "Tell her to eat a little too.",
+          "answers": [
+            "Manges-en un peu, toi aussi.",
+            "Mange un peu, toi aussi."
+          ],
+          "to": "taste_lie"
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "text": [
+        "— Trop de sel ? Mais tu as dit que c'était très bon !",
+        "— Oui. Tu as fait tout ça pour moi, alors j'ai dit oui. Mais ce n'est pas bon du tout.",
+        "Mathilde en mange un peu.",
+        "— Oh non ! Il y a vraiment trop de sel ! Et mon restaurant, alors ? Qu'est-ce que je fais, maintenant ?"
+      ],
+      "english": [
+        "“Too much salt? But you said it was very good!”",
+        "“Yes. You did all this for me, so I said yes. But it isn't good at all.”",
+        "Mathilde eats a little of it.",
+        "“Oh no! There really is too much salt! And what about my restaurant? What do I do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest cooking together.",
+          "answers": [
+            "On peut faire à manger ensemble.",
+            "On va faire à manger ensemble."
+          ],
+          "to": "end_together"
+        },
+        {
+          "english": "Tell her that a restaurant isn't for her.",
+          "answers": [
+            "Un restaurant, ce n'est pas pour toi.",
+            "Le restaurant, ce n'est pas pour toi."
+          ],
+          "to": "end_no"
+        }
+      ]
+    },
+    {
+      "id": "taste_lie",
+      "text": [
+        "Mathilde en mange un peu.",
+        "— Oh non ! Il y a beaucoup trop de sel ! Et toi, tu as dit que c'était très bon ! Pourquoi ?",
+        "— Parce que tu as fait tout ça pour moi.",
+        "— Et mon restaurant, alors ? Qu'est-ce que je fais, maintenant ?"
+      ],
+      "english": [
+        "Mathilde eats a little of it.",
+        "“Oh no! There's far too much salt! And you said it was very good! Why?”",
+        "“Because you did all this for me.”",
+        "“And what about my restaurant? What do I do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest cooking together.",
+          "answers": [
+            "On peut faire à manger ensemble.",
+            "On va faire à manger ensemble."
+          ],
+          "to": "end_together"
+        },
+        {
+          "english": "Tell her that a restaurant isn't for her.",
+          "answers": [
+            "Un restaurant, ce n'est pas pour toi.",
+            "Le restaurant, ce n'est pas pour toi."
+          ],
+          "to": "end_no"
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "text": [
+        "— Trop de sel ? Mais non ! Il y en a juste un peu."
+      ],
+      "english": [
+        "“Too much salt? No, there isn't! There's just a little.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to eat a little too.",
+          "answers": [
+            "Manges-en un peu, toi aussi.",
+            "Mange un peu, toi aussi."
+          ],
+          "to": "taste_honest"
+        },
+        {
+          "english": "Tell her that you can't eat this.",
+          "answers": [
+            "Je ne peux pas manger ça.",
+            "Je peux pas manger ça."
+          ],
+          "to": "refuse"
+        }
+      ]
+    },
+    {
+      "id": "taste_honest",
+      "text": [
+        "— D'accord, je vais en manger aussi.",
+        "Mathilde en mange un peu.",
+        "— Oh non ! Ce n'est pas bon du tout ! Merci de me l'avoir dit.",
+        "— Ce n'est rien, Mathilde.",
+        "— Mais je veux un restaurant à moi ! J'ai l'argent. Qu'est-ce que je fais, maintenant ?"
+      ],
+      "english": [
+        "“All right, I'm going to eat some too.”",
+        "Mathilde eats a little of it.",
+        "“Oh no! It isn't good at all! Thank you for telling me.”",
+        "“It's all right, Mathilde.”",
+        "“But I want a restaurant of my own! I have the money. What do I do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest cooking together.",
+          "answers": [
+            "On peut faire à manger ensemble.",
+            "On va faire à manger ensemble."
+          ],
+          "to": "end_together"
+        },
+        {
+          "english": "Tell her that a restaurant isn't for her.",
+          "answers": [
+            "Un restaurant, ce n'est pas pour toi.",
+            "Le restaurant, ce n'est pas pour toi."
+          ],
+          "to": "end_no"
+        }
+      ]
+    },
+    {
+      "id": "refuse",
+      "text": [
+        "— Vraiment ? Alors, je vais en manger aussi.",
+        "Mathilde en mange un peu.",
+        "— Oh non ! Ce n'est pas bon du tout ! Merci de me l'avoir dit.",
+        "— Ce n'est rien, Mathilde.",
+        "— Mais je veux un restaurant à moi ! J'ai l'argent. Qu'est-ce que je fais, maintenant ?"
+      ],
+      "english": [
+        "“Really? Then I'm going to eat some too.”",
+        "Mathilde eats a little of it.",
+        "“Oh no! It isn't good at all! Thank you for telling me.”",
+        "“It's all right, Mathilde.”",
+        "“But I want a restaurant of my own! I have the money. What do I do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest cooking together.",
+          "answers": [
+            "On peut faire à manger ensemble.",
+            "On va faire à manger ensemble."
+          ],
+          "to": "end_together"
+        },
+        {
+          "english": "Tell her that a restaurant isn't for her.",
+          "answers": [
+            "Un restaurant, ce n'est pas pour toi.",
+            "Le restaurant, ce n'est pas pour toi."
+          ],
+          "to": "end_no"
+        }
+      ]
+    },
+    {
+      "id": "end_restaurant",
+      "text": [
+        "— Merci ! Alors, je vais le faire !",
+        "Et elle le fait. Maintenant, Mathilde a son restaurant. Et ce soir, je vais manger là-bas.",
+        "— Où est tout le monde ?",
+        "— Tout le monde était là hier, dit Mathilde. Et tout le monde a dit : « Il y a trop de sel ! » Alors, ce soir, il n'y a que toi.",
+        "— Oh non…",
+        "— Et toi, tu as dit que c'était très bon ! Tout l'argent était pour ce restaurant, et maintenant, je n'ai plus rien."
+      ],
+      "english": [
+        "“Thank you! Then I'm going to do it!”",
+        "And she does it. Now Mathilde has her restaurant. And tonight I'm going to eat there.",
+        "“Where is everyone?”",
+        "“Everyone was here yesterday,” says Mathilde. “And everyone said, ‘There's too much salt!’ So tonight, there's only you.”",
+        "“Oh no…”",
+        "“And you said it was very good! All the money was for this restaurant, and now I have nothing left.”"
+      ]
+    },
+    {
+      "id": "end_together",
+      "text": [
+        "— Toi et moi ? D'accord !",
+        "On fait à manger ensemble. Il y a du sel, mais juste un peu.",
+        "— Alors, c'est bon ?",
+        "— Oui, Mathilde. Là, c'est très bon !",
+        "Elle en mange aussi. Elle est d'accord avec moi.",
+        "— Alors, mon restaurant, on le fait ! Toi et moi !"
+      ],
+      "english": [
+        "“You and me? All right!”",
+        "We cook together. There's salt, but just a little.",
+        "“So, is it good?”",
+        "“Yes, Mathilde. This time, it's very good!”",
+        "She eats some too. She agrees with me.",
+        "“Then let's do it, my restaurant! You and me!”"
+      ]
+    },
+    {
+      "id": "end_no",
+      "text": [
+        "— Pas pour moi ? Peut-être. J'aime faire à manger, mais je ne le fais pas bien.",
+        "Il n'y a pas de restaurant. Mais Mathilde a encore tout l'argent.",
+        "— Et demain, dit-elle, c'est à toi de faire à manger !"
+      ],
+      "english": [
+        "“Not for me? Maybe. I like cooking, but I don't do it well.”",
+        "There's no restaurant. But Mathilde still has all the money.",
+        "“And tomorrow,” she says, “it's your turn to cook!”"
+      ]
+    }
+  ]
+}

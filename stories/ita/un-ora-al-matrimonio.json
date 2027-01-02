@@ -1,0 +1,591 @@
+{
+  "language": "ita",
+  "grams": 1250,
+  "choice_grams": 1000,
+  "title": "Un'ora al matrimonio",
+  "title_english": "One Hour to the Wedding",
+  "genre": "comedy of manners",
+  "names": [
+    "Federica",
+    "Luca",
+    "Canada"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "matrimonio"
+      ],
+      "english": "wedding"
+    },
+    {
+      "forms": [
+        "amica"
+      ],
+      "english": "friend"
+    },
+    {
+      "forms": [
+        "dirglielo",
+        "diglielo"
+      ],
+      "english": "to tell her, to tell him"
+    },
+    {
+      "forms": [
+        "sapevi",
+        "sapevo"
+      ],
+      "english": "knew"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Tra un'ora c'è il matrimonio di Federica e Luca. Io sono la migliore amica di Federica, e sono qui per aiutare.",
+        "Arriva Luca. Non sembra molto felice.",
+        "«Ho un problema» dice. «Ho trovato un lavoro in Canada, e ho detto di sì. Dobbiamo andare a vivere lì».",
+        "«Quando?»",
+        "«Lunedì. E Federica non lo sa».",
+        "«Non lo sa?»",
+        "«Ho paura di dirglielo. Forse poi mi dice di no! Tu sei la sua migliore amica. Diglielo tu, per favore!»"
+      ],
+      "english": [
+        "In an hour it's the wedding of Federica and Luca. I'm Federica's best friend, and I'm here to help.",
+        "Luca arrives. He doesn't look very happy.",
+        "“I have a problem,” he says. “I've found a job in Canada, and I said yes. We have to go and live there.”",
+        "“When?”",
+        "“On Monday. And Federica doesn't know.”",
+        "“She doesn't know?”",
+        "“I'm afraid to tell her. Maybe then she'll say no! You're her best friend. You tell her, please!”"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, you can tell her.",
+          "answers": [
+            "Va bene, posso dirglielo io.",
+            "D'accordo, posso dirglielo io."
+          ],
+          "to": "room"
+        },
+        {
+          "english": "Tell him that he has to tell her.",
+          "answers": [
+            "Devi dirglielo tu.",
+            "No, devi dirglielo tu.",
+            "Diglielo tu."
+          ],
+          "to": "luca_no"
+        }
+      ]
+    },
+    {
+      "id": "luca_no",
+      "text": [
+        "«Io?» dice Luca. «Ma non posso vedere Federica prima del matrimonio! Lo sai: non si fa».",
+        "«E allora?»",
+        "«Allora posso dirglielo dopo».",
+        "«Dopo il matrimonio?»",
+        "«Sì. O domani. O lunedì…»"
+      ],
+      "english": [
+        "“Me?” says Luca. “But I can't see Federica before the wedding! You know that: it isn't done.”",
+        "“So?”",
+        "“So I can tell her afterwards.”",
+        "“After the wedding?”",
+        "“Yes. Or tomorrow. Or on Monday…”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you can tell her, then.",
+          "answers": [
+            "Allora posso dirglielo io.",
+            "Va bene, posso dirglielo io."
+          ],
+          "to": "room"
+        },
+        {
+          "english": "Tell him that you don't want to say anything to Federica.",
+          "answers": [
+            "Non voglio dire niente a Federica.",
+            "Io non voglio dire niente a Federica."
+          ],
+          "to": "room"
+        }
+      ]
+    },
+    {
+      "id": "room",
+      "text": [
+        "Federica mi vuole vedere, così vado da lei. Con lei c'è sua madre, che parla, parla e parla ancora.",
+        "Poi sua madre va via, e Federica mi guarda.",
+        "«Ho un problema» dice. «Mia madre viene a vivere con noi».",
+        "«Quando?»",
+        "«Lunedì. E Luca non lo sa».",
+        "Anche lei!",
+        "«Io non voglio» dice Federica. «Ma non riesco a dire di no a mia madre. E Luca? Ho paura! Puoi dirglielo tu?»"
+      ],
+      "english": [
+        "Federica wants to see me, so I go to her. Her mother is with her, and she talks, and talks, and talks some more.",
+        "Then her mother leaves, and Federica looks at me.",
+        "“I have a problem,” she says. “My mother is coming to live with us.”",
+        "“When?”",
+        "“On Monday. And Luca doesn't know.”",
+        "Her too!",
+        "“I don't want that,” says Federica. “But I can't manage to say no to my mother. And Luca? I'm afraid! Can you tell him?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that Luca has a job in Canada.",
+          "answers": [
+            "Luca ha un lavoro in Canada.",
+            "C'è un lavoro in Canada per Luca."
+          ],
+          "to": "canada"
+        },
+        {
+          "english": "Tell her that she has to talk to Luca now.",
+          "answers": [
+            "Devi parlare con Luca adesso.",
+            "Devi parlare con lui adesso."
+          ],
+          "to": "door"
+        },
+        {
+          "english": "Tell her that she can tell him after the wedding.",
+          "answers": [
+            "Puoi dirglielo dopo il matrimonio.",
+            "Diglielo dopo il matrimonio."
+          ],
+          "to": "luca_after"
+        }
+      ]
+    },
+    {
+      "id": "canada",
+      "text": [
+        "«In Canada?» dice Federica. «E quando?»",
+        "«Lunedì».",
+        "«Lunedì! E perché non me l'ha detto lui? Allora niente matrimonio!»"
+      ],
+      "english": [
+        "“In Canada?” says Federica. “When?”",
+        "“On Monday.”",
+        "“On Monday! And why didn't he tell me himself? Then there's no wedding!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that Luca is afraid, and that she has to talk to him.",
+          "answers": [
+            "Luca ha paura. Devi parlare con lui.",
+            "Luca ha paura, e tu devi parlare con lui."
+          ],
+          "to": "door_knows"
+        },
+        {
+          "english": "Tell her that her mother won't be there in Canada.",
+          "answers": [
+            "In Canada non c'è tua madre.",
+            "In Canada tua madre non c'è.",
+            "Tua madre non sarà in Canada."
+          ],
+          "to": "happy"
+        }
+      ]
+    },
+    {
+      "id": "happy",
+      "text": [
+        "«È vero!» dice Federica. «In Canada non c'è mia madre!»",
+        "Adesso è molto felice, e va alla porta. Luca è lì fuori: non può vedere Federica prima del matrimonio, ma può parlare con lei.",
+        "«Luca!» dice Federica. «So del Canada, e voglio venire con te! Qui mia madre vuole vivere con noi!»",
+        "«Con noi?» dice Luca. «Allora andiamo subito!»",
+        "«Ma mia madre non sa niente del Canada» dice Federica. «Ho paura di dirglielo!»",
+        "Poi Federica guarda me.",
+        "«Puoi dirglielo tu?»"
+      ],
+      "english": [
+        "“That's true!” says Federica. “My mother isn't in Canada!”",
+        "Now she's very happy, and she goes to the door. Luca is out there: he can't see Federica before the wedding, but he can talk to her.",
+        "“Luca!” says Federica. “I know about Canada, and I want to come with you! Here, my mother wants to live with us!”",
+        "“With us?” says Luca. “Then let's go right away!”",
+        "“But my mother doesn't know anything about Canada,” says Federica. “I'm afraid to tell her!”",
+        "Then Federica looks at me.",
+        "“Can you tell her?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she has to tell her mother.",
+          "answers": [
+            "Devi dirglielo tu.",
+            "No, devi dirglielo tu.",
+            "Diglielo tu."
+          ],
+          "to": "end_no"
+        },
+        {
+          "english": "Say all right, you can tell her mother.",
+          "answers": [
+            "Va bene, posso dirglielo io.",
+            "D'accordo, posso dirglielo io."
+          ],
+          "to": "end_mother"
+        }
+      ]
+    },
+    {
+      "id": "door_knows",
+      "text": [
+        "Luca non può vedere Federica prima del matrimonio. Così lui è fuori, Federica è dentro, e io sono sulla porta, tra lui e lei.",
+        "«Luca, so del Canada» dice Federica.",
+        "«Mi dispiace» dice Luca. «Avevo paura, e non ti ho detto niente».",
+        "«Anch'io ho un problema. Lunedì mia madre viene a vivere con noi».",
+        "«Con noi?» dice Luca. «E adesso che facciamo?»",
+        "«Non lo so» dice Federica, e guarda me. «Tu che dici?»"
+      ],
+      "english": [
+        "Luca can't see Federica before the wedding. So he's outside, Federica is inside, and I'm in the doorway, between him and her.",
+        "“Luca, I know about Canada,” says Federica.",
+        "“I'm sorry,” says Luca. “I was afraid, and I didn't tell you anything.”",
+        "“I have a problem too. On Monday my mother is coming to live with us.”",
+        "“With us?” says Luca. “So what do we do now?”",
+        "“I don't know,” says Federica, and she looks at me. “What do you say?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that they have to go to Canada together.",
+          "answers": [
+            "Dovete andare in Canada insieme.",
+            "Dovete andare in Canada tutti e due."
+          ],
+          "to": "go"
+        },
+        {
+          "english": "Say that they have to live here, with her mother.",
+          "answers": [
+            "Dovete vivere qui con sua madre.",
+            "Dovete vivere qui, con sua madre.",
+            "Dovete vivere qui con tua madre."
+          ],
+          "to": "end_stay"
+        },
+        {
+          "english": "Say that there should be no wedding today.",
+          "answers": [
+            "Oggi niente matrimonio.",
+            "Niente matrimonio oggi."
+          ],
+          "to": "end_wait"
+        }
+      ]
+    },
+    {
+      "id": "door",
+      "text": [
+        "Luca non può vedere Federica prima del matrimonio. Così lui è fuori, Federica è dentro, e io sono sulla porta, tra lui e lei.",
+        "«Luca, ti devo dire una cosa» dice Federica. «Ma ho paura…»",
+        "«Anch'io» dice Luca. «Prima tu».",
+        "«Lunedì mia madre viene a vivere con noi».",
+        "«Lunedì? Ma lunedì dobbiamo andare a vivere in Canada! Ho trovato un lavoro».",
+        "«In Canada?» dice Federica. «E adesso che facciamo?»",
+        "«Non lo so» dice Luca, e guarda me. «Tu che dici?»"
+      ],
+      "english": [
+        "Luca can't see Federica before the wedding. So he's outside, Federica is inside, and I'm in the doorway, between him and her.",
+        "“Luca, I have to tell you something,” says Federica. “But I'm afraid…”",
+        "“Me too,” says Luca. “You first.”",
+        "“On Monday my mother is coming to live with us.”",
+        "“On Monday? But on Monday we have to go and live in Canada! I've found a job.”",
+        "“In Canada?” says Federica. “So what do we do now?”",
+        "“I don't know,” says Luca, and he looks at me. “What do you say?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that they have to go to Canada together.",
+          "answers": [
+            "Dovete andare in Canada insieme.",
+            "Dovete andare in Canada tutti e due."
+          ],
+          "to": "go"
+        },
+        {
+          "english": "Say that they have to live here, with her mother.",
+          "answers": [
+            "Dovete vivere qui con sua madre.",
+            "Dovete vivere qui, con sua madre.",
+            "Dovete vivere qui con tua madre."
+          ],
+          "to": "end_stay"
+        },
+        {
+          "english": "Say that there should be no wedding today.",
+          "answers": [
+            "Oggi niente matrimonio.",
+            "Niente matrimonio oggi."
+          ],
+          "to": "end_wait"
+        }
+      ]
+    },
+    {
+      "id": "door_luca",
+      "text": [
+        "Luca non può vedere Federica prima del matrimonio. Così lui è fuori, Federica è dentro, e io sono sulla porta, tra lui e lei.",
+        "«Federica, ti devo dire una cosa» dice Luca. «Ma ho paura…»",
+        "«Anch'io» dice Federica. «Prima tu».",
+        "«Ho trovato un lavoro in Canada. Lunedì dobbiamo andare a vivere lì».",
+        "«Lunedì? Ma lunedì mia madre viene a vivere con noi!»",
+        "«Con noi?» dice Luca. «E adesso che facciamo?»",
+        "«Non lo so» dice Federica, e guarda me. «Tu che dici?»"
+      ],
+      "english": [
+        "Luca can't see Federica before the wedding. So he's outside, Federica is inside, and I'm in the doorway, between him and her.",
+        "“Federica, I have to tell you something,” says Luca. “But I'm afraid…”",
+        "“Me too,” says Federica. “You first.”",
+        "“I've found a job in Canada. On Monday we have to go and live there.”",
+        "“On Monday? But on Monday my mother is coming to live with us!”",
+        "“With us?” says Luca. “So what do we do now?”",
+        "“I don't know,” says Federica, and she looks at me. “What do you say?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that they have to go to Canada together.",
+          "answers": [
+            "Dovete andare in Canada insieme.",
+            "Dovete andare in Canada tutti e due."
+          ],
+          "to": "go"
+        },
+        {
+          "english": "Say that they have to live here, with her mother.",
+          "answers": [
+            "Dovete vivere qui con sua madre.",
+            "Dovete vivere qui, con sua madre.",
+            "Dovete vivere qui con tua madre."
+          ],
+          "to": "end_stay"
+        },
+        {
+          "english": "Say that there should be no wedding today.",
+          "answers": [
+            "Oggi niente matrimonio.",
+            "Niente matrimonio oggi."
+          ],
+          "to": "end_wait"
+        }
+      ]
+    },
+    {
+      "id": "go",
+      "text": [
+        "«Sì!» dice Luca. «Federica, vieni in Canada con me?»",
+        "«Certo! Io voglio vivere con te, e non con mia madre!»",
+        "Poi Federica guarda me.",
+        "«Ma mia madre non sa niente del Canada» dice. «Ho paura! Puoi dirglielo tu?»"
+      ],
+      "english": [
+        "“Yes!” says Luca. “Federica, will you come to Canada with me?”",
+        "“Of course! I want to live with you, and not with my mother!”",
+        "Then Federica looks at me.",
+        "“But my mother doesn't know anything about Canada,” she says. “I'm afraid! Can you tell her?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she has to tell her mother.",
+          "answers": [
+            "Devi dirglielo tu.",
+            "No, devi dirglielo tu.",
+            "Diglielo tu."
+          ],
+          "to": "end_no"
+        },
+        {
+          "english": "Say all right, you can tell her mother.",
+          "answers": [
+            "Va bene, posso dirglielo io.",
+            "D'accordo, posso dirglielo io."
+          ],
+          "to": "end_mother"
+        }
+      ]
+    },
+    {
+      "id": "luca_after",
+      "text": [
+        "«Va bene» dice Federica. «Dopo il matrimonio».",
+        "Vado via, e fuori c'è Luca.",
+        "«Allora?» dice. «Federica sa qualcosa del Canada?»"
+      ],
+      "english": [
+        "“All right,” says Federica. “After the wedding.”",
+        "I leave, and Luca is outside.",
+        "“Well?” he says. “Does Federica know anything about Canada?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, she still doesn't know.",
+          "answers": [
+            "No, non lo sa ancora.",
+            "Non lo sa ancora.",
+            "No, Federica non lo sa."
+          ],
+          "to": "party"
+        },
+        {
+          "english": "Tell him that he has to talk to Federica now.",
+          "answers": [
+            "Devi parlare con Federica adesso.",
+            "Devi parlare con lei adesso."
+          ],
+          "to": "door_luca"
+        }
+      ]
+    },
+    {
+      "id": "party",
+      "text": [
+        "«Allora devo dirglielo io, domani» dice Luca.",
+        "Così c'è il matrimonio. Luca dice di sì, e Federica dice di sì. Poi andiamo tutti a mangiare.",
+        "La mamma di Federica vuole dire qualcosa a tutti.",
+        "«Sono così felice!» dice. «Lunedì vado a vivere con Federica e Luca!»",
+        "«Con noi?» dice Luca. «Io non sapevo niente! E poi lunedì Federica e io andiamo in Canada!»",
+        "«In Canada?» dice Federica. Poi guarda me. «Tu lo sapevi?»"
+      ],
+      "english": [
+        "“Then I have to tell her myself, tomorrow,” says Luca.",
+        "So the wedding takes place. Luca says yes, and Federica says yes. Then we all go to eat.",
+        "Federica's mum wants to say something to everyone.",
+        "“I'm so happy!” she says. “On Monday I'm going to live with Federica and Luca!”",
+        "“With us?” says Luca. “I knew nothing about it! And anyway, on Monday Federica and I are going to Canada!”",
+        "“To Canada?” says Federica. Then she looks at me. “Did you know?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you knew.",
+          "answers": [
+            "Sì, lo sapevo.",
+            "Sì, sapevo tutto."
+          ],
+          "to": "end_knew"
+        },
+        {
+          "english": "Tell her no, you didn't know.",
+          "answers": [
+            "No, non lo sapevo.",
+            "Non lo sapevo.",
+            "No, non sapevo niente."
+          ],
+          "to": "end_lie"
+        }
+      ]
+    },
+    {
+      "id": "end_no",
+      "text": [
+        "«Io?» dice Federica. Poi va da sua madre, e io vado con lei.",
+        "«Mamma, lunedì vado in Canada con Luca. Non puoi venire a vivere con noi».",
+        "«Come, non posso? Posso venire in Canada anch'io!»",
+        "«No, mamma» dice Federica. «No».",
+        "Una volta tanto, sua madre non parla.",
+        "Un'ora dopo c'è il matrimonio, e Federica dice di sì a Luca."
+      ],
+      "english": [
+        "“Me?” says Federica. Then she goes to her mother, and I go with her.",
+        "“Mum, on Monday I'm going to Canada with Luca. You can't come and live with us.”",
+        "“What do you mean, I can't? I can come to Canada too!”",
+        "“No, Mum,” says Federica. “No.”",
+        "For once, her mother isn't talking.",
+        "An hour later the wedding takes place, and Federica says yes to Luca."
+      ]
+    },
+    {
+      "id": "end_mother",
+      "text": [
+        "Vado da sua madre.",
+        "«Signora, lunedì Federica va a vivere in Canada con Luca».",
+        "«In Canada?» dice lei. «Che bello! Vado in Canada anch'io!»",
+        "E così, dopo il matrimonio, sono in Canada tutti e tre.",
+        "Un giorno mi arriva una lettera di Federica:",
+        "«Il Canada è molto bello, e Luca qui è felice. Mia madre parla, parla e parla ancora. Ma adesso lo fa in francese»."
+      ],
+      "english": [
+        "I go to her mother.",
+        "“Ma'am, on Monday Federica is going to live in Canada with Luca.”",
+        "“In Canada?” she says. “How lovely! I'm going to Canada too!”",
+        "And so, after the wedding, all three of them are in Canada.",
+        "One day a letter from Federica reaches me:",
+        "“Canada is very beautiful, and Luca is happy here. My mother talks, and talks, and talks some more. But now she does it in French.”"
+      ]
+    },
+    {
+      "id": "end_stay",
+      "text": [
+        "«Va bene» dice Luca. «Un lavoro lo posso trovare anche qui. Ma un'altra Federica, no».",
+        "«Ti amo!» dice Federica.",
+        "Il matrimonio è molto bello, e lunedì arriva la mamma di Federica.",
+        "Un giorno Luca viene da me.",
+        "«Ho un problema» dice. «La mamma di Federica parla, parla e parla ancora. Non voglio più vivere con lei, ma Federica non lo sa. Puoi dirglielo tu?»",
+        "«No!»"
+      ],
+      "english": [
+        "“All right,” says Luca. “I can find a job here too. But not another Federica.”",
+        "“I love you!” says Federica.",
+        "The wedding is very beautiful, and on Monday Federica's mum arrives.",
+        "One day Luca comes to see me.",
+        "“I have a problem,” he says. “Federica's mum talks, and talks, and talks some more. I don't want to live with her anymore, but Federica doesn't know. Can you tell her?”",
+        "“No!”"
+      ]
+    },
+    {
+      "id": "end_wait",
+      "text": [
+        "«Forse è meglio così» dice Federica. «Luca, io non sapevo niente del Canada, e tu non sapevi niente di mia madre. Dobbiamo parlare di più».",
+        "«È vero» dice Luca.",
+        "Così oggi niente matrimonio. Ma c'è molto da mangiare, e andiamo a mangiare tutti insieme.",
+        "Lunedì Luca va in Canada da solo, ma parla con Federica ogni giorno. E un giorno lei viene da me, felice.",
+        "«Vado in Canada!» dice. «E mia madre lo sa già»."
+      ],
+      "english": [
+        "“Maybe it's better this way,” says Federica. “Luca, I knew nothing about Canada, and you knew nothing about my mother. We have to talk more.”",
+        "“That's true,” says Luca.",
+        "So there's no wedding today. But there's a lot to eat, and we all go and eat together.",
+        "On Monday Luca goes to Canada alone, but he talks to Federica every day. And one day she comes to me, happy.",
+        "“I'm going to Canada!” she says. “And my mother already knows.”"
+      ]
+    },
+    {
+      "id": "end_knew",
+      "text": [
+        "«Sì, lo sapevo. Luca mi ha detto tutto prima del matrimonio. Mi dispiace».",
+        "Federica va fuori a parlare con Luca. Un'ora dopo sono di nuovo qui.",
+        "«Andiamo in Canada» dice Federica. «Io e Luca. Tu no, mamma».",
+        "Poi guarda me: «E tu sei la mia migliore amica! Se sai una cosa così, me la devi dire prima, e non dopo!»"
+      ],
+      "english": [
+        "“Yes, I knew. Luca told me everything before the wedding. I'm sorry.”",
+        "Federica goes outside to talk to Luca. An hour later they're back here.",
+        "“We're going to Canada,” says Federica. “Luca and I. Not you, Mum.”",
+        "Then she looks at me: “And you're my best friend! If you know a thing like that, you have to tell me before, not after!”"
+      ]
+    },
+    {
+      "id": "end_lie",
+      "text": [
+        "«Come, non lo sapevi?» dice Luca. «Ti ho detto tutto io, prima del matrimonio!»",
+        "Federica guarda Luca, e poi guarda me.",
+        "«Luca non mi ha detto la verità» dice. «E nemmeno la mia migliore amica!»",
+        "«Nemmeno tu» dice Luca. «Tu sapevi di tua madre!»",
+        "Ma Federica va a casa con sua madre.",
+        "Lunedì Luca va in Canada da solo. Federica è a casa con sua madre, che parla, parla e parla ancora. Con me non parla più nessuno."
+      ],
+      "english": [
+        "“What do you mean, you didn't know?” says Luca. “I told you everything myself, before the wedding!”",
+        "Federica looks at Luca, and then she looks at me.",
+        "“Luca didn't tell me the truth,” she says. “And neither did my best friend!”",
+        "“Neither did you,” says Luca. “You knew about your mother!”",
+        "But Federica goes home with her mother.",
+        "On Monday Luca goes to Canada alone. Federica is at home with her mother, who talks, and talks, and talks some more. Nobody talks to me anymore."
+      ]
+    }
+  ]
+}

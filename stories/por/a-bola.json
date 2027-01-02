@@ -1,0 +1,517 @@
+{
+  "language": "por",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "A bola",
+  "title_english": "The Ball",
+  "genre": "childhood",
+  "names": [
+    "Quico",
+    "Dirce"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "bola",
+        "bolas"
+      ],
+      "english": "ball"
+    },
+    {
+      "forms": [
+        "dona"
+      ],
+      "english": "Mrs. (dona Dirce: Mrs. Dirce)"
+    },
+    {
+      "forms": [
+        "medo"
+      ],
+      "english": "fear (ter medo, estar com medo: to be afraid)"
+    },
+    {
+      "forms": [
+        "jogar",
+        "jogando",
+        "joga",
+        "jogava"
+      ],
+      "english": "to play (a ball game)"
+    },
+    {
+      "forms": [
+        "dia seguinte"
+      ],
+      "english": "next day (no dia seguinte: the next day)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "— Ah, não, Quico! A bola foi para a casa da dona Dirce!",
+        "Agora a gente não tem mais bola. Já são três lá com ela!",
+        "Todo mundo tem medo da dona Dirce. Ninguém nunca quer falar com ela.",
+        "O Quico também tem muito medo dela.",
+        "— Eu não vou lá, não! Quem entrar lá nunca mais vai sair. Vai você!"
+      ],
+      "english": [
+        "“Oh, no, Quico! The ball went over to Mrs. Dirce's house!”",
+        "Now we don't have a ball anymore. That makes three over there with her!",
+        "Everyone's afraid of Mrs. Dirce. Nobody ever wants to talk to her.",
+        "Quico is very afraid of her too.",
+        "“I'm not going there! Whoever goes in there will never get out again. You go!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him all right, you're going.",
+          "answers": [
+            "Está bem, eu vou.",
+            "Tudo bem, eu vou.",
+            "Eu vou."
+          ],
+          "to": "yard"
+        },
+        {
+          "english": "Tell him that you're afraid too.",
+          "answers": [
+            "Eu também tenho medo.",
+            "Também tenho medo."
+          ],
+          "to": "withq"
+        }
+      ]
+    },
+    {
+      "id": "withq",
+      "text": [
+        "— Eu sei. Mas sem bola, o que a gente vai fazer?",
+        "O Quico quer muito a bola.",
+        "— Eu vou com você até ali. Mas eu não vou entrar! E se você não sair, eu vou falar com a sua mãe."
+      ],
+      "english": [
+        "“I know. But without a ball, what are we going to do?”",
+        "Quico really wants the ball.",
+        "“I'll go with you up to there. But I'm not going in! And if you don't come out, I'm going to talk to your mother.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him all right, you're going in.",
+          "answers": [
+            "Está bem, eu vou entrar.",
+            "Tudo bem, eu vou entrar.",
+            "Eu vou entrar."
+          ],
+          "to": "yard"
+        },
+        {
+          "english": "Tell him that you're not going in either.",
+          "answers": [
+            "Eu também não vou entrar.",
+            "Também não vou entrar.",
+            "Eu não vou entrar."
+          ],
+          "to": "noball"
+        }
+      ]
+    },
+    {
+      "id": "yard",
+      "text": [
+        "Agora eu estou aqui, onde ninguém quer entrar. O Quico está lá fora.",
+        "A bola está ali. Mas a dona Dirce também está ali! E ela ainda não sabe que eu estou aqui."
+      ],
+      "english": [
+        "Now I'm here, where nobody wants to go in. Quico is outside.",
+        "The ball is over there. But Mrs. Dirce is over there too! And she doesn't know yet that I'm here."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want the ball, please.",
+          "answers": [
+            "Dona Dirce, eu quero a bola, por favor.",
+            "Eu quero a bola, por favor.",
+            "A senhora pode me dar a bola, por favor?"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Decide not to talk to her.",
+          "answers": [
+            "Não vou falar com ela.",
+            "Eu não vou falar com ela."
+          ],
+          "to": "sneak"
+        }
+      ]
+    },
+    {
+      "id": "sneak",
+      "text": [
+        "Eu só quero a bola. Eu vou até ali, sem dizer nada...",
+        "— Ei! Quem está aí?",
+        "Ah, não! É ela!"
+      ],
+      "english": [
+        "I only want the ball. I go over there, without saying anything...",
+        "“Hey! Who's there?”",
+        "Oh, no! It's her!"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you only want the ball.",
+          "answers": [
+            "Eu só quero a bola.",
+            "Só quero a bola.",
+            "Só quero a bola, por favor."
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Tell her that you have to go.",
+          "answers": [
+            "Eu tenho que ir embora!",
+            "Tenho que ir embora!",
+            "Eu tenho que ir."
+          ],
+          "to": "ran"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "— A bola? Eu tenho três bolas aqui! São de vocês?",
+        "— São, sim.",
+        "— Então por que ninguém nunca quer falar comigo?"
+      ],
+      "english": [
+        "“The ball? I have three balls here! Are they yours?”",
+        "“Yes, they are.”",
+        "“Then why does nobody ever want to talk to me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her: because everyone is afraid.",
+          "answers": [
+            "Porque todo mundo tem medo, dona Dirce.",
+            "Porque todo mundo tem medo.",
+            "Todo mundo tem medo, dona Dirce."
+          ],
+          "to": "fear"
+        },
+        {
+          "english": "Tell her that you aren't afraid.",
+          "answers": [
+            "Eu não tenho medo, dona Dirce.",
+            "Eu não tenho medo.",
+            "Não tenho medo."
+          ],
+          "to": "brave"
+        }
+      ]
+    },
+    {
+      "id": "fear",
+      "text": [
+        "— Medo de mim? Mas o que foi que eu fiz?",
+        "— Nada. É que ninguém sabe quem a senhora é.",
+        "— Então eu vou te dizer uma coisa: eu também jogava bola. Eu jogava muito bem!"
+      ],
+      "english": [
+        "“Afraid of me? But what did I do?”",
+        "“Nothing. It's just that nobody knows who you are.”",
+        "“Then I'm going to tell you something: I used to play ball too. I played very well!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if she wants to play with the two of you.",
+          "answers": [
+            "A senhora quer jogar com a gente?",
+            "Quer jogar com a gente?",
+            "A senhora quer jogar bola com a gente?"
+          ],
+          "to": "play"
+        },
+        {
+          "english": "Ask her to give you the ball.",
+          "answers": [
+            "A senhora pode me dar a bola?",
+            "Eu quero a bola, por favor."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "brave",
+      "text": [
+        "— Medo? Alguém tem medo de mim? Mas o que foi que eu fiz?",
+        "— Nada. É que ninguém sabe quem a senhora é.",
+        "— Ah, é? Então você quer comer alguma coisa comigo? Ninguém nunca quer comer comigo."
+      ],
+      "english": [
+        "“Afraid? Is somebody afraid of me? But what did I do?”",
+        "“Nothing. It's just that nobody knows who you are.”",
+        "“Oh, really? Then do you want to eat something with me? Nobody ever wants to eat with me.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you do.",
+          "answers": [
+            "Quero, sim.",
+            "Sim, eu quero.",
+            "Eu quero!"
+          ],
+          "to": "eat"
+        },
+        {
+          "english": "Tell her that you only want the ball.",
+          "answers": [
+            "Eu só quero a bola.",
+            "Só quero a bola.",
+            "Só quero a bola, por favor."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "eat",
+      "text": [
+        "A dona Dirce sabe fazer de tudo, e eu quero comer tudo!",
+        "— Ei! Você está aí? Você morreu?",
+        "É o Quico, lá fora."
+      ],
+      "english": [
+        "Mrs. Dirce knows how to make everything, and I want to eat it all!",
+        "“Hey! Are you in there? Did you die?”",
+        "It's Quico, outside."
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he wants to eat with the two of you.",
+          "answers": [
+            "Quer comer com a gente?",
+            "Quico, quer comer com a gente?",
+            "Você quer comer com a gente?"
+          ],
+          "to": "eatall"
+        },
+        {
+          "english": "Tell him that you're leaving now.",
+          "answers": [
+            "Eu já vou!",
+            "Já vou!",
+            "Eu já vou sair!"
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "eatall",
+      "text": [
+        "— Comer? O quê?",
+        "O Quico ainda está com medo, mas ele também quer comer. Então ele tem que entrar!",
+        "— Dona Dirce, isso é bom demais! Tem mais?",
+        "Depois de comer, ela quer me dar uma coisa: as três bolas!",
+        "— São de vocês!",
+        "Agora a gente já está lá fora com as bolas, e o Quico não tem mais medo.",
+        "— Vamos lá de novo amanhã?",
+        "— Vamos!"
+      ],
+      "english": [
+        "“Eat? What?”",
+        "Quico is still afraid, but he wants to eat too. So he has to come in!",
+        "“Mrs. Dirce, this is so good! Is there any more?”",
+        "After eating, she wants to give me something: the three balls!",
+        "“They're yours!”",
+        "Now we're outside with the balls, and Quico isn't afraid anymore.",
+        "“Shall we go there again tomorrow?”",
+        "“Yes, let's!”"
+      ]
+    },
+    {
+      "id": "play",
+      "text": [
+        "— Eu? Com vocês? Quero!",
+        "Agora a dona Dirce está aqui fora comigo, e o Quico está com muito medo.",
+        "— Ela quer jogar com a gente, Quico!",
+        "E ela joga muito bem, melhor do que a gente!",
+        "— Dona Dirce, a senhora joga com a gente amanhã também?",
+        "É o Quico! Ele não tem mais medo dela."
+      ],
+      "english": [
+        "“Me? With you two? Yes!”",
+        "Now Mrs. Dirce is out here with me, and Quico is very afraid.",
+        "“She wants to play with us, Quico!”",
+        "And she plays very well, better than we do!",
+        "“Mrs. Dirce, will you play with us tomorrow too?”",
+        "It's Quico! He isn't afraid of her anymore."
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "— As três bolas são de vocês, está bem? E você pode entrar aqui sempre que quiser. Eu estou sempre em casa.",
+        "Agora eu estou aqui fora com o Quico e as três bolas.",
+        "— Você está bem? E ela? Como ela é?"
+      ],
+      "english": [
+        "“The three balls are yours, all right? And you can come in here whenever you want. I'm always at home.”",
+        "Now I'm out here with Quico and the three balls.",
+        "“Are you OK? And her? What's she like?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that she only wants to talk to someone.",
+          "answers": [
+            "Ela só quer falar com alguém.",
+            "Ela quer falar com alguém."
+          ],
+          "to": "back"
+        },
+        {
+          "english": "Tell him that you're not going there again.",
+          "answers": [
+            "Eu não vou lá de novo.",
+            "Não vou lá de novo.",
+            "Eu não quero ir lá de novo."
+          ],
+          "to": "cold"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "— Então vamos lá amanhã! Eu vou com você.",
+        "— Você? E o medo?",
+        "— Eu ainda tenho um pouco. Mas eu vou!",
+        "No dia seguinte, a gente está lá com a dona Dirce. Ela quer falar de tudo, e o Quico também!"
+      ],
+      "english": [
+        "“Then let's go there tomorrow! I'll go with you.”",
+        "“You? What about being afraid?”",
+        "“I still am, a little. But I'm going!”",
+        "The next day, we're there with Mrs. Dirce. She wants to talk about everything, and so does Quico!"
+      ]
+    },
+    {
+      "id": "cold",
+      "text": [
+        "— Está bem. Então vamos jogar!",
+        "Agora a gente tem três bolas, e a gente está jogando.",
+        "A dona Dirce ainda está em casa, sem ninguém para falar com ela."
+      ],
+      "english": [
+        "“All right. Then let's play!”",
+        "Now we have three balls, and we're playing.",
+        "Mrs. Dirce is still at home, with nobody to talk to her."
+      ]
+    },
+    {
+      "id": "ran",
+      "text": [
+        "Agora eu estou aqui fora de novo com o Quico, mas sem a bola.",
+        "— Ela sabe que eu estava lá! Eu não vou de novo!",
+        "— Mas a gente não tem mais bola! E agora?",
+        "Ah, não! A dona Dirce está aqui fora também! E ela está com as três bolas!",
+        "— Ei, vocês! As três bolas são de vocês, não são? Eu também jogava bola. Eu jogava muito bem!"
+      ],
+      "english": [
+        "Now I'm out here with Quico again, but without the ball.",
+        "“She knows I was there! I'm not going again!”",
+        "“But we don't have a ball anymore! Now what?”",
+        "Oh, no! Mrs. Dirce is out here too! And she has the three balls!",
+        "“Hey, you two! The three balls are yours, aren't they? I used to play ball too. I played very well!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if she wants to play with the two of you.",
+          "answers": [
+            "A senhora quer jogar com a gente?",
+            "Quer jogar com a gente?",
+            "A senhora quer jogar bola com a gente?"
+          ],
+          "to": "playout"
+        },
+        {
+          "english": "Tell her yes, they're yours.",
+          "answers": [
+            "São, sim.",
+            "Sim, são.",
+            "São."
+          ],
+          "to": "take"
+        }
+      ]
+    },
+    {
+      "id": "noball",
+      "text": [
+        "Sem bola, a gente não tem nada para fazer.",
+        "Mas a gente está aqui fora há muito tempo, e a dona Dirce já sabe. Agora ela está aqui fora também, com as três bolas!",
+        "— Ei, vocês! As três bolas são de vocês, não são? Eu também jogava bola. Eu jogava muito bem!"
+      ],
+      "english": [
+        "Without a ball, we have nothing to do.",
+        "But we've been out here for a long time, and Mrs. Dirce knows it by now. Now she's out here too, with the three balls!",
+        "“Hey, you two! The three balls are yours, aren't they? I used to play ball too. I played very well!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if she wants to play with the two of you.",
+          "answers": [
+            "A senhora quer jogar com a gente?",
+            "Quer jogar com a gente?",
+            "A senhora quer jogar bola com a gente?"
+          ],
+          "to": "playout"
+        },
+        {
+          "english": "Tell her yes, they're yours.",
+          "answers": [
+            "São, sim.",
+            "Sim, são.",
+            "São."
+          ],
+          "to": "take"
+        }
+      ]
+    },
+    {
+      "id": "playout",
+      "text": [
+        "— Eu? Com vocês? Quero!",
+        "E ela joga muito bem, melhor do que a gente!",
+        "— Dona Dirce, a senhora joga com a gente amanhã também?",
+        "É o Quico! Ele não tem mais medo dela."
+      ],
+      "english": [
+        "“Me? With you two? Yes!”",
+        "And she plays very well, better than we do!",
+        "“Mrs. Dirce, will you play with us tomorrow too?”",
+        "It's Quico! He isn't afraid of her anymore."
+      ]
+    },
+    {
+      "id": "take",
+      "text": [
+        "— Então está bem.",
+        "E ela vai para casa, sem dizer mais nada. Agora as três bolas estão com a gente.",
+        "— Sabe, Quico, eu acho que ela só queria jogar com a gente.",
+        "— É mesmo? Então amanhã a gente vai lá com a bola!",
+        "Agora o Quico só tem um pouco de medo dela, e eu também."
+      ],
+      "english": [
+        "“All right, then.”",
+        "And she goes home without saying anything else. Now we have the three balls.",
+        "“You know, Quico, I think she just wanted to play with us.”",
+        "“Really? Then tomorrow we're going over there with the ball!”",
+        "Now Quico is only a little afraid of her, and so am I."
+      ]
+    }
+  ]
+}

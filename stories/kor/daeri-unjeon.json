@@ -1,0 +1,539 @@
+{
+  "language": "kor",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "대리운전",
+  "title_english": "Driving You Home",
+  "genre": "noir",
+  "names": [
+    "태식",
+    "한강",
+    "119"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "대리운전",
+        "운전",
+        "운전했어요",
+        "운전했다",
+        "운전한",
+        "기사님"
+      ],
+      "english": "driving drunk people home in their own cars (운전: driving, 기사님: driver)"
+    },
+    {
+      "forms": [
+        "쳤어요",
+        "친"
+      ],
+      "english": "hit (with a car)"
+    },
+    {
+      "forms": [
+        "블랙박스"
+      ],
+      "english": "dashcam"
+    },
+    {
+      "forms": [
+        "병원",
+        "병원비"
+      ],
+      "english": "hospital (병원비: hospital bills)"
+    },
+    {
+      "forms": [
+        "내리지도",
+        "내려요"
+      ],
+      "english": "get out (of a car)"
+    },
+    {
+      "forms": [
+        "경찰서"
+      ],
+      "english": "police station"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "나는 밤에 대리운전을 해요. 술 때문에 운전을 못 하는 손님이 나한테 전화를 해요. 그럼 내가 손님 차를 운전해요.",
+        "오늘 밤은 비가 와요. 손님 이름은 태식이에요. 차는 아주 큰 차예요. 그런데 앞에 불이 하나 안 들어와요.",
+        "“집으로 가 주세요.” 태식 씨가 말해요. “그런데… 천천히 가 주세요.”",
+        "이제 집에 거의 다 왔어요. 그런데 태식 씨가 갑자기 말해요.",
+        "“기사님, 잠깐만요! 저 집에 못 가요!”",
+        "나는 차를 멈춰요. 태식 씨는 기분이 아주 안 좋아 보여요."
+      ],
+      "english": [
+        "At night I drive people home in their own cars. When people can’t drive because they’ve been drinking, they phone me. Then I drive their car.",
+        "Tonight it’s raining. The customer’s name is Taesik. The car is a very big one. But one of the front lights doesn’t come on.",
+        "“Take me home, please,” says Taesik. “But… please drive slowly.”",
+        "Now we’re almost there. But suddenly Taesik speaks.",
+        "“Driver, wait! I can’t go home!”",
+        "I stop the car. Taesik looks very upset."
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he can’t go home.",
+          "answers": [
+            "왜 집에 못 가요?",
+            "왜 집에 안 가요?",
+            "왜 못 가요?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Ask him what’s wrong with this car.",
+          "answers": [
+            "이 차는 왜 이래요?",
+            "차가 왜 이래요?",
+            "이 차에 무슨 일이 있어요?"
+          ],
+          "to": "car"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“우리 집 앞에 경찰이 있어요. 이 차 때문에 왔어요. 이건 우리 사장님 차예요.”",
+        "“사장님은 매일 술을 많이 마셔요. 오늘도요. 그런데 오늘은 직접 운전했어요. 저는 그 옆에 앉아 있었어요. 그리고 한강 다리에서 이 차가 어떤 남자를 쳤어요. 사장님은 차에서 내리지도 않았어요. 그냥 갔어요. 119에는 제가 전화를 했어요.”",
+        "“그 남자는 지금 어때요?”",
+        "“지금 병원에 있어요. 살 수 있을 거라고 해요. 그런데 사장님이 저한테 말했어요. ‘이 차를 타고 집에 가. 그리고 경찰한테는 네가 운전했다고 해. 그럼 네 딸 병원비는 내가 다 줄게.’ 그리고 사장님은 벌써 경찰한테 ‘태식이가 운전했어요’라고 했어요. 제 딸은 많이 아파요. 그래서 저는 ‘네’라고 했어요. 하지만 경찰이 너무 무서워요. 술 없이는 못 가요.”",
+        "태식 씨는 이제 집에 가서 경찰한테 거짓말을 해야 해요. 그럼 감옥에 갈 거예요. 그래서 집에 못 가요."
+      ],
+      "english": [
+        "“The police are outside my house. They’re here because of this car. It’s my boss’s car.”",
+        "“My boss drinks a lot every day. Today too. But today he drove himself. I was sitting next to him. And on the Han River bridge this car hit a man. My boss didn’t even get out of the car. He just drove on. I was the one who called 119 (emergency).”",
+        "“How is the man now?”",
+        "“He’s in the hospital now. They say he’s going to live. But my boss said to me, ‘Take this car and go home. And tell the police that you were driving. Then I’ll pay for all of your daughter’s hospital bills.’ And he’s already told the police, ‘Taesik was driving.’ My daughter is very ill. So I said yes. But I’m so scared of the police. I can’t go there without a drink.”",
+        "Now Taesik has to go home and lie to the police. Then he’ll go to prison. That’s why he can’t go home."
+      ],
+      "choices": [
+        {
+          "english": "Tell him to tell the police everything.",
+          "answers": [
+            "경찰한테 다 말해요.",
+            "경찰한테 가서 다 말해요.",
+            "경찰한테 다 말해야 해요."
+          ],
+          "to": "police"
+        },
+        {
+          "english": "Ask him if this car has a dashcam.",
+          "answers": [
+            "이 차에 블랙박스 있어요?",
+            "블랙박스 있어요?",
+            "이 차에 블랙박스가 있어요?"
+          ],
+          "to": "box"
+        },
+        {
+          "english": "Tell him you still have to take him home.",
+          "answers": [
+            "그래도 집에 가야 해요.",
+            "그래도 집으로 갈게요.",
+            "그래도 집으로 가야 해요."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "car",
+      "text": [
+        "“사고가 있었어요. 이건 우리 사장님 차예요. 그리고 이 사고 때문에 지금 우리 집 앞에 경찰이 있어요.”",
+        "“사장님은 매일 술을 많이 마셔요. 오늘도요. 그런데 오늘은 직접 운전했어요. 저는 그 옆에 앉아 있었어요. 그리고 한강 다리에서 이 차가 어떤 남자를 쳤어요. 사장님은 차에서 내리지도 않았어요. 그냥 갔어요. 119에는 제가 전화를 했어요.”",
+        "“그 남자는 지금 어때요?”",
+        "“지금 병원에 있어요. 살 수 있을 거라고 해요. 그런데 사장님이 저한테 말했어요. ‘이 차를 타고 집에 가. 그리고 경찰한테는 네가 운전했다고 해. 그럼 네 딸 병원비는 내가 다 줄게.’ 그리고 사장님은 벌써 경찰한테 ‘태식이가 운전했어요’라고 했어요. 제 딸은 많이 아파요. 그래서 저는 ‘네’라고 했어요. 하지만 경찰이 너무 무서워요. 술 없이는 못 가요.”",
+        "태식 씨는 이제 집에 가서 경찰한테 거짓말을 해야 해요. 그럼 감옥에 갈 거예요. 그래서 집에 못 가요."
+      ],
+      "english": [
+        "“There was an accident. This is my boss’s car. And because of this accident, the police are outside my house now.”",
+        "“My boss drinks a lot every day. Today too. But today he drove himself. I was sitting next to him. And on the Han River bridge this car hit a man. My boss didn’t even get out of the car. He just drove on. I was the one who called 119 (emergency).”",
+        "“How is the man now?”",
+        "“He’s in the hospital now. They say he’s going to live. But my boss said to me, ‘Take this car and go home. And tell the police that you were driving. Then I’ll pay for all of your daughter’s hospital bills.’ And he’s already told the police, ‘Taesik was driving.’ My daughter is very ill. So I said yes. But I’m so scared of the police. I can’t go there without a drink.”",
+        "Now Taesik has to go home and lie to the police. Then he’ll go to prison. That’s why he can’t go home."
+      ],
+      "choices": [
+        {
+          "english": "Tell him to tell the police everything.",
+          "answers": [
+            "경찰한테 다 말해요.",
+            "경찰한테 가서 다 말해요.",
+            "경찰한테 다 말해야 해요."
+          ],
+          "to": "police"
+        },
+        {
+          "english": "Ask him if this car has a dashcam.",
+          "answers": [
+            "이 차에 블랙박스 있어요?",
+            "블랙박스 있어요?",
+            "이 차에 블랙박스가 있어요?"
+          ],
+          "to": "box"
+        },
+        {
+          "english": "Tell him you still have to take him home.",
+          "answers": [
+            "그래도 집에 가야 해요.",
+            "그래도 집으로 갈게요.",
+            "그래도 집으로 가야 해요."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "police",
+      "text": [
+        "“경찰이 왜 제 말을 믿어요? 사장님은 돈도 많아요. 아는 사람도 많아요. 저는 아무것도 없어요.”",
+        "태식 씨 말이 맞아요. 경찰한테 뭔가 보여 줘야 해요."
+      ],
+      "english": [
+        "“Why would the police believe me? My boss has a lot of money, and he knows a lot of people. I have nothing.”",
+        "Taesik is right. We have to show the police something."
+      ],
+      "choices": [
+        {
+          "english": "Ask him if this car has a dashcam.",
+          "answers": [
+            "이 차에 블랙박스 있어요?",
+            "블랙박스 있어요?",
+            "이 차에 블랙박스가 있어요?"
+          ],
+          "to": "box"
+        },
+        {
+          "english": "Say all right, then you’ll take him home.",
+          "answers": [
+            "그럼 집으로 갈게요.",
+            "알았어요. 집으로 갈게요.",
+            "그럼 집에 가요."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "box",
+      "text": [
+        "“블랙박스요? 네, 저기 있어요… 아! 저건 차 안도 다 나와요! 그럼 저 안에 다 있어요! 사장님 얼굴도, 사장님 목소리도 다 있어요!”",
+        "그때 사장님이 태식 씨한테 전화를 해요. 나도 사장님 목소리를 다 들을 수 있어요.",
+        "“태식아, 아직 집에 안 갔어? 누가 운전하고 있어?”",
+        "“대리운전 기사님이요…”",
+        "“그래? 기사님, 나는 그 차를 잘 몰라요. 운전은 항상 태식이가 했어요. 그 차에 블랙박스가 있으면 우리 집으로 가져와요. 우리 집은 한강 다리 바로 앞에 있어요. 제일 큰 집이에요. 돈은 아주 많이 줄게요.”",
+        "나는 돈이 별로 없어요. 그래서 매일 밤에 이 일을 해요. 태식 씨가 나를 봐요."
+      ],
+      "english": [
+        "“A dashcam? Yes, it’s there… Oh! That one sees the inside of the car too! Then it’s all in there! My boss’s face, my boss’s voice, everything!”",
+        "Just then the boss phones Taesik. I can hear everything the boss says too.",
+        "“Taesik, aren’t you home yet? Who’s driving?”",
+        "“The driver who’s taking me home…”",
+        "“Oh? Driver, I don’t know that car well. It was always Taesik who drove. If there’s a dashcam in that car, bring it to my house. My house is right by the Han River bridge. It’s the biggest one. I’ll give you a lot of money.”",
+        "I don’t have much money. That’s why I do this job every night. Taesik looks at me."
+      ],
+      "choices": [
+        {
+          "english": "Tell the boss OK, you’re coming.",
+          "answers": [
+            "네, 지금 갈게요.",
+            "좋아요, 갈게요.",
+            "네, 갈게요."
+          ],
+          "to": "yes"
+        },
+        {
+          "english": "Tell the boss no, you don’t need his money.",
+          "answers": [
+            "아니요, 돈은 필요 없어요.",
+            "싫어요. 돈은 필요 없어요.",
+            "돈은 필요 없어요."
+          ],
+          "to": "no"
+        },
+        {
+          "english": "Tell the boss that there’s no dashcam here.",
+          "answers": [
+            "여기 블랙박스 없어요.",
+            "블랙박스는 없어요.",
+            "이 차에 블랙박스 없어요."
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "“필요 없어요? 그럼 둘 다 조심해요.” 이제 사장님 목소리가 안 나와요.",
+        "“고마워요, 기사님.” 태식 씨가 말해요. “이제 저도 거짓말 안 할게요. 그런데 병원에 있는 그 남자 생각이 계속 나요. 우리 어디로 가요?”"
+      ],
+      "english": [
+        "“You don’t need it? Then you’d both better be careful.” Then his voice is gone.",
+        "“Thank you, driver,” says Taesik. “I’m not going to lie any more either. But I keep thinking about that man in the hospital. Where do we go?”"
+      ],
+      "choices": [
+        {
+          "english": "Say you’re going to the police station.",
+          "answers": [
+            "경찰서로 가요.",
+            "지금 경찰서로 가요.",
+            "우리 경찰서로 가요."
+          ],
+          "to": "e_police"
+        },
+        {
+          "english": "Say you’re going to the hospital first.",
+          "answers": [
+            "먼저 병원에 가요.",
+            "병원에 먼저 가요.",
+            "먼저 병원으로 가요."
+          ],
+          "to": "e_hosp"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "“없어요? 태식아, 정말이야?”",
+        "태식 씨가 나를 봐요. “네, 사장님. 없어요.”",
+        "“그럼 됐어. 빨리 집에 가. 경찰이 기다려.” 이제 사장님 목소리가 안 나와요.",
+        "“왜 없다고 했어요?” 태식 씨가 말해요.",
+        "“이제 사장님은 걱정 안 할 거예요. 그럼 아무도 우리한테 안 올 거예요.”",
+        "“고마워요, 기사님. 이게 제 마지막 거짓말이에요. 그런데 병원에 있는 그 남자 생각이 계속 나요. 이제 어디로 가요?”"
+      ],
+      "english": [
+        "“There isn’t one? Taesik, is that true?”",
+        "Taesik looks at me. “Yes, sir. There isn’t one.”",
+        "“Then never mind. Hurry home. The police are waiting.” Then his voice is gone.",
+        "“Why did you say there wasn’t one?” says Taesik.",
+        "“Now your boss won’t worry. So nobody will follow us.”",
+        "“Thank you, driver. That was my last lie. But I keep thinking about that man in the hospital. Where do we go now?”"
+      ],
+      "choices": [
+        {
+          "english": "Say you’re going to the police station.",
+          "answers": [
+            "경찰서로 가요.",
+            "지금 경찰서로 가요.",
+            "우리 경찰서로 가요."
+          ],
+          "to": "e_police"
+        },
+        {
+          "english": "Say you’re going to the hospital first.",
+          "answers": [
+            "먼저 병원에 가요.",
+            "병원에 먼저 가요.",
+            "먼저 병원으로 가요."
+          ],
+          "to": "e_hosp"
+        }
+      ]
+    },
+    {
+      "id": "yes",
+      "text": [
+        "“안 돼요, 기사님!” 태식 씨가 말해요. “블랙박스가 없으면, 저는 감옥에 가야 해요!”",
+        "하지만 나는 사장님 집으로 가요. 태식 씨는 이제 아무 말도 안 해요.",
+        "사장님이 큰 집 앞에 나와 있어요. 손에 돈을 들고 있어요. 정말 많은 돈이에요.",
+        "“기사님, 고마워요. 블랙박스는요?”"
+      ],
+      "english": [
+        "“No, driver!” says Taesik. “Without the dashcam, I’ll have to go to prison!”",
+        "But I drive to the boss’s house. Taesik doesn’t say anything more.",
+        "The boss is standing outside a big house. He’s holding money in his hand. It’s really a lot of money.",
+        "“Thank you, driver. Where’s the dashcam?”"
+      ],
+      "choices": [
+        {
+          "english": "Give him the dashcam.",
+          "answers": [
+            "블랙박스 여기 있어요.",
+            "여기 있어요.",
+            "네, 여기 있어요."
+          ],
+          "to": "e_money"
+        },
+        {
+          "english": "Refuse: you’re both going to the police station.",
+          "answers": [
+            "싫어요. 우리는 경찰서로 가요.",
+            "안 돼요. 우리는 경찰서로 가요.",
+            "싫어요. 경찰서로 가요."
+          ],
+          "to": "e_police2"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "태식 씨는 이제 아무 말도 안 해요. 집 앞에는 경찰이 있어요.",
+        "“이 차 때문에 왔어요. 누가 운전했어요?” 경찰이 말해요.",
+        "태식 씨가 천천히 말해요. “제가… 제가 운전했어요.”",
+        "집에서 아이가 나와요. 태식 씨 딸이에요. “아빠, 어디 가?”",
+        "나는 차 안을 봐요. 차 안에 블랙박스가 있어요. 그런데 경찰은 차 안을 안 봐요. 태식 씨 말을 믿어요."
+      ],
+      "english": [
+        "Taesik says nothing more. The police are outside his house.",
+        "“We’re here about this car. Who was driving?” says the police officer.",
+        "Taesik speaks slowly. “I… I was driving.”",
+        "A child comes out of the house. It’s Taesik’s daughter. “Daddy, where are you going?”",
+        "I look inside the car. There’s a dashcam in the car. But the police don’t look inside. They believe Taesik."
+      ],
+      "choices": [
+        {
+          "english": "Tell the police to look at the dashcam.",
+          "answers": [
+            "블랙박스를 보세요.",
+            "이 차 블랙박스를 보세요.",
+            "블랙박스 좀 보세요."
+          ],
+          "to": "e_tell"
+        },
+        {
+          "english": "Say only that you’re going home.",
+          "answers": [
+            "저는 이제 집에 갈게요.",
+            "저는 집에 갈게요.",
+            "저는 그냥 갈게요."
+          ],
+          "to": "e_silent"
+        }
+      ]
+    },
+    {
+      "id": "e_police",
+      "text": [
+        "우리는 바로 경찰서로 가요. 경찰이 블랙박스를 봐요. 사장님이 운전하고 있어요. 그리고 목소리가 나와요.",
+        "‘사장님, 멈춰요! 사람이에요!’",
+        "‘조용히 해! 아무도 못 봤어!’",
+        "경찰은 바로 사장님 집으로 가요.",
+        "“저도 바로 말 안 했어요. 정말 죄송합니다.” 태식 씨가 경찰한테 말해요.",
+        "이제 사장님은 감옥에 있어요. 그리고 어느 날 밤에 나는 길에서 태식 씨를 봤어요. 태식 씨가 손님 차에서 내려요.",
+        "“기사님! 저도 이제 대리운전을 해요!” 태식 씨가 말해요. “병원에도 다 말했어요. 병원에서는 딸 병원비를 천천히 달라고 했어요. 그래서 이제 사장님 돈은 필요 없어요.”"
+      ],
+      "english": [
+        "We go straight to the police station. The police look at the dashcam. The boss is driving. And there are voices.",
+        "‘Sir, stop! That’s a person!’",
+        "‘Be quiet! Nobody saw!’",
+        "The police go straight to the boss’s house.",
+        "“I didn’t tell you right away either. I’m very sorry,” Taesik says to the police.",
+        "Now the boss is in prison. And one night I saw Taesik on the street. He’s getting out of a customer’s car.",
+        "“Driver! I drive people home too now!” says Taesik. “I told the hospital everything too. They said I can pay my daughter’s bills slowly. So I don’t need my boss’s money any more.”"
+      ]
+    },
+    {
+      "id": "e_police2",
+      "text": [
+        "나는 바로 다시 운전해요. “안 돼! 그건 내 차야!” 사장님이 말해요. 하지만 사장님은 우리를 못 따라와요. 우리가 사장님 차를 타고 있어요!",
+        "한강 다리에서 우리한테 전화가 와요. 사장님이에요. “태식아, 차를 가지고 다시 와! 둘 다 돈을 더 줄게!”",
+        "“네, 사장님. 집 앞에서 기다려 주세요.” 태식 씨가 말해요. 사장님은 그 말을 믿어요. 태식 씨는 항상 사장님 말을 잘 들었어요. 하지만 오늘은 아니에요.",
+        "우리는 경찰서에 가서 블랙박스를 줘요. 태식 씨는 다 말해요. 경찰은 바로 사장님 집으로 가요. 그리고 나중에 우리한테 다 얘기해 줘요.",
+        "사장님은 아직도 집 앞에서 우리를 기다려요. 손에는 아직도 그 돈을 들고 있어요. “이 돈을 다 줄게요!” 하지만 경찰도 그 돈은 필요 없어요. 경찰은 사장님을 데리고 가요.",
+        "벌써 아침이에요. 이제 비가 안 와요. 그런데 큰 차는 경찰한테 있어요. 그래서 경찰이 우리를 집으로 데리고 가요. 오늘은 나도 뒤에 앉아요.",
+        "“기사님, 사장님의 그 많은 돈, 정말 필요 없어요?” 태식 씨가 말해요.",
+        "“네. 대리운전 돈만 주세요.”",
+        "태식 씨가 나한테 돈을 줘요. “딸 병원비는 다른 방법을 찾아야 해요.” 태식 씨가 말해요. “하지만 저는 감옥에 안 가요. 이제 집에 가서 딸하고 같이 아침을 먹고 싶어요.”"
+      ],
+      "english": [
+        "I drive off again right away. “No! That’s my car!” says the boss. But he can’t follow us. We’re in his car!",
+        "On the Han River bridge we get a call. It’s the boss. “Taesik, come back with the car! I’ll give you both more money!”",
+        "“Yes, sir. Please wait outside your house,” says Taesik. The boss believes him. Taesik has always done what the boss said. But not today.",
+        "We go to the police station and hand over the dashcam. Taesik tells them everything. The police go straight to the boss’s house. And afterwards they tell us all about it.",
+        "The boss is still waiting for us outside his house. He’s still holding that money in his hand. “I’ll give you all of this money!” But the police don’t need it either. They take the boss away.",
+        "It’s already morning. It isn’t raining any more. But the police have the big car. So a police officer takes us home. Today I sit in the back too.",
+        "“Driver, all that money of my boss’s, you really don’t need it?” says Taesik.",
+        "“No. Just pay me for the driving.”",
+        "Taesik pays me. “I have to find another way to pay my daughter’s hospital bills,” says Taesik. “But I’m not going to prison. Now I want to go home and have breakfast with my daughter.”"
+      ]
+    },
+    {
+      "id": "e_hosp",
+      "text": [
+        "우리는 병원에 가서 이 차가 친 남자를 만나요. 많이 아파 보여요. 그래도 말은 할 수 있어요. 태식 씨가 먼저 말해요.",
+        "“정말 죄송합니다. 저도 그 차에 있었어요. 그런데 아무것도 안 했어요.”",
+        "“나는 운전한 사람 얼굴을 봤어요. 다른 사람이었어요. 그런데 누가 119에 전화했어요?”",
+        "“제가 했어요.”",
+        "“그래요? 그 전화 덕분에 나는 지금 살아 있어요. 고마워요.”",
+        "태식 씨는 이제 안 무서워요. 직접 경찰한테 전화를 해요. 경찰이 병원으로 와요. 우리는 경찰한테 블랙박스를 줘요.",
+        "이제 사장님은 감옥에 있어요. 그리고 태식 씨는 이 병원에서 일해요. 그래서 딸 병원비도 걱정 없어요. 태식 씨는 그 남자도 자주 만나서 얘기를 해요."
+      ],
+      "english": [
+        "We go to the hospital and see the man this car hit. He looks badly hurt. But he can talk. Taesik speaks first.",
+        "“I’m so sorry. I was in that car too. But I didn’t do anything.”",
+        "“I saw the driver’s face. It was someone else. But who called 119?”",
+        "“I did.”",
+        "“You did? Thanks to that phone call, I’m alive now. Thank you.”",
+        "Taesik isn’t scared any more. He phones the police himself. The police come to the hospital. We give them the dashcam.",
+        "Now the boss is in prison. And Taesik works at this hospital. So he doesn’t have to worry about his daughter’s hospital bills. He often sees that man too, and they talk."
+      ]
+    },
+    {
+      "id": "e_tell",
+      "text": [
+        "경찰이 블랙박스를 봐요. 사장님이 운전하고 있어요. 태식 씨는 그 옆에 앉아 있어요.",
+        "“태식 씨가 운전한 게 아니네요. 왜 거짓말을 했어요?” 경찰이 말해요.",
+        "“딸 때문에요. 딸이 많이 아파요. 그런데 저는 병원비가 없어요. 정말 죄송합니다.”",
+        "“병원에는 제가 얘기할게요. 다른 방법이 있을 거예요. 내일 우리한테 와서 다 말해 주세요. 오늘은 딸 옆에 있어 주세요. 우리는 지금 사장님을 만나야 해요.”",
+        "딸이 태식 씨 손을 잡아요. “아빠, 이제 안 가?”",
+        "“응, 안 가.” 태식 씨가 말해요. 그리고 나한테 돈을 줘요. “기사님, 정말 고마워요.”",
+        "“아니에요. 자, 손님, 집에 다 왔어요.”"
+      ],
+      "english": [
+        "The police look at the dashcam. The boss is driving. Taesik is sitting next to him.",
+        "“So it wasn’t you driving. Why did you lie?” says the police officer.",
+        "“Because of my daughter. She’s very ill. And I have no money for the hospital. I’m very sorry.”",
+        "“I’ll talk to the hospital. There’ll be another way. Come to us tomorrow and tell us everything. Tonight, stay with your daughter. We have to go and see your boss now.”",
+        "His daughter takes Taesik’s hand. “Daddy, so you’re not going?”",
+        "“No, I’m not going,” says Taesik. And he gives me my money. “Driver, thank you so much.”",
+        "“Don’t mention it. Well, sir, you’re home.”"
+      ]
+    },
+    {
+      "id": "e_money",
+      "text": [
+        "사장님은 블랙박스를 가방에 넣어요. 이제 그건 아무도 못 봐요. 태식 씨는 혼자 집으로 가요. 그리고 경찰한테 ‘제가 운전했어요’라고 말해요.",
+        "이제 태식 씨는 감옥에 있어요. 나는 이제 돈이 많아요. 하지만 아직도 밤에 일을 해요. 집에 있으면, 계속 태식 씨 생각이 나요.",
+        "어느 날 밤에 손님이 전화를 해요. 아주 큰 차예요. 새 차예요. 손님은… 그 사장님이에요!",
+        "“아, 그 기사님! 집으로 가요.” 사장님이 뒤에 앉아요.",
+        "한강 다리에서 사장님이 말해요. “태식이는 말을 참 잘 들어. 우리 기사님도 그렇지?”",
+        "나는 아무 말도 못 해요. 사장님 돈은 아직도 우리 집에 있어요."
+      ],
+      "english": [
+        "The boss puts the dashcam in his bag. Now nobody will ever see it. Taesik goes home alone. And he tells the police, ‘I was driving.’",
+        "Now Taesik is in prison. I have a lot of money. But I still work at night. When I’m at home, I keep thinking of Taesik.",
+        "One night a customer phones. It’s a very big car. A new one. The customer is… that boss!",
+        "“Ah, it’s that driver! Take me home.” The boss sits in the back.",
+        "On the Han River bridge the boss says, “Taesik does just what he’s told. And so do you, driver, don’t you?”",
+        "I can’t say anything. The boss’s money is still at my house."
+      ]
+    },
+    {
+      "id": "e_silent",
+      "text": [
+        "경찰이 태식 씨를 데리고 가요. 나는 그냥 집에 가요. 나는 대리운전만 해요. 손님 일은 내 일이 아니에요.",
+        "이제 태식 씨는 감옥에 있어요. 어느 날 밤에 나는 다른 손님하고 다시 그 집 앞에 왔어요. 태식 씨 딸이 엄마하고 집 앞에 나와 있어요.",
+        "“왜 여기 있어?” 내가 말해요.",
+        "“아빠를 기다려요. 아빠는 나쁜 사람이 아니에요. 진짜로 아빠가 운전했어요?”",
+        "나는 다 알아요. 블랙박스가 있었어요. 그런데 그날 나는 아무 말도 안 했어요.",
+        "그리고 오늘도 나는 아무 말도 못 해요."
+      ],
+      "english": [
+        "The police take Taesik away. I just go home. I only drive people home. A customer’s business isn’t my business.",
+        "Now Taesik is in prison. One night I came back to that house, with another customer. Taesik’s daughter is outside with her mother.",
+        "“Why are you out here?” I say.",
+        "“I’m waiting for Daddy. Daddy isn’t a bad person. Was it really Daddy who was driving?”",
+        "I know everything. There was a dashcam. But that day I said nothing.",
+        "And today, too, I can’t say anything."
+      ]
+    }
+  ]
+}

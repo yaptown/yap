@@ -1,0 +1,357 @@
+{
+  "language": "zho-hans",
+  "grams": 200,
+  "choice_grams": 200,
+  "title": "钥匙呢？",
+  "title_english": "Where Are My Keys?",
+  "genre": "family comedy",
+  "names": [
+    "阿强"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "钥匙"
+      ],
+      "english": "key"
+    },
+    {
+      "forms": [
+        "包"
+      ],
+      "english": "bag"
+    },
+    {
+      "forms": [
+        "找",
+        "找到",
+        "找不到"
+      ],
+      "english": "to look for"
+    },
+    {
+      "forms": [
+        "放",
+        "放好"
+      ],
+      "english": "to put away"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "这里就我和阿强两个人。阿强是个好人，我很喜欢他。但是他喜欢把我的钱放好，把我的包也放好，然后我就什么都找不到了。",
+        "“阿强，我现在就要去看医生。我的钥匙呢？”",
+        "“你找不到钥匙了吗？我来找！”"
+      ],
+      "english": [
+        "It's just the two of us here, Ah Qiang and me. Ah Qiang is a good person, and I like him very much. But he likes to put my money away, and my bag too, and then I can't find anything.",
+        "“Ah Qiang, I have to go to the doctor right now. Where are my keys?”",
+        "“You can't find your keys? I'll look for them!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to look in your bag.",
+          "answers": [
+            "看看我的包。",
+            "你看看我的包里。",
+            "看看我包里有没有。"
+          ],
+          "to": "money"
+        },
+        {
+          "english": "Tell him you'll look for them yourself.",
+          "answers": [
+            "我自己找。",
+            "我自己来找。",
+            "我想自己找。"
+          ],
+          "to": "self"
+        },
+        {
+          "english": "Ask him if he put the keys away.",
+          "answers": [
+            "是不是你把钥匙放好了？",
+            "是你把钥匙放好了吗？",
+            "是不是你放的？"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "text": [
+        "阿强看了看我包里。",
+        "“找到了！”",
+        "“真的吗？”",
+        "“真的！你看，这是你的钱！”",
+        "“那是我的钱，我知道。钥匙呢？”",
+        "“没有钥匙。”"
+      ],
+      "english": [
+        "Ah Qiang looks in my bag.",
+        "“I've got it!”",
+        "“Really?”",
+        "“Really! Look, this is your money!”",
+        "“That's my money, I know. What about the keys?”",
+        "“No keys.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he put the keys away.",
+          "answers": [
+            "是不是你把钥匙放好了？",
+            "是你把钥匙放好了吗？",
+            "是不是你放的？"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Tell him to give you his keys.",
+          "answers": [
+            "把你的钥匙给我。",
+            "把你的钥匙给我吧。",
+            "给我你的钥匙。"
+          ],
+          "to": "his"
+        },
+        {
+          "english": "Tell him you're going without the keys.",
+          "answers": [
+            "没有钥匙我也要去。",
+            "没有钥匙我也去。"
+          ],
+          "to": "go"
+        }
+      ]
+    },
+    {
+      "id": "self",
+      "text": [
+        "我看了看包里。有钱，但是没有钥匙。",
+        "“你吃了吗？”阿强说。",
+        "“没有。我在找钥匙！”",
+        "“不吃不好，医生也会这样说。快来吃吧！”"
+      ],
+      "english": [
+        "I look in my bag. There's money, but no keys.",
+        "“Have you eaten?” says Ah Qiang.",
+        "“No. I'm looking for my keys!”",
+        "“It's not good not to eat, the doctor will say so too. Come and eat!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you'll eat.",
+          "answers": [
+            "好，我吃。",
+            "好吧，我吃。",
+            "好的，我吃。"
+          ],
+          "to": "eat"
+        },
+        {
+          "english": "Ask him if he put the keys away.",
+          "answers": [
+            "是不是你把钥匙放好了？",
+            "是你把钥匙放好了吗？",
+            "是不是你放的？"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Tell him you're going without the keys.",
+          "answers": [
+            "没有钥匙我也要去。",
+            "没有钥匙我也去。"
+          ],
+          "to": "go"
+        }
+      ]
+    },
+    {
+      "id": "eat",
+      "text": [
+        "我很快就吃好了。",
+        "“很好！”阿强说，“现在你能去看医生了。”",
+        "“不能去啊，我还没有钥匙呢！”"
+      ],
+      "english": [
+        "I finish eating quickly.",
+        "“Very good!” says Ah Qiang. “Now you can go to the doctor.”",
+        "“No, I can't. I still don't have my keys!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he put the keys away.",
+          "answers": [
+            "是不是你把钥匙放好了？",
+            "是你把钥匙放好了吗？",
+            "是不是你放的？"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Tell him to give you his keys.",
+          "answers": [
+            "把你的钥匙给我。",
+            "把你的钥匙给我吧。",
+            "给我你的钥匙。"
+          ],
+          "to": "his"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "“我？我没有……啊，是我！是我放的！”",
+        "“那我的钥匙呢？”",
+        "“在我的包里！”",
+        "“为什么在你的包里？”",
+        "“你今天要去看医生，不能没有钥匙。所以我把它放好了。”"
+      ],
+      "english": [
+        "“Me? I didn't… Oh, it was me! I put them away!”",
+        "“So where are my keys?”",
+        "“In my bag!”",
+        "“Why are they in your bag?”",
+        "“You have to go to the doctor today, and you can't be without your keys. So I put them away.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him not to put your keys in his bag anymore.",
+          "answers": [
+            "别把我的钥匙放在你的包里了。",
+            "不要把我的钥匙放在你的包里了。",
+            "别把钥匙放你包里了。"
+          ],
+          "to": "stop"
+        },
+        {
+          "english": "Tell him to come with you.",
+          "answers": [
+            "你跟我去吧。",
+            "你也去吧。",
+            "你也来吧。"
+          ],
+          "to": "with"
+        },
+        {
+          "english": "Tell him he's really nice.",
+          "answers": [
+            "你真好。",
+            "你真好！",
+            "你真是个好人。"
+          ],
+          "to": "nice"
+        }
+      ]
+    },
+    {
+      "id": "his",
+      "text": [
+        "“好，我的钥匙在我的包里。”",
+        "阿强看了看自己包里。",
+        "“啊，你的钥匙也在这里！是我放的！”",
+        "“为什么在你的包里？”",
+        "“你今天要去看医生，不能没有钥匙。所以我把它放好了。”"
+      ],
+      "english": [
+        "“OK, my keys are in my bag.”",
+        "Ah Qiang looks in his own bag.",
+        "“Oh, your keys are here too! I put them there!”",
+        "“Why are they in your bag?”",
+        "“You have to go to the doctor today, and you can't be without your keys. So I put them away.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him not to put your keys in his bag anymore.",
+          "answers": [
+            "别把我的钥匙放在你的包里了。",
+            "不要把我的钥匙放在你的包里了。",
+            "别把钥匙放你包里了。"
+          ],
+          "to": "stop"
+        },
+        {
+          "english": "Tell him to come with you.",
+          "answers": [
+            "你跟我去吧。",
+            "你也去吧。",
+            "你也来吧。"
+          ],
+          "to": "with"
+        },
+        {
+          "english": "Tell him he's really nice.",
+          "answers": [
+            "你真好。",
+            "你真好！",
+            "你真是个好人。"
+          ],
+          "to": "nice"
+        }
+      ]
+    },
+    {
+      "id": "stop",
+      "text": [
+        "“好，我不放了。”",
+        "他把钥匙给我，我就去看医生了。",
+        "我回来的时候，阿强说：“你不在的时候，我什么都没放！”"
+      ],
+      "english": [
+        "“OK, I won't anymore.”",
+        "He gives me the keys, and I go to the doctor.",
+        "When I come back, Ah Qiang says: “While you were gone, I didn't put anything away!”"
+      ]
+    },
+    {
+      "id": "with",
+      "text": [
+        "“好啊！我也想去！”",
+        "他把钥匙给我，我们就走了。",
+        "“你看，”阿强说，“我有钥匙，你也有钥匙。这样很好！”"
+      ],
+      "english": [
+        "“Sure! I want to go too!”",
+        "He gives me the keys, and off we go.",
+        "“Look,” says Ah Qiang, “I have my keys, and you have your keys. That's great!”"
+      ]
+    },
+    {
+      "id": "nice",
+      "text": [
+        "“真的吗？你喜欢这样？那我把你的包也放好！”",
+        "他把钥匙给我，然后就去放我的包了。",
+        "“阿强，我现在就要走了！我的包呢？”",
+        "“在……啊，我也不知道了。”",
+        "现在我有钥匙了，但是我们两个人都在找我的包。"
+      ],
+      "english": [
+        "“Really? You like it? Then I'll put your bag away too!”",
+        "He gives me the keys, and then he goes to put my bag away.",
+        "“Ah Qiang, I have to go right now! Where's my bag?”",
+        "“It's in… Oh, now I don't know either.”",
+        "Now I have my keys, but the two of us are looking for my bag."
+      ]
+    },
+    {
+      "id": "go",
+      "text": [
+        "我去看了医生，然后就回来了。",
+        "“我找到了！”阿强说，“你的钥匙在我的包里！”",
+        "“为什么在你的包里？”",
+        "“啊……是我放的。”"
+      ],
+      "english": [
+        "I go to the doctor, and then I come back.",
+        "“I found them!” says Ah Qiang. “Your keys are in my bag!”",
+        "“Why are they in your bag?”",
+        "“Oh… I put them there.”"
+      ]
+    }
+  ]
+}

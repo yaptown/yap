@@ -1,0 +1,424 @@
+{
+  "language": "zho-hans",
+  "grams": 4000,
+  "choice_grams": 2000,
+  "title": "女主不同意",
+  "title_english": "The Heroine Says No",
+  "genre": "metafiction",
+  "names": [
+    "苏晚晚",
+    "晚晚",
+    "顾北"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "女主"
+      ],
+      "english": "heroine (of a story)"
+    },
+    {
+      "forms": [
+        "婚礼"
+      ],
+      "english": "wedding"
+    },
+    {
+      "forms": [
+        "章"
+      ],
+      "english": "chapter"
+    },
+    {
+      "forms": [
+        "读者"
+      ],
+      "english": "reader"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "我写爱情故事，每天写一章，读者都在手机上看。",
+        "女主叫苏晚晚，是个没有钱的女孩。她爱上了顾北。顾北又帅又有钱，可是对她很不好。他不听她说话，还不让她出去工作。读者都很喜欢顾北，我也不知道为什么。",
+        "明天那一章，我已经写好了：顾北送给晚晚一个很大的房子，晚晚原谅了他，他们结婚了。读者等这个婚礼，已经等了很久。",
+        "晚上，我刚想睡觉，突然收到一条消息：",
+        "“你好，我是苏晚晚。明天那一章我看了。我不同意。”"
+      ],
+      "english": [
+        "I write a love story, one chapter a day, and my readers read it on their phones.",
+        "The heroine is called Su Wanwan, a girl with no money. She's in love with Gu Bei. Gu Bei is handsome and rich, but he treats her very badly. He doesn't listen to her, and he won't let her go out to work. The readers all love Gu Bei. I don't know why either.",
+        "Tomorrow's chapter is already written: Gu Bei gives Wanwan a big house, Wanwan forgives him, and they get married. The readers have been waiting for this wedding for a long time.",
+        "At night, just as I'm about to go to bed, I suddenly get a message:",
+        "“Hello, this is Su Wanwan. I've read tomorrow's chapter. I don't agree to it.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if she's really Su Wanwan.",
+          "answers": [
+            "你真的是苏晚晚吗？",
+            "你真是苏晚晚？",
+            "你是苏晚晚吗？"
+          ],
+          "to": "proof"
+        },
+        {
+          "english": "Ask her why she doesn't agree.",
+          "answers": [
+            "你为什么不同意？",
+            "为什么不同意？",
+            "你怎么不同意？"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "proof",
+      "text": [
+        "“是我，”她回，“明天那一章，除了你，还没有人看过。你想让我说：‘谢谢你的房子，我原谅你了。’对不对？”",
+        "她说得对。这些话我刚刚写好，还没给别人看过。",
+        "“真的是你！”我说。",
+        "“当然是我。第一章里，我还是大学生，想当医生。现在，你每天都让我哭！”"
+      ],
+      "english": [
+        "“It's me,” she replies. “Nobody except you has seen tomorrow's chapter yet. You want me to say, ‘Thank you for the house. I forgive you.’ Right?”",
+        "She's right. I've only just written those words, and I haven't shown them to anyone yet.",
+        "“It really is you!” I say.",
+        "“Of course it's me. In chapter one I was still a university student, and I wanted to be a doctor. Now you make me cry every day!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why she doesn't agree.",
+          "answers": [
+            "你为什么不同意？",
+            "为什么不同意？",
+            "你怎么不同意？"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell her that the readers want to see the wedding.",
+          "answers": [
+            "读者想看你们结婚。",
+            "读者都想看你们结婚。",
+            "可是读者想看你结婚。"
+          ],
+          "to": "readers"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“因为顾北从来没问过我想要什么，”她说，“他给我买衣服，买车，买房子，可是他一次都没有问过我。”",
+        "“你也没有问过，”她又说，“第一章里，我在上大学，想当医生。第三章，我认识了顾北。从那天开始，我再也没有去过大学。”",
+        "我打开第一章看了看。是真的，我完全忘了。"
+      ],
+      "english": [
+        "“Because Gu Bei has never asked me what I want,” she says. “He buys me clothes, he buys me cars, he buys me a house, but he hasn't asked me even once.”",
+        "“You haven't asked either,” she goes on. “In chapter one, I was at university, and I wanted to be a doctor. In chapter three, I met Gu Bei. I haven't been back to university since that day.”",
+        "I open chapter one and look. It's true. I'd completely forgotten."
+      ],
+      "choices": [
+        {
+          "english": "Ask her what she wants now.",
+          "answers": [
+            "那你现在想要什么？",
+            "你想要什么？",
+            "你现在想做什么？"
+          ],
+          "to": "want"
+        },
+        {
+          "english": "Tell her that the readers want to see the wedding.",
+          "answers": [
+            "读者想看你们结婚。",
+            "读者都想看你们结婚。",
+            "可是读者想看你结婚。"
+          ],
+          "to": "readers"
+        }
+      ]
+    },
+    {
+      "id": "readers",
+      "text": [
+        "“没有婚礼，读者会生气的，”我回，“他们不看了，我就没有钱了。”",
+        "“所以我得跟一个不听我说话的人结婚，因为你需要钱？”",
+        "我不知道该怎么回答。",
+        "“你的读者里，也有很多女孩子，”她说，“你想让她们也找一个顾北吗？”"
+      ],
+      "english": [
+        "“If there's no wedding, the readers will be angry,” I reply. “If they stop reading, I'll have no money.”",
+        "“So I have to marry a man who doesn't listen to me, because you need money?”",
+        "I don't know how to answer that.",
+        "“A lot of your readers are girls,” she says. “Do you want them to find themselves a Gu Bei too?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her what she wants.",
+          "answers": [
+            "那你想要什么？",
+            "你想要什么？",
+            "你想做什么？"
+          ],
+          "to": "want"
+        },
+        {
+          "english": "Tell her you're sorry, but she has to get married.",
+          "answers": [
+            "对不起，你必须结婚。",
+            "对不起，你们得结婚。",
+            "对不起，你还是要结婚。"
+          ],
+          "to": "wedding"
+        }
+      ]
+    },
+    {
+      "id": "want",
+      "text": [
+        "“我想回大学，”她说，“我想当医生。”",
+        "“那顾北呢？你不爱他了吗？”",
+        "“我不知道。他跟我说话的时候，不是在生气，就是在送东西。我都不知道他是个什么样的人。”"
+      ],
+      "english": [
+        "“I want to go back to university,” she says. “I want to be a doctor.”",
+        "“And Gu Bei? Don't you love him anymore?”",
+        "“I don't know. When he talks to me, he's either angry or giving me things. I don't even know what kind of person he is.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that tomorrow she can go back to university.",
+          "answers": [
+            "好，明天你回大学。",
+            "明天你就可以回大学了。",
+            "好，你明天回去上学吧。"
+          ],
+          "to": "school"
+        },
+        {
+          "english": "Tell her that you'll talk to Gu Bei first.",
+          "answers": [
+            "我先跟顾北谈谈。",
+            "我先去问问顾北。",
+            "我想先跟顾北说说话。"
+          ],
+          "to": "gubei"
+        },
+        {
+          "english": "Tell her you're sorry, but she has to get married.",
+          "answers": [
+            "对不起，你必须结婚。",
+            "对不起，你们得结婚。",
+            "对不起，你还是要结婚。"
+          ],
+          "to": "wedding"
+        }
+      ]
+    },
+    {
+      "id": "gubei",
+      "text": [
+        "我给顾北发了一条消息：“晚晚不想跟你结婚。”",
+        "他马上回：“太好了！我也不想这么快结婚。”",
+        "“你不喜欢她吗？”",
+        "“我很喜欢她。可是你每天让我说：‘女人，你是我的！’我每天都得说，每天都觉得很不好意思。我想跟她好好聊聊，可是我一开口，你就让我生气。”",
+        "“那你知道她想要什么吗？”我问。",
+        "“不知道，”他说，“所以我才买了那么多东西。”"
+      ],
+      "english": [
+        "I send Gu Bei a message: “Wanwan doesn't want to marry you.”",
+        "He writes back at once: “Great! I don't want to get married so soon either.”",
+        "“Don't you like her?”",
+        "“I like her a lot. But every day you make me say, ‘Woman, you're mine!’ I have to say it every day, and I'm embarrassed every day. I want to have a proper chat with her, but as soon as I open my mouth, you make me angry.”",
+        "“Then do you know what she wants?” I ask.",
+        "“No,” he says. “That's why I bought so many things.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to go and ask her himself.",
+          "answers": [
+            "你自己去问她吧。",
+            "你自己去问问她。",
+            "你应该自己问她。"
+          ],
+          "to": "coffee"
+        },
+        {
+          "english": "Tell him you're sorry, but they have to get married.",
+          "answers": [
+            "对不起，你们必须结婚。",
+            "对不起，你们得结婚。",
+            "对不起，你们还是要结婚。"
+          ],
+          "to": "wedding"
+        }
+      ]
+    },
+    {
+      "id": "coffee",
+      "text": [
+        "我不要婚礼那一章了，写了新的一章。",
+        "“顾北没有开车，也没有带礼物。他请晚晚去喝咖啡。‘你想要什么？’他问。”",
+        "“‘我想回大学，’晚晚说，‘我想当医生。’”",
+        "“‘好，’顾北拿出手机，‘我把那个大学买下来。’”",
+        "“‘不用买！’晚晚说。”",
+        "“我把那个大学买下来”不是我写的，是顾北自己说的。他还要慢慢学。",
+        "第二天早上，读者的消息来了。有人很生气：“婚礼呢？”也有人问：“他们下次什么时候喝咖啡？”",
+        "“可以再喝一次，”晚晚说，“下次我付钱。”",
+        "后来，他们每个周末都一起喝咖啡。晚晚讲她在大学里学了什么，顾北就听着。他越来越会听她说话了。",
+        "有一章里，晚晚生病了。顾北什么都没买，只是给她做了晚饭。晚饭很不好吃，读者却说，这是他们最喜欢的一章。",
+        "现在，读者每天都问我：“他们到底什么时候结婚？”",
+        "“这得问晚晚。”我说。"
+      ],
+      "english": [
+        "I throw out the wedding chapter and write a new one.",
+        "“Gu Bei didn't drive, and he didn't bring a present. He invited Wanwan for a coffee. ‘What do you want?’ he asked.”",
+        "“‘I want to go back to university,’ said Wanwan. ‘I want to be a doctor.’”",
+        "“‘OK,’ said Gu Bei, and took out his phone. ‘I'll buy that university.’”",
+        "“‘You don't need to buy it!’ said Wanwan.”",
+        "I didn't write “I'll buy that university.” Gu Bei said it himself. He still has a lot to learn.",
+        "The next morning, messages from the readers come in. Some are angry: “Where's the wedding?” Others ask, “When are they having coffee again?”",
+        "“We can have coffee again,” Wanwan says. “Next time I'm paying.”",
+        "After that, they had coffee together every weekend. Wanwan talked about what she was learning at university, and Gu Bei listened. He got better and better at listening.",
+        "In one chapter, Wanwan was ill. Gu Bei didn't buy anything. He just made her dinner. The dinner tasted awful, but the readers said it was their favorite chapter.",
+        "Now the readers ask me every day, “When on earth are they getting married?”",
+        "“You'll have to ask Wanwan,” I say."
+      ]
+    },
+    {
+      "id": "school",
+      "text": [
+        "我不要婚礼那一章了，写了新的一章：晚晚没有要那个房子。她离开了顾北，拿着书回了大学。",
+        "“谢谢你！”晚晚说，“今天的课很难，我很开心。”",
+        "可是读者很不高兴。“我们要看婚礼！”他们说，“顾北去哪儿了？”才一天，一半的读者就走了。",
+        "有个读者说：“让晚晚出意外吧！她忘了一切，就会跟顾北结婚了！”"
+      ],
+      "english": [
+        "I throw out the wedding chapter and write a new one: Wanwan doesn't take the house. She leaves Gu Bei, picks up her books and goes back to university.",
+        "“Thank you!” says Wanwan. “Today's class was hard. I'm so happy.”",
+        "But the readers are very unhappy. “We want the wedding!” they say. “Where's Gu Bei?” In just one day, half of the readers leave.",
+        "One reader says, “Give Wanwan an accident! If she forgets everything, she'll marry Gu Bei!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Wanwan to keep studying.",
+          "answers": [
+            "晚晚，你继续学习吧。",
+            "你继续上学吧。",
+            "继续学习吧。"
+          ],
+          "to": "doctor"
+        },
+        {
+          "english": "Tell Wanwan you're sorry, but she has to forget everything.",
+          "answers": [
+            "对不起，你必须忘记一切。",
+            "对不起，你得忘了所有的事。",
+            "对不起，我要让你忘记一切。"
+          ],
+          "to": "forget"
+        }
+      ]
+    },
+    {
+      "id": "doctor",
+      "text": [
+        "我继续写晚晚上课、看书、在医院工作。我没有以前那么多钱了，所以早上去卖咖啡，晚上写故事。",
+        "读者不多，可是他们每天都来。",
+        "最后一章，晚晚成了医生。她的第一个病人很怕看医生。这个人就是顾北。",
+        "“你以前从来不问我，可是我会问你，”晚晚说，“你想要什么？”",
+        "“我想回家。”顾北说。",
+        "那天晚上，我收到了一个读者的信：“我结婚以后就没有再上学。看了你的故事，我昨天回学校了。”"
+      ],
+      "english": [
+        "I went on writing about Wanwan going to class, reading books and working in a hospital. I didn't have as much money as before, so I sold coffee in the mornings and wrote the story at night.",
+        "There weren't many readers, but they came every day.",
+        "In the last chapter, Wanwan became a doctor. Her first patient was very afraid of doctors. It was Gu Bei.",
+        "“You never used to ask me, but I'll ask you,” said Wanwan. “What do you want?”",
+        "“I want to go home,” said Gu Bei.",
+        "That night, I got a letter from a reader: “I stopped going to school after I got married. After reading your story, I went back yesterday.”"
+      ]
+    },
+    {
+      "id": "wedding",
+      "text": [
+        "没有人再回答我。我把婚礼那一章发了出去，然后去睡觉了。",
+        "第二天早上，我收到了很多很多消息。读者都在问：“怎么会这样？”",
+        "我打开那一章。昨天我写的是：“‘你愿意吗？’顾北问。‘我愿意。’晚晚说。”",
+        "现在上面写着：“‘我不愿意。’晚晚说。她脱了鞋，从婚礼上跑了出去。顾北站在那里，没有生气，还帮她拿着鞋。”",
+        "然后晚晚发来了一条消息：“我说过了，我不同意。”"
+      ],
+      "english": [
+        "Nobody answers me anymore. I post the wedding chapter, and then I go to bed.",
+        "The next morning, I have lots and lots of messages. The readers are all asking, “How can this be?”",
+        "I open the chapter. What I wrote yesterday was: “‘Do you take me?’ asked Gu Bei. ‘I do,’ said Wanwan.”",
+        "Now it says: “‘I don't,’ said Wanwan. She took off her shoes and ran out of the wedding. Gu Bei stood there. He wasn't angry. He even held her shoes for her.”",
+        "Then Wanwan sends me a message: “I told you. I don't agree.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her OK, from now on you'll ask her first.",
+          "answers": [
+            "好，以后我先问你。",
+            "好的，以后我会先问你。",
+            "好，以后我都先问你。"
+          ],
+          "to": "title"
+        },
+        {
+          "english": "Tell her that you're going to make her forget everything.",
+          "answers": [
+            "我要让你忘记一切。",
+            "我会让你忘记一切。",
+            "我要让你忘了所有的事。"
+          ],
+          "to": "forget"
+        }
+      ]
+    },
+    {
+      "id": "title",
+      "text": [
+        "“这还差不多。”晚晚回。",
+        "从那天开始，每次写新的一章以前，我都先问她。",
+        "“明天你爸爸突然来找你，他特别有钱，行吗？”",
+        "“不行。我有爸爸，他是开卡车的，我很喜欢他。”",
+        "“那你回大学学习，然后跟人打架，行吗？”",
+        "“可以，”她说，“不过我得赢。”",
+        "我把这些消息也写进了故事里。读者没有走，还越来越多了。他们每天都想知道，这次女主会不会同意。后来，我把故事的名字也改了，叫《女主不同意》。"
+      ],
+      "english": [
+        "“That's more like it,” replies Wanwan.",
+        "From that day on, before I write each chapter, I ask her first.",
+        "“Tomorrow your dad suddenly comes looking for you, and he's extremely rich. OK?”",
+        "“No. I have a dad. He drives a truck, and I like him a lot.”",
+        "“Then you go back to university, and get into a fight with someone. OK?”",
+        "“OK,” she says. “But I have to win.”",
+        "I put these messages into the story too. The readers didn't leave. There were more and more of them. Every day they wanted to know if the heroine would agree this time. Later I changed the title of the story too. Now it's called “The Heroine Says No.”"
+      ]
+    },
+    {
+      "id": "forget",
+      "text": [
+        "我写了新的一章，写完马上就发了出去，没有给晚晚时间看。这一章里，晚晚出了意外。她在医院里醒来，什么都不记得了。顾北坐在她旁边。“我是你男朋友，”他说，“我们明天就结婚。”她相信了。",
+        "读者又高兴了，从来没有这么多人看过我的故事。我终于有钱了。",
+        "可是，晚晚再也没有给我发过消息。她已经忘了自己可以说“不”。一天晚上，我问她：“晚晚，你还想当医生吗？”",
+        "过了很久，她回答了：“你是谁？我为什么要当医生？”",
+        "现在，我写什么，她就做什么。她每天都在笑，再也不说“不同意”了。",
+        "有时候，我会打开第一章，看看以前的那个晚晚。"
+      ],
+      "english": [
+        "I write a new chapter, and I post it the moment it's done, so Wanwan has no time to read it. In this chapter, Wanwan has an accident. She wakes up in the hospital and doesn't remember anything. Gu Bei is sitting next to her. “I'm your boyfriend,” he says. “We're getting married tomorrow.” She believes him.",
+        "The readers are happy again. I've never had so many readers. At last I have money.",
+        "But Wanwan never sends me messages anymore. She's forgotten that she can say “no”. One night, I ask her, “Wanwan, do you still want to be a doctor?”",
+        "After a long time, she answers: “Who are you? Why would I want to be a doctor?”",
+        "Now she does whatever I write. She smiles every day, and she never says “I don't agree” anymore.",
+        "Sometimes I open chapter one, to see the Wanwan she used to be."
+      ]
+    }
+  ]
+}

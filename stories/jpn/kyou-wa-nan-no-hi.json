@@ -1,0 +1,310 @@
+{
+  "language": "jpn",
+  "grams": 300,
+  "choice_grams": 300,
+  "title": "今日は何の日？",
+  "title_english": "What Day Is It Today?",
+  "genre": "family",
+  "names": [
+    "恵",
+    "優斗"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "誕生日",
+        "誕生日おめでとう"
+      ],
+      "english": "birthday (誕生日おめでとう: happy birthday)"
+    },
+    {
+      "forms": [
+        "何の日"
+      ],
+      "english": "what day, what special day"
+    },
+    {
+      "forms": [
+        "きょうだい"
+      ],
+      "english": "brothers and sisters"
+    },
+    {
+      "forms": [
+        "本",
+        "本を買いに行く",
+        "本を買いに行こう",
+        "本を読んでいる",
+        "読んでいる"
+      ],
+      "english": "book (本を買いに行く: to go and buy a book)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "今日は私の誕生日だ。",
+        "今、家には、きょうだいの恵と優斗がいる。",
+        "「今日は仕事？」と恵。",
+        "「今日は仕事がないよ」と私。",
+        "「いいね」と優斗。それだけだ。「誕生日おめでとう」はない。"
+      ],
+      "english": [
+        "Today is my birthday.",
+        "My sister Megumi and my brother Yuto are at home right now.",
+        "“Are you working today?” says Megumi.",
+        "“No work today,” I say.",
+        "“Nice,” says Yuto. And that's all. No “Happy birthday.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask them what day it is today.",
+          "answers": [
+            "今日は何の日？",
+            "今日は何の日かな？"
+          ],
+          "to": "quiz"
+        },
+        {
+          "english": "Tell them that today is your birthday.",
+          "answers": [
+            "今日は私の誕生日だよ。",
+            "今日は誕生日だよ。"
+          ],
+          "to": "told"
+        }
+      ]
+    },
+    {
+      "id": "quiz",
+      "text": [
+        "「今日は何の日でもないよ」と恵。",
+        "「そうだよ。明日は誕生日だけどね。だから、今から本を買いに行くよ」と優斗。"
+      ],
+      "english": [
+        "“It's no special day today,” says Megumi.",
+        "“That's right. Tomorrow's a birthday, though. So we're going to go and buy a book,” says Yuto."
+      ],
+      "choices": [
+        {
+          "english": "Ask whose birthday it is tomorrow.",
+          "answers": [
+            "明日は誰の誕生日？",
+            "明日は誰の誕生日なの？"
+          ],
+          "to": "whose"
+        },
+        {
+          "english": "Tell them that today is your birthday.",
+          "answers": [
+            "今日は私の誕生日だよ。",
+            "今日は誕生日だよ。"
+          ],
+          "to": "insist"
+        }
+      ]
+    },
+    {
+      "id": "whose",
+      "text": [
+        "「私でも優斗でもないよ！」と恵。",
+        "「だから、本を買いに行くんだよ」と優斗。",
+        "誕生日は明日？　明日じゃない。でも、恵も優斗も、私のために本を買いに行くつもりだ。いいきょうだいだ。"
+      ],
+      "english": [
+        "“Not mine, and not Yuto's!” says Megumi.",
+        "“That's why we're going to go and buy a book,” says Yuto.",
+        "My birthday's tomorrow? It isn't tomorrow. But Megumi and Yuto both mean to go and buy a book for me. They're a good sister and brother."
+      ],
+      "choices": [
+        {
+          "english": "Tell them that today is your birthday.",
+          "answers": [
+            "今日は私の誕生日だよ。",
+            "今日は誕生日だよ。"
+          ],
+          "to": "insist"
+        },
+        {
+          "english": "Go along with it: say that's right, it's tomorrow.",
+          "answers": [
+            "そうだね、明日だね。",
+            "そう、明日だよね。",
+            "そうだね。明日だね。"
+          ],
+          "to": "dad"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "「誕生日？　明日じゃないの？」と恵。",
+        "「明日だと思うよ」と優斗。「だから、今から本を買いに行くよ」",
+        "恵も優斗も、私のために本を買いに行くつもりだ。いいきょうだいだ。でも……。"
+      ],
+      "english": [
+        "“Your birthday? Isn't it tomorrow?” says Megumi.",
+        "“I think it's tomorrow,” says Yuto. “So we're going to go and buy a book.”",
+        "Megumi and Yuto both mean to go and buy a book for me. They're a good sister and brother. But…"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that your birthday isn't tomorrow.",
+          "answers": [
+            "誕生日は明日じゃないよ。",
+            "明日じゃないよ。",
+            "私の誕生日は明日じゃないよ。"
+          ],
+          "to": "insist"
+        },
+        {
+          "english": "Go along with it: say that's right, it's tomorrow.",
+          "answers": [
+            "そうだね、明日だね。",
+            "そう、明日だよね。",
+            "そうだね。明日だね。"
+          ],
+          "to": "dad"
+        }
+      ]
+    },
+    {
+      "id": "insist",
+      "text": [
+        "「そうなの？」と恵。",
+        "「自分の誕生日だから、知っているよ」と私。",
+        "「それはそうだね……。それなら、もう誕生日なの！？」と恵。",
+        "「でも、まだ本がないよ！」と優斗。"
+      ],
+      "english": [
+        "“Is that right?” says Megumi.",
+        "“It's my own birthday, so I know,” I say.",
+        "“That's true… Then it's your birthday already!?” says Megumi.",
+        "“But we don't have a book yet!” says Yuto."
+      ],
+      "choices": [
+        {
+          "english": "Suggest buying a book together.",
+          "answers": [
+            "一緒に本を買うのはどう？",
+            "みんなで本を買うのはどう？"
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Tell them that tomorrow is fine too.",
+          "answers": [
+            "明日でもいいよ。",
+            "本は明日でもいいよ。"
+          ],
+          "to": "tomorrow"
+        }
+      ]
+    },
+    {
+      "id": "dad",
+      "text": [
+        "「だよね！」と恵。",
+        "そこに、誰かが来る。「誕生日おめでとう！」",
+        "父は私の誕生日を知っている。私のために、本を持っている。",
+        "「誕生日は明日だよ」と恵。"
+      ],
+      "english": [
+        "“Right!” says Megumi.",
+        "Just then, somebody arrives. “Happy birthday!”",
+        "My father knows when my birthday is. He has a book for me.",
+        "“Your birthday's tomorrow,” says Megumi."
+      ],
+      "choices": [
+        {
+          "english": "Tell them that today really is your birthday.",
+          "answers": [
+            "今日は私の誕生日だよ。",
+            "今日は誕生日だよ。"
+          ],
+          "to": "two"
+        },
+        {
+          "english": "Tell your father that tomorrow is fine too.",
+          "answers": [
+            "明日でもいいよ。",
+            "私は明日でもいいよ。"
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "「いいね！　みんなで本を買いに行こう！」と恵。",
+        "今、私たちはまた家にいる。私の新しい本もある。",
+        "「その本、ちょっといい？」と優斗。優斗は私の本を読んでいる。ずっと読んでいる。",
+        "「私も！」と恵。今は、恵が読んでいる。",
+        "今日は私の誕生日だ。でも、私の本を持っているのは、私じゃない！"
+      ],
+      "english": [
+        "“Great! Let's all go and buy a book!” says Megumi.",
+        "Now we're back home. My new book is here too.",
+        "“Can I have that book for a minute?” says Yuto. He's reading my book. He goes on and on reading it.",
+        "“Me too!” says Megumi. Now Megumi is reading it.",
+        "Today is my birthday. But I'm not the one who has my book!"
+      ]
+    },
+    {
+      "id": "tomorrow",
+      "text": [
+        "「いいの？　それなら、本は明日ね！」と恵。",
+        "昨日は私の誕生日だった。今日は、恵も優斗も本を持っている。",
+        "「誕生日おめでとう！」と恵。",
+        "「俺の本の方がいいよ！」と優斗。",
+        "恵の本も、優斗の本も、とてもいい本だ。今日は、ずっと家にいる。私には本がある！"
+      ],
+      "english": [
+        "“Are you sure? Then you'll get a book tomorrow!” says Megumi.",
+        "Yesterday was my birthday. Today Megumi and Yuto each have a book.",
+        "“Happy birthday!” says Megumi.",
+        "“My book's better!” says Yuto.",
+        "Megumi's book and Yuto's book are both very good. Today I'm staying at home all day. I have books!"
+      ]
+    },
+    {
+      "id": "two",
+      "text": [
+        "「そうなの！？　もう誕生日なの！？」と恵。",
+        "「まだ、恵の本と俺の本がないよ！」と優斗。",
+        "「明日でもいいよ」と私。",
+        "今日は、この本を読む。明日は、恵と優斗からの本を読む。とてもいい誕生日だ！"
+      ],
+      "english": [
+        "“It is!? It's your birthday already!?” says Megumi.",
+        "“There's still no book from Megumi, and none from me!” says Yuto.",
+        "“Tomorrow is fine too,” I say.",
+        "Today I'll read this book. Tomorrow I'll read the one from Megumi and Yuto. It's a very good birthday!"
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "「でも、今日は……」父は知っている。",
+        "「いいの、いいの」と私。",
+        "「今日は誕生日じゃないよ。明日だよ！」と優斗。",
+        "昨日は私の誕生日だった。今日は、恵と優斗が新しい本を持っている。",
+        "「今日は誕生日だね！」と恵。「誕生日おめでとう！」",
+        "「いい本だね！」と私。昨日のことは、もういい。",
+        "私にはもう本がある。でも、これもいい本だ。とてもいい誕生日だ！"
+      ],
+      "english": [
+        "“But today is…” My father knows.",
+        "“It's fine, it's fine,” I say.",
+        "“It isn't your birthday today. It's tomorrow!” says Yuto.",
+        "Yesterday was my birthday. Today Megumi and Yuto have a new book with them.",
+        "“It's your birthday today!” says Megumi. “Happy birthday!”",
+        "“What a good book!” I say. Never mind about yesterday.",
+        "I already have a book. But this is a good one too. It's a very good birthday!"
+      ]
+    }
+  ]
+}

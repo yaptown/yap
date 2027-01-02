@@ -1,0 +1,494 @@
+{
+  "language": "hin",
+  "grams": 3000,
+  "choice_grams": 1500,
+  "title": "दो भाई, एक गाना",
+  "title_english": "Two Brothers, One Song",
+  "genre": "music",
+  "names": [
+    "बिलाल",
+    "नुसरत"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "तबला"
+      ],
+      "english": "tabla (a pair of hand drums)"
+    },
+    {
+      "forms": [
+        "कव्वाली"
+      ],
+      "english": "qawwali (a style of devotional song)"
+    },
+    {
+      "forms": [
+        "गाना",
+        "गाने",
+        "गाया",
+        "गाइए"
+      ],
+      "english": "song; to sing"
+    },
+    {
+      "forms": [
+        "बजाना",
+        "बजाता",
+        "बजाते"
+      ],
+      "english": "to play (an instrument)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "बिलाल साहब और नुसरत साहब भाई हैं। पूरा देश उनकी कव्वाली को जानता है। मैं बीस साल तक उनके साथ तबला बजाता रहा।",
+        "लेकिन गाने के अलावा दोनों ने दस साल तक एक-दूसरे से बात नहीं की। कारण एक फ़ोन था। कुछ फ़िल्म वाले नुसरत साहब का एक गाना चाहते थे। फ़ोन बिलाल साहब ने उठाया। उन्होंने नुसरत साहब से पूछा भी नहीं, और कह दिया, “मेरे भाई को अकेले नहीं गाना है।” नुसरत साहब को यह बाद में किसी और से पता चला।",
+        "फिर उनका आखिरी शो आया। अगले दिन नुसरत साहब हमेशा के लिए दूसरे देश जा रहे थे, अपनी बेटी के पास।",
+        "शो से पहले हम तीनों एक ही कमरे में थे। “इससे पूछो कि कल कब जाना है,” बिलाल साहब ने मुझसे कहा। नुसरत साहब उनके सामने ही बैठे थे।"
+      ],
+      "english": [
+        "Bilal and Nusrat are brothers. The whole country knows their qawwali. For twenty years I played the tabla with them.",
+        "But apart from singing, the two of them didn't talk to each other for ten years. The reason was a phone call. Some film people wanted a song from Nusrat. It was Bilal who picked up the phone. He didn't even ask Nusrat, and just said, “My brother doesn't want to sing alone.” Nusrat found this out later, from somebody else.",
+        "Then came their last show. The next day Nusrat was going to another country for good, to his daughter.",
+        "Before the show the three of us were in the same room. “Ask him when he has to leave tomorrow,” Bilal said to me. Nusrat was sitting right in front of him."
+      ],
+      "choices": [
+        {
+          "english": "Ask Nusrat when he's leaving tomorrow.",
+          "answers": [
+            "नुसरत साहब, आप कल कब जा रहे हैं?",
+            "आप कल कब जा रहे हैं?"
+          ],
+          "to": "relay"
+        },
+        {
+          "english": "Tell Bilal to talk to him himself.",
+          "answers": [
+            "आप खुद उनसे बात कीजिए।",
+            "आप खुद बात कीजिए।"
+          ],
+          "to": "refuse"
+        }
+      ]
+    },
+    {
+      "id": "relay",
+      "text": [
+        "“इसे बता दो कि मैं सुबह जा रहा हूँ,” नुसरत साहब ने मुझसे कहा। “और यह भी बता दो कि सुबह इसे मुझसे मिलने आने की ज़रूरत नहीं है।”",
+        "बिलाल साहब चुपचाप बाहर चले गए। मैं उनके पीछे गया।",
+        "“गलती मेरी थी,” उन्होंने बाहर मुझसे कहा। “मुझे उस दिन नुसरत से पूछना चाहिए था। लेकिन मुझे डर था कि फ़िल्म वाले उसे ले जाएँगे और मैं अकेला रह जाऊँगा। दस साल से मैं उससे यह कहना चाहता हूँ, लेकिन मैं कुछ बोल नहीं पाया।”"
+      ],
+      "english": [
+        "“Tell him that I'm leaving in the morning,” Nusrat said to me. “And tell him too that he doesn't need to come and see me in the morning.”",
+        "Bilal went out quietly. I went after him.",
+        "“It was my fault,” he said to me outside. “I should have asked Nusrat that day. But I was afraid that the film people would take him away and I would be left alone. For ten years I've wanted to tell him this, but I haven't been able to say anything.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you'll tell Nusrat.",
+          "answers": [
+            "मैं उन्हें बता दूँगा।",
+            "मैं नुसरत साहब को बता दूँगा।"
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Tell him to talk to Nusrat today.",
+          "answers": [
+            "आज ही उनसे बात कीजिए।",
+            "आप आज ही उनसे बात कीजिए।"
+          ],
+          "to": "advise"
+        }
+      ]
+    },
+    {
+      "id": "refuse",
+      "text": [
+        "बिलाल साहब ने अपने भाई की तरफ़ देखा। “मुझसे नहीं होगा,” उन्होंने मुझसे कहा, और वे बाहर चले गए। मैं उनके पीछे गया।",
+        "“गलती मेरी थी,” उन्होंने बाहर मुझसे कहा। “मुझे उस दिन नुसरत से पूछना चाहिए था। लेकिन मुझे डर था कि फ़िल्म वाले उसे ले जाएँगे और मैं अकेला रह जाऊँगा। दस साल से मैं उससे यह कहना चाहता हूँ, लेकिन मैं कुछ बोल नहीं पाया।”"
+      ],
+      "english": [
+        "Bilal looked at his brother. “I can't do it,” he said to me, and he went out. I went after him.",
+        "“It was my fault,” he said to me outside. “I should have asked Nusrat that day. But I was afraid that the film people would take him away and I would be left alone. For ten years I've wanted to tell him this, but I haven't been able to say anything.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you'll tell Nusrat.",
+          "answers": [
+            "मैं उन्हें बता दूँगा।",
+            "मैं नुसरत साहब को बता दूँगा।"
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Tell him to talk to Nusrat today.",
+          "answers": [
+            "आज ही उनसे बात कीजिए।",
+            "आप आज ही उनसे बात कीजिए।"
+          ],
+          "to": "advise"
+        }
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "मैं कमरे में वापस गया। “नुसरत साहब, बिलाल साहब को पता है कि गलती उनकी थी,” मैंने कहा। “उन्हें डर था कि वे अकेले रह जाएँगे। वे आपसे माफ़ी चाहते हैं।”",
+        "“तो वह खुद क्यों नहीं आया?” नुसरत साहब ने पूछा। “दस साल से तुम ही मुझे उसकी बातें बता रहे हो। मुझे यह अपने भाई से सुनना है।”"
+      ],
+      "english": [
+        "I went back into the room. “Nusrat, Bilal knows that it was his fault,” I said. “He was afraid that he would be left alone. He wants you to forgive him.”",
+        "“Then why didn't he come himself?” asked Nusrat. “For ten years it's been you telling me what he says. This I have to hear from my brother.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to talk to Bilal first.",
+          "answers": [
+            "पहले आप उनसे बात कीजिए।",
+            "आप ही पहले उनसे बात कीजिए।"
+          ],
+          "to": "first"
+        },
+        {
+          "english": "Tell him that you're going to get Bilal.",
+          "answers": [
+            "मैं उन्हें लेने जा रहा हूँ।",
+            "मैं बिलाल साहब को लेने जा रहा हूँ।"
+          ],
+          "to": "fetch"
+        }
+      ]
+    },
+    {
+      "id": "first",
+      "text": [
+        "“मैं?” नुसरत साहब ने कहा। “गलती उसकी थी, और बात मैं शुरू करूँ?”",
+        "“आप कल जा रहे हैं,” मैंने कहा। “ठीक है,” उन्होंने कहा। “शो के बाद देखेंगे।”",
+        "तभी बिलाल साहब वापस आए, और उनके साथ मैनेजर भी। “पाँच मिनट में शो है!” मैनेजर ने कहा। “आखिरी गाना कौन सा होगा? आपकी माँ का गाना, या वह नया वाला?” दोनों भाई मुझे देखने लगे।"
+      ],
+      "english": [
+        "“Me?” said Nusrat. “It was his fault, and I should be the one to start talking?”",
+        "“You're leaving tomorrow,” I said. “All right,” he said. “We'll see after the show.”",
+        "Just then Bilal came back, and the manager with him. “The show is in five minutes!” said the manager. “Which will be the last song? Your mother's song, or that new one?” Both brothers looked at me."
+      ],
+      "choices": [
+        {
+          "english": "Say your choice is their mother's song.",
+          "answers": [
+            "माँ का गाना।",
+            "आपकी माँ का गाना।"
+          ],
+          "to": "mother"
+        },
+        {
+          "english": "Say your choice is the new song.",
+          "answers": [
+            "नया गाना।",
+            "वह नया वाला।"
+          ],
+          "to": "new"
+        }
+      ]
+    },
+    {
+      "id": "fetch",
+      "text": [
+        "मैं बाहर गया। “वे यह आपसे सुनना चाहते हैं,” मैंने बिलाल साहब से कहा, और उन्हें कमरे में ले आया।",
+        "दोनों भाई एक-दूसरे के सामने खड़े थे। लेकिन तभी मैनेजर अंदर आया। “पाँच मिनट में शो है!” उसने कहा। “आखिरी गाना कौन सा होगा? आपकी माँ का गाना, या वह नया वाला?” दोनों भाई मुझे देखने लगे।"
+      ],
+      "english": [
+        "I went outside. “He wants to hear it from you,” I said to Bilal, and I brought him into the room.",
+        "The two brothers stood in front of each other. But just then the manager came in. “The show is in five minutes!” he said. “Which will be the last song? Your mother's song, or that new one?” Both brothers looked at me."
+      ],
+      "choices": [
+        {
+          "english": "Say your choice is their mother's song.",
+          "answers": [
+            "माँ का गाना।",
+            "आपकी माँ का गाना।"
+          ],
+          "to": "mother"
+        },
+        {
+          "english": "Say your choice is the new song.",
+          "answers": [
+            "नया गाना।",
+            "वह नया वाला।"
+          ],
+          "to": "new"
+        }
+      ]
+    },
+    {
+      "id": "advise",
+      "text": [
+        "“आज?” बिलाल साहब ने पूछा। “और अगर उसने मुझे जवाब नहीं दिया?”",
+        "“कल वे यहाँ नहीं होंगे,” मैंने कहा। “ठीक है,” उन्होंने कहा। “शो के बाद।”",
+        "हम कमरे में वापस गए। वहाँ मैनेजर भी था। “पाँच मिनट में शो है!” उसने कहा। “आखिरी गाना कौन सा होगा? आपकी माँ का गाना, या वह नया वाला?” दोनों भाई मुझे देखने लगे।"
+      ],
+      "english": [
+        "“Today?” asked Bilal. “And if he doesn't answer me?”",
+        "“Tomorrow he won't be here,” I said. “All right,” he said. “After the show.”",
+        "We went back into the room. The manager was there too. “The show is in five minutes!” he said. “Which will be the last song? Your mother's song, or that new one?” Both brothers looked at me."
+      ],
+      "choices": [
+        {
+          "english": "Say your choice is their mother's song.",
+          "answers": [
+            "माँ का गाना।",
+            "आपकी माँ का गाना।"
+          ],
+          "to": "mother"
+        },
+        {
+          "english": "Say your choice is the new song.",
+          "answers": [
+            "नया गाना।",
+            "वह नया वाला।"
+          ],
+          "to": "new"
+        }
+      ]
+    },
+    {
+      "id": "mother",
+      "text": [
+        "शो बहुत अच्छा चल रहा था। फिर आखिरी गाना आया। जब दोनों भाई छोटे थे, तो उनकी माँ ने यह गाना उन दोनों के लिए बनाया था।",
+        "बीच में बिलाल साहब की आवाज़ रुक गई। उनकी आँखों में पानी था। नुसरत साहब भी रुक गए। अब सिर्फ़ मेरा तबला चल रहा था, और सब लोग हमें देख रहे थे।"
+      ],
+      "english": [
+        "The show was going very well. Then came the last song. When the two brothers were small, their mother had made this song for the two of them.",
+        "In the middle of it Bilal's voice stopped. There were tears in his eyes. Nusrat stopped too. Now only my tabla was going, and everybody was looking at us."
+      ],
+      "choices": [
+        {
+          "english": "Decide to keep playing the tabla.",
+          "answers": [
+            "मुझे तबला बजाते रहना है।",
+            "मुझे बजाते रहना है।"
+          ],
+          "to": "play"
+        },
+        {
+          "english": "Decide that you should stop.",
+          "answers": [
+            "मुझे रुक जाना चाहिए।",
+            "मुझे अब रुक जाना चाहिए।"
+          ],
+          "to": "stop"
+        },
+        {
+          "english": "Tell Nusrat to sing his brother's part.",
+          "answers": [
+            "आप उनका हिस्सा गाइए।",
+            "नुसरत साहब, आप अपने भाई का हिस्सा गाइए।"
+          ],
+          "to": "sing"
+        }
+      ]
+    },
+    {
+      "id": "new",
+      "text": [
+        "शो बहुत अच्छा चल रहा था। फिर आखिरी गाना आया। वह बहुत तेज़ था, और बिलाल साहब अब जवान नहीं हैं।",
+        "यह गाना उनके लिए बहुत मुश्किल था, और बीच में उनकी आवाज़ रुक गई। नुसरत साहब भी रुक गए। अब सिर्फ़ मेरा तबला चल रहा था, और सब लोग हमें देख रहे थे।"
+      ],
+      "english": [
+        "The show was going very well. Then came the last song. It was very fast, and Bilal isn't young any more.",
+        "This song was very hard for him, and in the middle of it his voice stopped. Nusrat also stopped. Now only my tabla was going, and everybody was looking at us."
+      ],
+      "choices": [
+        {
+          "english": "Decide to keep playing the tabla.",
+          "answers": [
+            "मुझे तबला बजाते रहना है।",
+            "मुझे बजाते रहना है।"
+          ],
+          "to": "play"
+        },
+        {
+          "english": "Decide that you should stop.",
+          "answers": [
+            "मुझे रुक जाना चाहिए।",
+            "मुझे अब रुक जाना चाहिए।"
+          ],
+          "to": "stop"
+        },
+        {
+          "english": "Tell Nusrat to sing his brother's part.",
+          "answers": [
+            "आप उनका हिस्सा गाइए।",
+            "नुसरत साहब, आप अपने भाई का हिस्सा गाइए।"
+          ],
+          "to": "sing"
+        }
+      ]
+    },
+    {
+      "id": "play",
+      "text": [
+        "मैं अकेला तबला बजाता रहा। मुझे बजाते हुए देखकर लोगों को लगा कि यह भी गाने का हिस्सा है। बिलाल साहब ने थोड़ा पानी पी लिया। फिर उन्होंने अपने भाई से धीरे से कहा, “तू अकेले गा ले। आज मुझसे नहीं होगा।”",
+        "दस साल में उन्होंने पहली बार अपने भाई से कुछ कहा था। “अकेले नहीं,” नुसरत साहब ने कहा। “साथ में।” और दोनों ने गाना साथ में खत्म किया।",
+        "शो के बाद हम तीनों फिर उसी कमरे में बैठे थे। दोनों भाई चुप थे, और दोनों मुझे देख रहे थे।"
+      ],
+      "english": [
+        "I went on playing the tabla alone. When they saw me playing, people thought that this was part of the song too. Bilal had a little water. Then he said softly to his brother, “You sing it alone. I can't do it today.”",
+        "It was the first time in ten years that he had said anything to his brother. “Not alone,” said Nusrat. “Together.” And the two of them finished the song together.",
+        "After the show the three of us were sitting in the same room again. Both brothers were silent, and both were looking at me."
+      ],
+      "choices": [
+        {
+          "english": "Tell them that you're going home.",
+          "answers": [
+            "मैं घर जा रहा हूँ।",
+            "अब मैं घर जा रहा हूँ।"
+          ],
+          "to": "end_alone"
+        },
+        {
+          "english": "Ask them to sing one more song.",
+          "answers": [
+            "एक और गाना गाइए।",
+            "आप दोनों एक और गाना गाइए।"
+          ],
+          "to": "end_song"
+        }
+      ]
+    },
+    {
+      "id": "sing",
+      "text": [
+        "“आप उनका हिस्सा गाइए,” मैंने नुसरत साहब से धीरे से कहा। उन्होंने अपने भाई का हाथ पकड़ लिया और उनका हिस्सा भी गाया। गाने के बाद सब लोग खड़े हो गए।",
+        "शो के बाद हम तीनों फिर उसी कमरे में बैठे थे। “इसे बता दो कि इसने बहुत अच्छा गाया,” बिलाल साहब ने मुझसे कहा। नुसरत साहब उनके सामने ही बैठे थे।"
+      ],
+      "english": [
+        "“Sing his part,” I said softly to Nusrat. He took his brother's hand, and sang his part too. After the song everybody stood up.",
+        "After the show the three of us were sitting in the same room again. “Tell him that he sang very well,” Bilal said to me. Nusrat was sitting right in front of him."
+      ],
+      "choices": [
+        {
+          "english": "Tell Nusrat what Bilal is saying.",
+          "answers": [
+            "वे कह रहे हैं कि आपने बहुत अच्छा गाया।",
+            "बिलाल साहब कह रहे हैं कि आपने बहुत अच्छा गाया।"
+          ],
+          "to": "end_calls"
+        },
+        {
+          "english": "Tell Bilal to tell him himself.",
+          "answers": [
+            "आप खुद उन्हें बताइए।",
+            "यह आप खुद उन्हें बताइए।"
+          ],
+          "to": "end_sorry"
+        }
+      ]
+    },
+    {
+      "id": "stop",
+      "text": [
+        "मैंने बजाना बंद कर दिया। लोगों को लगा कि शो खत्म हो गया है, और वे घर जाने लगे। बिलाल साहब चुपचाप बाहर चले गए।",
+        "मैं कमरे में गया। नुसरत साहब वहाँ अकेले बैठे थे। “वह कहाँ है?” उन्होंने मुझसे पूछा। “क्या वह ठीक है?”"
+      ],
+      "english": [
+        "I stopped playing. People thought that the show was over, and they started going home. Bilal went out quietly.",
+        "I went to the room. Nusrat was sitting there alone. “Where is he?” he asked me. “Is he all right?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to go outside to his brother.",
+          "answers": [
+            "वे बाहर हैं। उनके पास जाइए।",
+            "आप बाहर अपने भाई के पास जाइए।"
+          ],
+          "to": "end_car"
+        },
+        {
+          "english": "Tell him that you'll go to Bilal yourself.",
+          "answers": [
+            "मैं उनके पास जा रहा हूँ।",
+            "मैं बिलाल साहब के पास जा रहा हूँ।"
+          ],
+          "to": "end_calls"
+        }
+      ]
+    },
+    {
+      "id": "end_alone",
+      "text": [
+        "“क्यों?” दोनों ने एक साथ पूछा।",
+        "“क्योंकि आप दोनों को अब मेरी ज़रूरत नहीं है,” मैंने कहा। मैं बाहर गया और दरवाज़ा बंद कर दिया।",
+        "बाहर से मैंने बिलाल साहब की आवाज़ सुनी: “गलती मेरी थी, नुसरत। माफ़ करना।” फिर नुसरत साहब की आवाज़: “तूने मुझसे पूछा क्यों नहीं? मुझे तो तेरे बिना गाना ही नहीं था!”",
+        "सुबह दोनों एक ही टैक्सी में गए। अब नुसरत साहब दूसरे देश में हैं, और बिलाल साहब रोज़ उन्हें फ़ोन करते हैं।"
+      ],
+      "english": [
+        "“Why?” they both asked at the same time.",
+        "“Because the two of you don't need me any more,” I said. I went out and shut the door.",
+        "From outside I heard Bilal's voice: “It was my fault, Nusrat. I'm sorry.” Then Nusrat's voice: “Why didn't you ask me? I never wanted to sing without you!”",
+        "In the morning they went in the same taxi. Now Nusrat is in another country, and Bilal phones him every day."
+      ]
+    },
+    {
+      "id": "end_song",
+      "text": [
+        "“अभी? यहाँ तो कोई नहीं है,” नुसरत साहब ने कहा। “मैं हूँ,” मैंने कहा।",
+        "पहले उन्होंने एक गाना गाया, फिर एक और। हम पूरी रात उसी कमरे में रहे। दोनों भाई गा रहे थे, हँस रहे थे, और अपनी माँ के गाने याद कर रहे थे।",
+        "सुबह नुसरत साहब को जाना था। “फिर आना,” बिलाल साहब ने कहा। “तू भी आना,” नुसरत साहब ने कहा।",
+        "किसी ने उस फ़ोन की बात नहीं की, और किसी ने माफ़ी की बात भी नहीं की। लेकिन अब वे फिर से एक-दूसरे से बात करते हैं।"
+      ],
+      "english": [
+        "“Now? But there's nobody here,” said Nusrat. “I'm here,” I said.",
+        "First they sang one song, then another. We stayed in that room all night. The two brothers were singing, laughing, and remembering their mother's songs.",
+        "In the morning Nusrat had to go. “Come again,” said Bilal. “You come too,” said Nusrat.",
+        "Nobody mentioned that phone call, and nobody said anything about forgiving either. But now they talk to each other again."
+      ]
+    },
+    {
+      "id": "end_sorry",
+      "text": [
+        "बिलाल साहब ने मुझे देखा, फिर अपने भाई को। “तूने बहुत अच्छा गाया,” उन्होंने कहा। दस साल में उन्होंने पहली बार अपने भाई से कुछ कहा था।",
+        "“शुक्रिया,” नुसरत साहब ने कहा। “और?”",
+        "“और गलती मेरी थी। मुझे तुझे उस फ़ोन के बारे में बताना चाहिए था। माफ़ करना।” नुसरत साहब ने उन्हें गले लगा लिया।",
+        "सुबह नुसरत साहब चले गए। उसी दिन बिलाल साहब ने मुझसे पूछा, “वीज़ा कैसे मिलता है? मुझे अपने भाई से मिलने जाना है।”"
+      ],
+      "english": [
+        "Bilal looked at me, then at his brother. “You sang very well,” he said. It was the first time in ten years that he had said anything to his brother.",
+        "“Thank you,” said Nusrat. “And?”",
+        "“And it was my fault. I should have told you about that phone call. I'm sorry.” Nusrat hugged him.",
+        "In the morning Nusrat left. That same day Bilal asked me, “How do you get a visa? I want to go and see my brother.”"
+      ]
+    },
+    {
+      "id": "end_calls",
+      "text": [
+        "उस रात दोनों में से किसी ने बात शुरू नहीं की। दोनों सिर्फ़ मुझसे बात कर रहे थे। उन्होंने एक-दूसरे से एक शब्द भी नहीं कहा। सुबह नुसरत साहब चले गए।",
+        "अब बिलाल साहब मुझे रोज़ फ़ोन करते हैं। “उससे पूछो कि वह ठीक है या नहीं,” वे मुझसे कहते हैं। फिर नुसरत साहब का फ़ोन आता है। “उससे पूछो कि वह ठीक से खाना खा रहा है या नहीं।”",
+        "दोनों के पास एक-दूसरे का नंबर है। लेकिन दोनों मुझे ही फ़ोन करते हैं।"
+      ],
+      "english": [
+        "That night neither of the two started the conversation. They both talked only to me. They didn't say a word to each other. In the morning Nusrat left.",
+        "Now Bilal phones me every day. “Ask him whether he's all right,” he says to me. Then comes Nusrat's call. “Ask him whether he's eating properly.”",
+        "They both have each other's number. But they both phone me."
+      ]
+    },
+    {
+      "id": "end_car",
+      "text": [
+        "नुसरत साहब बाहर गए। बिलाल साहब अपनी गाड़ी में अकेले बैठे थे। नुसरत साहब भी गाड़ी में बैठ गए। मैं पास में खड़ा था, और मैंने सब कुछ सुना।",
+        "“मैंने तुझे उस फ़ोन के बारे में नहीं बताया,” बिलाल साहब ने कहा। “गलती मेरी थी। और आज मैंने शो भी खराब कर दिया।”",
+        "“शो को छोड़,” नुसरत साहब ने कहा। “कल सुबह तू ही मुझे अपनी गाड़ी में ले जाना। रास्ते में बात करेंगे।”",
+        "वह हमारा सबसे खराब शो था। लेकिन सुबह दोनों भाई एक ही गाड़ी में गए, और वे बहुत देर तक बात करते रहे।"
+      ],
+      "english": [
+        "Nusrat went outside. Bilal was sitting alone in his car. Nusrat got into the car too. I was standing nearby, and I heard everything.",
+        "“I didn't tell you about that phone call,” said Bilal. “It was my fault. And today I ruined the show as well.”",
+        "“Forget the show,” said Nusrat. “You be the one to take me in your car tomorrow morning. We'll talk on the way.”",
+        "It was our worst show. But in the morning the two brothers went in the same car, and they went on talking for a long time."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,482 @@
+{
+  "language": "por",
+  "grams": 2500,
+  "choice_grams": 1500,
+  "title": "Eu vi",
+  "title_english": "I Saw It",
+  "genre": "courtroom",
+  "names": [
+    "Adilson",
+    "Marli"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "juíza"
+      ],
+      "english": "judge (a woman)"
+    },
+    {
+      "forms": [
+        "prisão"
+      ],
+      "english": "prison"
+    },
+    {
+      "forms": [
+        "salvou"
+      ],
+      "english": "saved"
+    },
+    {
+      "forms": [
+        "obrigada"
+      ],
+      "english": "thank you (said by a woman)"
+    },
+    {
+      "forms": [
+        "sequestrou",
+        "sequestrar"
+      ],
+      "english": "kidnapped (sequestrar: to kidnap)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "A Marli mora na casa ao lado, com o filho dela. O menino tem quatro anos. O Adilson vive na rua, e quase ninguém fala com ele.",
+        "Um dia, às cinco da manhã, eu vi o menino sair de casa sozinho. Um carro quase matou o menino. Mas o Adilson foi correndo e salvou a vida dele.",
+        "Depois a polícia chegou e me perguntou: “Você viu o Adilson com o menino?” Eu disse que sim, e ninguém me perguntou mais nada.",
+        "Agora todo mundo acha que o Adilson sequestrou o menino. Só eu sei que não foi isso. E hoje eu tenho que falar com a juíza.",
+        "Antes de eu entrar, a Marli quer falar comigo.",
+        "— Você sabe que eu não estava em casa quando isso aconteceu — diz ela. — Por favor, não fala isso para a juíza."
+      ],
+      "english": [
+        "Marli lives next door to me, with her son. The boy is four years old. Adilson lives on the street, and hardly anybody talks to him.",
+        "One day, at five in the morning, I saw the boy leave the house alone. A car nearly killed the boy. But Adilson came running and saved his life.",
+        "Then the police arrived and asked me, “Did you see Adilson with the boy?” I said yes, and nobody asked me anything else.",
+        "Now everybody thinks that Adilson kidnapped the boy. Only I know that that isn't what happened. And today I have to talk to the judge.",
+        "Before I go in, Marli wants to talk to me.",
+        "“You know that I wasn't at home when that happened,” she says. “Please don't tell the judge that.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her where she was.",
+          "answers": [
+            "Onde você estava?",
+            "E onde você estava?"
+          ],
+          "to": "onde"
+        },
+        {
+          "english": "Tell her that Adilson saved her son.",
+          "answers": [
+            "O Adilson salvou o seu filho.",
+            "O Adilson salvou seu filho."
+          ],
+          "to": "salvou"
+        }
+      ]
+    },
+    {
+      "id": "onde",
+      "text": [
+        "— No trabalho. Eu trabalho à noite. O pai do menino não mora mais com a gente, e eu não tenho ninguém para ficar com ele.",
+        "— E o que você disse para a polícia?",
+        "— Depois do trabalho, eu encontrei a polícia na rua com o meu filho. Eu disse que estava em casa e não ouvi ele sair. Se a juíza descobrir que ele fica sozinho toda noite, vai tirar o meu filho de mim.",
+        "— Marli, o Adilson não sequestrou o seu filho. Um carro quase matou o menino, e o Adilson salvou a vida dele.",
+        "— Por que você não me disse isso antes?",
+        "— Eu tentei, mas você não queria me ouvir.",
+        "A Marli começa a chorar."
+      ],
+      "english": [
+        "“At work. I work at night. The boy's father doesn't live with us anymore, and I don't have anybody to stay with him.”",
+        "“And what did you tell the police?”",
+        "“After work, I found the police in the street with my son. I said that I was at home and didn't hear him go out. If the judge finds out that he's alone every night, she'll take my son away from me.”",
+        "“Marli, Adilson didn't kidnap your son. A car nearly killed the boy, and Adilson saved his life.”",
+        "“Why didn't you tell me that before?”",
+        "“I tried to, but you didn't want to listen to me.”",
+        "Marli starts to cry."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she has to tell the truth.",
+          "answers": [
+            "Você tem que dizer a verdade.",
+            "Você precisa dizer a verdade."
+          ],
+          "to": "verdade"
+        },
+        {
+          "english": "Tell her that you won't say anything if the judge doesn't ask you.",
+          "answers": [
+            "Se a juíza não me perguntar, não vou dizer nada.",
+            "Não vou dizer nada se a juíza não me perguntar.",
+            "Se ela não me perguntar, eu não vou dizer nada."
+          ],
+          "to": "prometo"
+        }
+      ]
+    },
+    {
+      "id": "salvou",
+      "text": [
+        "— Salvou? Mas ele sequestrou o meu filho!",
+        "— Não. O menino saiu sozinho, e um carro quase matou ele. Eu vi tudo. O seu filho está vivo por causa do Adilson.",
+        "— Por que você não me disse isso antes?",
+        "— Eu tentei, mas você não queria me ouvir.",
+        "A Marli começa a chorar.",
+        "— Eu estava no trabalho — diz ela. — Eu trabalho à noite, e não tenho ninguém para ficar com ele. Depois do trabalho, eu encontrei a polícia na rua com ele. Eu disse que estava em casa e não ouvi ele sair. Se a juíza descobrir que ele fica sozinho toda noite, vai tirar o meu filho de mim."
+      ],
+      "english": [
+        "“Saved him? But he kidnapped my son!”",
+        "“No. The boy went out alone, and a car nearly killed him. I saw everything. Your son is alive because of Adilson.”",
+        "“Why didn't you tell me that before?”",
+        "“I tried to, but you didn't want to listen to me.”",
+        "Marli starts to cry.",
+        "“I was at work,” she says. “I work at night, and I don't have anybody to stay with him. After work, I found the police in the street with him. I said that I was at home and didn't hear him go out. If the judge finds out that he's alone every night, she'll take my son away from me.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she has to tell the truth.",
+          "answers": [
+            "Você tem que dizer a verdade.",
+            "Você precisa dizer a verdade."
+          ],
+          "to": "verdade"
+        },
+        {
+          "english": "Tell her that you won't say anything if the judge doesn't ask you.",
+          "answers": [
+            "Se a juíza não me perguntar, não vou dizer nada.",
+            "Não vou dizer nada se a juíza não me perguntar.",
+            "Se ela não me perguntar, eu não vou dizer nada."
+          ],
+          "to": "prometo"
+        }
+      ]
+    },
+    {
+      "id": "verdade",
+      "text": [
+        "— Não consigo — diz Marli. — Tenho muito medo.",
+        "Está na hora. A Marli entra comigo. O Adilson já está na frente da juíza. Se ela achar que ele sequestrou o menino, ele vai ficar oito anos na prisão.",
+        "— Agora vamos ouvir quem estava lá — diz a juíza, e olha para mim. — O que aconteceu?"
+      ],
+      "english": [
+        "“I can't,” says Marli. “I'm too scared.”",
+        "It's time. Marli goes in with me. Adilson is already in front of the judge. If she thinks he kidnapped the boy, he'll be in prison for eight years.",
+        "“Now let's hear from the person who was there,” says the judge, and she looks at me. “What happened?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that the boy was alone.",
+          "answers": [
+            "O menino estava sozinho."
+          ],
+          "to": "sozinho"
+        },
+        {
+          "english": "Say that you saw Adilson with the boy.",
+          "answers": [
+            "Eu vi o Adilson com o menino.",
+            "Vi o Adilson com o menino."
+          ],
+          "to": "com"
+        }
+      ]
+    },
+    {
+      "id": "prometo",
+      "text": [
+        "— Obrigada — diz Marli. — Mas e se ela perguntar?",
+        "— Não sei.",
+        "Está na hora. A Marli entra comigo. O Adilson já está na frente da juíza. Se ela achar que ele sequestrou o menino, ele vai ficar oito anos na prisão.",
+        "— Agora vamos ouvir quem estava lá — diz a juíza, e olha para mim. — O que aconteceu?"
+      ],
+      "english": [
+        "“Thank you,” says Marli. “But what if she does ask?”",
+        "“I don't know.”",
+        "It's time. Marli goes in with me. Adilson is already in front of the judge. If she thinks he kidnapped the boy, he'll be in prison for eight years.",
+        "“Now let's hear from the person who was there,” says the judge, and she looks at me. “What happened?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that the boy was alone.",
+          "answers": [
+            "O menino estava sozinho."
+          ],
+          "to": "sozinho"
+        },
+        {
+          "english": "Say that you saw Adilson with the boy.",
+          "answers": [
+            "Eu vi o Adilson com o menino.",
+            "Vi o Adilson com o menino."
+          ],
+          "to": "com"
+        }
+      ]
+    },
+    {
+      "id": "com",
+      "text": [
+        "— Isso a polícia já me disse — diz a juíza. — Mas ele sequestrou o menino?",
+        "— Você estava lá! — me diz Adilson. — Você viu o carro. Por favor, fala para ela!"
+      ],
+      "english": [
+        "“The police already told me that,” says the judge. “But did he kidnap the boy?”",
+        "“You were there!” Adilson says to me. “You saw the car. Please, tell her!”"
+      ],
+      "choices": [
+        {
+          "english": "Say no, he saved the boy.",
+          "answers": [
+            "Não, ele salvou o menino.",
+            "Não. O Adilson salvou o menino."
+          ],
+          "to": "sozinho"
+        },
+        {
+          "english": "Say yes.",
+          "answers": [
+            "Sim.",
+            "Sim, senhora."
+          ],
+          "to": "fim_prisao"
+        }
+      ]
+    },
+    {
+      "id": "sozinho",
+      "text": [
+        "Eu digo a verdade para a juíza: o menino saiu de casa sozinho, um carro quase matou o menino, e o Adilson salvou a vida dele.",
+        "— Foi isso que aconteceu — diz Adilson. — Eu disse isso para a polícia, mas ninguém queria me ouvir.",
+        "— Então o senhor pode ir, Adilson — diz a juíza. — O senhor está livre.",
+        "Mas ela ainda tem uma pergunta para mim.",
+        "— A mãe disse que estava em casa e não ouviu nada. Mas quem mora na casa ao lado deve saber. Onde ela estava?"
+      ],
+      "english": [
+        "I tell the judge the truth: the boy left the house alone, a car nearly killed the boy, and Adilson saved his life.",
+        "“That's what happened,” says Adilson. “I told the police that, but nobody wanted to listen to me.”",
+        "“Then you can go, Adilson,” says the judge. “You're free.”",
+        "But she still has a question for me.",
+        "“The mother said that she was at home and didn't hear anything. But the person who lives next door must know. Where was she?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that she was at work.",
+          "answers": [
+            "Ela estava no trabalho.",
+            "A Marli estava no trabalho.",
+            "No trabalho."
+          ],
+          "to": "trabalho"
+        },
+        {
+          "english": "Say that you don't know.",
+          "answers": [
+            "Não sei.",
+            "Eu não sei."
+          ],
+          "to": "naosei"
+        },
+        {
+          "english": "Tell Marli that she has to speak.",
+          "answers": [
+            "Marli, você tem que falar.",
+            "Você tem que falar, Marli.",
+            "Marli, você precisa falar."
+          ],
+          "to": "marli"
+        }
+      ]
+    },
+    {
+      "id": "trabalho",
+      "text": [
+        "— É verdade — diz Marli. — Eu trabalho à noite, e não tenho ninguém para ficar com ele. Não disse isso para a polícia porque tinha medo.",
+        "— Eu entendo — diz a juíza. — Mas um menino de quatro anos não pode ficar sozinho à noite. Se a senhora não encontrar alguém para ficar com ele, ele não pode mais viver com a senhora.",
+        "A Marli não tem ninguém. Mas eu moro na casa ao lado, e estou sempre em casa à noite."
+      ],
+      "english": [
+        "“It's true,” says Marli. “I work at night, and I don't have anybody to stay with him. I didn't tell the police that because I was afraid.”",
+        "“I understand,” says the judge. “But a four-year-old boy can't be alone at night. If you don't find somebody to stay with him, he can't live with you anymore.”",
+        "Marli has nobody. But I live next door, and I'm at home every night."
+      ],
+      "choices": [
+        {
+          "english": "Say that he can stay with you.",
+          "answers": [
+            "Ele pode ficar comigo.",
+            "O menino pode ficar comigo.",
+            "Eu posso ficar com ele."
+          ],
+          "to": "fim_ajuda"
+        },
+        {
+          "english": "Say nothing about it: tell Marli you're sorry.",
+          "answers": [
+            "Sinto muito, Marli.",
+            "Sinto muito."
+          ],
+          "to": "fim_longe"
+        }
+      ]
+    },
+    {
+      "id": "marli",
+      "text": [
+        "A Marli espera um pouco. Depois ela fala:",
+        "— Eu estava no trabalho. Eu trabalho à noite, e não tenho ninguém para ficar com ele. Eu disse para a polícia que estava em casa porque tenho medo de perder o meu filho.",
+        "— Obrigada por dizer a verdade — diz a juíza. — Mas um menino de quatro anos não pode ficar sozinho à noite. Se a senhora não encontrar alguém para ficar com ele, ele não pode mais viver com a senhora.",
+        "A Marli não tem ninguém. Mas eu moro na casa ao lado, e estou sempre em casa à noite."
+      ],
+      "english": [
+        "Marli waits a little. Then she speaks:",
+        "“I was at work. I work at night, and I don't have anybody to stay with him. I told the police that I was at home, because I'm afraid of losing my son.”",
+        "“Thank you for telling the truth,” says the judge. “But a four-year-old boy can't be alone at night. If you don't find somebody to stay with him, he can't live with you anymore.”",
+        "Marli has nobody. But I live next door, and I'm at home every night."
+      ],
+      "choices": [
+        {
+          "english": "Say that he can stay with you.",
+          "answers": [
+            "Ele pode ficar comigo.",
+            "O menino pode ficar comigo.",
+            "Eu posso ficar com ele."
+          ],
+          "to": "fim_ajuda"
+        },
+        {
+          "english": "Say nothing about it: tell Marli you're sorry.",
+          "answers": [
+            "Sinto muito, Marli.",
+            "Sinto muito."
+          ],
+          "to": "fim_longe"
+        }
+      ]
+    },
+    {
+      "id": "naosei",
+      "text": [
+        "— Eu estava em casa — diz Marli. — Mas eu não ouvi o meu filho sair.",
+        "Isso não é verdade, mas eu não digo nada. A juíza acha que a Marli disse a verdade.",
+        "O Adilson está livre, e a Marli vai para casa com o filho. Mas à noite ela vai para o trabalho, e o menino fica sozinho outra vez."
+      ],
+      "english": [
+        "“I was at home,” says Marli. “But I didn't hear my son go out.”",
+        "That isn't true, but I don't say anything. The judge thinks that Marli told the truth.",
+        "Adilson is free, and Marli goes home with her son. But at night she goes to work, and the boy is alone again."
+      ],
+      "choices": [
+        {
+          "english": "Go and tell Marli that the boy can stay with you.",
+          "answers": [
+            "O menino pode ficar comigo.",
+            "Marli, o menino pode ficar comigo.",
+            "Ele pode ficar comigo."
+          ],
+          "to": "fim_segredo"
+        },
+        {
+          "english": "Decide that it isn't your problem.",
+          "answers": [
+            "Não é problema meu.",
+            "Isso não é problema meu.",
+            "O problema não é meu."
+          ],
+          "to": "fim_medo"
+        }
+      ]
+    },
+    {
+      "id": "fim_ajuda",
+      "text": [
+        "— Então está bem — diz a juíza. — O menino pode ficar com a mãe.",
+        "Agora, quando a Marli vai para o trabalho, o menino fica comigo.",
+        "O Adilson ainda vive na rua, mas ele vem comer com a gente quase todo dia. O menino gosta muito dele.",
+        "— Você salvou o meu filho, e eu disse que você queria sequestrar ele — diz Marli um dia. — Sinto muito.",
+        "— O importante é que ele está vivo — diz Adilson."
+      ],
+      "english": [
+        "“All right, then,” says the judge. “The boy can stay with his mother.”",
+        "Now, when Marli goes to work, the boy stays with me.",
+        "Adilson still lives on the street, but he comes to eat with us almost every day. The boy likes him very much.",
+        "“You saved my son, and I said that you wanted to kidnap him,” says Marli one day. “I'm very sorry.”",
+        "“The important thing is that he's alive,” says Adilson."
+      ]
+    },
+    {
+      "id": "fim_longe",
+      "text": [
+        "O Adilson está livre, mas a Marli vai para casa sem o filho. Agora o menino vive com a mãe da Marli, muito longe daqui.",
+        "A Marli quase nunca vê o filho, e não fala mais comigo.",
+        "— Você está sempre em casa à noite — ela me disse. — Você podia ter feito alguma coisa, e não disse nada.",
+        "Eu disse a verdade, e um bom homem não foi para a prisão. Mas agora não tem mais nenhuma criança na casa ao lado, e eu penso muito no menino."
+      ],
+      "english": [
+        "Adilson is free, but Marli goes home without her son. Now the boy lives with Marli's mother, very far from here.",
+        "Marli hardly ever sees her son, and she doesn't talk to me anymore.",
+        "“You're always at home at night,” she told me. “You could have done something, and you didn't say anything.”",
+        "I told the truth, and a good man didn't go to prison. But now there isn't a child in the house next door anymore, and I think about the boy a lot."
+      ]
+    },
+    {
+      "id": "fim_segredo",
+      "text": [
+        "— Por que você quer me ajudar? — diz Marli.",
+        "— Porque um dia pode vir outro carro, e o Adilson pode não estar lá.",
+        "Agora o menino fica comigo toda noite. A juíza não sabe a verdade, e a Marli não perdeu o filho.",
+        "Todos os dias, antes de ir para o trabalho, a Marli leva comida para o Adilson."
+      ],
+      "english": [
+        "“Why do you want to help me?” says Marli.",
+        "“Because one day another car could come, and Adilson might not be there.”",
+        "Now the boy stays with me every night. The judge doesn't know the truth, and Marli didn't lose her son.",
+        "Every day, before going to work, Marli takes food to Adilson."
+      ]
+    },
+    {
+      "id": "fim_medo",
+      "text": [
+        "Uma semana depois, alguém me chama no meio da noite. É o Adilson.",
+        "— O menino está na rua outra vez — diz ele. — Vai lá, rápido!",
+        "— Por que você não pegou ele?",
+        "— Eu? Se eu pegar o menino, todo mundo vai dizer que eu quero sequestrar ele.",
+        "Vou correndo buscar o menino. Ele está bem, e hoje vai dormir na minha casa.",
+        "O Adilson está livre, mas agora ele tem medo de ajudar."
+      ],
+      "english": [
+        "A week later, somebody calls out to me in the middle of the night. It's Adilson.",
+        "“The boy is in the street again,” he says. “Go there, quick!”",
+        "“Why didn't you pick him up?”",
+        "“Me? If I pick the boy up, everybody will say that I want to kidnap him.”",
+        "I run to get the boy. He's fine, and tonight he's going to sleep at my house.",
+        "Adilson is free, but now he's afraid to help."
+      ]
+    },
+    {
+      "id": "fim_prisao",
+      "text": [
+        "— Isso não é verdade! — diz Adilson.",
+        "Mas a juíza acha que eu disse a verdade. Ele vai ficar oito anos na prisão.",
+        "A Marli sabe que ele não fez nada, mas ela também não diz nada. À noite ela ainda vai para o trabalho, e o menino ainda fica sozinho.",
+        "Um dia o menino quer me perguntar uma coisa:",
+        "— Um homem me salvou de um carro. Onde ele está?",
+        "Eu não sei o que dizer."
+      ],
+      "english": [
+        "“That's not true!” says Adilson.",
+        "But the judge thinks that I told the truth. He's going to be in prison for eight years.",
+        "Marli knows that he didn't do anything, but she doesn't say anything either. At night she still goes to work, and the boy is still alone.",
+        "One day the boy wants to ask me something:",
+        "“A man saved me from a car. Where is he?”",
+        "I don't know what to say."
+      ]
+    }
+  ]
+}

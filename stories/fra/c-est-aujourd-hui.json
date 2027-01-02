@@ -1,0 +1,359 @@
+{
+  "language": "fra",
+  "grams": 300,
+  "choice_grams": 300,
+  "title": "C'est aujourd'hui",
+  "title_english": "It's Today",
+  "genre": "everyday",
+  "names": [
+    "Émile",
+    "Sophie"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "anniversaire"
+      ],
+      "english": "birthday"
+    },
+    {
+      "forms": [
+        "gâteau"
+      ],
+      "english": "cake"
+    },
+    {
+      "forms": [
+        "frère"
+      ],
+      "english": "brother"
+    },
+    {
+      "forms": [
+        "dit",
+        "dis"
+      ],
+      "english": "says"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "C'est mon anniversaire aujourd'hui.",
+        "Je suis avec maman et mon frère Émile. Mais personne ne me dit rien.",
+        "— Comment tu vas, aujourd'hui ? dit maman."
+      ],
+      "english": [
+        "It's my birthday today.",
+        "I'm with Mom and my brother Émile. But nobody says anything to me.",
+        "“How are you today?” says Mom."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it's your birthday.",
+          "answers": [
+            "C'est mon anniversaire.",
+            "C'est mon anniversaire aujourd'hui.",
+            "Aujourd'hui, c'est mon anniversaire."
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Just tell her that you're fine.",
+          "answers": [
+            "Je vais bien.",
+            "Je vais très bien.",
+            "Bien, merci."
+          ],
+          "to": "quiet"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "— Ton anniversaire ? dit maman. C'est aujourd'hui ?",
+        "— Mais oui, maman ! dit Émile. C'est pour ça, le gâteau !",
+        "— Émile, non ! dit maman. Il n'y a pas de gâteau !"
+      ],
+      "english": [
+        "“Your birthday?” says Mom. “It's today?”",
+        "“Of course, Mom!” says Émile. “That's what the cake is for!”",
+        "“Émile, no!” says Mom. “There's no cake!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask where the cake is.",
+          "answers": [
+            "Il est où, le gâteau ?",
+            "Où est le gâteau ?",
+            "Le gâteau est où ?"
+          ],
+          "to": "cake_told"
+        },
+        {
+          "english": "Tell them that you have to go.",
+          "answers": [
+            "Je dois y aller."
+          ],
+          "to": "go"
+        }
+      ]
+    },
+    {
+      "id": "quiet",
+      "text": [
+        "— Très bien, dit maman. Et c'est tout.",
+        "— Maman, il est où, le gâteau ? dit Émile.",
+        "— Émile, non ! dit maman. Il n'y a pas de gâteau !"
+      ],
+      "english": [
+        "“Very good,” says Mom. And that's all.",
+        "“Mom, where's the cake?” says Émile.",
+        "“Émile, no!” says Mom. “There's no cake!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask who the cake is for.",
+          "answers": [
+            "C'est pour qui, le gâteau ?",
+            "Le gâteau est pour qui ?",
+            "Pour qui est le gâteau ?"
+          ],
+          "to": "cake"
+        },
+        {
+          "english": "Tell them that you have to go.",
+          "answers": [
+            "Je dois y aller."
+          ],
+          "to": "go"
+        }
+      ]
+    },
+    {
+      "id": "cake",
+      "text": [
+        "— Ce n'est pas pour toi, dit maman. Et maintenant, je dois y aller.",
+        "Alors, il n'y a plus que mon frère et moi.",
+        "— Moi, je sais quelque chose, dit Émile. Mais je ne te dis rien !"
+      ],
+      "english": [
+        "“It isn't for you,” says Mom. “And now I have to go.”",
+        "So now it's just my brother and me.",
+        "“I know something,” says Émile. “But I'm not telling you anything!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Émile to tell you everything.",
+          "answers": [
+            "Dis-moi tout.",
+            "Émile, dis-moi tout.",
+            "Dis-moi !"
+          ],
+          "to": "secret"
+        },
+        {
+          "english": "Tell him all right, he doesn't have to tell you anything.",
+          "answers": [
+            "D'accord, ne me dis rien.",
+            "D'accord, ne dis rien."
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "cake_told",
+      "text": [
+        "— Il n'y en a pas ! dit maman. Et maintenant, je dois y aller.",
+        "Alors, il n'y a plus que mon frère et moi.",
+        "— Moi, je sais quelque chose, dit Émile. Mais je ne te dis rien !"
+      ],
+      "english": [
+        "“There isn't one!” says Mom. “And now I have to go.”",
+        "So now it's just my brother and me.",
+        "“I know something,” says Émile. “But I'm not telling you anything!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Émile to tell you everything.",
+          "answers": [
+            "Dis-moi tout.",
+            "Émile, dis-moi tout.",
+            "Dis-moi !"
+          ],
+          "to": "secret"
+        },
+        {
+          "english": "Tell him all right, he doesn't have to tell you anything.",
+          "answers": [
+            "D'accord, ne me dis rien.",
+            "D'accord, ne dis rien."
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "secret",
+      "text": [
+        "— D'accord. Ce soir, tout le monde est là pour ton anniversaire ! Et il y a un gâteau pour toi !",
+        "— Mais pourquoi est-ce que maman ne me dit rien ?",
+        "— Je ne sais pas. Elle a dit : « Émile, ne dis rien ! »"
+      ],
+      "english": [
+        "“All right. Tonight, everyone's coming for your birthday! And there's a cake for you!”",
+        "“But why isn't Mom telling me anything?”",
+        "“I don't know. She said, ‘Émile, don't say anything!’”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you won't say anything to Mom.",
+          "answers": [
+            "Je ne dis rien à maman.",
+            "Je dis rien à maman.",
+            "D'accord, je ne dis rien à maman."
+          ],
+          "to": "end_secret"
+        },
+        {
+          "english": "Tell him that you're going to say something to Mom.",
+          "answers": [
+            "Je vais dire quelque chose à maman."
+          ],
+          "to": "end_now"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "— Merci ! dit Émile. Maman a dit : « Ne dis rien ! »",
+        "— C'est moi ! Je suis là ! dit maman.",
+        "— Tu dois être là ce soir, d'accord ?",
+        "Mais ce soir, je dois faire quelque chose avec Sophie. J'aime beaucoup Sophie."
+      ],
+      "english": [
+        "“Thank you!” says Émile. “Mom said, ‘Don't say anything!’”",
+        "“It's me! I'm back!” says Mom.",
+        "“You have to be here tonight, all right?”",
+        "But tonight, I'm supposed to do something with Sophie. I like Sophie a lot."
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you'll be here tonight.",
+          "answers": [
+            "Oui, je suis là ce soir.",
+            "D'accord, je suis là ce soir.",
+            "Oui, ce soir, je suis là."
+          ],
+          "to": "end_party"
+        },
+        {
+          "english": "Tell her no, tonight you're with your friend Sophie.",
+          "answers": [
+            "Non, ce soir, je suis avec Sophie.",
+            "Non, je suis avec Sophie ce soir."
+          ],
+          "to": "end_out"
+        }
+      ]
+    },
+    {
+      "id": "go",
+      "text": [
+        "— Et ce soir ? dit maman. Tu dois être là ce soir !",
+        "— Pourquoi ?",
+        "— Parce que… parce que c'est comme ça !",
+        "Mais ce soir, je dois faire quelque chose avec Sophie. J'aime beaucoup Sophie."
+      ],
+      "english": [
+        "“And tonight?” says Mom. “You have to be here tonight!”",
+        "“Why?”",
+        "“Because… because that's how it is!”",
+        "But tonight, I'm supposed to do something with Sophie. I like Sophie a lot."
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you'll be here tonight.",
+          "answers": [
+            "Oui, je suis là ce soir.",
+            "D'accord, je suis là ce soir.",
+            "Oui, ce soir, je suis là."
+          ],
+          "to": "end_party"
+        },
+        {
+          "english": "Tell her no, tonight you're with your friend Sophie.",
+          "answers": [
+            "Non, ce soir, je suis avec Sophie.",
+            "Non, je suis avec Sophie ce soir."
+          ],
+          "to": "end_out"
+        }
+      ]
+    },
+    {
+      "id": "end_party",
+      "text": [
+        "Et ce soir, tout le monde est là : maman, Émile et mon père aussi.",
+        "Le gâteau aussi est là. Et il est pour moi !",
+        "— C'est pour ton anniversaire ! dit maman."
+      ],
+      "english": [
+        "And tonight, everyone is here: Mom, Émile and my father too.",
+        "The cake is here too. And it's for me!",
+        "“It's for your birthday!” says Mom."
+      ]
+    },
+    {
+      "id": "end_out",
+      "text": [
+        "Ce soir, je suis avec Sophie, et on est très bien. Et je dis « À demain ! » à Sophie.",
+        "Maintenant, je suis avec maman et Émile, et il n'y a plus de gâteau.",
+        "— Tout le monde était là pour ton anniversaire, dit maman. Mais pas toi !",
+        "— Mais personne ne me l'a dit !"
+      ],
+      "english": [
+        "Tonight, I'm with Sophie, and we have a very nice time. And I say “See you tomorrow!” to Sophie.",
+        "Now I'm with Mom and Émile, and there's no cake left.",
+        "“Everyone was here for your birthday,” says Mom. “But not you!”",
+        "“But nobody told me!”"
+      ]
+    },
+    {
+      "id": "end_secret",
+      "text": [
+        "Ce soir, tout le monde est là. Et il y a un gâteau.",
+        "— C'est pour toi ! dit maman. C'est ton anniversaire !",
+        "— Pour moi ? Vraiment ? Merci, maman !",
+        "Je ne dis pas à maman que je sais tout. Et mon frère ne dit rien non plus."
+      ],
+      "english": [
+        "Tonight, everyone is here. And there's a cake.",
+        "“It's for you!” says Mom. “It's your birthday!”",
+        "“For me? Really? Thank you, Mom!”",
+        "I don't tell Mom that I know everything. And my brother doesn't say anything either."
+      ]
+    },
+    {
+      "id": "end_now",
+      "text": [
+        "— C'est moi ! Je suis là ! dit maman.",
+        "— Maman, je sais tout pour ce soir. Et le gâteau est pour moi !",
+        "— Qui te l'a dit ?",
+        "— C'est moi, dit Émile. Et le gâteau, c'est pour maintenant ?",
+        "— D'accord, dit maman. C'est pour maintenant. Mais ce soir, il n'y en a plus !"
+      ],
+      "english": [
+        "“It's me! I'm back!” says Mom.",
+        "“Mom, I know everything about tonight. And the cake is for me!”",
+        "“Who told you?”",
+        "“I did,” says Émile. “And the cake, is it for now?”",
+        "“All right,” says Mom. “It's for now. But tonight there won't be any left!”"
+      ]
+    }
+  ]
+}

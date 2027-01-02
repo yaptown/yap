@@ -1,0 +1,511 @@
+{
+  "language": "zho-hans",
+  "grams": 200,
+  "choice_grams": 200,
+  "title": "旺财要出去",
+  "title_english": "Wangcai Wants to Go Out",
+  "genre": "everyday",
+  "names": [
+    "旺财",
+    "小敏"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "狗"
+      ],
+      "english": "dog"
+    },
+    {
+      "forms": [
+        "出去"
+      ],
+      "english": "to go out"
+    },
+    {
+      "forms": [
+        "下雨"
+      ],
+      "english": "to rain"
+    },
+    {
+      "forms": [
+        "尿"
+      ],
+      "english": "to pee"
+    },
+    {
+      "forms": [
+        "一起"
+      ],
+      "english": "together"
+    },
+    {
+      "forms": [
+        "乖"
+      ],
+      "english": "good, well-behaved"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "旺财是我和小敏的狗。现在旺财要出去。",
+        "但是下雨了。我不想出去，小敏也不想出去。",
+        "“旺财要出去呢。”小敏说。"
+      ],
+      "english": [
+        "Wangcai is my dog and Xiaomin's. Right now, Wangcai wants to go out.",
+        "But it's raining. I don't want to go out, and neither does Xiaomin.",
+        "“Wangcai wants to go out,” says Xiaomin."
+      ],
+      "choices": [
+        {
+          "english": "Tell Xiaomin to go.",
+          "answers": [
+            "你去吧。",
+            "那你去吧。",
+            "小敏，你去吧。"
+          ],
+          "to": "her"
+        },
+        {
+          "english": "Tell Xiaomin that you'll go.",
+          "answers": [
+            "我去。",
+            "我去吧。",
+            "好，我去。"
+          ],
+          "to": "igo"
+        },
+        {
+          "english": "Tell Wangcai he can't go out now.",
+          "answers": [
+            "旺财，现在不能出去。",
+            "现在不能出去。",
+            "你现在不能出去。"
+          ],
+          "to": "later"
+        }
+      ]
+    },
+    {
+      "id": "her",
+      "text": [
+        "“我不想去，下雨了！你去吧。”",
+        "“我也不想去。”",
+        "“那我们看看旺财喜欢谁。它喜欢我，我就去。它喜欢你，你就去。”"
+      ],
+      "english": [
+        "“I don't want to go, it's raining! You go.”",
+        "“I don't want to go either.”",
+        "“Then let's see who Wangcai likes. If he likes me, I'll go. If he likes you, you'll go.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Wangcai to come here.",
+          "answers": [
+            "旺财，过来！",
+            "过来，旺财！",
+            "旺财，快过来！"
+          ],
+          "to": "come"
+        },
+        {
+          "english": "Tell Xiaomin that Wangcai likes her.",
+          "answers": [
+            "旺财喜欢你。",
+            "旺财很喜欢你。",
+            "它喜欢你。"
+          ],
+          "to": "tomin"
+        },
+        {
+          "english": "Tell Xiaomin that you should go together.",
+          "answers": [
+            "我们一起去吧。",
+            "我们两个一起去吧。",
+            "一起去吧。"
+          ],
+          "to": "both"
+        }
+      ]
+    },
+    {
+      "id": "igo",
+      "text": [
+        "“你真好！”小敏说。",
+        "“旺财，我们出去吧！”",
+        "旺财看了看，还在下雨！现在它也不想出去了。"
+      ],
+      "english": [
+        "“You're so nice!” says Xiaomin.",
+        "“Wangcai, let's go out!”",
+        "Wangcai takes a look. It's still raining! Now he doesn't want to go out either."
+      ],
+      "choices": [
+        {
+          "english": "Tell Wangcai to come quickly.",
+          "answers": [
+            "旺财，快来！",
+            "快来，旺财！",
+            "快过来，旺财！"
+          ],
+          "to": "out"
+        },
+        {
+          "english": "Tell him OK, then you two won't go.",
+          "answers": [
+            "好吧，那我们不去了。",
+            "好，那就不去了。",
+            "好吧，不去了。"
+          ],
+          "to": "later"
+        },
+        {
+          "english": "Tell Xiaomin to come too.",
+          "answers": [
+            "小敏，你也来吧。",
+            "你也来吧。",
+            "小敏，来吧！"
+          ],
+          "to": "both"
+        }
+      ]
+    },
+    {
+      "id": "later",
+      "text": [
+        "旺财看了看我，也看了看小敏。",
+        "“旺财要尿了！”小敏说。"
+      ],
+      "english": [
+        "Wangcai looks at me, and at Xiaomin too.",
+        "“Wangcai's about to pee!” says Xiaomin."
+      ],
+      "choices": [
+        {
+          "english": "Tell Xiaomin that you'll go.",
+          "answers": [
+            "我去。",
+            "我去吧。",
+            "好，我去。"
+          ],
+          "to": "quick"
+        },
+        {
+          "english": "Tell Xiaomin to go.",
+          "answers": [
+            "你去吧。",
+            "那你去吧。",
+            "小敏，你去吧。"
+          ],
+          "to": "her2"
+        },
+        {
+          "english": "Tell Wangcai not to pee here.",
+          "answers": [
+            "旺财，别在这里尿！",
+            "别在这里尿！",
+            "不要在这里尿！"
+          ],
+          "to": "pee"
+        }
+      ]
+    },
+    {
+      "id": "come",
+      "text": [
+        "旺财很快就过来了。",
+        "“你看，它喜欢你！”小敏说，“你去吧！”"
+      ],
+      "english": [
+        "Wangcai comes right over.",
+        "“You see, he likes you!” says Xiaomin. “You go!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her OK, you'll go.",
+          "answers": [
+            "好，我去。",
+            "好吧，我去。",
+            "我去。"
+          ],
+          "to": "out"
+        },
+        {
+          "english": "Tell Xiaomin that you should go together.",
+          "answers": [
+            "我们一起去吧。",
+            "我们两个一起去吧。",
+            "一起去吧。"
+          ],
+          "to": "both"
+        }
+      ]
+    },
+    {
+      "id": "tomin",
+      "text": [
+        "“真的吗？旺财，过来！”小敏说。",
+        "“啊，它真的过来了！它喜欢我，那我去吧。但是你真的不去吗？”"
+      ],
+      "english": [
+        "“Really? Wangcai, come here!” says Xiaomin.",
+        "“Oh, he really came! He likes me, so I'll go. But are you really not going?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll go too.",
+          "answers": [
+            "我也去。",
+            "好，我也去。",
+            "那我也去。"
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell her no, you're not going.",
+          "answers": [
+            "我不去。",
+            "我真的不去。",
+            "真的不去。"
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "her2",
+      "text": [
+        "“好吧，我去。”小敏说，“但是你真的不去吗？”"
+      ],
+      "english": [
+        "“All right, I'll go,” says Xiaomin. “But are you really not going?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll go too.",
+          "answers": [
+            "我也去。",
+            "好，我也去。",
+            "那我也去。"
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell her no, you're not going.",
+          "answers": [
+            "我不去。",
+            "我真的不去。",
+            "真的不去。"
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "out",
+      "text": [
+        "我和旺财出去了。还在下雨。",
+        "旺财看了看我，但它就是不尿。"
+      ],
+      "english": [
+        "Wangcai and I go out. It's still raining.",
+        "Wangcai looks at me, but he just won't pee."
+      ],
+      "choices": [
+        {
+          "english": "Tell him to pee quickly.",
+          "answers": [
+            "旺财，快尿！",
+            "快尿吧！",
+            "快尿啊，旺财！"
+          ],
+          "to": "good"
+        },
+        {
+          "english": "Tell him OK, no peeing, then.",
+          "answers": [
+            "好吧，那不尿了。",
+            "好吧，不尿了。",
+            "那就不尿了。"
+          ],
+          "to": "back"
+        }
+      ]
+    },
+    {
+      "id": "quick",
+      "text": [
+        "我和旺财出去了。旺财很快就尿了。",
+        "还在下雨，但是旺财很喜欢！它想在这里看看。"
+      ],
+      "english": [
+        "Wangcai and I go out. Wangcai pees right away.",
+        "It's still raining, but Wangcai loves it! He wants to stay here and look around."
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, take a look around.",
+          "answers": [
+            "好吧，你看看吧。",
+            "好，你看吧。",
+            "好吧，那你看看。"
+          ],
+          "to": "stay"
+        },
+        {
+          "english": "Tell him to come with you.",
+          "answers": [
+            "旺财，跟我来！",
+            "跟我来，旺财！",
+            "跟我来吧。"
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "“好，我们一起去！”",
+        "我们和旺财出去了。还在下雨，但是我们都在，旺财喜欢这样。它很快就尿了。",
+        "“有你在，下雨也很好。”小敏说。"
+      ],
+      "english": [
+        "“OK, let's go together!”",
+        "We go out with Wangcai. It's still raining, but we're all here, and Wangcai likes that. He soon pees.",
+        "“With you here, even the rain is nice,” says Xiaomin."
+      ],
+      "choices": [
+        {
+          "english": "Tell her you like it too.",
+          "answers": [
+            "我也喜欢。",
+            "我也很喜欢。",
+            "我也喜欢这样。"
+          ],
+          "to": "love"
+        },
+        {
+          "english": "Tell her you don't like the rain.",
+          "answers": [
+            "我不喜欢下雨。",
+            "但是我不喜欢下雨。"
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "love",
+      "text": [
+        "“那如果旺财还要出去，我们就一起去！”",
+        "“好！”",
+        "旺财看了看我们。我想，它也很喜欢我们。"
+      ],
+      "english": [
+        "“Then if Wangcai wants to go out again, let's go together!”",
+        "“OK!”",
+        "Wangcai looks at us. I think he likes us a lot too."
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "“真的吗？但是你还在这里。你真好。”",
+        "我们很快就回来了。回来真好！"
+      ],
+      "english": [
+        "“Really? But you're still here. You're so nice.”",
+        "Soon we're back. It's so good to be back!"
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "小敏和旺财出去了，我没去。",
+        "他们很快就回来了。“旺财尿了，”小敏说，“但是我不喜欢下雨！如果旺财还要出去，就你去！”",
+        "旺财看了看我。它现在就想出去！"
+      ],
+      "english": [
+        "Xiaomin and Wangcai go out. I don't.",
+        "They're soon back. “Wangcai peed,” says Xiaomin, “but I don't like the rain! If Wangcai wants to go out again, you go!”",
+        "Wangcai looks at me. He wants to go out right now!"
+      ]
+    },
+    {
+      "id": "good",
+      "text": [
+        "旺财看了看我，然后就尿了。",
+        "“旺财，你真乖！你看，不下雨了！”",
+        "现在旺财很喜欢这里，我也喜欢。"
+      ],
+      "english": [
+        "Wangcai looks at me, and then he pees.",
+        "“Wangcai, good boy! Look, it's stopped raining!”",
+        "Now Wangcai likes it here, and so do I."
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "我们回来了。",
+        "“旺财尿了吗？”小敏说。",
+        "“没有。啊，它现在要尿了！我去过了，你去吧！”",
+        "小敏和旺财就出去了。"
+      ],
+      "english": [
+        "We come back.",
+        "“Did Wangcai pee?” says Xiaomin.",
+        "“No. Oh, now he's about to pee! I've been, so you go!”",
+        "So Xiaomin and Wangcai go out."
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "然后小敏也来了。“你怎么还不回来？”",
+        "“旺财喜欢下雨！”",
+        "“真的吗？我也要看看！”",
+        "现在我们都在这里看旺财。"
+      ],
+      "english": [
+        "Then Xiaomin comes too. “Why aren't you back yet?”",
+        "“Wangcai likes the rain!”",
+        "“Really? I want to see that too!”",
+        "Now we're both here watching Wangcai."
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "我和旺财回来了。",
+        "“旺财尿了吗？”小敏说。",
+        "“尿了！”",
+        "“很好！啊，你看！现在不下雨了！”"
+      ],
+      "english": [
+        "Wangcai and I come back.",
+        "“Did Wangcai pee?” says Xiaomin.",
+        "“Yes!”",
+        "“Great! Oh, look! Now it's stopped raining!”"
+      ]
+    },
+    {
+      "id": "pee",
+      "text": [
+        "旺财看了看小敏。“也别在我这里尿！”小敏说。",
+        "但是旺财已经尿了。",
+        "“旺财，我们现在就出去！”我说。但是它不想出去了。"
+      ],
+      "english": [
+        "Wangcai looks at Xiaomin. “Don't pee over here by me either!” says Xiaomin.",
+        "But Wangcai has already peed.",
+        "“Wangcai, we're going out right now!” I say. But he doesn't want to go out anymore."
+      ]
+    }
+  ]
+}

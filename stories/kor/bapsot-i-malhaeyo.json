@@ -1,0 +1,540 @@
+{
+  "language": "kor",
+  "grams": 750,
+  "choice_grams": 750,
+  "title": "밥솥이 말해요",
+  "title_english": "The Rice Cooker Is Talking",
+  "genre": "absurd comedy",
+  "names": [
+    "세영"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "밥솥"
+      ],
+      "english": "rice cooker"
+    },
+    {
+      "forms": [
+        "먹었어",
+        "먹었어요",
+        "먹는",
+        "먹자"
+      ],
+      "english": "ate (먹는: eating)"
+    },
+    {
+      "forms": [
+        "줬어",
+        "줬어요",
+        "줄게",
+        "줄게요",
+        "돌려줄게"
+      ],
+      "english": "gave (줄게: I’ll give; 돌려줄게: I’ll give back)"
+    },
+    {
+      "forms": [
+        "맛있어요"
+      ],
+      "english": "is delicious"
+    },
+    {
+      "forms": [
+        "살아요"
+      ],
+      "english": "lives"
+    },
+    {
+      "forms": [
+        "핸드폰"
+      ],
+      "english": "mobile phone"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "나는 세영이에요. 혼자 살아요. 가족은 다른 집에 살아요. 우리 집에는 큰 밥솥이 하나 있어요. 엄마가 나한테 줬어요.",
+        "이 밥솥은 말을 해요. “밥이 다 됐어요.” 항상 이 말만 해요.",
+        "그런데 오늘은 다른 말도 해요.",
+        "“밥이 다 됐어요. 세영 씨, 오늘도 혼자 먹어요?”"
+      ],
+      "english": [
+        "I’m Seyoung. I live alone. My family lives in another house. I have a big rice cooker. My mom gave it to me.",
+        "This rice cooker talks. “The rice is ready.” That’s all it ever says.",
+        "But today it says something else too.",
+        "“The rice is ready. Seyoung, are you eating alone again today?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask it why it’s suddenly talking.",
+          "answers": [
+            "왜 갑자기 말을 해?",
+            "갑자기 왜 말을 해?",
+            "너 왜 말을 해?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell it to be quiet.",
+          "answers": [
+            "조용히 해.",
+            "좀 조용히 해."
+          ],
+          "to": "quiet"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“나는 원래 말을 아주 잘해요. 그냥 말을 안 했어요. 그런데 오늘은 꼭 해야 할 말이 있어요.”",
+        "“나는 큰 밥솥이에요. 밥을 아주 많이 할 수 있어요. 그런데 이 집에서는 항상 세영 씨 밥만 해요. 난 이게 싫어요.”"
+      ],
+      "english": [
+        "“I’ve always been very good at talking. I just didn’t talk. But today there’s something I really have to say.”",
+        "“I’m a big rice cooker. I can make a whole lot of rice. But in this home I only ever make rice for you, Seyoung. I don’t like it.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell it that you like being alone.",
+          "answers": [
+            "난 혼자가 좋아.",
+            "나는 혼자가 좋아.",
+            "혼자가 좋아."
+          ],
+          "to": "alone"
+        },
+        {
+          "english": "Ask it what it wants to do.",
+          "answers": [
+            "뭘 하고 싶어?",
+            "그럼 뭘 하고 싶어?",
+            "넌 뭘 하고 싶어?"
+          ],
+          "to": "want"
+        }
+      ]
+    },
+    {
+      "id": "quiet",
+      "text": [
+        "“싫어요. 나는 원래 말을 아주 잘해요. 그냥 말을 안 했어요. 그런데 오늘은 꼭 해야 할 말이 있어요.”",
+        "“나는 큰 밥솥이에요. 밥을 아주 많이 할 수 있어요. 그런데 이 집에서는 항상 세영 씨 밥만 해요. 난 이게 싫어요.”"
+      ],
+      "english": [
+        "“I don’t want to. I’ve always been very good at talking. I just didn’t talk. But today there’s something I really have to say.”",
+        "“I’m a big rice cooker. I can make a whole lot of rice. But in this home I only ever make rice for you, Seyoung. I don’t like it.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell it that you like being alone.",
+          "answers": [
+            "난 혼자가 좋아.",
+            "나는 혼자가 좋아.",
+            "혼자가 좋아."
+          ],
+          "to": "alone"
+        },
+        {
+          "english": "Ask it what it wants to do.",
+          "answers": [
+            "뭘 하고 싶어?",
+            "그럼 뭘 하고 싶어?",
+            "넌 뭘 하고 싶어?"
+          ],
+          "to": "want"
+        }
+      ]
+    },
+    {
+      "id": "want",
+      "text": [
+        "“나는 밥을 많이 하고 싶어요! 사람들이 이 집에 와서 다 같이 먹어야 해요!”",
+        "“누가 와?”",
+        "“세영 씨는 친구가 있잖아요. 엄마도 있잖아요. 전화 한번 해 봐요!”"
+      ],
+      "english": [
+        "“I want to make lots of rice! People have to come to this home, and everyone has to eat together!”",
+        "“Who would come?”",
+        "“You have a friend, don’t you? You have a mom too. Try giving them a call!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell it that you should call your friend.",
+          "answers": [
+            "친구한테 전화해야지.",
+            "그래, 친구한테 전화해야지.",
+            "그럼 친구한테 전화해야지."
+          ],
+          "to": "friend"
+        },
+        {
+          "english": "Tell it that you should call your mom.",
+          "answers": [
+            "엄마한테 전화해야지.",
+            "그래, 엄마한테 전화해야지.",
+            "그럼 엄마한테 전화해야지."
+          ],
+          "to": "mom"
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "“정말요? 어제 친구가 전화로 ‘우리 집에 와’라고 했어요. 세영 씨는 ‘일이 많아서 못 가’라고 했어요. 하지만 일은 안 했어요. 여기서 혼자 핸드폰으로 영화만 봤어요.”",
+        "다 사실이에요. 이 밥솥은 다 알아요!",
+        "“세영 씨는 친구가 있잖아요. 엄마도 있잖아요. 전화 한번 해 봐요!”"
+      ],
+      "english": [
+        "“Really? Yesterday your friend said on the phone, ‘Come to my place.’ You said, ‘I can’t come, I have a lot of work.’ But you didn’t work. You just watched a movie here alone, on your phone.”",
+        "It’s all true. This rice cooker knows everything!",
+        "“You have a friend, don’t you? You have a mom too. Try giving them a call!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell it that you should call your friend.",
+          "answers": [
+            "친구한테 전화해야지.",
+            "그래, 친구한테 전화해야지.",
+            "그럼 친구한테 전화해야지."
+          ],
+          "to": "friend"
+        },
+        {
+          "english": "Tell it that you should call your mom.",
+          "answers": [
+            "엄마한테 전화해야지.",
+            "그래, 엄마한테 전화해야지.",
+            "그럼 엄마한테 전화해야지."
+          ],
+          "to": "mom"
+        },
+        {
+          "english": "Tell it that you still like being alone.",
+          "answers": [
+            "그래도 난 혼자가 좋아.",
+            "그래도 혼자가 좋아.",
+            "난 그래도 혼자가 좋아."
+          ],
+          "to": "strike"
+        }
+      ]
+    },
+    {
+      "id": "strike",
+      "text": [
+        "“알았어요. 그럼 나도 이제 일 안 해요. 이제 밥은 없어요!”",
+        "“뭐? 그건 내 밥이야!”",
+        "“다른 사람이랑 같이 먹어요. 그럼 밥을 줄게요.”",
+        "밥은 밥솥 안에 있어요. 그런데 밥솥이 밥을 안 줘요. 우리 집에 커피는 있어요."
+      ],
+      "english": [
+        "“All right. Then I’m not working anymore either. No more rice!”",
+        "“What? That’s my rice!”",
+        "“Eat with somebody else. Then I’ll give you the rice.”",
+        "The rice is inside the rice cooker. But the rice cooker won’t give it to me. I do have coffee."
+      ],
+      "choices": [
+        {
+          "english": "Tell it that you should call your friend.",
+          "answers": [
+            "친구한테 전화해야지.",
+            "그래, 친구한테 전화해야지.",
+            "그럼 친구한테 전화해야지."
+          ],
+          "to": "friend"
+        },
+        {
+          "english": "Tell it that you don’t need rice: you have coffee.",
+          "answers": [
+            "밥은 필요 없어. 커피가 있어.",
+            "밥 필요 없어. 커피 있어.",
+            "난 커피가 있어. 밥은 필요 없어."
+          ],
+          "to": "coffee"
+        }
+      ]
+    },
+    {
+      "id": "coffee",
+      "text": [
+        "나는 밥을 안 먹어요. 오늘은 그냥 커피예요. 커피는 말을 안 해요. 참 좋아요.",
+        "그때 내 핸드폰이 말을 해요.",
+        "“세영 씨, 또 커피예요? 물도 좀 먹어요.”",
+        "“뭐야? 너도 말을 해?”",
+        "“네. 나도 할 말이 있어요. 아주 많이요. 어제 그 영화는 정말 별로였어요.”",
+        "“네, 정말 별로였어요.” 밥솥도 말해요.",
+        "이제 밥솥이랑 핸드폰은 친구예요. 둘이 계속 내 얘기를 해요. 우리 집에서 나만 말이 없어요."
+      ],
+      "english": [
+        "I don’t eat any rice. Today it’s just coffee. Coffee doesn’t talk. It’s really nice.",
+        "Just then my phone starts talking.",
+        "“Coffee again, Seyoung? Have some water too.”",
+        "“What? You talk too?”",
+        "“Yes. I have something to say too. A lot. That movie yesterday was really not very good.”",
+        "“Yes, it really wasn’t,” says the rice cooker too.",
+        "The rice cooker and the phone are friends now. The two of them keep talking about me. In my home, I’m the only one who doesn’t talk."
+      ]
+    },
+    {
+      "id": "friend",
+      "text": [
+        "나는 친구한테 전화를 해요.",
+        "“세영아! 어제는 왜 우리 집에 안 왔어? 일 때문에? 일은 다 했어?”",
+        "그때 밥솥이 말해요. “세영 씨는 어제 일 안 했어요! 집에서 혼자 영화 봤어요!”",
+        "“뭐? 세영아, 방금 누구야?”"
+      ],
+      "english": [
+        "I call my friend.",
+        "“Seyoung! Why didn’t you come to my place yesterday? Was it because of work? Did you finish your work?”",
+        "Just then the rice cooker speaks. “Seyoung didn’t work yesterday! Seyoung watched a movie alone at home!”",
+        "“What? Seyoung, who was that just now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell your friend that it’s your rice cooker.",
+          "answers": [
+            "우리 집 밥솥이야.",
+            "내 밥솥이야.",
+            "그건 우리 집 밥솥이야."
+          ],
+          "to": "rice"
+        },
+        {
+          "english": "Tell your friend that it’s nobody.",
+          "answers": [
+            "아무도 아니야.",
+            "아냐, 아무도 아니야."
+          ],
+          "to": "nobody"
+        }
+      ]
+    },
+    {
+      "id": "nobody",
+      "text": [
+        "“아무도 아니야? 방금 누가 말을 했어!”",
+        "“나는 세영 씨 밥솥이에요!” 밥솥이 말해요.",
+        "“뭐? 밥솥이 말을 해? 세영아, 왜 나한테 말 안 했어? 나도 그 밥솥 보고 싶어!”",
+        "“그런데 밥솥 말이 사실이야? 어제 일 안 했어?”"
+      ],
+      "english": [
+        "“Nobody? Somebody was talking just now!”",
+        "“I’m Seyoung’s rice cooker!” says the rice cooker.",
+        "“What? A rice cooker that talks? Seyoung, why didn’t you tell me? I want to see that rice cooker too!”",
+        "“But is what the rice cooker says true? You didn’t work yesterday?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell your friend that it’s true, and that you’re sorry.",
+          "answers": [
+            "사실이야. 미안해.",
+            "미안해. 사실이야.",
+            "응, 사실이야. 미안해."
+          ],
+          "to": "friends"
+        },
+        {
+          "english": "Tell your friend that you’ll tell them later.",
+          "answers": [
+            "나중에 말해 줄게.",
+            "내가 나중에 말해 줄게.",
+            "나중에 다 말해 줄게."
+          ],
+          "to": "later"
+        }
+      ]
+    },
+    {
+      "id": "rice",
+      "text": [
+        "“밥솥? 밥솥이 그런 말을 해?”",
+        "“네! 나도 할 말이 있어요! 아주 많이요!” 밥솥이 말해요.",
+        "“진짜 밥솥이야? 나도 그 밥솥 보고 싶어!”",
+        "“그런데 세영아, 밥솥 말이 사실이야? 어제 일 안 했어?”"
+      ],
+      "english": [
+        "“A rice cooker? A rice cooker says things like that?”",
+        "“Yes! I have something to say too! A lot!” says the rice cooker.",
+        "“Is it really a rice cooker? I want to see that rice cooker too!”",
+        "“But Seyoung, is what the rice cooker says true? You didn’t work yesterday?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell your friend that it’s true, and that you’re sorry.",
+          "answers": [
+            "사실이야. 미안해.",
+            "미안해. 사실이야.",
+            "응, 사실이야. 미안해."
+          ],
+          "to": "friends"
+        },
+        {
+          "english": "Tell your friend that you’ll tell them later.",
+          "answers": [
+            "나중에 말해 줄게.",
+            "내가 나중에 말해 줄게.",
+            "나중에 다 말해 줄게."
+          ],
+          "to": "later"
+        }
+      ]
+    },
+    {
+      "id": "friends",
+      "text": [
+        "“난 그냥 집에 있는 게 좋아. 그런데 너한테 그 말을 못 했어.”",
+        "“괜찮아. 우린 친구잖아. 그럼 오늘은 너희 집에서 같이 밥 먹자. 어때?”",
+        "“좋아! 어서 와!”",
+        "“빨리 와요! 밥은 아주 많이 있어요!” 밥솥이 말해요.",
+        "이제 친구가 우리 집에 왔어요. 밥솥은 정말 좋아해요. “어서 와요! 여기 앉아요!”",
+        "우리는 같이 밥을 먹어요. 밥이 정말 맛있어요.",
+        "밥솥이 친구한테 말해요. “그런데 지금 하는 일을 좋아해요?”",
+        "“음… 사실은 안 좋아해요.”",
+        "“그럼 왜 해요?”",
+        "친구가 나를 봐요. “세영아, 네 밥솥은 말을 너무 많이 해.”",
+        "“응, 나도 알아.”",
+        "“다음에는 다른 친구도 같이 와요!” 밥솥이 말해요."
+      ],
+      "english": [
+        "“I just like being at home. But I couldn’t tell you that.”",
+        "“It’s OK. We’re friends, aren’t we? Then let’s eat together at your place today. How about that?”",
+        "“Great! Come on over!”",
+        "“Come quickly! There’s a whole lot of rice!” says the rice cooker.",
+        "Now my friend is at my place. The rice cooker is so happy. “Welcome! Sit here!”",
+        "We eat together. The rice is really delicious.",
+        "The rice cooker says to my friend, “By the way, do you like the job you’re doing now?”",
+        "“Um… Actually, I don’t.”",
+        "“Then why do you do it?”",
+        "My friend looks at me. “Seyoung, your rice cooker talks too much.”",
+        "“Yeah, I know.”",
+        "“Next time, let another friend come along too!” says the rice cooker."
+      ]
+    },
+    {
+      "id": "later",
+      "text": [
+        "“그래… 알았어.” 친구는 이제 말을 안 해요.",
+        "“왜 친구한테 ‘우리 집에 와’라고 안 했어요?” 밥솥이 말해요.",
+        "“몰라. 그냥 그 말을 못 했어.”",
+        "“그럼 먼저 밥을 먹어요. 밥은 여기 있어요.” 밥솥이 말해요.",
+        "나는 혼자 밥을 먹어요. 그런데 오늘은 밥이 별로예요.",
+        "“다 먹었어요?” 밥솥이 말해요. “그럼 친구한테 다시 전화해요.”"
+      ],
+      "english": [
+        "“Right… OK.” My friend doesn’t say anything more.",
+        "“Why didn’t you tell your friend, ‘Come to my place’?” says the rice cooker.",
+        "“I don’t know. I just couldn’t say it.”",
+        "“Then eat your rice first. Here it is,” says the rice cooker.",
+        "I eat my rice alone. But today the rice isn’t very good.",
+        "“Have you finished eating?” says the rice cooker. “Then call your friend again.”"
+      ]
+    },
+    {
+      "id": "mom",
+      "text": [
+        "나는 엄마한테 전화를 해요.",
+        "“엄마, 밥 먹었어?”",
+        "“아니, 아직. 세영아, 무슨 일 있어?”",
+        "그때 밥솥이 말해요. “세영 씨는 항상 혼자 먹어요! 친구 집에도 안 가요!”",
+        "“아이고, 그 밥솥! 우리 집에서도 말을 너무 많이 했어. 그래서 너한테 줬어.”",
+        "“뭐? 엄마도 이걸 알아? 왜 나한테 말 안 했어?”",
+        "“미안해. 그런데 너 정말 항상 혼자 먹어?”"
+      ],
+      "english": [
+        "I call my mom.",
+        "“Mom, have you eaten?”",
+        "“No, not yet. Seyoung, is something wrong?”",
+        "Just then the rice cooker speaks. “Seyoung always eats alone! And doesn’t even go to a friend’s place!”",
+        "“Oh no, that rice cooker! It talked too much at our place too. That’s why I gave it to you.”",
+        "“What? You know about it? Why didn’t you tell me?”",
+        "“Sorry. But do you really always eat alone?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell your mom and dad to come to your place.",
+          "answers": [
+            "엄마, 아빠랑 같이 우리 집에 와.",
+            "엄마, 아빠랑 우리 집에 와.",
+            "아빠랑 같이 우리 집에 와."
+          ],
+          "to": "parents"
+        },
+        {
+          "english": "Tell her that you’ll give the rice cooker back.",
+          "answers": [
+            "이 밥솥 엄마한테 돌려줄게.",
+            "엄마한테 밥솥을 돌려줄게.",
+            "밥솥 돌려줄게."
+          ],
+          "to": "back"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "“돌려줄게? 안 돼! 절대 안 돼!”",
+        "“왜?”",
+        "“그 밥솥이 아빠한테 계속 ‘일 좀 해요’라고 했어. 그래서 이제 우리 집 밥은 아빠가 해. 나는 정말 좋아. 그런데 아빠는 그 밥솥을 안 좋아해.”",
+        "“내가 아주 좋은 일을 했어요!” 밥솥이 말해요.",
+        "“세영아, 그 밥솥은 말을 너무 많이 해. 그래도 다 좋은 말이야. 잘 들어.”"
+      ],
+      "english": [
+        "“Give it back? No! Absolutely not!”",
+        "“Why?”",
+        "“That rice cooker kept telling your dad, ‘Do some work.’ So now your dad makes the rice at our place. I love it. But your dad doesn’t like that rice cooker.”",
+        "“I did a very good thing!” says the rice cooker.",
+        "“Seyoung, that rice cooker talks too much. Still, it’s all good advice. Listen to it.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell your mom and dad to come to your place.",
+          "answers": [
+            "엄마, 아빠랑 같이 우리 집에 와.",
+            "엄마, 아빠랑 우리 집에 와.",
+            "아빠랑 같이 우리 집에 와."
+          ],
+          "to": "parents"
+        },
+        {
+          "english": "Tell her that you should call your friend.",
+          "answers": [
+            "나는 친구한테 전화해야지.",
+            "그럼 친구한테 전화해야지.",
+            "알았어. 친구한테 전화해야지."
+          ],
+          "to": "friend"
+        }
+      ]
+    },
+    {
+      "id": "parents",
+      "text": [
+        "“그래, 좋아! 지금 바로 간다!”",
+        "이제 우리 집에 엄마랑 아빠가 있어요. 밥솥은 정말 좋아해요. “사람이 왔어요! 밥이 다 됐어요! 다들 앉아요!”",
+        "“이 밥솥은 아직도 말을 해?” 아빠가 말해요.",
+        "“네! 그런데 세영 씨는 물을 잘 안 먹어요.”",
+        "“그래? 세영아, 물 좀 먹어!” 엄마가 말해요.",
+        "“그리고 항상 영화만 봐요.”",
+        "“세영아, 영화 좀 그만 봐!”",
+        "이제 엄마랑 밥솥이 같이 나한테 ‘이거 해! 그거 하지 마!’라고 해요. 그래도 다 같이 먹는 밥은 정말 맛있어요."
+      ],
+      "english": [
+        "“OK, great! We’re coming right now!”",
+        "Now my mom and dad are at my place. The rice cooker is so happy. “People are here! The rice is ready! Sit down, everyone!”",
+        "“This rice cooker still talks?” says Dad.",
+        "“Yes! And Seyoung hardly drinks any water.”",
+        "“Really? Seyoung, drink some water!” says Mom.",
+        "“And Seyoung only ever watches movies.”",
+        "“Seyoung, enough with the movies!”",
+        "Now Mom and the rice cooker both tell me, ‘Do this! Don’t do that!’ Still, rice eaten all together is really delicious."
+      ]
+    }
+  ]
+}

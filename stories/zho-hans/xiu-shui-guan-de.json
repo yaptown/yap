@@ -1,0 +1,484 @@
+{
+  "language": "zho-hans",
+  "grams": 750,
+  "choice_grams": 750,
+  "title": "修水管的",
+  "title_english": "The Plumber",
+  "genre": "crime comedy",
+  "names": [
+    "吕"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "小偷"
+      ],
+      "english": "thief, burglar"
+    },
+    {
+      "forms": [
+        "修水管的",
+        "水管",
+        "修",
+        "修好"
+      ],
+      "english": "plumber (水管: water pipe; 修: to fix; 修好: to get it fixed)"
+    },
+    {
+      "forms": [
+        "奶奶",
+        "老奶奶"
+      ],
+      "english": "grandma; also what you call an old lady (老奶奶: old lady)"
+    },
+    {
+      "forms": [
+        "门",
+        "门开着",
+        "开着门"
+      ],
+      "english": "door (门开着: the door is open)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "我是小偷。今天我看到有一家开着门，里面好像没有人，就进去了。",
+        "可是里面有人。一个老奶奶从房间里出来，她看到我很高兴。",
+        "“你是来修水管的吧？”她说，“怎么现在才来？我一直开着门等你呢！”"
+      ],
+      "english": [
+        "I'm a burglar. Today I saw a home with its door open. There didn't seem to be anyone inside, so I went in.",
+        "But there is someone inside. An old lady comes out of a room, and she's very happy to see me.",
+        "“You're here to fix the pipe, aren't you?” she says. “What took you so long? I've been keeping the door open for you!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you're the plumber.",
+          "answers": [
+            "对，我是修水管的。",
+            "是的，我是修水管的。",
+            "对，我是来修水管的。"
+          ],
+          "to": "yes"
+        },
+        {
+          "english": "Tell her you're not the plumber.",
+          "answers": [
+            "我不是修水管的。",
+            "不是，我不是修水管的。",
+            "我不是来修水管的。"
+          ],
+          "to": "wrong"
+        }
+      ]
+    },
+    {
+      "id": "yes",
+      "text": [
+        "“太好了！”她说，“大家都叫我吕奶奶，你也这么叫吧。快来看看！”",
+        "房间里都是水，水还一直从水管里出来。",
+        "“我一个人住，什么都自己做，”吕奶奶说，“就是不会修水管。”",
+        "其实我也不会。"
+      ],
+      "english": [
+        "“Wonderful!” she says. “Everyone calls me Grandma Lü, so you call me that too. Come and look, quick!”",
+        "There's water all over the room, and more keeps coming out of the pipe.",
+        "“I live alone, and I do everything myself,” says Grandma Lü. “The one thing I can't do is fix pipes.”",
+        "Actually, neither can I."
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll take a look.",
+          "answers": [
+            "我看看。",
+            "我先看看。",
+            "我来看看吧。"
+          ],
+          "to": "look"
+        },
+        {
+          "english": "Tell her you'll come back tomorrow.",
+          "answers": [
+            "我明天再来。",
+            "明天我再来。",
+            "我明天再来修。"
+          ],
+          "to": "tomorrow"
+        }
+      ]
+    },
+    {
+      "id": "wrong",
+      "text": [
+        "“不是？那你是谁？”她问。",
+        "“我……我看到门开着，就进来看看。”我说。",
+        "“那你也来看看我的水管吧！”她说，“我是吕奶奶，我一个人住。我给修水管的打电话，他们总是说马上来，可是到现在也没人来。”",
+        "房间里都是水，水还一直从水管里出来。",
+        "“你帮帮我吧。”她说。"
+      ],
+      "english": [
+        "“You're not? Then who are you?” she asks.",
+        "“I… I saw the door was open, so I came in to have a look,” I say.",
+        "“Then come and have a look at my pipe too!” she says. “I'm Grandma Lü, and I live alone. I phone the plumbers, and they always say they're on their way, but nobody has come yet.”",
+        "There's water all over the room, and more keeps coming out of the pipe.",
+        "“Please help me,” she says."
+      ],
+      "choices": [
+        {
+          "english": "Tell her OK, you'll take a look.",
+          "answers": [
+            "好，我看看。",
+            "好吧，我来看看。",
+            "我看看吧。"
+          ],
+          "to": "look"
+        },
+        {
+          "english": "Tell her you'll come back tomorrow.",
+          "answers": [
+            "我明天再来。",
+            "明天我再来。",
+            "我明天再来吧。"
+          ],
+          "to": "tomorrow"
+        }
+      ]
+    },
+    {
+      "id": "tomorrow",
+      "text": [
+        "“明天？那可不行！”吕奶奶说，“房间里都是水，今晚我睡在哪里？”",
+        "她看着我。“昨天晚上我就没睡，”她说，“你先看一下，好不好？”"
+      ],
+      "english": [
+        "“Tomorrow? That won't do!” says Grandma Lü. “There's water all over the room. Where am I going to sleep tonight?”",
+        "She looks at me. “I didn't get any sleep last night,” she says. “Just take a look first, OK?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her OK, you'll take a look.",
+          "answers": [
+            "好，我看看。",
+            "好吧，我来看看。",
+            "我看看吧。"
+          ],
+          "to": "look"
+        },
+        {
+          "english": "Tell her you're sorry, you have to go.",
+          "answers": [
+            "对不起，我得走了。",
+            "对不起，我要走了。",
+            "对不起，我该走了。"
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "look",
+      "text": [
+        "吕奶奶拿来很多修水管的东西。“你用这些吧，”她说，“我儿子是警察，总是在工作，他也不会修。今晚他会来吃饭。”",
+        "警察！他来的时候，我可不能在这里。",
+        "“你先修，我去给你做点吃的，”她说，“钱我已经放在那里了，都是给修水管的。”",
+        "她走了。我看了看，那里真的有很多钱。"
+      ],
+      "english": [
+        "Grandma Lü brings a lot of things for fixing pipes. “Use these,” she says. “My son's a policeman. He's always working, and he can't fix it either. He's coming to dinner tonight.”",
+        "A policeman! I can't be here when he comes.",
+        "“You start on it, and I'll go and make you something to eat,” she says. “I've already put the money over there. It's all for the plumber.”",
+        "She leaves. I take a look, and there really is a lot of money there."
+      ],
+      "choices": [
+        {
+          "english": "Take the money and leave.",
+          "answers": [
+            "我拿了钱就走。",
+            "我要拿着钱走。",
+            "拿了钱就走。"
+          ],
+          "to": "take"
+        },
+        {
+          "english": "Fix the pipe.",
+          "answers": [
+            "我来修水管。",
+            "修水管。",
+            "我要修水管。"
+          ],
+          "to": "fix"
+        }
+      ]
+    },
+    {
+      "id": "take",
+      "text": [
+        "我拿了钱就走了。外面没有人看到我。",
+        "门还开着，吕奶奶在里面说：“快来吃饭吧，吃了再修！”",
+        "她还不知道我已经走了，也不知道钱没了。"
+      ],
+      "english": [
+        "I take the money and go. Nobody outside sees me.",
+        "The door is still open, and inside Grandma Lü is saying, “Come and eat! You can fix it after!”",
+        "She doesn't know yet that I've left, or that the money is gone."
+      ],
+      "choices": [
+        {
+          "english": "Go back and put the money back.",
+          "answers": [
+            "我要把钱放回去。",
+            "我得把钱放回去。",
+            "把钱放回去。"
+          ],
+          "to": "back"
+        },
+        {
+          "english": "Go home with the money.",
+          "answers": [
+            "我拿着钱回家。",
+            "我要拿着钱回家。",
+            "拿着钱回家吧。"
+          ],
+          "to": "rich"
+        }
+      ]
+    },
+    {
+      "id": "rich",
+      "text": [
+        "我拿着钱回家了。",
+        "晚上，我买了很多吃的，可是我一点都不想吃。",
+        "吕奶奶的房间里都是水，她今晚怎么睡呢？要是修水管的来了，她怎么给钱？",
+        "她对我那么好，还给我做吃的，我却拿了她的钱。现在，我看都不想看这些钱。"
+      ],
+      "english": [
+        "I go home with the money.",
+        "In the evening I buy a lot of food, but I don't feel like eating any of it.",
+        "Grandma Lü's room is full of water. How is she going to sleep tonight? And if a plumber comes, how will she pay?",
+        "She was so kind to me, and she even made me something to eat, and I took her money. Now I don't even want to look at it."
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "我又进去，把钱放回去了。吕奶奶没看到我，她什么都不知道。",
+        "可是水还一直从水管里出来，我不知道该怎么修。",
+        "吕奶奶进来了。“你怎么不来吃饭？”她问，“水管修得怎么样了？”"
+      ],
+      "english": [
+        "I go in again and put the money back. Grandma Lü doesn't see me. She knows nothing about it.",
+        "But water is still coming out of the pipe, and I don't know how to fix it.",
+        "Grandma Lü comes in. “Why didn't you come and eat?” she asks. “How's it going with the pipe?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're a burglar.",
+          "answers": [
+            "我是小偷。",
+            "其实我是小偷。",
+            "对不起，我是小偷。"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell her you need her help.",
+          "answers": [
+            "我需要您帮忙。",
+            "您能帮我吗？",
+            "您帮帮我吧。"
+          ],
+          "to": "works"
+        }
+      ]
+    },
+    {
+      "id": "fix",
+      "text": [
+        "我弄弄这个，又弄弄那个。水更多了！现在连我的衣服上都是水。",
+        "吕奶奶跑过来。“怎么了？”她问，“怎么水更多了？”"
+      ],
+      "english": [
+        "I fiddle with this, and then I fiddle with that. Now there's even more water! It's even all over my clothes.",
+        "Grandma Lü comes running. “What happened?” she asks. “Why is there more water?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're a burglar.",
+          "answers": [
+            "我是小偷。",
+            "其实我是小偷。",
+            "对不起，我是小偷。"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell her you need her help.",
+          "answers": [
+            "我需要您帮忙。",
+            "您能帮我吗？",
+            "您帮帮我吧。"
+          ],
+          "to": "works"
+        }
+      ]
+    },
+    {
+      "id": "works",
+      "text": [
+        "“好，我帮你看着水，你来弄。”吕奶奶说。",
+        "我弄了一下水管。“不对，水更多了！”她说。我又弄了一下。“好一点了！再来！”",
+        "我再弄一下，水不出来了。",
+        "“修好了！”她说，“真不错！来，我们吃饭吧。”",
+        "我知道她儿子会来，可是我真的很想跟她一起吃饭。",
+        "我们还在吃，她儿子就来了。他看着我，问：“妈，这是谁？”"
+      ],
+      "english": [
+        "“All right, I'll watch the water for you, and you do the work,” says Grandma Lü.",
+        "I fiddle with the pipe. “No, there's more water!” she says. I fiddle with it again. “That's a bit better! Again!”",
+        "I fiddle with it once more, and the water stops coming out.",
+        "“It's fixed!” she says. “Very nice! Come on, let's eat.”",
+        "I know her son is coming, but I really want to eat with her.",
+        "We're still eating when her son arrives. He looks at me and asks, “Mom, who's this?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you're here to fix the pipe.",
+          "answers": [
+            "我是来修水管的。",
+            "我来修水管。",
+            "我来帮她修水管。"
+          ],
+          "to": "job"
+        },
+        {
+          "english": "Tell him that you're a burglar.",
+          "answers": [
+            "我是小偷。",
+            "其实我是小偷。",
+            "对不起，我是小偷。"
+          ],
+          "to": "cop"
+        }
+      ]
+    },
+    {
+      "id": "job",
+      "text": [
+        "“他修得可好了！”吕奶奶说。她把给修水管的钱都给了我。",
+        "“真的？”她儿子说，“我家的水管也有问题，一直找不到人修。你明天来我家，可以吗？”",
+        "警察请我去他家，我能说不去吗？",
+        "“可以。”我说。",
+        "今晚我不能睡了。我得好好学习怎么修水管。",
+        "我去过很多人的家，可是没有人请过我。明天，真的有人在等我。"
+      ],
+      "english": [
+        "“He did a great job!” says Grandma Lü. She gives me all the money for the plumber.",
+        "“Really?” says her son. “There's something wrong with my pipe too, and I can never find anyone to fix it. Could you come to my home tomorrow?”",
+        "A policeman is inviting me to his home. Can I say no?",
+        "“Sure,” I say.",
+        "There'll be no sleep for me tonight. I have to study hard and learn how to fix pipes.",
+        "I've been in a lot of people's homes, but nobody ever invited me. Tomorrow somebody really is expecting me."
+      ]
+    },
+    {
+      "id": "cop",
+      "text": [
+        "“小偷？”吕奶奶和她儿子都看着我。",
+        "“对不起，”我说，“我看到门开着，就进来了。可是你们的钱都还在那里。”",
+        "她儿子去看了看，钱真的都在。“妈，你怎么让小偷进来了？”他问。",
+        "“我让你找人修水管，你找到了吗？”吕奶奶说，“没有！他来了，还帮我修好了！”",
+        "她儿子不知道该怎么回答。",
+        "“好吧，这次我让你走，”他对我说，“可是别再做小偷了。”",
+        "“走什么走？”吕奶奶说，“他还没吃好呢！”"
+      ],
+      "english": [
+        "“A burglar?” Grandma Lü and her son both look at me.",
+        "“I'm sorry,” I say. “I saw the door was open, so I came in. But your money is all still there.”",
+        "Her son goes and looks, and the money really is all there. “Mom, why did you let a burglar in?” he asks.",
+        "“I asked you to find someone to fix the pipe. Did you?” says Grandma Lü. “No! He came, and he fixed it for me!”",
+        "Her son doesn't know what to answer.",
+        "“All right, I'll let you go this time,” he tells me. “But no more burgling.”",
+        "“What do you mean, go?” says Grandma Lü. “He hasn't finished eating!”"
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "“小偷？”吕奶奶说，“我开着门是等修水管的，怎么进来了一个小偷？”",
+        "“对不起，我现在就走。”",
+        "“不行！你走了，谁帮我修水管？”她说，“我们两个人一起修吧。修好了，钱就给你。”"
+      ],
+      "english": [
+        "“A burglar?” says Grandma Lü. “I left my door open for the plumber, and a burglar comes in?”",
+        "“I'm sorry. I'll leave right now.”",
+        "“Oh no you don't! If you leave, who's going to help me fix the pipe?” she says. “Let's fix it together, the two of us. If we get it fixed, the money is yours.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her OK, let's fix it together.",
+          "answers": [
+            "好，我们一起修。",
+            "好，一起修吧。",
+            "好，我们一起修吧。"
+          ],
+          "to": "learn"
+        },
+        {
+          "english": "Tell her you're sorry, you have to go.",
+          "answers": [
+            "对不起，我得走了。",
+            "对不起，我要走了。",
+            "对不起，我该走了。"
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "learn",
+      "text": [
+        "我来弄水管，吕奶奶看着水。“不对，水更多了！”她说，“好一点了！再来！”",
+        "水真的不出来了。我们把水管修好了！",
+        "吕奶奶把钱给我。“这是给修水管的，”她说，“现在是你的了。”",
+        "“可我是小偷啊。”",
+        "“做小偷不好，”她说，“修水管才好呢。大家都在等修水管的，可是一个都找不到！你去学习修水管吧。”",
+        "晚上她儿子来吃饭，问我是谁。“他是修水管的。”吕奶奶说。",
+        "我真的去学习了。现在，我是修水管的，有人打电话来，我马上就去。",
+        "去吕奶奶家，我不要钱，我们一起吃饭就好。"
+      ],
+      "english": [
+        "I work on the pipe, and Grandma Lü watches the water. “No, there's more water!” she says. “That's a bit better! Again!”",
+        "The water really does stop coming out. We've fixed the pipe!",
+        "Grandma Lü gives me the money. “This is for the plumber,” she says. “Now it's yours.”",
+        "“But I'm a burglar.”",
+        "“Burgling is no good,” she says. “Fixing pipes, now that's a good job. Everybody's waiting for a plumber, and there isn't one to be found! Go and learn to fix pipes.”",
+        "In the evening her son comes to dinner and asks who I am. “He's the plumber,” says Grandma Lü.",
+        "I really did go and learn. Now I'm a plumber, and when somebody phones, I go right away.",
+        "At Grandma Lü's I don't take any money. Eating together is enough."
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "我走了。可是到了外面，我还是想着那些水。她一个人怎么弄呢？",
+        "我打电话找了一个修水管的，告诉他吕奶奶住在哪里。“她的房间里都是水，”我说，“你快去吧！”",
+        "“明天去可以吗？”他问。",
+        "“不行！那她今晚睡在哪里？”",
+        "“好，我马上去。你是她什么人？”",
+        "“我是……她的朋友。”我说。",
+        "我走的时候什么都没拿，可是我很高兴。"
+      ],
+      "english": [
+        "I leave. But once I'm outside, I can't stop thinking about all that water. How will she manage on her own?",
+        "I phone a plumber and tell him where Grandma Lü lives. “Her room is full of water,” I say. “Go there, quick!”",
+        "“Would tomorrow be OK?” he asks.",
+        "“No! Where would she sleep tonight?”",
+        "“All right, I'm on my way. What are you to her?”",
+        "“I'm… a friend of hers,” I say.",
+        "I didn't take anything with me when I left, but I'm happy."
+      ]
+    }
+  ]
+}

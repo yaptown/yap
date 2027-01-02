@@ -1,0 +1,414 @@
+{
+  "language": "hin",
+  "grams": 200,
+  "choice_grams": 200,
+  "title": "आज क्या है?",
+  "title_english": "What Is There Today?",
+  "genre": "comedy",
+  "names": [
+    "गोपाल"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "ढाबा",
+        "ढाबे"
+      ],
+      "english": "dhaba, a small, simple restaurant"
+    },
+    {
+      "forms": [
+        "मेन्यू"
+      ],
+      "english": "menu"
+    },
+    {
+      "forms": [
+        "दाल"
+      ],
+      "english": "dal (lentils)"
+    },
+    {
+      "forms": [
+        "चावल"
+      ],
+      "english": "rice"
+    },
+    {
+      "forms": [
+        "लाता"
+      ],
+      "english": "bring (a man: अभी लाता हूँ, I'll bring it right away)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "मैं एक ढाबे में हूँ। मेन्यू में दाल है, और चावल भी है।",
+        "“मैं गोपाल हूँ, और यह मेरा ढाबा है। आपको क्या चाहिए?”"
+      ],
+      "english": [
+        "I'm in a dhaba. On the menu there's dal, and there's rice too.",
+        "“I'm Gopal, and this is my dhaba. What would you like?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want dal.",
+          "answers": [
+            "मुझे दाल चाहिए।",
+            "दाल चाहिए।",
+            "जी, मुझे दाल चाहिए।"
+          ],
+          "to": "dal"
+        },
+        {
+          "english": "Tell him that you want rice.",
+          "answers": [
+            "मुझे चावल चाहिए।",
+            "चावल चाहिए।",
+            "जी, मुझे चावल चाहिए।"
+          ],
+          "to": "rice"
+        },
+        {
+          "english": "Ask him what there is today.",
+          "answers": [
+            "आज क्या है?",
+            "आज क्या-क्या है?"
+          ],
+          "to": "today"
+        }
+      ]
+    },
+    {
+      "id": "dal",
+      "text": [
+        "“दाल? दाल तो नहीं है।”",
+        "“लेकिन मेन्यू में तो है!”",
+        "“जी हाँ, मेन्यू में है। लेकिन ढाबे में नहीं है। आज बस चावल है।”"
+      ],
+      "english": [
+        "“Dal? There isn't any dal.”",
+        "“But it's on the menu!”",
+        "“Yes, it's on the menu. But it isn't in the dhaba. Today there's only rice.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you just want rice.",
+          "answers": [
+            "मुझे बस चावल चाहिए।",
+            "बस चावल चाहिए।",
+            "ठीक है, मुझे बस चावल चाहिए।"
+          ],
+          "to": "plate"
+        },
+        {
+          "english": "Tell him that you want dal with the rice.",
+          "answers": [
+            "मुझे चावल के साथ दाल चाहिए।",
+            "मुझे चावल के साथ दाल भी चाहिए।",
+            "चावल के साथ दाल चाहिए।"
+          ],
+          "to": "wantrice"
+        }
+      ]
+    },
+    {
+      "id": "rice",
+      "text": [
+        "“जी, चावल है!”",
+        "“और चावल के साथ क्या है?”",
+        "“चावल के साथ? चावल के साथ… और चावल है! आज दाल नहीं है।”"
+      ],
+      "english": [
+        "“Yes, there's rice!”",
+        "“And what is there with the rice?”",
+        "“With the rice? With the rice… there's more rice! There's no dal today.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you just want rice.",
+          "answers": [
+            "मुझे बस चावल चाहिए।",
+            "बस चावल चाहिए।",
+            "ठीक है, मुझे बस चावल चाहिए।"
+          ],
+          "to": "plate"
+        },
+        {
+          "english": "Tell him that you want dal with the rice.",
+          "answers": [
+            "मुझे चावल के साथ दाल चाहिए।",
+            "मुझे चावल के साथ दाल भी चाहिए।",
+            "चावल के साथ दाल चाहिए।"
+          ],
+          "to": "wantrice"
+        }
+      ]
+    },
+    {
+      "id": "today",
+      "text": [
+        "“आज? आज यहाँ सब कुछ है!”",
+        "“तो दाल है?”",
+        "“नहीं, दाल नहीं है। बस चावल है।”",
+        "“बस चावल? और कुछ नहीं?”",
+        "“जी, और कुछ नहीं।”"
+      ],
+      "english": [
+        "“Today? Today we have everything!”",
+        "“So there's dal?”",
+        "“No, there's no dal. There's only rice.”",
+        "“Only rice? Nothing else?”",
+        "“That's right, nothing else.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you just want rice.",
+          "answers": [
+            "मुझे बस चावल चाहिए।",
+            "बस चावल चाहिए।",
+            "ठीक है, मुझे बस चावल चाहिए।"
+          ],
+          "to": "plate"
+        },
+        {
+          "english": "Tell him that you want dal with the rice.",
+          "answers": [
+            "मुझे चावल के साथ दाल चाहिए।",
+            "मुझे चावल के साथ दाल भी चाहिए।",
+            "चावल के साथ दाल चाहिए।"
+          ],
+          "to": "wantrice"
+        }
+      ]
+    },
+    {
+      "id": "plate",
+      "text": [
+        "अब मेरे पास चावल है। दाल नहीं है, और कुछ भी नहीं है।",
+        "“चावल ठीक है?”"
+      ],
+      "english": [
+        "Now I have rice. There's no dal, and there's nothing else either.",
+        "“Is the rice OK?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's OK.",
+          "answers": [
+            "हाँ, ठीक है।",
+            "जी, ठीक है।",
+            "चावल ठीक है।"
+          ],
+          "to": "more"
+        },
+        {
+          "english": "Tell him that you want dal with the rice.",
+          "answers": [
+            "मुझे चावल के साथ दाल चाहिए।",
+            "मुझे चावल के साथ दाल भी चाहिए।",
+            "चावल के साथ दाल चाहिए।"
+          ],
+          "to": "want"
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "text": [
+        "“ठीक है? तो और चावल!”",
+        "अब मेरे पास बहुत चावल है।",
+        "“और चाहिए? अभी और भी है!”",
+        "“नहीं, नहीं! बस!”"
+      ],
+      "english": [
+        "“It's OK? Then more rice!”",
+        "Now I have a lot of rice.",
+        "“Do you want more? There's still more!”",
+        "“No, no! That's enough!”"
+      ]
+    },
+    {
+      "id": "wantrice",
+      "text": [
+        "“जी, यह चावल है। और दाल? यहाँ तो दाल नहीं है, लेकिन… ठीक है, अभी लाता हूँ!”",
+        "अरे! गोपाल जी तो बाहर जा रहे हैं!"
+      ],
+      "english": [
+        "“Here's the rice. And dal? There's no dal here, but… OK, I'll bring it right away!”",
+        "Hey! Gopal is going outside!"
+      ],
+      "choices": [
+        {
+          "english": "Ask him where he's going.",
+          "answers": [
+            "आप कहाँ जा रहे हैं?",
+            "कहाँ जा रहे हैं आप?",
+            "कहाँ जा रहे हैं?"
+          ],
+          "to": "where"
+        },
+        {
+          "english": "Tell him that you don't want dal.",
+          "answers": [
+            "मुझे दाल नहीं चाहिए।",
+            "ठीक है, मुझे दाल नहीं चाहिए।",
+            "दाल नहीं चाहिए।"
+          ],
+          "to": "nodal"
+        }
+      ]
+    },
+    {
+      "id": "want",
+      "text": [
+        "“दाल भी? यहाँ तो दाल नहीं है, लेकिन… ठीक है, अभी लाता हूँ!”",
+        "अरे! गोपाल जी तो बाहर जा रहे हैं!"
+      ],
+      "english": [
+        "“Dal too? There's no dal here, but… OK, I'll bring it right away!”",
+        "Hey! Gopal is going outside!"
+      ],
+      "choices": [
+        {
+          "english": "Ask him where he's going.",
+          "answers": [
+            "आप कहाँ जा रहे हैं?",
+            "कहाँ जा रहे हैं आप?",
+            "कहाँ जा रहे हैं?"
+          ],
+          "to": "where"
+        },
+        {
+          "english": "Tell him that you don't want dal.",
+          "answers": [
+            "मुझे दाल नहीं चाहिए।",
+            "ठीक है, मुझे दाल नहीं चाहिए।",
+            "दाल नहीं चाहिए।"
+          ],
+          "to": "nodal"
+        }
+      ]
+    },
+    {
+      "id": "nodal",
+      "text": [
+        "“नहीं चाहिए? ठीक है, तो बस चावल!”",
+        "अब गोपाल जी बाहर नहीं जा रहे हैं।",
+        "मेरे पास बस चावल है। और दाल? दाल बस मेन्यू में है।"
+      ],
+      "english": [
+        "“You don't want it? OK, just rice, then!”",
+        "Now Gopal isn't going outside.",
+        "I only have rice. And the dal? The dal is only on the menu."
+      ]
+    },
+    {
+      "id": "where",
+      "text": [
+        "“वहाँ एक और ढाबा है, और उस ढाबे में दाल है।”",
+        "“तो वह आपकी दाल नहीं है?”",
+        "“जी, अभी नहीं!”"
+      ],
+      "english": [
+        "“There's another dhaba over there, and that dhaba has dal.”",
+        "“So it isn't your dal?”",
+        "“No, not yet!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want that dal.",
+          "answers": [
+            "मुझे वह दाल चाहिए।",
+            "मुझे वो दाल चाहिए।",
+            "ठीक है, मुझे वह दाल चाहिए।"
+          ],
+          "to": "bring"
+        },
+        {
+          "english": "Tell him that in that case, you have to go there.",
+          "answers": [
+            "तो मुझे वहाँ जाना है।",
+            "तो मुझे उस ढाबे में जाना है।"
+          ],
+          "to": "other"
+        }
+      ]
+    },
+    {
+      "id": "bring",
+      "text": [
+        "गोपाल जी बाहर हैं… और अब वह वापस यहाँ हैं, दाल के साथ!",
+        "अब चावल के साथ दाल भी है!",
+        "“दाल ठीक है?”"
+      ],
+      "english": [
+        "Gopal is outside… And now he's back here, with dal!",
+        "Now there's dal with the rice too!",
+        "“Is the dal OK?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want more dal.",
+          "answers": [
+            "मुझे और दाल चाहिए।",
+            "और दाल चाहिए।",
+            "जी, मुझे और दाल चाहिए।"
+          ],
+          "to": "moredal"
+        },
+        {
+          "english": "Ask him if he wants dal too.",
+          "answers": [
+            "आपको भी दाल चाहिए?",
+            "क्या आपको भी दाल चाहिए?"
+          ],
+          "to": "share"
+        }
+      ]
+    },
+    {
+      "id": "moredal",
+      "text": [
+        "“और दाल? ठीक है, अभी लाता हूँ!”",
+        "और गोपाल जी फिर बाहर जा रहे हैं!",
+        "चावल यहाँ है, और दाल वहाँ है। गोपाल जी को आज बहुत काम है!"
+      ],
+      "english": [
+        "“More dal? OK, I'll bring it right away!”",
+        "And Gopal is going outside again!",
+        "The rice is here, and the dal is over there. Gopal has a lot to do today!"
+      ]
+    },
+    {
+      "id": "share",
+      "text": [
+        "“मुझे? जी हाँ! मुझे भी दाल चाहिए!”",
+        "अब यह दाल मेरी भी है, और गोपाल जी की भी।",
+        "और मेन्यू? मेन्यू अब ठीक है। आज यहाँ दाल भी है, और चावल भी!"
+      ],
+      "english": [
+        "“Me? Yes! I want dal too!”",
+        "Now this dal is mine, and Gopal's too.",
+        "And the menu? Now the menu is correct. Today there's dal here, and rice too!"
+      ]
+    },
+    {
+      "id": "other",
+      "text": [
+        "“ठीक है! मुझे भी वहाँ जाना है।”",
+        "“मेरी दाल के लिए?”",
+        "“नहीं, मुझे भी दाल चाहिए। मेरे ढाबे में तो बस चावल है!”",
+        "अब हम उस ढाबे में हैं, गोपाल जी और मैं। यहाँ मेन्यू में दाल है, और ढाबे में भी दाल है!"
+      ],
+      "english": [
+        "“All right! I have to go there too.”",
+        "“For my dal?”",
+        "“No, I want dal too. There's only rice in my dhaba!”",
+        "Now we're in that dhaba, Gopal and I. Here there's dal on the menu, and there's dal in the dhaba too!"
+      ]
+    }
+  ]
+}

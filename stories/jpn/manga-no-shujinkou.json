@@ -1,0 +1,466 @@
+{
+  "language": "jpn",
+  "grams": 4000,
+  "choice_grams": 2000,
+  "title": "漫画の主人公",
+  "title_english": "The Hero of the Manga",
+  "genre": "metafiction",
+  "names": [
+    "レイジ",
+    "小野"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "漫画"
+      ],
+      "english": "manga, comic"
+    },
+    {
+      "forms": [
+        "主人公"
+      ],
+      "english": "hero, main character"
+    },
+    {
+      "forms": [
+        "描く",
+        "描いた",
+        "描いて",
+        "描いている",
+        "描いていた",
+        "描かない",
+        "描けません"
+      ],
+      "english": "to draw (描けません: I can't draw)"
+    },
+    {
+      "forms": [
+        "休み"
+      ],
+      "english": "day off, holiday"
+    },
+    {
+      "forms": [
+        "セリフ"
+      ],
+      "english": "line (that a character says)"
+    },
+    {
+      "forms": [
+        "人気が出なければ"
+      ],
+      "english": "if it doesn't get popular"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "私は漫画を描いている。主人公はレイジという男で、毎週、強い敵から町を守る。でも、最近、あまり人気がない。",
+        "今日、漫画の会社の小野さんから電話があった。",
+        "「来週は、レイジが死ぬ話にしましょう。主人公が死ぬ漫画なら、みんなが読むでしょう。明日の朝までにお願いします」",
+        "夜、私は最後の絵を描いていた。レイジが敵に殺される絵だ。すると、絵の中のレイジが私を見た。",
+        "「おい。俺は死ぬのは嫌だ」",
+        "私は、そんなセリフは書いていない。レイジが、勝手に話しているのだ。"
+      ],
+      "english": [
+        "I draw a manga. The hero is a man called Reiji, and every week he protects his town from a strong enemy. But lately it isn't very popular.",
+        "Today there was a call from Ono, from the manga company.",
+        "“Next week, let's have a story where Reiji dies. If it's a manga where the hero dies, everybody will read it. I need it by tomorrow morning.”",
+        "At night, I was drawing the last picture. It's the picture where Reiji is killed by the enemy. Then the Reiji in the picture looked at me.",
+        "“Hey. I don't want to die.”",
+        "I haven't written any lines like that. Reiji is speaking all on his own."
+      ],
+      "choices": [
+        {
+          "english": "Ask him what he wants to do.",
+          "answers": [
+            "何がしたいの？",
+            "じゃあ、何がしたいの？",
+            "何をしたいの？"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him this is your job.",
+          "answers": [
+            "これは私の仕事だよ。",
+            "これが私の仕事なんだ。",
+            "私の仕事だから。"
+          ],
+          "to": "decided"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "「休みが欲しいんだ。毎週、強い敵が来て、俺は怪我をする。来週も、また敵が来る。俺は一度も寝たことがない。海を見たこともない」",
+        "確かに、私はそんな絵を一度も描いたことがない。",
+        "それに、休みがないのは、私も同じだ。もう何年も、毎週この漫画を描いているのだ。"
+      ],
+      "english": [
+        "“I want a day off. Every week a strong enemy comes, and I get hurt. And next week, another enemy will come. I've never once slept. I've never even seen the sea.”",
+        "It's true: I've never once drawn a picture like that.",
+        "And I'm the same: I get no days off either. I've been drawing this manga every week for years."
+      ],
+      "choices": [
+        {
+          "english": "Give Reiji a day off.",
+          "answers": [
+            "レイジに休みをあげる。",
+            "レイジに休みをあげるよ。"
+          ],
+          "to": "holiday"
+        },
+        {
+          "english": "Call Ono.",
+          "answers": [
+            "小野さんに電話する。",
+            "小野さんに電話をする。"
+          ],
+          "to": "ono"
+        }
+      ]
+    },
+    {
+      "id": "decided",
+      "text": [
+        "「そうか。じゃあ、俺は出て行く」",
+        "レイジは、歩いて絵から出て行ってしまった。絵を見ると、敵だけがそこに立っている。",
+        "「あの……」と敵が私に言った。「俺は、どうすればいいんですか？」"
+      ],
+      "english": [
+        "“I see. Then I'm leaving.”",
+        "Reiji walked right out of the picture. When I look at the picture, only the enemy is standing there.",
+        "“Um…” the enemy said to me. “What am I supposed to do?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Reiji to come back.",
+          "answers": [
+            "レイジ、戻って来て。",
+            "戻って来て。",
+            "戻って来てくれない？"
+          ],
+          "to": "back"
+        },
+        {
+          "english": "Draw a manga without a hero.",
+          "answers": [
+            "主人公がいない漫画を描く。",
+            "主人公のいない漫画を描く。"
+          ],
+          "to": "nohero"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "「じゃあ、俺の話を聞いてくれるか？」と、レイジの声が聞こえた。",
+        "「聞くよ」と私は言った。",
+        "レイジが、絵の中に戻って来た。",
+        "「休みが欲しいんだ。毎週、強い敵が来て、俺は怪我をする。来週も、また敵が来る。俺は一度も寝たことがない。海を見たこともない」",
+        "確かに、私はそんな絵を一度も描いたことがない。",
+        "それに、休みがないのは、私も同じだ。もう何年も、毎週この漫画を描いているのだ。"
+      ],
+      "english": [
+        "“Then will you listen to me?” I heard Reiji's voice say.",
+        "“I'll listen,” I said.",
+        "Reiji came back into the picture.",
+        "“I want a day off. Every week a strong enemy comes, and I get hurt. And next week, another enemy will come. I've never once slept. I've never even seen the sea.”",
+        "It's true: I've never once drawn a picture like that.",
+        "And I'm the same: I get no days off either. I've been drawing this manga every week for years."
+      ],
+      "choices": [
+        {
+          "english": "Give Reiji a day off.",
+          "answers": [
+            "レイジに休みをあげる。",
+            "レイジに休みをあげるよ。"
+          ],
+          "to": "holiday"
+        },
+        {
+          "english": "Call Ono.",
+          "answers": [
+            "小野さんに電話する。",
+            "小野さんに電話をする。"
+          ],
+          "to": "ono"
+        }
+      ]
+    },
+    {
+      "id": "holiday",
+      "text": [
+        "私は、敵に殺される絵をやめて、海の絵を描いた。レイジは、海の前に座っている。",
+        "「これが海か。大きいな」",
+        "しばらくすると、敵も絵の中に来た。",
+        "「あの……俺も休みがないんです」",
+        "二人は、一緒に釣りを始めた。そして、夜になると、レイジは初めて寝た。",
+        "もうすぐ朝だ。小野さんが漫画を待っている。でも、この話では、まだ誰も死んでいない。"
+      ],
+      "english": [
+        "I gave up the picture where he's killed by the enemy, and drew a picture of the sea. Reiji is sitting in front of the sea.",
+        "“So this is the sea. It's big.”",
+        "After a while, the enemy came into the picture too.",
+        "“Um… I don't get any days off either.”",
+        "The two of them started fishing together. And when night came, Reiji slept for the first time.",
+        "It's almost morning. Ono is waiting for the manga. But in this story, nobody has died yet."
+      ],
+      "choices": [
+        {
+          "english": "Send this manga to Ono.",
+          "answers": [
+            "小野さんにこの漫画を送る。",
+            "この漫画を送る。"
+          ],
+          "to": "send"
+        },
+        {
+          "english": "Ask Reiji if you may draw the story where he dies.",
+          "answers": [
+            "レイジが死ぬ話を描いてもいい？",
+            "死ぬ話を描いてもいい？"
+          ],
+          "to": "end_death"
+        }
+      ]
+    },
+    {
+      "id": "send",
+      "text": [
+        "すぐに小野さんから電話が来た。",
+        "「何ですか、これは！　主人公が、敵と一緒に釣りをしているだけじゃないですか。私がお願いしたのは、レイジが死ぬ話ですよ」",
+        "「レイジには、休みが必要だったんです」",
+        "「でも、もう時間がありません。どうするつもりですか？」"
+      ],
+      "english": [
+        "Ono called right away.",
+        "“What is this? The hero is just fishing with the enemy! What I asked for was a story where Reiji dies.”",
+        "“Reiji needed a day off.”",
+        "“But there's no time left. What do you intend to do?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Ono to use this manga.",
+          "answers": [
+            "この漫画でお願いします。",
+            "これでお願いします。"
+          ],
+          "to": "end_quiet"
+        },
+        {
+          "english": "Tell Ono that you need a day off too.",
+          "answers": [
+            "私も休みが必要です。",
+            "私にも休みが必要です。",
+            "私も休みが欲しいです。"
+          ],
+          "to": "end_break"
+        }
+      ]
+    },
+    {
+      "id": "ono",
+      "text": [
+        "「小野さん、レイジが、死ぬのは嫌だ、休みが欲しいと言っているんです」",
+        "「……大丈夫ですか？　今すぐ会いに行きます」",
+        "小野さんは、私の部屋に来て、レイジの絵を見た。",
+        "「おまえが小野か」とレイジが言った。",
+        "「えっ！　絵が話している！」　小野さんは、とてもびっくりした。でも、すぐに仕事の話を始めた。",
+        "「レイジさん、このまま人気が出なければ、この漫画は来月で終わりなんです。漫画が終わると、レイジさんも終わりですよ」",
+        "「じゃあ、俺が話を考える。敵と友達になる話だ。誰も死ぬ必要はない」"
+      ],
+      "english": [
+        "“Ono, Reiji says he doesn't want to die. He says he wants a day off.”",
+        "“…Are you all right? I'm coming to see you right now.”",
+        "Ono came to my room and looked at the picture of Reiji.",
+        "“So you're Ono,” said Reiji.",
+        "“What! The picture's talking!” Ono was very surprised. But Ono soon started talking business.",
+        "“Reiji, if this manga doesn't get popular, it ends next month. And when the manga ends, that's the end of you too.”",
+        "“Then I'll think up the story. It's one where I make friends with the enemy. Nobody has to die.”"
+      ],
+      "choices": [
+        {
+          "english": "Draw Reiji's story.",
+          "answers": [
+            "レイジの話を描く。",
+            "私はレイジの話を描く。"
+          ],
+          "to": "end_self"
+        },
+        {
+          "english": "Say that you need a day off too.",
+          "answers": [
+            "私も休みが必要です。",
+            "私にも休みが必要です。",
+            "私も休みが欲しいです。"
+          ],
+          "to": "end_break2"
+        }
+      ]
+    },
+    {
+      "id": "nohero",
+      "text": [
+        "私は朝までに、主人公がいない漫画を描いた。敵が町を歩いて、みんなに「レイジさんはどこですか？」と聞く話だ。でも、誰も知らない。",
+        "みんながその漫画を読んだ。「レイジはどこ？」という手紙が、毎日たくさん来る。",
+        "「すごいですね！」と小野さんは喜んで言った。「来週は、レイジが戻って来て、死ぬ話にしましょう」",
+        "でも、レイジがどこにいるのか、私も知らないのだ。"
+      ],
+      "english": [
+        "By morning, I had drawn a manga without a hero. It's a story where the enemy walks around town asking everybody, “Where's Reiji?” But nobody knows.",
+        "Everybody read that manga. Every day, lots of letters come, asking, “Where's Reiji?”",
+        "“This is amazing!” Ono said happily. “Next week, let's have a story where Reiji comes back, and dies.”",
+        "But I don't know where Reiji is either."
+      ],
+      "choices": [
+        {
+          "english": "Look for Reiji.",
+          "answers": [
+            "レイジを探す。",
+            "私はレイジを探す。"
+          ],
+          "to": "end_deal"
+        },
+        {
+          "english": "Tell Ono that Reiji isn't coming back.",
+          "answers": [
+            "レイジはもう戻って来ないと言う。",
+            "レイジは戻って来ないと言う。"
+          ],
+          "to": "end_nohero"
+        }
+      ]
+    },
+    {
+      "id": "end_death",
+      "text": [
+        "「いいよ」とレイジは言った。「海も見たし、よく寝た。でも、敵に殺されるのは嫌だ。誰かを助けて死ぬ話にしてくれ」",
+        "私は約束した。そして、急いで描いた。レイジは、海で小さな女の子を助けて、死んだ。",
+        "その話は、とても人気があった。でも、私が絵を見ても、レイジはもう何も言わない。",
+        "今、私は新しい漫画を描いている。新しい主人公の最初の話は、休みの日の話だ。"
+      ],
+      "english": [
+        "“All right,” said Reiji. “I've seen the sea, and I slept well. But I don't want to be killed by the enemy. Make it a story where I die helping somebody.”",
+        "I promised. And I drew it in a hurry. Reiji saved a little girl from the sea, and died.",
+        "That story was very popular. But when I look at the pictures, Reiji doesn't say anything anymore.",
+        "Now I'm drawing a new manga. The new hero's first story is about a day off."
+      ]
+    },
+    {
+      "id": "end_quiet",
+      "text": [
+        "「……いいですよ。でも、失敗するかもしれませんよ」と小野さんは言った。",
+        "漫画が雑誌に出ると、たくさんの手紙が来た。「この漫画は退屈だ」と書いた人もいる。でも、こんな手紙もあった。",
+        "『私は毎日とても忙しいです。でも、レイジが釣りをしているのを見て、とても幸せな気分になりました。来週も、釣りの話をお願いします』",
+        "今も、私の漫画はあまり人気がない。でも、好きだと言ってくれる人がいるから、これでいい。レイジは今日も、敵と一緒に釣りをしている。"
+      ],
+      "english": [
+        "“…All right. But it may be a failure,” said Ono.",
+        "When the manga came out in the magazine, a lot of letters came. Some people wrote, “This manga is boring.” But there was also a letter like this:",
+        "“I'm very busy every day. But when I saw Reiji fishing, I felt very happy. Next week, please give us a fishing story again.”",
+        "My manga still isn't very popular. But there are people who say they like it, so this is fine. Today too, Reiji is fishing with the enemy."
+      ]
+    },
+    {
+      "id": "end_break",
+      "text": [
+        "「何年も休みがないんです。このままでは、もう何も描けません」",
+        "「……そうですね。実は、私も休みがないんです」と小野さんは言った。",
+        "次の雑誌に、私の漫画はなかった。あったのは、海の絵だけだ。その下に『一週間、休みです』と書いてあった。絵の中で、レイジが眠っている。",
+        "私も、本物の海に来ている。隣に小野さんがいて、釣りをしている。",
+        "「休みの後は、どんな話にしますか？」と小野さんが聞いた。",
+        "「仕事の話は、来週にしましょう」と私は言った。"
+      ],
+      "english": [
+        "“I haven't had a day off in years. If it goes on like this, I won't be able to draw anything anymore.”",
+        "“…You're right. Actually, I don't get any days off either,” said Ono.",
+        "My manga wasn't in the next magazine. There was only a picture of the sea. Under it, it said, “On holiday for a week.” In the picture, Reiji is asleep.",
+        "I've come to the sea too, the real one. Next to me, Ono is fishing.",
+        "“What kind of story shall we do after the holiday?” asked Ono.",
+        "“Let's talk about work next week,” I said."
+      ]
+    },
+    {
+      "id": "end_break2",
+      "text": [
+        "「何年も休みがないんです。このままでは、もう何も描けません」",
+        "「……そうですね。実は、私も休みがないんです」と小野さんは言った。「じゃあ、みんなで休みにしましょう。レイジさんの話は、その後で」",
+        "次の雑誌に、私の漫画はなかった。あったのは、海の絵だけだ。その下に『一週間、休みです』と書いてあった。絵の中で、レイジが眠っている。",
+        "私も、本物の海に来ている。隣に小野さんがいて、釣りをしている。",
+        "「敵と友達になる話、いいですね。きっと、みんな大好きになりますよ」と小野さんが言った。",
+        "「仕事の話は、来週にしましょう」と私は言った。"
+      ],
+      "english": [
+        "“I haven't had a day off in years. If it goes on like this, I won't be able to draw anything anymore.”",
+        "“…You're right. Actually, I don't get any days off either,” said Ono. “Then let's all take a holiday. Reiji's story can come after that.”",
+        "My manga wasn't in the next magazine. There was only a picture of the sea. Under it, it said, “On holiday for a week.” In the picture, Reiji is asleep.",
+        "I've come to the sea too, the real one. Next to me, Ono is fishing.",
+        "“That story where he makes friends with the enemy is good. I'm sure everybody will love it,” said Ono.",
+        "“Let's talk about work next week,” I said."
+      ]
+    },
+    {
+      "id": "end_self",
+      "text": [
+        "レイジが考えたのは、敵と一緒にダンスを習う話だった。小野さんは、それを読んで笑った。",
+        "一週間後、漫画はすごい人気になった。今、レイジは毎週怪我をすることもない。敵と一緒にダンスの練習をして、日曜日は休みで、夜はちゃんと寝ている。",
+        "だから、朝からとても元気だ。",
+        "「おい、新しい話を考えたぞ！　早く描いてくれ！」",
+        "今日は日曜日だ。レイジには休みがあるのに、私にはまだない。"
+      ],
+      "english": [
+        "What Reiji came up with was a story where he takes dance lessons with the enemy. Ono read it and laughed.",
+        "A week later, the manga became hugely popular. Now Reiji doesn't get hurt every week. He practises dancing with the enemy, he has Sundays off, and at night he sleeps properly.",
+        "So he's full of energy from the morning on.",
+        "“Hey, I've thought of a new story! Hurry up and draw it!”",
+        "Today is Sunday. Reiji gets days off now, and I still don't."
+      ]
+    },
+    {
+      "id": "end_deal",
+      "text": [
+        "私は、古い漫画を全部見た。レイジは、最初の本の中にいた。小さな部屋の絵の中で、眠っている。",
+        "「レイジ、帰って来て。もう、死ぬ話は描かないから」",
+        "「それだけじゃない。俺には、休みもないんだ。毎週、敵が来るからな」",
+        "「私も、何年も休みがないよ。じゃあ、日曜日は、敵が来ないことにする」",
+        "「よし。じゃあ、あんたも日曜日は仕事をするなよ」",
+        "私は小野さんに、死ぬ話を描くのはやめると言った。小野さんは残念だと言ったけど、レイジが帰って来ると、みんなとても喜んでくれた。",
+        "今日は日曜日だ。私は、何も描かないで、ゆっくりコーヒーを飲んでいる。"
+      ],
+      "english": [
+        "I looked through all the old manga. Reiji was in the very first book. He's asleep in a picture of a small room.",
+        "“Reiji, come home. I won't draw stories where you die anymore.”",
+        "“It isn't only that. I don't get any days off either. An enemy comes every week.”",
+        "“I haven't had a day off in years either. All right, on Sundays, no enemies will come.”",
+        "“All right. Then don't you work on Sundays either.”",
+        "I told Ono that I won't draw the story where he dies. Ono said it was a pity, but when Reiji came home, everybody was very happy.",
+        "Today is Sunday. I'm not drawing anything. I'm drinking a coffee, taking my time."
+      ]
+    },
+    {
+      "id": "end_nohero",
+      "text": [
+        "「じゃあ、新しい主人公が必要ですね」と小野さんが言った。",
+        "そして、別の強い敵が町に来た。でも、レイジはもういない。町の人達を守ることができるのは、今もレイジを探している、あの敵だけだ。",
+        "「えっ、俺がやるんですか？」",
+        "今は、あの敵が漫画の主人公だ。毎週、強い敵から町を守る。町の人達は、みんな彼が大好きだ。",
+        "ある日、絵の中の彼が私を見た。",
+        "「あの……主人公の俺は、いつか死ぬんですか？」"
+      ],
+      "english": [
+        "“Then we need a new hero,” said Ono.",
+        "And then another strong enemy came to the town. But Reiji is gone. The only one who can protect the people of the town is that enemy, the one who is still looking for Reiji.",
+        "“What, me? I'm going to do it?”",
+        "Now that enemy is the hero of the manga. Every week he protects the town from a strong enemy. The people of the town all love him.",
+        "One day, he looked at me from the picture.",
+        "“Um… Now that I'm the hero, am I going to die someday?”"
+      ]
+    }
+  ]
+}

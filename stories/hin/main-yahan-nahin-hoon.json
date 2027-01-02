@@ -1,0 +1,274 @@
+{
+  "language": "hin",
+  "grams": 100,
+  "choice_grams": 100,
+  "title": "मैं यहाँ नहीं हूँ!",
+  "title_english": "I'm not here!",
+  "genre": "everyday",
+  "names": [
+    "पिंकी"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "बेटी"
+      ],
+      "english": "daughter"
+    },
+    {
+      "forms": [
+        "छुपना"
+      ],
+      "english": "to hide (in hide and seek)"
+    },
+    {
+      "forms": [
+        "अलमारी"
+      ],
+      "english": "wardrobe"
+    },
+    {
+      "forms": [
+        "भूत"
+      ],
+      "english": "ghost"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "पिंकी मेरी बेटी है। अब मुझे नहीं, पिंकी को छुपना है।",
+        "वह यहाँ नहीं है। लेकिन अलमारी में कुछ हो रहा है…",
+        "मुझे लगता है कि पिंकी वहाँ है।"
+      ],
+      "english": [
+        "Pinky is my daughter. Now Pinky has to hide, not me.",
+        "She isn't here. But something's going on in the wardrobe…",
+        "I think Pinky is in there."
+      ],
+      "choices": [
+        {
+          "english": "Ask if there's anybody in there.",
+          "answers": [
+            "वहाँ कोई है?",
+            "क्या वहाँ कोई है?",
+            "अलमारी में कोई है?"
+          ],
+          "to": "anyone"
+        },
+        {
+          "english": "Ask Pinky if she's in there.",
+          "answers": [
+            "पिंकी, तुम वहाँ हो?",
+            "पिंकी, क्या तुम वहाँ हो?",
+            "तुम वहाँ हो, पिंकी?"
+          ],
+          "to": "you"
+        }
+      ]
+    },
+    {
+      "id": "anyone",
+      "text": [
+        "“नहीं! यहाँ कोई नहीं है!”",
+        "“कोई नहीं? पिंकी भी नहीं?”",
+        "“नहीं! मैं यहाँ नहीं हूँ!”"
+      ],
+      "english": [
+        "“No! There's nobody here!”",
+        "“Nobody? Not even Pinky?”",
+        "“No! I'm not here!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that then you have to go.",
+          "answers": [
+            "तो मुझे जाना है।"
+          ],
+          "to": "go"
+        },
+        {
+          "english": "Tell Pinky you know that she's in there.",
+          "answers": [
+            "मुझे पता है कि तुम वहाँ हो।",
+            "मुझे पता है, तुम वहाँ हो।",
+            "मुझे पता है कि तुम अलमारी में हो।"
+          ],
+          "to": "know"
+        }
+      ]
+    },
+    {
+      "id": "you",
+      "text": [
+        "“नहीं! मैं यहाँ नहीं हूँ!”",
+        "“नहीं? तो अलमारी में क्या है?”",
+        "“कुछ नहीं! यहाँ कोई नहीं है!”"
+      ],
+      "english": [
+        "“No! I'm not here!”",
+        "“No? Then what's in the wardrobe?”",
+        "“Nothing! There's nobody here!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that then you have to go.",
+          "answers": [
+            "तो मुझे जाना है।"
+          ],
+          "to": "go"
+        },
+        {
+          "english": "Tell Pinky you know that she's in there.",
+          "answers": [
+            "मुझे पता है कि तुम वहाँ हो।",
+            "मुझे पता है, तुम वहाँ हो।",
+            "मुझे पता है कि तुम अलमारी में हो।"
+          ],
+          "to": "know"
+        }
+      ]
+    },
+    {
+      "id": "go",
+      "text": [
+        "“नहीं, नहीं! यहाँ कोई है!”",
+        "“हाँ? तो पिंकी है?”",
+        "“नहीं, पिंकी नहीं! मैं… मैं भूत हूँ!”"
+      ],
+      "english": [
+        "“No, no! There is somebody here!”",
+        "“Yes? So is it Pinky?”",
+        "“No, not Pinky! I'm… I'm a ghost!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the ghost that there's another ghost here.",
+          "answers": [
+            "यहाँ एक और भूत है।",
+            "यहाँ भी एक भूत है।"
+          ],
+          "to": "two"
+        },
+        {
+          "english": "Say that then you have nobody.",
+          "answers": [
+            "तो मेरा कोई नहीं है।",
+            "तो अब मेरा कोई नहीं है।"
+          ],
+          "to": "love"
+        }
+      ]
+    },
+    {
+      "id": "know",
+      "text": [
+        "“नहीं! मैं पिंकी नहीं हूँ! मैं… मैं भूत हूँ!”",
+        "“भूत? और पिंकी?”",
+        "“पिंकी यहाँ नहीं है! यहाँ बस एक भूत है!”"
+      ],
+      "english": [
+        "“No! I'm not Pinky! I'm… I'm a ghost!”",
+        "“A ghost? And Pinky?”",
+        "“Pinky isn't here! There's only a ghost here!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the ghost that there's another ghost here.",
+          "answers": [
+            "यहाँ एक और भूत है।",
+            "यहाँ भी एक भूत है।"
+          ],
+          "to": "two"
+        },
+        {
+          "english": "Say that then you have nobody.",
+          "answers": [
+            "तो मेरा कोई नहीं है।",
+            "तो अब मेरा कोई नहीं है।"
+          ],
+          "to": "love"
+        }
+      ]
+    },
+    {
+      "id": "two",
+      "text": [
+        "“एक और भूत? नहीं, नहीं, नहीं!”",
+        "अब अलमारी में कोई नहीं है। पिंकी यहाँ है।",
+        "“मैं भूत नहीं हूँ! मैं पिंकी हूँ! और वह भूत?”",
+        "“वह भूत मैं हूँ!”",
+        "“अरे, तुम! अब मुझे नहीं, तुम्हें छुपना है!”"
+      ],
+      "english": [
+        "“Another ghost? No, no, no!”",
+        "Now there's nobody in the wardrobe. Pinky is out here.",
+        "“I'm not a ghost! I'm Pinky! And that ghost?”",
+        "“That ghost is me!”",
+        "“Hey, it's you! Now you have to hide, not me!”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, now you have to hide.",
+          "answers": [
+            "हाँ, अब मुझे छुपना है।"
+          ],
+          "to": "hide"
+        },
+        {
+          "english": "Say no, now we have to hide.",
+          "answers": [
+            "नहीं, अब हमें छुपना है।"
+          ],
+          "to": "both"
+        }
+      ]
+    },
+    {
+      "id": "love",
+      "text": [
+        "“नहीं, नहीं! मैं हूँ ना! मैं भूत नहीं हूँ, मैं पिंकी हूँ!”",
+        "अब अलमारी में कोई नहीं है। पिंकी यहाँ है।",
+        "“अरे, पिंकी! तुम तो मेरा सब कुछ हो!”"
+      ],
+      "english": [
+        "“No, no! You've got me! I'm not a ghost, I'm Pinky!”",
+        "Now there's nobody in the wardrobe. Pinky is out here.",
+        "“Oh, Pinky! You're everything to me!”"
+      ]
+    },
+    {
+      "id": "hide",
+      "text": [
+        "अब अलमारी में मैं हूँ।",
+        "“वहाँ कोई है?”",
+        "“नहीं! यहाँ बस एक भूत है!”",
+        "“भूत? तो अब मैं भी भूत हूँ!”",
+        "अब यहाँ हम नहीं हैं। यहाँ बस भूत हैं।"
+      ],
+      "english": [
+        "Now I'm the one in the wardrobe.",
+        "“Is there anybody in there?”",
+        "“No! There's only a ghost here!”",
+        "“A ghost? Then now I'm a ghost too!”",
+        "Now we aren't here. There are only ghosts here."
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "अब अलमारी में पिंकी भी है, और मैं भी।",
+        "“पिंकी, अब क्या करना है?”",
+        "“कुछ नहीं। हम यहाँ नहीं हैं!”",
+        "“हाँ। यहाँ कोई नहीं है।”"
+      ],
+      "english": [
+        "Now Pinky is in the wardrobe, and so am I.",
+        "“Pinky, what do we do now?”",
+        "“Nothing. We aren't here!”",
+        "“Right. There's nobody here.”"
+      ]
+    }
+  ]
+}

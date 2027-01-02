@@ -1,0 +1,571 @@
+{
+  "language": "rus",
+  "grams": 1250,
+  "choice_grams": 1000,
+  "title": "Нужно только проиграть",
+  "title_english": "All You Have to Do Is Lose",
+  "genre": "sport",
+  "names": [
+    "Полина",
+    "Полины",
+    "Полине",
+    "Полину",
+    "Полиной",
+    "Марк",
+    "Марка",
+    "Марку"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "шахматы"
+      ],
+      "english": "chess"
+    },
+    {
+      "forms": [
+        "выиграть",
+        "выиграла",
+        "выигрывать"
+      ],
+      "english": "to win"
+    },
+    {
+      "forms": [
+        "проиграть",
+        "проиграла",
+        "проиграю",
+        "проигрывать"
+      ],
+      "english": "to lose (a game)"
+    },
+    {
+      "forms": [
+        "школа",
+        "школу",
+        "школы",
+        "школе"
+      ],
+      "english": "school"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "У меня есть школа. Там дети могут играть в шахматы каждый день. Я люблю свою работу! Но денег у меня почти нет, а без денег скоро не будет и школы.",
+        "Сегодня вечером я буду играть против Полины. Для меня это последний раз: потом я буду только работать в школе. И я очень хочу выиграть!",
+        "Полина ещё почти ребёнок. Раньше она каждый день была у меня в школе, и я её очень люблю.",
+        "Ко мне пришёл Марк.",
+        "— Я делаю фильм про Полину, — говорит он. — Ей нужно выиграть, а вам нужно проиграть. Тогда это будет очень хороший фильм! Вот деньги. Их хватит для школы.",
+        "— А что об этом знает Полина?",
+        "— Про фильм она знает, а про деньги нет. И не надо ей об этом говорить!"
+      ],
+      "english": [
+        "I have a school. Children can play chess there every day. I love my job! But I have almost no money, and without money soon there won't be a school either.",
+        "This evening I'm going to play against Polina. For me it's the last time: after that I'm only going to work at the school. And I really want to win!",
+        "Polina is still almost a child. She used to be at my school every day, and I love her very much.",
+        "Mark has come to see me.",
+        "“I'm making a film about Polina,” he says. “She needs to win, and you need to lose. Then it'll be a very good film! Here's the money. It's enough for the school.”",
+        "“And what does Polina know about this?”",
+        "“She knows about the film, but not about the money. And don't tell her about it!”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes: you're going to lose.",
+          "answers": [
+            "Хорошо, я проиграю.",
+            "Да, я проиграю."
+          ],
+          "to": "take"
+        },
+        {
+          "english": "Say no: you want to win.",
+          "answers": [
+            "Нет, я хочу выиграть.",
+            "Я хочу выиграть.",
+            "Нет, я не хочу проигрывать."
+          ],
+          "to": "refuse"
+        }
+      ]
+    },
+    {
+      "id": "take",
+      "text": [
+        "— Хорошо, — говорю я. — Я проиграю.",
+        "— Отлично! — говорит Марк.",
+        "Он ушёл, а деньги теперь у меня. Потом пришла Полина.",
+        "— Привет! Я знаю, что для вас это последний раз, — говорит она. — Ой, сколько денег! Зачем они вам?"
+      ],
+      "english": [
+        "“All right,” I say. “I'll lose.”",
+        "“Great!” says Mark.",
+        "He left, and now I have the money. Then Polina came.",
+        "“Hello! I know this is the last time for you,” she says. “Oh, so much money! What do you need it for?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that the money is for the school.",
+          "answers": [
+            "Это для школы.",
+            "Это деньги для школы.",
+            "Деньги для школы."
+          ],
+          "to": "game_money"
+        },
+        {
+          "english": "Tell her the truth: Mark wants you to lose.",
+          "answers": [
+            "Марк хочет, чтобы я проиграла.",
+            "Он хочет, чтобы я проиграла.",
+            "Это от Марка. Он хочет, чтобы я проиграла."
+          ],
+          "to": "told_money"
+        }
+      ]
+    },
+    {
+      "id": "refuse",
+      "text": [
+        "— Но у вас же нет денег! — говорит Марк. — Сегодня вы можете выиграть, но скоро у вас не будет школы!",
+        "— Я знаю. Но проиграть за деньги я не могу.",
+        "Марк взял свои деньги и ушёл. Потом пришла Полина.",
+        "— Привет! Я знаю, что для вас это последний раз, — говорит она. — А что хотел Марк? Я его видела."
+      ],
+      "english": [
+        "“But you don't have any money!” says Mark. “Today you may win, but soon you won't have a school!”",
+        "“I know. But I can't lose for money.”",
+        "Mark took his money and left. Then Polina came.",
+        "“Hello! I know this is the last time for you,” she says. “And what did Mark want? I saw him.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: he wants you to lose.",
+          "answers": [
+            "Он хочет, чтобы я проиграла.",
+            "Марк хочет, чтобы я проиграла."
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Tell her that it was nothing.",
+          "answers": [
+            "Ничего.",
+            "Да так, ничего.",
+            "Он ничего не хотел."
+          ],
+          "to": "game_clean"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "— Проиграть? — говорит Полина. — И вы сказали «да»?",
+        "— Нет, конечно. Проиграть за деньги я не могу.",
+        "— Спасибо! Я хочу выиграть сама. А вы должны играть хорошо, как всегда!",
+        "Люди пришли посмотреть на нас. Полина всё делает быстро и правильно. Она уже не ребёнок! Долго никто не может выиграть.",
+        "Но вот она делает что-то не то. Теперь я знаю, как выиграть, а Полина этого ещё не знает."
+      ],
+      "english": [
+        "“Lose?” says Polina. “And you said yes?”",
+        "“Of course not. I can't lose for money.”",
+        "“Thank you! I want to win by myself. And you have to play well, like always!”",
+        "People have come to watch us. Polina does everything fast and right. She isn't a child any more! For a long time nobody can win.",
+        "But now she does something wrong. Now I know how to win, and Polina doesn't know it yet."
+      ],
+      "choices": [
+        {
+          "english": "Win.",
+          "answers": [
+            "Я хочу выиграть.",
+            "Мне надо выиграть."
+          ],
+          "to": "end_win"
+        },
+        {
+          "english": "Lose on purpose.",
+          "answers": [
+            "Я хочу проиграть.",
+            "Я проиграю.",
+            "Мне надо проиграть."
+          ],
+          "to": "ask_promise"
+        }
+      ]
+    },
+    {
+      "id": "game_clean",
+      "text": [
+        "— Ну, если ничего, тогда пошли играть! — говорит Полина.",
+        "Люди пришли посмотреть на нас. Полина всё делает быстро и правильно. Она уже не ребёнок! Долго никто не может выиграть.",
+        "Но вот она делает что-то не то. Теперь я знаю, как выиграть, а Полина этого ещё не знает."
+      ],
+      "english": [
+        "“Well, if it was nothing, then let's go and play!” says Polina.",
+        "People have come to watch us. Polina does everything fast and right. She isn't a child any more! For a long time nobody can win.",
+        "But now she does something wrong. Now I know how to win, and Polina doesn't know it yet."
+      ],
+      "choices": [
+        {
+          "english": "Win.",
+          "answers": [
+            "Я хочу выиграть.",
+            "Мне надо выиграть."
+          ],
+          "to": "end_win"
+        },
+        {
+          "english": "Lose on purpose.",
+          "answers": [
+            "Я хочу проиграть.",
+            "Я проиграю.",
+            "Мне надо проиграть."
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "told_money",
+      "text": [
+        "— И вы сказали «да»? — говорит Полина.",
+        "— Да.",
+        "— Но так нельзя! — говорит она. — Я хочу выиграть сама!"
+      ],
+      "english": [
+        "“And you said yes?” says Polina.",
+        "“Yes.”",
+        "“But that's not right!” she says. “I want to win by myself!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you don't need Mark's money.",
+          "answers": [
+            "Мне не надо денег Марка.",
+            "Мне не надо его денег.",
+            "Не надо мне его денег."
+          ],
+          "to": "game_true"
+        },
+        {
+          "english": "Tell her that without money there won't be a school.",
+          "answers": [
+            "Без денег не будет школы.",
+            "Без денег школы не будет."
+          ],
+          "to": "end_nogame"
+        }
+      ]
+    },
+    {
+      "id": "game_true",
+      "text": [
+        "Марк всё ещё на улице.",
+        "— Марк, вот ваши деньги, — говорю я. — Я не могу проиграть за деньги.",
+        "— Вот теперь всё правильно! — говорит Полина. — Но вы должны играть хорошо, как всегда!",
+        "Люди пришли посмотреть на нас. Полина всё делает быстро и правильно. Она уже не ребёнок! Долго никто не может выиграть.",
+        "Но вот она делает что-то не то. Теперь я знаю, как выиграть, а Полина этого ещё не знает."
+      ],
+      "english": [
+        "Mark is still outside.",
+        "“Mark, here's your money,” I say. “I can't lose for money.”",
+        "“Now everything's right!” says Polina. “But you have to play well, like always!”",
+        "People have come to watch us. Polina does everything fast and right. She isn't a child any more! For a long time nobody can win.",
+        "But now she does something wrong. Now I know how to win, and Polina doesn't know it yet."
+      ],
+      "choices": [
+        {
+          "english": "Win.",
+          "answers": [
+            "Я хочу выиграть.",
+            "Мне надо выиграть."
+          ],
+          "to": "end_win"
+        },
+        {
+          "english": "Lose on purpose.",
+          "answers": [
+            "Я хочу проиграть.",
+            "Я проиграю.",
+            "Мне надо проиграть."
+          ],
+          "to": "ask_promise"
+        }
+      ]
+    },
+    {
+      "id": "game_money",
+      "text": [
+        "— Для школы? Отлично! — говорит Полина. — Я очень люблю эту школу. Ну что, пошли играть?",
+        "Люди пришли посмотреть на нас. Полина всё делает быстро и правильно. Она уже не ребёнок! Долго никто не может выиграть.",
+        "Но вот она делает что-то не то. Теперь я знаю, как выиграть, а Полина этого ещё не знает."
+      ],
+      "english": [
+        "“For the school? Great!” says Polina. “I love that school very much. Well, shall we go and play?”",
+        "People have come to watch us. Polina does everything fast and right. She isn't a child any more! For a long time nobody can win.",
+        "But now she does something wrong. Now I know how to win, and Polina doesn't know it yet."
+      ],
+      "choices": [
+        {
+          "english": "Win.",
+          "answers": [
+            "Я хочу выиграть.",
+            "Мне надо выиграть."
+          ],
+          "to": "end_win_money"
+        },
+        {
+          "english": "Lose on purpose.",
+          "answers": [
+            "Я хочу проиграть.",
+            "Я проиграю.",
+            "Мне надо проиграть."
+          ],
+          "to": "ask_money"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "Полина выиграла.",
+        "— Отлично! — говорит Марк. — Вот это фильм!",
+        "Он оставил мне деньги для школы.",
+        "Но Полина хочет поговорить со мной.",
+        "— Вы же можете играть лучше! — говорит она. — Что случилось?"
+      ],
+      "english": [
+        "Polina has won.",
+        "“Great!” says Mark. “Now that's a film!”",
+        "He left me the money for the school.",
+        "But Polina wants to talk to me.",
+        "“But you can play better than that!” she says. “What happened?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she won by herself.",
+          "answers": [
+            "Ты выиграла сама.",
+            "Нет, ты выиграла сама.",
+            "Ты сама выиграла."
+          ],
+          "to": "end_lie"
+        },
+        {
+          "english": "Say sorry, and ask her to play once more.",
+          "answers": [
+            "Прости. Давай ещё раз.",
+            "Прости меня. Давай ещё раз."
+          ],
+          "to": "end_again_clean"
+        }
+      ]
+    },
+    {
+      "id": "ask_promise",
+      "text": [
+        "Полина выиграла.",
+        "— Отлично! — говорит Марк. — Вот это фильм!",
+        "Он оставил мне деньги для школы.",
+        "Но Полина хочет поговорить со мной.",
+        "— Вы должны были играть хорошо! — говорит она. — А вы этого не сделали. Это из-за Марка?"
+      ],
+      "english": [
+        "Polina has won.",
+        "“Great!” says Mark. “Now that's a film!”",
+        "He left me the money for the school.",
+        "But Polina wants to talk to me.",
+        "“You were supposed to play well!” she says. “And you didn't. Is it because of Mark?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she won by herself.",
+          "answers": [
+            "Ты выиграла сама.",
+            "Нет, ты выиграла сама.",
+            "Ты сама выиграла."
+          ],
+          "to": "end_lie"
+        },
+        {
+          "english": "Say sorry, and ask her to play once more.",
+          "answers": [
+            "Прости. Давай ещё раз.",
+            "Прости меня. Давай ещё раз."
+          ],
+          "to": "end_again"
+        }
+      ]
+    },
+    {
+      "id": "ask_money",
+      "text": [
+        "Полина выиграла.",
+        "— Отлично! — говорит Марк. — Вот это фильм!",
+        "Но Полина хочет поговорить со мной.",
+        "— Вы же можете играть лучше! — говорит она. — Что случилось?"
+      ],
+      "english": [
+        "Polina has won.",
+        "“Great!” says Mark. “Now that's a film!”",
+        "But Polina wants to talk to me.",
+        "“But you can play better than that!” she says. “What happened?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she won by herself.",
+          "answers": [
+            "Ты выиграла сама.",
+            "Нет, ты выиграла сама.",
+            "Ты сама выиграла."
+          ],
+          "to": "end_lie"
+        },
+        {
+          "english": "Tell her the truth: it's because of Mark's money.",
+          "answers": [
+            "Это из-за денег Марка.",
+            "Из-за денег Марка.",
+            "Это всё из-за денег."
+          ],
+          "to": "end_truth"
+        }
+      ]
+    },
+    {
+      "id": "end_win",
+      "text": [
+        "Я выиграла! В последний раз — и выиграла!",
+        "— Это было очень хорошо! — говорит Полина.",
+        "— А как же мой фильм? — говорит Марк. — Кто его теперь будет смотреть?",
+        "— Вот мой учитель! — говорит Полина. — Вот про кого надо делать фильм! И про школу тоже!",
+        "И Марк это сделал. Фильм видели все. Теперь у меня в школе много детей, и деньги тоже есть.",
+        "Играть против Полины я больше не буду. Но она каждый день здесь, в школе, вместе со мной."
+      ],
+      "english": [
+        "I've won! The last time — and I've won!",
+        "“That was very good!” says Polina.",
+        "“And what about my film?” says Mark. “Who's going to watch it now?”",
+        "“Here's my teacher!” says Polina. “She's the one to make a film about! And about the school too!”",
+        "And Mark did it. Everybody has seen the film. Now there are lots of children at my school, and there's money too.",
+        "I won't play against Polina any more. But she's here every day, at the school, together with me."
+      ]
+    },
+    {
+      "id": "end_win_money",
+      "text": [
+        "Я выиграла!",
+        "— Но деньги же у вас! — говорит Марк.",
+        "— Вот они. Проиграть за деньги я не могу.",
+        "— Проиграть? — говорит Полина. — Марк, это правда? Я хочу выиграть сама!",
+        "— А как же мой фильм? — говорит он.",
+        "— Вот мой учитель! — говорит Полина. — Вот про кого надо делать фильм! И про школу тоже!",
+        "И Марк это сделал. Фильм видели все. Теперь у меня в школе много детей, и деньги тоже есть."
+      ],
+      "english": [
+        "I've won!",
+        "“But you have the money!” says Mark.",
+        "“Here it is. I can't lose for money.”",
+        "“Lose?” says Polina. “Mark, is that true? I want to win by myself!”",
+        "“And what about my film?” he says.",
+        "“Here's my teacher!” says Polina. “She's the one to make a film about! And about the school too!”",
+        "And Mark did it. Everybody has seen the film. Now there are lots of children at my school, and there's money too."
+      ]
+    },
+    {
+      "id": "end_lie",
+      "text": [
+        "— Нет, — говорит Полина. — Вы не хотите сказать мне правду.",
+        "Теперь у Марка есть фильм, а у школы есть деньги.",
+        "Но Полина больше не хочет со мной говорить.",
+        "Это был последний раз, и я проиграла. А ведь можно было выиграть!"
+      ],
+      "english": [
+        "“No,” says Polina. “You don't want to tell me the truth.”",
+        "Now Mark has a film, and the school has money.",
+        "But Polina doesn't want to talk to me any more.",
+        "That was the last time, and I lost. And I could have won!"
+      ]
+    },
+    {
+      "id": "end_truth",
+      "text": [
+        "— Из-за денег? — говорит Полина.",
+        "— Да. Без денег не будет школы.",
+        "— Нет, так выигрывать я не хочу! — говорит она. А потом говорит всем: — Это не я выиграла!",
+        "Марк взял свои деньги и ушёл. Денег нет, и школы тоже больше нет.",
+        "Но дети каждый день у меня дома, и Полина с ними. Теперь она тоже учитель.",
+        "— Дома даже лучше, — говорит она. — Ну, кто хочет играть в шахматы?"
+      ],
+      "english": [
+        "“Because of money?” says Polina.",
+        "“Yes. Without money there won't be a school.”",
+        "“No, I don't want to win like that!” she says. And then she says to everybody: “It wasn't me who won!”",
+        "Mark has taken his money and left. There's no money, and there's no school any more either.",
+        "But the children are at my home every day, and Polina is with them. Now she's a teacher too.",
+        "“It's even better at home,” she says. “Well, who wants to play chess?”"
+      ]
+    },
+    {
+      "id": "end_again",
+      "text": [
+        "— Но это же был последний раз! — говорит Полина.",
+        "— Нет. Последний раз будет сейчас, у меня в школе. Марк, вот ваши деньги. Идите с нами!",
+        "И вот мы в школе, и все дети тоже здесь.",
+        "Теперь никто не хочет проигрывать.",
+        "Полина выиграла. И выиграла сама!",
+        "— Вот это фильм! — говорит Марк. — И школа, и дети, и вы!",
+        "Этот фильм видели все. Теперь у меня в школе много детей, и деньги тоже есть."
+      ],
+      "english": [
+        "“But that was the last time!” says Polina.",
+        "“No. The last time will be now, at my school. Mark, here's your money. Come with us!”",
+        "And here we are at the school, and all the children are here too.",
+        "Now nobody wants to lose.",
+        "Polina has won. And she won by herself!",
+        "“Now that's a film!” says Mark. “The school, and the children, and you!”",
+        "Everybody has seen that film. Now there are lots of children at my school, and there's money too."
+      ]
+    },
+    {
+      "id": "end_again_clean",
+      "text": [
+        "— Марк хотел, чтобы я проиграла, — говорю я. — Тогда у него будет фильм, а у меня — деньги для школы.",
+        "— Но я хочу выиграть сама! — говорит Полина. — А это был последний раз!",
+        "— Нет. Последний раз будет сейчас, у меня в школе. Марк, вот ваши деньги. Идите с нами!",
+        "И вот мы в школе, и все дети тоже здесь.",
+        "Теперь никто не хочет проигрывать.",
+        "Полина выиграла. И выиграла сама!",
+        "— Вот это фильм! — говорит Марк. — И школа, и дети, и вы!",
+        "Этот фильм видели все. Теперь у меня в школе много детей, и деньги тоже есть."
+      ],
+      "english": [
+        "“Mark wanted me to lose,” I say. “Then he'd have a film, and I'd have money for the school.”",
+        "“But I want to win by myself!” says Polina. “And that was the last time!”",
+        "“No. The last time will be now, at my school. Mark, here's your money. Come with us!”",
+        "And here we are at the school, and all the children are here too.",
+        "Now nobody wants to lose.",
+        "Polina has won. And she won by herself!",
+        "“Now that's a film!” says Mark. “The school, and the children, and you!”",
+        "Everybody has seen that film. Now there are lots of children at my school, and there's money too."
+      ]
+    },
+    {
+      "id": "end_nogame",
+      "text": [
+        "— Я люблю эту школу, — говорит Полина. — Но если вы хотите проиграть, я не буду с вами играть!",
+        "Люди пришли посмотреть на нас, но Полины нет.",
+        "— Нет Полины — нет и денег, — говорит Марк. Он взял их и ушёл.",
+        "Я не выиграла и не проиграла. Денег нет, и школы скоро не будет. А Полина не хочет со мной говорить."
+      ],
+      "english": [
+        "“I love that school,” says Polina. “But if you want to lose, I'm not going to play with you!”",
+        "People have come to watch us, but Polina isn't there.",
+        "“No Polina, no money,” says Mark. He has taken it and left.",
+        "I didn't win and I didn't lose. There's no money, and soon there won't be a school. And Polina doesn't want to talk to me."
+      ]
+    }
+  ]
+}

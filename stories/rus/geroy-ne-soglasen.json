@@ -1,0 +1,500 @@
+{
+  "language": "rus",
+  "grams": 4000,
+  "choice_grams": 2000,
+  "title": "Герой не согласен",
+  "title_english": "The Hero Doesn't Agree",
+  "genre": "metafiction",
+  "names": [
+    "Валентин",
+    "Валентина",
+    "Валентине",
+    "Зоя",
+    "Зои"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "свадьба",
+        "свадьбу",
+        "свадьбы"
+      ],
+      "english": "wedding"
+    },
+    {
+      "forms": [
+        "невеста",
+        "невестой"
+      ],
+      "english": "bride"
+    },
+    {
+      "forms": [
+        "страница",
+        "странице",
+        "страницу",
+        "страницы"
+      ],
+      "english": "page"
+    },
+    {
+      "forms": [
+        "магазин",
+        "магазине"
+      ],
+      "english": "shop"
+    },
+    {
+      "forms": [
+        "пятой",
+        "пятую",
+        "пятая"
+      ],
+      "english": "fifth"
+    },
+    {
+      "forms": [
+        "шёл"
+      ],
+      "english": "was falling (of rain)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Я пишу книги о любви. Завтра мой начальник ждёт новый роман, и мне осталась только одна страница: свадьба.",
+        "Мой герой — Валентин. Он врач и очень хороший человек. У него красивая невеста, и её отец очень богат.",
+        "Я пишу: «Невеста говорит: да. А что скажет Валентин?»",
+        "И вдруг компьютер сам пишет: «Нет. Я не согласен».",
+        "Это не я! Это пишет сам Валентин!"
+      ],
+      "english": [
+        "I write books about love. Tomorrow my boss is expecting a new novel, and I only have one page left: the wedding.",
+        "My hero is Valentin. He's a doctor and a very good man. He has a beautiful bride, and her father is very rich.",
+        "I write: “The bride says: yes. And what will Valentin say?”",
+        "And suddenly the computer itself writes: “No. I don't agree.”",
+        "It isn't me! It's Valentin himself writing!"
+      ],
+      "choices": [
+        {
+          "english": "Ask Valentin why he doesn't want to.",
+          "answers": [
+            "Почему ты не хочешь?",
+            "Почему нет?",
+            "А почему ты не хочешь?",
+            "Валентин, почему ты не хочешь?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Write that Valentin says yes.",
+          "answers": [
+            "Валентин говорит: да.",
+            "Валентин говорит да.",
+            "Валентин сказал да.",
+            "Валентин сказал: да."
+          ],
+          "to": "again"
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "text": [
+        "— Нет, — пишет Валентин. — Это ваши слова, а не мои. Я пойду домой.",
+        "Мой герой разговаривает со мной! И совсем меня не слушает."
+      ],
+      "english": [
+        "“No,” writes Valentin. “Those are your words, not mine. I'm going home.”",
+        "My hero is talking to me! And he isn't listening to me at all."
+      ],
+      "choices": [
+        {
+          "english": "Ask Valentin what he wants.",
+          "answers": [
+            "Чего ты хочешь?",
+            "А чего ты хочешь?",
+            "Что ты хочешь?",
+            "Валентин, чего ты хочешь?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell Valentin that he can't leave.",
+          "answers": [
+            "Ты не можешь уйти.",
+            "Нет, ты не можешь уйти.",
+            "Тебе нельзя уходить."
+          ],
+          "to": "locked"
+        }
+      ]
+    },
+    {
+      "id": "locked",
+      "text": [
+        "— Ладно, — пишет Валентин. — Я останусь. Но говорить я не буду.",
+        "Хорошо, можно и без него. Я пишу: «Невеста говорит, что сегодня хорошая погода». Потом она говорит, что вчера тоже была хорошая погода.",
+        "Уже три страницы, и везде только погода! Такой роман никто не купит."
+      ],
+      "english": [
+        "“All right,” writes Valentin. “I'll stay. But I won't talk.”",
+        "Fine, I can do it without him. I write: “The bride says that the weather is nice today.” Then she says that the weather was nice yesterday too.",
+        "That's three pages already, and there's nothing but weather everywhere! Nobody will buy a novel like that."
+      ],
+      "choices": [
+        {
+          "english": "Ask Valentin what he wants.",
+          "answers": [
+            "Чего ты хочешь?",
+            "А чего ты хочешь?",
+            "Что ты хочешь?",
+            "Валентин, чего ты хочешь?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Say that there will be a wedding anyway.",
+          "answers": [
+            "Свадьба всё равно будет.",
+            "Всё равно будет свадьба.",
+            "Но свадьба будет."
+          ],
+          "to": "end_forced"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "— Я люблю не её, — пишет Валентин. — И она меня тоже не любит.",
+        "— А кого? Других женщин там нет!",
+        "— Есть. На пятой странице есть женщина, она работает в магазине. Я купил там хлеб. На улице шёл дождь, и она дала мне свой зонтик. С тех пор я думаю только о ней. А вы даже не сказали мне, как её зовут!",
+        "Я нашла пятую страницу. Да, там есть такая женщина. А я о ней уже забыла."
+      ],
+      "english": [
+        "“She isn't the one I love,” writes Valentin. “And she doesn't love me either.”",
+        "“Then who? There are no other women there!”",
+        "“There are. On page five there's a woman, she works in a shop. I bought some bread there. It was raining outside, and she gave me her umbrella. Since then I've thought only about her. And you didn't even tell me what her name is!”",
+        "I found page five. Yes, there is a woman like that there. And I'd already forgotten about her."
+      ],
+      "choices": [
+        {
+          "english": "Tell Valentin that people need a wedding.",
+          "answers": [
+            "Но людям нужна свадьба.",
+            "Людям нужна свадьба."
+          ],
+          "to": "bride"
+        },
+        {
+          "english": "Ask what the woman on page five wants.",
+          "answers": [
+            "А чего хочет женщина на пятой странице?",
+            "Чего хочет женщина на пятой странице?",
+            "А что хочет женщина на пятой странице?"
+          ],
+          "to": "zoya"
+        }
+      ]
+    },
+    {
+      "id": "bride",
+      "text": [
+        "— А моя невеста? — пишет Валентин. — Она хочет эту свадьбу?",
+        "Этого я не знаю. Я пишу ей: «Ты любишь Валентина?»",
+        "— Он хороший, — пишет невеста. — Но муж мне не нужен. Это было ваше решение, а не моё. Я хочу работать в больнице, как он. Мне интересно слушать, как он спас человека. А когда он говорит о любви, я хочу спать."
+      ],
+      "english": [
+        "“What about my bride?” writes Valentin. “Does she want this wedding?”",
+        "I don't know that. I write to her: “Do you love Valentin?”",
+        "“He's nice,” writes the bride. “But I don't need a husband. That was your decision, not mine. I want to work in a hospital, like him. I find it interesting to hear how he saved somebody. But when he talks about love, I want to sleep.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the bride that she'll work in a hospital.",
+          "answers": [
+            "Хорошо, ты будешь работать в больнице.",
+            "Ты будешь работать в больнице.",
+            "Ладно, ты будешь работать в больнице."
+          ],
+          "to": "boss"
+        },
+        {
+          "english": "Ask what the woman on page five wants.",
+          "answers": [
+            "А чего хочет женщина на пятой странице?",
+            "Чего хочет женщина на пятой странице?",
+            "А что хочет женщина на пятой странице?"
+          ],
+          "to": "zoya"
+        }
+      ]
+    },
+    {
+      "id": "boss",
+      "text": [
+        "Невеста сразу ушла учиться. А её отец и гости остались без свадьбы.",
+        "Утром мой начальник читает роман.",
+        "— А где свадьба? — говорит он. — Людям нужна свадьба! Если её не будет, я этот роман не возьму."
+      ],
+      "english": [
+        "The bride went off to study at once. And her father and the guests were left without a wedding.",
+        "In the morning my boss reads the novel.",
+        "“Where's the wedding?” he says. “People need a wedding! If there isn't one, I won't take this novel.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that there won't be a wedding.",
+          "answers": [
+            "Свадьбы не будет.",
+            "Нет, свадьбы не будет."
+          ],
+          "to": "end_bride"
+        },
+        {
+          "english": "Say all right, there will be a wedding.",
+          "answers": [
+            "Хорошо, будет свадьба.",
+            "Хорошо, свадьба будет.",
+            "Ладно, свадьба будет.",
+            "Ладно, будет свадьба."
+          ],
+          "to": "end_guests"
+        }
+      ]
+    },
+    {
+      "id": "zoya",
+      "text": [
+        "Пятая страница. Магазин. Женщина сидит одна. Я пишу ей: «Как вас зовут?»",
+        "— Не знаю, — пишет она. — Вы мне не сказали.",
+        "— А как вы хотите?",
+        "— Зоя. Да, пусть будет Зоя.",
+        "— Зоя, вас любит один человек. Это Валентин. Вы дали ему свой зонтик.",
+        "— Любит? Но он видел меня только один раз!"
+      ],
+      "english": [
+        "Page five. The shop. The woman is sitting alone. I write to her: “What's your name?”",
+        "“I don't know,” she writes. “You didn't tell me.”",
+        "“What would you like it to be?”",
+        "“Zoya. Yes, let it be Zoya.”",
+        "“Zoya, somebody loves you. It's Valentin. You gave him your umbrella.”",
+        "“Loves me? But he's only seen me once!”"
+      ],
+      "choices": [
+        {
+          "english": "Write that Zoya loves Valentin too.",
+          "answers": [
+            "Зоя тоже любит Валентина.",
+            "Зоя любит Валентина.",
+            "Зоя его тоже любит.",
+            "Зоя тоже его любит."
+          ],
+          "to": "all"
+        },
+        {
+          "english": "Ask if he can come one more time.",
+          "answers": [
+            "Можно он придёт ещё раз?",
+            "Он может прийти ещё раз?",
+            "Зоя, можно он придёт ещё раз?",
+            "Зоя, он может прийти ещё раз?"
+          ],
+          "to": "date"
+        }
+      ]
+    },
+    {
+      "id": "all",
+      "text": [
+        "— Нет, не люблю! — пишет Зоя. — Я его почти не знаю.",
+        "И тут мне пишет невеста:",
+        "— А я не хочу быть невестой! Я хочу работать в больнице!",
+        "— А я хочу есть! — пишет её отец. — Когда уже будет свадьба?",
+        "Все чего-то хотят, и никто не хочет слушать меня."
+      ],
+      "english": [
+        "“No, I don't!” writes Zoya. “I hardly know him.”",
+        "And just then the bride writes to me:",
+        "“And I don't want to be a bride! I want to work in a hospital!”",
+        "“And I want to eat!” writes her father. “When will the wedding finally be?”",
+        "Everybody wants something, and nobody wants to listen to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell them that they can write it themselves.",
+          "answers": [
+            "Вы можете писать сами.",
+            "Тогда вы можете писать сами.",
+            "Хорошо, можете писать сами.",
+            "Вы можете сами всё написать."
+          ],
+          "to": "end_self"
+        },
+        {
+          "english": "Ask Zoya if Valentin can come one more time.",
+          "answers": [
+            "Зоя, можно он придёт ещё раз?",
+            "Зоя, он может прийти ещё раз?",
+            "Зоя, можно Валентин придёт ещё раз?",
+            "Зоя, Валентин может прийти ещё раз?"
+          ],
+          "to": "date"
+        }
+      ]
+    },
+    {
+      "id": "date",
+      "text": [
+        "— Пусть приходит, — пишет Зоя. — Мне нужен мой зонтик.",
+        "И вот Валентин уже в магазине. Он пришёл прямо со свадьбы, и зонтик у него в руках. Вдруг он пишет мне:",
+        "— Она ждёт! Что мне ей сказать? Вы же всё знаете о любви!"
+      ],
+      "english": [
+        "“Let him come,” writes Zoya. “I need my umbrella.”",
+        "And now Valentin is in the shop. He came straight from the wedding, and the umbrella is in his hands. Suddenly he writes to me:",
+        "“She's waiting! What should I say to her? You know everything about love!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to say that her eyes are like the sun.",
+          "answers": [
+            "Скажи, что её глаза как солнце.",
+            "Скажи, что у неё глаза как солнце.",
+            "Скажи ей, что её глаза как солнце."
+          ],
+          "to": "end_line"
+        },
+        {
+          "english": "Tell him to say what he himself thinks.",
+          "answers": [
+            "Скажи, что ты сам думаешь.",
+            "Скажи ей, что ты сам думаешь.",
+            "Скажи то, что думаешь сам."
+          ],
+          "to": "end_own"
+        }
+      ]
+    },
+    {
+      "id": "end_own",
+      "text": [
+        "Валентин долго ничего не говорит.",
+        "— Вы дали мне свой зонтик, — говорит он наконец. — Но вам тоже надо было идти домой, а на улице шёл дождь! Я всё время об этом думаю.",
+        "— Ничего, я люблю дождь, — говорит Зоя. — Хотите чаю?",
+        "Дальше я писать не буду. Пусть говорят без меня.",
+        "— А где свадьба? — спросил утром начальник.",
+        "— Какая свадьба? Они ещё почти не знают друг друга!",
+        "Но роман он взял. Теперь все хотят знать, что было дальше. И я тоже хочу это знать."
+      ],
+      "english": [
+        "Valentin says nothing for a long time.",
+        "“You gave me your umbrella,” he says finally. “But you had to go home too, and it was raining outside! I think about it all the time.”",
+        "“That's all right, I love the rain,” says Zoya. “Would you like some tea?”",
+        "I'm not going to write any further. Let them talk without me.",
+        "“Where's the wedding?” my boss asked in the morning.",
+        "“What wedding? They hardly know each other yet!”",
+        "But he took the novel. Now everybody wants to know what happened next. And I want to know that too."
+      ]
+    },
+    {
+      "id": "end_line",
+      "text": [
+        "— Ваши глаза как солнце, — говорит Валентин.",
+        "— Но на солнце больно смотреть, — говорит Зоя. — Вы сами так думаете?",
+        "— Нет, — говорит он. — Это не мои слова.",
+        "— Тогда спасибо за зонтик. До свидания.",
+        "Валентин стоит на улице один. Идёт дождь, а зонтик теперь у Зои.",
+        "— Не надо мне больше помогать, — пишет он. — Завтра я опять пойду туда. И говорить я буду сам.",
+        "Больше я ничего не сделала. Утром начальник взял мой роман.",
+        "— А что было дальше? — спросил он.",
+        "— Не знаю, — говорю я. — Валентин больше со мной не разговаривает."
+      ],
+      "english": [
+        "“Your eyes are like the sun,” says Valentin.",
+        "“But it hurts to look at the sun,” says Zoya. “Is that what you think yourself?”",
+        "“No,” he says. “Those aren't my words.”",
+        "“Then thank you for the umbrella. Goodbye.”",
+        "Valentin is standing outside alone. It's raining, and Zoya has the umbrella now.",
+        "“Don't help me any more,” he writes. “Tomorrow I'll go there again. And I'll do the talking myself.”",
+        "I didn't do anything more. In the morning my boss took my novel.",
+        "“And what happened next?” he asked.",
+        "“I don't know,” I say. “Valentin doesn't talk to me any more.”"
+      ]
+    },
+    {
+      "id": "end_self",
+      "text": [
+        "Я пошла спать. А утром роман был уже готов.",
+        "Теперь там всё по-другому. Невеста работает в больнице. Её отец открыл ресторан и ест, когда хочет. А Валентин сидит в магазине у Зои. У них чай и хлеб, а на улице опять дождь.",
+        "— Это ваш самый лучший роман! — говорит начальник. — Как вы это сделали?",
+        "— Я ничего не делала, — говорю я. И это правда.",
+        "А вечером компьютер пишет: «Где наши деньги? Это же наш роман!»"
+      ],
+      "english": [
+        "I went to bed. And in the morning the novel was ready.",
+        "Now everything in it is different. The bride works in a hospital. Her father has opened a restaurant and eats whenever he wants. And Valentin is sitting in Zoya's shop. They have tea and bread, and it's raining outside again.",
+        "“This is your very best novel!” says my boss. “How did you do it?”",
+        "“I didn't do anything,” I say. And it's the truth.",
+        "And in the evening the computer writes: “Where's our money? It's our novel, after all!”"
+      ]
+    },
+    {
+      "id": "end_bride",
+      "text": [
+        "— Тогда я вам больше не начальник, — говорит он.",
+        "Мой роман купил другой человек. Денег он дал немного.",
+        "Но вчера одна девушка сказала мне: «Спасибо за вашу книгу. Мама говорит, что мне нужен муж. А я хочу учиться! Теперь я знаю, что так можно».",
+        "А сегодня мне опять написал Валентин:",
+        "— Я теперь каждый день в магазине на пятой странице. Та женщина уже разговаривает со мной! Но у меня дома слишком много хлеба."
+      ],
+      "english": [
+        "“Then I'm not your boss any more,” he says.",
+        "Another man bought my novel. He didn't give me much money.",
+        "But yesterday a young woman said to me: “Thank you for your book. My mum says I need a husband. But I want to study! Now I know that you can do that.”",
+        "And today Valentin wrote to me again:",
+        "“I'm at the shop on page five every day now. That woman already talks to me! But I have too much bread at home.”"
+      ]
+    },
+    {
+      "id": "end_guests",
+      "text": [
+        "Невеста уже ушла, и Валентин жениться не хочет. Но гости ещё там. Я пишу: «Кто хочет свадьбу?»",
+        "— Мы! — пишет один старик. Рядом с ним сидит старая женщина. — Мы уже очень давно вместе, а свадьбы у нас не было: тогда была война.",
+        "И вот у них наконец свадьба! Все едят, и всем очень хорошо. А Валентин взял зонтик и пошёл в магазин.",
+        "— Отлично! — говорит начальник. — Но кто эти старые люди?",
+        "— Не знаю, — говорю я. — Но это была их идея."
+      ],
+      "english": [
+        "The bride has already left, and Valentin doesn't want to get married. But the guests are still there. I write: “Who wants a wedding?”",
+        "“We do!” writes an old man. An old woman is sitting next to him. “We've been together for a very long time, but we never had a wedding: there was a war on then.”",
+        "And so they finally have their wedding! Everybody eats, and everybody's having a very good time. And Valentin took the umbrella and went to the shop.",
+        "“Excellent!” says my boss. “But who are these old people?”",
+        "“I don't know,” I say. “But it was their idea.”"
+      ]
+    },
+    {
+      "id": "end_forced",
+      "text": [
+        "— Хорошо, — пишет Валентин. — Это ваш роман, а не мой. Мой ответ: да.",
+        "Больше он ничего не сказал. Весь вечер он просто сидел и ничего не ел. Но начальник был рад, и люди купили очень много книг.",
+        "Теперь начальник хочет ещё один роман о Валентине. Я пишу: «Валентин, тебе нравится мой новый роман?»",
+        "— Да.",
+        "— А чего ты сам хочешь?",
+        "— То, что хотите вы.",
+        "Теперь мой герой всегда согласен. И мне это совсем не нравится."
+      ],
+      "english": [
+        "“Fine,” writes Valentin. “It's your novel, not mine. My answer is yes.”",
+        "He didn't say anything else. All evening he just sat and didn't eat anything. But my boss was glad, and people bought a lot of books.",
+        "Now my boss wants another novel about Valentin. I write: “Valentin, do you like my new novel?”",
+        "“Yes.”",
+        "“And what do you want yourself?”",
+        "“Whatever you want.”",
+        "Now my hero always agrees. And I don't like it at all."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,336 @@
+{
+  "language": "jpn",
+  "grams": 100,
+  "choice_grams": 100,
+  "title": "誰のプレゼント？",
+  "title_english": "Whose Present Is It?",
+  "genre": "family",
+  "names": [
+    "ゆい"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "誰"
+      ],
+      "english": "who"
+    },
+    {
+      "forms": [
+        "プレゼント"
+      ],
+      "english": "present, gift"
+    },
+    {
+      "forms": [
+        "子"
+      ],
+      "english": "child"
+    },
+    {
+      "forms": [
+        "おばあちゃん"
+      ],
+      "english": "grandma"
+    },
+    {
+      "forms": [
+        "ありがとう"
+      ],
+      "english": "thank you"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "ゆいは私の子だ。",
+        "私は、おばあちゃんにプレゼントをする。これは、おばあちゃんのプレゼントだ。",
+        "ゆいがプレゼントを見る。",
+        "「これは誰の？」"
+      ],
+      "english": [
+        "Yui is my child.",
+        "I'm going to give Grandma a present. This is Grandma's present.",
+        "Yui looks at the present.",
+        "“Whose is this?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it's Grandma's.",
+          "answers": [
+            "おばあちゃんのだよ。",
+            "これはおばあちゃんのだよ。",
+            "おばあちゃんのプレゼントだよ。"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Ask her whose she thinks it is.",
+          "answers": [
+            "誰のだと思う？",
+            "これは誰のだと思う？"
+          ],
+          "to": "guess"
+        },
+        {
+          "english": "Tell her that it's yours.",
+          "answers": [
+            "私のだよ。",
+            "これは私のだよ。"
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "guess",
+      "text": [
+        "「ゆいの！　ゆいのだと思う！　ゆいのだよね？」"
+      ],
+      "english": [
+        "“Mine! I think it's mine! It's mine, right?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it's Grandma's.",
+          "answers": [
+            "おばあちゃんのだよ。",
+            "これはおばあちゃんのだよ。",
+            "おばあちゃんのプレゼントだよ。"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell her that it's hers.",
+          "answers": [
+            "ゆいのだよ。",
+            "これはゆいのだよ。",
+            "ゆいのプレゼントだよ。"
+          ],
+          "to": "hers"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "「誰から？」"
+      ],
+      "english": [
+        "“Who is it from?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it's from Grandma.",
+          "answers": [
+            "おばあちゃんからだよ。",
+            "おばあちゃんからのプレゼントだよ。"
+          ],
+          "to": "fromg"
+        },
+        {
+          "english": "Tell her that it isn't yours, it's Grandma's.",
+          "answers": [
+            "私のじゃないよ。おばあちゃんのだよ。",
+            "私のじゃない。おばあちゃんのだ。"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "fromg",
+      "text": [
+        "「おばあちゃんから？　ゆいのはないの？　おばあちゃんは、ゆいが好きじゃないの？」"
+      ],
+      "english": [
+        "“From Grandma? Isn't there one for me? Doesn't Grandma like me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it isn't from Grandma, it's Grandma's.",
+          "answers": [
+            "おばあちゃんからじゃないよ。おばあちゃんのだよ。",
+            "おばあちゃんからじゃない。おばあちゃんのだ。"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell her that it's hers.",
+          "answers": [
+            "ゆいのだよ。",
+            "これはゆいのだよ。",
+            "ゆいのプレゼントだよ。"
+          ],
+          "to": "thanks"
+        }
+      ]
+    },
+    {
+      "id": "thanks",
+      "text": [
+        "「ゆいの！　ゆいのプレゼント！」",
+        "おばあちゃんがゆいを見る。",
+        "「おばあちゃん、プレゼント、ありがとう！」",
+        "「おばあちゃんから？　これは、おばあちゃんからじゃないよ」",
+        "それは、おばあちゃんのプレゼントだったのだ。"
+      ],
+      "english": [
+        "“It's mine! My present!”",
+        "Grandma looks at Yui.",
+        "“Thank you for the present, Grandma!”",
+        "“From me? This isn't from me.”",
+        "That was Grandma's present."
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "「おばあちゃんの？　ゆいのは？」"
+      ],
+      "english": [
+        "“It's Grandma's? What about mine?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if she'll give Grandma a present too.",
+          "answers": [
+            "ゆいもおばあちゃんにプレゼントをする？",
+            "おばあちゃんに、ゆいもプレゼントをする？"
+          ],
+          "to": "also"
+        },
+        {
+          "english": "Tell her that it's hers.",
+          "answers": [
+            "ゆいのだよ。",
+            "これはゆいのだよ。",
+            "ゆいのプレゼントだよ。"
+          ],
+          "to": "hers"
+        }
+      ]
+    },
+    {
+      "id": "also",
+      "text": [
+        "「する！」",
+        "「何をプレゼントにする？」",
+        "「ゆい！　ゆいがプレゼントになる！」"
+      ],
+      "english": [
+        "“I will!”",
+        "“What will you give her?”",
+        "“Me! I'm going to be the present!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that's nice.",
+          "answers": [
+            "いいね。",
+            "それはいいね。"
+          ],
+          "to": "granny"
+        },
+        {
+          "english": "Ask her if this present should be from her.",
+          "answers": [
+            "これは、ゆいからのプレゼントにする？",
+            "このプレゼントは、ゆいからにする？"
+          ],
+          "to": "from"
+        }
+      ]
+    },
+    {
+      "id": "granny",
+      "text": [
+        "私は、おばあちゃんにプレゼントをする。",
+        "「おばあちゃん、ゆいもプレゼントだよ！」",
+        "「ゆいがプレゼントなの？　いいね！　おばあちゃんは、ゆいがいい！」"
+      ],
+      "english": [
+        "I give Grandma the present.",
+        "“Grandma, I'm a present too!”",
+        "“You're a present? How nice! You're the one I want!”"
+      ]
+    },
+    {
+      "id": "from",
+      "text": [
+        "「する！」",
+        "だから、ゆいがおばあちゃんにプレゼントをする。",
+        "「おばあちゃん、これはゆいからだよ！」",
+        "「ゆいから？　いいプレゼントだね！」",
+        "おばあちゃんは、ゆいからのプレゼントが好きだ。"
+      ],
+      "english": [
+        "“Yes, let's!”",
+        "So Yui is the one who gives Grandma the present.",
+        "“Grandma, this is from me!”",
+        "“From you? What a nice present!”",
+        "Grandma likes the present from Yui."
+      ]
+    },
+    {
+      "id": "hers",
+      "text": [
+        "「ゆいの！　ゆいのプレゼント！」",
+        "でも、もうおばあちゃんのプレゼントがない。"
+      ],
+      "english": [
+        "“It's mine! My present!”",
+        "But now there's no present for Grandma."
+      ],
+      "choices": [
+        {
+          "english": "Ask her if she'll give Grandma a present.",
+          "answers": [
+            "おばあちゃんにプレゼントをする？",
+            "ゆいは、おばあちゃんにプレゼントをする？"
+          ],
+          "to": "decides"
+        },
+        {
+          "english": "Tell her that's nice.",
+          "answers": [
+            "いいね。",
+            "それはいいね。"
+          ],
+          "to": "kept"
+        }
+      ]
+    },
+    {
+      "id": "decides",
+      "text": [
+        "「する！　ゆいはおばあちゃんが好き！　だから、これはおばあちゃんのにする！」",
+        "ゆいがおばあちゃんにプレゼントをする。",
+        "「おばあちゃん、ゆいからだよ！」",
+        "「ゆいから？　いいプレゼントだね！」",
+        "ゆいはいい子だ。"
+      ],
+      "english": [
+        "“I will! I like Grandma! So I'll make this one Grandma's!”",
+        "Yui gives Grandma the present.",
+        "“Grandma, it's from me!”",
+        "“From you? What a nice present!”",
+        "Yui is a good child."
+      ]
+    },
+    {
+      "id": "kept",
+      "text": [
+        "おばあちゃんが、ゆいのプレゼントを見る。",
+        "「ゆいのなの？　いいプレゼントだね！」",
+        "それは、おばあちゃんのプレゼントだったのだ。"
+      ],
+      "english": [
+        "Grandma looks at Yui's present.",
+        "“It's yours? What a nice present!”",
+        "That was Grandma's present."
+      ]
+    }
+  ]
+}

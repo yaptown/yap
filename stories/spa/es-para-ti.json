@@ -1,0 +1,365 @@
+{
+  "language": "spa",
+  "grams": 100,
+  "choice_grams": 100,
+  "title": "Es para ti",
+  "title_english": "It's for You",
+  "genre": "everyday",
+  "names": [
+    "Lucas"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "regalo"
+      ],
+      "english": "present, gift"
+    },
+    {
+      "forms": [
+        "hijo"
+      ],
+      "english": "son"
+    },
+    {
+      "forms": [
+        "ti"
+      ],
+      "english": "you (after “para”: for you)"
+    },
+    {
+      "forms": [
+        "tren"
+      ],
+      "english": "train"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Lucas es mi hijo. Hoy hay un regalo para él. Es un tren.",
+        "—¿Qué es esto?"
+      ],
+      "english": [
+        "Lucas is my son. Today there's a present for him. It's a train.",
+        "“What is this?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's a present.",
+          "answers": [
+            "Es un regalo.",
+            "Esto es un regalo."
+          ],
+          "to": "gift"
+        },
+        {
+          "english": "Tell him that it's nothing.",
+          "answers": [
+            "No es nada.",
+            "Nada."
+          ],
+          "to": "nothing"
+        }
+      ]
+    },
+    {
+      "id": "gift",
+      "text": [
+        "—¡Un regalo! ¿Es para ti?"
+      ],
+      "english": [
+        "“A present! Is it for you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, it's for him.",
+          "answers": [
+            "No, es para ti.",
+            "No, el regalo es para ti."
+          ],
+          "to": "yours"
+        },
+        {
+          "english": "Say: yes, it's my present.",
+          "answers": [
+            "Sí, es mi regalo."
+          ],
+          "to": "mine"
+        },
+        {
+          "english": "Tell him that you don't know.",
+          "answers": [
+            "No sé."
+          ],
+          "to": "dunno"
+        }
+      ]
+    },
+    {
+      "id": "nothing",
+      "text": [
+        "—¿Nada? No. Yo creo que es un regalo. ¿Es para ti?"
+      ],
+      "english": [
+        "“Nothing? No. I think it's a present. Is it for you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, it's for him.",
+          "answers": [
+            "No, es para ti.",
+            "No, el regalo es para ti."
+          ],
+          "to": "yours"
+        },
+        {
+          "english": "Say: yes, it's my present.",
+          "answers": [
+            "Sí, es mi regalo."
+          ],
+          "to": "mine"
+        },
+        {
+          "english": "Tell him that you don't know.",
+          "answers": [
+            "No sé."
+          ],
+          "to": "dunno"
+        }
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "—¿Tu regalo? ¿Y no hay nada para tu hijo?"
+      ],
+      "english": [
+        "“Your present? And there's nothing for your son?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the present is for him.",
+          "answers": [
+            "El regalo es para ti.",
+            "Es para ti."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell him that there's nothing for him.",
+          "answers": [
+            "No hay nada para ti."
+          ],
+          "to": "gone"
+        }
+      ]
+    },
+    {
+      "id": "dunno",
+      "text": [
+        "—Yo creo que es para tu hijo.",
+        "—¿Para ti? ¿Por qué?",
+        "—¡Por favor, por favor, por favor!"
+      ],
+      "english": [
+        "“I think it's for your son.”",
+        "“For you? Why?”",
+        "“Please, please, please!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, it's for him.",
+          "answers": [
+            "Sí, es para ti.",
+            "Sí, el regalo es para ti."
+          ],
+          "to": "yours"
+        },
+        {
+          "english": "Tell him no, it isn't for him.",
+          "answers": [
+            "No, no es para ti.",
+            "No es para ti."
+          ],
+          "to": "notfor"
+        }
+      ]
+    },
+    {
+      "id": "yours",
+      "text": [
+        "—¡Sí! ¡Es mi regalo! ¿Y qué es?"
+      ],
+      "english": [
+        "“Yes! It's my present! And what is it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's a train.",
+          "answers": [
+            "Es un tren."
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Tell him that you don't know.",
+          "answers": [
+            "No sé."
+          ],
+          "to": "opens"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "—¿Sí? ¿Es mi regalo?",
+        "—Sí, Lucas. Siempre fue para ti.",
+        "—¿Y qué es?"
+      ],
+      "english": [
+        "“Yes? It's my present?”",
+        "“Yes, Lucas. It was always for you.”",
+        "“And what is it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's a train.",
+          "answers": [
+            "Es un tren."
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Tell him that you don't know.",
+          "answers": [
+            "No sé."
+          ],
+          "to": "opens"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "—¿Un tren? ¿En mi regalo?",
+        "Y sí, hay un tren.",
+        "—¡Me gusta! ¡Es mi tren!",
+        "Y ahora, para Lucas, todo es tren, tren y tren."
+      ],
+      "english": [
+        "“A train? In my present?”",
+        "And yes, there's a train.",
+        "“I like it! It's my train!”",
+        "And now, for Lucas, it's all train, train, train."
+      ],
+      "choices": [
+        {
+          "english": "Ask for a turn with the train: now me, please.",
+          "answers": [
+            "Ahora yo, por favor.",
+            "Por favor, ahora yo."
+          ],
+          "to": "turns"
+        },
+        {
+          "english": "Tell him that it's only for him.",
+          "answers": [
+            "Es solo para ti."
+          ],
+          "to": "only"
+        }
+      ]
+    },
+    {
+      "id": "opens",
+      "text": [
+        "—¿No? ¿Qué hay en mi regalo?",
+        "Hay un tren.",
+        "—¡Un tren! ¡Es mi tren!",
+        "Y ahora, para Lucas, todo es tren, tren y tren."
+      ],
+      "english": [
+        "“No? What's in my present?”",
+        "There's a train.",
+        "“A train! It's my train!”",
+        "And now, for Lucas, it's all train, train, train."
+      ],
+      "choices": [
+        {
+          "english": "Ask for a turn with the train: now me, please.",
+          "answers": [
+            "Ahora yo, por favor.",
+            "Por favor, ahora yo."
+          ],
+          "to": "turns"
+        },
+        {
+          "english": "Tell him that it's only for him.",
+          "answers": [
+            "Es solo para ti."
+          ],
+          "to": "only"
+        }
+      ]
+    },
+    {
+      "id": "notfor",
+      "text": [
+        "—¿No? Así que no es para Lucas…",
+        "Y Lucas ya no está aquí.",
+        "Ahora, solo el tren y yo.",
+        "Así no me gusta."
+      ],
+      "english": [
+        "“No? So it isn't for Lucas…”",
+        "And Lucas isn't here anymore.",
+        "Now it's just the train and me.",
+        "I don't like it like this."
+      ]
+    },
+    {
+      "id": "turns",
+      "text": [
+        "—¿Tú? Sí. ¡Ahora tú!",
+        "Ahora yo, ahora Lucas, ahora yo…",
+        "—¡Me gusta así!"
+      ],
+      "english": [
+        "“You? Yes. Now it's your turn!”",
+        "Now me, now Lucas, now me…",
+        "“I like it like this!”"
+      ]
+    },
+    {
+      "id": "only",
+      "text": [
+        "—¡Sí! ¡Solo para Lucas!",
+        "Es su regalo, y es su tren.",
+        "Y eso me gusta."
+      ],
+      "english": [
+        "“Yes! Only for Lucas!”",
+        "It's his present, and it's his train.",
+        "And I like that."
+      ]
+    },
+    {
+      "id": "gone",
+      "text": [
+        "—¿Nada? Así que no hay nada…",
+        "Y Lucas ya no está aquí.",
+        "Ahora, solo el tren y yo.",
+        "Así no me gusta."
+      ],
+      "english": [
+        "“Nothing? So there's nothing…”",
+        "And Lucas isn't here anymore.",
+        "Now it's just the train and me.",
+        "I don't like it like this."
+      ]
+    }
+  ]
+}

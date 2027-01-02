@@ -1,0 +1,495 @@
+{
+  "language": "jpn",
+  "grams": 3000,
+  "choice_grams": 1500,
+  "title": "たぬきの仕事",
+  "title_english": "The Tanuki's Job",
+  "genre": "fairy tale",
+  "names": [
+    "ポン太",
+    "お花"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "たぬき"
+      ],
+      "english": "tanuki, raccoon dog (in Japanese stories, it can turn into a person)"
+    },
+    {
+      "forms": [
+        "しっぽ"
+      ],
+      "english": "tail"
+    },
+    {
+      "forms": [
+        "旅館"
+      ],
+      "english": "Japanese inn"
+    },
+    {
+      "forms": [
+        "葉っぱ"
+      ],
+      "english": "leaf"
+    },
+    {
+      "forms": [
+        "気をつけます",
+        "気をつけた"
+      ],
+      "english": "to be careful, to watch out"
+    },
+    {
+      "forms": [
+        "置いておく"
+      ],
+      "english": "to leave (something somewhere)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "私は、この小さな旅館を一人でやっている。料理も、ほかの仕事も、全部一人だ。",
+        "今夜は雨だ。町の医者が、部屋で食事を待っている。いい人だけど、たぬきが嫌いだ。",
+        "その時、若い男が旅館に入って来る。古い帽子に、とても大きな服。",
+        "「僕はポン太です。ここで仕事がしたいんです。お願いします！」",
+        "男の後ろに、大きなしっぽが見える。この男は、たぬきだ！",
+        "たぬきは、時々、人間になって町に来る。でも、このたぬきは、しっぽのことを忘れたようだ。"
+      ],
+      "english": [
+        "I run this little inn on my own. The cooking and all the other work, I do it all alone.",
+        "It's raining tonight. The doctor from town is in his room, waiting for his meal. He's a good man, but he can't stand tanuki.",
+        "Just then, a young man comes into the inn. An old hat, very big clothes.",
+        "“My name is Ponta. I'd like to work here. Please!”",
+        "Behind the man, I can see a big tail. This man is a tanuki!",
+        "Tanuki sometimes turn into people and come to town. But this tanuki seems to have forgotten about his tail."
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he wants to work here.",
+          "answers": [
+            "どうしてここで仕事がしたいの？",
+            "なんでここで仕事がしたいの？"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him you can see his tail.",
+          "answers": [
+            "しっぽが見えるよ。",
+            "しっぽが見える。"
+          ],
+          "to": "tail"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "「妹のお花が病気なんです。だから、薬を買うお金が必要です」",
+        "たぬきは、葉っぱをお金にできる。でも、朝になると、そのお金は葉っぱに戻る。この町の人は、みんなそれを知っている。",
+        "でも、このたぬきは、仕事をして、本物のお金をもらいたいようだ。",
+        "「何でもします。お願いします！」とポン太が言う。"
+      ],
+      "english": [
+        "“My little sister Ohana is ill. So I need money to buy medicine.”",
+        "Tanuki can turn leaves into money. But in the morning, that money turns back into leaves. Everybody in this town knows that.",
+        "But this tanuki seems to want to work, and get real money.",
+        "“I'll do anything. Please!” says Ponta."
+      ],
+      "choices": [
+        {
+          "english": "Give him the job.",
+          "answers": [
+            "ここで仕事をしてもいいよ。",
+            "ここで仕事をしてください。",
+            "仕事をあげる。"
+          ],
+          "to": "doctor_s"
+        },
+        {
+          "english": "Tell him you can see his tail.",
+          "answers": [
+            "しっぽが見えるよ。",
+            "しっぽが見える。"
+          ],
+          "to": "tail2"
+        }
+      ]
+    },
+    {
+      "id": "tail",
+      "text": [
+        "「えっ！」",
+        "ポン太は驚いた。そして、急いでしっぽを服の中に入れる。",
+        "「ごめんなさい。僕はたぬきです。でも、悪いことはしません。妹のお花が病気なので、薬を買うお金が必要なんです」",
+        "「たぬきは、葉っぱをお金にできるよね？」",
+        "「はい。でも、朝になると、そのお金は葉っぱに戻るんです。そんなお金で薬を買うのは、薬を盗んだのと同じです。だから、仕事をして、本物のお金をもらいたいんです」"
+      ],
+      "english": [
+        "“What!”",
+        "Ponta was startled. He hurriedly puts his tail inside his clothes.",
+        "“I'm sorry. I'm a tanuki. But I won't do anything bad. My little sister Ohana is ill, so I need money to buy medicine.”",
+        "“Tanuki can turn leaves into money, can't they?”",
+        "“Yes. But in the morning, that money turns back into leaves. If you buy medicine with money like that, it's the same as stealing it. That's why I want to work and get real money.”"
+      ],
+      "choices": [
+        {
+          "english": "Give him the job.",
+          "answers": [
+            "ここで仕事をしてもいいよ。",
+            "ここで仕事をしてください。",
+            "仕事をあげる。"
+          ],
+          "to": "doctor_k"
+        },
+        {
+          "english": "Tell him that there's no work for him here.",
+          "answers": [
+            "ここに仕事はないよ。",
+            "仕事はない。"
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "tail2",
+      "text": [
+        "「えっ！」",
+        "ポン太は驚いた。そして、急いでしっぽを服の中に入れる。",
+        "「ごめんなさい。僕はたぬきです。たぬきは、葉っぱをお金にできます。でも、それを使うのは、よくないと思います。朝になると、誰かが悲しい気持ちになるから」",
+        "いいたぬきだ。でも、医者がこのしっぽを見ると、大変なことになる。"
+      ],
+      "english": [
+        "“What!”",
+        "Ponta was startled. He hurriedly puts his tail inside his clothes.",
+        "“I'm sorry. I'm a tanuki. Tanuki can turn leaves into money. But I don't think it's right to use it. In the morning, somebody ends up sad.”",
+        "He's a good tanuki. But if the doctor sees this tail, there'll be trouble."
+      ],
+      "choices": [
+        {
+          "english": "Give him the job.",
+          "answers": [
+            "ここで仕事をしてもいいよ。",
+            "ここで仕事をしてください。",
+            "仕事をあげる。"
+          ],
+          "to": "doctor_k"
+        },
+        {
+          "english": "Tell him that there's no work for him here.",
+          "answers": [
+            "ここに仕事はないよ。",
+            "仕事はない。"
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "「そうですか……。ごめんなさい」",
+        "ポン太は、雨の中に出て行く。",
+        "しばらくして、私は窓を開けてみた。外に大きな木がある。ポン太は、その木の下に一人で座っている。とても寒い夜なのに、まだ家に帰るつもりはないようだ。薬を買うお金がないからだろう。"
+      ],
+      "english": [
+        "“I see… I'm sorry.”",
+        "Ponta goes out into the rain.",
+        "A while later, I opened the window. There's a big tree outside. Ponta is sitting alone under that tree. It's a very cold night, but he doesn't seem to mean to go home yet. It must be because he has no money to buy the medicine."
+      ],
+      "choices": [
+        {
+          "english": "Change your mind, and give him the job.",
+          "answers": [
+            "やっぱり、ここで仕事をしてもいいよ。",
+            "やっぱり、ここで仕事をしてください。",
+            "やっぱり、仕事をあげる。"
+          ],
+          "to": "doctor_k"
+        },
+        {
+          "english": "Do nothing.",
+          "answers": [
+            "何もしない。",
+            "私は何もしない。"
+          ],
+          "to": "end_no"
+        }
+      ]
+    },
+    {
+      "id": "doctor_s",
+      "text": [
+        "「ありがとうございます！」",
+        "ポン太はよく働く。料理を手伝ってくれるし、重い物も持ってくれる。",
+        "私たちは、一緒に医者の部屋へ食事を持って行く。",
+        "「新しい人だね」と医者が言う。「知らない人には気をつけた方がいいよ。昔、知らない男が、私の薬を買った。でも、次の朝、そのお金が葉っぱになっていたんだ。あの男は、たぬきだったんだよ。だから、もう二度と、たぬきに薬を売るつもりはない」",
+        "ポン太は何も言わない。でも、服の下から、しっぽが出ている。ポン太は、それを知らない。医者も、まだしっぽを見ていない。",
+        "「ところで、私の車の中に薬があるんだ。大事な物だから、車の中に置いておくのは心配だ。ここに持って来てくれないか？」"
+      ],
+      "english": [
+        "“Thank you!”",
+        "Ponta works hard. He helps me with the cooking, and he carries the heavy things too.",
+        "Together, we take the meal to the doctor's room.",
+        "“You're new here,” says the doctor. “It's best to be careful with people you don't know. Long ago, a man I didn't know bought some of my medicine. But the next morning, his money had turned into leaves. That man was a tanuki. So I'm never going to sell medicine to a tanuki again.”",
+        "Ponta says nothing. But his tail is sticking out from under his clothes. Ponta doesn't know it. The doctor hasn't seen the tail yet either.",
+        "“By the way, there's some medicine in my car. It's important, and I'm worried about leaving it in the car. Could you bring it here?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the doctor that Ponta is a tanuki.",
+          "answers": [
+            "ポン太はたぬきです。",
+            "この人はたぬきです。"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell Ponta to go to the car.",
+          "answers": [
+            "車に行って。",
+            "ポン太、車に行って。"
+          ],
+          "to": "bag"
+        }
+      ]
+    },
+    {
+      "id": "doctor_k",
+      "text": [
+        "「ありがとうございます！　しっぽに気をつけます！」",
+        "ポン太はよく働く。料理を手伝ってくれるし、重い物も持ってくれる。",
+        "私たちは、一緒に医者の部屋へ食事を持って行く。",
+        "「新しい人だね」と医者が言う。「知らない人には気をつけた方がいいよ。昔、知らない男が、私の薬を買った。でも、次の朝、そのお金が葉っぱになっていたんだ。あの男は、たぬきだったんだよ。だから、もう二度と、たぬきに薬を売るつもりはない」",
+        "ポン太は何も言わない。でも、服の下から、またしっぽが出ている。医者は、まだしっぽを見ていない。",
+        "「ところで、私の車の中に薬があるんだ。大事な物だから、車の中に置いておくのは心配だ。ここに持って来てくれないか？」"
+      ],
+      "english": [
+        "“Thank you! I'll be careful with my tail!”",
+        "Ponta works hard. He helps me with the cooking, and he carries the heavy things too.",
+        "Together, we take the meal to the doctor's room.",
+        "“You're new here,” says the doctor. “It's best to be careful with people you don't know. Long ago, a man I didn't know bought some of my medicine. But the next morning, his money had turned into leaves. That man was a tanuki. So I'm never going to sell medicine to a tanuki again.”",
+        "Ponta says nothing. But his tail is sticking out again, from under his clothes. The doctor hasn't seen the tail yet.",
+        "“By the way, there's some medicine in my car. It's important, and I'm worried about leaving it in the car. Could you bring it here?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the doctor that Ponta is a tanuki.",
+          "answers": [
+            "ポン太はたぬきです。",
+            "この人はたぬきです。"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell Ponta to go to the car.",
+          "answers": [
+            "車に行って。",
+            "ポン太、車に行って。"
+          ],
+          "to": "bag"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "「たぬきだって？」と医者は言って、ポン太のしっぽを見た。",
+        "ポン太はびっくりした。でも、どこにも行かない。",
+        "「先生、お願いします。妹のお花が病気で、家で寝ているんです。僕には、ここの仕事があります。お金は必ず払うので、薬をください」",
+        "「ダメだ。そのお金も、朝になると葉っぱに戻るんだろう？」"
+      ],
+      "english": [
+        "“A tanuki?” said the doctor, and he looked at Ponta's tail.",
+        "Ponta was shocked. But he doesn't go anywhere.",
+        "“Doctor, please. My little sister Ohana is ill in bed at home. I have my job here. I'll certainly pay, so please give me some medicine.”",
+        "“No. That money will turn back into leaves in the morning too, won't it?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him to take your money for the medicine.",
+          "answers": [
+            "私のお金でお願いします。",
+            "じゃあ、私のお金でお願いします。"
+          ],
+          "to": "end_watch"
+        },
+        {
+          "english": "Ask the doctor to go and see Ohana.",
+          "answers": [
+            "お花に会いに行ってください。",
+            "一緒にお花に会いに行ってください。"
+          ],
+          "to": "end_tree"
+        }
+      ]
+    },
+    {
+      "id": "bag",
+      "text": [
+        "ポン太は急いで部屋を出て行った。よかった。医者は、まだしっぽのことを知らない。",
+        "でも、ポン太はなかなか戻って来ない。私が見に行くと、ポン太は車の横に立っていた。手に薬を持っている。",
+        "「ポン太、しっぽが見えるよ」と私は言った。",
+        "「えっ！　先生は、知っていますか？」",
+        "「まだ知らないよ」",
+        "ポン太は、急いでしっぽを服の中に入れる。",
+        "「お花の病気には、この薬がいいと、町の人が教えてくれたんです」とポン太は静かに言った。「でも、僕にはまだ、お金がない……」"
+      ],
+      "english": [
+        "Ponta hurried out of the room. Good. The doctor still doesn't know about the tail.",
+        "But Ponta doesn't come back for a long time. When I went to look, he was standing beside the car. He has the medicine in his hands.",
+        "“Ponta, I can see your tail,” I said.",
+        "“What! Does the doctor know?”",
+        "“Not yet.”",
+        "Ponta hurriedly puts his tail inside his clothes.",
+        "“Somebody in town told me that this medicine is good for Ohana's illness,” Ponta said quietly. “But I don't have any money yet…”"
+      ],
+      "choices": [
+        {
+          "english": "Give him his money for today's work.",
+          "answers": [
+            "これは今日の仕事のお金だよ。",
+            "今日の仕事のお金を出す。"
+          ],
+          "to": "end_pay"
+        },
+        {
+          "english": "Tell him that the medicine is Ohana's now.",
+          "answers": [
+            "それはもうお花のものだよ。",
+            "それはもうお花のものだ。"
+          ],
+          "to": "end_take"
+        }
+      ]
+    },
+    {
+      "id": "end_watch",
+      "text": [
+        "私は、机にお金を置いて言った。",
+        "「これは、私のお金です」",
+        "「でも、ここにはたぬきがいるからな」と医者は言う。「朝まで待つよ。朝、これがまだお金だったら、薬はたぬきにやる」",
+        "医者は、朝までずっとお金を見ていた。ポン太も私も、一緒に待っていた。",
+        "やっと朝になった。お金は、まだお金だ。",
+        "「本物だったのか……」　医者は、ポン太にお花の病気のことを聞いて、薬を渡してくれた。「早く行け。妹が待っているぞ」",
+        "その夜、ポン太は旅館に戻って来た。",
+        "「お花は、もう大丈夫です！　今夜も、料理を手伝ってもいいですか？」",
+        "もう、薬を買うお金はいらない。でも、ポン太は今も、毎日ここで働いている。この仕事が好きだからだ。"
+      ],
+      "english": [
+        "I put the money on the desk and said,",
+        "“This is my money.”",
+        "“But there's a tanuki here,” says the doctor. “I'll wait until morning. If this is still money in the morning, I'll give the tanuki the medicine.”",
+        "The doctor watched the money the whole time until morning. Ponta and I were waiting with him.",
+        "At last, morning came. The money is still money.",
+        "“So it was real…” The doctor asked Ponta about Ohana's illness, and handed over the medicine. “Hurry up and go. Your sister's waiting.”",
+        "That night, Ponta came back to the inn.",
+        "“Ohana's all right now! May I help with the cooking tonight too?”",
+        "He doesn't need money for medicine anymore. But Ponta still works here every day. It's because he likes this job."
+      ]
+    },
+    {
+      "id": "end_tree",
+      "text": [
+        "医者は、しばらく考えていた。",
+        "「たぬきは嫌いだ。でも、病気の子供のためなら行くよ」",
+        "私たちは、ポン太と一緒に雨の中を歩いた。川の近くに、大きな石がある。その石の下に、たぬきの家があった。中で、小さなたぬきが寝ている。お花だ。",
+        "「お花、町の先生だよ！」とポン太が言う。",
+        "「先生……？　でも、お金がないの」とお花が言う。",
+        "「お金の話は後だ。まず、薬を飲んで」と医者は言った。医者は急に、とても優しい人になった。",
+        "お花の病気は、すっかりよくなった。今、この旅館で働くたぬきは二人だ。医者は、よくここに食事に来る。",
+        "「おい、しっぽが見えるよ」と医者が言う。すると、二人とも急いで自分のしっぽを探す。"
+      ],
+      "english": [
+        "The doctor thought for a while.",
+        "“I can't stand tanuki. But if it's for a sick child, I'll go.”",
+        "We walked through the rain with Ponta. There's a big rock near the river. Under that rock was the tanuki's home. Inside, a small tanuki is lying in bed. It's Ohana.",
+        "“Ohana, it's the doctor from town!” says Ponta.",
+        "“The doctor…? But we don't have any money,” says Ohana.",
+        "“We'll talk about money later. First, take this medicine,” said the doctor. Suddenly the doctor was very kind.",
+        "Ohana got completely better. Now there are two tanuki working at this inn. The doctor often comes here to eat.",
+        "“Hey, I can see your tail,” says the doctor. And both of them hurriedly look for their own tails."
+      ]
+    },
+    {
+      "id": "end_pay",
+      "text": [
+        "私はポン太にお金を渡して、「これで、その薬を買って」と言った。本物のお金だ。",
+        "ポン太は、急いで医者の部屋に戻る。",
+        "「先生、この薬をください。妹が病気なんです」",
+        "「いいよ。早くよくなるといいね」と医者は言って、お金を受け取った。",
+        "「ありがとうございます！」　ポン太は喜んで、しっぽのことをすっかり忘れた。大きなしっぽが、服の下から出て来る。",
+        "医者はしっぽを見た。そして、もう一度お金を見た。",
+        "「朝になると、これは葉っぱに戻るのか？」",
+        "「いいえ。ここで仕事をして、もらったお金です」",
+        "「……早く行け。妹が待っているんだろう？」",
+        "次の朝、医者は最初にお金を見た。それは、まだお金だった。",
+        "「いいたぬきもいるんだな」と医者は言った。",
+        "その時、ポン太が小さなたぬきと一緒に入って来た。",
+        "「先生、薬をありがとう！」とお花が言った。"
+      ],
+      "english": [
+        "I handed Ponta the money and said, “Buy that medicine with this.” It's real money.",
+        "Ponta hurries back to the doctor's room.",
+        "“Doctor, please sell me this medicine. My little sister is ill.”",
+        "“All right. I hope she gets better soon,” said the doctor, and he took the money.",
+        "“Thank you!” Ponta was so happy that he completely forgot about his tail. The big tail comes out from under his clothes.",
+        "The doctor looked at the tail. Then he looked at the money again.",
+        "“Will this turn back into leaves in the morning?”",
+        "“No. It's money I got by working here.”",
+        "“…Hurry up and go. Your sister's waiting, isn't she?”",
+        "The next morning, the first thing the doctor looked at was the money. It was still money.",
+        "“So there are good tanuki too,” said the doctor.",
+        "Just then, Ponta came in with a small tanuki.",
+        "“Thank you for the medicine, Doctor!” said Ohana."
+      ]
+    },
+    {
+      "id": "end_take",
+      "text": [
+        "「でも、これは先生の……」",
+        "「いいから、早く行って。お花が待っているよ」と私は言う。",
+        "ポン太は、葉っぱに『ごめんなさい』と書いて、それを車の中に置いて、薬を持って行く。",
+        "「ひどい雨なので、薬は朝まで待ってください」と、私は医者に言った。",
+        "次の朝、医者は自分で車に行って、すぐに戻って来た。とても怒っている。",
+        "「薬がない！　『ごめんなさい』と書いてある葉っぱがあるだけだ。あの若い男は、たぬきだったのか！　たぬきは、みんな同じだ！」",
+        "私は、医者に薬のお金を渡して、「すみませんでした」と言った。でも、医者はもう、この旅館には来ない。",
+        "ある朝、旅館の前に、大きな魚が置いてあった。ポン太からだ。お花の病気は、よくなったのだろう。",
+        "でも、ポン太は戻って来ない。ポン太は、仕事をして、薬を買うつもりだった。「いいから、早く行って」と言ったのは、私だ。"
+      ],
+      "english": [
+        "“But this is the doctor's…”",
+        "“Never mind, hurry up and go. Ohana's waiting,” I say.",
+        "Ponta writes “I'm sorry” on a leaf, leaves it in the car, and takes the medicine away.",
+        "“The rain is terrible, so please wait until morning for the medicine,” I told the doctor.",
+        "The next morning, the doctor went to the car himself, and came straight back. He's very angry.",
+        "“The medicine's gone! There's nothing but a leaf with ‘I'm sorry’ written on it. So that young man was a tanuki! Tanuki are all the same!”",
+        "I gave the doctor the money for the medicine and said I was sorry. But the doctor doesn't come to this inn anymore.",
+        "One morning, a big fish had been left in front of the inn. It's from Ponta. Ohana must have got better.",
+        "But Ponta doesn't come back. He had meant to work, and buy the medicine. I was the one who said, “Never mind, hurry up and go.”"
+      ]
+    },
+    {
+      "id": "end_no",
+      "text": [
+        "私は一人で料理をして、一人で医者の部屋へ持って行く。",
+        "「私の車には、いい薬がたくさんあるんだ」と医者が言う。「近くに、薬が必要な人はいないか？」",
+        "私は、もう一度窓を開けてみた。でも、木の下には、もう誰もいない。",
+        "「……さっきは、いたんです」と私は言った。",
+        "今も、私は一人で働いている。雨の夜は、いつもあの二人のことを考える。お花の病気がよくなったのかどうか、私は知らない。"
+      ],
+      "english": [
+        "I cook on my own, and I take the food to the doctor's room on my own.",
+        "“I have a lot of good medicine in my car,” says the doctor. “Is there anybody around here who needs medicine?”",
+        "I opened the window again. But there's nobody under the tree anymore.",
+        "“…There was, earlier,” I said.",
+        "I still work alone. On rainy nights, I always think about those two. I don't know whether Ohana got better."
+      ]
+    }
+  ]
+}

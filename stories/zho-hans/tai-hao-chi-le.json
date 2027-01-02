@@ -1,0 +1,539 @@
+{
+  "language": "zho-hans",
+  "grams": 400,
+  "choice_grams": 400,
+  "title": "太好吃了",
+  "title_english": "It's Delicious",
+  "genre": "comedy",
+  "names": [
+    "晓琳"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "菜"
+      ],
+      "english": "dish; food"
+    },
+    {
+      "forms": [
+        "好吃"
+      ],
+      "english": "tasty"
+    },
+    {
+      "forms": [
+        "盐",
+        "放",
+        "放点盐"
+      ],
+      "english": "salt (放: to put in; 放点盐: to add a bit of salt)"
+    },
+    {
+      "forms": [
+        "糖"
+      ],
+      "english": "sugar"
+    },
+    {
+      "forms": [
+        "尝"
+      ],
+      "english": "to taste"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "晓琳是我朋友。她不会做菜，可是今天她做了一个菜，让我过来吃。",
+        "“明天我妈妈要来，”晓琳说，“她一直说我什么都不会做。明天我就做这个菜，她吃了就知道了！你先吃，好吗？”",
+        "我吃了。怎么跟吃糖一样？真不好吃！",
+        "“好吃吗？”晓琳问。"
+      ],
+      "english": [
+        "Xiaolin is my friend. She can't cook, but today she's made a dish and asked me over to eat it.",
+        "“My mom's coming tomorrow,” says Xiaolin. “She's always saying I can't do anything. Tomorrow I'll make this dish, and once she eats it, she'll see! You try it first, OK?”",
+        "I try it. Why is it like eating sugar? It's really not good!",
+        "“Is it good?” asks Xiaolin."
+      ],
+      "choices": [
+        {
+          "english": "Tell her it's delicious.",
+          "answers": [
+            "太好吃了！",
+            "很好吃。",
+            "真好吃！"
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell her it isn't good.",
+          "answers": [
+            "不好吃。",
+            "这个不好吃。",
+            "真的不好吃。"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Ask her what's in the dish.",
+          "answers": [
+            "菜里有什么？",
+            "这个菜里有什么？",
+            "菜里都有什么？"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "“有水，有盐……怎么了？”",
+        "“没有糖吗？”",
+        "“当然没有！你快说，好吃吗？”"
+      ],
+      "english": [
+        "“There's water, there's salt… Why?”",
+        "“No sugar?”",
+        "“Of course not! Come on, tell me, is it good?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her it's delicious.",
+          "answers": [
+            "太好吃了！",
+            "很好吃。",
+            "真好吃！"
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell her to taste it herself.",
+          "answers": [
+            "你自己尝尝。",
+            "你也尝尝。",
+            "你自己尝尝吧。"
+          ],
+          "to": "taste"
+        },
+        {
+          "english": "Ask her if it was salt she put in.",
+          "answers": [
+            "你放的是盐吗？",
+            "你放的是不是盐？"
+          ],
+          "to": "salt"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "“不好吃？我今天一直在做这个菜！”",
+        "“真的不好吃，跟吃糖一样。”",
+        "“糖？我没放糖啊！”"
+      ],
+      "english": [
+        "“Not good? I've been making this dish all day!”",
+        "“It's really not good. It's like eating sugar.”",
+        "“Sugar? But I didn't use any sugar!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to taste it herself.",
+          "answers": [
+            "你自己尝尝。",
+            "你也尝尝。",
+            "你自己尝尝吧。"
+          ],
+          "to": "taste"
+        },
+        {
+          "english": "Ask her if it was salt she put in.",
+          "answers": [
+            "你放的是盐吗？",
+            "你放的是不是盐？"
+          ],
+          "to": "salt"
+        }
+      ]
+    },
+    {
+      "id": "taste",
+      "text": [
+        "晓琳也尝了尝。“这是什么啊？跟吃糖一样！”",
+        "她去拿她的盐，尝了一下。“这不是盐，是糖！我放的是糖！”",
+        "“你妈妈明天就来了……”",
+        "“是啊！怎么会这样？”"
+      ],
+      "english": [
+        "Xiaolin tries it too. “What is this? It's like eating sugar!”",
+        "She goes to get her salt and tastes it. “This isn't salt, it's sugar! I used sugar!”",
+        "“And your mom's coming tomorrow…”",
+        "“I know! How could this happen?”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest that you two make another one.",
+          "answers": [
+            "我们再做一个吧。",
+            "我们一起再做一个吧。",
+            "我们再一起做一个吧。"
+          ],
+          "to": "again"
+        },
+        {
+          "english": "Tell her to call and tell her mom.",
+          "answers": [
+            "打电话告诉你妈妈吧。",
+            "你打电话告诉你妈妈吧。",
+            "打电话跟你妈妈说吧。"
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Suggest going to buy a dish.",
+          "answers": [
+            "我们去买一个菜吧。",
+            "去买一个吧。",
+            "我们去买一个吧。"
+          ],
+          "to": "buy"
+        }
+      ]
+    },
+    {
+      "id": "salt",
+      "text": [
+        "“当然是盐！你看！”晓琳把她的盐拿过来了。",
+        "我尝了一下。“晓琳，这是糖。”",
+        "“什么？”她也尝了尝。“真的是糖！怎么会这样？妈妈明天就来了！”"
+      ],
+      "english": [
+        "“Of course it was salt! Look!” Xiaolin brings over her salt.",
+        "I taste it. “Xiaolin, this is sugar.”",
+        "“What?” She tastes it too. “It really is sugar! How could this happen? Mom's coming tomorrow!”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest that you two make another one.",
+          "answers": [
+            "我们再做一个吧。",
+            "我们一起再做一个吧。",
+            "我们再一起做一个吧。"
+          ],
+          "to": "again"
+        },
+        {
+          "english": "Tell her to call and tell her mom.",
+          "answers": [
+            "打电话告诉你妈妈吧。",
+            "你打电话告诉你妈妈吧。",
+            "打电话跟你妈妈说吧。"
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Suggest going to buy a dish.",
+          "answers": [
+            "我们去买一个菜吧。",
+            "去买一个吧。",
+            "我们去买一个吧。"
+          ],
+          "to": "buy"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "“真的吗？太好了！那这都是你的了，吃吧！”",
+        "我又吃了，可是太不好吃了，我吃不了。",
+        "“你怎么不吃了？”晓琳问。"
+      ],
+      "english": [
+        "“Really? Great! Then it's all yours! Eat!”",
+        "I eat some more, but it's so bad that I can't eat any more.",
+        "“Why have you stopped eating?” asks Xiaolin."
+      ],
+      "choices": [
+        {
+          "english": "Tell her you want to take it home to eat.",
+          "answers": [
+            "我想拿回家吃。",
+            "我想拿回去吃。",
+            "我要拿回家吃。"
+          ],
+          "to": "home"
+        },
+        {
+          "english": "Tell her to eat some too.",
+          "answers": [
+            "你也吃吧。",
+            "你也吃啊。",
+            "你也来吃吧。"
+          ],
+          "to": "caught"
+        },
+        {
+          "english": "Tell her that actually, it isn't good.",
+          "answers": [
+            "其实不好吃。",
+            "其实这个菜不好吃。"
+          ],
+          "to": "late"
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "text": [
+        "“不好吃？”",
+        "“不好吃，跟吃糖一样。”",
+        "“那你为什么说好吃？”"
+      ],
+      "english": [
+        "“It isn't good?”",
+        "“No, it's like eating sugar.”",
+        "“Then why did you say it was good?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you're sorry.",
+          "answers": [
+            "对不起。",
+            "真的对不起。"
+          ],
+          "to": "friend"
+        },
+        {
+          "english": "Tell her it's because she's your friend.",
+          "answers": [
+            "因为你是我朋友。",
+            "因为你是我的朋友。",
+            "因为我们是朋友。"
+          ],
+          "to": "friend"
+        }
+      ]
+    },
+    {
+      "id": "caught",
+      "text": [
+        "晓琳也吃了。",
+        "“这么不好吃！跟吃糖一样！你为什么说好吃？”"
+      ],
+      "english": [
+        "Xiaolin eats some too.",
+        "“This is so bad! It's like eating sugar! Why did you say it was good?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you're sorry.",
+          "answers": [
+            "对不起。",
+            "真的对不起。"
+          ],
+          "to": "friend"
+        },
+        {
+          "english": "Tell her it's because she's your friend.",
+          "answers": [
+            "因为你是我朋友。",
+            "因为你是我的朋友。",
+            "因为我们是朋友。"
+          ],
+          "to": "friend"
+        }
+      ]
+    },
+    {
+      "id": "friend",
+      "text": [
+        "“你是我朋友，就要告诉我啊！”晓琳说，“可是，我没放糖啊……”",
+        "她去拿她的盐，尝了一下。“这不是盐，是糖！我放的是糖！怎么会这样？妈妈明天就来了！”"
+      ],
+      "english": [
+        "“If you're my friend, you have to tell me!” says Xiaolin. “But I didn't use any sugar…”",
+        "She goes to get her salt and tastes it. “This isn't salt, it's sugar! I used sugar! How could this happen? Mom's coming tomorrow!”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest that you two make another one.",
+          "answers": [
+            "我们再做一个吧。",
+            "我们一起再做一个吧。",
+            "我们再一起做一个吧。"
+          ],
+          "to": "again"
+        },
+        {
+          "english": "Tell her to call and tell her mom.",
+          "answers": [
+            "打电话告诉你妈妈吧。",
+            "你打电话告诉你妈妈吧。",
+            "打电话跟你妈妈说吧。"
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Suggest going to buy a dish.",
+          "answers": [
+            "我们去买一个菜吧。",
+            "去买一个吧。",
+            "我们去买一个吧。"
+          ],
+          "to": "buy"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "“你这么喜欢啊？好，那你都拿回去吧！”",
+        "“谢谢……”",
+        "“明天妈妈来了，我再做一个一样的！”"
+      ],
+      "english": [
+        "“You like it that much? OK, then take it all home!”",
+        "“Thanks…”",
+        "“When Mom comes tomorrow, I'll make another one just like it!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that actually, it isn't good.",
+          "answers": [
+            "其实不好吃。",
+            "其实这个菜不好吃。"
+          ],
+          "to": "late"
+        },
+        {
+          "english": "Tell her that her mom will like it.",
+          "answers": [
+            "你妈妈会喜欢的。",
+            "你妈妈也会喜欢的。",
+            "你妈妈会喜欢这个菜的。"
+          ],
+          "to": "mom"
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "text": [
+        "我们又做了一个。“你放的是盐吗？”我问。",
+        "“是盐！我尝过了！”",
+        "我先吃。比那个好，可是还得放点盐。",
+        "“好吃吗？”晓琳问。"
+      ],
+      "english": [
+        "We make another one. “Is that salt you're putting in?” I ask.",
+        "“It's salt! I tasted it!”",
+        "I go first. It's better than the other one, but it still needs salt.",
+        "“Is it good?” asks Xiaolin."
+      ],
+      "choices": [
+        {
+          "english": "Tell her it's delicious.",
+          "answers": [
+            "太好吃了！",
+            "很好吃。",
+            "真好吃！"
+          ],
+          "to": "polite"
+        },
+        {
+          "english": "Tell her it still needs salt.",
+          "answers": [
+            "还得放点盐。",
+            "还要放点盐。",
+            "这个菜还得放点盐。"
+          ],
+          "to": "more"
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "text": [
+        "晓琳又放了盐。我们再吃，现在真的好吃了！",
+        "她吃，我也吃，菜都没了。",
+        "“都吃了？那明天妈妈吃什么？”",
+        "“你再做一个吧。你现在会做菜了！”"
+      ],
+      "english": [
+        "Xiaolin puts in more salt. We try it again, and now it's really good!",
+        "She eats, I eat too, and the food's all gone.",
+        "“We ate it all? Then what's Mom going to eat tomorrow?”",
+        "“Make another one. You can cook now!”"
+      ]
+    },
+    {
+      "id": "polite",
+      "text": [
+        "“太好了！那我们别吃了，这是妈妈的！”",
+        "晓琳的妈妈来了，吃了我们做的菜。然后晓琳打电话告诉我：",
+        "“妈妈问我：‘你是不是忘了放盐？’”",
+        "“对不起，我知道还得放点盐。”",
+        "“那你怎么不告诉我？现在她又说我什么都不会做了！”"
+      ],
+      "english": [
+        "“Great! Then let's not eat any more. This is for Mom!”",
+        "Xiaolin's mom comes, and she eats the dish we made. Then Xiaolin calls and tells me:",
+        "“Mom asked me, ‘Did you forget the salt?’”",
+        "“I'm sorry. I knew it still needed salt.”",
+        "“Then why didn't you tell me? Now she's saying I can't do anything again!”"
+      ]
+    },
+    {
+      "id": "mom",
+      "text": [
+        "晓琳的妈妈来了，吃了晓琳做的菜。然后晓琳打电话告诉我：",
+        "“妈妈问我：‘这是糖吧？盐呢？’我去看了，真的是糖！可是我说，我朋友说很好吃！”",
+        "“那她怎么说？”",
+        "“她说：‘这孩子没吃过好吃的东西吧？’现在她在做菜，让你快点过来吃！”"
+      ],
+      "english": [
+        "Xiaolin's mom comes, and she eats Xiaolin's cooking. Then Xiaolin calls and tells me:",
+        "“Mom asked me, ‘This is sugar, right? Where's the salt?’ I went and looked, and it really was sugar! But I said my friend told me it was delicious!”",
+        "“So what did she say?”",
+        "“She said, ‘I guess that kid has never eaten anything good.’ Now she's cooking, and she wants you to hurry over and eat!”"
+      ]
+    },
+    {
+      "id": "call",
+      "text": [
+        "晓琳就打电话跟妈妈说：“我做了一个菜，我朋友来吃了，可是真不好吃。我放的是糖，不是盐。”",
+        "“我也做过这样的菜！”妈妈说，“你爸爸都吃了，还说很好吃！”",
+        "“他为什么这么说？”",
+        "“因为他喜欢我啊！明天我们一起做菜吧，让你朋友也来。”"
+      ],
+      "english": [
+        "So Xiaolin calls her mom and tells her, “I made a dish, and my friend came over and ate some, but it was really bad. I used sugar, not salt.”",
+        "“I've made a dish like that too!” says her mom. “Your dad ate it all, and even said it was good!”",
+        "“Why did he say that?”",
+        "“Because he liked me! Let's cook together tomorrow, and have your friend come too.”"
+      ]
+    },
+    {
+      "id": "buy",
+      "text": [
+        "我们去买了一个很好吃的菜。“你别告诉我妈妈！”晓琳说。",
+        "她妈妈来了，吃了那个菜。然后晓琳打电话告诉我：",
+        "“妈妈很喜欢！她问我是怎么做的。我不知道，就说是你做的。”",
+        "“我？”",
+        "“是啊。现在她要去找你，看你再做一次！”"
+      ],
+      "english": [
+        "We go and buy a really good dish. “Don't tell my mom!” says Xiaolin.",
+        "Her mom comes, and she eats it. Then Xiaolin calls and tells me:",
+        "“Mom loved it! She asked me how I made it. I didn't know, so I said you made it.”",
+        "“Me?”",
+        "“Yes. Now she's going over to your place to watch you make it again!”"
+      ]
+    }
+  ]
+}

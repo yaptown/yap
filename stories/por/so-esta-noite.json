@@ -1,0 +1,629 @@
+{
+  "language": "por",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "Só hoje",
+  "title_english": "Just Tonight",
+  "genre": "drama",
+  "names": [
+    "Sandro"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "amigo"
+      ],
+      "english": "friend"
+    },
+    {
+      "forms": [
+        "dormir"
+      ],
+      "english": "to sleep"
+    },
+    {
+      "forms": [
+        "filho"
+      ],
+      "english": "son"
+    },
+    {
+      "forms": [
+        "jogo",
+        "joga",
+        "jogar"
+      ],
+      "english": "gambling (eu jogo: I gamble)"
+    },
+    {
+      "forms": [
+        "dia seguinte"
+      ],
+      "english": "next day (no dia seguinte: the next day)"
+    },
+    {
+      "forms": [
+        "perdi"
+      ],
+      "english": "I lost"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Hoje à noite, o Sandro está aqui.",
+        "Ele era o meu melhor amigo. Mas um dia o meu dinheiro não estava mais em casa, e o Sandro também não estava mais aqui.",
+        "Agora ele quer uma coisa.",
+        "— Eu preciso dormir aqui. É só hoje. Por favor."
+      ],
+      "english": [
+        "Tonight, Sandro is here.",
+        "He was my best friend. But one day my money wasn't in the house anymore, and Sandro wasn't here anymore either.",
+        "Now he wants something.",
+        "“I need to sleep here. It's just tonight. Please.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him where your money is.",
+          "answers": [
+            "Onde está o meu dinheiro?",
+            "E o meu dinheiro?",
+            "Onde está meu dinheiro?"
+          ],
+          "to": "money"
+        },
+        {
+          "english": "Ask him why he's here.",
+          "answers": [
+            "Por que você está aqui?",
+            "E por que você está aqui?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him that he can't sleep here.",
+          "answers": [
+            "Você não pode dormir aqui.",
+            "Aqui você não pode dormir."
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "text": [
+        "— Eu não tenho mais. Perdi tudo no jogo: o seu dinheiro e o meu.",
+        "— O meu dinheiro, no jogo? E você não queria me dizer nada?",
+        "— Não. Você era o meu melhor amigo, e eu não queria falar disso com ninguém."
+      ],
+      "english": [
+        "“I don't have it anymore. I lost it all gambling: your money and mine.”",
+        "“My money, on gambling? And you didn't want to tell me anything?”",
+        "“No. You were my best friend, and I didn't want to talk about it with anyone.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he's here.",
+          "answers": [
+            "Por que você está aqui?",
+            "E por que você está aqui?",
+            "Então por que você está aqui?"
+          ],
+          "to": "why2"
+        },
+        {
+          "english": "Tell him that he has to leave.",
+          "answers": [
+            "Você tem que ir embora.",
+            "Agora você tem que ir embora."
+          ],
+          "to": "out0"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "— Amanhã eu vou ver o meu filho. Ele ainda não sabe quem eu sou.",
+        "O Sandro tem um filho? Eu não sei mais nada dele.",
+        "— E hoje eu não tenho para onde ir."
+      ],
+      "english": [
+        "“Tomorrow I'm going to see my son. He doesn't know who I am yet.”",
+        "Sandro has a son? I don't know anything about him anymore.",
+        "“And tonight I have nowhere to go.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him where your money is.",
+          "answers": [
+            "Onde está o meu dinheiro?",
+            "E o meu dinheiro?",
+            "Onde está meu dinheiro?"
+          ],
+          "to": "money2"
+        },
+        {
+          "english": "Tell him that he can sleep here.",
+          "answers": [
+            "Você pode dormir aqui.",
+            "Pode dormir aqui."
+          ],
+          "to": "stay1"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "— Eu sei o que eu fiz. Mas hoje eu não tenho para onde ir, e amanhã eu vou ver o meu filho. Ele ainda não sabe quem eu sou.",
+        "O Sandro tem um filho? Eu não sei mais nada dele."
+      ],
+      "english": [
+        "“I know what I did. But tonight I have nowhere to go, and tomorrow I'm going to see my son. He doesn't know who I am yet.”",
+        "Sandro has a son? I don't know anything about him anymore."
+      ],
+      "choices": [
+        {
+          "english": "Ask him where your money is.",
+          "answers": [
+            "Onde está o meu dinheiro?",
+            "E o meu dinheiro?",
+            "Onde está meu dinheiro?"
+          ],
+          "to": "money2"
+        },
+        {
+          "english": "Tell him that he can sleep here.",
+          "answers": [
+            "Você pode dormir aqui.",
+            "Pode dormir aqui.",
+            "Está bem, você pode dormir aqui."
+          ],
+          "to": "stay1"
+        }
+      ]
+    },
+    {
+      "id": "why2",
+      "text": [
+        "— Amanhã eu vou ver o meu filho. Ele ainda não sabe quem eu sou.",
+        "O Sandro tem um filho? Eu não sei mais nada dele.",
+        "— E hoje eu não tenho para onde ir."
+      ],
+      "english": [
+        "“Tomorrow I'm going to see my son. He doesn't know who I am yet.”",
+        "Sandro has a son? I don't know anything about him anymore.",
+        "“And tonight I have nowhere to go.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he can sleep here.",
+          "answers": [
+            "Você pode dormir aqui.",
+            "Pode dormir aqui.",
+            "Está bem, você pode dormir aqui."
+          ],
+          "to": "stay"
+        },
+        {
+          "english": "Tell him he can sleep here, but he isn't your friend anymore.",
+          "answers": [
+            "Você pode dormir aqui, mas não é mais meu amigo.",
+            "Pode dormir aqui, mas você não é mais meu amigo."
+          ],
+          "to": "cold"
+        },
+        {
+          "english": "Tell him that he has to leave.",
+          "answers": [
+            "Você tem que ir embora.",
+            "Agora você tem que ir embora."
+          ],
+          "to": "out"
+        }
+      ]
+    },
+    {
+      "id": "money2",
+      "text": [
+        "— Eu não tenho mais. Perdi tudo no jogo: o seu dinheiro e o meu.",
+        "— O meu dinheiro, no jogo? E você não queria me dizer nada?",
+        "— Não. Você era o meu melhor amigo, e eu não queria falar disso com ninguém."
+      ],
+      "english": [
+        "“I don't have it anymore. I lost it all gambling: your money and mine.”",
+        "“My money, on gambling? And you didn't want to tell me anything?”",
+        "“No. You were my best friend, and I didn't want to talk about it with anyone.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he can sleep here.",
+          "answers": [
+            "Você pode dormir aqui.",
+            "Pode dormir aqui.",
+            "Está bem, você pode dormir aqui."
+          ],
+          "to": "stay"
+        },
+        {
+          "english": "Tell him he can sleep here, but he isn't your friend anymore.",
+          "answers": [
+            "Você pode dormir aqui, mas não é mais meu amigo.",
+            "Pode dormir aqui, mas você não é mais meu amigo."
+          ],
+          "to": "cold"
+        },
+        {
+          "english": "Tell him that he has to leave.",
+          "answers": [
+            "Você tem que ir embora.",
+            "Agora você tem que ir embora."
+          ],
+          "to": "out"
+        }
+      ]
+    },
+    {
+      "id": "stay1",
+      "text": [
+        "— Você é um bom amigo. Mas primeiro eu tenho que te dizer uma coisa. Eu não tenho mais o seu dinheiro. Perdi tudo no jogo."
+      ],
+      "english": [
+        "“You're a good friend. But first I have to tell you something. I don't have your money anymore. I lost it all gambling.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he still gambles.",
+          "answers": [
+            "Você ainda joga?",
+            "E você ainda joga?"
+          ],
+          "to": "still"
+        },
+        {
+          "english": "Tell him he can sleep here, but he isn't your friend anymore.",
+          "answers": [
+            "Você pode dormir aqui, mas não é mais meu amigo.",
+            "Pode dormir aqui, mas você não é mais meu amigo."
+          ],
+          "to": "cold"
+        },
+        {
+          "english": "Tell him that he has to leave.",
+          "answers": [
+            "Você tem que ir embora.",
+            "Então você tem que ir embora."
+          ],
+          "to": "out"
+        }
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "— Depois de tudo o que eu fiz?",
+        "— É só hoje, não é?",
+        "— É. É só hoje."
+      ],
+      "english": [
+        "“After everything I did?”",
+        "“It's just tonight, isn't it?”",
+        "“Yes. It's just tonight.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he still gambles.",
+          "answers": [
+            "Você ainda joga?",
+            "E você ainda joga?"
+          ],
+          "to": "still"
+        },
+        {
+          "english": "Tell him: let's go to sleep.",
+          "answers": [
+            "Vamos dormir.",
+            "Então vamos dormir."
+          ],
+          "to": "morning"
+        }
+      ]
+    },
+    {
+      "id": "still",
+      "text": [
+        "— Não. Quem joga não pode ser um bom pai. A mãe do meu filho sabe que eu não jogo mais, e por isso ela quer que eu vá lá amanhã."
+      ],
+      "english": [
+        "“No. Someone who gambles can't be a good father. My son's mother knows that I don't gamble anymore, and that's why she wants me to go there tomorrow.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why his son doesn't know who he is.",
+          "answers": [
+            "Por que o seu filho não sabe quem você é?",
+            "Por que ele não sabe quem você é?"
+          ],
+          "to": "boy"
+        },
+        {
+          "english": "Tell him: let's go to sleep.",
+          "answers": [
+            "Vamos dormir.",
+            "Então vamos dormir."
+          ],
+          "to": "morning"
+        }
+      ]
+    },
+    {
+      "id": "boy",
+      "text": [
+        "— Porque eu nunca estava lá com ele. Eu só queria jogar. E depois eu não queria mais falar com ninguém.",
+        "— E agora?",
+        "— Agora eu só quero ser um bom pai."
+      ],
+      "english": [
+        "“Because I was never there with him. All I wanted was to gamble. And afterwards I didn't want to talk to anyone anymore.”",
+        "“And now?”",
+        "“Now I only want to be a good father.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to go with him tomorrow.",
+          "answers": [
+            "Eu quero ir com você amanhã.",
+            "Quero ir com você amanhã."
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Tell him: let's go to sleep.",
+          "answers": [
+            "Vamos dormir.",
+            "Então vamos dormir."
+          ],
+          "to": "morning"
+        }
+      ]
+    },
+    {
+      "id": "morning",
+      "text": [
+        "Eu ainda quero dormir, mas o Sandro já quer falar comigo.",
+        "— É hoje! Hoje eu vou ver o meu filho! Mas ele não sabe quem eu sou. O que eu vou dizer para ele?"
+      ],
+      "english": [
+        "I still want to sleep, but Sandro already wants to talk to me.",
+        "“It's today! Today I'm going to see my son! But he doesn't know who I am. What am I going to say to him?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're going with him.",
+          "answers": [
+            "Eu vou com você.",
+            "Vou com você."
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Tell him that everything's going to be fine.",
+          "answers": [
+            "Vai ficar tudo bem.",
+            "Tudo vai ficar bem."
+          ],
+          "to": "cash"
+        }
+      ]
+    },
+    {
+      "id": "cash",
+      "text": [
+        "— Espero que sim. Mas eu tenho que te dizer uma coisa. Ontem eu não queria, mas eu tenho um pouco de dinheiro. É tudo o que eu tenho, e é seu.",
+        "— É tudo o que você tem? E hoje, com o seu filho?",
+        "— Eu queria comer alguma coisa com ele. Mas o dinheiro é seu."
+      ],
+      "english": [
+        "“I hope so. But I have to tell you something. Yesterday I didn't want to, but I have a little money. It's all I have, and it's yours.”",
+        "“It's all you have? And today, with your son?”",
+        "“I wanted to have something to eat with him. But the money is yours.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want the money.",
+          "answers": [
+            "Eu quero o dinheiro.",
+            "Quero o dinheiro."
+          ],
+          "to": "took"
+        },
+        {
+          "english": "Tell him that the money is for him and his son.",
+          "answers": [
+            "O dinheiro é para você e o seu filho.",
+            "É para você e o seu filho.",
+            "Esse dinheiro é para você e o seu filho."
+          ],
+          "to": "gave"
+        }
+      ]
+    },
+    {
+      "id": "took",
+      "text": [
+        "— Está bem. É seu.",
+        "Agora eu tenho um pouco do meu dinheiro, e ele vai ver o filho dele sem nada.",
+        "Eu não sei como foi com o filho dele. E acho que o Sandro não vai mais falar comigo."
+      ],
+      "english": [
+        "“All right. It's yours.”",
+        "Now I have a little of my money, and he's going to see his son with nothing.",
+        "I don't know how it went with his son. And I don't think Sandro will talk to me again."
+      ]
+    },
+    {
+      "id": "gave",
+      "text": [
+        "— Para a gente? Depois do que eu fiz?",
+        "— É. Agora vai lá ver o seu filho!",
+        "À noite, o Sandro está aqui de novo, mas não é para dormir. É para eu ver o filho dele. Os dois estão muito bem!",
+        "— Oi! Você é amigo do meu pai?",
+        "— Sou, sim."
+      ],
+      "english": [
+        "“For us? After what I did?”",
+        "“Yes. Now go and see your son!”",
+        "At night, Sandro is here again, but not to sleep. It's so that I can see his son. The two of them are doing very well!",
+        "“Hi! Are you my dad's friend?”",
+        "“Yes, I am.”"
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "Agora eu estou lá com o Sandro. O filho dele está ali com a mãe.",
+        "O Sandro não sabe o que fazer.",
+        "— Vai lá falar com ele. Você é o pai dele!",
+        "Então ele vai.",
+        "— Oi! Eu sou o Sandro. Eu sou seu pai.",
+        "— Você é o meu pai mesmo?",
+        "— Sou, sim.",
+        "— E ele, quem é?",
+        "— Ele é o meu melhor amigo.",
+        "Eu ainda não tenho o meu dinheiro. Mas eu acho que tenho o meu amigo de volta."
+      ],
+      "english": [
+        "Now I'm there with Sandro. His son is over there with his mother.",
+        "Sandro doesn't know what to do.",
+        "“Go over there and talk to him. You're his father!”",
+        "So he goes.",
+        "“Hi! I'm Sandro. I'm your father.”",
+        "“Are you really my father?”",
+        "“Yes, I am.”",
+        "“And who's he?”",
+        "“He's my best friend.”",
+        "I still don't have my money. But I think I have my friend back."
+      ]
+    },
+    {
+      "id": "cold",
+      "text": [
+        "— Eu sei. Mas eu tenho um pouco de dinheiro, e é seu. Não é tudo, mas depois tem mais.",
+        "E ele não quer dizer mais nada. Eu também não.",
+        "No dia seguinte, o Sandro não está mais aqui.",
+        "Eu tenho um pouco do meu dinheiro, mas não tenho mais o meu amigo."
+      ],
+      "english": [
+        "“I know. But I have a little money, and it's yours. It isn't all of it, but there'll be more later.”",
+        "And he doesn't want to say anything more. Neither do I.",
+        "The next day, Sandro isn't here anymore.",
+        "I have a little of my money, but I don't have my friend anymore."
+      ]
+    },
+    {
+      "id": "out0",
+      "text": [
+        "— Está bem. Você não precisa dizer mais nada.",
+        "Agora ele está lá fora. Ele só queria dormir aqui."
+      ],
+      "english": [
+        "“All right. You don't need to say anything more.”",
+        "Now he's outside. He only wanted to sleep here."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he can sleep here.",
+          "answers": [
+            "Sandro, você pode dormir aqui.",
+            "Você pode dormir aqui.",
+            "Está bem, você pode dormir aqui."
+          ],
+          "to": "back0"
+        },
+        {
+          "english": "Tell him that you don't want to talk to him anymore.",
+          "answers": [
+            "Não quero mais falar com você.",
+            "Eu não quero mais falar com você."
+          ],
+          "to": "gone"
+        }
+      ]
+    },
+    {
+      "id": "back0",
+      "text": [
+        "— Você é um bom amigo. É só hoje. Amanhã eu vou ver o meu filho. Ele ainda não sabe quem eu sou.",
+        "O Sandro tem um filho? Eu não sei mais nada dele."
+      ],
+      "english": [
+        "“You're a good friend. It's just tonight. Tomorrow I'm going to see my son. He doesn't know who I am yet.”",
+        "Sandro has a son? I don't know anything about him anymore."
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he still gambles.",
+          "answers": [
+            "Você ainda joga?",
+            "E você ainda joga?"
+          ],
+          "to": "still"
+        },
+        {
+          "english": "Tell him: let's go to sleep.",
+          "answers": [
+            "Vamos dormir.",
+            "Então vamos dormir."
+          ],
+          "to": "morning"
+        }
+      ]
+    },
+    {
+      "id": "out",
+      "text": [
+        "— Está bem. Você não precisa dizer mais nada.",
+        "Agora ele está lá fora, e não tem para onde ir."
+      ],
+      "english": [
+        "“All right. You don't need to say anything more.”",
+        "Now he's outside, and he has nowhere to go."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he can sleep here.",
+          "answers": [
+            "Sandro, você pode dormir aqui.",
+            "Você pode dormir aqui.",
+            "Está bem, você pode dormir aqui."
+          ],
+          "to": "stay"
+        },
+        {
+          "english": "Tell him that you don't want to talk to him anymore.",
+          "answers": [
+            "Não quero mais falar com você.",
+            "Eu não quero mais falar com você."
+          ],
+          "to": "gone"
+        }
+      ]
+    },
+    {
+      "id": "gone",
+      "text": [
+        "No dia seguinte, o Sandro não está mais lá fora.",
+        "Eu não tenho o meu dinheiro, e não tenho mais o meu melhor amigo.",
+        "Será que ele está bem? Eu não sei."
+      ],
+      "english": [
+        "The next day, Sandro isn't outside anymore.",
+        "I don't have my money, and I don't have my best friend anymore.",
+        "Is he all right? I don't know."
+      ]
+    }
+  ]
+}

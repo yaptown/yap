@@ -1,0 +1,539 @@
+{
+  "language": "fra",
+  "grams": 4000,
+  "choice_grams": 2000,
+  "title": "C'est moi qui raconte",
+  "title_english": "I'm Telling the Story",
+  "genre": "metafiction",
+  "names": [
+    "Raymond"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "raconter",
+        "raconte",
+        "racontez"
+      ],
+      "english": "to tell (a story)"
+    },
+    {
+      "forms": [
+        "lion"
+      ],
+      "english": "lion"
+    },
+    {
+      "forms": [
+        "soupe"
+      ],
+      "english": "soup"
+    },
+    {
+      "forms": [
+        "cave"
+      ],
+      "english": "cellar"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "C'est le soir, et il pleut. Vous êtes dans la cuisine, devant une bonne soupe. Mais il y a quelqu'un dans la cave. Alors, vous allez voir qui c'est.",
+        "— Non, dites-vous. Je mange.",
+        "Pardon ? Vous pouvez m'entendre ?",
+        "— Oui, très bien. Qui êtes-vous ?",
+        "Je m'appelle Raymond, et c'est moi qui raconte l'histoire. Vous pouvez m'entendre, mais vous ne pouvez pas me voir. Je n'ai pas de tête, je n'ai rien.",
+        "Quand je dis qu'il pleut, il pleut. Mais vous, vous faites ce que vous voulez. Je ne peux pas aller dans la cave pour vous.",
+        "C'est la première fois que je raconte une histoire. Avant, j'étais à la gare. Mon travail, c'était de dire : « Attention, le train va partir. » Alors, s'il vous plaît, allez dans la cave !"
+      ],
+      "english": [
+        "It's evening, and it's raining. You're in the kitchen, with a nice soup in front of you. But there's someone in the cellar. So you go to see who it is.",
+        "“No,” you say. “I'm eating.”",
+        "Excuse me? You can hear me?",
+        "“Yes, very well. Who are you?”",
+        "My name is Raymond, and I'm the one telling the story. You can hear me, but you can't see me. I don't have a head, I don't have anything.",
+        "When I say it's raining, it rains. But you do what you want. I can't go into the cellar for you.",
+        "It's the first time I've told a story. Before, I was at the station. My job was to say, “Attention, the train is about to leave.” So please, go into the cellar!"
+      ],
+      "choices": [
+        {
+          "english": "Ask him who's in the cellar.",
+          "answers": [
+            "Qui est dans la cave ?",
+            "C'est qui, dans la cave ?"
+          ],
+          "to": "what"
+        },
+        {
+          "english": "Say no, you're staying here.",
+          "answers": [
+            "Non, je reste ici.",
+            "Non, je veux rester ici."
+          ],
+          "to": "stay"
+        },
+        {
+          "english": "Say all right, you're going.",
+          "answers": [
+            "D'accord, j'y vais.",
+            "D'accord, je vais dans la cave."
+          ],
+          "to": "door"
+        }
+      ]
+    },
+    {
+      "id": "door",
+      "text": [
+        "Merci, merci ! C'est très gentil.",
+        "Vous prenez votre soupe avec vous. La porte de la cave est au fond de la cuisine. Et derrière la porte, quelqu'un bouge. Il va à gauche, puis à droite, puis encore à gauche.",
+        "— Il est grand ? dites-vous.",
+        "Oui. Et il a faim. Allez, ouvrez !"
+      ],
+      "english": [
+        "Thank you, thank you! That's very kind.",
+        "You take your soup with you. The cellar door is at the back of the kitchen. And behind the door, someone's moving. He goes left, then right, then left again.",
+        "“Is he big?” you say.",
+        "Yes. And he's hungry. Go on, open it!"
+      ],
+      "choices": [
+        {
+          "english": "Open the door.",
+          "answers": [
+            "J'ouvre la porte.",
+            "D'accord, j'ouvre la porte."
+          ],
+          "to": "down"
+        },
+        {
+          "english": "Ask him who's behind the door.",
+          "answers": [
+            "Qui est derrière la porte ?",
+            "C'est qui, derrière la porte ?"
+          ],
+          "to": "what"
+        }
+      ]
+    },
+    {
+      "id": "what",
+      "text": [
+        "Je ne peux pas vous le dire... Bon, d'accord. C'est un lion.",
+        "— Un lion ? Chez moi ? Mais pourquoi ?",
+        "Parce que c'est dangereux ! Les gens veulent avoir peur. À la gare, personne n'avait peur de moi.",
+        "— Moi, je ne veux pas avoir peur.",
+        "Mais sans lion, ce n'est pas une histoire !"
+      ],
+      "english": [
+        "I can't tell you... All right, then. It's a lion.",
+        "“A lion? In my house? But why?”",
+        "Because it's dangerous! People want to be scared. At the station, nobody was scared of me.",
+        "“I don't want to be scared.”",
+        "But without a lion, it isn't a story!"
+      ],
+      "choices": [
+        {
+          "english": "Say you'd prefer a small lion.",
+          "answers": [
+            "Je préfère un petit lion.",
+            "Je veux un petit lion."
+          ],
+          "to": "little"
+        },
+        {
+          "english": "Say all right, you're going into the cellar.",
+          "answers": [
+            "D'accord, j'y vais.",
+            "D'accord, je vais dans la cave."
+          ],
+          "to": "down"
+        },
+        {
+          "english": "Say no, you're staying here.",
+          "answers": [
+            "Non, je reste ici.",
+            "Non, je veux rester ici."
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "Très bien. Vous restez dans la cuisine. Mais vous n'avez pas de chance : il pleut dans la cuisine. Il pleut sur la table, il pleut sur vous, et il pleut même dans votre soupe.",
+        "— Raymond ! Arrêtez !",
+        "C'est moi qui raconte ! Il y a un lion dans la cave, un très beau lion, et vous n'avez même pas envie de le voir ! Allez-y, et j'arrête la pluie."
+      ],
+      "english": [
+        "Very well. You stay in the kitchen. But you're out of luck: it's raining in the kitchen. It's raining on the table, it's raining on you, and it's even raining in your soup.",
+        "“Raymond! Stop!”",
+        "I'm the one telling the story! There's a lion in the cellar, a very fine lion, and you don't even feel like seeing him! Go down there, and I'll stop the rain."
+      ],
+      "choices": [
+        {
+          "english": "Say all right, you're going.",
+          "answers": [
+            "D'accord, j'y vais.",
+            "D'accord, je vais dans la cave."
+          ],
+          "to": "down"
+        },
+        {
+          "english": "Say that now you're the one telling the story.",
+          "answers": [
+            "Maintenant, c'est moi qui raconte.",
+            "C'est moi qui raconte maintenant."
+          ],
+          "to": "me"
+        },
+        {
+          "english": "Ask him to tell the story without the lion.",
+          "answers": [
+            "Racontez l'histoire sans le lion.",
+            "Je veux l'histoire sans le lion."
+          ],
+          "to": "small"
+        }
+      ]
+    },
+    {
+      "id": "down",
+      "text": [
+        "Vous entrez dans la cave, avec votre soupe. Il fait noir. Et là, devant vous, il y a un lion. Il est très grand, et il a faim.",
+        "— Et maintenant, qu'est-ce que je fais ? dites-vous.",
+        "Je ne sais pas.",
+        "— Quoi ? Mais c'est vous qui racontez !",
+        "J'ai pensé au lion, et c'est tout ! Je n'ai pas encore pensé à la fin. Vous avez une idée ? Vite, il arrive !"
+      ],
+      "english": [
+        "You go into the cellar, with your soup. It's dark. And there, in front of you, is a lion. He's very big, and he's hungry.",
+        "“And what do I do now?” you say.",
+        "I don't know.",
+        "“What? But you're the one telling the story!”",
+        "I thought of the lion, and that's all! I haven't thought of the end yet. Do you have an idea? Quick, he's coming!"
+      ],
+      "choices": [
+        {
+          "english": "Give the lion your soup.",
+          "answers": [
+            "Je donne ma soupe au lion.",
+            "Je lui donne ma soupe."
+          ],
+          "to": "feed"
+        },
+        {
+          "english": "Say that now you're the one telling the story.",
+          "answers": [
+            "Maintenant, c'est moi qui raconte.",
+            "C'est moi qui raconte maintenant."
+          ],
+          "to": "me_down"
+        }
+      ]
+    },
+    {
+      "id": "little",
+      "text": [
+        "Un petit lion ? Mais personne n'a peur d'un petit lion !",
+        "— Justement.",
+        "Bon. Dans la cave, il y a un tout petit lion. Il est à peine plus grand qu'un chat. Il est tout seul, il a froid, et il a faim. C'est triste, non ? Alors, vous y allez ?"
+      ],
+      "english": [
+        "A small lion? But nobody's scared of a small lion!",
+        "“Exactly.”",
+        "Fine. In the cellar there's a tiny lion. He's hardly bigger than a cat. He's all alone, he's cold, and he's hungry. It's sad, isn't it? So, are you going?"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, you're going.",
+          "answers": [
+            "D'accord, j'y vais.",
+            "Oui, j'y vais."
+          ],
+          "to": "end_little"
+        },
+        {
+          "english": "Say no, you don't want a lion.",
+          "answers": [
+            "Non, je ne veux pas de lion.",
+            "Je ne veux pas de lion."
+          ],
+          "to": "end_nothing"
+        }
+      ]
+    },
+    {
+      "id": "me",
+      "text": [
+        "Vous ? Mais ce n'est pas facile de raconter !",
+        "— La pluie s'arrête dans la cuisine, dites-vous.",
+        "Tiens, c'est vrai. Il fait beau, ici, et il n'y a plus d'eau dans la soupe.",
+        "— Et Raymond est assis à côté de moi.",
+        "Moi ? Oh ! Je suis là ! J'ai une tête ! Je peux bouger ! C'est la première fois ! Et j'ai faim ! Mais attention, s'il vous plaît. Je sais qui est dans la cave, et je ne veux pas y aller !"
+      ],
+      "english": [
+        "You? But telling a story isn't easy!",
+        "“The rain stops in the kitchen,” you say.",
+        "Well, that's true. The weather's nice in here, and there's no more water in the soup.",
+        "“And Raymond is sitting next to me.”",
+        "Me? Oh! I'm here! I have a head! I can move! It's the first time! And I'm hungry! But be careful, please. I know who's in the cellar, and I don't want to go there!"
+      ],
+      "choices": [
+        {
+          "english": "Say that Raymond goes into the cellar with you.",
+          "answers": [
+            "Raymond va dans la cave avec moi.",
+            "Je vais dans la cave avec Raymond."
+          ],
+          "to": "cellar"
+        },
+        {
+          "english": "Say that Raymond is eating soup with you.",
+          "answers": [
+            "Raymond mange de la soupe avec moi.",
+            "Je mange de la soupe avec Raymond."
+          ],
+          "to": "end_soup"
+        }
+      ]
+    },
+    {
+      "id": "me_down",
+      "text": [
+        "Vous ? Mais ce n'est pas facile de raconter !",
+        "— Raymond est ici, à côté de moi, dites-vous.",
+        "Moi ? Oh ! Je suis là ! J'ai une tête ! Je peux bouger ! Et j'ai un lion devant moi ! Mais il est beaucoup trop grand ! Qui a mis ça ici ?",
+        "— C'est vous, Raymond.",
+        "Racontez quelque chose, vite !"
+      ],
+      "english": [
+        "You? But telling a story isn't easy!",
+        "“Raymond is here, next to me,” you say.",
+        "Me? Oh! I'm here! I have a head! I can move! And I have a lion in front of me! But he's much too big! Who put that here?",
+        "“You did, Raymond.”",
+        "Tell us something, quick!"
+      ],
+      "choices": [
+        {
+          "english": "Say that the lion is eating your soup.",
+          "answers": [
+            "Le lion mange ma soupe.",
+            "Le lion mange la soupe."
+          ],
+          "to": "feed"
+        },
+        {
+          "english": "Say that you and Raymond aren't in the cellar any more.",
+          "answers": [
+            "On n'est plus dans la cave.",
+            "Raymond et moi, on n'est plus dans la cave."
+          ],
+          "to": "end_soup"
+        }
+      ]
+    },
+    {
+      "id": "cellar",
+      "text": [
+        "Non ! Pas la cave ! Trop tard, on y est déjà. Vous avez votre soupe avec vous, et moi, je suis derrière vous. Il fait noir.",
+        "Et voilà le lion. Mais il est beaucoup trop grand ! Qui a mis ça ici ?",
+        "— C'est vous, Raymond.",
+        "Racontez quelque chose, vite !"
+      ],
+      "english": [
+        "No! Not the cellar! Too late, we're already there. You have your soup with you, and I'm behind you. It's dark.",
+        "And there's the lion. But he's much too big! Who put that here?",
+        "“You did, Raymond.”",
+        "Tell us something, quick!"
+      ],
+      "choices": [
+        {
+          "english": "Say that the lion is eating your soup.",
+          "answers": [
+            "Le lion mange ma soupe.",
+            "Le lion mange la soupe."
+          ],
+          "to": "feed"
+        },
+        {
+          "english": "Say that you and Raymond aren't in the cellar any more.",
+          "answers": [
+            "On n'est plus dans la cave.",
+            "Raymond et moi, on n'est plus dans la cave."
+          ],
+          "to": "end_soup"
+        }
+      ]
+    },
+    {
+      "id": "feed",
+      "text": [
+        "Le lion mange toute la soupe. Puis il vient tout près de vous, et il ferme les yeux.",
+        "— C'est tout ? dites-vous. Il avait juste faim ?",
+        "Oui ! Mais moi, j'ai eu très peur pour vous. C'était formidable !",
+        "— Et qu'est-ce que je fais de lui, maintenant ?",
+        "C'est votre maison. C'est à vous de dire s'il peut rester."
+      ],
+      "english": [
+        "The lion eats all the soup. Then he comes right up to you, and closes his eyes.",
+        "“Is that all?” you say. “He was just hungry?”",
+        "Yes! But I was very scared for you. It was wonderful!",
+        "“And what do I do with him now?”",
+        "It's your house. It's up to you to say if he can stay."
+      ],
+      "choices": [
+        {
+          "english": "Say that he can stay.",
+          "answers": [
+            "Il peut rester.",
+            "Il peut rester ici."
+          ],
+          "to": "end_feed"
+        },
+        {
+          "english": "Say you don't want a lion.",
+          "answers": [
+            "Je ne veux pas de lion.",
+            "Non, je ne veux pas de lion."
+          ],
+          "to": "end_nothing"
+        }
+      ]
+    },
+    {
+      "id": "small",
+      "text": [
+        "Sans lion ? Mais alors, qu'est-ce qui se passe ?",
+        "— Rien. Je mange ma soupe, et il pleut dehors. C'est tout.",
+        "Mais ce n'est pas une histoire !",
+        "— Il faut essayer, Raymond.",
+        "Bon. J'arrête la pluie dans la cuisine. Il n'y a plus de lion dans la cave. Il pleut dehors, vous êtes à la maison, et vous avez une bonne soupe devant vous. Tiens, c'est vrai, on est bien ici.",
+        "Mais il me faut quand même quelque chose. Voilà : on vous appelle au téléphone. C'est votre frère. Il ne vous a pas parlé depuis un an."
+      ],
+      "english": [
+        "Without a lion? But then what happens?",
+        "“Nothing. I eat my soup, and it rains outside. That's all.”",
+        "But that isn't a story!",
+        "“You have to try, Raymond.”",
+        "All right. I stop the rain in the kitchen. There's no lion in the cellar any more. It's raining outside, you're at home, and you have a nice soup in front of you. Well, it's true, it's nice here.",
+        "But I do still need something. There: someone's calling you on the phone. It's your brother. He hasn't spoken to you for a year."
+      ],
+      "choices": [
+        {
+          "english": "Say you're going to talk to him.",
+          "answers": [
+            "Je vais lui parler.",
+            "D'accord, je vais lui parler."
+          ],
+          "to": "end_brother"
+        },
+        {
+          "english": "Say you don't want to talk to him.",
+          "answers": [
+            "Je ne veux pas lui parler.",
+            "Non, je ne veux pas lui parler."
+          ],
+          "to": "end_nothing"
+        }
+      ]
+    },
+    {
+      "id": "end_brother",
+      "text": [
+        "— C'est moi, dit votre frère. Je ne sais pas pourquoi, mais j'ai pensé à toi ce soir.",
+        "Moi, je sais pourquoi, mais je ne dis rien.",
+        "Au début, c'est difficile. Il vous demande pardon, et vous aussi. Puis vous parlez de votre mère, de votre travail, de tout. Une heure après, vous êtes encore au téléphone.",
+        "— Dimanche, je vais voir maman, dit-il. Tu viens avec moi ?",
+        "— D'accord, dites-vous.",
+        "Et c'est la fin. Personne n'a eu peur, et il n'y a même pas de lion. Mais c'est une histoire quand même, non ?"
+      ],
+      "english": [
+        "“It's me,” says your brother. “I don't know why, but I thought of you tonight.”",
+        "I know why, but I don't say anything.",
+        "At first, it's hard. He says he's sorry, and so do you. Then you talk about your mother, your work, everything. An hour later, you're still on the phone.",
+        "“On Sunday I'm going to see Mum,” he says. “Will you come with me?”",
+        "“All right,” you say.",
+        "And that's the end. Nobody was scared, and there isn't even a lion. But it's still a story, isn't it?"
+      ]
+    },
+    {
+      "id": "end_little",
+      "text": [
+        "Vous entrez dans la cave, et vous prenez le petit lion avec vous. Dans la cuisine, il mange toute votre soupe. Puis il ferme les yeux.",
+        "— Il s'appelle comment ? dites-vous.",
+        "Je n'y ai pas pensé.",
+        "— Alors, il s'appelle Raymond.",
+        "Comme moi ? C'est vrai ? Merci. À la gare, personne ne m'a jamais demandé mon nom."
+      ],
+      "english": [
+        "You go into the cellar, and you take the little lion with you. In the kitchen, he eats all your soup. Then he closes his eyes.",
+        "“What's his name?” you say.",
+        "I didn't think of that.",
+        "“Then his name is Raymond.”",
+        "Like me? Really? Thank you. At the station, nobody ever asked me my name."
+      ]
+    },
+    {
+      "id": "end_feed",
+      "text": [
+        "Très bien, il reste. Il passe la nuit dans la cuisine, sous la table.",
+        "Le matin, vous ouvrez les yeux, et il est devant vous.",
+        "— Raymond ! dites-vous. Qu'est-ce qu'il veut ?",
+        "Il veut de la soupe. Il en veut beaucoup. Et après, il veut sortir.",
+        "— Dehors ? Avec moi ?",
+        "Mais oui ! Tout le monde va avoir peur, et moi, je vais tout raconter !"
+      ],
+      "english": [
+        "Very well, he stays. He spends the night in the kitchen, under the table.",
+        "In the morning, you open your eyes, and he's in front of you.",
+        "“Raymond!” you say. “What does he want?”",
+        "He wants soup. He wants a lot of it. And after that, he wants to go out.",
+        "“Outside? With me?”",
+        "Of course! Everyone's going to be scared, and I'm going to tell the whole story!"
+      ]
+    },
+    {
+      "id": "end_soup",
+      "text": [
+        "Nous sommes dans la cuisine, vous et moi. Le lion est dans la cave, et il ne peut pas ouvrir la porte.",
+        "C'est la première fois que je mange de la soupe. C'est chaud ! C'est très bon !",
+        "— Raymond, dites-vous, parlez-moi de la gare.",
+        "La gare ? Mais il n'y a pas de lion à la gare !",
+        "— Ce n'est pas grave.",
+        "Alors, je vous parle d'une femme. Tous les jours, elle attendait son mari à la gare. Il était à la guerre. Et un jour, il est arrivé.",
+        "Vous m'écoutez jusqu'à la fin.",
+        "— Vous voyez, Raymond ? dites-vous. Ça, c'est une histoire."
+      ],
+      "english": [
+        "We're in the kitchen, you and I. The lion's in the cellar, and he can't open the door.",
+        "It's the first time I've eaten soup. It's hot! It's very good!",
+        "“Raymond,” you say, “tell me about the station.”",
+        "The station? But there's no lion at the station!",
+        "“That doesn't matter.”",
+        "So I tell you about a woman. Every day, she waited for her husband at the station. He was at war. And one day, he arrived.",
+        "You listen to me right to the end.",
+        "“You see, Raymond?” you say. “Now that's a story.”"
+      ]
+    },
+    {
+      "id": "end_nothing",
+      "text": [
+        "Vous ne voulez pas ? Vraiment pas ?",
+        "— Non, Raymond. Je veux être tranquille.",
+        "Très bien. Il n'y a plus de lion, et plus personne ne vous parle. Vous allez dormir, et il ne se passe rien.",
+        "Moi, je retourne à la gare. Là-bas, quand je dis que le train va partir, il part.",
+        "Bonne nuit."
+      ],
+      "english": [
+        "You don't want to? Really not?",
+        "“No, Raymond. I want some peace and quiet.”",
+        "Very well. There's no lion any more, and nobody talks to you any more. You go to sleep, and nothing happens.",
+        "As for me, I'm going back to the station. There, when I say the train is about to leave, it leaves.",
+        "Good night."
+      ]
+    }
+  ]
+}

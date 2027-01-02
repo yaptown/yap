@@ -1,0 +1,552 @@
+{
+  "language": "kor",
+  "grams": 400,
+  "choice_grams": 400,
+  "title": "나 안 들어갈래",
+  "title_english": "I Don't Want to Go In",
+  "genre": "family",
+  "names": [
+    "예준"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "유치원"
+      ],
+      "english": "kindergarten"
+    },
+    {
+      "forms": [
+        "들어가",
+        "들어가요",
+        "들어갈래",
+        "들어가자",
+        "들어갈게"
+      ],
+      "english": "go in"
+    },
+    {
+      "forms": [
+        "무서워",
+        "무서워요",
+        "무서워해",
+        "무서워해요",
+        "무서워할까"
+      ],
+      "english": "scared, scary"
+    },
+    {
+      "forms": [
+        "놀아",
+        "놀아요",
+        "놀자",
+        "놀고",
+        "놀 거야",
+        "놀래",
+        "놀까"
+      ],
+      "english": "play"
+    },
+    {
+      "forms": [
+        "갈게",
+        "갈게요",
+        "갈래",
+        "가셔도",
+        "올게",
+        "왔네"
+      ],
+      "english": "I’ll go (올게: I’ll come)"
+    },
+    {
+      "forms": [
+        "있을게",
+        "있을게요",
+        "있을 거야"
+      ],
+      "english": "I’ll stay, I’ll be here"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "예준이는 오늘부터 유치원에 가요. 난 예준이 엄마예요.",
+        "이제 유치원에 다 왔어요. 그런데 예준이가 안 들어가요.",
+        "“엄마, 나 안 들어갈래.”",
+        "난 오늘 일을 해야 해요. 빨리 가야 해요."
+      ],
+      "english": [
+        "Yejun goes to kindergarten from today. I’m Yejun’s mom.",
+        "Now we’ve arrived at the kindergarten. But Yejun won’t go in.",
+        "“Mom, I don’t want to go in.”",
+        "I have to work today. I have to go quickly."
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he isn’t going in.",
+          "answers": [
+            "왜 안 들어가?",
+            "예준아, 왜 안 들어가?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Suggest going in together.",
+          "answers": [
+            "같이 들어가자.",
+            "엄마랑 같이 들어가자.",
+            "우리 같이 들어가자."
+          ],
+          "to": "inside"
+        },
+        {
+          "english": "Tell him OK, let’s go home.",
+          "answers": [
+            "그래, 집에 가자.",
+            "그럼 집에 가자.",
+            "집에 가자."
+          ],
+          "to": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“무서워. 난 여기 아무도 몰라. 엄마도 나랑 같이 있을 거야?”"
+      ],
+      "english": [
+        "“I’m scared. I don’t know anybody here. Are you staying with me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Mom will definitely come back.",
+          "answers": [
+            "엄마가 꼭 다시 올게.",
+            "엄마 꼭 다시 올게.",
+            "엄마가 나중에 꼭 다시 올게."
+          ],
+          "to": "when"
+        },
+        {
+          "english": "Tell him to look at the kid over there.",
+          "answers": [
+            "저기 친구 봐.",
+            "예준아, 저기 친구 봐.",
+            "저기 친구를 봐."
+          ],
+          "to": "friend"
+        }
+      ]
+    },
+    {
+      "id": "when",
+      "text": [
+        "“언제? 지금?”",
+        "“아니, 나중에. 엄마는 먼저 일을 해야 해. 너는 여기서 놀고 있어. 엄마가 꼭 올게.”",
+        "“그럼 나 혼자 놀아? 혼자는 무서워.”"
+      ],
+      "english": [
+        "“When? Now?”",
+        "“No, later. Mom has to work first. You play here. I’ll come, I promise.”",
+        "“So do I play all by myself? It’s scary by myself.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the teacher is here too.",
+          "answers": [
+            "선생님도 있어.",
+            "여기 선생님도 있어.",
+            "선생님도 여기 있어."
+          ],
+          "to": "goodbye"
+        },
+        {
+          "english": "Tell him to look at the kid over there.",
+          "answers": [
+            "저기 친구 봐.",
+            "예준아, 저기 친구 봐.",
+            "저기 친구를 봐."
+          ],
+          "to": "friend"
+        }
+      ]
+    },
+    {
+      "id": "teacher",
+      "text": [
+        "“응! 좋아! 빨리 집에 가자!”",
+        "그런데 선생님이 우리한테 와요. “안녕하세요! 예준아, 안녕! 어디 가?”",
+        "“집에요. 여기는 무서워요.”",
+        "“그래? 근데 저기 봐. 저 친구도 무서워해. 지금 혼자 있어.”"
+      ],
+      "english": [
+        "“Yeah! Great! Let’s go home, quick!”",
+        "But the teacher comes over to us. “Hello! Hi, Yejun! Where are you going?”",
+        "“Home. It’s scary here.”",
+        "“Is it? But look over there. That kid is scared too, and all alone right now.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the teacher that you’re going home today.",
+          "answers": [
+            "오늘은 집에 갈게요.",
+            "선생님, 오늘은 집에 갈게요.",
+            "오늘은 그냥 집에 갈게요."
+          ],
+          "to": "home"
+        },
+        {
+          "english": "Tell Yejun to go and say hi.",
+          "answers": [
+            "가서 ‘안녕’ 해 봐.",
+            "예준아, 가서 ‘안녕’ 해 봐.",
+            "친구한테 ‘안녕’ 해 봐."
+          ],
+          "to": "together"
+        }
+      ]
+    },
+    {
+      "id": "inside",
+      "text": [
+        "우리는 같이 들어가요. 여기는 벌써 친구가 많이 왔어요. 하지만 예준이는 안 놀아요. 그냥 나를 봐요.",
+        "“엄마, 엄마도 계속 여기 있을 거야?”"
+      ],
+      "english": [
+        "We go in together. Lots of kids are here already. But Yejun isn’t playing. He just looks at me.",
+        "“Mom, are you staying here the whole time too?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you have to work.",
+          "answers": [
+            "엄마는 일을 해야 해.",
+            "아니, 엄마는 일을 해야 해."
+          ],
+          "to": "work"
+        },
+        {
+          "english": "Tell him yes, Mom is staying here.",
+          "answers": [
+            "응, 엄마도 여기 있을게.",
+            "응, 엄마 여기 있을게.",
+            "응, 계속 여기 있을게."
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "text": [
+        "“안 돼! 그럼 나도 엄마랑 갈래! 혼자는 무서워!”"
+      ],
+      "english": [
+        "“No! Then I’m going with you! It’s scary by myself!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the teacher is here too.",
+          "answers": [
+            "선생님도 있어.",
+            "여기 선생님도 있어.",
+            "선생님도 여기 있어."
+          ],
+          "to": "goodbye"
+        },
+        {
+          "english": "Tell him to look at the kid over there.",
+          "answers": [
+            "저기 친구 봐.",
+            "예준아, 저기 친구 봐.",
+            "저기 친구를 봐."
+          ],
+          "to": "friend2"
+        }
+      ]
+    },
+    {
+      "id": "friend",
+      "text": [
+        "저기 다른 친구가 있어요. 그 친구도 혼자예요. 그 친구도 안 들어가요.",
+        "“엄마, 저 친구는 왜 혼자 있어?”"
+      ],
+      "english": [
+        "There’s another kid over there. That kid is alone too, and isn’t going in either.",
+        "“Mom, why is that kid all alone?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to go and say hi.",
+          "answers": [
+            "가서 ‘안녕’ 해 봐.",
+            "예준아, 가서 ‘안녕’ 해 봐.",
+            "친구한테 ‘안녕’ 해 봐."
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Suggest going to the teacher.",
+          "answers": [
+            "선생님한테 가자.",
+            "우리 선생님한테 가자.",
+            "예준아, 선생님한테 가자."
+          ],
+          "to": "goodbye2"
+        }
+      ]
+    },
+    {
+      "id": "friend2",
+      "text": [
+        "저기 다른 친구가 있어요. 그 친구도 혼자예요. 그 친구도 안 놀아요.",
+        "“엄마, 저 친구는 왜 혼자 있어?”"
+      ],
+      "english": [
+        "There’s another kid over there. That kid is alone too, and isn’t playing either.",
+        "“Mom, why is that kid all alone?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to go and say hi.",
+          "answers": [
+            "가서 ‘안녕’ 해 봐.",
+            "예준아, 가서 ‘안녕’ 해 봐.",
+            "친구한테 ‘안녕’ 해 봐."
+          ],
+          "to": "together2"
+        },
+        {
+          "english": "Suggest going to the teacher.",
+          "answers": [
+            "선생님한테 가자.",
+            "우리 선생님한테 가자.",
+            "예준아, 선생님한테 가자."
+          ],
+          "to": "goodbye2"
+        }
+      ]
+    },
+    {
+      "id": "goodbye",
+      "text": [
+        "이제 선생님이 우리한테 와요. “예준아, 안녕! 선생님이랑 같이 놀자!”",
+        "“네… 선생님이랑 놀래요.” 하지만 예준이는 아직 나를 봐요. “엄마, 이제 가?”"
+      ],
+      "english": [
+        "Now the teacher comes over to us. “Hi, Yejun! Let’s play together, you and me!”",
+        "“OK… I want to play with you.” But Yejun is still looking at me. “Mom, are you going now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, see you later.",
+          "answers": [
+            "응, 나중에 봐.",
+            "그래, 나중에 봐.",
+            "응, 엄마 이제 가. 나중에 봐."
+          ],
+          "to": "promise"
+        },
+        {
+          "english": "Tell him no, Mom is still here.",
+          "answers": [
+            "아니, 엄마는 아직 여기 있어.",
+            "아니, 아직 여기 있어.",
+            "엄마 아직 여기 있어."
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "goodbye2",
+      "text": [
+        "우리는 선생님한테 가요. 예준이가 먼저 말해요. “선생님, 저 친구는 왜 혼자 있어요?”",
+        "“저 친구도 오늘부터 유치원에 와. 그래서 아직 무서워해. 예준아, 우리 다 같이 놀자!”",
+        "“네, 같이 놀래요.” 하지만 예준이는 아직 나를 봐요. “엄마, 이제 가?”"
+      ],
+      "english": [
+        "We go to the teacher. Yejun speaks first. “Teacher, why is that kid all alone?”",
+        "“That kid is starting kindergarten today too, and is still scared. Yejun, let’s all play together!”",
+        "“OK, I want to play together.” But Yejun is still looking at me. “Mom, are you going now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, see you later.",
+          "answers": [
+            "응, 나중에 봐.",
+            "그래, 나중에 봐.",
+            "응, 엄마 이제 가. 나중에 봐."
+          ],
+          "to": "promise"
+        },
+        {
+          "english": "Tell him no, Mom is still here.",
+          "answers": [
+            "아니, 엄마는 아직 여기 있어.",
+            "아니, 아직 여기 있어.",
+            "엄마 아직 여기 있어."
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "나도 유치원 안에 있어요. 이제 예준이는 친구랑 같이 놀아요. 하지만 계속 나를 봐요.",
+        "“엄마, 아직 있어?”",
+        "“응, 계속 여기 있을게.”",
+        "선생님이 나한테 와요. “예준이는 괜찮아요. 제가 같이 있을게요. 이제 가셔도 괜찮아요.”",
+        "그런데 난 일을 해야 해요."
+      ],
+      "english": [
+        "I’m in the kindergarten too. Now Yejun is playing with another kid. But he keeps looking at me.",
+        "“Mom, are you still here?”",
+        "“Yes, I’ll stay here.”",
+        "The teacher comes over to me. “Yejun is fine. I’ll be with him. It’s OK for you to go now.”",
+        "But I have to work."
+      ],
+      "choices": [
+        {
+          "english": "Tell Yejun that Mom has to go now.",
+          "answers": [
+            "예준아, 엄마 이제 가야 해.",
+            "엄마 이제 가야 해.",
+            "예준아, 엄마는 이제 가야 해."
+          ],
+          "to": "late"
+        },
+        {
+          "english": "Tell the teacher that you’re going to stay here.",
+          "answers": [
+            "전 여기 있을게요.",
+            "저는 계속 여기 있을게요.",
+            "전 그냥 여기 있을게요."
+          ],
+          "to": "allday"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "“그래요? 예준아, 그럼 내일 봐!”",
+        "우리는 집에 왔어요. 예준이는 놀아요. 하지만 나는 일을 해야 해요. 그래서 예준이랑 같이 못 놀아요.",
+        "“엄마, 나 혼자야. 엄마도 같이 놀자.”",
+        "“미안해. 엄마는 아직 일이 있어.”",
+        "“유치원은? 거기는 다들 같이 놀아?”",
+        "“응, 다 같이 놀아.”",
+        "“그럼 나 내일은 들어갈래.”"
+      ],
+      "english": [
+        "“Are you? See you tomorrow, then, Yejun!”",
+        "We’re home. Yejun plays. But I have to work. So I can’t play with Yejun.",
+        "“Mom, I’m all alone. Play with me too.”",
+        "“I’m sorry. Mom still has work.”",
+        "“What about kindergarten? Does everybody play together there?”",
+        "“Yes, they all play together.”",
+        "“Then tomorrow I want to go in.”"
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "예준이가 그 친구한테 가요. “안녕.”",
+        "“안녕… 나 안 들어갈래. 무서워.”",
+        "“너도? 나도 무서워. 그럼 우리 같이 들어갈래?”",
+        "“응, 같이 들어가자!”",
+        "예준이는 이제 안 무서워해요. 친구랑 같이 빨리 들어가요. “예준아, 엄마 이제 갈게!”",
+        "“응, 엄마! 우린 이제 놀 거야!”"
+      ],
+      "english": [
+        "Yejun goes over to the kid. “Hi.”",
+        "“Hi… I don’t want to go in. I’m scared.”",
+        "“You too? I’m scared too. So do you want to go in together?”",
+        "“Yeah, let’s go in together!”",
+        "Yejun isn’t scared any more. He hurries in with the other kid. “Yejun, Mom is going now!”",
+        "“OK, Mom! We’re going to play now!”"
+      ]
+    },
+    {
+      "id": "together2",
+      "text": [
+        "예준이가 그 친구한테 가요. “안녕.”",
+        "“안녕… 난 여기 아무도 몰라. 무서워.”",
+        "“너도? 나도 무서워. 그럼 나랑 같이 놀래?”",
+        "“응, 같이 놀자!”",
+        "이제 예준이는 안 무서워해요. 친구랑 같이 놀고 있어요. “예준아, 엄마 이제 갈게!”",
+        "“응, 엄마! 나중에 봐!”"
+      ],
+      "english": [
+        "Yejun goes over to the kid. “Hi.”",
+        "“Hi… I don’t know anybody here. I’m scared.”",
+        "“You too? I’m scared too. So do you want to play with me?”",
+        "“Yeah, let’s play together!”",
+        "Now Yejun isn’t scared any more. He’s playing with the other kid. “Yejun, Mom is going now!”",
+        "“OK, Mom! See you later!”"
+      ]
+    },
+    {
+      "id": "promise",
+      "text": [
+        "“응… 엄마, 꼭 와!”",
+        "“응, 꼭!”",
+        "난 가서 일을 해요.",
+        "하지만 계속 혼자 말해요. ‘예준이는 지금 잘 놀까? 아직도 무서워할까?’",
+        "이제 난 다시 유치원에 왔어요. 예준이는 선생님이랑, 그리고 친구랑 같이 놀고 있어요.",
+        "“엄마, 진짜 왔네!”",
+        "“응. 이제 집에 가자.”",
+        "“아직 안 돼! 나 더 놀래!”"
+      ],
+      "english": [
+        "“OK… Mom, make sure you come!”",
+        "“Yes, I promise!”",
+        "I go and do my work.",
+        "But I keep saying to myself, ‘Is Yejun playing all right now? Is he still scared?’",
+        "Now I’m back at the kindergarten. Yejun is playing with the teacher, and with another kid.",
+        "“Mom, you really came!”",
+        "“Yes. Let’s go home now.”",
+        "“Not yet! I want to play more!”"
+      ]
+    },
+    {
+      "id": "late",
+      "text": [
+        "“지금? 왜?”",
+        "“엄마는 일을 해야 해. 하지만 나중에 꼭 다시 올게.”",
+        "예준이는 친구를 봐요. “응, 괜찮아. 친구도 있어. 나 이제 안 무서워. 엄마, 꼭 와!”",
+        "예준이는 다시 놀아요. 이제 나를 안 봐요. “선생님, 전 이제 갈게요.”",
+        "난 빨리 일을 해야 해요. 하지만 이제 나도 괜찮아요."
+      ],
+      "english": [
+        "“Now? Why?”",
+        "“Mom has to work. But I’ll definitely come back later.”",
+        "Yejun looks at the other kid. “OK, that’s fine. My friend is here too. I’m not scared now. Mom, make sure you come!”",
+        "Yejun goes back to playing. He isn’t looking at me now. “I’ll go now, ma’am.”",
+        "I have to get to work fast. But now I’m OK too."
+      ]
+    },
+    {
+      "id": "allday",
+      "text": [
+        "난 오늘 일을 못 해요. 계속 유치원에 있어요. 하지만 예준이는 이제 정말 잘 놀아요. 나를 안 봐요.",
+        "그래서 나도 예준이 친구랑 같이 놀아요.",
+        "이제 다들 집에 가야 해요.",
+        "“엄마, 엄마도 내일 유치원에 또 와?”",
+        "“아니, 내일은 안 돼. 엄마는 일을 해야 해.”",
+        "“괜찮아. 나 이제 혼자 들어갈게!”"
+      ],
+      "english": [
+        "I can’t do my work today. I stay at the kindergarten. But Yejun is having a great time now. He doesn’t look at me.",
+        "So I play with Yejun’s friend too.",
+        "Now everybody has to go home.",
+        "“Mom, are you coming to kindergarten again tomorrow too?”",
+        "“No, not tomorrow. Mom has to work.”",
+        "“That’s OK. I’ll go in by myself now!”"
+      ]
+    }
+  ]
+}

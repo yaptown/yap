@@ -1,0 +1,404 @@
+{
+  "language": "fra",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "Le cinquième étage",
+  "title_english": "The Fifth Floor",
+  "genre": "horror",
+  "names": [
+    "Morel"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "étage",
+        "étages"
+      ],
+      "english": "floor (of a building)"
+    },
+    {
+      "forms": [
+        "cinquième"
+      ],
+      "english": "fifth"
+    },
+    {
+      "forms": [
+        "quatre"
+      ],
+      "english": "four"
+    },
+    {
+      "forms": [
+        "ascenseur"
+      ],
+      "english": "lift, elevator"
+    },
+    {
+      "forms": [
+        "rentrer",
+        "rentrez"
+      ],
+      "english": "to go home"
+    },
+    {
+      "forms": [
+        "écrit"
+      ],
+      "english": "written"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Ici, il y a quatre étages. Il n'y a pas de cinquième étage.",
+        "À mon étage, il y a aussi monsieur Morel et sa mère. Hier, monsieur Morel était là. Aujourd'hui, il n'est plus là, et on ne sait pas où il est.",
+        "Ce soir, je suis dans l'ascenseur. Je veux rentrer à la maison.",
+        "Mais l'ascenseur ne va pas à mon étage. Sur la porte, maintenant, c'est écrit : « Cinquième étage »."
+      ],
+      "english": [
+        "There are four floors here. There is no fifth floor.",
+        "On my floor, there are also Mr. Morel and his mother. Yesterday, Mr. Morel was here. Today, he isn't here anymore, and we don't know where he is.",
+        "Tonight, I'm in the lift. I want to go home.",
+        "But the lift doesn't go to my floor. On the door, it now says: “Fifth floor.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask if there's anybody there.",
+          "answers": [
+            "Il y a quelqu'un ?",
+            "Est-ce qu'il y a quelqu'un ?"
+          ],
+          "to": "anyone"
+        },
+        {
+          "english": "Say that you want to leave.",
+          "answers": [
+            "Je veux partir.",
+            "Moi, je veux partir."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "anyone",
+      "text": [
+        "— Oui ! Je suis là ! C'est moi, monsieur Morel !",
+        "C'est vraiment lui. Il est là, à la porte de l'ascenseur, et il n'a pas l'air bien du tout."
+      ],
+      "english": [
+        "“Yes! I'm here! It's me, Mr. Morel!”",
+        "It really is him. He's there, at the door of the lift, and he doesn't look well at all."
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he's here.",
+          "answers": [
+            "Pourquoi vous êtes ici ?",
+            "Pourquoi est-ce que vous êtes ici ?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Ask him what there is here.",
+          "answers": [
+            "Qu'est-ce qu'il y a ici ?",
+            "Il y a quoi, ici ?"
+          ],
+          "to": "what"
+        }
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "— Non ! Pas encore, s'il vous plaît !",
+        "Il y a quelqu'un ici ! C'est monsieur Morel. Il est là, à la porte de l'ascenseur, et il n'a pas l'air bien du tout."
+      ],
+      "english": [
+        "“No! Not yet, please!”",
+        "There's somebody here! It's Mr. Morel. He's there, at the door of the lift, and he doesn't look well at all."
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he's here.",
+          "answers": [
+            "Pourquoi vous êtes ici ?",
+            "Pourquoi est-ce que vous êtes ici ?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Ask him what there is here.",
+          "answers": [
+            "Qu'est-ce qu'il y a ici ?",
+            "Il y a quoi, ici ?"
+          ],
+          "to": "what"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "— Hier, j'étais dans l'ascenseur, comme vous. Et l'ascenseur est venu ici. Quelqu'un était déjà là, un homme. Il m'a dit : « Il faut toujours quelqu'un au cinquième étage. Maintenant, c'est vous. » Et il a pris l'ascenseur sans moi.",
+        "— Et maintenant ?",
+        "— Je ne peux pas partir. Mais si vous êtes ici, moi, je peux rentrer à la maison."
+      ],
+      "english": [
+        "“Yesterday, I was in the lift, like you. And the lift came here. Somebody was already here, a man. He told me: 'There must always be someone on the fifth floor. Now it's you.' And he took the lift without me.”",
+        "“And now?”",
+        "“I can't leave. But if you're here, I can go home.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he can leave.",
+          "answers": [
+            "Vous pouvez partir.",
+            "Vous pouvez y aller."
+          ],
+          "to": "swap"
+        },
+        {
+          "english": "Tell him that you're going to leave together.",
+          "answers": [
+            "On va partir ensemble.",
+            "On va y aller ensemble."
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell him that you're going to leave without him.",
+          "answers": [
+            "Je vais partir sans vous."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "what",
+      "text": [
+        "— Rien. Et il n'y a personne. Mais il y a quelque chose qui me dit toujours : « Tu es à la maison maintenant. »",
+        "— Il faut partir, monsieur !",
+        "— Je ne peux pas. Hier, quelqu'un était ici, un homme. Il m'a dit : « Il faut toujours quelqu'un au cinquième étage. Maintenant, c'est vous. » Et il a pris l'ascenseur sans moi. Mais si vous êtes ici, moi, je peux rentrer à la maison."
+      ],
+      "english": [
+        "“Nothing. And there's nobody. But there's something that always says to me: 'You're home now.'”",
+        "“You have to leave, sir!”",
+        "“I can't. Yesterday, somebody was here, a man. He told me: 'There must always be someone on the fifth floor. Now it's you.' And he took the lift without me. But if you're here, I can go home.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he can leave.",
+          "answers": [
+            "Vous pouvez partir.",
+            "Vous pouvez y aller."
+          ],
+          "to": "swap"
+        },
+        {
+          "english": "Tell him that you're going to leave together.",
+          "answers": [
+            "On va partir ensemble.",
+            "On va y aller ensemble."
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell him that you're going to leave without him.",
+          "answers": [
+            "Je vais partir sans vous."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "— Ensemble ? Mais il faut toujours quelqu'un ici ! Et s'il n'y a plus personne, qu'est-ce qui va se passer ?",
+        "— Je ne sais pas."
+      ],
+      "english": [
+        "“Together? But there must always be someone here! And if there's nobody left, what's going to happen?”",
+        "“I don't know.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you have to leave now, both of you.",
+          "answers": [
+            "Nous devons partir maintenant, tous les deux.",
+            "Il faut partir maintenant, tous les deux."
+          ],
+          "to": "endboth"
+        },
+        {
+          "english": "Tell him that he can leave without you.",
+          "answers": [
+            "Vous pouvez partir sans moi.",
+            "Alors, vous pouvez partir sans moi."
+          ],
+          "to": "swap"
+        }
+      ]
+    },
+    {
+      "id": "swap",
+      "text": [
+        "— Vraiment ? Oh, merci ! Merci beaucoup !",
+        "Maintenant, monsieur Morel est dans l'ascenseur. Et moi, je suis au cinquième étage."
+      ],
+      "english": [
+        "“Really? Oh, thank you! Thank you so much!”",
+        "Now Mr. Morel is in the lift. And I'm on the fifth floor."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he has to be here tomorrow.",
+          "answers": [
+            "Vous devez être ici demain.",
+            "Demain, vous devez être ici."
+          ],
+          "to": "endshift"
+        },
+        {
+          "english": "Tell him to go home quickly.",
+          "answers": [
+            "Rentrez vite à la maison !",
+            "Rentrez à la maison, vite !"
+          ],
+          "to": "endalone"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "— Non ! S'il vous plaît !",
+        "Mais l'ascenseur va vite, et monsieur Morel n'a pas le temps de partir avec moi.",
+        "Maintenant, je suis à la maison. Lui, il est toujours au cinquième étage.",
+        "Ça, c'était hier. Aujourd'hui, il y a quelqu'un avec moi dans l'ascenseur. C'est sa mère.",
+        "— S'il vous plaît, vous savez où il est ? me dit-elle."
+      ],
+      "english": [
+        "“No! Please!”",
+        "But the lift goes fast, and Mr. Morel doesn't have time to leave with me.",
+        "Now I'm home. He's still on the fifth floor.",
+        "That was yesterday. Today, there's someone with me in the lift. It's his mother.",
+        "“Please, do you know where he is?” she says to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that he's on the fifth floor.",
+          "answers": [
+            "Il est au cinquième étage.",
+            "Oui, il est au cinquième étage."
+          ],
+          "to": "endmother"
+        },
+        {
+          "english": "Tell her that you don't know where he is.",
+          "answers": [
+            "Je ne sais pas où il est.",
+            "Non, je ne sais pas où il est."
+          ],
+          "to": "endlie"
+        }
+      ]
+    },
+    {
+      "id": "endboth",
+      "text": [
+        "On est dans l'ascenseur, monsieur Morel et moi. Et l'ascenseur va à mon étage !",
+        "Mais sur la porte, c'est écrit : « Cinquième étage ».",
+        "On va à un autre étage. Sur la porte, c'est encore écrit : « Cinquième étage ».",
+        "Il faut toujours quelqu'un au cinquième étage. Et maintenant, on est deux."
+      ],
+      "english": [
+        "We're in the lift, Mr. Morel and I. And the lift goes to my floor!",
+        "But on the door, it says: “Fifth floor.”",
+        "We go to another floor. On the door, it says again: “Fifth floor.”",
+        "There must always be someone on the fifth floor. And now there are two of us."
+      ]
+    },
+    {
+      "id": "endshift",
+      "text": [
+        "— Demain ? D'accord. À demain !",
+        "Ce soir, il n'y a personne avec moi. Mais il y a quelque chose qui me dit : « Tu es à la maison maintenant. » Et ce n'est pas la maison, ici.",
+        "Ça, c'était hier. Aujourd'hui, l'ascenseur est là, avec monsieur Morel !",
+        "— Rentrez vite à la maison ! me dit-il. Aujourd'hui, c'est moi. Et demain, c'est vous.",
+        "Maintenant, on fait toujours comme ça. Il y a toujours quelqu'un au cinquième étage, mais on peut aussi être à la maison."
+      ],
+      "english": [
+        "“Tomorrow? All right. See you tomorrow!”",
+        "Tonight, there's nobody with me. But there's something that says to me: “You're home now.” And this isn't home.",
+        "That was yesterday. Today, the lift is here, with Mr. Morel!",
+        "“Go home, quickly!” he says to me. “Today, it's me. And tomorrow, it's you.”",
+        "Now we always do it like that. There's always someone on the fifth floor, but we can be at home too."
+      ]
+    },
+    {
+      "id": "endalone",
+      "text": [
+        "— Oui, oui ! Merci !",
+        "Et il n'y a plus d'ascenseur. Il n'y a que moi. Mais il y a quelque chose qui me dit : « Tu es à la maison maintenant. »",
+        "Ça, c'était hier. Et personne n'est venu pour moi, même pas monsieur Morel.",
+        "Mais là, voici l'ascenseur ! Et il y a un homme dans l'ascenseur !",
+        "— Où est-ce que je suis ? me dit l'homme.",
+        "— Au cinquième étage, monsieur. Il faut toujours quelqu'un ici. Et maintenant, c'est vous."
+      ],
+      "english": [
+        "“Yes, yes! Thank you!”",
+        "And there's no more lift. There's only me. But there's something that says to me: “You're home now.”",
+        "That was yesterday. And nobody has come for me, not even Mr. Morel.",
+        "But now, here's the lift! And there's a man in the lift!",
+        "“Where am I?” the man says to me.",
+        "“On the fifth floor, sir. There must always be someone here. And now it's you.”"
+      ]
+    },
+    {
+      "id": "endmother",
+      "text": [
+        "— Mais il n'y a pas de cinquième étage ! me dit sa mère.",
+        "Et là, l'ascenseur ne va pas à notre étage. Il va encore au cinquième étage. Et monsieur Morel est là.",
+        "— Maman ! Je ne peux pas partir. Il faut toujours quelqu'un ici.",
+        "— Alors, maintenant, c'est moi, dit sa mère. Allez, à la maison, tous les deux !",
+        "— Non, maman ! dit monsieur Morel.",
+        "Mais elle est déjà au cinquième étage, et nous, on est dans l'ascenseur.",
+        "Et ce soir, monsieur Morel est à la maison, sans sa mère."
+      ],
+      "english": [
+        "“But there is no fifth floor!” his mother says to me.",
+        "And then the lift doesn't go to our floor. It goes to the fifth floor again. And Mr. Morel is there.",
+        "“Mom! I can't leave. There must always be someone here.”",
+        "“Then now it's me,” says his mother. “Off you go home, both of you!”",
+        "“No, Mom!” says Mr. Morel.",
+        "But she's already on the fifth floor, and we're in the lift.",
+        "And tonight, Mr. Morel is home, without his mother."
+      ]
+    },
+    {
+      "id": "endlie",
+      "text": [
+        "— Merci quand même, me dit sa mère.",
+        "Je sais où il est, mais je n'ai rien dit.",
+        "Ce soir, je suis dans l'ascenseur, sans elle. Et sur la porte, c'est encore écrit : « Cinquième étage ».",
+        "— Vous êtes là pour moi ? me dit monsieur Morel.",
+        "— Non. Je suis là parce que je veux rentrer à la maison.",
+        "Et l'ascenseur va à mon étage, sans monsieur Morel."
+      ],
+      "english": [
+        "“Thank you anyway,” his mother says to me.",
+        "I know where he is, but I didn't say anything.",
+        "Tonight, I'm in the lift, without her. And on the door, it says again: “Fifth floor.”",
+        "“Are you here for me?” Mr. Morel says to me.",
+        "“No. I'm here because I want to go home.”",
+        "And the lift goes to my floor, without Mr. Morel."
+      ]
+    }
+  ]
+}

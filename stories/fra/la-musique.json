@@ -1,0 +1,299 @@
+{
+  "language": "fra",
+  "grams": 300,
+  "choice_grams": 300,
+  "title": "La musique",
+  "title_english": "The Music",
+  "genre": "everyday",
+  "names": [
+    "Dubois"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "musique"
+      ],
+      "english": "music"
+    },
+    {
+      "forms": [
+        "voisin"
+      ],
+      "english": "neighbour"
+    },
+    {
+      "forms": [
+        "dormir"
+      ],
+      "english": "to sleep"
+    },
+    {
+      "forms": [
+        "jouer",
+        "joue",
+        "jouez"
+      ],
+      "english": "to play"
+    },
+    {
+      "forms": [
+        "encore"
+      ],
+      "english": "more, again"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Je veux dormir. Mais mon voisin, monsieur Dubois, joue de la musique.",
+        "Il joue toujours quand je veux dormir. Et il ne joue pas bien.",
+        "Alors, je vais lui dire quelque chose.",
+        "— Oui ? Qu'est-ce qu'il y a ?"
+      ],
+      "english": [
+        "I want to sleep. But my neighbour, Mr. Dubois, is playing music.",
+        "He always plays when I want to sleep. And he doesn't play well.",
+        "So I'm going to say something to him.",
+        "“Yes? What is it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you can't sleep.",
+          "answers": [
+            "Je ne peux pas dormir.",
+            "Je peux pas dormir."
+          ],
+          "to": "sleep"
+        },
+        {
+          "english": "Tell him that he plays well.",
+          "answers": [
+            "Vous jouez bien.",
+            "Vous jouez très bien."
+          ],
+          "to": "flatter"
+        }
+      ]
+    },
+    {
+      "id": "sleep",
+      "text": [
+        "— Vous voulez dormir ? Mais moi, je veux jouer !",
+        "— Maintenant ?",
+        "— Oui, maintenant. C'est bien, la musique, non ?"
+      ],
+      "english": [
+        "“You want to sleep? But I want to play!”",
+        "“Now?”",
+        "“Yes, now. Music is good, isn't it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, but not now.",
+          "answers": [
+            "Oui, mais pas maintenant."
+          ],
+          "to": "notnow"
+        },
+        {
+          "english": "Tell him that he doesn't play well.",
+          "answers": [
+            "Vous ne jouez pas bien.",
+            "Vous jouez pas bien.",
+            "Non, vous ne jouez pas bien."
+          ],
+          "to": "honest"
+        }
+      ]
+    },
+    {
+      "id": "flatter",
+      "text": [
+        "— Vraiment ? Merci beaucoup ! Vous êtes quelqu'un de bien !",
+        "— Je peux jouer pour vous maintenant, si vous voulez."
+      ],
+      "english": [
+        "“Really? Thank you very much! You're a good person!”",
+        "“I can play for you now, if you want.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him all right, to play a little.",
+          "answers": [
+            "D'accord, jouez un peu.",
+            "Oui, jouez un peu."
+          ],
+          "to": "play"
+        },
+        {
+          "english": "Tell him not now, thank you.",
+          "answers": [
+            "Pas maintenant, merci.",
+            "Non merci, pas maintenant."
+          ],
+          "to": "notnow"
+        }
+      ]
+    },
+    {
+      "id": "play",
+      "text": [
+        "Monsieur Dubois joue. Il joue, il joue, et ce n'est pas bien du tout.",
+        "— Alors, c'était comment ?"
+      ],
+      "english": [
+        "Mr. Dubois plays. He plays and plays, and it isn't good at all.",
+        "“So, how was it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it was very good.",
+          "answers": [
+            "C'était très bien.",
+            "Très bien."
+          ],
+          "to": "end_all"
+        },
+        {
+          "english": "Tell him that it wasn't good.",
+          "answers": [
+            "C'était pas bien.",
+            "C'était pas très bien.",
+            "Ce n'est pas bien."
+          ],
+          "to": "honest"
+        }
+      ]
+    },
+    {
+      "id": "notnow",
+      "text": [
+        "— Pas maintenant ? Mais demain, je joue pour mon père ! Il faut que ce soit bien !",
+        "— Et moi, je dois dormir, monsieur.",
+        "— Juste un peu, s'il vous plaît !"
+      ],
+      "english": [
+        "“Not now? But tomorrow, I'm playing for my father! It has to be good!”",
+        "“And I have to sleep, sir.”",
+        "“Just a little, please!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him all right, but just a little.",
+          "answers": [
+            "D'accord, mais juste un peu.",
+            "D'accord, juste un peu."
+          ],
+          "to": "end_little"
+        },
+        {
+          "english": "Tell him no, not tonight.",
+          "answers": [
+            "Non, pas ce soir.",
+            "Pas ce soir.",
+            "Non, pas ce soir, monsieur."
+          ],
+          "to": "end_no"
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "text": [
+        "— Pas bien ? Vraiment ?",
+        "— Vraiment. Moi aussi, je joue de la musique, et je sais que ce n'est pas bien.",
+        "— Mais demain, je joue pour mon père ! Il faut que ce soit bien ! Je dois jouer ce soir."
+      ],
+      "english": [
+        "“Not good? Really?”",
+        "“Really. I play music too, and I know that it isn't good.”",
+        "“But tomorrow, I'm playing for my father! It has to be good! I have to play tonight.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you can play with him.",
+          "answers": [
+            "Je peux jouer avec vous."
+          ],
+          "to": "end_duo"
+        },
+        {
+          "english": "Tell him no, not tonight.",
+          "answers": [
+            "Non, pas ce soir.",
+            "Pas ce soir.",
+            "Non, pas ce soir, monsieur."
+          ],
+          "to": "end_no"
+        }
+      ]
+    },
+    {
+      "id": "end_little",
+      "text": [
+        "— Merci ! Juste un peu, d'accord.",
+        "Monsieur Dubois joue un peu. Et maintenant, il ne joue plus.",
+        "— C'est tout pour ce soir. Merci beaucoup !",
+        "Je suis bien, là. Maintenant, je peux dormir."
+      ],
+      "english": [
+        "“Thank you! Just a little, all right.”",
+        "Mr. Dubois plays a little. And now he isn't playing anymore.",
+        "“That's all for tonight. Thank you very much!”",
+        "I feel good now. Now I can sleep."
+      ]
+    },
+    {
+      "id": "end_no",
+      "text": [
+        "— Alors, demain, je ne joue pas pour mon père. Je ne peux pas.",
+        "Et il ne joue plus.",
+        "Maintenant, je peux dormir. Mais je pense à mon voisin."
+      ],
+      "english": [
+        "“Then tomorrow, I'm not playing for my father. I can't.”",
+        "And he stops playing.",
+        "Now I can sleep. But I'm thinking about my neighbour."
+      ]
+    },
+    {
+      "id": "end_duo",
+      "text": [
+        "— Avec moi ? Oui, s'il vous plaît !",
+        "— Alors, jouez comme moi.",
+        "Je joue, et monsieur Dubois joue avec moi.",
+        "— C'est comme ça ?",
+        "— Oui, comme ça ! C'est bien !",
+        "— Merci ! Demain, je vais jouer comme ça pour mon père.",
+        "Et maintenant, il ne joue plus. Je peux dormir."
+      ],
+      "english": [
+        "“With me? Yes, please!”",
+        "“Then play like me.”",
+        "I play, and Mr. Dubois plays with me.",
+        "“Is it like this?”",
+        "“Yes, like that! That's good!”",
+        "“Thank you! Tomorrow, I'm going to play like that for my father.”",
+        "And now he isn't playing anymore. I can sleep."
+      ]
+    },
+    {
+      "id": "end_all",
+      "text": [
+        "— Merci ! Alors, je vais jouer encore un peu pour vous !",
+        "Et il joue. Il joue, il joue, il joue.",
+        "— Et maintenant ? C'est toujours bien ?",
+        "— Oui, monsieur. Très bien.",
+        "Et moi, je ne peux pas dormir."
+      ],
+      "english": [
+        "“Thank you! Then I'm going to play a little more for you!”",
+        "And he plays. He plays, he plays, he plays.",
+        "“And now? Is it still good?”",
+        "“Yes, sir. Very good.”",
+        "And I can't sleep."
+      ]
+    }
+  ]
+}

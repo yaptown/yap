@@ -1,0 +1,483 @@
+{
+  "language": "jpn",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "メリーさんの電話",
+  "title_english": "Mary on the Phone",
+  "genre": "horror",
+  "names": [
+    "メリー"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "電話"
+      ],
+      "english": "telephone, phone call"
+    },
+    {
+      "forms": [
+        "人形"
+      ],
+      "english": "doll"
+    },
+    {
+      "forms": [
+        "捨てる",
+        "捨てた",
+        "捨てて",
+        "捨てない"
+      ],
+      "english": "to throw away"
+    },
+    {
+      "forms": [
+        "後ろ"
+      ],
+      "english": "behind"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "今日は一人で家にいる。",
+        "電話だ。「私、メリーさん。今、学校にいるの」",
+        "メリー？　それは私の人形の名前だ。",
+        "でも、メリーはもうここにいない。昨日、私が捨てたのだ。今は、新しい人形がある。"
+      ],
+      "english": [
+        "I'm at home alone today.",
+        "The phone rings. “It's me, Mary. I'm at the school now.”",
+        "Mary? That's the name of my doll.",
+        "But Mary isn't here any more. I threw her away yesterday. I have a new doll now."
+      ],
+      "choices": [
+        {
+          "english": "Ask her if she's really the doll.",
+          "answers": [
+            "本当に人形なの？",
+            "本当に私の人形なの？",
+            "本当にメリーなの？"
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Ask her why she's at the school.",
+          "answers": [
+            "どうして学校にいるの？",
+            "なんで学校にいるの？"
+          ],
+          "to": "school"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "「そうだよ。あなたの人形だよ」",
+        "人形から電話が来る？　そんなことがあるのか？",
+        "「どうして私を捨てたの？」"
+      ],
+      "english": [
+        "“That's right. I'm your doll.”",
+        "A phone call from a doll? Can that happen?",
+        "“Why did you throw me away?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you have a new doll.",
+          "answers": [
+            "新しい人形があるから。",
+            "新しい人形があるの。",
+            "今は新しい人形があるから。"
+          ],
+          "to": "new"
+        },
+        {
+          "english": "Tell her that it was a friend who threw her away.",
+          "answers": [
+            "捨てたのは友達だよ。",
+            "友達が捨てたんだよ。"
+          ],
+          "to": "friend"
+        }
+      ]
+    },
+    {
+      "id": "school",
+      "text": [
+        "「あなたが私を学校に捨てたからだよ。今から、あなたの家に帰るの」",
+        "捨てた人形が、私の家に来る？",
+        "「どうして私を捨てたの？」"
+      ],
+      "english": [
+        "“Because you threw me away at the school. I'm going back to your house now.”",
+        "The doll I threw away is coming to my house?",
+        "“Why did you throw me away?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you have a new doll.",
+          "answers": [
+            "新しい人形があるから。",
+            "新しい人形があるの。",
+            "今は新しい人形があるから。"
+          ],
+          "to": "new"
+        },
+        {
+          "english": "Tell her that it was a friend who threw her away.",
+          "answers": [
+            "捨てたのは友達だよ。",
+            "友達が捨てたんだよ。"
+          ],
+          "to": "friend"
+        }
+      ]
+    },
+    {
+      "id": "new",
+      "text": [
+        "「そう……。新しい人形の方がいいの？」",
+        "すぐに、また電話が来る。",
+        "「私、メリーさん。今、あなたの家の前にいるの」"
+      ],
+      "english": [
+        "“I see… You like the new doll better?”",
+        "Right away, another phone call comes.",
+        "“It's me, Mary. I'm in front of your house now.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her what she's going to do.",
+          "answers": [
+            "何をするの？",
+            "どうするの？"
+          ],
+          "to": "want"
+        },
+        {
+          "english": "Ask her if she wants to come into your house.",
+          "answers": [
+            "私の家に入る？",
+            "ここに入る？"
+          ],
+          "to": "in"
+        },
+        {
+          "english": "Tell her that she isn't your doll any more.",
+          "answers": [
+            "もう私の人形じゃないよ。",
+            "メリーはもう私の人形じゃない。"
+          ],
+          "to": "reject"
+        }
+      ]
+    },
+    {
+      "id": "friend",
+      "text": [
+        "「友達が？　友達の家なら、知っているよ。今から行くね」",
+        "でも、友達は何もしていない。捨てたのは私だ。"
+      ],
+      "english": [
+        "“Your friend did? I know your friend's house. I'll go there now.”",
+        "But my friend hasn't done anything. I'm the one who threw her away."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're the one who threw her away.",
+          "answers": [
+            "捨てたのは私だよ。",
+            "私が捨てたの。",
+            "私が捨てたんだよ。"
+          ],
+          "to": "own"
+        },
+        {
+          "english": "Tell her that that's a good idea.",
+          "answers": [
+            "それがいいよ。",
+            "それがいいね。"
+          ],
+          "to": "call"
+        }
+      ]
+    },
+    {
+      "id": "own",
+      "text": [
+        "「そう……。友達じゃない。あなただったのね」",
+        "すぐに、また電話が来る。",
+        "「私、メリーさん。今、あなたの家の前にいるの」"
+      ],
+      "english": [
+        "“I see… It wasn't your friend. It was you.”",
+        "Right away, another phone call comes.",
+        "“It's me, Mary. I'm in front of your house now.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her what she's going to do.",
+          "answers": [
+            "何をするの？",
+            "どうするの？"
+          ],
+          "to": "want"
+        },
+        {
+          "english": "Ask her if she wants to come into your house.",
+          "answers": [
+            "私の家に入る？",
+            "ここに入る？"
+          ],
+          "to": "in"
+        },
+        {
+          "english": "Tell her that she isn't your doll any more.",
+          "answers": [
+            "もう私の人形じゃないよ。",
+            "メリーはもう私の人形じゃない。"
+          ],
+          "to": "reject"
+        }
+      ]
+    },
+    {
+      "id": "call",
+      "text": [
+        "また電話だ。でも、メリーじゃない。友達からだ。",
+        "「ちょっと！　私の家の前に人形がいるの！　『どうして私を捨てたの？』って言うの！　私は何もしていないのに！　どうすればいい？」"
+      ],
+      "english": [
+        "The phone rings again. But it isn't Mary. It's from my friend.",
+        "“Hey! There's a doll in front of my house! She says, ‘Why did you throw me away?’! But I haven't done anything! What should I do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell your friend that it's your doll.",
+          "answers": [
+            "それは私の人形だよ。",
+            "私の人形だよ。",
+            "私の人形なの。"
+          ],
+          "to": "mine"
+        },
+        {
+          "english": "Tell your friend to throw the doll away.",
+          "answers": [
+            "その人形を捨てて。",
+            "人形を捨てて。"
+          ],
+          "to": "cruel"
+        }
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "「自分で捨てたの？　じゃあ、人形にそう言うね」",
+        "すぐに、また電話が来る。",
+        "「私、メリーさん。友達じゃない。捨てたのは、あなただったのね。今、あなたの家の前にいるの」"
+      ],
+      "english": [
+        "“So you threw her away? Then I'll tell the doll that.”",
+        "Right away, another phone call comes.",
+        "“It's me, Mary. It wasn't your friend. You're the one who threw me away. I'm in front of your house now.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her what she's going to do.",
+          "answers": [
+            "何をするの？",
+            "どうするの？"
+          ],
+          "to": "want"
+        },
+        {
+          "english": "Ask her if she wants to come into your house.",
+          "answers": [
+            "私の家に入る？",
+            "ここに入る？"
+          ],
+          "to": "in"
+        },
+        {
+          "english": "Tell her that she isn't your doll any more.",
+          "answers": [
+            "もう私の人形じゃないよ。",
+            "メリーはもう私の人形じゃない。"
+          ],
+          "to": "reject"
+        }
+      ]
+    },
+    {
+      "id": "cruel",
+      "text": [
+        "「いいの？　じゃあ、すぐに捨てるね！」と友達。",
+        "すぐに、また電話が来る。",
+        "「私、メリーさん。あなたが『捨てて』って言ったから、友達が私を捨てたよ」",
+        "「今、あなたの後ろにいるの」"
+      ],
+      "english": [
+        "“Is that OK? Then I'll throw her away right now!” says my friend.",
+        "Right away, another phone call comes.",
+        "“It's me, Mary. Your friend threw me away, because you told her to.”",
+        "“I'm behind you now.”"
+      ],
+      "choices": [
+        {
+          "english": "Look behind you.",
+          "answers": [
+            "後ろを見る。"
+          ],
+          "to": "doll"
+        },
+        {
+          "english": "Tell her that you won't throw her away again.",
+          "answers": [
+            "もう捨てないよ。",
+            "もうメリーを捨てないよ。"
+          ],
+          "to": "keep"
+        }
+      ]
+    },
+    {
+      "id": "want",
+      "text": [
+        "「あなたと一緒にいるの。ずっと、ずっと一緒にいるの」"
+      ],
+      "english": [
+        "“I'm going to be with you. I'm going to be with you for ever and ever.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if she wants to come into your house.",
+          "answers": [
+            "私の家に入る？",
+            "ここに入る？"
+          ],
+          "to": "in"
+        },
+        {
+          "english": "Tell her that she isn't your doll any more.",
+          "answers": [
+            "もう私の人形じゃないよ。",
+            "メリーはもう私の人形じゃない。"
+          ],
+          "to": "reject"
+        }
+      ]
+    },
+    {
+      "id": "reject",
+      "text": [
+        "「そう……」",
+        "すぐに、また電話が来る。",
+        "「私、メリーさん。今、あなたの後ろにいるの」"
+      ],
+      "english": [
+        "“I see…”",
+        "Right away, another phone call comes.",
+        "“It's me, Mary. I'm behind you now.”"
+      ],
+      "choices": [
+        {
+          "english": "Look behind you.",
+          "answers": [
+            "後ろを見る。"
+          ],
+          "to": "doll"
+        },
+        {
+          "english": "Tell her that you won't throw her away again.",
+          "answers": [
+            "もう捨てないよ。",
+            "もうメリーを捨てないよ。"
+          ],
+          "to": "keep"
+        }
+      ]
+    },
+    {
+      "id": "in",
+      "text": [
+        "「いいの？　じゃあ、あなたの家に入るね」",
+        "すぐに、また電話が来る。",
+        "「私、メリーさん。今、あなたの後ろにいるの」"
+      ],
+      "english": [
+        "“May I? Then I'll come into your house.”",
+        "Right away, another phone call comes.",
+        "“It's me, Mary. I'm behind you now.”"
+      ],
+      "choices": [
+        {
+          "english": "Look behind you.",
+          "answers": [
+            "後ろを見る。"
+          ],
+          "to": "home"
+        },
+        {
+          "english": "Tell her that you won't throw her away again.",
+          "answers": [
+            "もう捨てないよ。",
+            "もうメリーを捨てないよ。"
+          ],
+          "to": "keep"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "後ろにメリーがいる。いつものメリーだ。",
+        "「ここがいいの」とメリー。",
+        "今も、メリーはここにいる。だから、もうメリーからの電話はない。",
+        "でも、新しい人形がどこにもない。",
+        "「あの人形？　私が捨てたよ」とメリー。"
+      ],
+      "english": [
+        "Mary is behind me. She's the same Mary as always.",
+        "“I like it here,” says Mary.",
+        "Mary is still here now. So there are no more phone calls from her.",
+        "But my new doll is nowhere to be found.",
+        "“That doll? I threw it away,” says Mary."
+      ]
+    },
+    {
+      "id": "doll",
+      "text": [
+        "後ろにメリーがいる。とても大きなメリーだ。",
+        "いや、そうじゃない。私が、人形になったのだ。",
+        "「今日から、あなたが私の人形だよ」とメリー。",
+        "「新しい人形を買うまでね」"
+      ],
+      "english": [
+        "Mary is behind me. She's a very big Mary.",
+        "No, that's not it. I've turned into a doll.",
+        "“From today, you're my doll,” says Mary.",
+        "“Until I buy a new one.”"
+      ]
+    },
+    {
+      "id": "keep",
+      "text": [
+        "「もう捨てない？　本当に？　じゃあ、ずっと一緒にいるね」",
+        "今、メリーはいつも私の後ろにいる。",
+        "今日は、友達が私の家に来る。",
+        "「友達も、新しい人形も、全部捨てて」とメリー。「あなたには私がいるでしょ？」"
+      ],
+      "english": [
+        "“You won't throw me away again? Really? Then I'll always be with you.”",
+        "Now Mary is always behind me.",
+        "Today a friend is coming to my house.",
+        "“Throw it all away, your friend and your new doll too,” says Mary. “You have me, don't you?”"
+      ]
+    }
+  ]
+}

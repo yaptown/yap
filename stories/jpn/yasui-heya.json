@@ -1,0 +1,577 @@
+{
+  "language": "jpn",
+  "grams": 2500,
+  "choice_grams": 1500,
+  "title": "安い部屋",
+  "title_english": "The Cheap Room",
+  "genre": "black comedy",
+  "names": [
+    "お菊"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "幽霊"
+      ],
+      "english": "ghost"
+    },
+    {
+      "forms": [
+        "家賃"
+      ],
+      "english": "rent"
+    },
+    {
+      "forms": [
+        "皿",
+        "お皿"
+      ],
+      "english": "plate"
+    },
+    {
+      "forms": [
+        "枚",
+        "一枚",
+        "二枚",
+        "三枚",
+        "八枚",
+        "九枚",
+        "十枚"
+      ],
+      "english": "(counter for plates: 一枚 one, 二枚 two, 三枚 three, 八枚 eight, 九枚 nine, 十枚 ten)"
+    },
+    {
+      "forms": [
+        "大家さん"
+      ],
+      "english": "landlord, owner of the house"
+    },
+    {
+      "forms": [
+        "数える",
+        "数えて",
+        "数えない"
+      ],
+      "english": "to count"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "僕の新しい部屋は、駅の近くで、とてもきれいだ。でも、家賃はとても安い。",
+        "「幽霊がいるからですよ」と、大家さんが言う。この家は、大家さんのものだ。大家さんは、僕の部屋の下に住んでいる。「みんな、すぐに出て行くんです。幽霊がいない部屋は、家賃がもっと高いですよ」",
+        "僕はお金がない。だから、高い家賃より、幽霊の方がいい。",
+        "その夜、部屋に知らない女の人が座っていた。とても古い、白い服だ。",
+        "「私はお菊。昔から、ずっとここにいるの。この部屋に住むなら、私の言うことを聞いてね」",
+        "「は、はい」",
+        "「タバコを吸うのはダメ。パーティーもダメ。それから、夜は、私がお皿を数えるからね。その時は、絶対に静かにして」"
+      ],
+      "english": [
+        "My new room is near the station, and very nice. But the rent is very low.",
+        "“That's because there's a ghost,” says the owner. This house belongs to him, and he lives below my room. “Everybody moves out right away. For a room without a ghost, the rent is a lot higher.”",
+        "I have no money. So I'd rather have a ghost than a high rent.",
+        "That night, a woman I didn't know was sitting in my room. Her clothes are very old, and white.",
+        "“I'm Okiku. I've been here since long ago. If you're going to live in this room, do as I say.”",
+        "“Y-yes.”",
+        "“No smoking. No parties either. And at night, I count my plates. When I do, you must be absolutely quiet.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why she counts them.",
+          "answers": [
+            "どうしてですか？",
+            "どうして？",
+            "なんでですか？"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell her that you have work tomorrow.",
+          "answers": [
+            "明日は仕事があります。",
+            "明日は仕事です。",
+            "僕は明日仕事があるんです。"
+          ],
+          "to": "work"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "「昔、私はこの家で仕事をしていたの。ここには、大事な皿が十枚あった。白い皿で、青い花の絵がある、きれいな皿。でも、ある日、一枚なくなった。みんな、私のせいだと言った。それで、この家の男が、私を殺したの」",
+        "「それは、ひどいですね」",
+        "「だから、毎日、皿を数えるの。十枚になると、私の仕事は終わり。やっと自由になって、ここを出て行くの。でも、いつも九枚しかない」"
+      ],
+      "english": [
+        "“Long ago, I worked in this house. There were ten precious plates here. Lovely plates, white, with a picture of a blue flower. But one day, one was gone. Everybody said it was my fault. So the man of this house killed me.”",
+        "“That's terrible.”",
+        "“So every day I count the plates. Once there are ten, my work is over. I'll be free at last, and I'll leave here. But there are always only nine.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask if you can help her.",
+          "answers": [
+            "手伝ってもいいですか？",
+            "僕が手伝ってもいいですか？",
+            "僕も手伝っていいですか？"
+          ],
+          "to": "search"
+        },
+        {
+          "english": "Say that you'll be quiet.",
+          "answers": [
+            "静かにします。",
+            "僕は静かにしています。",
+            "はい、静かにします。"
+          ],
+          "to": "night"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "text": [
+        "「幽霊に仕事の話をするの？　面白い人ね」とお菊さんは言った。「私だって、仕事をしているんだよ。昔、私はこの家で仕事をしていたの。ここには、大事な皿が十枚あった。白い皿で、青い花の絵がある、きれいな皿。でも、ある日、一枚なくなった。みんな、私のせいだと言った。それで、この家の男が、私を殺したの」",
+        "「それは……大変な仕事ですね」",
+        "「だから、毎日、皿を数えるの。十枚になると、私の仕事は終わり。やっと自由になって、ここを出て行くの。でも、いつも九枚しかない」"
+      ],
+      "english": [
+        "“You talk to a ghost about work? You're a funny one,” said Okiku. “I'm working too, you know. Long ago, I worked in this house. There were ten precious plates here. Lovely plates, white, with a picture of a blue flower. But one day, one was gone. Everybody said it was my fault. So the man of this house killed me.”",
+        "“That's… a tough job.”",
+        "“So every day I count the plates. Once there are ten, my work is over. I'll be free at last, and I'll leave here. But there are always only nine.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask if you can help her.",
+          "answers": [
+            "手伝ってもいいですか？",
+            "僕が手伝ってもいいですか？",
+            "僕も手伝っていいですか？"
+          ],
+          "to": "search"
+        },
+        {
+          "english": "Say that you'll be quiet.",
+          "answers": [
+            "静かにします。",
+            "僕は静かにしています。",
+            "はい、静かにします。"
+          ],
+          "to": "night"
+        }
+      ]
+    },
+    {
+      "id": "night",
+      "text": [
+        "しばらくすると、お菊さんは皿を数える。",
+        "「一枚、二枚、三枚……」",
+        "お菊さんは、とても静かに言う。これなら大丈夫だと思った。",
+        "「……八枚、九枚。……ない！　一枚ない！　どこなの？！」",
+        "今度は、声がとても大きい。そして、また「一枚、二枚……」と言う。朝まで、ずっとこれなのか？"
+      ],
+      "english": [
+        "After a while, Okiku counts the plates.",
+        "“One, two, three…”",
+        "Okiku says it very quietly. I thought, this I can live with.",
+        "“…Eight, nine. …It's gone! One's gone! Where is it?!”",
+        "This time her voice is very loud. And then it's “One, two…” all over again. Is it going to be like this all night?"
+      ],
+      "choices": [
+        {
+          "english": "Call out “ten” after she says “nine”.",
+          "answers": [
+            "十枚！",
+            "はい、十枚！",
+            "十枚です！"
+          ],
+          "to": "ten"
+        },
+        {
+          "english": "Ask if you can help her.",
+          "answers": [
+            "手伝ってもいいですか？",
+            "僕が手伝ってもいいですか？",
+            "僕も手伝っていいですか？"
+          ],
+          "to": "search"
+        }
+      ]
+    },
+    {
+      "id": "ten",
+      "text": [
+        "「……八枚、九枚」",
+        "「十枚！」と僕は言った。",
+        "お菊さんは、とても驚いた。",
+        "「十枚？　本当に十枚あるの？　じゃあ、私の仕事はもう終わりなのね？」",
+        "お菊さんは、とても喜んでいる。でも、皿は九枚しかない。"
+      ],
+      "english": [
+        "“…Eight, nine.”",
+        "“Ten!” I said.",
+        "Okiku is astonished.",
+        "“Ten? Are there really ten? Then my work is over now?”",
+        "Okiku is very happy. But there are only nine plates."
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, there are ten.",
+          "answers": [
+            "はい、十枚あります。",
+            "はい、十枚です。",
+            "本当に十枚あります。"
+          ],
+          "to": "gone_lie"
+        },
+        {
+          "english": "Tell her the truth: there are nine.",
+          "answers": [
+            "九枚しかないです。",
+            "九枚です。",
+            "皿は九枚しかないです。"
+          ],
+          "to": "honest"
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "text": [
+        "「そう……」とお菊さんは言った。「嘘は嫌い。でも、すぐに本当のことを言うのは、いいことだね。じゃあ、私の皿を探すのを手伝って」",
+        "次の日、僕は家賃を払うために、大家さんの部屋に行った。大家さんの猫が、とても古い皿で何か食べているところだった。白い皿で、青い花の絵がある。",
+        "お菊さんの皿だ！",
+        "でも、皿が十枚になると、お菊さんはここを出て行くだろう。その時は、僕が高い家賃を払うことになる。"
+      ],
+      "english": [
+        "“I see…” said Okiku. “I don't like lies. But it's good that you tell the truth right away. So then, help me look for my plate.”",
+        "The next day, I went to the owner's room to pay the rent. His cat was eating something from a very old plate. It's white, with a picture of a blue flower.",
+        "It's Okiku's plate!",
+        "But once there are ten plates, Okiku will probably leave here. And then I'll have to pay a high rent."
+      ],
+      "choices": [
+        {
+          "english": "Ask him for the plate.",
+          "answers": [
+            "その皿をください。",
+            "この皿をください。",
+            "お皿をください。"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Go back to your room without the plate.",
+          "answers": [
+            "僕の部屋に戻る。",
+            "部屋に帰る。",
+            "僕は部屋に帰る。"
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "search",
+      "text": [
+        "「本当に？　そんなことを言う人は、初めてだよ」とお菊さんは言った。",
+        "でも、それから朝まで、お菊さんはずっと皿を数えていた。「八枚、九枚……。ない！　一枚ない！」　こんなに声が大きいと、寝るのは無理だ。",
+        "次の日、僕は家賃を払うために、大家さんの部屋に行った。大家さんの猫が、とても古い皿で何か食べているところだった。白い皿で、青い花の絵がある。",
+        "お菊さんの皿だ！",
+        "でも、皿が十枚になると、お菊さんはここを出て行くだろう。その時は、僕が高い家賃を払うことになる。"
+      ],
+      "english": [
+        "“Really? You're the first person who's ever said that,” said Okiku.",
+        "But from then until morning, Okiku went on counting the plates. “Eight, nine… It's gone! One's gone!” With a voice as loud as that, sleeping is impossible.",
+        "The next day, I went to the owner's room to pay the rent. His cat was eating something from a very old plate. It's white, with a picture of a blue flower.",
+        "It's Okiku's plate!",
+        "But once there are ten plates, Okiku will probably leave here. And then I'll have to pay a high rent."
+      ],
+      "choices": [
+        {
+          "english": "Ask him for the plate.",
+          "answers": [
+            "その皿をください。",
+            "この皿をください。",
+            "お皿をください。"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Go back to your room without the plate.",
+          "answers": [
+            "僕の部屋に戻る。",
+            "部屋に帰る。",
+            "僕は部屋に帰る。"
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "「この皿ですか？　昔からこの家にある、古い皿ですよ。どうしてこれが欲しいんですか？」",
+        "いい嘘を考える時間がない。だから、本当のことを言った。",
+        "「幽霊の皿なんです。これがあると、幽霊はここを出て行くんです」",
+        "「それはいいですね！」　大家さんは、喜んで僕に皿をくれた。「やっと、家賃を上げる時が来た！」",
+        "夜、僕は皿を持って、お菊さんを待っていた。"
+      ],
+      "english": [
+        "“This plate? It's an old plate that's always been in this house. Why do you want it?”",
+        "I have no time to think up a good lie. So I told the truth.",
+        "“It's the ghost's plate. If she has this, she'll leave here.”",
+        "“That's wonderful!” The owner gladly gave me the plate. “At last, the time has come to put up the rent!”",
+        "At night, I waited for Okiku with the plate in my hands."
+      ],
+      "choices": [
+        {
+          "english": "Give her the plate.",
+          "answers": [
+            "どうぞ、お皿です。",
+            "はい、お皿です。",
+            "お皿をどうぞ。"
+          ],
+          "to": "gone"
+        },
+        {
+          "english": "Talk to her about the rent first.",
+          "answers": [
+            "家賃の話をする。",
+            "まず、家賃の話をする。",
+            "まず家賃のことを話す。"
+          ],
+          "to": "talk"
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "「お菊さん、皿はここにあります。でも、お菊さんが出て行くと、大家さんは家賃を上げるんです。僕には、そんなお金はありません。だから、僕も出て行くことになるんです」",
+        "「私の皿だ！　……え、家賃？　ここは私の部屋なのに、どうしてあの男にお金を払うの？」とお菊さんは言った。"
+      ],
+      "english": [
+        "“Okiku, I have the plate here. But if you leave, the owner will put up the rent. I don't have that kind of money. So I'll end up having to leave too.”",
+        "“My plate! …Huh, rent? This is my room, so why do you pay that man money?” said Okiku."
+      ],
+      "choices": [
+        {
+          "english": "Ask her to stay here.",
+          "answers": [
+            "ここにいてください。",
+            "ずっとここにいてください。",
+            "お菊さんもここにいてください。"
+          ],
+          "to": "end_stay"
+        },
+        {
+          "english": "Give her the plate anyway.",
+          "answers": [
+            "どうぞ、お皿です。",
+            "でも、お皿をどうぞ。",
+            "はい、お皿です。"
+          ],
+          "to": "gone"
+        }
+      ]
+    },
+    {
+      "id": "gone",
+      "text": [
+        "お菊さんは、すぐに皿を数える。",
+        "「一枚、二枚、三枚……八枚、九枚……十枚！　全部ある！　ありがとう。これで、私の仕事は終わりだね」",
+        "すると、部屋が急に静かになった。お菊さんは、もういない。僕は、朝までゆっくり寝ることにした。",
+        "次の日、大家さんが僕の部屋に来た。",
+        "「昨日の夜は、急に静かになったようですね。幽霊は、まだいますか？」"
+      ],
+      "english": [
+        "Okiku counts the plates right away.",
+        "“One, two, three… eight, nine… ten! They're all here! Thank you. Now my work is over.”",
+        "And the room suddenly went quiet. Okiku is gone. I decided to have a good long sleep until morning.",
+        "The next day, the owner came to my room.",
+        "“It suddenly went quiet last night, didn't it? Is the ghost still here?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that she's gone.",
+          "answers": [
+            "もういません。",
+            "幽霊はもういません。",
+            "いいえ、もういません。"
+          ],
+          "to": "end_rent"
+        },
+        {
+          "english": "Tell him that it was the wrong plate and she's still here.",
+          "answers": [
+            "違う皿でした。まだいます。",
+            "違う皿です。幽霊はまだいます。",
+            "あれは違う皿です。まだいます。"
+          ],
+          "to": "end_count"
+        }
+      ]
+    },
+    {
+      "id": "gone_lie",
+      "text": [
+        "「十枚……。やっと十枚になったんだね。ありがとう。これで、私の仕事は終わりだね」",
+        "すると、部屋が急に静かになった。お菊さんは、もういない。嘘だったのに。僕は、朝までゆっくり寝ることにした。",
+        "次の日、大家さんが僕の部屋に来た。",
+        "「昨日の夜は、急に静かになったようですね。幽霊は、まだいますか？」"
+      ],
+      "english": [
+        "“Ten… There are ten at last. Thank you. Now my work is over.”",
+        "And the room suddenly went quiet. Okiku is gone. Even though it was a lie. I decided to have a good long sleep until morning.",
+        "The next day, the owner came to my room.",
+        "“It suddenly went quiet last night, didn't it? Is the ghost still here?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that she's gone.",
+          "answers": [
+            "もういません。",
+            "幽霊はもういません。",
+            "いいえ、もういません。"
+          ],
+          "to": "end_rent"
+        },
+        {
+          "english": "Tell him that she's still here.",
+          "answers": [
+            "はい、まだいます。",
+            "まだいます。",
+            "幽霊はまだいます。"
+          ],
+          "to": "end_count"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "夜、お菊さんが僕を待っていた。",
+        "「どう？　私の皿がどこにあるか、わかった？」"
+      ],
+      "english": [
+        "At night, Okiku was waiting for me.",
+        "“Well? Did you find out where my plate is?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her no, you don't know.",
+          "answers": [
+            "いいえ、わからないです。",
+            "わからないです。",
+            "まだわからないです。"
+          ],
+          "to": "end_keep"
+        },
+        {
+          "english": "Tell her that it's in the owner's room.",
+          "answers": [
+            "大家さんの部屋にあります。",
+            "大家さんの部屋です。",
+            "皿は大家さんの部屋にあります。"
+          ],
+          "to": "end_cat"
+        }
+      ]
+    },
+    {
+      "id": "end_rent",
+      "text": [
+        "「それはいいですね！」と大家さんは言った。そして、家賃を上げることにした。",
+        "僕には、そんなお金はない。だから、部屋を出ることにした。",
+        "次の部屋は、とても古い。近くに駅もない。でも、家賃はとても安い。",
+        "その夜、部屋に知らない男の人が座っていた。とても古い服だ。",
+        "「俺の帽子を探しているんだが、手伝ってくれるか？」と男の人は言った。"
+      ],
+      "english": [
+        "“That's wonderful!” said the owner. And he decided to put up the rent.",
+        "I don't have that kind of money. So I decided to move out.",
+        "My next room is very old. There's no station nearby. But the rent is very low.",
+        "That night, a man I didn't know was sitting in my room. His clothes are very old.",
+        "“I'm looking for my hat. Will you help me?” said the man."
+      ]
+    },
+    {
+      "id": "end_count",
+      "text": [
+        "「そうですか……。それは残念だ」と大家さんは言った。だから、家賃はまだ安い。",
+        "でも、夜、僕の部屋が静かになると、大家さんは「幽霊はもういない」と思うだろう。だから、夜になると、僕は女の人の声で言う。",
+        "「一枚、二枚、三枚……八枚、九枚……。ない！　一枚ない！」",
+        "朝まで、ずっとこれをする。それから、仕事に行く。とても疲れている。",
+        "今は、僕がこの家の幽霊だ。"
+      ],
+      "english": [
+        "“I see… That's a pity,” said the owner. So the rent is still low.",
+        "But if my room goes quiet at night, the owner will think, “The ghost is gone.” So when night comes, I say, in a woman's voice:",
+        "“One, two, three… eight, nine… It's gone! One's gone!”",
+        "I do this all night until morning. Then I go to work. I'm very tired.",
+        "Now I'm the ghost of this house."
+      ]
+    },
+    {
+      "id": "end_keep",
+      "text": [
+        "「そう……。でも、ありがとう」とお菊さんは言った。",
+        "だから、家賃は今も安い。でも、夜になると、お菊さんは、いつも皿を数える。",
+        "「八枚、九枚……。ない！　一枚ない！　ねえ、私の皿はどこなの？」",
+        "「さあ、どこでしょうね」と僕は言う。",
+        "大家さんの猫は、今日もあの皿で食べている。僕はそれを知っている。でも、お菊さんには言わない。"
+      ],
+      "english": [
+        "“I see… But thank you,” said Okiku.",
+        "So the rent is still low. But when night comes, Okiku always counts her plates.",
+        "“Eight, nine… It's gone! One's gone! Hey, where is my plate?”",
+        "“Who knows where it could be,” I say.",
+        "Today, too, the owner's cat is eating something from that plate. I know that. But I don't tell Okiku."
+      ]
+    },
+    {
+      "id": "end_cat",
+      "text": [
+        "「あの男の部屋？　どうして？」",
+        "「大家さんの猫が、その皿で食べているんです」",
+        "「猫？！　私の大事な皿なのに！　だから、ここにはないのね！」",
+        "お菊さんは、すぐに大家さんの部屋へ行った。すると、大家さんの声が聞こえた。「えっ？！　だ、誰だ？！」",
+        "次の日、大家さんが僕の部屋に来た。とても疲れているようだ。",
+        "「お願いします、あの幽霊を連れて帰ってください！　皿はもう十枚あります。でも、猫が好きだから、ずっと私の部屋にいるつもりだと言うんです！」",
+        "「でも、僕の部屋に猫はいませんよ」と僕は言った。",
+        "今、僕は毎日、朝までゆっくり寝ている。それに、家賃もまだ安い。僕が家賃の話をすると、お菊さんが、「家賃を上げるのはダメ」と、大家さんに言ってくれたのだ。"
+      ],
+      "english": [
+        "“That man's room? Why?”",
+        "“The owner's cat has its meals from it.”",
+        "“A cat?! But it's my precious plate! So that's why it isn't here!”",
+        "Okiku went straight to the owner's room. Then I heard the owner's voice: “Huh?! Wh-who are you?!”",
+        "The next day, the owner came to my room. He looks very tired.",
+        "“Please, take that ghost back! She has ten plates now. But she says she likes the cat, so she's going to stay in my room forever!”",
+        "“But there's no cat in my room,” I said.",
+        "Now I sleep soundly until morning every day. And the rent is still low. When I talked to Okiku about the rent, she told the owner, “You mustn't put it up.”"
+      ]
+    },
+    {
+      "id": "end_stay",
+      "text": [
+        "「でも、皿が十枚あるなら、私の仕事は終わりなの。ここにいてもいいの？」",
+        "「はい。ここは、お菊さんの部屋ですから」と僕は言った。そして、お菊さんに皿を見せる。",
+        "「十枚だ……！　ありがとう。じゃあ、もう少しここにいるね」",
+        "次の日、大家さんが来た。「幽霊は、まだいますか？」",
+        "「いるよ！」とお菊さんが言った。大家さんは、急いで逃げた。",
+        "だから、家賃は今も安い。お菊さんは、もう皿を数えない。でも、寝る前に、いつも僕に十枚全部を見せてくれる。「きれいだよね？」と言うのだ。"
+      ],
+      "english": [
+        "“But if there are ten plates, my work is over. Is it all right for me to stay here?”",
+        "“Yes. This is your room, after all,” I said. And I show Okiku the plate.",
+        "“Ten…! Thank you. Then I'll stay here a little longer.”",
+        "The next day, the owner came. “Is the ghost still here?”",
+        "“I am!” said Okiku. The owner fled in a hurry.",
+        "So the rent is still low. Okiku doesn't count the plates anymore. But before I go to sleep, she always shows me all ten of them. “Aren't they pretty?” she says."
+      ]
+    }
+  ]
+}

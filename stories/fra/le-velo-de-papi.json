@@ -1,0 +1,355 @@
+{
+  "language": "fra",
+  "grams": 400,
+  "choice_grams": 400,
+  "title": "Le vélo de Papi",
+  "title_english": "Grandpa's Bike",
+  "genre": "family",
+  "names": [
+    "Papi",
+    "Lucien"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "vélo"
+      ],
+      "english": "bike"
+    },
+    {
+      "forms": [
+        "peur"
+      ],
+      "english": "fear (avoir peur: to be afraid)"
+    },
+    {
+      "forms": [
+        "tomber",
+        "tombe",
+        "tombé"
+      ],
+      "english": "to fall"
+    },
+    {
+      "forms": [
+        "tenir",
+        "tiens"
+      ],
+      "english": "to hold"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "J'aime beaucoup mon papi. Il est tout le temps avec Lucien. Lucien est un papi aussi, mais pas mon papi !",
+        "Aujourd'hui, Lucien va partir à vélo. Maintenant, Papi a un vélo aussi, et il veut partir avec Lucien.",
+        "— Mais je n'ai jamais fait de vélo, me dit Papi. J'ai peur de tomber !"
+      ],
+      "english": [
+        "I like my grandpa a lot. He's with Lucien all the time. Lucien is a grandpa too, but not my grandpa!",
+        "Today Lucien is going off on his bike. Grandpa has a bike too now, and he wants to go with Lucien.",
+        "“But I've never ridden a bike,” Grandpa says to me. “I'm afraid of falling!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're going to hold him.",
+          "answers": [
+            "Je vais te tenir.",
+            "Je vais te tenir, Papi."
+          ],
+          "to": "hold"
+        },
+        {
+          "english": "Tell him that everyone falls.",
+          "answers": [
+            "Tout le monde tombe.",
+            "Tout le monde tombe, Papi."
+          ],
+          "to": "falls"
+        },
+        {
+          "english": "Tell him that he has to tell Lucien.",
+          "answers": [
+            "Il faut le dire à Lucien.",
+            "Tu dois le dire à Lucien."
+          ],
+          "to": "tell"
+        }
+      ]
+    },
+    {
+      "id": "falls",
+      "text": [
+        "— Toi aussi ?",
+        "— Oui, moi aussi. Et ce n'est rien.",
+        "— Pour toi, ce n'est rien. Mais moi, j'ai encore peur."
+      ],
+      "english": [
+        "“You too?”",
+        "“Yes, me too. And it's nothing.”",
+        "“For you, it's nothing. But I'm still afraid.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're going to hold him.",
+          "answers": [
+            "Je vais te tenir.",
+            "Je vais te tenir, Papi."
+          ],
+          "to": "hold"
+        },
+        {
+          "english": "Tell him that he has to tell Lucien.",
+          "answers": [
+            "Il faut le dire à Lucien.",
+            "Tu dois le dire à Lucien."
+          ],
+          "to": "tell"
+        }
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "— À Lucien ? Oh non ! Il ne sait pas que je n'ai jamais fait de vélo !",
+        "— Et pourquoi tu ne veux pas le dire ?",
+        "— Lucien fait du vélo tout le temps. Il va partir sans moi !"
+      ],
+      "english": [
+        "“Lucien? Oh no! He doesn't know that I've never ridden a bike!”",
+        "“And why don't you want to tell him?”",
+        "“Lucien rides his bike all the time. He's going to go without me!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he has to tell Lucien he's afraid.",
+          "answers": [
+            "Il faut lui dire que tu as peur.",
+            "Tu dois lui dire que tu as peur."
+          ],
+          "to": "end_lucien"
+        },
+        {
+          "english": "Tell him that you're going to hold him.",
+          "answers": [
+            "Je vais te tenir.",
+            "Je vais te tenir, Papi."
+          ],
+          "to": "hold"
+        }
+      ]
+    },
+    {
+      "id": "hold",
+      "text": [
+        "— Tu vas bien me tenir ?",
+        "— Oui, Papi.",
+        "Maintenant, Papi est sur son vélo, et je le tiens. Il a peur, mais il ne tombe pas.",
+        "Tout va bien. Alors, je ne le tiens plus. Et il ne tombe toujours pas !",
+        "— Tu me tiens toujours ? me dit Papi."
+      ],
+      "english": [
+        "“You're really going to hold me?”",
+        "“Yes, Grandpa.”",
+        "Now Grandpa is on his bike, and I'm holding him. He's afraid, but he doesn't fall.",
+        "It's going well. So I stop holding him. And he still doesn't fall!",
+        "“Are you still holding me?” Grandpa says to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you're holding him.",
+          "answers": [
+            "Oui, je te tiens.",
+            "Oui, je te tiens toujours."
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell him no, you're not holding him anymore.",
+          "answers": [
+            "Non, je ne te tiens plus.",
+            "Je ne te tiens plus."
+          ],
+          "to": "fall"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "— D'accord !",
+        "Et il va là-bas, sur son vélo. Moi, je suis encore ici. Et maintenant, il me regarde.",
+        "— Mais… tu es là-bas ! Tu ne me tiens pas !",
+        "— Non, Papi. Tu fais du vélo sans moi !",
+        "— Oh oui ! Je fais du vélo ! Je n'ai plus peur !"
+      ],
+      "english": [
+        "“All right!”",
+        "And he goes over there, on his bike. I'm still here. And now he looks at me.",
+        "“But… you're over there! You're not holding me!”",
+        "“No, Grandpa. You're riding a bike without me!”",
+        "“Oh yes! I'm riding a bike! I'm not afraid anymore!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he can go without you.",
+          "answers": [
+            "Tu peux partir sans moi.",
+            "Tu peux y aller sans moi."
+          ],
+          "to": "end_ride"
+        },
+        {
+          "english": "Tell him that you want to go with them.",
+          "answers": [
+            "Je veux partir avec vous.",
+            "Je veux y aller avec vous."
+          ],
+          "to": "end_three"
+        }
+      ]
+    },
+    {
+      "id": "fall",
+      "text": [
+        "— Quoi ?",
+        "Maintenant, il a trop peur, et il tombe.",
+        "— Papi ! Ça va ?",
+        "— Oui, oui, ça va. Mais je suis tombé !",
+        "— Oui, mais tu as fait du vélo sans moi !"
+      ],
+      "english": [
+        "“What?”",
+        "Now he's too afraid, and he falls.",
+        "“Grandpa! Are you OK?”",
+        "“Yes, yes, I'm OK. But I fell!”",
+        "“Yes, but you rode a bike without me!”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest doing a little more.",
+          "answers": [
+            "Encore un peu ?",
+            "On en fait encore un peu ?"
+          ],
+          "to": "again"
+        },
+        {
+          "english": "Tell him that's all for today.",
+          "answers": [
+            "C'est tout pour aujourd'hui."
+          ],
+          "to": "stop"
+        }
+      ]
+    },
+    {
+      "id": "stop",
+      "text": [
+        "— Et Lucien, alors ? Il va partir sans moi ! Et il ne sait pas que j'ai peur."
+      ],
+      "english": [
+        "“But what about Lucien? He's going to go without me! And he doesn't know that I'm afraid.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he has to tell Lucien he's afraid.",
+          "answers": [
+            "Il faut lui dire que tu as peur.",
+            "Tu dois lui dire que tu as peur."
+          ],
+          "to": "end_lucien"
+        },
+        {
+          "english": "Suggest doing a little more.",
+          "answers": [
+            "Encore un peu ?",
+            "On en fait encore un peu ?"
+          ],
+          "to": "again"
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "text": [
+        "— D'accord. Je suis tombé, et ce n'est rien ! Je veux partir avec Lucien. Alors, je vais le faire sans toi.",
+        "Et il va là-bas, sur son vélo. Je ne le tiens pas du tout, et il ne tombe pas !",
+        "— Regarde ! Je fais du vélo ! Je n'ai plus peur !"
+      ],
+      "english": [
+        "“All right. I fell, and it's nothing! I want to go with Lucien. So I'm going to do it without you.”",
+        "And he goes over there, on his bike. I'm not holding him at all, and he doesn't fall!",
+        "“Look! I'm riding a bike! I'm not afraid anymore!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he can go without you.",
+          "answers": [
+            "Tu peux partir sans moi.",
+            "Tu peux y aller sans moi."
+          ],
+          "to": "end_ride"
+        },
+        {
+          "english": "Tell him that you want to go with them.",
+          "answers": [
+            "Je veux partir avec vous.",
+            "Je veux y aller avec vous."
+          ],
+          "to": "end_three"
+        }
+      ]
+    },
+    {
+      "id": "end_ride",
+      "text": [
+        "Maintenant, Lucien est là, avec son vélo.",
+        "— On peut partir ? dit Lucien.",
+        "— Oui ! dit Papi. À vélo !",
+        "Ils sont là-bas, maintenant, tous les deux à vélo. Et moi, je les regarde."
+      ],
+      "english": [
+        "Now Lucien is here, with his bike.",
+        "“Can we go?” says Lucien.",
+        "“Yes!” says Grandpa. “On our bikes!”",
+        "They're over there now, both of them on their bikes. And I watch them."
+      ]
+    },
+    {
+      "id": "end_three",
+      "text": [
+        "— Avec nous ? Oh oui !",
+        "J'ai un vélo, moi aussi. Alors, on va partir tous ensemble : Papi, Lucien et moi.",
+        "— Tu as peur, toi ? me dit Papi.",
+        "— Non. Et toi ?",
+        "— Non, plus maintenant !"
+      ],
+      "english": [
+        "“With us? Oh yes!”",
+        "I have a bike too. So we're all going to go together: Grandpa, Lucien and me.",
+        "“Are you afraid?” Grandpa says to me.",
+        "“No. Are you?”",
+        "“No, not anymore!”"
+      ]
+    },
+    {
+      "id": "end_lucien",
+      "text": [
+        "— D'accord…",
+        "Maintenant, Lucien est là, avec son vélo.",
+        "— Lucien, dit Papi, j'ai peur. Le vélo, ce n'est pas pour moi.",
+        "— Ce n'est rien ! dit Lucien. Moi, je veux juste être avec toi, avec ou sans vélo.",
+        "Alors, aujourd'hui, ils sont ensemble, sans vélo. Et ils sont très bien comme ça."
+      ],
+      "english": [
+        "“All right…”",
+        "Now Lucien is here, with his bike.",
+        "“Lucien,” says Grandpa, “I'm afraid. Bikes aren't for me.”",
+        "“That's all right!” says Lucien. “I just want to be with you, with or without a bike.”",
+        "So today they're together, without bikes. And they're just fine like that."
+      ]
+    }
+  ]
+}

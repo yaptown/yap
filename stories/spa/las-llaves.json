@@ -1,0 +1,282 @@
+{
+  "language": "spa",
+  "grams": 150,
+  "choice_grams": 150,
+  "title": "¿Dónde está mi llave?",
+  "title_english": "Where's My Key?",
+  "genre": "everyday",
+  "names": [
+    "Camila",
+    "Jorge"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "llave"
+      ],
+      "english": "key"
+    },
+    {
+      "forms": [
+        "salir"
+      ],
+      "english": "to go out"
+    },
+    {
+      "forms": [
+        "tiene",
+        "tienes"
+      ],
+      "english": "has (tienes: you have)"
+    },
+    {
+      "forms": [
+        "vuelve"
+      ],
+      "english": "comes back"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Jorge tiene su llave, Camila tiene su llave y yo tengo mi llave.",
+        "Pero hoy tengo que salir, y mi llave no está.",
+        "—Jorge, ¿dónde está mi llave?",
+        "—No sé. ¿No la tienes tú?"
+      ],
+      "english": [
+        "Jorge has his key, Camila has her key and I have my key.",
+        "But today I have to go out, and my key isn't here.",
+        "“Jorge, where's my key?”",
+        "“I don't know. Don't you have it?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he has it.",
+          "answers": [
+            "¿La tienes tú?",
+            "¿Tú la tienes?"
+          ],
+          "to": "jorge"
+        },
+        {
+          "english": "Tell him that you think Camila has it.",
+          "answers": [
+            "Creo que la tiene Camila.",
+            "Creo que Camila la tiene."
+          ],
+          "to": "camila"
+        }
+      ]
+    },
+    {
+      "id": "jorge",
+      "text": [
+        "—Sí. ¡Aquí hay una llave!",
+        "—No, Jorge. Es tu llave.",
+        "—¿Sí? ¡Pero aquí hay una más!",
+        "—Es la llave de Camila. ¿Por qué no la tiene ella?",
+        "—No sé. Ella ya se fue, y se fue con una llave."
+      ],
+      "english": [
+        "“Yes. Here's a key!”",
+        "“No, Jorge. It's your key.”",
+        "“Is it? But there's one more here!”",
+        "“It's Camila's key. Why doesn't she have it?”",
+        "“I don't know. She already left, and she left with a key.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that then Camila has your key.",
+          "answers": [
+            "Entonces Camila tiene mi llave.",
+            "Entonces ella tiene mi llave."
+          ],
+          "to": "right"
+        },
+        {
+          "english": "Tell him that then Camila left without a key.",
+          "answers": [
+            "Entonces Camila se fue sin llave.",
+            "Entonces ella se fue sin llave."
+          ],
+          "to": "wrong"
+        }
+      ]
+    },
+    {
+      "id": "camila",
+      "text": [
+        "—¿Camila? No. Ella se fue con su llave.",
+        "—Pero aquí hay una llave, y no es mi llave.",
+        "—¡Es la llave de Camila! ¿Por qué no la tiene ella?"
+      ],
+      "english": [
+        "“Camila? No. She left with her key.”",
+        "“But there's a key here, and it's not my key.”",
+        "“It's Camila's key! Why doesn't she have it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that then Camila has your key.",
+          "answers": [
+            "Entonces Camila tiene mi llave.",
+            "Entonces ella tiene mi llave."
+          ],
+          "to": "right"
+        },
+        {
+          "english": "Tell him that then Camila left without a key.",
+          "answers": [
+            "Entonces Camila se fue sin llave.",
+            "Entonces ella se fue sin llave."
+          ],
+          "to": "wrong"
+        }
+      ]
+    },
+    {
+      "id": "right",
+      "text": [
+        "—¡Eso es! ¡Ella tiene tu llave! ¡Qué bien!",
+        "—No, no está bien. Tengo que salir ahora, y ella no está."
+      ],
+      "english": [
+        "“That's it! She has your key! Great!”",
+        "“No, it's not all right. I have to go out now, and she's not here.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're going out with Camila's key.",
+          "answers": [
+            "Voy a salir con la llave de Camila.",
+            "Entonces voy a salir con la llave de Camila."
+          ],
+          "to": "hers"
+        },
+        {
+          "english": "Tell him that you're going out with his key.",
+          "answers": [
+            "Voy a salir con tu llave.",
+            "Entonces voy a salir con tu llave."
+          ],
+          "to": "his"
+        },
+        {
+          "english": "Tell him that you're not going out without your key.",
+          "answers": [
+            "No voy a salir sin mi llave.",
+            "Sin mi llave no voy a salir."
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "wrong",
+      "text": [
+        "—No, no. Camila se fue con una llave. ¡Creo que es tu llave!",
+        "—¿Mi llave? ¡Pero tengo que salir ahora!"
+      ],
+      "english": [
+        "“No, no. Camila left with a key. I think it's your key!”",
+        "“My key? But I have to go out now!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're going out with Camila's key.",
+          "answers": [
+            "Voy a salir con la llave de Camila.",
+            "Entonces voy a salir con la llave de Camila."
+          ],
+          "to": "hers"
+        },
+        {
+          "english": "Tell him that you're going out with his key.",
+          "answers": [
+            "Voy a salir con tu llave.",
+            "Entonces voy a salir con tu llave."
+          ],
+          "to": "his"
+        },
+        {
+          "english": "Tell him that you're not going out without your key.",
+          "answers": [
+            "No voy a salir sin mi llave.",
+            "Sin mi llave no voy a salir."
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "hers",
+      "text": [
+        "—Pero no es tu llave. Es la llave de Camila.",
+        "—Sí, pero Camila tiene mi llave. Así está bien, ¿no?",
+        "—¡Sí! Y yo tengo mi llave. ¡Todo está bien!",
+        "Ahora sí voy a salir. No tengo mi llave, pero tengo una llave."
+      ],
+      "english": [
+        "“But it's not your key. It's Camila's key.”",
+        "“Yes, but Camila has my key. It's fine this way, isn't it?”",
+        "“Yes! And I have my key. Everything's fine!”",
+        "Now I am going out. I don't have my key, but I have a key."
+      ]
+    },
+    {
+      "id": "his",
+      "text": [
+        "—¿Con mi llave? ¿Y yo? ¡Yo también tengo que salir!"
+      ],
+      "english": [
+        "“With my key? What about me? I have to go out too!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him: what about Camila's key?",
+          "answers": [
+            "¿Y la llave de Camila?"
+          ],
+          "to": "circle"
+        },
+        {
+          "english": "Tell him that then you're going out with Camila's key.",
+          "answers": [
+            "Entonces voy a salir con la llave de Camila."
+          ],
+          "to": "hers"
+        }
+      ]
+    },
+    {
+      "id": "circle",
+      "text": [
+        "—¡Eso es! Yo voy a salir con la llave de Camila.",
+        "Así que Camila tiene mi llave, yo tengo la llave de Jorge y Jorge tiene la llave de Camila."
+      ],
+      "english": [
+        "“That's it! I'm going to go out with Camila's key.”",
+        "So Camila has my key, I have Jorge's key and Jorge has Camila's key."
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "—¿Y si Camila no vuelve hoy?",
+        "—Entonces hoy no voy a salir.",
+        "¡Pero Camila sí vuelve! Y vuelve con mi llave.",
+        "—Creo que tengo tu llave.",
+        "—¡Sí, Camila! ¡Ahora sí voy a salir!"
+      ],
+      "english": [
+        "“What if Camila doesn't come back today?”",
+        "“Then I'm not going out today.”",
+        "But Camila does come back! And she comes back with my key.",
+        "“I think I have your key.”",
+        "“Yes, Camila! Now I am going out!”"
+      ]
+    }
+  ]
+}

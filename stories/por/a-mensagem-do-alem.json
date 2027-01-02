@@ -1,0 +1,500 @@
+{
+  "language": "por",
+  "grams": 5000,
+  "choice_grams": 2500,
+  "title": "A mensagem do além",
+  "title_english": "The Message from Beyond",
+  "genre": "con story",
+  "names": [
+    "Zoraide",
+    "Alberto",
+    "Ubatuba"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "médium",
+        "médiuns"
+      ],
+      "english": "medium (someone who talks to the dead)"
+    },
+    {
+      "forms": [
+        "além"
+      ],
+      "english": "the beyond, the afterlife"
+    },
+    {
+      "forms": [
+        "inventar",
+        "inventei",
+        "invento"
+      ],
+      "english": "to make up, to invent"
+    },
+    {
+      "forms": [
+        "areia"
+      ],
+      "english": "sand"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "inicio",
+      "text": [
+        "Eu sou médium. As pessoas vêm à minha casa, e o meu trabalho é escrever cartas do além para elas. Os mortos falam, e a minha mão escreve.",
+        "Mas não é verdade. Os mortos nunca falam comigo. Eu só preciso ver algumas fotos da família da pessoa. Depois, invento tudo.",
+        "O marido da dona Zoraide, Alberto, morreu há dois meses. Ela já veio aqui quatro vezes, e hoje ela está aqui de novo.",
+        "— Hoje eu trouxe dez mil — diz ela, e põe o dinheiro na mesa. — É tudo o que eu tenho. Quero falar com o Alberto todos os dias.",
+        "Eu nunca vi tanto dinheiro."
+      ],
+      "english": [
+        "I’m a medium. People come to my house, and my job is writing letters from the beyond for them. The dead speak, and my hand writes.",
+        "But it isn’t true. The dead never speak to me. I just need to see some photos of the person’s family. Then I make it all up.",
+        "Dona Zoraide’s husband, Alberto, died two months ago. She’s come here four times already, and today she’s here again.",
+        "“Today I’ve brought ten thousand,” she says, and she puts the money on the table. “It’s all I have. I want to talk to Alberto every day.”",
+        "I’ve never seen so much money."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that Alberto is here.",
+          "answers": [
+            "O Alberto está aqui.",
+            "O seu marido está aqui.",
+            "Ele está aqui."
+          ],
+          "to": "escreve"
+        },
+        {
+          "english": "Ask her where this money came from.",
+          "answers": [
+            "De onde veio esse dinheiro?",
+            "De onde saiu esse dinheiro?"
+          ],
+          "to": "dinheiro"
+        }
+      ]
+    },
+    {
+      "id": "dinheiro",
+      "text": [
+        "— Era para uma viagem — diz ela. — O Alberto e eu nunca vimos o mar. A gente queria ir a Ubatuba. Mas ele morreu antes.",
+        "— E a senhora não quer mais ir?",
+        "— Sem ele? Não. Eu só quero falar com o Alberto."
+      ],
+      "english": [
+        "“It was for a trip,” she says. “Alberto and I never saw the sea. We wanted to go to Ubatuba. But he died first.”",
+        "“And you don’t want to go anymore?”",
+        "“Without him? No. I just want to talk to Alberto.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that Alberto is here.",
+          "answers": [
+            "O Alberto está aqui.",
+            "O seu marido está aqui.",
+            "Ele está aqui."
+          ],
+          "to": "escreve"
+        },
+        {
+          "english": "Tell her to keep the money.",
+          "answers": [
+            "Fique com o seu dinheiro.",
+            "A senhora pode ficar com o dinheiro.",
+            "Pode ficar com o seu dinheiro."
+          ],
+          "to": "guarda"
+        }
+      ]
+    },
+    {
+      "id": "guarda",
+      "text": [
+        "— O senhor não quer me ajudar? — diz ela. — Então vou procurar outro médium.",
+        "Eu conheço os outros médiuns da cidade. Nenhum deles é médium de verdade, e eles vão ficar com o dinheiro dela.",
+        "Então acontece uma coisa muito estranha. A minha mão começa a escrever sozinha, e eu não consigo parar.",
+        "“Zoraide, esse homem não é médium, e os outros também não. Não dá o dinheiro da nossa viagem para ninguém. Vai ver o mar por nós dois. Alberto.”",
+        "Eu não inventei isso. Foi o Alberto! Um morto falou comigo de verdade!",
+        "A dona Zoraide ainda não viu a carta.",
+        "— O que ele disse? — pergunta ela."
+      ],
+      "english": [
+        "“You don’t want to help me?” she says. “Then I’ll look for another medium.”",
+        "I know the other mediums in the city. None of them is a real medium, and they’ll take her money.",
+        "Then something very strange happens. My hand starts writing by itself, and I can’t stop.",
+        "“Zoraide, that man isn’t a medium, and neither are the others. Don’t give the money for our trip to anyone. Go and see the sea for the two of us. Alberto.”",
+        "I didn’t make that up. It was Alberto! A dead man has really spoken to me!",
+        "Dona Zoraide hasn’t seen the letter yet.",
+        "“What did he say?” she asks."
+      ],
+      "choices": [
+        {
+          "english": "Tell her she can read it.",
+          "answers": [
+            "Pode ler.",
+            "A senhora pode ler.",
+            "Leia, por favor."
+          ],
+          "to": "le"
+        },
+        {
+          "english": "Tell her only that he's well and loves her.",
+          "answers": [
+            "Ele está bem e ama a senhora.",
+            "O Alberto está bem e ama a senhora."
+          ],
+          "to": "falsa"
+        },
+        {
+          "english": "Ask Alberto if it's really him.",
+          "answers": [
+            "Alberto, é você?",
+            "É você mesmo, Alberto?",
+            "É você, Alberto?"
+          ],
+          "to": "prova"
+        }
+      ]
+    },
+    {
+      "id": "escreve",
+      "text": [
+        "Eu ia escrever que o Alberto está bem e que ama a dona Zoraide. É o que eu sempre faço.",
+        "Então acontece uma coisa muito estranha. A minha mão começa a escrever sozinha, e eu não consigo parar.",
+        "“Zoraide, esse homem não é médium. Não dá o dinheiro da nossa viagem para ele. A gente nunca viu o mar. Vai ver o mar por nós dois. Alberto.”",
+        "Eu não inventei isso. Foi o Alberto! Um morto falou comigo de verdade!",
+        "A dona Zoraide ainda não viu a carta.",
+        "— O que ele disse? — pergunta ela."
+      ],
+      "english": [
+        "I was going to write that Alberto is well and that he loves dona Zoraide. It’s what I always do.",
+        "Then something very strange happens. My hand starts writing by itself, and I can’t stop.",
+        "“Zoraide, that man isn’t a medium. Don’t give him the money for our trip. We never saw the sea. Go and see the sea for the two of us. Alberto.”",
+        "I didn’t make that up. It was Alberto! A dead man has really spoken to me!",
+        "Dona Zoraide hasn’t seen the letter yet.",
+        "“What did he say?” she asks."
+      ],
+      "choices": [
+        {
+          "english": "Tell her she can read it.",
+          "answers": [
+            "Pode ler.",
+            "A senhora pode ler.",
+            "Leia, por favor."
+          ],
+          "to": "le"
+        },
+        {
+          "english": "Tell her only that he's well and loves her.",
+          "answers": [
+            "Ele está bem e ama a senhora.",
+            "O Alberto está bem e ama a senhora."
+          ],
+          "to": "falsa"
+        },
+        {
+          "english": "Ask Alberto if it's really him.",
+          "answers": [
+            "Alberto, é você?",
+            "É você mesmo, Alberto?",
+            "É você, Alberto?"
+          ],
+          "to": "prova"
+        }
+      ]
+    },
+    {
+      "id": "prova",
+      "text": [
+        "A minha mão escreve outra vez: “Sou eu. Pergunta para ela quem quebrou o rádio do pai dela.”",
+        "— Dona Zoraide, quem quebrou o rádio do seu pai? — digo.",
+        "— O rádio? Foi o gato! Mas isso foi há mais de vinte anos. Como o senhor sabe disso?",
+        "E a minha mão escreve: “Não foi o gato. Fui eu.”",
+        "— O Alberto diz que não foi o gato. Foi ele.",
+        "— O Alberto? — Ela começa a rir. — E o meu pai deu o gato para a minha tia!",
+        "Eu não sabia nada desse rádio. É o Alberto mesmo.",
+        "— E a outra carta, a de antes? — pergunta ela. — O que ele disse?"
+      ],
+      "english": [
+        "My hand writes again: “It’s me. Ask her who broke her father’s radio.”",
+        "“Dona Zoraide, who broke your father’s radio?” I say.",
+        "“The radio? It was the cat! But that was more than twenty years ago. How do you know about that?”",
+        "And my hand writes: “It wasn’t the cat. It was me.”",
+        "“Alberto says it wasn’t the cat. It was him.”",
+        "“Alberto?” She starts to laugh. “And my father gave the cat to my aunt!”",
+        "I didn’t know anything about that radio. It really is Alberto.",
+        "“And the other letter, the one from before?” she asks. “What did he say?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her she can read it.",
+          "answers": [
+            "Pode ler.",
+            "A senhora pode ler.",
+            "Leia, por favor."
+          ],
+          "to": "le"
+        },
+        {
+          "english": "Tell her only that he's well and loves her.",
+          "answers": [
+            "Ele está bem e ama a senhora.",
+            "O Alberto está bem e ama a senhora."
+          ],
+          "to": "falsa"
+        }
+      ]
+    },
+    {
+      "id": "le",
+      "text": [
+        "A dona Zoraide lê a carta bem devagar.",
+        "— O Alberto fala assim mesmo — diz ela. — Mas aqui diz que o senhor não é médium.",
+        "— É o que diz.",
+        "— E, se o senhor não é médium, como é que o Alberto falou com o senhor?",
+        "É uma boa pergunta. O dinheiro dela ainda está na mesa."
+      ],
+      "english": [
+        "Dona Zoraide reads the letter very slowly.",
+        "“That’s just how Alberto talks,” she says. “But it says here that you’re not a medium.”",
+        "“That’s what it says.”",
+        "“And if you’re not a medium, how did Alberto talk to you?”",
+        "It’s a good question. Her money is still on the table."
+      ],
+      "choices": [
+        {
+          "english": "Admit it: you're not a real medium.",
+          "answers": [
+            "Eu não sou médium de verdade.",
+            "Não sou médium de verdade.",
+            "É verdade, eu não sou médium."
+          ],
+          "to": "verdade"
+        },
+        {
+          "english": "Tell her that you are a real medium.",
+          "answers": [
+            "Eu sou médium de verdade.",
+            "Eu sou médium, sim."
+          ],
+          "to": "fim_medium"
+        }
+      ]
+    },
+    {
+      "id": "falsa",
+      "text": [
+        "— Ele está bem e ama a senhora — digo.",
+        "— Ele sempre diz isso nas cartas — diz ela. — É estranho. Quando estava vivo, ele nunca falou assim. Mas eu gosto de ouvir.",
+        "Ela pega o dinheiro da mesa e me dá.",
+        "A minha mão escreve outra vez: “Mentira! Esse dinheiro não é seu!”",
+        "A dona Zoraide me pergunta o que ele escreveu agora."
+      ],
+      "english": [
+        "“He’s well, and he loves you,” I say.",
+        "“He always says that in the letters,” she says. “It’s strange. When he was alive, he never talked like that. But I like to hear it.”",
+        "She takes the money from the table and gives it to me.",
+        "My hand writes again: “That’s a lie! That money isn’t yours!”",
+        "Dona Zoraide asks me what he’s written now."
+      ],
+      "choices": [
+        {
+          "english": "Just thank her for the money.",
+          "answers": [
+            "Obrigado pelo dinheiro.",
+            "Muito obrigado.",
+            "Obrigado."
+          ],
+          "to": "fim_fica"
+        },
+        {
+          "english": "Tell her the truth: you're not a real medium.",
+          "answers": [
+            "Eu não sou médium de verdade.",
+            "A verdade é que eu não sou médium.",
+            "Não sou médium de verdade."
+          ],
+          "to": "verdade_f"
+        },
+        {
+          "english": "Tell her to keep her money.",
+          "answers": [
+            "Fique com o seu dinheiro.",
+            "A senhora pode ficar com o dinheiro.",
+            "Pode ficar com o seu dinheiro."
+          ],
+          "to": "fim_outro"
+        }
+      ]
+    },
+    {
+      "id": "verdade",
+      "text": [
+        "— E as outras cartas? — pergunta ela.",
+        "— As outras quatro eu inventei. Vi as fotos da sua família e inventei tudo. Mas hoje o Alberto falou comigo de verdade.",
+        "A dona Zoraide pega o dinheiro da mesa e se levanta.",
+        "— Eu dei dinheiro para o senhor quatro vezes — diz ela. — E era tudo mentira."
+      ],
+      "english": [
+        "“And the other letters?” she asks.",
+        "“The other four I made up. I saw the photos of your family and made it all up. But today Alberto really spoke to me.”",
+        "Dona Zoraide takes the money from the table and stands up.",
+        "“I gave you money four times,” she says. “And it was all lies.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'll give her back all her money.",
+          "answers": [
+            "Vou dar todo o seu dinheiro de volta.",
+            "A senhora vai ter todo o seu dinheiro de volta."
+          ],
+          "to": "fim_mar"
+        },
+        {
+          "english": "Ask Alberto if he wants to say anything else.",
+          "answers": [
+            "Alberto, você quer dizer mais alguma coisa?",
+            "Alberto, quer falar mais alguma coisa?",
+            "Quer dizer mais alguma coisa, Alberto?"
+          ],
+          "to": "fim_comeu"
+        }
+      ]
+    },
+    {
+      "id": "verdade_f",
+      "text": [
+        "E eu dou a carta do Alberto para ela. Ela lê bem devagar.",
+        "— E as outras cartas? — pergunta ela.",
+        "— As outras quatro eu inventei. Vi as fotos da sua família e inventei tudo. Mas hoje o Alberto falou comigo de verdade, e eu não contei para a senhora.",
+        "A dona Zoraide tira o dinheiro da minha mão e se levanta.",
+        "— Eu dei dinheiro para o senhor quatro vezes — diz ela. — E era tudo mentira. Hoje também."
+      ],
+      "english": [
+        "And I give her Alberto’s letter. She reads it very slowly.",
+        "“And the other letters?” she asks.",
+        "“The other four I made up. I saw the photos of your family and made it all up. But today Alberto really spoke to me, and I didn’t tell you.”",
+        "Dona Zoraide takes her money out of my hand and stands up.",
+        "“I gave you money four times,” she says. “And it was all lies. Today too.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'll give her back all her money.",
+          "answers": [
+            "Vou dar todo o seu dinheiro de volta.",
+            "A senhora vai ter todo o seu dinheiro de volta."
+          ],
+          "to": "fim_mar"
+        },
+        {
+          "english": "Ask Alberto if he wants to say anything else.",
+          "answers": [
+            "Alberto, você quer dizer mais alguma coisa?",
+            "Alberto, quer falar mais alguma coisa?",
+            "Quer dizer mais alguma coisa, Alberto?"
+          ],
+          "to": "fim_comeu"
+        }
+      ]
+    },
+    {
+      "id": "fim_mar",
+      "text": [
+        "Eu dou para ela o dinheiro das quatro cartas que inventei. Ela conta duas vezes.",
+        "— O senhor tem carro? — pergunta ela.",
+        "— Tenho.",
+        "— O Alberto queria ver o mar em Ubatuba — diz ela. — Então o senhor vai me levar.",
+        "No domingo, a gente vai no meu carro. A dona Zoraide vai atrás.",
+        "— Na frente vai o Alberto — diz ela.",
+        "Quando a gente chega, ela tira os sapatos e entra na água. Eu fico sentado na areia. E a minha mão começa a escrever na areia, sozinha:",
+        "“Zoraide, que coisa enorme!”"
+      ],
+      "english": [
+        "I give her the money for the four letters I made up. She counts it twice.",
+        "“Do you have a car?” she asks.",
+        "“I do.”",
+        "“Alberto wanted to see the sea in Ubatuba,” she says. “So you’re going to take me.”",
+        "On Sunday, we go in my car. Dona Zoraide sits in the back.",
+        "“Alberto’s sitting in the front,” she says.",
+        "When we arrive, she takes off her shoes and goes into the water. I stay sitting on the sand. And my hand starts writing in the sand, by itself:",
+        "“Zoraide, what an enormous thing!”"
+      ]
+    },
+    {
+      "id": "fim_comeu",
+      "text": [
+        "A minha mão escreve três palavras: “Você já comeu?”",
+        "A dona Zoraide lê e começa a rir.",
+        "— É ele! — diz ela. — Ele me perguntou isso todos os dias da minha vida. Está bem, Alberto. Eu vou comer, e depois vou ver o mar.",
+        "Ela vai embora com o dinheiro e com a carta na mão.",
+        "Depois disso, a minha mão nunca mais escreveu sozinha. E eu não quero mais inventar cartas. Agora o meu trabalho é entregar cartas de verdade.",
+        "Às vezes alguém vem à minha casa e pergunta pelo médium. Eu digo que aqui não tem médium."
+      ],
+      "english": [
+        "My hand writes three words: “Have you eaten?”",
+        "Dona Zoraide reads it and starts to laugh.",
+        "“It’s him!” she says. “He asked me that every day of my life. All right, Alberto. I’m going to eat, and then I’m going to see the sea.”",
+        "She leaves with the money, and with the letter in her hand.",
+        "After that, my hand never wrote by itself again. And I don’t want to make up letters anymore. Now my job is delivering real letters.",
+        "Sometimes somebody comes to my house and asks for the medium. I say there’s no medium here."
+      ]
+    },
+    {
+      "id": "fim_medium",
+      "text": [
+        "— Eu sou médium de verdade — digo. — É que o Alberto não gosta de mim.",
+        "— O Alberto não gosta de ninguém — diz ela. — Mas ele quer que eu veja o mar, e eu vou.",
+        "Ela pega o dinheiro e vai embora feliz. Depois, conta a história para a cidade inteira.",
+        "Agora muita gente vem falar comigo e paga bem. Mas a minha mão nunca mais escreveu sozinha. Eu ainda invento tudo.",
+        "Ontem veio uma mãe que perdeu o filho. Eu escrevi que ele está bem. Ela ficou feliz, e eu tive vergonha."
+      ],
+      "english": [
+        "“I’m a real medium,” I say. “It’s just that Alberto doesn’t like me.”",
+        "“Alberto doesn’t like anybody,” she says. “But he wants me to see the sea, and I’m going.”",
+        "She takes the money and leaves happy. Then she tells the story to the whole city.",
+        "Now a lot of people come to talk to me, and they pay well. But my hand has never written by itself again. I still make everything up.",
+        "Yesterday a mother came who had lost her son. I wrote that he’s well. She was happy, and I was ashamed."
+      ]
+    },
+    {
+      "id": "fim_fica",
+      "text": [
+        "— Obrigado pelo dinheiro — digo. — Por hoje é só.",
+        "A dona Zoraide volta todos os dias, mas a minha mão só escreve uma coisa: “Esse homem não é médium.” Então eu digo que o Alberto está ocupado.",
+        "Quando outra pessoa vem aqui, acontece a mesma coisa. Todos querem o dinheiro de volta. Depois de um mês, só a dona Zoraide ainda vem.",
+        "E, quando eu vou dormir, a minha mão escreve na porta do quarto: “Não é seu!”",
+        "No final, eu dou os dez mil para ela e digo a verdade.",
+        "— Então o Alberto não estava ocupado — diz ela. Ela pega o dinheiro e nunca mais volta. Desde então, o Alberto me deixa em paz."
+      ],
+      "english": [
+        "“Thank you for the money,” I say. “That’s all for today.”",
+        "Dona Zoraide comes back every day, but my hand only writes one thing: “That man isn’t a medium.” So I say that Alberto is busy.",
+        "When another person comes here, the same thing happens. They all want their money back. After a month, only dona Zoraide still comes.",
+        "And when I go to sleep, my hand writes on the bedroom door: “It isn’t yours!”",
+        "In the end, I give her the ten thousand and tell her the truth.",
+        "“So Alberto wasn’t busy,” she says. She takes the money and never comes back. Since then, Alberto has left me in peace."
+      ]
+    },
+    {
+      "id": "fim_outro",
+      "text": [
+        "— Fique com o seu dinheiro — digo. — O Alberto não quer mais falar.",
+        "— Então eu vou procurar outro médium — diz ela.",
+        "Ela pega o dinheiro e vai embora. Eu não contei o que o Alberto escreveu.",
+        "Um dia, a dona Zoraide me vê na rua. Ela parece muito feliz.",
+        "— Encontrei um médium melhor! — diz ela. — Dei os dez mil para ele, e agora o Alberto fala comigo todos os dias. Ele diz que me ama!",
+        "A carta de verdade ainda está na minha casa. E a dona Zoraide nunca viu o mar."
+      ],
+      "english": [
+        "“Keep your money,” I say. “Alberto doesn’t want to talk anymore.”",
+        "“Then I’ll look for another medium,” she says.",
+        "She takes the money and leaves. I didn’t tell her what Alberto wrote.",
+        "One day, dona Zoraide sees me in the street. She seems very happy.",
+        "“I found a better medium!” she says. “I gave him the ten thousand, and now Alberto talks to me every day. He says he loves me!”",
+        "The real letter is still in my house. And dona Zoraide has never seen the sea."
+      ]
+    }
+  ]
+}

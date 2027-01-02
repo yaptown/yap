@@ -1,0 +1,403 @@
+{
+  "language": "deu",
+  "grams": 400,
+  "choice_grams": 400,
+  "title": "Ich will nicht in die Schule!",
+  "title_english": "I Don't Want to Go to School!",
+  "genre": "family",
+  "names": [
+    "Leonie"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Schule"
+      ],
+      "english": "school"
+    },
+    {
+      "forms": [
+        "Schultüte"
+      ],
+      "english": "big paper cone of sweets for the first day of school"
+    },
+    {
+      "forms": [
+        "Süßigkeiten"
+      ],
+      "english": "sweets"
+    },
+    {
+      "forms": [
+        "Kind"
+      ],
+      "english": "child"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Heute muss Leonie in die Schule. Sie war noch nie da.",
+        "Sie hat eine Schultüte, und in der Schultüte sind Süßigkeiten. Die Schultüte ist gut, aber die Schule nicht.",
+        "Alle gehen jetzt in die Schule. Leonie nicht.",
+        "„Ich will nicht in die Schule!“"
+      ],
+      "english": [
+        "Today Leonie has to go to school. She's never been there before.",
+        "She has a school cone, and there are sweets in the cone. The cone is good, but school isn't.",
+        "Everybody is going into the school now. Leonie isn't.",
+        "“I don't want to go to school!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why she doesn't want to.",
+          "answers": [
+            "Warum willst du nicht?",
+            "Warum willst du nicht in die Schule?",
+            "Warum denn nicht?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell her that she has to go to school.",
+          "answers": [
+            "Du musst in die Schule.",
+            "Aber du musst in die Schule.",
+            "Du musst aber in die Schule."
+          ],
+          "to": "must"
+        }
+      ]
+    },
+    {
+      "id": "must",
+      "text": [
+        "„Nein! Ich will nach Hause! Ich will die Süßigkeiten essen. Alle! Jetzt gleich!“"
+      ],
+      "english": [
+        "“No! I want to go home! I want to eat the sweets. All of them! Right now!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her: school now, and then the sweets.",
+          "answers": [
+            "Jetzt Schule, dann Süßigkeiten.",
+            "Jetzt die Schule, und dann die Süßigkeiten."
+          ],
+          "to": "later"
+        },
+        {
+          "english": "Tell her OK, you'll go home.",
+          "answers": [
+            "Gut, wir gehen nach Hause.",
+            "Gut, gehen wir nach Hause."
+          ],
+          "to": "home"
+        },
+        {
+          "english": "Ask her why she doesn't want to go to school.",
+          "answers": [
+            "Warum willst du nicht in die Schule?",
+            "Aber warum willst du nicht in die Schule?"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "„Ich kenne da niemand. Da bin ich allein.“",
+        "Aber hier ist noch ein Kind. Es ist auch allein, und es will auch nicht in die Schule."
+      ],
+      "english": [
+        "“I don't know anybody there. I'll be alone there.”",
+        "But there's another child here. That child is alone too, and doesn't want to go to school either."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that the child is alone too.",
+          "answers": [
+            "Das Kind da ist auch allein.",
+            "Das Kind ist auch allein."
+          ],
+          "to": "kid"
+        },
+        {
+          "english": "Tell her that you'll go with her.",
+          "answers": [
+            "Ich gehe mit dir.",
+            "Ich komme mit dir.",
+            "Ich gehe mit dir in die Schule."
+          ],
+          "to": "with"
+        }
+      ]
+    },
+    {
+      "id": "kid",
+      "text": [
+        "„Ja? Ich gehe mal hin.“",
+        "Und schon ist sie da. „Hallo! Ich bin Leonie. Willst du auch nicht in die Schule?“",
+        "„Nein. Alle haben eine Schultüte. Nur ich habe keine!“",
+        "Leonie kommt wieder zu mir. „Das Kind hat keine Schultüte! Was machen wir denn jetzt?“"
+      ],
+      "english": [
+        "“Really? I'll go over there.”",
+        "And she's already there. “Hello! I'm Leonie. Don't you want to go to school either?”",
+        "“No. Everybody has a school cone. Only I don't have one!”",
+        "Leonie comes back to me. “That child doesn't have a school cone! So what do we do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she has sweets for two.",
+          "answers": [
+            "Du hast Süßigkeiten für zwei.",
+            "Du hast doch Süßigkeiten für zwei."
+          ],
+          "to": "share"
+        },
+        {
+          "english": "Tell her that the two of them should go to school together.",
+          "answers": [
+            "Geht zusammen in die Schule!",
+            "Geht doch zusammen in die Schule."
+          ],
+          "to": "both"
+        }
+      ]
+    },
+    {
+      "id": "share",
+      "text": [
+        "„Für zwei? Ja!“",
+        "Leonie geht mit der Schultüte zurück, und jetzt essen sie zusammen. Dann ist nichts mehr da.",
+        "Und Leonie? „So, jetzt gehen wir in die Schule!“",
+        "Und das Kind? „Gut. Aber nur mit dir!“",
+        "So gehen sie zusammen in die Schule. Leonie ist nicht mehr allein, und das Kind auch nicht."
+      ],
+      "english": [
+        "“For two? Yes!”",
+        "Leonie goes back with the cone, and now they eat together. Then there's nothing left.",
+        "And Leonie? “Right, now we're going to school!”",
+        "And the child? “All right. But only with you!”",
+        "So they go into the school together. Leonie isn't alone anymore, and neither is the child."
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "Leonie geht wieder hin. „Komm mit! Die Schultüte ist für uns zwei.“",
+        "„Für uns zwei? Gut!“",
+        "Und schon sind sie in der Schule. Ich gehe nach Hause, und dann kommt auch Leonie zurück.",
+        "„Leonie, wo ist denn deine Schultüte?“",
+        "„Die habe ich nicht mehr. Das Kind hatte keine, und jetzt hat es eine!“"
+      ],
+      "english": [
+        "Leonie goes over there again. “Come along! The cone is for the two of us.”",
+        "“For the two of us? All right!”",
+        "And just like that they're in the school. I go home, and then Leonie comes back too.",
+        "“Leonie, where's your school cone?”",
+        "“I don't have it anymore. The other child didn't have one, and now they do!”"
+      ]
+    },
+    {
+      "id": "with",
+      "text": [
+        "Wir gehen los, und das Kind kommt einfach mit. Jetzt sind wir in der Schule.",
+        "Das Kind hat keine Schultüte. „Alle haben eine, nur ich nicht!“",
+        "Leonie hat gleich etwas für das Kind. „Du kannst mit mir essen. Hier, das ist für dich!“",
+        "Und dann will sie mir etwas sagen: „Ich bin nicht mehr allein! Und was ist mit dir?“"
+      ],
+      "english": [
+        "We set off, and the child simply comes along. Now we're in the school.",
+        "The child doesn't have a school cone. “Everybody has one, only I don't!”",
+        "Leonie has something for the child right away. “You can eat with me. Here, this is for you!”",
+        "And then she wants to tell me something: “I'm not alone anymore! And what about you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're going home.",
+          "answers": [
+            "Ich gehe nach Hause.",
+            "Ich gehe jetzt nach Hause."
+          ],
+          "to": "go"
+        },
+        {
+          "english": "Tell her that you'd like to be here too.",
+          "answers": [
+            "Ich möchte auch hier sein."
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "go",
+      "text": [
+        "„Gut. Ich habe hier noch viel zu tun!“",
+        "Jetzt bin ich zu Hause. Es ist niemand da, nur ich. Das ist nicht einfach für mich.",
+        "Und dann kommt Leonie nach Hause.",
+        "„Und? Wie war es in der Schule?“",
+        "„Sehr gut! Kann ich morgen wieder hin?“"
+      ],
+      "english": [
+        "“All right. I still have a lot to do here!”",
+        "Now I'm at home. There's nobody here, just me. That isn't easy for me.",
+        "And then Leonie comes home.",
+        "“Well? How was school?”",
+        "“Very good! Can I go again tomorrow?”"
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "„Du? Aber du bist doch kein Kind!“",
+        "„Ich weiß. Aber ohne dich bin ich zu Hause allein.“",
+        "„Ich komme doch bald wieder. Und dann essen wir zusammen Süßigkeiten!“",
+        "„Gut“ … und jetzt muss ich gehen. Leonie ist jetzt gern hier, und ich will nicht nach Hause!"
+      ],
+      "english": [
+        "“You? But you're not a child!”",
+        "“I know. But without you I'm alone at home.”",
+        "“But I'll be back soon. And then we'll eat sweets together!”",
+        "“All right”… and now I have to go. Leonie likes being here now, and I don't want to go home!"
+      ]
+    },
+    {
+      "id": "later",
+      "text": [
+        "„Und dann kann ich sie alle essen? Ich allein?“"
+      ],
+      "english": [
+        "“And then I can eat them all? Just me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, all of them.",
+          "answers": [
+            "Ja, alle.",
+            "Ja, du kannst sie alle essen.",
+            "Ja, du kannst alle essen."
+          ],
+          "to": "deal"
+        },
+        {
+          "english": "Tell her that you'd like some too.",
+          "answers": [
+            "Ich möchte auch ein paar.",
+            "Ich möchte auch ein paar haben."
+          ],
+          "to": "mine"
+        }
+      ]
+    },
+    {
+      "id": "deal",
+      "text": [
+        "„Alle! Dann muss ich jetzt schnell in die Schule!“",
+        "Und dann ist sie wieder zu Hause. Jetzt will sie alle Süßigkeiten essen.",
+        "„Und wie war es in der Schule?“",
+        "„Gut. Gibt es morgen wieder eine Schultüte?“",
+        "„Nein. Aber es gibt morgen wieder Schule.“"
+      ],
+      "english": [
+        "“All of them! Then I have to go to school quickly now!”",
+        "And then she's home again. Now she wants to eat all the sweets.",
+        "“And how was school?”",
+        "“Good. Will there be a school cone again tomorrow?”",
+        "“No. But there'll be school again tomorrow.”"
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "„Du auch? Gut. Aber nur ein paar, und nicht ohne mich!“",
+        "Dann ist Leonie in der Schule, und die Schultüte ist bei mir. Ich möchte so gern schon ein paar Süßigkeiten essen. Aber das geht nicht ohne Leonie!",
+        "Dann kommt sie zurück. „Es war gut! Sind noch alle Süßigkeiten da?“",
+        "„Ja, alle.“",
+        "„Sehr gut. Dann essen wir jetzt zusammen!“"
+      ],
+      "english": [
+        "“You too? All right. But only a few, and not without me!”",
+        "Then Leonie is at school, and the cone is with me. I'd so like to eat a few sweets already. But I can't do that without Leonie!",
+        "Then she comes back. “It was good! Are all the sweets still there?”",
+        "“Yes, all of them.”",
+        "“Very good. Then let's eat together now!”"
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "Jetzt sind wir zu Hause. Leonie kann jetzt alle Süßigkeiten essen. Dann ist nichts mehr da.",
+        "„Oh … mir geht es nicht gut.“",
+        "„Das war zu viel, Leonie.“",
+        "„Ja. Und was machen wir jetzt?“"
+      ],
+      "english": [
+        "Now we're at home. Leonie can eat all the sweets now. Then there's nothing left.",
+        "“Oh… I don't feel well.”",
+        "“That was too much, Leonie.”",
+        "“Yes. And what do we do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'll go to school tomorrow.",
+          "answers": [
+            "Morgen gehen wir in die Schule.",
+            "Wir gehen morgen in die Schule."
+          ],
+          "to": "tomorrow"
+        },
+        {
+          "english": "Tell her that you're going to school now.",
+          "answers": [
+            "Wir gehen jetzt in die Schule.",
+            "Jetzt gehen wir in die Schule."
+          ],
+          "to": "back"
+        }
+      ]
+    },
+    {
+      "id": "tomorrow",
+      "text": [
+        "Und dann ist es Morgen. Wir sind wieder an der Schule, und Leonie hat keine Schultüte mehr.",
+        "„Gibt es in der Schule auch Süßigkeiten?“",
+        "„Nein, ich glaube nicht.“",
+        "„Das ist gut. Ich will nie wieder Süßigkeiten!“",
+        "Und dann geht Leonie einfach in die Schule."
+      ],
+      "english": [
+        "And then it's morning. We're at the school again, and Leonie doesn't have a cone anymore.",
+        "“Are there sweets at school too?”",
+        "“No, I don't think so.”",
+        "“That's good. I never want sweets again!”",
+        "And then Leonie simply goes to school."
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "„Jetzt? Aber mir geht es nicht gut!“",
+        "„Das wird schon wieder. Komm!“",
+        "Und dann sind wir in der Schule. Da kommt ein Kind zu uns.",
+        "„Hallo! Was ist denn mit dir?“",
+        "„Mir geht es nicht gut. Ich hatte Süßigkeiten, und jetzt habe ich keine mehr.“",
+        "„Ich habe auch keine mehr. Und mir geht es auch nicht gut!“",
+        "Jetzt sind sie zusammen in der Schule, und bald geht es ihnen wieder gut."
+      ],
+      "english": [
+        "“Now? But I don't feel well!”",
+        "“You'll be all right. Come on!”",
+        "And then we're in the school. A child comes over to us.",
+        "“Hello! What's the matter with you?”",
+        "“I don't feel well. I had sweets, and now I don't have any left.”",
+        "“I don't have any left either. And I don't feel well either!”",
+        "Now they're at school together, and soon they feel fine again."
+      ]
+    }
+  ]
+}

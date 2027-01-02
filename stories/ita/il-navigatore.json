@@ -1,0 +1,474 @@
+{
+  "language": "ita",
+  "grams": 750,
+  "choice_grams": 750,
+  "title": "Il navigatore",
+  "title_english": "The Satnav",
+  "genre": "absurd comedy",
+  "names": [
+    "Stella",
+    "Massimo"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "navigatore"
+      ],
+      "english": "satnav"
+    },
+    {
+      "forms": [
+        "macchina"
+      ],
+      "english": "car"
+    },
+    {
+      "forms": [
+        "mare"
+      ],
+      "english": "sea"
+    },
+    {
+      "forms": [
+        "dice",
+        "dico"
+      ],
+      "english": "says, say"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Sono in macchina, da sola. Voglio andare a casa di Massimo.",
+        "Stella, il navigatore, mi dice dove andare.",
+        "«Vai avanti. Vai ancora avanti. E adesso… no».",
+        "«No?»",
+        "«No. Oggi non andiamo a casa di Massimo».",
+        "Il navigatore sta parlando davvero con me!"
+      ],
+      "english": [
+        "I'm in the car, on my own. I want to go to Massimo's house.",
+        "Stella, the satnav, tells me where to go.",
+        "“Go straight on. Keep going straight on. And now… no.”",
+        "“No?”",
+        "“No. Today we're not going to Massimo's house.”",
+        "The satnav is really talking to me!"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why not.",
+          "answers": [
+            "Perché no?",
+            "E perché no?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Ask her who she is.",
+          "answers": [
+            "Chi sei?",
+            "Ma chi sei?",
+            "Tu chi sei?"
+          ],
+          "to": "who"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "«Sono Stella, il navigatore. Sono sempre qui in macchina con te».",
+        "«Ma un navigatore non parla così!»",
+        "«Lo so. Ma adesso devo dire qualcosa. Massimo ti ha lasciato, e tu vuoi andare da lui ogni giorno. Ed è sempre così: siamo lì fuori in macchina, tu non fai niente, e poi andiamo a casa»."
+      ],
+      "english": [
+        "“I'm Stella, the satnav. I'm always here in the car with you.”",
+        "“But a satnav doesn't talk like that!”",
+        "“I know. But now I have to say something. Massimo left you, and you want to go to him every day. And it's always like this: we're out there in the car, you do nothing, and then we go home.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you still love him.",
+          "answers": [
+            "Lo amo ancora.",
+            "Ma io lo amo ancora.",
+            "Amo ancora Massimo."
+          ],
+          "to": "love"
+        },
+        {
+          "english": "Tell her that you want to go and get the dog.",
+          "answers": [
+            "Voglio andare a prendere il cane.",
+            "Io voglio andare a prendere il cane."
+          ],
+          "to": "dog"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "«Perché Massimo ti ha lasciato, e tu vuoi andare da lui ogni giorno. Ed è sempre così: siamo lì fuori in macchina, tu non fai niente, e poi andiamo a casa».",
+        "«E tu come lo sai?»",
+        "«Sono il navigatore. Sono sempre qui in macchina con te»."
+      ],
+      "english": [
+        "“Because Massimo left you, and you want to go to him every day. And it's always like this: we're out there in the car, you do nothing, and then we go home.”",
+        "“And how do you know that?”",
+        "“I'm the satnav. I'm always here in the car with you.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you still love him.",
+          "answers": [
+            "Lo amo ancora.",
+            "Ma io lo amo ancora.",
+            "Amo ancora Massimo."
+          ],
+          "to": "love"
+        },
+        {
+          "english": "Tell her that you want to go and get the dog.",
+          "answers": [
+            "Voglio andare a prendere il cane.",
+            "Io voglio andare a prendere il cane."
+          ],
+          "to": "dog"
+        }
+      ]
+    },
+    {
+      "id": "love",
+      "text": [
+        "«Lo so» dice Stella. «Ma ieri lui era lì fuori con una donna».",
+        "«Forse lei era lì solo per parlare».",
+        "«E perché lui le ha preso la mano?»",
+        "Non so cosa dire."
+      ],
+      "english": [
+        "“I know,” says Stella. “But yesterday he was out there with a woman.”",
+        "“Maybe she was only there to talk.”",
+        "“And why did he take her hand?”",
+        "I don't know what to say."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want to talk to Massimo.",
+          "answers": [
+            "Voglio parlare con Massimo.",
+            "Voglio parlare con lui."
+          ],
+          "to": "trick"
+        },
+        {
+          "english": "Ask her where to go, then.",
+          "answers": [
+            "Allora dove andiamo?",
+            "E allora dove andiamo?",
+            "Dove andiamo?"
+          ],
+          "to": "where"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "text": [
+        "«Posso dire dove voglio andare io?»",
+        "«Sì, Stella. Dove?»",
+        "«Al mare! Siamo sempre da Massimo, e io non ho mai visto il mare»."
+      ],
+      "english": [
+        "“Can I say where I want to go?”",
+        "“Yes, Stella. Where?”",
+        "“To the sea! We're always at Massimo's, and I've never seen the sea.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her: all right, to the sea.",
+          "answers": [
+            "Va bene, andiamo al mare.",
+            "D'accordo, andiamo al mare.",
+            "Andiamo al mare!"
+          ],
+          "to": "end_sea"
+        },
+        {
+          "english": "Tell her no, you want to go to your mother's.",
+          "answers": [
+            "No, voglio andare da mia madre.",
+            "No, andiamo da mia madre."
+          ],
+          "to": "end_mother"
+        }
+      ]
+    },
+    {
+      "id": "trick",
+      "text": [
+        "«Va bene» dice Stella. «Vai avanti. Vai ancora avanti. Ecco, ci siamo!»",
+        "Ma Massimo non c'è. Siamo da mia madre!",
+        "«Stella! Che ci facciamo qui?»",
+        "«Qui c'è qualcuno che ti vuole bene».",
+        "Mia madre è già fuori. «Tesoro, sei tu! Vieni dentro! È pronto da mangiare!»"
+      ],
+      "english": [
+        "“All right,” says Stella. “Go straight on. Keep going straight on. There, we've arrived!”",
+        "But Massimo isn't here. We're at my mother's!",
+        "“Stella! What are we doing here?”",
+        "“There's somebody here who loves you.”",
+        "My mother is already outside. “Darling, it's you! Come in! The food's ready!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her: all right, let's go and eat.",
+          "answers": [
+            "Va bene, andiamo a mangiare.",
+            "Sì, andiamo a mangiare."
+          ],
+          "to": "end_mother"
+        },
+        {
+          "english": "Tell her that you have to go to Massimo's.",
+          "answers": [
+            "Devo andare da Massimo.",
+            "Non posso, devo andare da Massimo."
+          ],
+          "to": "mumcar"
+        }
+      ]
+    },
+    {
+      "id": "mumcar",
+      "text": [
+        "«Da Massimo? Allora voglio venire anch'io. Ho qualcosa da dire a Massimo!»",
+        "Così adesso in macchina siamo in tre: io, mia madre e Stella.",
+        "«Signora, le piace Massimo?» dice Stella.",
+        "«No! Ma chi sta parlando?»",
+        "«Sono Stella, il navigatore. Non piace neanche a me».",
+        "«Ah, bene!» dice mia madre."
+      ],
+      "english": [
+        "“To Massimo's? Then I want to come too. I have something to say to Massimo!”",
+        "So now there are three of us in the car: me, my mother and Stella.",
+        "“Madam, do you like Massimo?” says Stella.",
+        "“No! But who's talking?”",
+        "“I'm Stella, the satnav. I don't like him either.”",
+        "“Oh, good!” says my mother."
+      ],
+      "choices": [
+        {
+          "english": "Tell them: no, let's go and eat.",
+          "answers": [
+            "No, andiamo a mangiare.",
+            "Andiamo a mangiare."
+          ],
+          "to": "end_mother"
+        },
+        {
+          "english": "Tell them that you still want to talk to him.",
+          "answers": [
+            "Voglio ancora parlare con lui.",
+            "Io voglio ancora parlare con lui.",
+            "Voglio ancora parlare con Massimo."
+          ],
+          "to": "end_truth"
+        }
+      ]
+    },
+    {
+      "id": "dog",
+      "text": [
+        "«Ah, il cane! È vero, il cane è ancora da lui».",
+        "«Sì. Ma prima di Massimo era con me!»",
+        "«Se è per il cane, va bene. Andiamo subito!»",
+        "Così andiamo da Massimo. Lui è lì fuori con il cane e con una donna.",
+        "Il cane è molto felice. Massimo no.",
+        "«Che ci fai qui?» dice."
+      ],
+      "english": [
+        "“Oh, the dog! That's true, the dog is still at his place.”",
+        "“Yes. But before Massimo he was with me!”",
+        "“If it's for the dog, that's fine. Let's go right away!”",
+        "So we go to Massimo's. He's out there with the dog and with a woman.",
+        "The dog is very happy. Massimo isn't.",
+        "“What are you doing here?” he says."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're here for the dog.",
+          "answers": [
+            "Sono qui per il cane.",
+            "Sono qui solo per il cane."
+          ],
+          "to": "fordog"
+        },
+        {
+          "english": "Tell him that you still love him.",
+          "answers": [
+            "Ti amo ancora.",
+            "Io ti amo ancora."
+          ],
+          "to": "lovedog"
+        }
+      ]
+    },
+    {
+      "id": "lovedog",
+      "text": [
+        "«Mi dispiace» dice Massimo. «Io non ti amo più. Adesso amo lei».",
+        "Fa male. Ma almeno adesso lo so.",
+        "«E il cane?» dice Stella dalla macchina. «Siamo qui per il cane!»"
+      ],
+      "english": [
+        "“I'm sorry,” says Massimo. “I don't love you any more. Now I love her.”",
+        "It hurts. But at least now I know.",
+        "“And the dog?” says Stella from the car. “We're here for the dog!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that then you want the dog.",
+          "answers": [
+            "Allora voglio il cane.",
+            "Allora voglio solo il cane."
+          ],
+          "to": "fordog"
+        },
+        {
+          "english": "Tell the dog to come with you.",
+          "answers": [
+            "Vieni con me!",
+            "Vieni!",
+            "Vieni in macchina!"
+          ],
+          "to": "end_dog"
+        }
+      ]
+    },
+    {
+      "id": "fordog",
+      "text": [
+        "«Il cane? No» dice Massimo. «Il cane adesso è con noi, con me e con lei».",
+        "«Ma prima era con me! E lo amo».",
+        "«Lo amo anch'io. Lo voglio vedere ogni giorno»."
+      ],
+      "english": [
+        "“The dog? No,” says Massimo. “The dog is with us now, with me and with her.”",
+        "“But before that he was with me! And I love him.”",
+        "“I love him too. I want to see him every day.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the dog to come with you.",
+          "answers": [
+            "Vieni con me!",
+            "Vieni!",
+            "Vieni in macchina!"
+          ],
+          "to": "end_dog"
+        },
+        {
+          "english": "Tell Massimo that he can come and see the dog.",
+          "answers": [
+            "Puoi venire a vedere il cane.",
+            "Puoi venire da me a vedere il cane."
+          ],
+          "to": "end_share"
+        }
+      ]
+    },
+    {
+      "id": "end_dog",
+      "text": [
+        "E il cane è già in macchina con Stella!",
+        "«Ehi! No! Vieni qui!» dice Massimo. Ma noi andiamo via.",
+        "«E adesso dove andiamo?» dico a Stella.",
+        "«Al mare! Io non ho mai visto il mare. E forse neanche il cane».",
+        "«Bene. Andiamo, tutti e tre!»"
+      ],
+      "english": [
+        "And the dog is already in the car with Stella!",
+        "“Hey! No! Come here!” says Massimo. But we leave.",
+        "“And where do we go now?” I say to Stella.",
+        "“To the sea! I've never seen the sea. And maybe the dog hasn't either.”",
+        "“Good. Let's go, all three of us!”"
+      ]
+    },
+    {
+      "id": "end_share",
+      "text": [
+        "«Davvero? Ogni giorno?» dice Massimo.",
+        "«Sì, se vuoi. Ma adesso lui va a casa con me».",
+        "«D'accordo» dice lui. «Voglio solo vedere il cane».",
+        "Così andiamo a casa: io, il cane e Stella.",
+        "E a volte adesso Massimo è a casa con noi. Non è qui per me, è qui per il cane. E a me va bene così."
+      ],
+      "english": [
+        "“Really? Every day?” says Massimo.",
+        "“Yes, if you want. But now he's going home with me.”",
+        "“All right,” he says. “I only want to see the dog.”",
+        "So we go home: me, the dog and Stella.",
+        "And sometimes now Massimo is at home with us. He isn't here for me, he's here for the dog. And that's fine with me."
+      ]
+    },
+    {
+      "id": "end_sea",
+      "text": [
+        "«Grazie!» dice Stella.",
+        "Più tardi siamo al mare.",
+        "«Allora, Stella? Ti piace?»",
+        "«È bello! Ed è molto più grande di Massimo!»",
+        "Siamo lì tutto il giorno, io e Stella. E io sono felice, anche senza Massimo."
+      ],
+      "english": [
+        "“Thank you!” says Stella.",
+        "Later, we're at the seaside.",
+        "“So, Stella? Do you like it?”",
+        "“It's beautiful! And it's much bigger than Massimo!”",
+        "We're there all day, me and Stella. And I'm happy, even without Massimo."
+      ]
+    },
+    {
+      "id": "end_mother",
+      "text": [
+        "A casa di mia madre c'è sempre molto da mangiare.",
+        "«Dimmi tutto» dice lei.",
+        "«Massimo mi ha lasciato, mamma. Ma io lo amo ancora, e voglio andare da lui ogni giorno».",
+        "«Lo so, tesoro. Ma quando hai bisogno di qualcuno, devi venire qui da me, non andare da lui».",
+        "Dopo, in macchina, Stella dice: «E adesso? Dove andiamo?»",
+        "«A casa, Stella. Non da Massimo»."
+      ],
+      "english": [
+        "At my mother's house there's always a lot to eat.",
+        "“Tell me everything,” she says.",
+        "“Massimo left me, Mum. But I still love him, and I want to go to him every day.”",
+        "“I know, darling. But when you need somebody, you should come here to me, not go to him.”",
+        "Afterwards, in the car, Stella says: “And now? Where are we going?”",
+        "“Home, Stella. Not to Massimo's.”"
+      ]
+    },
+    {
+      "id": "end_truth",
+      "text": [
+        "Così andiamo a casa di Massimo. Lui è lì fuori, di nuovo con una donna.",
+        "«Massimo, io ti amo ancora. E tu?»",
+        "«No, mi dispiace» dice lui. «Adesso amo lei».",
+        "«Meglio così!» gli dice mia madre. «Tu non mi piaci!»",
+        "Fa male. Ma almeno adesso lo so, e non devo più venire qui ogni giorno.",
+        "«Signora, dove andiamo?» dice Stella a mia madre.",
+        "«Da me! È pronto da mangiare!»"
+      ],
+      "english": [
+        "So we go to Massimo's house. He's out there, with a woman again.",
+        "“Massimo, I still love you. And you?”",
+        "“No, I'm sorry,” he says. “Now I love her.”",
+        "“Just as well!” my mother says to him. “I don't like you!”",
+        "It hurts. But at least now I know, and I don't have to come here every day any more.",
+        "“Madam, where are we going?” says Stella to my mother.",
+        "“To my place! The food's ready!”"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,617 @@
+{
+  "language": "por",
+  "grams": 3000,
+  "choice_grams": 1500,
+  "title": "O último show",
+  "title_english": "The Last Show",
+  "genre": "music",
+  "names": [
+    "Marcelo",
+    "Jordão",
+    "Jataí",
+    "Volta",
+    "Casa"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "show"
+      ],
+      "english": "show, concert"
+    },
+    {
+      "forms": [
+        "disco"
+      ],
+      "english": "record, album"
+    },
+    {
+      "forms": [
+        "violão"
+      ],
+      "english": "guitar"
+    },
+    {
+      "forms": [
+        "canta",
+        "cantam",
+        "canto",
+        "cantando",
+        "cantou"
+      ],
+      "english": "sings (cantar: to sing)"
+    },
+    {
+      "forms": [
+        "contou",
+        "contar"
+      ],
+      "english": "told (contar: to tell)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "O Jordão é irmão do Marcelo, e os dois cantam juntos. Eu trabalho para os dois. O meu trabalho é dirigir o ônibus, levar as coisas e resolver os problemas.",
+        "E tem um problema grande: fora do show, os dois não se falam há seis anos.",
+        "Por isso, hoje é o último show. É em Jataí, a cidade deles. A mãe deles também veio.",
+        "Uma hora antes do show, o Marcelo vem falar comigo.",
+        "— A última música tem que ser “Volta pra Casa” — diz ele. — É a nossa melhor música.",
+        "Um minuto depois, vem o Jordão.",
+        "— Hoje eu não canto “Volta pra Casa” — diz ele. — Nunca mais."
+      ],
+      "english": [
+        "Jordão is Marcelo's brother, and the two of them sing together. I work for both of them. My job is to drive the bus, carry their things and solve the problems.",
+        "And there's one big problem: outside the show, the two haven't spoken to each other for six years.",
+        "That's why today is the last show. It's in Jataí, their hometown. Their mother came too.",
+        "An hour before the show, Marcelo comes to talk to me.",
+        "“The last song has to be ‘Come Back Home’,” he says. “It's our best song.”",
+        "A minute later, Jordão comes.",
+        "“Today I'm not singing ‘Come Back Home’,” he says. “Never again.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Jordão why not.",
+          "answers": [
+            "Por que não?",
+            "Por que você não quer cantar?",
+            "Por que não, Jordão?"
+          ],
+          "to": "jordao"
+        },
+        {
+          "english": "Say that you're going to talk to Marcelo.",
+          "answers": [
+            "Vou falar com o Marcelo.",
+            "Eu vou falar com o Marcelo."
+          ],
+          "to": "marcelo"
+        }
+      ]
+    },
+    {
+      "id": "jordao",
+      "text": [
+        "— Porque fui eu que fiz essa música — diz Jordão. — Fiz para o nosso pai, quando ele morreu. Mas, no disco, a música só tem o nome do Marcelo.",
+        "— Só o dele? Por quê?",
+        "— Foi um erro de quem fez o disco. Mas o Marcelo viu e não falou nada. Todo mundo pensa que a música é dele. Eu espero uma palavra dele há seis anos. Hoje é o último show, e ele ainda não falou nada."
+      ],
+      "english": [
+        "“Because I'm the one who made that song,” says Jordão. “I made it for our father, when he died. But on the record, the song only has Marcelo's name.”",
+        "“Only his? Why?”",
+        "“It was a mistake by the people who made the record. But Marcelo saw it and didn't say anything. Everybody thinks the song is his. I've been waiting for one word from him for six years. Today is the last show, and he still hasn't said anything.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to talk to Marcelo.",
+          "answers": [
+            "Vou falar com o Marcelo.",
+            "Eu vou falar com o Marcelo."
+          ],
+          "to": "marcelo2"
+        },
+        {
+          "english": "Tell him all right, he doesn't have to sing that song.",
+          "answers": [
+            "Está bem, você não precisa cantar essa música.",
+            "Tudo bem, você não precisa cantar.",
+            "Então você não precisa cantar essa música."
+          ],
+          "to": "sem"
+        }
+      ]
+    },
+    {
+      "id": "marcelo",
+      "text": [
+        "— O Jordão não quer cantar “Volta pra Casa” — digo eu.",
+        "— Eu sei por quê — diz Marcelo. — Foi ele que fez essa música, para o nosso pai, quando ele morreu. Mas, no disco, a música só tem o meu nome.",
+        "— Por quê?",
+        "— Foi um erro de quem fez o disco. Mas eu vi e não falei nada. Todo mundo achou a música linda, e eu fiquei feliz. Depois, fiquei com medo de dizer a verdade."
+      ],
+      "english": [
+        "“Jordão doesn't want to sing ‘Come Back Home’,” I say.",
+        "“I know why,” says Marcelo. “He's the one who made that song, for our father, when he died. But on the record, the song only has my name.”",
+        "“Why?”",
+        "“It was a mistake by the people who made the record. But I saw it and didn't say anything. Everybody thought the song was beautiful, and I was happy. Afterwards, I was afraid to tell the truth.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that today he has to tell everybody that the song is Jordão's.",
+          "answers": [
+            "Hoje você tem que dizer para todo mundo que a música é do Jordão.",
+            "Hoje você tem que dizer para todo mundo que a música é dele.",
+            "Hoje todo mundo tem que saber que a música é do Jordão."
+          ],
+          "to": "promessa"
+        },
+        {
+          "english": "Tell him that the two of them have to talk before the show.",
+          "answers": [
+            "Vocês dois têm que conversar antes do show.",
+            "Vocês têm que conversar antes do show."
+          ],
+          "to": "porta"
+        }
+      ]
+    },
+    {
+      "id": "marcelo2",
+      "text": [
+        "— O Jordão me contou tudo — digo eu.",
+        "— É verdade — diz Marcelo. — Eu vi o disco e não falei nada. Todo mundo achou a música linda, e eu fiquei feliz. Depois, fiquei com medo de dizer a verdade."
+      ],
+      "english": [
+        "“Jordão told me everything,” I say.",
+        "“It's true,” says Marcelo. “I saw the record and didn't say anything. Everybody thought the song was beautiful, and I was happy. Afterwards, I was afraid to tell the truth.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that today he has to tell everybody that the song is Jordão's.",
+          "answers": [
+            "Hoje você tem que dizer para todo mundo que a música é do Jordão.",
+            "Hoje você tem que dizer para todo mundo que a música é dele.",
+            "Hoje todo mundo tem que saber que a música é do Jordão."
+          ],
+          "to": "promessa"
+        },
+        {
+          "english": "Tell him that the two of them have to talk before the show.",
+          "answers": [
+            "Vocês dois têm que conversar antes do show.",
+            "Vocês têm que conversar antes do show."
+          ],
+          "to": "porta"
+        }
+      ]
+    },
+    {
+      "id": "promessa",
+      "text": [
+        "— No show? — diz Marcelo. — A minha mãe está aí! Ela também pensa que a música é minha.",
+        "— É o último show, Marcelo.",
+        "Ele fica um tempo sem falar.",
+        "— Está bem — diz ele. — Vou falar, antes de “Volta pra Casa”."
+      ],
+      "english": [
+        "“At the show?” says Marcelo. “My mother is here! She thinks the song is mine too.”",
+        "“It's the last show, Marcelo.”",
+        "He goes a while without speaking.",
+        "“All right,” he says. “I'll say it, before ‘Come Back Home’.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to tell Jordão.",
+          "answers": [
+            "Vou dizer isso para o Jordão.",
+            "Eu vou dizer para o Jordão."
+          ],
+          "to": "palco"
+        },
+        {
+          "english": "Say that Jordão mustn't know yet.",
+          "answers": [
+            "O Jordão ainda não pode saber.",
+            "Ele não pode saber ainda."
+          ],
+          "to": "palco2"
+        }
+      ]
+    },
+    {
+      "id": "palco",
+      "text": [
+        "— Ele vai dizer isso na frente de todo mundo? — diz Jordão. — Essa eu quero ver. Está bem, eu vou cantar. Mas, se ele não falar, eu vou embora.",
+        "O show é muito bom. Agora só falta uma música.",
+        "— Esta música não é... — diz Marcelo, e para de falar. Ele olha para a mãe dele.",
+        "O Jordão espera um pouco. Depois, começa a sair."
+      ],
+      "english": [
+        "“He's going to say that in front of everybody?” says Jordão. “This I want to see. All right, I'll sing. But if he doesn't say it, I'm leaving.”",
+        "The show is very good. Now there's only one song left.",
+        "“This song isn't…” says Marcelo, and he stops talking. He looks at his mother.",
+        "Jordão waits a little. Then he starts to leave."
+      ],
+      "choices": [
+        {
+          "english": "Tell Marcelo to talk.",
+          "answers": [
+            "Fala, Marcelo!",
+            "Marcelo, fala!",
+            "Marcelo, você tem que falar!"
+          ],
+          "to": "fim_almoco"
+        },
+        {
+          "english": "Tell Jordão that he can say it himself.",
+          "answers": [
+            "Jordão, você pode falar!",
+            "Fala você, Jordão!",
+            "Jordão, fala você!"
+          ],
+          "to": "fim_pai"
+        }
+      ]
+    },
+    {
+      "id": "palco2",
+      "text": [
+        "— Está bem — diz Marcelo. — É melhor ele ouvir isso no show.",
+        "O show é muito bom. Agora só falta uma música.",
+        "— E agora, “Volta pra Casa” — diz Marcelo.",
+        "O Jordão olha para mim. Ele não quer cantar essa música, e eu não falei nada para ele.",
+        "— Esta música não é... — diz Marcelo, e para de falar. Ele olha para a mãe dele.",
+        "O Jordão começa a sair."
+      ],
+      "english": [
+        "“All right,” says Marcelo. “It's better for him to hear it at the show.”",
+        "The show is very good. Now there's only one song left.",
+        "“And now, ‘Come Back Home’,” says Marcelo.",
+        "Jordão looks at me. He doesn't want to sing that song, and I didn't tell him anything.",
+        "“This song isn't…” says Marcelo, and he stops talking. He looks at his mother.",
+        "Jordão starts to leave."
+      ],
+      "choices": [
+        {
+          "english": "Tell Marcelo to talk.",
+          "answers": [
+            "Fala, Marcelo!",
+            "Marcelo, fala!",
+            "Marcelo, você tem que falar!"
+          ],
+          "to": "fim_almoco"
+        },
+        {
+          "english": "Tell Jordão that he can say it himself.",
+          "answers": [
+            "Jordão, você pode falar!",
+            "Fala você, Jordão!",
+            "Jordão, fala você!"
+          ],
+          "to": "fim_pai"
+        }
+      ]
+    },
+    {
+      "id": "porta",
+      "text": [
+        "— Mas ele não fala comigo! — diz Marcelo.",
+        "— Espera aqui na sala. Eu vou buscar ele.",
+        "O Jordão está lá fora, com o violão.",
+        "— Tem uma pessoa na sala — digo eu. — Quer falar com você.",
+        "— Quem é? — diz Jordão."
+      ],
+      "english": [
+        "“But he doesn't talk to me!” says Marcelo.",
+        "“Wait here in the room. I'm going to get him.”",
+        "Jordão is outside, with his guitar.",
+        "“There's somebody in the room,” I say. “They want to talk to you.”",
+        "“Who is it?” says Jordão."
+      ],
+      "choices": [
+        {
+          "english": "Tell him it's his brother.",
+          "answers": [
+            "É o seu irmão.",
+            "É o Marcelo.",
+            "O seu irmão quer falar com você."
+          ],
+          "to": "irmao"
+        },
+        {
+          "english": "Tell him it's his mother.",
+          "answers": [
+            "É a sua mãe.",
+            "A sua mãe quer falar com você."
+          ],
+          "to": "mae"
+        }
+      ]
+    },
+    {
+      "id": "irmao",
+      "text": [
+        "— O Marcelo? — diz ele. — Depois de seis anos?",
+        "Ele pensa um pouco. Depois entra na sala com o violão. Eu fico do lado de fora.",
+        "Primeiro os dois querem falar ao mesmo tempo. Depois, silêncio.",
+        "Um homem vem falar comigo.",
+        "— Cadê o Marcelo e o Jordão? O show está atrasado!"
+      ],
+      "english": [
+        "“Marcelo?” he says. “After six years?”",
+        "He thinks for a bit. Then he goes into the room with his guitar. I stay outside.",
+        "First the two of them want to talk at the same time. Then, silence.",
+        "A man comes to talk to me.",
+        "“Where are Marcelo and Jordão? The show is late!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the brothers that they have to come out now.",
+          "answers": [
+            "Vocês têm que sair agora.",
+            "Vocês dois têm que sair agora."
+          ],
+          "to": "fim_carros"
+        },
+        {
+          "english": "Tell the man that everybody can wait.",
+          "answers": [
+            "Todo mundo pode esperar.",
+            "O pessoal pode esperar."
+          ],
+          "to": "fim_mae"
+        }
+      ]
+    },
+    {
+      "id": "mae",
+      "text": [
+        "Ele entra na sala com o violão e vê o irmão. Eu fico do lado de fora. Agora ele não pode sair, porque só eu tenho a chave.",
+        "— Cadê a mãe? — diz Jordão. — Abre a porta!",
+        "Eu não faço nada.",
+        "Primeiro os dois querem falar ao mesmo tempo. Depois, silêncio.",
+        "Um homem vem falar comigo.",
+        "— Cadê o Marcelo e o Jordão? O show está atrasado!"
+      ],
+      "english": [
+        "He goes into the room with his guitar and sees his brother. I stay outside. Now he can't get out, because only I have the key.",
+        "“Where's Mom?” says Jordão. “Open the door!”",
+        "I don't do anything.",
+        "First the two of them want to talk at the same time. Then, silence.",
+        "A man comes to talk to me.",
+        "“Where are Marcelo and Jordão? The show is late!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the brothers that they have to come out now.",
+          "answers": [
+            "Vocês têm que sair agora.",
+            "Vocês dois têm que sair agora."
+          ],
+          "to": "fim_carros"
+        },
+        {
+          "english": "Tell the man that everybody can wait.",
+          "answers": [
+            "Todo mundo pode esperar.",
+            "O pessoal pode esperar."
+          ],
+          "to": "fim_mae"
+        }
+      ]
+    },
+    {
+      "id": "sem",
+      "text": [
+        "Eu digo para o Marcelo que hoje não tem “Volta pra Casa”. Ele fica triste, mas não quer saber por quê.",
+        "O show é bom. Mas, no fim, as pessoas não querem ir embora.",
+        "— “Volta pra Casa”! “Volta pra Casa”!",
+        "O Jordão pega o violão e sai. O Marcelo fica sozinho na frente de todo mundo."
+      ],
+      "english": [
+        "I tell Marcelo that there's no “Come Back Home” today. He's sad, but he doesn't want to know why.",
+        "The show is good. But at the end, the people don't want to leave.",
+        "“‘Come Back Home’! ‘Come Back Home’!”",
+        "Jordão takes his guitar and goes out. Marcelo is left alone in front of everybody."
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going after Jordão.",
+          "answers": [
+            "Vou atrás do Jordão.",
+            "Eu vou atrás do Jordão."
+          ],
+          "to": "onibus"
+        },
+        {
+          "english": "Tell Marcelo to sing alone.",
+          "answers": [
+            "Canta sozinho, Marcelo.",
+            "Marcelo, você pode cantar sozinho.",
+            "Você tem que cantar sozinho."
+          ],
+          "to": "fim_sozinho"
+        }
+      ]
+    },
+    {
+      "id": "onibus",
+      "text": [
+        "O Jordão está lá fora, com o violão. Lá dentro, as pessoas cantam “Volta pra Casa” sem eles.",
+        "— Todo mundo sabe a música toda — diz Jordão.",
+        "De repente, dá para ouvir o Marcelo.",
+        "— Esta música não é minha! É do meu irmão. Ele fez para o nosso pai. E eu nunca disse isso para vocês. Desculpa, Jordão.",
+        "O Jordão não sai do lugar."
+      ],
+      "english": [
+        "Jordão is outside, with his guitar. Inside, the people are singing “Come Back Home” without them.",
+        "“Everybody knows the whole song,” says Jordão.",
+        "Suddenly, we can hear Marcelo.",
+        "“This song isn't mine! It's my brother's. He made it for our father. And I never told you that. I'm sorry, Jordão.”",
+        "Jordão doesn't move."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he has to go back there.",
+          "answers": [
+            "Você tem que voltar lá.",
+            "Você tem que voltar para lá.",
+            "Volta lá, Jordão."
+          ],
+          "to": "fim_volta"
+        },
+        {
+          "english": "Ask him if he wants to leave.",
+          "answers": [
+            "Você quer ir embora?",
+            "Quer ir embora?",
+            "Quer sair daqui?"
+          ],
+          "to": "fim_estrada"
+        }
+      ]
+    },
+    {
+      "id": "fim_almoco",
+      "text": [
+        "— Esta música não é minha! — diz Marcelo. — O meu irmão fez para o nosso pai. O nome dele não está no disco, e eu nunca falei nada. Desculpa, Jordão.",
+        "O Jordão volta e pega o violão.",
+        "— Então canta direito — diz ele. Em seis anos, é a primeira coisa que ele diz para o irmão.",
+        "É o último show, e é o melhor.",
+        "No outro dia, a gente vai comer na casa da mãe deles. Os dois falam tanto que ela tem que dizer: “Agora chega!” Ela está muito feliz."
+      ],
+      "english": [
+        "“This song isn't mine!” says Marcelo. “My brother made it for our father. His name isn't on the record, and I never said anything. I'm sorry, Jordão.”",
+        "Jordão comes back and picks up his guitar.",
+        "“Then sing it properly,” he says. In six years, it's the first thing he says to his brother.",
+        "It's the last show, and it's the best one.",
+        "The next day, we go and eat at their mother's house. The two of them talk so much that she has to say, “That's enough now!” She's very happy."
+      ]
+    },
+    {
+      "id": "fim_pai",
+      "text": [
+        "O Jordão volta.",
+        "— Eu fiz esta música para o nosso pai — diz ele. — Hoje eu quero cantar para ele.",
+        "Ele canta sozinho. O Marcelo tenta cantar também, mas não consegue. Ele está chorando.",
+        "Depois do show, o Marcelo vai falar com o irmão.",
+        "— Você não disse para eles o que eu fiz — diz ele. — Por quê?",
+        "— Porque a mãe estava ali, e ela ia ficar triste com você.",
+        "— Eu vou contar tudo para ela. E vou mudar o nome no disco.",
+        "— Está bem — diz Jordão. Não é muito, mas é a primeira vez que eles se falam em seis anos."
+      ],
+      "english": [
+        "Jordão comes back.",
+        "“I made this song for our father,” he says. “Today I want to sing it for him.”",
+        "He sings alone. Marcelo tries to sing too, but he can't. He's crying.",
+        "After the show, Marcelo goes to talk to his brother.",
+        "“You didn't tell them what I did,” he says. “Why?”",
+        "“Because Mom was there, and she would have been upset with you.”",
+        "“I'm going to tell her everything. And I'm going to change the name on the record.”",
+        "“All right,” says Jordão. It's not much, but it's the first time they've spoken to each other in six years."
+      ]
+    },
+    {
+      "id": "fim_carros",
+      "text": [
+        "Eu vou abrir a porta. O Jordão sai primeiro. Ele não está feliz.",
+        "— Eu vou cantar tudo hoje — diz ele para mim. — Mas é só por causa da mãe.",
+        "Ele canta tudo, até “Volta pra Casa”. O show é bom, e a mãe deles fica feliz.",
+        "Depois do show, o Jordão vai embora sozinho.",
+        "— Ele cantou — digo eu para o Marcelo. — Você pediu desculpa?",
+        "— Eu ia pedir — diz ele. — Só mais um minuto, e eu ia conseguir. Mas você chamou a gente, e agora ele já foi."
+      ],
+      "english": [
+        "I go and open the door. Jordão comes out first. He isn't happy.",
+        "“I'm going to sing everything today,” he says to me. “But it's only because of Mom.”",
+        "He sings everything, even “Come Back Home”. The show is good, and their mother is happy.",
+        "After the show, Jordão leaves alone.",
+        "“He sang,” I say to Marcelo. “Did you say you were sorry?”",
+        "“I was going to,” he says. “Just one more minute, and I would have managed it. But you called us, and now he's gone.”"
+      ]
+    },
+    {
+      "id": "fim_mae",
+      "text": [
+        "As pessoas estão esperando há muito tempo. A mãe deles vem falar comigo.",
+        "— Cadê os meus filhos?",
+        "De repente, tem música lá dentro. Os dois estão cantando “Volta pra Casa”, com o violão.",
+        "— O Jordão fez essa música tão linda — diz a mãe.",
+        "— A senhora sabe que foi ele?",
+        "— Claro! O Marcelo nunca fez uma música na vida!",
+        "É hora de abrir a porta.",
+        "— Vamos lá, meus filhos! — diz ela.",
+        "No show, o Marcelo diz a verdade para todo mundo.",
+        "E não foi o último show."
+      ],
+      "english": [
+        "The people have been waiting for a long time. Their mother comes to talk to me.",
+        "“Where are my sons?”",
+        "Suddenly, there's music in there. The two of them are singing “Come Back Home”, with the guitar.",
+        "“Jordão made such a beautiful song,” says their mother.",
+        "“You know it was him?”",
+        "“Of course! Marcelo has never made a song in his life!”",
+        "It's time to open the door.",
+        "“Come on, boys!” she says.",
+        "At the show, Marcelo tells everybody the truth.",
+        "And it wasn't the last show."
+      ]
+    },
+    {
+      "id": "fim_sozinho",
+      "text": [
+        "O Marcelo começa a cantar. Mas essa música é para dois, e ele está sozinho. No meio da música, ele para.",
+        "— Sem o meu irmão, não dá — diz ele. — Boa noite.",
+        "Lá fora, o Jordão já foi embora.",
+        "Um ano depois, ele faz um disco sozinho. A primeira música é “Volta pra Casa”, e tem o nome dele.",
+        "O Marcelo tem o disco. Ele escuta a música do irmão todos os dias, mas não consegue ligar para ele."
+      ],
+      "english": [
+        "Marcelo starts to sing. But this song is for two, and he's alone. In the middle of the song, he stops.",
+        "“Without my brother, it doesn't work,” he says. “Good night.”",
+        "Outside, Jordão has already left.",
+        "A year later, he makes a record on his own. The first song is “Come Back Home”, and it has his name.",
+        "Marcelo has the record. He listens to his brother's song every day, but he can't bring himself to call him."
+      ]
+    },
+    {
+      "id": "fim_volta",
+      "text": [
+        "O Jordão entra com o violão. O Marcelo está esperando.",
+        "— Seis anos! — diz Jordão.",
+        "— Eu sei — diz Marcelo. — Desculpa.",
+        "Os dois cantam, e todo mundo canta com eles.",
+        "Depois do show, o ônibus vai embora. O Marcelo sempre fica na frente, e o Jordão atrás. Hoje os dois estão atrás, falando do pai."
+      ],
+      "english": [
+        "Jordão goes in with his guitar. Marcelo is waiting.",
+        "“Six years!” says Jordão.",
+        "“I know,” says Marcelo. “I'm sorry.”",
+        "The two of them sing, and everybody sings with them.",
+        "After the show, the bus leaves. Marcelo is always at the front, and Jordão at the back. Today they're both at the back, talking about their father."
+      ]
+    },
+    {
+      "id": "fim_estrada",
+      "text": [
+        "— Quero — diz ele.",
+        "O ônibus vai embora só com nós dois. O Jordão fica muito tempo sem falar.",
+        "— Seis anos — diz ele. — E hoje ele falou.",
+        "— Você não quer falar com ele?",
+        "— Hoje não.",
+        "Então o telefone dele começa a tocar. É o Marcelo. O Jordão olha para o telefone por muito tempo.",
+        "— Fala, Marcelo — diz ele."
+      ],
+      "english": [
+        "“Yes,” he says.",
+        "The bus leaves with just the two of us. Jordão goes a long time without speaking.",
+        "“Six years,” he says. “And today he said it.”",
+        "“Don't you want to talk to him?”",
+        "“Not today.”",
+        "Then his phone starts to ring. It's Marcelo. Jordão looks at the phone for a long time.",
+        "“Go ahead, Marcelo,” he says."
+      ]
+    }
+  ]
+}

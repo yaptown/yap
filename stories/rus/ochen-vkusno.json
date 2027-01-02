@@ -1,0 +1,402 @@
+{
+  "language": "rus",
+  "grams": 400,
+  "choice_grams": 400,
+  "title": "Очень вкусно",
+  "title_english": "Very Tasty",
+  "genre": "comedy",
+  "names": [
+    "Денис",
+    "Дениса",
+    "Денису"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "друг"
+      ],
+      "english": "friend"
+    },
+    {
+      "forms": [
+        "плов",
+        "плова",
+        "плове"
+      ],
+      "english": "plov (rice cooked with meat)"
+    },
+    {
+      "forms": [
+        "вкусно",
+        "невкусно"
+      ],
+      "english": "tasty"
+    },
+    {
+      "forms": [
+        "готовить",
+        "готовит"
+      ],
+      "english": "to cook"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Денис — мой друг. Сегодня я у него дома.",
+        "— Я больше не хочу работать в школе! Теперь я хочу только готовить. Вот плов, я всё сделал сам. Это тебе!",
+        "Я люблю плов. Сначала немного… О нет! Это невкусно! Это очень невкусно!",
+        "— Ну как? Вкусно?"
+      ],
+      "english": [
+        "Denis is my friend. Today I'm at his place.",
+        "“I don't want to work at the school any more! Now I only want to cook. Here's some plov, I made it all myself. It's for you!”",
+        "I love plov. A little to start with… Oh no! This isn't tasty! It isn't tasty at all!",
+        "“Well? Is it tasty?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, it's very tasty.",
+          "answers": [
+            "Да, очень вкусно.",
+            "Да, очень вкусно!",
+            "Да, это очень вкусно."
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell him no, it isn't tasty.",
+          "answers": [
+            "Нет, это невкусно.",
+            "Нет, невкусно.",
+            "Нет, не вкусно."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Ask him what's in this plov.",
+          "answers": [
+            "Что в этом плове?",
+            "А что в этом плове?",
+            "Что в плове?"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "— В этом плове есть всё, что нужно. И кофе.",
+        "— Кофе?! Зачем?",
+        "— Я люблю плов, и я люблю кофе. А тут они вместе! Ну как, вкусно?"
+      ],
+      "english": [
+        "“This plov has everything it needs. And coffee.”",
+        "“Coffee?! What for?”",
+        "“I love plov, and I love coffee. And here they are together! So, is it tasty?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, it's very tasty.",
+          "answers": [
+            "Да, очень вкусно.",
+            "Да, очень вкусно!",
+            "Да, это очень вкусно."
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell him that it's better without coffee.",
+          "answers": [
+            "Лучше без кофе.",
+            "Без кофе лучше.",
+            "Я думаю, лучше без кофе.",
+            "Без кофе будет лучше."
+          ],
+          "to": "nocoffee"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "— Точно?",
+        "— Точно.",
+        "— Хорошо! Тогда я больше не буду работать в школе! Завтра надо им это сказать. А тебе — ещё плова.",
+        "Теперь у меня ещё больше плова."
+      ],
+      "english": [
+        "“Are you sure?”",
+        "“I'm sure.”",
+        "“Good! Then I won't work at the school any more! I have to tell them tomorrow. And for you, more plov.”",
+        "Now I have even more plov."
+      ],
+      "choices": [
+        {
+          "english": "Ask him: what about money?",
+          "answers": [
+            "А деньги?",
+            "А как же деньги?"
+          ],
+          "to": "money"
+        },
+        {
+          "english": "Tell him the truth: it isn't tasty.",
+          "answers": [
+            "Это невкусно.",
+            "Я должен сказать: это невкусно."
+          ],
+          "to": "late"
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "text": [
+        "— Немного денег у меня ещё есть. А потом… Это же так вкусно! Ты сам так сказал!",
+        "Да, я так сказал. И если он больше не будет работать в школе, это из-за меня."
+      ],
+      "english": [
+        "“I still have a little money. And after that… It's so tasty! You said so yourself!”",
+        "Yes, I said that. And if he doesn't work at the school any more, it's because of me."
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: it isn't tasty.",
+          "answers": [
+            "Это невкусно.",
+            "Я должен сказать: это невкусно."
+          ],
+          "to": "late"
+        },
+        {
+          "english": "Tell him that you have to go home.",
+          "answers": [
+            "Мне надо домой.",
+            "Мне нужно домой."
+          ],
+          "to": "quit"
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "text": [
+        "— Невкусно? Но ты сказал, что вкусно!",
+        "— Да, сказал. Потому что ты мой друг.",
+        "— Если ты мой друг, ты должен говорить всё как есть!",
+        "— Хорошо. Вот как есть: это невкусно."
+      ],
+      "english": [
+        "“Not tasty? But you said it was tasty!”",
+        "“Yes, I did. Because you're my friend.”",
+        "“If you're my friend, you have to tell me the truth!”",
+        "“All right. Here's the truth: it isn't tasty.”"
+      ],
+      "choices": [
+        {
+          "english": "Give him some too: here's a little plov for him.",
+          "answers": [
+            "Вот и тебе немного плова.",
+            "Вот тебе немного плова.",
+            "И тебе немного плова."
+          ],
+          "to": "taste"
+        },
+        {
+          "english": "Tell him that he can cook at home and work at the school.",
+          "answers": [
+            "Готовить можно дома, а работать — в школе.",
+            "Готовить можно дома, а работать в школе.",
+            "Дома можно готовить, а в школе работать."
+          ],
+          "to": "hobby"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "— Невкусно?! Не может быть! Я всё сделал так, как надо!"
+      ],
+      "english": [
+        "“Not tasty?! That can't be! I did everything the way you're supposed to!”"
+      ],
+      "choices": [
+        {
+          "english": "Give him some too: here's a little plov for him.",
+          "answers": [
+            "Вот и тебе немного плова.",
+            "Вот тебе немного плова.",
+            "И тебе немного плова."
+          ],
+          "to": "taste"
+        },
+        {
+          "english": "Ask him what's in this plov.",
+          "answers": [
+            "Что в этом плове?",
+            "А что в этом плове?",
+            "Что в плове?"
+          ],
+          "to": "ask2"
+        }
+      ]
+    },
+    {
+      "id": "ask2",
+      "text": [
+        "— В этом плове есть всё, что нужно. И кофе.",
+        "— Кофе?! Зачем?",
+        "— Я люблю плов, и я люблю кофе. А тут они вместе!"
+      ],
+      "english": [
+        "“This plov has everything it needs. And coffee.”",
+        "“Coffee?! What for?”",
+        "“I love plov, and I love coffee. And here they are together!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's better without coffee.",
+          "answers": [
+            "Лучше без кофе.",
+            "Без кофе лучше.",
+            "Я думаю, лучше без кофе.",
+            "Без кофе будет лучше."
+          ],
+          "to": "nocoffee"
+        },
+        {
+          "english": "Give him some too: here's a little plov for him.",
+          "answers": [
+            "Вот и тебе немного плова.",
+            "Вот тебе немного плова.",
+            "И тебе немного плова."
+          ],
+          "to": "taste"
+        }
+      ]
+    },
+    {
+      "id": "nocoffee",
+      "text": [
+        "— Ты думаешь?",
+        "— Я знаю. С кофе это невкусно.",
+        "— Ладно, тогда без кофе. Но я хочу только готовить, а не работать в школе! Что мне делать?"
+      ],
+      "english": [
+        "“You think so?”",
+        "“I know so. With coffee it isn't tasty.”",
+        "“OK, no coffee then. But I only want to cook, not work at the school! What do I do?”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest cooking together.",
+          "answers": [
+            "Давай готовить вместе!",
+            "Давай готовить вместе.",
+            "Давай вместе готовить."
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Tell him that he can cook at home and work at the school.",
+          "answers": [
+            "Готовить можно дома, а работать — в школе.",
+            "Готовить можно дома, а работать в школе.",
+            "Дома можно готовить, а в школе работать."
+          ],
+          "to": "hobby"
+        }
+      ]
+    },
+    {
+      "id": "taste",
+      "text": [
+        "— Мне? Ну ладно, немного… О нет! Это же невкусно! В этом плове кофе. Это из-за кофе!",
+        "— Тогда лучше без кофе.",
+        "— Но я хочу готовить! Что мне теперь делать?"
+      ],
+      "english": [
+        "“For me? Oh, all right, a little… Oh no! But this isn't tasty! There's coffee in this plov. It's because of the coffee!”",
+        "“Then it's better without coffee.”",
+        "“But I want to cook! What do I do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest cooking together.",
+          "answers": [
+            "Давай готовить вместе!",
+            "Давай готовить вместе.",
+            "Давай вместе готовить."
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Tell him that he can cook at home and work at the school.",
+          "answers": [
+            "Готовить можно дома, а работать — в школе.",
+            "Готовить можно дома, а работать в школе.",
+            "Дома можно готовить, а в школе работать."
+          ],
+          "to": "hobby"
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "— Давай! Без кофе?",
+        "— Без кофе! Кофе будет потом.",
+        "И вот у нас опять плов.",
+        "— О! Вот теперь вкусно!",
+        "— Да, очень вкусно! Но работать тоже надо. Без денег нельзя.",
+        "— Ладно. В школе я буду работать, а дома — готовить. С тобой!"
+      ],
+      "english": [
+        "“Let's! Without coffee?”",
+        "“Without coffee! We'll have coffee later.”",
+        "And now we have plov again.",
+        "“Oh! Now it's tasty!”",
+        "“Yes, very tasty! But you have to work too. You can't do without money.”",
+        "“OK. I'll work at the school, and I'll cook at home. With you!”"
+      ]
+    },
+    {
+      "id": "hobby",
+      "text": [
+        "— Ты думаешь, так лучше?",
+        "— Да. Без денег нельзя. А готовить дома ты можешь каждый день.",
+        "— Ладно. Так и надо сделать.",
+        "И вот в школе у Дениса всё как всегда, а дома он каждый день готовит. И я каждый день у него.",
+        "— Ну как? Сегодня лучше?",
+        "— Да. Сегодня вкусно!"
+      ],
+      "english": [
+        "“You think that's better?”",
+        "“Yes. You can't do without money. And you can cook at home every day.”",
+        "“OK. That's what I should do.”",
+        "So at the school everything is as usual for Denis, and at home he cooks every day. And every day I'm at his place.",
+        "“Well? Is it better today?”",
+        "“Yes. Today it's tasty!”"
+      ]
+    },
+    {
+      "id": "quit",
+      "text": [
+        "— Ну ладно. Вот тебе плов с собой!",
+        "Денис сказал в школе, что больше не будет там работать. Теперь он каждый день готовит плов, и всё это для меня.",
+        "Денег у него нет, а плов есть всегда.",
+        "И я всё ещё не сказал ему, что это невкусно."
+      ],
+      "english": [
+        "“Oh, all right. Here's some plov to take with you!”",
+        "Denis told the school that he won't work there any more. Now he cooks plov every day, and it's all for me.",
+        "He has no money, but he always has plov.",
+        "And I still haven't told him that it isn't tasty."
+      ]
+    }
+  ]
+}

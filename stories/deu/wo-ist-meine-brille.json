@@ -1,0 +1,286 @@
+{
+  "language": "deu",
+  "grams": 150,
+  "choice_grams": 150,
+  "title": "Wo ist meine Brille?",
+  "title_english": "Where Are My Glasses?",
+  "genre": "family comedy",
+  "names": [],
+  "extra_words": [
+    {
+      "forms": [
+        "Brille"
+      ],
+      "english": "glasses"
+    },
+    {
+      "forms": [
+        "Opa",
+        "Opas"
+      ],
+      "english": "Grandpa"
+    },
+    {
+      "forms": [
+        "Oma",
+        "Omas"
+      ],
+      "english": "Grandma"
+    },
+    {
+      "forms": [
+        "auf dem Kopf"
+      ],
+      "english": "on his / her / your head"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Opa hat eine Brille. Er hat sie auf dem Kopf.",
+        "„Wo ist meine Brille? Hier ist sie nicht, und da ist sie auch nicht!“"
+      ],
+      "english": [
+        "Grandpa has glasses. He has them on his head.",
+        "“Where are my glasses? They're not here, and they're not there either!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: he has them on his head.",
+          "answers": [
+            "Du hast sie auf dem Kopf.",
+            "Opa, du hast sie auf dem Kopf.",
+            "Du hast die Brille auf dem Kopf."
+          ],
+          "to": "head"
+        },
+        {
+          "english": "Tell him that you don't know.",
+          "answers": [
+            "Ich weiß es nicht.",
+            "Ich weiß es auch nicht."
+          ],
+          "to": "dunno"
+        }
+      ]
+    },
+    {
+      "id": "head",
+      "text": [
+        "„Auf dem Kopf? Nein, nein! Das kann nicht sein.“",
+        "„Doch, Opa! Sie ist wirklich da.“",
+        "„Nein. Da ist sie nie.“"
+      ],
+      "english": [
+        "“On my head? No, no! That can't be.”",
+        "“Yes, Grandpa! They're really there.”",
+        "“No. They're never there.”"
+      ],
+      "choices": [
+        {
+          "english": "Take the glasses off his head and tell him: here they are.",
+          "answers": [
+            "Hier ist sie.",
+            "Hier ist die Brille.",
+            "Da ist sie."
+          ],
+          "to": "hand"
+        },
+        {
+          "english": "Call Grandma and ask her what Grandpa has on his head.",
+          "answers": [
+            "Oma, was hat Opa auf dem Kopf?",
+            "Oma, was hat er auf dem Kopf?",
+            "Was hat Opa auf dem Kopf?"
+          ],
+          "to": "found"
+        }
+      ]
+    },
+    {
+      "id": "dunno",
+      "text": [
+        "„Hast du sie vielleicht?“",
+        "„Nein, Opa. Ich habe sie nicht.“",
+        "„Ich habe sie auch nicht!“"
+      ],
+      "english": [
+        "“Do you have them, maybe?”",
+        "“No, Grandpa. I don't have them.”",
+        "“I don't have them either!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: he has them on his head.",
+          "answers": [
+            "Du hast sie auf dem Kopf.",
+            "Opa, du hast sie auf dem Kopf.",
+            "Du hast die Brille auf dem Kopf."
+          ],
+          "to": "head"
+        },
+        {
+          "english": "Tell him that maybe Grandma has them.",
+          "answers": [
+            "Vielleicht hat Oma sie.",
+            "Vielleicht hat Oma die Brille."
+          ],
+          "to": "oma"
+        }
+      ]
+    },
+    {
+      "id": "oma",
+      "text": [
+        "Jetzt ist Oma auch da. Und sie hat auch eine Brille auf dem Kopf!",
+        "„Oma, hast du meine Brille?“",
+        "„Nein, Opa. Hast du meine?“"
+      ],
+      "english": [
+        "Now Grandma is here too. And she has glasses on her head too!",
+        "“Grandma, do you have my glasses?”",
+        "“No, Grandpa. Do you have mine?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Grandma what Grandpa has on his head.",
+          "answers": [
+            "Oma, was hat Opa auf dem Kopf?",
+            "Oma, was hat er auf dem Kopf?",
+            "Was hat Opa auf dem Kopf?"
+          ],
+          "to": "found2"
+        },
+        {
+          "english": "Tell them that you don't have the glasses.",
+          "answers": [
+            "Ich habe sie nicht.",
+            "Ich habe die nicht."
+          ],
+          "to": "blame"
+        }
+      ]
+    },
+    {
+      "id": "found",
+      "text": [
+        "Jetzt ist Oma auch da. Und sie hat auch eine Brille auf dem Kopf!",
+        "„Was Opa auf dem Kopf hat? Eine Brille!“",
+        "Und Opa: „Da ist sie ja!“",
+        "Und Oma: „Aber wo ist meine Brille?“"
+      ],
+      "english": [
+        "Now Grandma is here too. And she has glasses on her head too!",
+        "“What does Grandpa have on his head? Glasses!”",
+        "And Grandpa: “There they are!”",
+        "And Grandma: “But where are my glasses?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she has them on her head too.",
+          "answers": [
+            "Du hast sie auch auf dem Kopf.",
+            "Oma, du hast sie auch auf dem Kopf."
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell her that you don't know.",
+          "answers": [
+            "Ich weiß es nicht.",
+            "Ich weiß es auch nicht."
+          ],
+          "to": "opaknows"
+        }
+      ]
+    },
+    {
+      "id": "found2",
+      "text": [
+        "„Eine Brille! Opa, du hast sie auf dem Kopf!“",
+        "Und Opa: „Da ist sie ja!“",
+        "Und Oma: „Aber wo ist meine Brille?“"
+      ],
+      "english": [
+        "“Glasses! Grandpa, you have them on your head!”",
+        "And Grandpa: “There they are!”",
+        "And Grandma: “But where are my glasses?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she has them on her head too.",
+          "answers": [
+            "Du hast sie auch auf dem Kopf.",
+            "Oma, du hast sie auch auf dem Kopf."
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell her that you don't know.",
+          "answers": [
+            "Ich weiß es nicht.",
+            "Ich weiß es auch nicht."
+          ],
+          "to": "opaknows"
+        }
+      ]
+    },
+    {
+      "id": "hand",
+      "text": [
+        "Jetzt habe ich die Brille, und Opa hat nichts auf dem Kopf.",
+        "„Da ist sie ja! Du hast sie!“",
+        "„Nein, Opa. Du hast sie immer auf dem Kopf!“",
+        "„Nein, nein. Da ist sie nie.“"
+      ],
+      "english": [
+        "Now I have the glasses, and Grandpa has nothing on his head.",
+        "“There they are! You have them!”",
+        "“No, Grandpa. You always have them on your head!”",
+        "“No, no. They're never there.”"
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "„Ja, wirklich! Da ist sie!“",
+        "Jetzt ist Opas Brille wieder da, und Omas Brille auch.",
+        "„Was ist heute nur mit uns, Opa?“",
+        "„Heute? Oma, das ist immer so!“"
+      ],
+      "english": [
+        "“Yes, really! There they are!”",
+        "Now Grandpa's glasses are back, and so are Grandma's.",
+        "“What's the matter with us today, Grandpa?”",
+        "“Today? Grandma, it's always like this!”"
+      ]
+    },
+    {
+      "id": "opaknows",
+      "text": [
+        "Und Opa: „Aber ich weiß es! Oma, du hast sie auf dem Kopf!“",
+        "„Auf dem Kopf? Nein, nein! Das kann nicht sein.“",
+        "„Doch, Oma! Sie ist wirklich da!“"
+      ],
+      "english": [
+        "And Grandpa: “But I know! Grandma, you have them on your head!”",
+        "“On my head? No, no! That can't be.”",
+        "“Yes, Grandma! They're really there!”"
+      ]
+    },
+    {
+      "id": "blame",
+      "text": [
+        "Und Opa: „Oma hat sie nicht, ich habe sie nicht. Dann hast du sie!“",
+        "Und Oma: „Ja! Und meine hast du auch!“",
+        "Opa hat eine Brille auf dem Kopf. Oma hat eine Brille auf dem Kopf. Und ich? Ich habe nichts!"
+      ],
+      "english": [
+        "And Grandpa: “Grandma doesn't have them, I don't have them. Then you have them!”",
+        "And Grandma: “Yes! And you have mine too!”",
+        "Grandpa has glasses on his head. Grandma has glasses on her head. And me? I have nothing!"
+      ]
+    }
+  ]
+}

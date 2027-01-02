@@ -1,0 +1,347 @@
+{
+  "language": "fra",
+  "grams": 100,
+  "choice_grams": 100,
+  "title": "Le chat est là",
+  "title_english": "The Cat Is Here",
+  "genre": "everyday",
+  "names": [
+    "Zoé",
+    "Jules",
+    "Minou"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "chat"
+      ],
+      "english": "cat"
+    },
+    {
+      "forms": [
+        "lit"
+      ],
+      "english": "bed"
+    },
+    {
+      "forms": [
+        "dormir",
+        "dort",
+        "dors"
+      ],
+      "english": "to sleep"
+    },
+    {
+      "forms": [
+        "manger",
+        "mange"
+      ],
+      "english": "to eat"
+    },
+    {
+      "forms": [
+        "veut"
+      ],
+      "english": "wants"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Je suis Zoé. J'ai un chat, Minou.",
+        "Je veux dormir. Mais le chat est là. Il dort sur le lit !"
+      ],
+      "english": [
+        "I'm Zoé. I have a cat, Minou.",
+        "I want to sleep. But the cat is here. He's sleeping on the bed!"
+      ],
+      "choices": [
+        {
+          "english": "Tell Minou that you want to sleep.",
+          "answers": [
+            "Minou, je veux dormir.",
+            "Je veux dormir, Minou."
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Ask Minou if he wants to eat.",
+          "answers": [
+            "Minou, tu veux manger ?",
+            "Tu veux manger, Minou ?",
+            "Est-ce que tu veux manger, Minou ?"
+          ],
+          "to": "eat"
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "Mais Minou est un chat. Il dort.",
+        "Maintenant, Jules est là. Il veut dormir aussi.",
+        "— Zoé ? Tu ne dors pas ?"
+      ],
+      "english": [
+        "But Minou is a cat. He's asleep.",
+        "Now Jules is here. He wants to sleep too.",
+        "“Zoé? You're not asleep?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Jules that the cat is on the bed.",
+          "answers": [
+            "Le chat est sur le lit.",
+            "Minou est sur le lit.",
+            "Le chat est dans le lit."
+          ],
+          "to": "whose"
+        },
+        {
+          "english": "Tell Jules that you're going to sleep with the cat.",
+          "answers": [
+            "Je vais dormir avec le chat.",
+            "Je vais dormir avec Minou."
+          ],
+          "to": "squeeze"
+        }
+      ]
+    },
+    {
+      "id": "whose",
+      "text": [
+        "— Sur le lit ? Mais c'est le lit de qui ? De Minou ?"
+      ],
+      "english": [
+        "“On the bed? But whose bed is it? Minou's?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the bed belongs to the two of you.",
+          "answers": [
+            "Le lit est à nous.",
+            "Il est à nous.",
+            "C'est à nous."
+          ],
+          "to": "ours"
+        },
+        {
+          "english": "Tell him that it's Minou's bed.",
+          "answers": [
+            "C'est le lit de Minou.",
+            "Le lit est à Minou."
+          ],
+          "to": "cats"
+        }
+      ]
+    },
+    {
+      "id": "ours",
+      "text": [
+        "— C'est ça ! Le lit est à nous !",
+        "Mais Minou est là, et il dort."
+      ],
+      "english": [
+        "“That's right! The bed is ours!”",
+        "But Minou is here, and he's asleep."
+      ],
+      "choices": [
+        {
+          "english": "Ask Minou if he wants to eat.",
+          "answers": [
+            "Minou, tu veux manger ?",
+            "Tu veux manger, Minou ?",
+            "Est-ce que tu veux manger, Minou ?"
+          ],
+          "to": "eats"
+        },
+        {
+          "english": "Tell Jules that you're going to sleep with the cat.",
+          "answers": [
+            "Je vais dormir avec le chat.",
+            "Je vais dormir avec Minou."
+          ],
+          "to": "share"
+        }
+      ]
+    },
+    {
+      "id": "squeeze",
+      "text": [
+        "Maintenant, je suis dans le lit avec Minou.",
+        "Mais Jules est là.",
+        "— Zoé ! Je veux dormir aussi !"
+      ],
+      "english": [
+        "Now I'm in the bed with Minou.",
+        "But Jules is here.",
+        "“Zoé! I want to sleep too!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Jules: here, with us.",
+          "answers": [
+            "Ici, avec nous."
+          ],
+          "to": "share"
+        },
+        {
+          "english": "Tell Minou: not here.",
+          "answers": [
+            "Pas ici, Minou.",
+            "Minou, pas ici !"
+          ],
+          "to": "moves"
+        }
+      ]
+    },
+    {
+      "id": "eat",
+      "text": [
+        "Maintenant, Minou mange.",
+        "Et j'ai tout le lit !"
+      ],
+      "english": [
+        "Now Minou is eating.",
+        "And I have the whole bed!"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to sleep.",
+          "answers": [
+            "Je vais dormir.",
+            "Maintenant, je vais dormir."
+          ],
+          "to": "back"
+        },
+        {
+          "english": "Say that you want to eat too.",
+          "answers": [
+            "Je veux manger aussi.",
+            "Je vais manger aussi."
+          ],
+          "to": "snack"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "Je suis dans le lit. Maintenant, Jules est là. Il veut dormir aussi.",
+        "Mais Minou est là aussi, sur le lit !"
+      ],
+      "english": [
+        "I'm in the bed. Now Jules is here. He wants to sleep too.",
+        "But Minou is here too, on the bed!"
+      ],
+      "choices": [
+        {
+          "english": "Tell Minou: not here.",
+          "answers": [
+            "Pas ici, Minou.",
+            "Minou, pas ici !"
+          ],
+          "to": "moves"
+        },
+        {
+          "english": "Tell Minou: here, with us.",
+          "answers": [
+            "Ici, avec nous.",
+            "Ici, Minou, avec nous."
+          ],
+          "to": "share"
+        }
+      ]
+    },
+    {
+      "id": "snack",
+      "text": [
+        "Je suis avec Minou, et on mange.",
+        "Maintenant, Jules est là. Il veut dormir.",
+        "— Zoé ? Tu ne dors pas ?"
+      ],
+      "english": [
+        "I'm with Minou, and we're eating.",
+        "Now Jules is here. He wants to sleep.",
+        "“Zoé? You're not asleep?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're going to sleep now.",
+          "answers": [
+            "Je vais dormir maintenant.",
+            "Maintenant, je vais dormir."
+          ],
+          "to": "eats"
+        },
+        {
+          "english": "Ask him if he wants to eat.",
+          "answers": [
+            "Tu veux manger ?",
+            "Est-ce que tu veux manger ?",
+            "Tu veux manger aussi ?"
+          ],
+          "to": "party"
+        }
+      ]
+    },
+    {
+      "id": "eats",
+      "text": [
+        "Minou mange. Et nous, on est dans le lit.",
+        "Maintenant, on dort."
+      ],
+      "english": [
+        "Minou is eating. And we're in the bed.",
+        "Now we're sleeping."
+      ]
+    },
+    {
+      "id": "moves",
+      "text": [
+        "Maintenant, Minou dort, mais pas sur le lit.",
+        "Et nous, on est dans le lit. On dort aussi."
+      ],
+      "english": [
+        "Now Minou is asleep, but not on the bed.",
+        "And we're in the bed. We're sleeping too."
+      ]
+    },
+    {
+      "id": "share",
+      "text": [
+        "On est dans le lit, et Minou est avec nous.",
+        "Il dort sur Jules. Et maintenant, on dort aussi."
+      ],
+      "english": [
+        "We're in the bed, and Minou is with us.",
+        "He's sleeping on Jules. And now we're sleeping too."
+      ]
+    },
+    {
+      "id": "party",
+      "text": [
+        "— Je veux manger aussi !",
+        "Maintenant, Jules mange.",
+        "Et Minou ? Il ne mange pas. Il est sur le lit, et il dort !"
+      ],
+      "english": [
+        "“I want to eat too!”",
+        "Now Jules is eating.",
+        "And Minou? He isn't eating. He's on the bed, and he's asleep!"
+      ]
+    },
+    {
+      "id": "cats",
+      "text": [
+        "— Le lit de Minou ? Et nous ?",
+        "Nous, on ne dort pas. Minou, si."
+      ],
+      "english": [
+        "“Minou's bed? And what about us?”",
+        "We're not sleeping. Minou is."
+      ]
+    }
+  ]
+}

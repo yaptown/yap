@@ -1,0 +1,360 @@
+{
+  "language": "jpn",
+  "grams": 150,
+  "choice_grams": 150,
+  "title": "鍵はどこ？",
+  "title_english": "Where's My Key?",
+  "genre": "everyday",
+  "names": [
+    "直人"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "鍵"
+      ],
+      "english": "key"
+    },
+    {
+      "forms": [
+        "仕事"
+      ],
+      "english": "work"
+    },
+    {
+      "forms": [
+        "かばん"
+      ],
+      "english": "bag"
+    },
+    {
+      "forms": [
+        "どこ"
+      ],
+      "english": "where"
+    },
+    {
+      "forms": [
+        "じゃあ"
+      ],
+      "english": "then, in that case"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "この家には、私と直人がいる。",
+        "今日は仕事に行く。でも、私の鍵がない！　かばんの中にはない。",
+        "「直人、私の鍵はどこ？」",
+        "「かばんの中は？」"
+      ],
+      "english": [
+        "There are two of us in this house, me and Naoto.",
+        "Today I'm going to work. But my key's gone! It isn't in my bag.",
+        "“Naoto, where's my key?”",
+        "“What about in your bag?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it isn't in your bag.",
+          "answers": [
+            "かばんの中にはないよ。",
+            "かばんの中にはない。",
+            "私のかばんの中にはないよ。"
+          ],
+          "to": "notbag"
+        },
+        {
+          "english": "Ask him where his key is.",
+          "answers": [
+            "直人の鍵はどこ？",
+            "直人の鍵は？",
+            "直人のはどこ？"
+          ],
+          "to": "hiskey"
+        }
+      ]
+    },
+    {
+      "id": "notbag",
+      "text": [
+        "「どこかな……」",
+        "「直人の鍵はどこ？」",
+        "「鍵はかばんの中だよ。……ここにも鍵がある！　この鍵は？」",
+        "私はその鍵を見る。私の鍵じゃない。"
+      ],
+      "english": [
+        "“Where could it be…”",
+        "“Where's your key?”",
+        "“It's in my bag. …There's a key here too! What about this key?”",
+        "I look at the key. It isn't my key."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's his key.",
+          "answers": [
+            "それは直人の鍵だよ。",
+            "直人の鍵だよ。",
+            "それは直人のだよ。"
+          ],
+          "to": "his"
+        },
+        {
+          "english": "Tell him that it isn't your key.",
+          "answers": [
+            "それは私の鍵じゃないよ。",
+            "私の鍵じゃない。",
+            "私のじゃないよ。"
+          ],
+          "to": "notmine"
+        }
+      ]
+    },
+    {
+      "id": "hiskey",
+      "text": [
+        "「鍵はかばんの中だよ」",
+        "「私の鍵は、かばんの中にはないよ」",
+        "「じゃあ、どこかな……。ここに鍵がある！　この鍵は？」",
+        "私はその鍵を見る。私の鍵じゃない。"
+      ],
+      "english": [
+        "“It's in my bag.”",
+        "“My key isn't in my bag.”",
+        "“Then where could it be… There's a key here! What about this key?”",
+        "I look at the key. It isn't my key."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's his key.",
+          "answers": [
+            "それは直人の鍵だよ。",
+            "直人の鍵だよ。",
+            "それは直人のだよ。"
+          ],
+          "to": "his"
+        },
+        {
+          "english": "Tell him that it isn't your key.",
+          "answers": [
+            "それは私の鍵じゃないよ。",
+            "私の鍵じゃない。",
+            "私のじゃないよ。"
+          ],
+          "to": "notmine"
+        }
+      ]
+    },
+    {
+      "id": "notmine",
+      "text": [
+        "「じゃあ、どこかな……。僕は、今日は仕事がないから、家にいるよ。一緒に家にいるのはどう？」"
+      ],
+      "english": [
+        "“Then where could it be… I don't have any work today, so I'll be at home. How about staying at home together?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you'll stay at home today.",
+          "answers": [
+            "今日は家にいるよ。",
+            "今日は家にいる。",
+            "じゃあ、今日は家にいるよ。"
+          ],
+          "to": "home"
+        },
+        {
+          "english": "Ask him if the key is his.",
+          "answers": [
+            "それは直人の鍵？",
+            "その鍵は直人の？",
+            "直人の鍵じゃないの？"
+          ],
+          "to": "his"
+        },
+        {
+          "english": "Tell him that you're going to work.",
+          "answers": [
+            "仕事に行くよ。",
+            "私は仕事に行く。",
+            "でも、仕事に行くよ。"
+          ],
+          "to": "nokey"
+        }
+      ]
+    },
+    {
+      "id": "his",
+      "text": [
+        "「この鍵が？　でも、鍵はかばんの中だよ」",
+        "「この鍵は私のじゃない。だから、直人の鍵だよ」",
+        "「じゃあ、かばんの中の鍵は？」"
+      ],
+      "english": [
+        "“This key? But my key's in my bag.”",
+        "“This key isn't mine. So it's your key.”",
+        "“Then what about the key in my bag?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that that one is your key.",
+          "answers": [
+            "それは私の鍵だよ。",
+            "私の鍵だよ！",
+            "それは私のだよ。"
+          ],
+          "to": "mine"
+        },
+        {
+          "english": "Tell him that that one is his key too.",
+          "answers": [
+            "その鍵も直人のだよ。",
+            "その鍵も直人の鍵だよ。"
+          ],
+          "to": "also"
+        }
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "直人は自分のかばんの中を見る。",
+        "「この鍵は……！」",
+        "「それは私の鍵だよ！」",
+        "「僕は、この鍵だと……」",
+        "私の鍵は、もう私のかばんの中だ。",
+        "「もう仕事に行くの？　僕は、今日は家にいるよ。一緒に家にいるのはどう？」"
+      ],
+      "english": [
+        "Naoto looks in his bag.",
+        "“This key…!”",
+        "“That's my key!”",
+        "“I thought it was this one…”",
+        "Now my key's in my own bag.",
+        "“Are you going to work already? I'll be at home today. How about staying at home together?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're going to work.",
+          "answers": [
+            "仕事に行くよ。",
+            "私は仕事に行くよ。",
+            "でも、仕事に行くよ。"
+          ],
+          "to": "work"
+        },
+        {
+          "english": "Tell him that you'll stay at home today.",
+          "answers": [
+            "今日は家にいるよ。",
+            "今日は家にいる。",
+            "じゃあ、今日は家にいるよ。"
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "also",
+      "text": [
+        "「その鍵も？」",
+        "直人は自分のかばんの中を見る。",
+        "「この鍵は……！」",
+        "「それは私の鍵だよ！」",
+        "私の鍵は、もう私のかばんの中だ。",
+        "「もう仕事に行くの？　僕は、今日は家にいるよ。一緒に家にいるのはどう？」"
+      ],
+      "english": [
+        "“That one too?”",
+        "Naoto looks in his bag.",
+        "“This key…!”",
+        "“That's my key!”",
+        "Now my key's in my own bag.",
+        "“Are you going to work already? I'll be at home today. How about staying at home together?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're going to work.",
+          "answers": [
+            "仕事に行くよ。",
+            "私は仕事に行くよ。",
+            "でも、仕事に行くよ。"
+          ],
+          "to": "work"
+        },
+        {
+          "english": "Tell him that you'll stay at home today.",
+          "answers": [
+            "今日は家にいるよ。",
+            "今日は家にいる。",
+            "じゃあ、今日は家にいるよ。"
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "text": [
+        "「いいよ。鍵はかばんの中？」",
+        "「かばんの中だよ！」",
+        "私は仕事に行く。鍵と一緒に！"
+      ],
+      "english": [
+        "“OK. Is your key in your bag?”",
+        "“It's in my bag!”",
+        "I go to work. Together with my key!"
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "「いいね！　一緒に何をする？」",
+        "鍵はもういい。今日は家にいるから。",
+        "仕事より、直人と一緒にいる方がいい。"
+      ],
+      "english": [
+        "“Great! What shall we do together?”",
+        "Never mind the key now. I'm staying at home today.",
+        "Being with Naoto is better than work."
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "「いいね！　でも、この鍵は？」",
+        "「それは直人の鍵だと思うよ」",
+        "「でも、鍵はかばんの中に……」",
+        "直人は自分のかばんの中を見る。",
+        "「この鍵は……！」",
+        "「それは私の鍵だよ！」",
+        "でも、今日は家にいる。仕事より、直人と一緒にいる方がいい。"
+      ],
+      "english": [
+        "“Great! But what about this key?”",
+        "“I think that's your key.”",
+        "“But my key's in my bag…”",
+        "Naoto looks in his bag.",
+        "“This key…!”",
+        "“That's my key!”",
+        "But today I'm staying at home. Being with Naoto is better than work."
+      ]
+    },
+    {
+      "id": "nokey",
+      "text": [
+        "「でも、鍵がないよ？」",
+        "「今日は直人が家にいるから、いいよ」",
+        "私は仕事に行く。でも、あの鍵は私のじゃない。だから、直人の鍵だ。じゃあ、直人のかばんの中の鍵は？",
+        "私の鍵だ！　でも、私はもう仕事だ。"
+      ],
+      "english": [
+        "“But you don't have a key, do you?”",
+        "“You're at home today, so it's fine.”",
+        "I go to work. But that key isn't mine. So it's Naoto's key. Then what about the key in Naoto's bag?",
+        "It's my key! But I'm already at work."
+      ]
+    }
+  ]
+}

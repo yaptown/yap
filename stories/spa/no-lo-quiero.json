@@ -1,0 +1,490 @@
+{
+  "language": "spa",
+  "grams": 1250,
+  "choice_grams": 1000,
+  "title": "No lo quiero en la cama",
+  "title_english": "I Don't Want Him in the Bed",
+  "genre": "comedy of manners",
+  "names": [
+    "Diego",
+    "Clara",
+    "Bruno"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "boda"
+      ],
+      "english": "wedding"
+    },
+    {
+      "forms": [
+        "anillos"
+      ],
+      "english": "rings"
+    },
+    {
+      "forms": [
+        "perro"
+      ],
+      "english": "dog"
+    },
+    {
+      "forms": [
+        "contento"
+      ],
+      "english": "happy"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Dentro de una hora es la boda de Diego y Clara. Diego es mi mejor amigo.",
+        "Diego tiene un perro muy viejo. Se llama Bruno, y Diego lo quiere mucho.",
+        "—Bruno está arriba —me dice Diego—. ¿Lo puedes ir a buscar? Hoy tiene que entrar con los anillos.",
+        "Voy arriba, y ahí está Bruno. Está en la puerta de la habitación. Clara está ahí con su madre, y lo puedo escuchar todo.",
+        "—Yo quiero mucho a Diego —dice Clara—. Pero no quiero vivir con su perro. Cuando estoy en casa de Diego, Bruno siempre está en la cama, y yo no puedo dormir.",
+        "—¿Y Diego lo sabe? —dice su madre.",
+        "—No. No sé cómo decir la verdad."
+      ],
+      "english": [
+        "In an hour it's Diego and Clara's wedding. Diego is my best friend.",
+        "Diego has a very old dog. His name is Bruno, and Diego loves him very much.",
+        "“Bruno is upstairs,” Diego tells me. “Can you go and get him? Today he has to come in with the rings.”",
+        "I go upstairs, and there's Bruno. He's at the door of the bedroom. Clara is there with her mother, and I can hear everything.",
+        "“I love Diego very much,” says Clara. “But I don't want to live with his dog. When I'm at Diego's house, Bruno is always in the bed, and I can't sleep.”",
+        "“And does Diego know?” says her mother.",
+        "“No. I don't know how to tell the truth.”"
+      ],
+      "choices": [
+        {
+          "english": "Go in and talk to Clara.",
+          "answers": [
+            "Clara, tenemos que hablar.",
+            "Voy a hablar con Clara.",
+            "Quiero hablar con Clara."
+          ],
+          "to": "clara"
+        },
+        {
+          "english": "Go back to Diego and talk to him.",
+          "answers": [
+            "Voy a hablar con Diego.",
+            "Quiero hablar con Diego."
+          ],
+          "to": "abajo"
+        }
+      ]
+    },
+    {
+      "id": "clara",
+      "text": [
+        "—Lo siento, Clara. Estaba en la puerta. Ahora sé que no quieres vivir con Bruno.",
+        "—¡Es que no puedo más! —dice Clara—. Bruno siempre quiere dormir entre Diego y yo. ¡Y el pelo! ¡Está por toda la cama!",
+        "—¿Y por qué Diego no lo sabe?",
+        "—Porque quiere mucho a su perro. Tal vez me va a decir: «Entonces no hay boda»."
+      ],
+      "english": [
+        "“I'm sorry, Clara. I was at the door. Now I know you don't want to live with Bruno.”",
+        "“It's just that I can't take any more!” says Clara. “Bruno always wants to sleep between Diego and me. And the hair! It's all over the bed!”",
+        "“And why doesn't Diego know?”",
+        "“Because he loves his dog very much. Maybe he's going to tell me, 'Then there's no wedding.'”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she has to talk to Diego now.",
+          "answers": [
+            "Tienes que hablar con Diego ahora.",
+            "Tienes que hablar con Diego.",
+            "Tienes que decir la verdad."
+          ],
+          "to": "hablan"
+        },
+        {
+          "english": "Tell her that you're not going to say anything to Diego.",
+          "answers": [
+            "No le voy a decir nada a Diego.",
+            "No voy a decir nada."
+          ],
+          "to": "abajo"
+        }
+      ]
+    },
+    {
+      "id": "abajo",
+      "text": [
+        "Diego está abajo, con los anillos en la mano. Bruno viene conmigo.",
+        "—¡Aquí está Bruno! —dice Diego—. Gracias. ¿Y Clara? ¿Está feliz?",
+        "Diego no sabe que Clara no quiere vivir con el perro."
+      ],
+      "english": [
+        "Diego is downstairs, with the rings in his hand. Bruno comes with me.",
+        "“Here's Bruno!” says Diego. “Thank you. And Clara? Is she happy?”",
+        "Diego doesn't know that Clara doesn't want to live with the dog."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Clara is very happy.",
+          "answers": [
+            "Sí, Clara está muy feliz.",
+            "Sí, está muy feliz."
+          ],
+          "to": "boda"
+        },
+        {
+          "english": "Tell him that Clara doesn't want to live with Bruno.",
+          "answers": [
+            "Clara no quiere vivir con Bruno.",
+            "Clara no quiere vivir con el perro."
+          ],
+          "to": "diego"
+        },
+        {
+          "english": "Tell him that he has to talk to Clara.",
+          "answers": [
+            "Tienes que hablar con Clara.",
+            "Tienes que hablar con ella."
+          ],
+          "to": "hablan"
+        }
+      ]
+    },
+    {
+      "id": "diego",
+      "text": [
+        "—¿Qué? ¿Te lo dijo ella?",
+        "—Se lo dijo a su madre, y yo estaba en la puerta.",
+        "—¡Pero Bruno siempre está conmigo! ¡Es como un hijo para mí!",
+        "—Lo sé.",
+        "—No puedo vivir sin Bruno. Y tampoco puedo vivir sin Clara. ¿Qué puedo hacer?"
+      ],
+      "english": [
+        "“What? Did she tell you that?”",
+        "“She told her mother, and I was at the door.”",
+        "“But Bruno is always with me! He's like a son to me!”",
+        "“I know.”",
+        "“I can't live without Bruno. And I can't live without Clara either. What can I do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to talk to Clara, because she loves him.",
+          "answers": [
+            "Tienes que hablar con Clara. Ella te quiere.",
+            "Tienes que hablar con ella."
+          ],
+          "to": "hablan"
+        },
+        {
+          "english": "Tell him that then there's no wedding.",
+          "answers": [
+            "Entonces no hay boda."
+          ],
+          "to": "coche"
+        }
+      ]
+    },
+    {
+      "id": "coche",
+      "text": [
+        "—Es verdad —dice Diego—. Sin Bruno, no hay boda.",
+        "Un minuto después, los tres estamos en el coche: Diego, Bruno y yo. Entonces viene Clara.",
+        "—¡Diego! ¿Te vas? ¿Y la boda?",
+        "—¡Tú no quieres vivir con mi perro! Mi amigo me dijo la verdad.",
+        "—¡Pero te quiero a ti! —dice ella—. Por favor, tenemos que hablar."
+      ],
+      "english": [
+        "“It's true,” says Diego. “Without Bruno, there's no wedding.”",
+        "A minute later, the three of us are in the car: Diego, Bruno and me. Then Clara comes.",
+        "“Diego! Are you leaving? What about the wedding?”",
+        "“You don't want to live with my dog! My friend told me the truth.”",
+        "“But I love you!” she says. “Please, we have to talk.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Diego that he has to talk to her.",
+          "answers": [
+            "Diego, tienes que hablar con ella.",
+            "Tienes que hablar con Clara."
+          ],
+          "to": "hablan"
+        },
+        {
+          "english": "Tell Clara that you're leaving.",
+          "answers": [
+            "Lo siento, Clara. Nos vamos.",
+            "Vamos a mi casa.",
+            "Nos vamos a mi casa."
+          ],
+          "to": "end_casa"
+        }
+      ]
+    },
+    {
+      "id": "hablan",
+      "text": [
+        "Ahora estamos juntos los tres: Diego, Clara y yo.",
+        "—Diego, te quiero —dice Clara—. Pero no quiero vivir con Bruno. Siempre está en la cama, y yo no puedo dormir.",
+        "—Tú también eres muy importante para mí —dice Diego—. Pero Bruno es viejo, y me necesita.",
+        "Clara me mira a mí. Diego también.",
+        "—Tú eres nuestro amigo —dice ella—. ¿Qué podemos hacer?"
+      ],
+      "english": [
+        "Now the three of us are together: Diego, Clara and me.",
+        "“Diego, I love you,” says Clara. “But I don't want to live with Bruno. He's always in the bed, and I can't sleep.”",
+        "“You're very important to me too,” says Diego. “But Bruno is old, and he needs me.”",
+        "Clara looks at me. So does Diego.",
+        "“You're our friend,” she says. “What can we do?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that Bruno can live with you.",
+          "answers": [
+            "Bruno puede vivir conmigo.",
+            "Bruno puede vivir en mi casa."
+          ],
+          "to": "oferta"
+        },
+        {
+          "english": "Say that Bruno can sleep outside.",
+          "answers": [
+            "Bruno puede dormir afuera.",
+            "El perro puede dormir afuera."
+          ],
+          "to": "otra"
+        }
+      ]
+    },
+    {
+      "id": "oferta",
+      "text": [
+        "—¿Contigo? —dice Diego—. ¿De verdad?",
+        "—Sí. Mi casa está cerca de aquí. Puedes ver a Bruno todos los días.",
+        "—Pero es difícil vivir con él. Siempre quiere comer, y siempre quiere dormir en la cama —dice Diego.",
+        "En casa siempre estoy solo, y Bruno me gusta mucho. Pero también me gusta dormir bien."
+      ],
+      "english": [
+        "“With you?” says Diego. “Really?”",
+        "“Yes. My house is near here. You can see Bruno every day.”",
+        "“But it's hard to live with him. He always wants to eat, and he always wants to sleep in the bed,” says Diego.",
+        "At home I'm always alone, and I like Bruno a lot. But I also like to sleep well."
+      ],
+      "choices": [
+        {
+          "english": "Say that Bruno can sleep with you every day.",
+          "answers": [
+            "Bruno puede dormir conmigo todos los días.",
+            "Puede dormir conmigo todos los días."
+          ],
+          "to": "end_conmigo"
+        },
+        {
+          "english": "Say that Bruno can be one day with you and one day with them.",
+          "answers": [
+            "Un día conmigo y un día con ustedes.",
+            "Bruno puede estar un día conmigo y un día con ustedes."
+          ],
+          "to": "end_dos"
+        }
+      ]
+    },
+    {
+      "id": "otra",
+      "text": [
+        "—¿Afuera? —dice Diego—. Pero a Bruno no le gusta dormir solo.",
+        "—Y a mí no me gusta dormir con Bruno —dice Clara.",
+        "¿Quién puede dormir con el perro?"
+      ],
+      "english": [
+        "“Outside?” says Diego. “But Bruno doesn't like to sleep alone.”",
+        "“And I don't like to sleep with Bruno,” says Clara.",
+        "Who can sleep with the dog?"
+      ],
+      "choices": [
+        {
+          "english": "Tell Diego that he can sleep outside with Bruno.",
+          "answers": [
+            "Diego, tú puedes dormir afuera con Bruno.",
+            "Puedes dormir afuera con él."
+          ],
+          "to": "end_afuera"
+        },
+        {
+          "english": "Say that Bruno can be one day with you and one day with them.",
+          "answers": [
+            "Un día conmigo y un día con ustedes.",
+            "Bruno puede estar un día conmigo y un día con ustedes."
+          ],
+          "to": "end_dos"
+        }
+      ]
+    },
+    {
+      "id": "boda",
+      "text": [
+        "Una hora después, todo el mundo está en la boda. Bruno viene con los anillos. Luego ve la comida, y va hacia la mesa.",
+        "—Te quiero, Clara —dice Diego—. Desde hoy vamos a vivir juntos: tú, Bruno y yo. ¡Y Bruno va a dormir siempre con nosotros!",
+        "Clara mira a Bruno, y no dice nada. Diego todavía no sabe la verdad."
+      ],
+      "english": [
+        "An hour later, everybody is at the wedding. Bruno comes with the rings. Then he sees the food, and he goes toward the table.",
+        "“I love you, Clara,” says Diego. “From today we're going to live together: you, Bruno and me. And Bruno is always going to sleep with us!”",
+        "Clara looks at Bruno, and she doesn't say anything. Diego still doesn't know the truth."
+      ],
+      "choices": [
+        {
+          "english": "Tell Diego, in front of everyone, that Clara doesn't want to live with Bruno.",
+          "answers": [
+            "Diego, Clara no quiere vivir con Bruno.",
+            "Clara no quiere vivir con el perro."
+          ],
+          "to": "todos"
+        },
+        {
+          "english": "Don't say anything.",
+          "answers": [
+            "No voy a decir nada.",
+            "No quiero decir nada."
+          ],
+          "to": "end_nada"
+        }
+      ]
+    },
+    {
+      "id": "todos",
+      "text": [
+        "Todo el mundo me mira.",
+        "—¿Y cómo lo sabes tú? —me dice Diego.",
+        "—Clara se lo dijo a su madre, y yo estaba en la puerta.",
+        "—Es verdad —dice Clara—. Te quiero, Diego, pero no puedo dormir con un perro en la cama.",
+        "Bruno no escucha. Está sobre la mesa, con la comida de la boda.",
+        "—Está bien —me dice Diego—. ¿Y qué vamos a hacer con Bruno?"
+      ],
+      "english": [
+        "Everybody looks at me.",
+        "“And how do you know?” Diego says to me.",
+        "“Clara told her mother, and I was at the door.”",
+        "“It's true,” says Clara. “I love you, Diego, but I can't sleep with a dog in the bed.”",
+        "Bruno isn't listening. He's on the table, with the wedding food.",
+        "“All right,” Diego says to me. “And what are we going to do with Bruno?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that Bruno can live with you.",
+          "answers": [
+            "Bruno puede vivir conmigo.",
+            "Bruno puede vivir en mi casa."
+          ],
+          "to": "oferta"
+        },
+        {
+          "english": "Say that Bruno can sleep outside.",
+          "answers": [
+            "Bruno puede dormir afuera.",
+            "El perro puede dormir afuera."
+          ],
+          "to": "otra"
+        }
+      ]
+    },
+    {
+      "id": "end_conmigo",
+      "text": [
+        "Diego dice que sí, y Clara también. Todo el mundo está feliz en la boda.",
+        "Ahora Bruno vive conmigo. Quiere toda mi comida y casi toda la cama. Pero ya no estoy solo.",
+        "Diego viene a ver a Bruno todos los días. Hoy Clara viene con él.",
+        "—¿Cómo estás, Clara?",
+        "—¡Muy bien! —dice Clara—. ¡Ahora puedo dormir toda la noche!",
+        "Luego mira a Bruno.",
+        "—Gracias —me dice—. Eres un buen amigo."
+      ],
+      "english": [
+        "Diego says yes, and so does Clara. Everybody is happy at the wedding.",
+        "Now Bruno lives with me. He wants all my food and almost all the bed. But I'm not alone anymore.",
+        "Diego comes to see Bruno every day. Today Clara comes with him.",
+        "“How are you, Clara?”",
+        "“Very well!” says Clara. “Now I can sleep all night!”",
+        "Then she looks at Bruno.",
+        "“Thank you,” she tells me. “You're a good friend.”"
+      ]
+    },
+    {
+      "id": "end_dos",
+      "text": [
+        "Diego dice que sí, y Clara también. Todo el mundo está feliz en la boda.",
+        "Ahora Bruno está un día conmigo y un día con ellos. Para Clara, es mejor que todos los días.",
+        "Cuando Bruno está conmigo, yo no puedo dormir, y Clara sí. Cuando está con ellos, Clara no puede dormir, y yo sí.",
+        "Bruno siempre puede dormir bien."
+      ],
+      "english": [
+        "Diego says yes, and so does Clara. Everybody is happy at the wedding.",
+        "Now Bruno is one day with me and one day with them. For Clara, it's better than every day.",
+        "When Bruno is with me, I can't sleep, and Clara can. When he's with them, Clara can't sleep, and I can.",
+        "Bruno can always sleep well."
+      ]
+    },
+    {
+      "id": "end_afuera",
+      "text": [
+        "—¿Yo? ¿Afuera? —dice Diego. Mira a Clara, y luego mira a Bruno—. Está bien. Lo voy a hacer.",
+        "Todo el mundo está feliz en la boda.",
+        "Un día voy a ver a Diego y a Clara a su casa.",
+        "—¿Cómo está Bruno?",
+        "—Muy bien —dice Clara—. Está afuera, y por la noche Diego va a dormir con él.",
+        "—¿Y tú? ¿Puedes dormir?",
+        "—¡Sí, muy bien! ¡Tengo toda la cama para mí!"
+      ],
+      "english": [
+        "“Me? Outside?” says Diego. He looks at Clara, and then he looks at Bruno. “All right. I'm going to do it.”",
+        "Everybody is happy at the wedding.",
+        "One day I go to see Diego and Clara at their house.",
+        "“How is Bruno?”",
+        "“Very well,” says Clara. “He's outside, and at night Diego goes to sleep with him.”",
+        "“And you? Can you sleep?”",
+        "“Yes, very well! I have the whole bed to myself!”"
+      ]
+    },
+    {
+      "id": "end_casa",
+      "text": [
+        "Así que no hay boda. Ahora Diego está en mi casa, y Bruno también.",
+        "Diego está muy mal, porque todavía quiere a Clara. Bruno está muy bien. Le gusta mi comida, y también le gusta la cama.",
+        "Bruno quiere dormir conmigo todos los días. ¡Y el pelo! ¡Está por toda la cama! Yo ya no puedo dormir.",
+        "—Lo siento, Diego. No puedo vivir con tu perro.",
+        "—Clara dijo lo mismo —me dice.",
+        "—Lo sé. Y ella te quiere. Tienes que hablar con ella."
+      ],
+      "english": [
+        "So there's no wedding. Now Diego is at my house, and so is Bruno.",
+        "Diego is in a very bad way, because he still loves Clara. Bruno is very well. He likes my food, and he likes the bed too.",
+        "Bruno wants to sleep with me every day. And the hair! It's all over the bed! I can't sleep anymore.",
+        "“I'm sorry, Diego. I can't live with your dog.”",
+        "“Clara said the same thing,” he tells me.",
+        "“I know. And she loves you. You have to talk to her.”"
+      ]
+    },
+    {
+      "id": "end_nada",
+      "text": [
+        "Clara no le dice nada a Diego. Yo tampoco.",
+        "Pero un día, después de la boda, Diego viene a mi casa con Bruno.",
+        "—Clara ya no quiere dormir en casa —me dice—. Ahora está en casa de su madre. ¡Y no sé por qué!",
+        "Ahora sí tengo que decir la verdad.",
+        "—Clara no puede dormir con Bruno en la cama.",
+        "—¿Y tú desde cuándo lo sabes?",
+        "—Desde el día de la boda. Lo siento.",
+        "Diego no está muy contento conmigo. Pero va a buscar a Clara, y esta noche Bruno va a dormir en mi casa."
+      ],
+      "english": [
+        "Clara doesn't say anything to Diego. Neither do I.",
+        "But one day, after the wedding, Diego comes to my house with Bruno.",
+        "“Clara doesn't want to sleep at home anymore,” he tells me. “Now she's at her mother's house. And I don't know why!”",
+        "Now I do have to tell the truth.",
+        "“Clara can't sleep with Bruno in the bed.”",
+        "“And since when have you known that?”",
+        "“Since the day of the wedding. I'm sorry.”",
+        "Diego isn't very happy with me. But he goes to get Clara, and tonight Bruno is going to sleep at my house."
+      ]
+    }
+  ]
+}

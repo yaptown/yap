@@ -1,0 +1,572 @@
+{
+  "language": "deu",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "Für Oma bin ich Lotte",
+  "title_english": "To Grandma I'm Lotte",
+  "genre": "family drama",
+  "names": [
+    "Lotte",
+    "Paris"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Oma"
+      ],
+      "english": "grandma"
+    },
+    {
+      "forms": [
+        "Brief",
+        "Briefe"
+      ],
+      "english": "letter"
+    },
+    {
+      "forms": [
+        "Freundin"
+      ],
+      "english": "friend (female)"
+    },
+    {
+      "forms": [
+        "böse"
+      ],
+      "english": "angry"
+    },
+    {
+      "forms": [
+        "lange her"
+      ],
+      "english": "long ago"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Mama muss arbeiten, und ich bin mit Oma allein zu Hause. Oma ist krank. Sie weiß oft nicht mehr, wer wir sind.",
+        "Heute sieht sie mich an, und dann ist sie auf einmal ganz glücklich.",
+        "„Lotte!“, sagt sie. „Endlich bist du da! Ich muss dir etwas sagen.“",
+        "Ich bin nicht Lotte. Ich kenne auch keine Lotte."
+      ],
+      "english": [
+        "Mum has to work, and I'm at home alone with Grandma. Grandma is ill. Often she doesn't know who we are any more.",
+        "Today she looks at me, and then all at once she's very happy.",
+        "“Lotte!” she says. “You're here at last! I have to tell you something.”",
+        "I'm not Lotte. I don't know any Lotte either."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're not Lotte.",
+          "answers": [
+            "Ich bin nicht Lotte.",
+            "Oma, ich bin nicht Lotte."
+          ],
+          "to": "not"
+        },
+        {
+          "english": "Ask her, as Lotte, what she wants to tell you.",
+          "answers": [
+            "Was willst du mir sagen?",
+            "Was möchtest du mir sagen?"
+          ],
+          "to": "lotte"
+        }
+      ]
+    },
+    {
+      "id": "not",
+      "text": [
+        "„Nicht?“ Oma sieht mich noch einmal an. „Ach ja, natürlich.“ Jetzt weiß sie wieder, wer ich bin.",
+        "„Wer ist denn Lotte?“",
+        "„Meine Freundin von früher. Ich wollte mit ihr weg von hier und in Paris leben. Dann war der Tag da, der Zug war da, und Lotte war da. Nur ich bin nicht gekommen.“",
+        "„Warum nicht?“",
+        "„Ich hatte Angst. Und das habe ich ihr nie gesagt.“"
+      ],
+      "english": [
+        "“You're not?” Grandma looks at me again. “Oh yes, of course.” Now she knows who I am again.",
+        "“Who is Lotte, then?”",
+        "“My friend from the old days. I wanted to get away from here with her and live in Paris. Then the day came, the train was there, and Lotte was there. Only I didn't come.”",
+        "“Why not?”",
+        "“I was afraid. And I never told her that.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her where Lotte is now.",
+          "answers": [
+            "Wo ist Lotte jetzt?",
+            "Und wo ist Lotte jetzt?"
+          ],
+          "to": "where"
+        },
+        {
+          "english": "Ask her if Lotte was angry.",
+          "answers": [
+            "War Lotte böse?",
+            "War sie dir böse?"
+          ],
+          "to": "angry"
+        }
+      ]
+    },
+    {
+      "id": "lotte",
+      "text": [
+        "„Ich wollte doch mit dir weg von hier und in Paris leben“, sagt Oma. „Dann war der Tag da, der Zug war da, und du warst da. Nur ich bin nicht gekommen.“",
+        "„Warum nicht?“",
+        "„Ich hatte Angst. Und ich habe es dir nie gesagt. Es tut mir leid, Lotte. Bist du mir noch böse?“"
+      ],
+      "english": [
+        "“I wanted to get away from here with you and live in Paris,” says Grandma. “Then the day came, the train was there, and you were there. Only I didn't come.”",
+        "“Why not?”",
+        "“I was afraid. And I never told you. I'm sorry, Lotte. Are you still angry with me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're not angry.",
+          "answers": [
+            "Ich bin dir nicht böse.",
+            "Nein, ich bin nicht böse."
+          ],
+          "to": "forgive"
+        },
+        {
+          "english": "Tell her that you're not Lotte.",
+          "answers": [
+            "Ich bin nicht Lotte.",
+            "Oma, ich bin nicht Lotte."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell her that you two are going to Paris now.",
+          "answers": [
+            "Wir fahren jetzt nach Paris!",
+            "Komm, wir fahren nach Paris!"
+          ],
+          "to": "game"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "text": [
+        "„In Paris. Sie ist ohne mich gegangen“, sagt Oma. „Sie hat mir von dort drei Briefe geschrieben. Hier sind sie.“",
+        "„Und was hat sie geschrieben?“",
+        "„Ich weiß es nicht. Ich wollte sie nie lesen. Ich habe Angst, dass Lotte mir böse ist.“"
+      ],
+      "english": [
+        "“In Paris. She went without me,” says Grandma. “She wrote me three letters from there. Here they are.”",
+        "“And what did she write?”",
+        "“I don't know. I never wanted to read them. I'm afraid that Lotte is angry with me.”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest reading the letters together.",
+          "answers": [
+            "Wollen wir die Briefe zusammen lesen?",
+            "Ich möchte die Briefe mit dir lesen."
+          ],
+          "to": "read"
+        },
+        {
+          "english": "Say that she doesn't have to read them.",
+          "answers": [
+            "Du musst sie nicht lesen.",
+            "Du musst die Briefe nicht lesen."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "angry",
+      "text": [
+        "„Das weiß ich nicht“, sagt Oma. „Sie ist ohne mich nach Paris gegangen. Sie hat mir von dort drei Briefe geschrieben. Hier sind sie.“",
+        "„Und was hat sie geschrieben?“",
+        "„Ich weiß es nicht. Ich wollte sie nie lesen. Ich habe Angst, dass Lotte mir böse ist.“"
+      ],
+      "english": [
+        "“I don't know,” says Grandma. “She went to Paris without me. She wrote me three letters from there. Here they are.”",
+        "“And what did she write?”",
+        "“I don't know. I never wanted to read them. I'm afraid that Lotte is angry with me.”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest reading the letters together.",
+          "answers": [
+            "Wollen wir die Briefe zusammen lesen?",
+            "Ich möchte die Briefe mit dir lesen."
+          ],
+          "to": "read"
+        },
+        {
+          "english": "Say that she doesn't have to read them.",
+          "answers": [
+            "Du musst sie nicht lesen.",
+            "Du musst die Briefe nicht lesen."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "„Nicht?“ Oma sieht mich noch einmal an. „Ach ja, natürlich.“ Jetzt weiß sie wieder, wer ich bin. „Lotte ist in Paris. Sie ist ohne mich gegangen. Sie hat mir von dort drei Briefe geschrieben. Hier sind sie. Aber ich wollte sie nie lesen. Ich habe Angst, dass Lotte mir böse ist.“"
+      ],
+      "english": [
+        "“You're not?” Grandma looks at me again. “Oh yes, of course.” Now she knows who I am again. “Lotte is in Paris. She went without me. She wrote me three letters from there. Here they are. But I never wanted to read them. I'm afraid that Lotte is angry with me.”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest reading the letters together.",
+          "answers": [
+            "Wollen wir die Briefe zusammen lesen?",
+            "Ich möchte die Briefe mit dir lesen."
+          ],
+          "to": "read"
+        },
+        {
+          "english": "Say that she doesn't have to read them.",
+          "answers": [
+            "Du musst sie nicht lesen.",
+            "Du musst die Briefe nicht lesen."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "forgive",
+      "text": [
+        "„Wirklich nicht?“ Oma ist so glücklich! Dann sieht sie mich noch einmal an. „Ach, du bist ja gar nicht Lotte! Lotte ist in Paris. Sie hat mir von dort drei Briefe geschrieben. Hier sind sie.“",
+        "„Und was hat sie geschrieben?“",
+        "„Ich weiß es nicht. Ich wollte sie nie lesen. Ich habe Angst, dass Lotte mir böse ist.“"
+      ],
+      "english": [
+        "“You're really not?” Grandma is so happy! Then she looks at me again. “Oh, but you're not Lotte at all! Lotte is in Paris. She wrote me three letters from there. Here they are.”",
+        "“And what did she write?”",
+        "“I don't know. I never wanted to read them. I'm afraid that Lotte is angry with me.”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest reading the letters together.",
+          "answers": [
+            "Wollen wir die Briefe zusammen lesen?",
+            "Ich möchte die Briefe mit dir lesen."
+          ],
+          "to": "read"
+        },
+        {
+          "english": "Say that she doesn't have to read them.",
+          "answers": [
+            "Du musst sie nicht lesen.",
+            "Du musst die Briefe nicht lesen."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "game",
+      "text": [
+        "„Jetzt?“ Oma ist sofort bereit. „Ja! Heute habe ich keine Angst.“",
+        "Wir bleiben zu Hause, aber wir spielen, dass wir nach Paris fahren. Es gibt sogar Kaffee. Oma sieht nach draußen und spricht Französisch mit mir. Sie kann es noch sehr gut! Ich muss es in der Schule erst lernen.",
+        "„Lotte“, sagt sie dann, „sind wir bald da?“"
+      ],
+      "english": [
+        "“Now?” Grandma is ready at once. “Yes! Today I'm not afraid.”",
+        "We stay at home, but we pretend that we're travelling to Paris. There's even coffee. Grandma looks outside and speaks French to me. She can still do it very well! I still have to learn it at school.",
+        "“Lotte,” she says then, “are we nearly there?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you're in Paris.",
+          "answers": [
+            "Ja, wir sind in Paris.",
+            "Ja, wir sind da."
+          ],
+          "to": "end_game"
+        },
+        {
+          "english": "Tell her that you're at home, and that you're not Lotte.",
+          "answers": [
+            "Nein, wir sind zu Hause, und ich bin nicht Lotte.",
+            "Wir sind zu Hause. Ich bin nicht Lotte."
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "„Ja, das ist besser“, sagt Oma. Aber glücklich sieht sie nicht aus.",
+        "Am Tag danach bin ich wieder mit ihr allein.",
+        "„Lotte!“, sagt sie. „Endlich bist du da! Der Zug war da, und ich bin nicht gekommen. Bist du mir böse?“"
+      ],
+      "english": [
+        "“Yes, that's better,” says Grandma. But she doesn't look happy.",
+        "The day after, I'm alone with her again.",
+        "“Lotte!” she says. “You're here at last! The train was there, and I didn't come. Are you angry with me?”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest reading the letters together.",
+          "answers": [
+            "Wollen wir die Briefe lesen?",
+            "Ich möchte die Briefe mit dir lesen."
+          ],
+          "to": "read_after"
+        },
+        {
+          "english": "Tell her that you're not angry.",
+          "answers": [
+            "Ich bin dir nicht böse.",
+            "Nein, ich bin nicht böse."
+          ],
+          "to": "end_every"
+        }
+      ]
+    },
+    {
+      "id": "read",
+      "text": [
+        "„Gut“, sagt Oma. „Mit dir habe ich keine Angst.“",
+        "Wir lesen alle drei. Der letzte ist der beste:",
+        "„Warum hast du mir nie geschrieben? Hast du Angst, dass ich böse bin? Das bin ich nicht! Ich habe jetzt ein kleines Haus in Paris, und du kannst immer zu mir kommen. Ich warte auf dich. Deine Lotte.“",
+        "„Sie war mir nie böse“, sagt Oma. „Und ich habe ihr nie geschrieben! Soll ich ihr jetzt schreiben?“"
+      ],
+      "english": [
+        "“All right,” says Grandma. “With you I'm not afraid.”",
+        "We read all three. The last one is the best:",
+        "“Why have you never written to me? Are you afraid that I'm angry? I'm not! I have a little house in Paris now, and you can always come to me. I'm waiting for you. Yours, Lotte.”",
+        "“She was never angry with me,” says Grandma. “And I never wrote to her! Should I write to her now?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, you'll write to Lotte together.",
+          "answers": [
+            "Ja, wir schreiben ihr zusammen.",
+            "Ja, wir schreiben Lotte zusammen."
+          ],
+          "to": "write"
+        },
+        {
+          "english": "Say that you have to talk to Mum first.",
+          "answers": [
+            "Wir müssen zuerst mit Mama reden.",
+            "Ich muss zuerst mit Mama reden."
+          ],
+          "to": "mama"
+        }
+      ]
+    },
+    {
+      "id": "read_after",
+      "text": [
+        "Da sieht Oma die Briefe, und jetzt weiß sie wieder, wer ich bin. „Gut“, sagt sie. „Mit dir habe ich keine Angst.“",
+        "Wir lesen alle drei. Der letzte ist der beste:",
+        "„Warum hast du mir nie geschrieben? Hast du Angst, dass ich böse bin? Das bin ich nicht! Ich habe jetzt ein kleines Haus in Paris, und du kannst immer zu mir kommen. Ich warte auf dich. Deine Lotte.“",
+        "„Sie war mir nie böse“, sagt Oma. „Und ich habe ihr nie geschrieben! Soll ich ihr jetzt schreiben?“"
+      ],
+      "english": [
+        "Then Grandma sees the letters, and now she knows who I am again. “All right,” she says. “With you I'm not afraid.”",
+        "We read all three. The last one is the best:",
+        "“Why have you never written to me? Are you afraid that I'm angry? I'm not! I have a little house in Paris now, and you can always come to me. I'm waiting for you. Yours, Lotte.”",
+        "“She was never angry with me,” says Grandma. “And I never wrote to her! Should I write to her now?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, you'll write to Lotte together.",
+          "answers": [
+            "Ja, wir schreiben ihr zusammen.",
+            "Ja, wir schreiben Lotte zusammen."
+          ],
+          "to": "write"
+        },
+        {
+          "english": "Say that you have to talk to Mum first.",
+          "answers": [
+            "Wir müssen zuerst mit Mama reden.",
+            "Ich muss zuerst mit Mama reden."
+          ],
+          "to": "mama"
+        }
+      ]
+    },
+    {
+      "id": "mama",
+      "text": [
+        "Später kommt Mama nach Hause, und wir lesen den Brief noch einmal zusammen.",
+        "„Oma möchte Lotte jetzt schreiben. Was denkst du?“",
+        "„Ich weiß nicht“, sagt Mama. „Das ist doch schon so lange her. Was ist, wenn Lotte schon tot ist? Das wäre nicht gut für Oma.“"
+      ],
+      "english": [
+        "Later Mum comes home, and we read the letter together once more.",
+        "“Grandma would like to write to Lotte now. What do you think?”",
+        "“I don't know,” says Mum. “But that was all such a long time ago. What if Lotte is already dead? That wouldn't be good for Grandma.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to write to Lotte anyway.",
+          "answers": [
+            "Ich will Lotte trotzdem schreiben.",
+            "Ich möchte ihr trotzdem schreiben."
+          ],
+          "to": "write_mama"
+        },
+        {
+          "english": "Say that then it's better not to write.",
+          "answers": [
+            "Dann ist es besser, wenn wir nicht schreiben.",
+            "Dann schreiben wir ihr besser nicht."
+          ],
+          "to": "end_nowrite"
+        }
+      ]
+    },
+    {
+      "id": "write",
+      "text": [
+        "Oma sagt mir, was ich schreiben soll: „Lotte, ich hatte Angst. Es tut mir leid. Ich habe dich nie vergessen.“",
+        "Dann warten wir. Und endlich kommt ein Brief aus Paris!",
+        "„Endlich! Ich bin so glücklich! Aber ich kann nicht mehr so gut gehen, und ich kann hier nicht mehr weg. Ich möchte dich so gern noch einmal sehen. Kannst du nicht zu mir kommen? Deine Lotte.“",
+        "„Ich weiß nicht“, sagt Oma. „Nach Paris? Ich bin doch krank.“"
+      ],
+      "english": [
+        "Grandma tells me what to write: “Lotte, I was afraid. I'm sorry. I never forgot you.”",
+        "Then we wait. And at last a letter comes from Paris!",
+        "“At last! I'm so happy! But I can't walk so well any more, and I can't get away from here any more. I'd so love to see you once more. Can't you come to me? Yours, Lotte.”",
+        "“I don't know,” says Grandma. “To Paris? But I'm ill.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'll go to Paris with her.",
+          "answers": [
+            "Wir fahren zusammen nach Paris.",
+            "Ich komme mit dir nach Paris."
+          ],
+          "to": "end_paris"
+        },
+        {
+          "english": "Tell her that she can write to Lotte again.",
+          "answers": [
+            "Du kannst ihr noch einmal schreiben.",
+            "Du kannst Lotte noch einmal schreiben."
+          ],
+          "to": "end_letters"
+        }
+      ]
+    },
+    {
+      "id": "write_mama",
+      "text": [
+        "„Na gut“, sagt Mama. „Vielleicht lebt sie ja noch.“",
+        "Oma sagt mir, was ich schreiben soll: „Lotte, ich hatte Angst. Es tut mir leid. Ich habe dich nie vergessen.“",
+        "Dann warten wir. Und endlich kommt ein Brief aus Paris!",
+        "„Endlich! Ich bin so glücklich! Aber ich kann nicht mehr so gut gehen, und ich kann hier nicht mehr weg. Ich möchte dich so gern noch einmal sehen. Kannst du nicht zu mir kommen? Deine Lotte.“",
+        "„Ich weiß nicht“, sagt Oma. „Nach Paris? Ich bin doch krank.“"
+      ],
+      "english": [
+        "“All right,” says Mum. “Maybe she's still alive, after all.”",
+        "Grandma tells me what to write: “Lotte, I was afraid. I'm sorry. I never forgot you.”",
+        "Then we wait. And at last a letter comes from Paris!",
+        "“At last! I'm so happy! But I can't walk so well any more, and I can't get away from here any more. I'd so love to see you once more. Can't you come to me? Yours, Lotte.”",
+        "“I don't know,” says Grandma. “To Paris? But I'm ill.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'll go to Paris with her.",
+          "answers": [
+            "Wir fahren zusammen nach Paris.",
+            "Ich komme mit dir nach Paris."
+          ],
+          "to": "end_paris"
+        },
+        {
+          "english": "Tell her that she can write to Lotte again.",
+          "answers": [
+            "Du kannst ihr noch einmal schreiben.",
+            "Du kannst Lotte noch einmal schreiben."
+          ],
+          "to": "end_letters"
+        }
+      ]
+    },
+    {
+      "id": "end_game",
+      "text": [
+        "„Wie schön es hier ist!“, sagt Oma. „Und jetzt bin ich endlich gekommen.“",
+        "Jetzt fahren wir oft nach Paris, Oma und ich. Wir brauchen nur zwei Kaffee, und los geht's.",
+        "Manchmal bin ich Lotte, und manchmal bin ich ich. Mein Französisch wird immer besser, sagt mein Lehrer. Und Oma hat keine Angst mehr."
+      ],
+      "english": [
+        "“How beautiful it is here!” says Grandma. “And now I've come at last.”",
+        "Now we often go to Paris, Grandma and I. All we need is two coffees, and off we go.",
+        "Sometimes I'm Lotte, and sometimes I'm me. My French is getting better and better, my teacher says. And Grandma isn't afraid any more."
+      ]
+    },
+    {
+      "id": "end_every",
+      "text": [
+        "„Danke, Lotte“, sagt Oma. Jetzt ist sie ganz glücklich.",
+        "Am Tag danach hat sie es wieder vergessen. „Bist du mir böse?“ Und ich muss es noch einmal sagen.",
+        "So geht das jetzt jeden Tag. Ich mache das gern für sie. Aber die Briefe sind noch immer da, und ich möchte so gern wissen, was Lotte wirklich geschrieben hat."
+      ],
+      "english": [
+        "“Thank you, Lotte,” says Grandma. Now she's very happy.",
+        "The day after, she's forgotten it again. “Are you angry with me?” And I have to say it once more.",
+        "That's how it goes every day now. I'm happy to do it for her. But the letters are still there, and I'd so like to know what Lotte really wrote."
+      ]
+    },
+    {
+      "id": "end_nowrite",
+      "text": [
+        "Also schreiben wir nicht. Aber den Brief hat Oma jetzt immer bei sich.",
+        "Oft hat sie vergessen, was Lotte geschrieben hat. Dann lesen wir ihn noch einmal zusammen.",
+        "„Sie ist mir nicht böse!“, sagt Oma dann. Und dann ist sie wieder so glücklich!",
+        "Aber manchmal muss ich an Lotte denken. Vielleicht lebt sie noch und möchte wissen, wie es Oma geht."
+      ],
+      "english": [
+        "So we don't write. But Grandma always has the letter with her now.",
+        "Often she's forgotten what Lotte wrote. Then we read it together once more.",
+        "“She isn't angry with me!” Grandma says then. And then she's so happy again!",
+        "But sometimes I can't help thinking of Lotte. Maybe she's still alive and would like to know how Grandma is."
+      ]
+    },
+    {
+      "id": "end_paris",
+      "text": [
+        "Wir schreiben Lotte, dass wir kommen. Mama kommt auch mit. Dann ist der Zug da, und Oma hat wieder Angst.",
+        "„Komm, Oma. Wir sind ja bei dir.“ Und sie kommt mit.",
+        "In Paris finden wir das Haus. Draußen ist schon eine Frau. Oma weiß an dem Tag nicht, wer ich bin. Aber sie weiß sofort, wer das ist.",
+        "„Lotte“, sagt sie. „Jetzt bin ich gekommen.“",
+        "„Wie schön!“, sagt Lotte. „Der Kaffee ist gerade fertig.“"
+      ],
+      "english": [
+        "We write to Lotte that we're coming. Mum comes along too. Then the train is there, and Grandma is afraid again.",
+        "“Come on, Grandma. We're with you.” And she comes along.",
+        "In Paris we find the house. There's already a woman outside. That day Grandma doesn't know who I am. But she knows at once who that is.",
+        "“Lotte,” she says. “Now I've come.”",
+        "“How lovely!” says Lotte. “The coffee is just ready.”"
+      ]
+    },
+    {
+      "id": "end_letters",
+      "text": [
+        "Jetzt schreiben sie sich oft, Oma und Lotte. Oma sagt mir, was ich schreiben soll. Und wenn ein Brief aus Paris kommt, lesen wir ihn zusammen.",
+        "Oft hat sie ihn am Tag danach schon wieder vergessen. Dann sagt sie: „Ein Brief von Lotte? Den müssen wir lesen!“",
+        "Und wir lesen ihn noch einmal."
+      ],
+      "english": [
+        "Now they often write to each other, Grandma and Lotte. Grandma tells me what to write. And when a letter comes from Paris, we read it together.",
+        "Often she's already forgotten it the day after. Then she says, “A letter from Lotte? We have to read it!”",
+        "And we read it once more."
+      ]
+    }
+  ]
+}

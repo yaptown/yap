@@ -1,0 +1,463 @@
+{
+  "language": "rus",
+  "grams": 2500,
+  "choice_grams": 1500,
+  "title": "Вы видели Кирилла?",
+  "title_english": "Did You See Kirill?",
+  "genre": "courtroom",
+  "names": [
+    "Кирилл",
+    "Кирилла",
+    "Кириллу",
+    "Кирилле",
+    "Лариса",
+    "Ларисы",
+    "Ларису",
+    "Ларисе"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "судья"
+      ],
+      "english": "judge"
+    },
+    {
+      "forms": [
+        "суд"
+      ],
+      "english": "trial"
+    },
+    {
+      "forms": [
+        "украл"
+      ],
+      "english": "stole"
+    },
+    {
+      "forms": [
+        "дала"
+      ],
+      "english": "gave"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Сегодня суд. Все говорят, что Кирилл украл деньги. Но кроме меня никто ничего не видел.",
+        "Рядом со мной живёт Лариса. Однажды утром её муж увидел, что денег дома нет, и позвонил в полицию.",
+        "Полиция хотела знать, кто был у них ночью. Я сказал: «Кирилл». Его здесь все знают. И больше никто меня ни о чём не спросил.",
+        "А я был на улице, в машине, и вот что я видел: Лариса сама дала Кириллу деньги! Я думал, что Лариса сама скажет им правду. Но она ничего не сказала.",
+        "И вот она ждёт меня у двери. И она, и Кирилл тоже меня тогда видели.",
+        "— Пожалуйста, — говорит она, — никому не говорите, что я дала ему деньги."
+      ],
+      "english": [
+        "Today is the trial. Everybody says that Kirill stole some money. But nobody saw anything except me.",
+        "Larisa lives next to me. One morning her husband saw that the money at home was gone, and he called the police.",
+        "The police wanted to know who had been at their house during the night. I said, “Kirill.” Everybody here knows him. And nobody asked me about anything else.",
+        "But I was outside, in my car, and this is what I saw: Larisa gave Kirill the money herself! I thought Larisa would tell them the truth herself. But she didn't say anything.",
+        "And now she's waiting for me at the door. She and Kirill saw me that night too.",
+        "“Please,” she says, “don't tell anyone that I gave him the money.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why not.",
+          "answers": [
+            "Почему?",
+            "А почему?",
+            "Но почему?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell her that Kirill didn't steal the money.",
+          "answers": [
+            "Но Кирилл не украл деньги!",
+            "Но он не украл деньги!",
+            "Кирилл ничего не украл!",
+            "Он ничего не украл!"
+          ],
+          "to": "innocent"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "— Потому что Кирилл — мой сын, — говорит Лариса, — а мой муж об этом не знает.",
+        "— Не знает, что у вас есть сын?!",
+        "— Нет. Он сразу сказал мне, что не хочет детей. И я ничего не сказала о Кирилле. А потом Кирилл не смог заплатить за квартиру, и я дала ему деньги. Муж увидел, что денег нет, и позвонил в полицию.",
+        "— А Кирилл? Почему он ничего не говорит?",
+        "— Он знает, что я боюсь остаться одна. Муж может просто уйти."
+      ],
+      "english": [
+        "“Because Kirill is my son,” says Larisa, “and my husband doesn't know about it.”",
+        "“He doesn't know that you have a son?!”",
+        "“No. He told me right away that he didn't want children. And I said nothing about Kirill. And then Kirill couldn't pay for his flat, and I gave him money. My husband saw that the money was gone, and he called the police.”",
+        "“And Kirill? Why doesn't he say anything?”",
+        "“He knows that I'm afraid of being left alone. My husband could just leave.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you won't say anything.",
+          "answers": [
+            "Хорошо, я ничего не скажу.",
+            "Я ничего не скажу.",
+            "Ладно, я ничего не скажу."
+          ],
+          "to": "promise"
+        },
+        {
+          "english": "Tell her she should tell her husband everything.",
+          "answers": [
+            "Вам надо всё ему рассказать.",
+            "Вы должны всё ему рассказать.",
+            "Вам нужно всё ему рассказать."
+          ],
+          "to": "husband"
+        }
+      ]
+    },
+    {
+      "id": "innocent",
+      "text": [
+        "— Я знаю, — говорит Лариса. — Он мой сын. Но мой муж об этом не знает.",
+        "— Не знает, что у вас есть сын?!",
+        "— Нет. Он сразу сказал мне, что не хочет детей. И я ничего не сказала о Кирилле. А потом Кирилл не смог заплатить за квартиру, и я дала ему деньги. Муж увидел, что денег нет, и позвонил в полицию.",
+        "— А Кирилл? Почему он ничего не говорит?",
+        "— Он знает, что я боюсь остаться одна. Муж может просто уйти."
+      ],
+      "english": [
+        "“I know,” says Larisa. “He's my son. But my husband doesn't know about it.”",
+        "“He doesn't know that you have a son?!”",
+        "“No. He told me right away that he didn't want children. And I said nothing about Kirill. And then Kirill couldn't pay for his flat, and I gave him money. My husband saw that the money was gone, and he called the police.”",
+        "“And Kirill? Why doesn't he say anything?”",
+        "“He knows that I'm afraid of being left alone. My husband could just leave.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you won't say anything.",
+          "answers": [
+            "Хорошо, я ничего не скажу.",
+            "Я ничего не скажу.",
+            "Ладно, я ничего не скажу."
+          ],
+          "to": "promise"
+        },
+        {
+          "english": "Tell her she should tell her husband everything.",
+          "answers": [
+            "Вам надо всё ему рассказать.",
+            "Вы должны всё ему рассказать.",
+            "Вам нужно всё ему рассказать."
+          ],
+          "to": "husband"
+        }
+      ]
+    },
+    {
+      "id": "promise",
+      "text": [
+        "— Спасибо! — говорит Лариса. А вот и её муж.",
+        "— Дорогая, вот ты где! — говорит он. — Не бойся, я с тобой. Пойдём, пора.",
+        "Суд начинается. Судья говорит мне:",
+        "— Вы видели Кирилла?",
+        "— Да, видел.",
+        "— У него были деньги?",
+        "— Да, были.",
+        "— А откуда он их взял?",
+        "— Пожалуйста, не надо! — говорит мне вдруг Кирилл. Он не хочет, чтобы я говорил о матери."
+      ],
+      "english": [
+        "“Thank you!” says Larisa. And here comes her husband.",
+        "“Darling, there you are!” he says. “Don't be scared, I'm with you. Let's go, it's time.”",
+        "The trial begins. The judge says to me:",
+        "“Did you see Kirill?”",
+        "“Yes, I saw him.”",
+        "“Did he have the money?”",
+        "“Yes, he did.”",
+        "“And where did he get it from?”",
+        "“Please, don't!” Kirill suddenly says to me. He doesn't want me to talk about his mother."
+      ],
+      "choices": [
+        {
+          "english": "Say that Larisa gave him the money.",
+          "answers": [
+            "Лариса дала ему деньги.",
+            "Деньги дала ему Лариса.",
+            "Их дала ему Лариса.",
+            "Лариса сама дала ему деньги."
+          ],
+          "to": "end_told"
+        },
+        {
+          "english": "Say that you don't know.",
+          "answers": [
+            "Я не знаю.",
+            "Этого я не знаю.",
+            "Не знаю."
+          ],
+          "to": "doubt"
+        },
+        {
+          "english": "Say that they should ask Larisa.",
+          "answers": [
+            "Надо спросить Ларису.",
+            "Вам надо спросить Ларису.",
+            "Об этом надо спросить Ларису.",
+            "Вы должны спросить Ларису."
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "husband",
+      "text": [
+        "— Да, — говорит Лариса. — Я скажу ему прямо сейчас.",
+        "А вот и её муж.",
+        "— Мне надо тебе кое-что сказать, — говорит она. — О Кирилле.",
+        "— Дорогая, не бойся! — говорит он. — Скоро он будет в тюрьме. Пойдём, пора.",
+        "И она ничего ему не сказала.",
+        "Суд начинается. Судья говорит мне:",
+        "— Вы видели Кирилла?",
+        "— Да, видел.",
+        "— У него были деньги?",
+        "— Да, были.",
+        "— А откуда он их взял?",
+        "— Пожалуйста, не надо! — говорит мне вдруг Кирилл. Он не хочет, чтобы я говорил о матери."
+      ],
+      "english": [
+        "“Yes,” says Larisa. “I'll tell him right now.”",
+        "And here comes her husband.",
+        "“I have to tell you something,” she says. “About Kirill.”",
+        "“Darling, don't be scared!” he says. “He'll be in prison soon. Let's go, it's time.”",
+        "And she didn't tell him anything.",
+        "The trial begins. The judge says to me:",
+        "“Did you see Kirill?”",
+        "“Yes, I saw him.”",
+        "“Did he have the money?”",
+        "“Yes, he did.”",
+        "“And where did he get it from?”",
+        "“Please, don't!” Kirill suddenly says to me. He doesn't want me to talk about his mother."
+      ],
+      "choices": [
+        {
+          "english": "Say that Larisa gave him the money.",
+          "answers": [
+            "Лариса дала ему деньги.",
+            "Деньги дала ему Лариса.",
+            "Их дала ему Лариса.",
+            "Лариса сама дала ему деньги."
+          ],
+          "to": "end_told"
+        },
+        {
+          "english": "Say that you don't know.",
+          "answers": [
+            "Я не знаю.",
+            "Этого я не знаю.",
+            "Не знаю."
+          ],
+          "to": "doubt"
+        },
+        {
+          "english": "Say that they should ask Larisa.",
+          "answers": [
+            "Надо спросить Ларису.",
+            "Вам надо спросить Ларису.",
+            "Об этом надо спросить Ларису.",
+            "Вы должны спросить Ларису."
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "doubt",
+      "text": [
+        "— Не знаете? — говорит судья. — А кто знает? И это точно был Кирилл? Это очень важно: украл — значит, два года в тюрьме.",
+        "Два года! Ларисе очень плохо, а муж говорит ей: «Всё хорошо, дорогая»."
+      ],
+      "english": [
+        "“You don't know?” says the judge. “Then who does? And was it definitely Kirill? It's very important: if he stole it, that means two years in prison.”",
+        "Two years! Larisa feels terrible, and her husband says to her, “It's all right, darling.”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, it was him.",
+          "answers": [
+            "Да, это был он.",
+            "Это был он.",
+            "Да, это был Кирилл.",
+            "Это был Кирилл."
+          ],
+          "to": "end_prison"
+        },
+        {
+          "english": "Say you're not sure it was him.",
+          "answers": [
+            "Я не уверен, что это был он.",
+            "Я не уверен.",
+            "Я не уверен, что это был Кирилл."
+          ],
+          "to": "end_notsure"
+        },
+        {
+          "english": "Say that they should ask Larisa.",
+          "answers": [
+            "Надо спросить Ларису.",
+            "Вам надо спросить Ларису.",
+            "Об этом надо спросить Ларису.",
+            "Вы должны спросить Ларису."
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "— Ларису? — говорит судья. — Хорошо. Лариса, вы знаете, откуда у него эти деньги?",
+        "Лариса не отвечает.",
+        "— Мама, не надо! — говорит вдруг Кирилл.",
+        "— Мама? — говорит её муж. — Какая мама?"
+      ],
+      "english": [
+        "“Larisa?” says the judge. “All right. Larisa, do you know where he got this money from?”",
+        "Larisa doesn't answer.",
+        "“Mum, don't!” Kirill says suddenly.",
+        "“Mum?” says her husband. “What do you mean, Mum?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her husband that Kirill is her son.",
+          "answers": [
+            "Кирилл — её сын.",
+            "Кирилл её сын.",
+            "Это её сын.",
+            "Он её сын."
+          ],
+          "to": "end_told2"
+        },
+        {
+          "english": "Ask Larisa if she wants to say something.",
+          "answers": [
+            "Лариса, вы хотите что-то сказать?",
+            "Вы хотите что-то сказать?",
+            "Лариса, вы хотите что-нибудь сказать?"
+          ],
+          "to": "end_ask"
+        }
+      ]
+    },
+    {
+      "id": "end_ask",
+      "text": [
+        "— Да, хочу, — говорит она. — Кирилл — мой сын. Он ничего не украл. Я сама дала ему деньги.",
+        "Её муж ничего не сказал и ушёл.",
+        "Теперь Кирилл может идти домой. На улице стоит машина, и в ней сидит муж Ларисы.",
+        "— Ты ещё здесь?! — говорит Лариса.",
+        "— Я ждал вас. Почему ты мне ничего не сказала?",
+        "— Ты же не хочешь детей.",
+        "— А где тут дети? — говорит он. — Посмотри, какой он большой! Кирилл, есть хочешь? Садись, поехали домой."
+      ],
+      "english": [
+        "“Yes, I do,” she says. “Kirill is my son. He didn't steal anything. I gave him the money myself.”",
+        "Her husband said nothing and left.",
+        "Now Kirill can go home. There's a car outside, and Larisa's husband is sitting in it.",
+        "“You're still here?!” says Larisa.",
+        "“I was waiting for you. Why didn't you tell me anything?”",
+        "“But you don't want children.”",
+        "“And where do you see children here?” he says. “Look how big he is! Kirill, are you hungry? Get in, let's go home.”"
+      ]
+    },
+    {
+      "id": "end_told",
+      "text": [
+        "— Лариса, это правда? — говорит судья.",
+        "— Да, — говорит она. — Кирилл — мой сын.",
+        "— И ты никогда мне об этом не говорила? — говорит муж.",
+        "Кирилл идёт домой, и Лариса идёт с ним: муж больше не хочет её видеть.",
+        "Прошло много времени. Однажды я встретил её на улице.",
+        "— Простите меня, — говорю я.",
+        "— Муж не хочет со мной разговаривать, — говорит она. — Но мой сын дома, а не в тюрьме. И теперь я вижу его каждый день."
+      ],
+      "english": [
+        "“Larisa, is this true?” says the judge.",
+        "“Yes,” she says. “Kirill is my son.”",
+        "“And you never told me about it?” says her husband.",
+        "Kirill goes home, and Larisa goes with him: her husband doesn't want to see her anymore.",
+        "A lot of time went by. One day I met her in the street.",
+        "“Forgive me,” I say.",
+        "“My husband doesn't want to talk to me,” she says. “But my son is at home, and not in prison. And now I see him every day.”"
+      ]
+    },
+    {
+      "id": "end_told2",
+      "text": [
+        "— Это правда? — говорит ей муж.",
+        "— Да, — говорит она. — И он ничего не украл. Я сама дала ему деньги.",
+        "— Это ты должна была мне сказать, — говорит муж.",
+        "Кирилл идёт домой, и Лариса идёт с ним: муж больше не хочет её видеть.",
+        "Прошло много времени. Однажды я встретил её на улице.",
+        "— Простите, что я всё рассказал, — говорю я.",
+        "— Муж не хочет со мной разговаривать, — говорит она. — Но мой сын дома, а не в тюрьме. И теперь я вижу его каждый день."
+      ],
+      "english": [
+        "“Is it true?” her husband says to her.",
+        "“Yes,” she says. “And he didn't steal anything. I gave him the money myself.”",
+        "“It was you who should have told me that,” says her husband.",
+        "Kirill goes home, and Larisa goes with him: her husband doesn't want to see her anymore.",
+        "A lot of time went by. One day I met her in the street.",
+        "“I'm sorry I told them everything,” I say.",
+        "“My husband doesn't want to talk to me,” she says. “But my son is at home, and not in prison. And now I see him every day.”"
+      ]
+    },
+    {
+      "id": "end_prison",
+      "text": [
+        "Теперь Кирилл в тюрьме.",
+        "На следующей неделе Лариса пришла ко мне.",
+        "— Я хочу увидеть сына, — говорит она. — Но муж не должен об этом знать. А у вас есть машина.",
+        "И вот мы приехали туда вместе. Она долго была у Кирилла, а я ждал в машине.",
+        "— Он просил сказать вам «спасибо», — говорит она потом. — Он думает, что вы хороший человек.",
+        "— Почему? Он же из-за меня в тюрьме!",
+        "— Вы никому ничего обо мне не сказали.",
+        "Это правда. Но хороший человек так не делает."
+      ],
+      "english": [
+        "Now Kirill is in prison.",
+        "The next week Larisa came to me.",
+        "“I want to see my son,” she says. “But my husband mustn't know about it. And you have a car.”",
+        "And so we drove there together. She was with Kirill for a long time, and I waited in the car.",
+        "“He asked me to tell you ‘thank you’,” she says afterwards. “He thinks you're a good person.”",
+        "“Why? It's because of me that he's in prison!”",
+        "“You didn't tell anyone anything about me.”",
+        "That's true. But a good person doesn't do that."
+      ]
+    },
+    {
+      "id": "end_notsure",
+      "text": [
+        "— Вы же сказали, что видели его! — говорит судья.",
+        "— Я видел человека. Но это было ночью.",
+        "— Тогда Кирилл может идти домой.",
+        "— Не уверен?! — говорит мне её муж. — Вам нужны очки!",
+        "Он всё ещё думает, что Кирилл украл деньги. И все так говорят.",
+        "Однажды ночью я опять был в машине. Лариса и Кирилл были у двери, и она дала ему суп. Вдруг она поняла, что я здесь.",
+        "— Всё хорошо, — сказал я. — Я ничего не видел. Мне же нужны очки!"
+      ],
+      "english": [
+        "“But you said that you saw him!” says the judge.",
+        "“I saw a person. But it was at night.”",
+        "“Then Kirill can go home.”",
+        "“Not sure?!” her husband says to me. “You need glasses!”",
+        "He still thinks that Kirill stole the money. And everybody says so too.",
+        "One night I was in my car again. Larisa and Kirill were at the door, and she gave him some soup. Suddenly she realised that I was there.",
+        "“It's all right,” I said. “I didn't see anything. I need glasses, remember?”"
+      ]
+    }
+  ]
+}

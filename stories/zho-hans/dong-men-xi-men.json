@@ -1,0 +1,340 @@
+{
+  "language": "zho-hans",
+  "grams": 150,
+  "choice_grams": 150,
+  "title": "东门，西门",
+  "title_english": "East Gate, West Gate",
+  "genre": "comedy",
+  "names": [
+    "小杰"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "公园"
+      ],
+      "english": "park"
+    },
+    {
+      "forms": [
+        "东门",
+        "西门",
+        "门"
+      ],
+      "english": "east gate (西门: west gate; 门: gate)"
+    },
+    {
+      "forms": [
+        "电话",
+        "挂"
+      ],
+      "english": "phone call (把电话挂了: to hang up)"
+    },
+    {
+      "forms": [
+        "等"
+      ],
+      "english": "to wait"
+    },
+    {
+      "forms": [
+        "哪个"
+      ],
+      "english": "which, which one"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "今天我和小杰去公园。",
+        "公园有东门，也有西门。我在东门等小杰。",
+        "小杰来电话了。",
+        "“我已经在公园了！你人呢？”"
+      ],
+      "english": [
+        "Today Xiaojie and I are going to the park.",
+        "The park has an east gate, and it has a west gate too. I'm waiting for Xiaojie at the east gate.",
+        "Xiaojie calls.",
+        "“I'm already at the park! Where are you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're at the park too.",
+          "answers": [
+            "我也在公园。",
+            "我也在公园啊！"
+          ],
+          "to": "here"
+        },
+        {
+          "english": "Tell him that you're at the east gate.",
+          "answers": [
+            "我在东门。",
+            "我在东门等你。",
+            "我在东门呢。"
+          ],
+          "to": "which"
+        }
+      ]
+    },
+    {
+      "id": "here",
+      "text": [
+        "“你也在？但是你不在这里啊！”",
+        "“我就在这里啊！”",
+        "“我也在这里啊！”"
+      ],
+      "english": [
+        "“You are too? But you're not here!”",
+        "“I'm right here!”",
+        "“I'm here too!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're at the east gate.",
+          "answers": [
+            "我在东门。",
+            "我在东门等你。",
+            "我在东门呢。"
+          ],
+          "to": "which"
+        },
+        {
+          "english": "Ask him if he's at the east gate.",
+          "answers": [
+            "你在东门吗？",
+            "你是不是在东门？",
+            "你在不在东门？"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "which",
+      "text": [
+        "“东门？我不知道这是哪个门啊。”",
+        "小杰不在东门，所以他在西门。但是他自己不知道。"
+      ],
+      "english": [
+        "“The east gate? I don't know which gate this is.”",
+        "Xiaojie isn't at the east gate, so he's at the west gate. But he doesn't know that himself."
+      ],
+      "choices": [
+        {
+          "english": "Tell him to look and see which gate it is.",
+          "answers": [
+            "你看看是哪个门。",
+            "你看看，是哪个门？",
+            "看看是哪个门。"
+          ],
+          "to": "look"
+        },
+        {
+          "english": "Tell him that you're going to the west gate.",
+          "answers": [
+            "我去西门。",
+            "那我去西门。",
+            "我现在去西门。"
+          ],
+          "to": "west"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "“我不知道这是哪个门啊。你在东门吗？”",
+        "“是啊，我在东门。”",
+        "小杰不在东门，所以他在西门。但是他自己不知道。"
+      ],
+      "english": [
+        "“I don't know which gate this is. Are you at the east gate?”",
+        "“Yes, I'm at the east gate.”",
+        "Xiaojie isn't at the east gate, so he's at the west gate. But he doesn't know that himself."
+      ],
+      "choices": [
+        {
+          "english": "Tell him to look and see which gate it is.",
+          "answers": [
+            "你看看是哪个门。",
+            "你看看，是哪个门？",
+            "看看是哪个门。"
+          ],
+          "to": "look"
+        },
+        {
+          "english": "Tell him that you're going to the west gate.",
+          "answers": [
+            "我去西门。",
+            "那我去西门。",
+            "我现在去西门。"
+          ],
+          "to": "west"
+        }
+      ]
+    },
+    {
+      "id": "look",
+      "text": [
+        "“我看看……是西门！我在西门！”",
+        "“我在东门，你在西门。”",
+        "“那我去东门吧？”"
+      ],
+      "english": [
+        "“Let me look… It's the west gate! I'm at the west gate!”",
+        "“I'm at the east gate, and you're at the west gate.”",
+        "“Then shall I go to the east gate?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you'll wait for him.",
+          "answers": [
+            "好的，我等你。",
+            "好的，我在东门等你。",
+            "好的，我在这里等你。"
+          ],
+          "to": "wait"
+        },
+        {
+          "english": "Tell him not to come, you'll go to the west gate.",
+          "answers": [
+            "你别来，我去西门。",
+            "别来，我去西门。",
+            "你别过来，我去西门。"
+          ],
+          "to": "go"
+        }
+      ]
+    },
+    {
+      "id": "west",
+      "text": [
+        "“西门？好的，那我也去西门！”",
+        "但是他已经在西门了啊！我想说，但是他已经把电话挂了。",
+        "我说了要去西门，就去了。小杰不在。他来电话了。",
+        "“这个门不是西门，是东门！你在西门吗？”",
+        "“是啊，我在西门。”"
+      ],
+      "english": [
+        "“The west gate? OK, then I'll go to the west gate too!”",
+        "But he's already at the west gate! I want to say so, but he's already hung up.",
+        "I said I'd go to the west gate, so I go. Xiaojie isn't there. He calls.",
+        "“This gate isn't the west gate, it's the east gate! Are you at the west gate?”",
+        "“Yes, I'm at the west gate.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to wait for you at the east gate.",
+          "answers": [
+            "你在东门等我。",
+            "在东门等我。",
+            "你在东门等我吧。"
+          ],
+          "to": "back"
+        },
+        {
+          "english": "Tell him to come to the west gate.",
+          "answers": [
+            "你来西门吧。",
+            "来西门吧。",
+            "你来西门。"
+          ],
+          "to": "come"
+        },
+        {
+          "english": "Tell him that you're not going to the park today after all.",
+          "answers": [
+            "今天我不去公园了。",
+            "我今天不去公园了。"
+          ],
+          "to": "quit"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "我等啊等。小杰来了！",
+        "“我来啦！这就是东门啊！”",
+        "“是啊，这就是东门。”",
+        "“公园为什么要有东门和西门呢？”",
+        "“我也不知道。来吧，我们去公园里看看！”"
+      ],
+      "english": [
+        "I wait and wait. Xiaojie comes!",
+        "“Here I am! So this is the east gate!”",
+        "“Yes, this is the east gate.”",
+        "“Why does the park need an east gate and a west gate?”",
+        "“I don't know either. Come on, let's go and look around the park!”"
+      ]
+    },
+    {
+      "id": "go",
+      "text": [
+        "“好的，我等你！”",
+        "我去了西门。小杰在等我。",
+        "“你来啦！我们去东门看看吧！”",
+        "“不去！我就是从东门来的！”",
+        "“好的，那我们去公园里看看吧！”"
+      ],
+      "english": [
+        "“OK, I'll wait for you!”",
+        "I go to the west gate. Xiaojie is waiting for me.",
+        "“You're here! Let's go and take a look at the east gate!”",
+        "“No! The east gate is where I just came from!”",
+        "“OK, then let's go and look around the park!”"
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "“好的，我不去西门了，我等你。”",
+        "我去了东门。小杰在等我。",
+        "“你去西门做什么？”",
+        "“因为你在西门啊！”",
+        "“什么？那个门就是西门？”"
+      ],
+      "english": [
+        "“OK, I won't go to the west gate after all. I'll wait for you.”",
+        "I go to the east gate. Xiaojie is waiting for me.",
+        "“What did you go to the west gate for?”",
+        "“Because you were at the west gate!”",
+        "“What? That gate was the west gate?”"
+      ]
+    },
+    {
+      "id": "come",
+      "text": [
+        "“我想去西门，但是我来了东门！”",
+        "“你就是从西门去的东门啊！”",
+        "“什么？那个门就是西门？”",
+        "我等啊等。小杰回来了！",
+        "“现在我知道了，这是西门。”"
+      ],
+      "english": [
+        "“I wanted to go to the west gate, but I ended up at the east gate!”",
+        "“You went to the east gate from the west gate!”",
+        "“What? That gate was the west gate?”",
+        "I wait and wait. Xiaojie comes back!",
+        "“Now I know. This is the west gate.”"
+      ]
+    },
+    {
+      "id": "quit",
+      "text": [
+        "“不去公园了？但是我们已经在公园了啊！”",
+        "“我在西门，你在东门。我不想去了。”",
+        "“好的，那我自己去公园里看看。”",
+        "小杰去了，我没去。"
+      ],
+      "english": [
+        "“Not going to the park? But we're already at the park!”",
+        "“I'm at the west gate and you're at the east gate. I don't want to go anymore.”",
+        "“OK, then I'll go and look around the park by myself.”",
+        "Xiaojie goes, and I don't."
+      ]
+    }
+  ]
+}

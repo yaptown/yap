@@ -1,0 +1,738 @@
+{
+  "language": "ita",
+  "grams": 4000,
+  "choice_grams": 2000,
+  "title": "Buono, Generale!",
+  "title_english": "Easy, Generale!",
+  "genre": "historical",
+  "names": [
+    "Generale",
+    "Tommaso",
+    "Karl",
+    "Italia",
+    "1944"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "soldato",
+        "soldati"
+      ],
+      "english": "soldier"
+    },
+    {
+      "forms": [
+        "tedesco",
+        "tedeschi"
+      ],
+      "english": "German"
+    },
+    {
+      "forms": [
+        "maiale"
+      ],
+      "english": "pig"
+    },
+    {
+      "forms": [
+        "stalla"
+      ],
+      "english": "barn"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "È il 1944, e in Italia c'è la guerra. Io vivo da sola, con un maiale enorme. Si chiama Generale. Il nome l'ha scelto mio padre: diceva che mangia tutto il giorno e non fa niente, proprio come un generale.",
+        "Stanotte nella stalla c'è uno strano rumore, e vado a vedere.",
+        "«Buono, Generale!» dico. E poi vedo che non è solo. Accanto a lui, a terra, c'è un soldato tedesco. Vedo del sangue.",
+        "«Ti prego» dice, «non chiamare nessuno»."
+      ],
+      "english": [
+        "It's 1944, and there's a war on in Italy. I live alone, with an enormous pig. His name is Generale, “General”. My father chose the name: he used to say that he eats all day and does nothing, just like a general.",
+        "Tonight there's a strange noise in the barn, and I go to look.",
+        "“Easy, Generale!” I say. And then I see that he isn't alone. Next to him, on the ground, there's a German soldier. I see blood.",
+        "“I beg you,” he says, “don't call anyone.”"
+      ],
+      "choices": [
+        {
+          "english": "Give him some water.",
+          "answers": [
+            "Ecco l'acqua.",
+            "Vuoi bere dell'acqua?",
+            "Vuoi bere?"
+          ],
+          "to": "acqua"
+        },
+        {
+          "english": "Ask him who did this to him.",
+          "answers": [
+            "Chi è stato?",
+            "Chi ti ha fatto questo?",
+            "Chi è stato a farlo?"
+          ],
+          "to": "chi"
+        }
+      ]
+    },
+    {
+      "id": "acqua",
+      "text": [
+        "Beve tutta l'acqua in un attimo.",
+        "«Grazie. Mi chiamo Karl. Non voglio più combattere, e così ieri sera ho provato a scappare. Un altro soldato mi ha visto e mi ha sparato. La gamba mi fa molto male, e non posso più camminare».",
+        "Karl è molto giovane, e non ha nemmeno una pistola. Generale sta accanto a lui come un vecchio amico.",
+        "Poi arriva qualcuno alla porta di casa. «Apri! Sono io, Tommaso!»",
+        "Conosco Tommaso da quando ero piccola, ma non viene qui da anni. Adesso fa la guerra contro i tedeschi, insieme ad altri uomini del paese. L'anno scorso un soldato tedesco ha ucciso suo fratello, e da allora Tommaso li vuole uccidere tutti."
+      ],
+      "english": [
+        "He drinks all the water in a moment.",
+        "“Thank you. My name's Karl. I don't want to fight any more, so last night I tried to run away. Another soldier saw me and shot me. My leg hurts a lot, and I can't walk any more.”",
+        "Karl is very young, and he doesn't even have a gun. Generale stays close beside him like an old friend.",
+        "Then someone comes to the door of the house. “Open up! It's me, Tommaso!”",
+        "I've known Tommaso since I was little, but he hasn't been here for years. Now he's fighting the Germans, together with other men from the village. Last year a German soldier killed his brother, and ever since then Tommaso has wanted to kill them all."
+      ],
+      "choices": [
+        {
+          "english": "Tell Karl to get behind Generale.",
+          "answers": [
+            "Vai dietro Generale.",
+            "Devi andare dietro Generale.",
+            "Devi stare dietro Generale."
+          ],
+          "to": "nascosto"
+        },
+        {
+          "english": "Go and tell Tommaso that there's a German soldier here.",
+          "answers": [
+            "Qui c'è un soldato tedesco.",
+            "Tommaso, qui c'è un tedesco.",
+            "C'è un soldato tedesco qui."
+          ],
+          "to": "verita"
+        }
+      ]
+    },
+    {
+      "id": "chi",
+      "text": [
+        "«È stato uno dei miei» dice. «Mi chiamo Karl. Non voglio più combattere, e così ieri sera ho provato a scappare. Un altro soldato mi ha visto e mi ha sparato. La gamba mi fa molto male, e non posso più camminare».",
+        "Karl è molto giovane, e non ha nemmeno una pistola. Generale sta accanto a lui come un vecchio amico.",
+        "Poi arriva qualcuno alla porta di casa. «Apri! Sono io, Tommaso!»",
+        "Conosco Tommaso da quando ero piccola, ma non viene qui da anni. Adesso fa la guerra contro i tedeschi, insieme ad altri uomini del paese. L'anno scorso un soldato tedesco ha ucciso suo fratello, e da allora Tommaso li vuole uccidere tutti."
+      ],
+      "english": [
+        "“It was one of my own side,” he says. “My name's Karl. I don't want to fight any more, so last night I tried to run away. Another soldier saw me and shot me. My leg hurts a lot, and I can't walk any more.”",
+        "Karl is very young, and he doesn't even have a gun. Generale stays close beside him like an old friend.",
+        "Then someone comes to the door of the house. “Open up! It's me, Tommaso!”",
+        "I've known Tommaso since I was little, but he hasn't been here for years. Now he's fighting the Germans, together with other men from the village. Last year a German soldier killed his brother, and ever since then Tommaso has wanted to kill them all."
+      ],
+      "choices": [
+        {
+          "english": "Tell Karl to get behind Generale.",
+          "answers": [
+            "Vai dietro Generale.",
+            "Devi andare dietro Generale.",
+            "Devi stare dietro Generale."
+          ],
+          "to": "nascosto"
+        },
+        {
+          "english": "Go and tell Tommaso that there's a German soldier here.",
+          "answers": [
+            "Qui c'è un soldato tedesco.",
+            "Tommaso, qui c'è un tedesco.",
+            "C'è un soldato tedesco qui."
+          ],
+          "to": "verita"
+        }
+      ]
+    },
+    {
+      "id": "nascosto",
+      "text": [
+        "Generale è così grande che dietro di lui Karl non si vede. Poi vado da Tommaso. Con lui ci sono due uomini che non conosco.",
+        "«Cerco un soldato tedesco» dice Tommaso. «C'è del sangue sulla strada, qui vicino. Hai visto qualcuno?»",
+        "Proprio allora dalla stalla arriva un rumore terribile. È Generale: lo fa sempre quando ha fame.",
+        "«Chi c'è lì dentro?» dice uno dei due uomini."
+      ],
+      "english": [
+        "Generale is so big that you can't see Karl behind him. Then I go to Tommaso. With him are two men I don't know.",
+        "“I'm looking for a German soldier,” says Tommaso. “There's blood on the road, near here. Have you seen anyone?”",
+        "Just then a terrible noise comes from the barn. It's Generale: he always does it when he's hungry.",
+        "“Who's in there?” says one of the two men."
+      ],
+      "choices": [
+        {
+          "english": "Tell them it's only Generale.",
+          "answers": [
+            "È solo Generale.",
+            "C'è solo Generale.",
+            "Lì dentro c'è solo Generale."
+          ],
+          "to": "generale"
+        },
+        {
+          "english": "Tell them there's nobody in there.",
+          "answers": [
+            "Non c'è nessuno.",
+            "Lì dentro non c'è nessuno."
+          ],
+          "to": "nessuno"
+        }
+      ]
+    },
+    {
+      "id": "nessuno",
+      "text": [
+        "«Nessuno?» dice Tommaso. «E allora chi fa questo rumore?»",
+        "Non mi crede, ed entra nella stalla con la pistola in mano. Generale ha fame, e va subito da lui. E dietro Generale c'è Karl.",
+        "«Non sparare!» dice Karl.",
+        "Tommaso è molto arrabbiato con me. «Un tedesco ha ucciso mio fratello, e tu ne vuoi aiutare un altro!»"
+      ],
+      "english": [
+        "“Nobody?” says Tommaso. “Then who's making that noise?”",
+        "He doesn't believe me, and he goes into the barn with his gun in his hand. Generale is hungry, and goes straight to him. And behind Generale is Karl.",
+        "“Don't shoot!” says Karl.",
+        "Tommaso is very angry with me. “A German killed my brother, and you want to help another one!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Tommaso that Karl didn't kill his brother.",
+          "answers": [
+            "Karl non ha ucciso tuo fratello.",
+            "Non è stato Karl.",
+            "Lui non ha ucciso tuo fratello."
+          ],
+          "to": "fratello"
+        },
+        {
+          "english": "Ask Karl where the other soldiers are.",
+          "answers": [
+            "Dove sono gli altri soldati?",
+            "Karl, dove sono gli altri soldati?",
+            "Karl, dove sono gli altri?"
+          ],
+          "to": "ponte"
+        },
+        {
+          "english": "Tell Tommaso to do what he wants.",
+          "answers": [
+            "Fai quello che vuoi.",
+            "Puoi fare quello che vuoi."
+          ],
+          "to": "sparo"
+        }
+      ]
+    },
+    {
+      "id": "generale",
+      "text": [
+        "«Un generale?» dice l'uomo. «Ragazzi, c'è un generale tedesco nella stalla!»",
+        "Un secondo dopo hanno tutti e tre la pistola in mano.",
+        "«Un generale, qui da te?» mi dice Tommaso. «E quanti soldati ha con sé?»",
+        "Dalla stalla arriva di nuovo quel rumore terribile.",
+        "«Ma che cos'ha?» dice l'altro uomo. «Sta male?»"
+      ],
+      "english": [
+        "“A general?” says the man. “Boys, there's a German general in the barn!”",
+        "A second later all three of them have their guns in their hands.",
+        "“A general, here at your place?” Tommaso says to me. “And how many soldiers has he got with him?”",
+        "That terrible noise comes from the barn again.",
+        "“What's wrong with him?” says the other man. “Is he ill?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that Generale is a pig.",
+          "answers": [
+            "Generale è un maiale.",
+            "È un maiale!",
+            "Generale è il mio maiale."
+          ],
+          "to": "maiale"
+        },
+        {
+          "english": "Tell Generale to come out.",
+          "answers": [
+            "Generale, vieni fuori!",
+            "Vieni fuori, Generale!",
+            "Generale, vieni qui!"
+          ],
+          "to": "fuori"
+        }
+      ]
+    },
+    {
+      "id": "maiale",
+      "text": [
+        "«Un maiale?» Tommaso mi guarda, e poi non riesce a smettere di ridere. Nemmeno gli altri due. Nessuno pensa più al soldato tedesco.",
+        "Ma poi uno di loro dice: «È grande?»",
+        "«Non mangiamo da due giorni» mi dice Tommaso, «e siamo in tanti. Con un maiale possiamo mangiare per un mese. Mi dispiace, ma lo dobbiamo portare via».",
+        "Ma Generale è nella stalla, e dietro di lui c'è ancora Karl."
+      ],
+      "english": [
+        "“A pig?” Tommaso looks at me, and then he can't stop laughing. Neither can the other two. Nobody is thinking about the German soldier any more.",
+        "But then one of them says, “Is he big?”",
+        "“We haven't eaten for two days,” Tommaso tells me, “and there are a lot of us. With a pig we can eat for a month. I'm sorry, but we have to take him away.”",
+        "But Generale is in the barn, and Karl is still behind him."
+      ],
+      "choices": [
+        {
+          "english": "Tell them they can eat in your house.",
+          "answers": [
+            "Potete mangiare a casa mia.",
+            "Potete mangiare in casa.",
+            "Potete venire a mangiare a casa mia."
+          ],
+          "to": "cucina"
+        },
+        {
+          "english": "Tell them they can take Generale.",
+          "answers": [
+            "Potete prendere Generale.",
+            "Va bene, potete portare via Generale."
+          ],
+          "to": "trovato"
+        }
+      ]
+    },
+    {
+      "id": "fuori",
+      "text": [
+        "Vado ad aprire la stalla, faccio uscire Generale, e subito dopo vado a chiudere la porta.",
+        "Tre uomini con la pistola in mano, davanti a un maiale. Poi Tommaso non riesce a smettere di ridere. «Tutti in piedi! Arriva il generale!» Nessuno pensa più al soldato tedesco.",
+        "«È bello grande» dice uno degli altri.",
+        "«Non mangiamo da due giorni» mi dice Tommaso, «e siamo in tanti. Con un maiale così possiamo mangiare per un mese. Mi dispiace, ma lo dobbiamo portare via».",
+        "Nella stalla adesso c'è solo Karl, e loro non lo hanno visto."
+      ],
+      "english": [
+        "I go and open the barn, let Generale out, and go and shut the door right after.",
+        "Three men with guns in their hands, in front of a pig. Then Tommaso can't stop laughing. “Everybody stand up! Here comes the general!” Nobody is thinking about the German soldier any more.",
+        "“He's good and big,” says one of the others.",
+        "“We haven't eaten for two days,” Tommaso tells me, “and there are a lot of us. With a pig like this we can eat for a month. I'm sorry, but we have to take him away.”",
+        "Now there's only Karl in the barn, and they haven't seen him."
+      ],
+      "choices": [
+        {
+          "english": "Tell them they can eat in your house.",
+          "answers": [
+            "Potete mangiare a casa mia.",
+            "Potete mangiare in casa.",
+            "Potete venire a mangiare a casa mia."
+          ],
+          "to": "cucina"
+        },
+        {
+          "english": "Tell them they can take Generale.",
+          "answers": [
+            "Potete prendere Generale.",
+            "Va bene, potete portare via Generale."
+          ],
+          "to": "via"
+        }
+      ]
+    },
+    {
+      "id": "trovato",
+      "text": [
+        "Tommaso entra nella stalla per prendere Generale. E dietro Generale c'è Karl.",
+        "«Non sparare!» dice Karl.",
+        "Nessuno ha più voglia di ridere. Tommaso è molto arrabbiato con me.",
+        "«Un tedesco ha ucciso mio fratello, e tu ne vuoi aiutare un altro!»"
+      ],
+      "english": [
+        "Tommaso goes into the barn to get Generale. And behind Generale is Karl.",
+        "“Don't shoot!” says Karl.",
+        "Nobody feels like laughing any more. Tommaso is very angry with me.",
+        "“A German killed my brother, and you want to help another one!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Tommaso that Karl didn't kill his brother.",
+          "answers": [
+            "Karl non ha ucciso tuo fratello.",
+            "Non è stato Karl.",
+            "Lui non ha ucciso tuo fratello."
+          ],
+          "to": "fratello"
+        },
+        {
+          "english": "Ask Karl where the other soldiers are.",
+          "answers": [
+            "Dove sono gli altri soldati?",
+            "Karl, dove sono gli altri soldati?",
+            "Karl, dove sono gli altri?"
+          ],
+          "to": "ponte"
+        },
+        {
+          "english": "Tell Tommaso to do what he wants.",
+          "answers": [
+            "Fai quello che vuoi.",
+            "Puoi fare quello che vuoi."
+          ],
+          "to": "sparo"
+        }
+      ]
+    },
+    {
+      "id": "verita",
+      "text": [
+        "«Dov'è?» dice Tommaso. Ha già la pistola in mano. Con lui ci sono due uomini che non conosco.",
+        "«Nella stalla. Ma è solo un ragazzo, e non vuole più combattere. Per questo un altro tedesco gli ha sparato».",
+        "Tommaso entra nella stalla.",
+        "«Non sparare!» dice Karl.",
+        "«Un tedesco ha ucciso mio fratello» gli dice Tommaso. «Perché tu devi vivere, e lui no?»"
+      ],
+      "english": [
+        "“Where is he?” says Tommaso. He already has his gun in his hand. With him are two men I don't know.",
+        "“In the barn. But he's only a boy, and he doesn't want to fight any more. That's why another German shot him.”",
+        "Tommaso goes into the barn.",
+        "“Don't shoot!” says Karl.",
+        "“A German killed my brother,” Tommaso tells him. “Why should you live, and not him?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Tommaso that Karl didn't kill his brother.",
+          "answers": [
+            "Karl non ha ucciso tuo fratello.",
+            "Non è stato Karl.",
+            "Lui non ha ucciso tuo fratello."
+          ],
+          "to": "fratello"
+        },
+        {
+          "english": "Ask Karl where the other soldiers are.",
+          "answers": [
+            "Dove sono gli altri soldati?",
+            "Karl, dove sono gli altri soldati?",
+            "Karl, dove sono gli altri?"
+          ],
+          "to": "ponte"
+        },
+        {
+          "english": "Tell Tommaso to do what he wants.",
+          "answers": [
+            "Fai quello che vuoi.",
+            "Puoi fare quello che vuoi."
+          ],
+          "to": "sparo"
+        }
+      ]
+    },
+    {
+      "id": "fratello",
+      "text": [
+        "«Lo so che non è stato lui» dice Tommaso. «Ma è uno di loro».",
+        "«Non più» dice Karl. «Mi dispiace per tuo fratello. Era più giovane di te?»",
+        "«Sì. Aveva la tua età».",
+        "Tommaso guarda Karl, e il sangue. Non ha più voglia di sparare.",
+        "«E adesso che cosa faccio con lui?» mi dice."
+      ],
+      "english": [
+        "“I know it wasn't him,” says Tommaso. “But he's one of them.”",
+        "“Not any more,” says Karl. “I'm sorry about your brother. Was he younger than you?”",
+        "“Yes. He was your age.”",
+        "Tommaso looks at Karl, and the blood. He doesn't feel like shooting any more.",
+        "“And what do I do with him now?” he says to me."
+      ],
+      "choices": [
+        {
+          "english": "Say that Karl needs a doctor.",
+          "answers": [
+            "Ha bisogno di un dottore.",
+            "Karl ha bisogno di un dottore.",
+            "Gli serve un dottore."
+          ],
+          "to": "colonnello"
+        },
+        {
+          "english": "Say that Karl can help him.",
+          "answers": [
+            "Karl ti può aiutare.",
+            "Lui ti può aiutare."
+          ],
+          "to": "aiuto"
+        }
+      ]
+    },
+    {
+      "id": "ponte",
+      "text": [
+        "«Sono qui vicino» dice Karl, «e domani mattina vogliono far saltare il ponte. Lì vicino vivono molte persone, anche dei bambini. È per questo che non voglio più combattere. I soldati sono dieci, ma a quest'ora saranno quasi tutti a letto».",
+        "«E se non è vero?» dice uno degli altri. «Se andiamo lì, possiamo morire tutti!»",
+        "Tommaso non sa cosa fare. «Tu che ne pensi?» mi dice."
+      ],
+      "english": [
+        "“They're near here,” says Karl, “and tomorrow morning they want to blow up the bridge. A lot of people live near there, children too. That's why I don't want to fight any more. There are ten soldiers, but at this hour nearly all of them will be in bed.”",
+        "“And what if it isn't true?” says one of the others. “If we go there, we could all die!”",
+        "Tommaso doesn't know what to do. “What do you think?” he says to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell Tommaso that Karl is telling the truth.",
+          "answers": [
+            "Karl dice la verità.",
+            "È vero.",
+            "È la verità."
+          ],
+          "to": "salvo"
+        },
+        {
+          "english": "Tell Tommaso that you don't know if it's true.",
+          "answers": [
+            "Non so se è vero.",
+            "Io non so se è vero.",
+            "Non lo so."
+          ],
+          "to": "dubbio"
+        }
+      ]
+    },
+    {
+      "id": "aiuto",
+      "text": [
+        "«E come?»",
+        "«Fino a ieri era con gli altri soldati. Lui sa dove sono».",
+        "E Karl ce lo dice subito: «Sono qui vicino, e domani mattina vogliono far saltare il ponte. Lì vicino vivono molte persone, anche dei bambini. È per questo che non voglio più combattere. I soldati sono dieci, ma a quest'ora saranno quasi tutti a letto».",
+        "Tommaso lo guarda negli occhi. Poi dice agli altri: «Andiamo».",
+        "Io sto accanto a Karl tutta la notte, ma non succede niente.",
+        "Il giorno dopo Tommaso torna con il dottore. «Era vero» dice a Karl. «Erano quasi tutti a letto. Adesso sono in prigione, e tutto senza sparare. Il ponte è ancora lì».",
+        "Poi arriva la gente che ha ancora una casa grazie a Karl. Hanno pane, vino e uova per lui.",
+        "Karl dice grazie a tutti, ma non può mangiare così tanto. Per fortuna c'è Generale."
+      ],
+      "english": [
+        "“How?”",
+        "“Until yesterday he was with the other soldiers. He knows where they are.”",
+        "And Karl tells us right away: “They're near here, and tomorrow morning they want to blow up the bridge. A lot of people live near there, children too. That's why I don't want to fight any more. There are ten soldiers, but at this hour nearly all of them will be in bed.”",
+        "Tommaso looks him in the eye. Then he says to the others, “Let's go.”",
+        "I stay beside Karl all night, but nothing happens.",
+        "The next day Tommaso comes back with the doctor. “It was true,” he says to Karl. “Nearly all of them were in bed. Now they're in prison, all without shooting. The bridge is still there.”",
+        "Then the people come who still have a home thanks to Karl. They have bread, wine and eggs for him.",
+        "Karl says thank you to everyone, but he can't eat that much. Luckily, there's Generale."
+      ]
+    },
+    {
+      "id": "cucina",
+      "text": [
+        "In cucina mangiano tutto quello che ho: il pane, le uova, il pesce. E non resta niente nemmeno del vino.",
+        "«Ci hai dato tutto quello che avevi» dice Tommaso alla fine. «Allora Generale resta con te. Noi andiamo a cercare quel tedesco. Grazie. Hai bisogno di qualcosa?»",
+        "Penso a Karl. Ha bisogno di un dottore. Ma in paese c'è un solo dottore, ed è un amico di Tommaso. Se viene qui, poi Tommaso lo viene a sapere."
+      ],
+      "english": [
+        "In the kitchen they eat everything I have: the bread, the eggs, the fish. And there's nothing left of the wine either.",
+        "“You gave us everything you had,” says Tommaso at the end. “So Generale stays with you. We're going to go and look for that German. Thank you. Do you need anything?”",
+        "I think of Karl. He needs a doctor. But there's only one doctor in the village, and he's a friend of Tommaso's. If he comes here, Tommaso will hear about it afterwards."
+      ],
+      "choices": [
+        {
+          "english": "Tell Tommaso that you need a doctor.",
+          "answers": [
+            "Ho bisogno di un dottore.",
+            "Mi serve un dottore.",
+            "Sì, di un dottore."
+          ],
+          "to": "dottore"
+        },
+        {
+          "english": "Tell him that you don't need anything.",
+          "answers": [
+            "No, grazie.",
+            "No, non ho bisogno di niente.",
+            "No, non mi serve niente."
+          ],
+          "to": "notte"
+        }
+      ]
+    },
+    {
+      "id": "dottore",
+      "text": [
+        "«Un dottore? Stai male?»",
+        "«Io no. Ma nella stalla c'è un ragazzo che sta molto male. Si chiama Karl, ed è tedesco. Non vuole più combattere, e così un altro soldato gli ha sparato».",
+        "Tommaso vuole prendere la pistola. Ma ha appena mangiato il mio pane, e non lo fa.",
+        "«Mio fratello non è morto subito» dice. «Aveva bisogno di un dottore. Ma la gente aveva paura, e nessuno l'ha chiamato».",
+        "Poi va lui a chiamare il dottore.",
+        "Karl resta da me finché non è finita la guerra. Tommaso lo sa, e lo sa anche tutto il paese, ma nessuno dice niente. Poi Karl torna a casa sua.",
+        "Otto anni dopo, una domenica, davanti a casa mia c'è una macchina. È Karl, con sua moglie e i loro bambini.",
+        "«Abbiamo un regalo per te» mi dice. È un maiale, ancora molto piccolo.",
+        "«E come si chiama?»",
+        "«Colonnello» dice Karl. «Per diventare generale deve mangiare ancora molto»."
+      ],
+      "english": [
+        "“A doctor? Are you ill?”",
+        "“Not me. But there's a boy in the barn who's in a very bad way. His name's Karl, and he's German. He doesn't want to fight any more, so another soldier shot him.”",
+        "Tommaso wants to take out his gun. But he has just eaten my bread, and he doesn't do it.",
+        "“My brother didn't die right away,” he says. “He needed a doctor. But people were afraid, and nobody called one.”",
+        "Then he goes to call the doctor himself.",
+        "Karl stays with me until the war is over. Tommaso knows, and so does the whole village, but nobody says anything. Then Karl goes back home.",
+        "Eight years later, one Sunday, there's a car in front of my house. It's Karl, with his wife and their children.",
+        "“We have a present for you,” he tells me. It's a pig, still very small.",
+        "“And what's his name?”",
+        "“Colonel,” says Karl. “He still has a lot of eating to do before he makes general.”"
+      ]
+    },
+    {
+      "id": "notte",
+      "text": [
+        "Quando vanno via, torno subito nella stalla. Nessuno ha visto Karl. Per ora è al sicuro.",
+        "Sto con lui tutta la notte. Ma il giorno dopo sta molto peggio. Non sa più dov'è, e mi chiama mamma.",
+        "Il dottore è un uomo buono. Ma dice sempre tutto a Tommaso."
+      ],
+      "english": [
+        "When they leave, I go straight back to the barn. Nobody has seen Karl. For now he's safe.",
+        "I stay with him all night. But the next day he's much worse. He doesn't know where he is any more, and he calls me Mum.",
+        "The doctor is a good man. But he always tells Tommaso everything."
+      ],
+      "choices": [
+        {
+          "english": "Go and call the doctor.",
+          "answers": [
+            "Devo chiamare il dottore.",
+            "Vado a chiamare il dottore."
+          ],
+          "to": "medico"
+        },
+        {
+          "english": "Help Karl on your own.",
+          "answers": [
+            "Lo aiuto da sola.",
+            "Lo posso aiutare da sola."
+          ],
+          "to": "sola"
+        }
+      ]
+    },
+    {
+      "id": "medico",
+      "text": [
+        "Il dottore arriva subito, e lavora per due ore. «Ce la farà» mi dice. «Ma questo a Tommaso lo devo dire».",
+        "La sera Tommaso entra nella stalla. Karl dorme, e Generale dorme accanto a lui. Tommaso li guarda a lungo.",
+        "«Anche mio fratello aveva bisogno di un dottore» dice. «Ma la gente aveva paura, e nessuno l'ha chiamato. Tu l'hai fatto». E va via.",
+        "Karl resta da me finché non è finita la guerra. Tommaso lo sa, e lo sa anche tutto il paese, ma nessuno dice niente. Poi Karl torna a casa sua.",
+        "Otto anni dopo, una domenica, davanti a casa mia c'è una macchina. È Karl, con sua moglie e i loro bambini.",
+        "«Abbiamo un regalo per te» mi dice. È un maiale, ancora molto piccolo.",
+        "«E come si chiama?»",
+        "«Colonnello» dice Karl. «Per diventare generale deve mangiare ancora molto»."
+      ],
+      "english": [
+        "The doctor comes right away, and works for two hours. “He'll make it,” he tells me. “But I have to tell Tommaso about this.”",
+        "In the evening Tommaso comes into the barn. Karl is asleep, and Generale is asleep beside him. Tommaso looks at them for a long time.",
+        "“My brother needed a doctor too,” he says. “But people were afraid, and nobody called one. You did.” And he leaves.",
+        "Karl stays with me until the war is over. Tommaso knows, and so does the whole village, but nobody says anything. Then Karl goes back home.",
+        "Eight years later, one Sunday, there's a car in front of my house. It's Karl, with his wife and their children.",
+        "“We have a present for you,” he tells me. It's a pig, still very small.",
+        "“And what's his name?”",
+        "“Colonel,” says Karl. “He still has a lot of eating to do before he makes general.”"
+      ]
+    },
+    {
+      "id": "colonnello",
+      "text": [
+        "Il dottore arriva subito, e lavora per due ore. «Può restare qui» mi dice, «ma non deve camminare per un mese».",
+        "Karl resta da me finché non è finita la guerra. Tommaso lo sa, e lo sa anche tutto il paese, ma nessuno dice niente. Poi Karl torna a casa sua.",
+        "Otto anni dopo, una domenica, davanti a casa mia c'è una macchina. È Karl, con sua moglie e i loro bambini.",
+        "«Abbiamo un regalo per te» mi dice. È un maiale, ancora molto piccolo.",
+        "«E come si chiama?»",
+        "«Colonnello» dice Karl. «Per diventare generale deve mangiare ancora molto»."
+      ],
+      "english": [
+        "The doctor comes right away, and works for two hours. “He can stay here,” he tells me, “but he mustn't walk for a month.”",
+        "Karl stays with me until the war is over. Tommaso knows, and so does the whole village, but nobody says anything. Then Karl goes back home.",
+        "Eight years later, one Sunday, there's a car in front of my house. It's Karl, with his wife and their children.",
+        "“We have a present for you,” he tells me. It's a pig, still very small.",
+        "“And what's his name?”",
+        "“Colonel,” says Karl. “He still has a lot of eating to do before he makes general.”"
+      ]
+    },
+    {
+      "id": "salvo",
+      "text": [
+        "Tommaso mi guarda negli occhi. «Allora andiamo» dice agli altri.",
+        "Io sto accanto a Karl tutta la notte, ma non succede niente.",
+        "Il giorno dopo Tommaso torna con il dottore. «Era vero» dice a Karl. «Erano quasi tutti a letto. Adesso sono in prigione, e tutto senza sparare. Il ponte è ancora lì».",
+        "Poi arriva la gente che ha ancora una casa grazie a Karl. Hanno pane, vino e uova per lui.",
+        "Karl dice grazie a tutti, ma non può mangiare così tanto. Per fortuna c'è Generale."
+      ],
+      "english": [
+        "Tommaso looks me in the eye. “Then let's go,” he says to the others.",
+        "I stay beside Karl all night, but nothing happens.",
+        "The next day Tommaso comes back with the doctor. “It was true,” he says to Karl. “Nearly all of them were in bed. Now they're in prison, all without shooting. The bridge is still there.”",
+        "Then the people come who still have a home thanks to Karl. They have bread, wine and eggs for him.",
+        "Karl says thank you to everyone, but he can't eat that much. Luckily, there's Generale."
+      ]
+    },
+    {
+      "id": "dubbio",
+      "text": [
+        "«Allora non andiamo a combattere» dice Tommaso. «Ma la gente la dobbiamo portare via lo stesso».",
+        "E così stanotte a casa mia arrivano tutti quelli che vivono lì. I bambini vanno a dormire nella stalla, tra Karl e Generale.",
+        "Poi, quando c'è già il sole, un rumore enorme. Il ponte non c'è più, e quei bambini non hanno più una casa. Ma sono vivi.",
+        "«Era vero» dice Tommaso a Karl. «Vado a chiamare il dottore per te».",
+        "Avrei dovuto credere a Karl. Forse il ponte sarebbe ancora lì."
+      ],
+      "english": [
+        "“Then we're not going to go and fight,” says Tommaso. “But we have to get the people out all the same.”",
+        "And so tonight everyone who lives there comes to my house. The children go to sleep in the barn, between Karl and Generale.",
+        "Then, when the sun is already up, an enormous noise. The bridge is gone, and those children don't have a home any more. But they're alive.",
+        "“It was true,” Tommaso says to Karl. “I'm going to call the doctor for you.”",
+        "I should have believed Karl. Maybe the bridge would still be there."
+      ]
+    },
+    {
+      "id": "sparo",
+      "text": [
+        "Tommaso non dice niente. Karl non può camminare, e gli altri due lo devono portare.",
+        "«Dove andate?»",
+        "«Torna a letto» mi dice Tommaso.",
+        "Ma io non riesco a dormire. Dopo un'ora c'è un rumore, molto lontano. Qualcuno ha sparato. Una volta sola.",
+        "Adesso la guerra è finita. Quando Tommaso mi vede in paese, non mi guarda negli occhi, e io non gli chiedo niente.",
+        "Karl voleva il mio aiuto. E io ho fatto decidere Tommaso."
+      ],
+      "english": [
+        "Tommaso says nothing. Karl can't walk, and the other two have to carry him.",
+        "“Where are you going?”",
+        "“Go back to bed,” Tommaso tells me.",
+        "But I can't sleep. An hour later there's a noise, very far away. Someone has fired a gun. Just once.",
+        "Now the war is over. When Tommaso sees me in the village, he doesn't look me in the eye, and I don't ask him anything.",
+        "Karl wanted my help. And I let Tommaso decide."
+      ]
+    },
+    {
+      "id": "via",
+      "text": [
+        "E così vanno via con Generale. Lui non vuole andare, e io non riesco a guardare.",
+        "Ma Karl è al sicuro. Il giorno dopo chiedo al dottore di aiutarlo, e Karl resta da me.",
+        "Un anno dopo la guerra è finita. Karl è ancora qui quando, un giorno, arriva Tommaso. E con lui c'è Generale, più grande di prima!",
+        "«Nessuno aveva il coraggio di uccidere Generale» mi dice. «E così ha mangiato lui il nostro cibo».",
+        "Karl viene fuori a vedere, e Tommaso lo guarda. «E lui chi è?»",
+        "«È Karl, il soldato tedesco. Quella notte era nella stalla».",
+        "Tommaso non dice niente per un minuto. «La guerra è finita» dice poi. «C'è qualcosa da mangiare?»"
+      ],
+      "english": [
+        "And so they leave with Generale. He doesn't want to go, and I can't watch.",
+        "But Karl is safe. The next day I ask the doctor to help him, and Karl stays with me.",
+        "A year later the war is over. Karl is still here when, one day, Tommaso comes. And with him is Generale, bigger than before!",
+        "“Nobody had the courage to kill Generale,” he tells me. “So he ate our food instead.”",
+        "Karl comes out to see, and Tommaso looks at him. “And who's he?”",
+        "“That's Karl, the German soldier. He was in the barn that night.”",
+        "Tommaso says nothing for a minute. “The war's over,” he says then. “Is there anything to eat?”"
+      ]
+    },
+    {
+      "id": "sola",
+      "text": [
+        "Faccio quello che posso, con acqua, latte e molta fortuna. Dopo una settimana Karl sa di nuovo chi sono.",
+        "Resta da me finché non è finita la guerra. Tommaso viene spesso a casa mia, e non sa niente.",
+        "Poi Karl torna a casa sua. Ma la gamba non è più come prima, e lui non può più correre. «Sono vivo» mi dice, «e sono vivo grazie a te».",
+        "È vero. Ma un dottore sa fare molto di più, e io non l'ho chiamato perché avevo paura di Tommaso."
+      ],
+      "english": [
+        "I do what I can, with water, milk and a lot of luck. After a week Karl knows who I am again.",
+        "He stays with me until the war is over. Tommaso often comes to my house, and knows nothing.",
+        "Then Karl goes back home. But his leg isn't the way it was, and he can't run any more. “I'm alive,” he tells me, “and I'm alive thanks to you.”",
+        "It's true. But a doctor can do much more, and I didn't call him because I was afraid of Tommaso."
+      ]
+    }
+  ]
+}

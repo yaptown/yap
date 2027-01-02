@@ -1,0 +1,483 @@
+{
+  "language": "kor",
+  "grams": 3000,
+  "choice_grams": 1500,
+  "title": "마지막 공연",
+  "title_english": "The Last Concert",
+  "genre": "music",
+  "names": [
+    "재하",
+    "유리"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "밴드"
+      ],
+      "english": "band"
+    },
+    {
+      "forms": [
+        "무대"
+      ],
+      "english": "stage"
+    },
+    {
+      "forms": [
+        "드럼",
+        "쳐요"
+      ],
+      "english": "drums (드럼을 쳐요: play the drums)"
+    },
+    {
+      "forms": [
+        "사과",
+        "사과를"
+      ],
+      "english": "apology (사과해: apologize)"
+    },
+    {
+      "forms": [
+        "기다렸어"
+      ],
+      "english": "waited"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "오늘 밤은 우리 밴드의 마지막 공연이에요. 나는 드럼을 쳐요. 노래는 재하하고 유리가 해요.",
+        "그런데 재하하고 유리는 몇 년 동안 서로 말을 안 했어요.",
+        "우리 밴드의 제일 좋은 노래는 ‘바다’예요. 두 사람이 같이 만든 노래예요. 그런데 몇 년 전에 재하가 라디오에 나가서 말했어요. “‘바다’는 저 혼자 만든 노래예요.” 그건 거짓말이었어요. 그래서 유리는 화가 나 있어요. 재하는 아직도 사과를 안 했어요.",
+        "공연은 한 시간 후에 시작해요. 우리는 다 같은 방에 앉아 있어요. 유리는 재하 바로 옆에 있어요. 그런데 나한테 말해요.",
+        "“재하한테 말해 줘. 나는 오늘 ‘바다’는 안 할 거야.”",
+        "“유리한테 말해 줘. 사람들은 다 ‘바다’ 때문에 오는 거야.” 재하도 나한테 말해요."
+      ],
+      "english": [
+        "Tonight is our band’s last concert. I play the drums. Jaeha and Yuri sing.",
+        "But Jaeha and Yuri haven’t spoken to each other for years.",
+        "Our band’s best song is “The Sea.” The two of them made it together. But a few years ago Jaeha went on the radio and said, “I made ‘The Sea’ all by myself.” That was a lie. So Yuri is angry. Jaeha still hasn’t apologized.",
+        "The concert starts in an hour. We’re all sitting in the same room. Yuri is right next to Jaeha. But she talks to me.",
+        "“Tell Jaeha this. I’m not doing ‘The Sea’ tonight.”",
+        "“Tell Yuri this. Everyone is coming because of ‘The Sea.’” Jaeha talks to me too."
+      ],
+      "choices": [
+        {
+          "english": "Tell them to talk to each other directly.",
+          "answers": [
+            "둘이 직접 말해.",
+            "둘이 직접 얘기해.",
+            "너희 둘이 직접 얘기해."
+          ],
+          "to": "direct"
+        },
+        {
+          "english": "Ask Yuri why she won’t do that song.",
+          "answers": [
+            "유리야, 왜 그 노래는 안 해?",
+            "유리야, 그 노래는 왜 안 해?",
+            "유리야, 왜 그 노래를 안 해?"
+          ],
+          "to": "whyy"
+        }
+      ]
+    },
+    {
+      "id": "direct",
+      "text": [
+        "“나는 재하한테 할 말 없어.” 유리가 나한테 말해요.",
+        "“나도 유리한테 할 말 없어.” 재하도 나한테 말해요.",
+        "둘은 바로 옆에 앉아 있어요! 그런데 또 둘 다 나한테 말해요.",
+        "유리는 혼자 밖으로 나가요. 방에는 재하하고 나만 있어요."
+      ],
+      "english": [
+        "“I have nothing to say to Jaeha,” Yuri says to me.",
+        "“I have nothing to say to Yuri either,” Jaeha says to me too.",
+        "They’re sitting right next to each other! But again they both talk to me.",
+        "Yuri goes outside alone. Only Jaeha and I are in the room."
+      ],
+      "choices": [
+        {
+          "english": "Ask Jaeha why he doesn’t apologize.",
+          "answers": [
+            "왜 사과를 안 해?",
+            "왜 사과 안 해?",
+            "유리한테 왜 사과 안 해?"
+          ],
+          "to": "jaeha"
+        },
+        {
+          "english": "Tell Jaeha that you’ll go to Yuri.",
+          "answers": [
+            "내가 유리한테 갈게.",
+            "유리한테 갈게.",
+            "나는 유리한테 갈게."
+          ],
+          "to": "yuri"
+        }
+      ]
+    },
+    {
+      "id": "whyy",
+      "text": [
+        "“나는 그 노래를 정말 좋아해. 그런데 재하는 라디오에서 자기 혼자 만든 노래라고 했어. 나한테 사과도 안 했어. 내가 어떻게 재하랑 같이 그 노래를 해?”",
+        "유리는 혼자 밖으로 나가요. 방에는 재하하고 나만 있어요."
+      ],
+      "english": [
+        "“I really love that song. But on the radio Jaeha said that he made it alone. And he never apologized to me. How can I sing that song with him?”",
+        "Yuri goes outside alone. Only Jaeha and I are in the room."
+      ],
+      "choices": [
+        {
+          "english": "Ask Jaeha why he doesn’t apologize.",
+          "answers": [
+            "왜 사과를 안 해?",
+            "왜 사과 안 해?",
+            "유리한테 왜 사과 안 해?"
+          ],
+          "to": "jaeha"
+        },
+        {
+          "english": "Tell Jaeha that you’ll go to Yuri.",
+          "answers": [
+            "내가 유리한테 갈게.",
+            "유리한테 갈게.",
+            "나는 유리한테 갈게."
+          ],
+          "to": "yuri"
+        }
+      ]
+    },
+    {
+      "id": "jaeha",
+      "text": [
+        "“내가 잘못했어. 나도 알아.” 재하가 말해요. “그때는 내가 최고인 줄 알았어. 그래서 라디오에서 거짓말을 했어. 정말 바보 같은 짓이었어.”",
+        "“그럼 유리한테 그렇게 말해.”",
+        "“못 해. 너무 무서워. 유리는 내 말을 안 들어. 네가 대신 좀 말해 줘. 내가 미안하다고 했다고.”"
+      ],
+      "english": [
+        "“I was wrong. I know that,” says Jaeha. “Back then I thought I was the best. So I lied on the radio. It was a really stupid thing to do.”",
+        "“Then tell Yuri that.”",
+        "“I can’t. I’m too scared. Yuri doesn’t listen to me. Please tell her for me. Tell her that I said I’m sorry.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you’ll tell her.",
+          "answers": [
+            "알았어. 내가 말해 줄게.",
+            "내가 유리한테 말해 줄게.",
+            "그래, 내가 말해 줄게."
+          ],
+          "to": "proxy"
+        },
+        {
+          "english": "Tell him that he has to do it himself.",
+          "answers": [
+            "안 돼. 네가 직접 해야 해.",
+            "네가 직접 해야 해.",
+            "네가 직접 말해."
+          ],
+          "to": "refuse"
+        }
+      ]
+    },
+    {
+      "id": "yuri",
+      "text": [
+        "유리는 밖에서 혼자 노래를 하고 있어요. ‘바다’예요!",
+        "“사실은 나도 이 노래를 하고 싶어.” 유리가 말해요. “마지막 공연이잖아. 하지만 재하가 먼저 사과해야 해. 재하는 라디오에서 거짓말을 했어. 다들 그 말을 들었어. 그러니까 이제 사람들 앞에서 사실을 말해야 해.”"
+      ],
+      "english": [
+        "Yuri is outside, singing by herself. It’s “The Sea”!",
+        "“The truth is, I want to do this song too,” says Yuri. “It’s our last concert. But Jaeha has to apologize first. He told a lie on the radio. Everyone heard it. So now he has to tell the truth in front of people.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you’ll tell Jaeha that.",
+          "answers": [
+            "재하한테 그렇게 말해 줄게.",
+            "내가 재하한테 말해 줄게.",
+            "재하한테 말해 줄게."
+          ],
+          "to": "tellj"
+        },
+        {
+          "english": "Ask her to do the song just once more.",
+          "answers": [
+            "한 번만 더 해 줘.",
+            "그 노래를 한 번만 더 해 줘.",
+            "한 번만 더 같이 해 줘."
+          ],
+          "to": "beg"
+        }
+      ]
+    },
+    {
+      "id": "proxy",
+      "text": [
+        "나는 밖에 있는 유리한테 가요. “재하가 미안하다고 했어.”",
+        "“그래? 그런데 왜 네가 말해? 그건 재하가 직접 해야 할 말이야.”",
+        "“재하가 많이 무서워해.”",
+        "“나는 몇 년 동안 기다렸어. 재하한테 말해 줘. 아니야. 아무 말도 하지 마.”",
+        "이제 공연 시간이에요. 우리는 무대로 나가요. 사람들이 정말 많아요. 다들 공연을 아주 좋아해요. 하지만 재하하고 유리는 한 번도 서로 안 봐요.",
+        "이제 마지막 노래예요. 사람들은 다 ‘바다’를 기다리고 있어요. 그런데 유리는 정말로 무대 뒤로 가요. 재하는 혼자 서 있어요."
+      ],
+      "english": [
+        "I go to Yuri, who is outside. “Jaeha said he’s sorry.”",
+        "“Really? But why are you the one telling me? That’s something Jaeha has to say himself.”",
+        "“Jaeha is really scared.”",
+        "“I’ve been waiting for years. Tell Jaeha… No. Don’t tell him anything.”",
+        "Now it’s time for the concert. We go out on stage. There are so many people. They all love the concert. But Jaeha and Yuri don’t look at each other even once.",
+        "Now it’s the last song. Everyone is waiting for “The Sea.” But Yuri really does go backstage. Jaeha is standing there alone."
+      ],
+      "choices": [
+        {
+          "english": "Tell Jaeha to tell the truth now.",
+          "answers": [
+            "재하야, 지금 사실을 말해.",
+            "재하야, 사실을 말해.",
+            "지금 사실을 말해."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Say that you’ll sing the song.",
+          "answers": [
+            "노래는 내가 할게.",
+            "그 노래는 내가 할게.",
+            "내가 노래를 할게."
+          ],
+          "to": "drum"
+        },
+        {
+          "english": "Tell the people that’s all for today.",
+          "answers": [
+            "여러분, 오늘은 여기까지예요.",
+            "오늘은 여기까지예요.",
+            "여러분, 오늘은 여기까지입니다."
+          ],
+          "to": "over"
+        }
+      ]
+    },
+    {
+      "id": "refuse",
+      "text": [
+        "“맞아. 내가 직접 해야 해.” 재하는 유리를 찾으러 나가요. 그런데 금방 다시 돌아와요.",
+        "“유리 앞에서 말이 안 나왔어. 그냥 ‘안녕’이라고만 했어. 유리는 아무 말도 안 했어.”",
+        "이제 공연 시간이에요. 우리는 무대로 나가요. 사람들이 정말 많아요. 다들 공연을 아주 좋아해요. 하지만 재하하고 유리는 한 번도 서로 안 봐요.",
+        "이제 마지막 노래예요. 사람들은 다 ‘바다’를 기다리고 있어요. 그런데 유리는 정말로 무대 뒤로 가요. 재하는 혼자 서 있어요."
+      ],
+      "english": [
+        "“You’re right. I have to do it myself.” Jaeha goes out to look for Yuri. But he comes right back.",
+        "“In front of Yuri, the words didn’t come out. I just said ‘hi.’ Yuri didn’t say anything.”",
+        "Now it’s time for the concert. We go out on stage. There are so many people. They all love the concert. But Jaeha and Yuri don’t look at each other even once.",
+        "Now it’s the last song. Everyone is waiting for “The Sea.” But Yuri really does go backstage. Jaeha is standing there alone."
+      ],
+      "choices": [
+        {
+          "english": "Tell Jaeha to tell the truth now.",
+          "answers": [
+            "재하야, 지금 사실을 말해.",
+            "재하야, 사실을 말해.",
+            "지금 사실을 말해."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Say that you’ll sing the song.",
+          "answers": [
+            "노래는 내가 할게.",
+            "그 노래는 내가 할게.",
+            "내가 노래를 할게."
+          ],
+          "to": "drum"
+        },
+        {
+          "english": "Tell the people that’s all for today.",
+          "answers": [
+            "여러분, 오늘은 여기까지예요.",
+            "오늘은 여기까지예요.",
+            "여러분, 오늘은 여기까지입니다."
+          ],
+          "to": "over"
+        }
+      ]
+    },
+    {
+      "id": "tellj",
+      "text": [
+        "나는 다시 방에 들어가서 재하한테 다 말해 줘요.",
+        "“사람들 앞에서? 너무 무서워!” 재하가 말해요. “내 잘못인 건 알아. 유리한테는 정말 미안해. 그런데 내가 할 수 있을까?”",
+        "이제 공연 시간이에요. 우리는 무대로 나가요. 사람들이 정말 많아요. 다들 공연을 아주 좋아해요. 하지만 재하하고 유리는 한 번도 서로 안 봐요.",
+        "이제 마지막 노래예요. 사람들은 다 ‘바다’를 기다리고 있어요. 그런데 유리는 정말로 무대 뒤로 가요. 재하는 혼자 서 있어요."
+      ],
+      "english": [
+        "I go back into the room and tell Jaeha everything.",
+        "“In front of people? That’s so scary!” says Jaeha. “I know it’s my fault. I’m really sorry about what I did to Yuri. But can I do it?”",
+        "Now it’s time for the concert. We go out on stage. There are so many people. They all love the concert. But Jaeha and Yuri don’t look at each other even once.",
+        "Now it’s the last song. Everyone is waiting for “The Sea.” But Yuri really does go backstage. Jaeha is standing there alone."
+      ],
+      "choices": [
+        {
+          "english": "Tell Jaeha to tell the truth now.",
+          "answers": [
+            "재하야, 지금 사실을 말해.",
+            "재하야, 사실을 말해.",
+            "지금 사실을 말해."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Say that you’ll sing the song.",
+          "answers": [
+            "노래는 내가 할게.",
+            "그 노래는 내가 할게.",
+            "내가 노래를 할게."
+          ],
+          "to": "drum"
+        },
+        {
+          "english": "Tell the people that’s all for today.",
+          "answers": [
+            "여러분, 오늘은 여기까지예요.",
+            "오늘은 여기까지예요.",
+            "여러분, 오늘은 여기까지입니다."
+          ],
+          "to": "over"
+        }
+      ]
+    },
+    {
+      "id": "beg",
+      "text": [
+        "“한 번만 더?” 유리는 조금 생각해요. “너는 몇 년 동안 우리 둘 사이에 있었어. 그건 정말 미안해. 알았어, 할게. 재하 때문이 아니야. 너 때문에 하는 거야.”",
+        "이제 공연 시간이에요. 우리는 무대로 나가요. 그리고 마지막에 ‘바다’를 해요. 둘이 같이 노래를 하면, 정말 아름다운 노래가 돼요. 사람들도 다 같이 노래를 해요. 정말 최고의 공연이에요.",
+        "공연이 끝났어요. 우리는 다시 방에 들어가요. 유리는 바로 가방을 들어요. 재하는 유리를 보고 있어요. 그런데 아무 말도 못 해요. 유리가 문 쪽으로 가요."
+      ],
+      "english": [
+        "“Just once more?” Yuri thinks a little. “For years you’ve been stuck between the two of us. I’m really sorry about that. All right, I’ll do it. It’s not for Jaeha. I’m doing it for you.”",
+        "Now it’s time for the concert. We go out on stage. And at the end we do “The Sea.” When the two of them sing together, it’s a really beautiful song. Everyone sings along. It really is the best concert.",
+        "The concert is over. We go back into the room. Yuri picks up her bag right away. Jaeha is looking at Yuri. But he can’t say anything. Yuri goes toward the door."
+      ],
+      "choices": [
+        {
+          "english": "Tell Jaeha that people have to know the truth.",
+          "answers": [
+            "재하야, 사람들도 사실을 알아야 해.",
+            "사람들이 사실을 알아야 해.",
+            "다들 사실을 알아야 해."
+          ],
+          "to": "radio"
+        },
+        {
+          "english": "Just say goodbye to Yuri.",
+          "answers": [
+            "유리야, 잘 가.",
+            "잘 가, 유리야.",
+            "잘 가."
+          ],
+          "to": "cold"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "“지금?” 재하가 말해요.",
+        "“응. 지금 안 하면, 다시는 못 해.”",
+        "재하가 천천히 앞으로 나가요. 그리고 사람들한테 말해요.",
+        "“여러분, 몇 년 전에 저는 라디오에서 거짓말을 했어요. ‘바다’는 저 혼자 만든 노래가 아니에요. 유리하고 같이 만든 노래예요. 유리야, 정말 미안해. 몇 년 동안 말 못 해서 미안해.”",
+        "유리가 무대 뒤에서 나와요. “정말 늦었어.” 유리가 재하한테 말해요. 나한테 하는 말이 아니에요! “하지만 아직 시간은 있어. 우리 ‘바다’ 하자.”",
+        "나는 드럼을 쳐요. 두 사람은 같이 ‘바다’를 해요.",
+        "우리 밴드는 오늘 끝났어요. 하지만 공연 후에 둘은 아주 늦게까지 얘기를 해요. 할 말이 정말 많은 것 같아요. 이제 나는 집에 가도 돼요."
+      ],
+      "english": [
+        "“Now?” says Jaeha.",
+        "“Yes. If you don’t do it now, you never will.”",
+        "Jaeha slowly steps forward. And he speaks to the people.",
+        "“Everyone, a few years ago I told a lie on the radio. I didn’t make ‘The Sea’ alone. I made it together with Yuri. Yuri, I’m really sorry. I’m sorry I couldn’t say it for all these years.”",
+        "Yuri comes out from backstage. “You’re really late with that,” Yuri says to Jaeha. She isn’t saying it to me! “But there’s still time. Let’s do ‘The Sea.’”",
+        "I play the drums, and the two of them sing “The Sea” together.",
+        "Our band ended today. But after the concert the two of them talk until very late. They seem to have a lot to say. Now I can go home."
+      ]
+    },
+    {
+      "id": "drum",
+      "text": [
+        "나는 드럼을 쳐요. 그리고 노래도 해요. 사실 나는 노래를 정말 못해요. 그래서 우리 밴드에서 나는 항상 드럼만 쳐요.",
+        "사람들이 ‘이게 뭐지?’ 하는 얼굴로 나를 봐요. 어떤 아이가 말해요. “엄마, 저 사람 어디 아파?”",
+        "“제발 그만해!” 재하가 말해요. “제발 그만해!” 무대 뒤에서 유리도 말해요. 두 사람이 같이 말했어요!",
+        "유리가 다시 무대로 나와요. 그리고 재하한테 말해요. “쟤 노래 진짜 못한다.”",
+        "“응. 진짜 못해.” 몇 년 동안 말을 안 한 두 사람이 얘기를 했어요!",
+        "“유리야.” 재하가 말해요. 이제 사람들도 다 듣고 있어요. “그때 라디오에서 거짓말을 했어. ‘바다’는 우리가 같이 만든 노래야. 정말 미안해.”",
+        "“알았어. 빨리 ‘바다’ 하자. 쟤가 또 하면 안 돼.”",
+        "내 노래 덕분에, 두 사람은 이제 같이 ‘바다’를 해요. 정말 최고예요!"
+      ],
+      "english": [
+        "I play the drums. And I sing too. The truth is, I’m a really bad singer. That’s why I always just play the drums in our band.",
+        "People look at me with faces that say, ‘What is this?’ A child says, “Mom, is that person sick?”",
+        "“Please stop!” says Jaeha. “Please stop!” says Yuri too, from backstage. They said it together!",
+        "Yuri comes back out on stage. And she says to Jaeha, “Our drummer really can’t sing.”",
+        "“Yeah. Really can’t.” The two people who hadn’t spoken for years talked to each other!",
+        "“Yuri,” says Jaeha. Now all the people are listening too. “I told a lie on the radio back then. We made ‘The Sea’ together. I’m really sorry.”",
+        "“OK. Quick, let’s do ‘The Sea.’ We can’t let the drummer sing again.”",
+        "Thanks to my singing, the two of them now do “The Sea” together. It really is the best!"
+      ]
+    },
+    {
+      "id": "over",
+      "text": [
+        "사람들은 ‘바다’를 못 듣고 집으로 돌아가요. 다들 기분이 안 좋아요.",
+        "공연 후에 재하는 밖에서 유리를 기다려요. 나도 같이 있어요. 비가 와요. 하지만 재하는 안 가요. 드디어 유리가 나와요.",
+        "“유리야, 미안해. 내가 거짓말을 했어. 정말 미안해.”",
+        "“나는 그 말을 몇 년 동안 기다렸어.” 유리가 말해요. “그런데 이제 우리 밴드는 끝났어. 사실은 나도 오늘 ‘바다’를 하고 싶었어. 사람들도 다 집에 갔어. 왜 더 빨리 말 안 했어?”",
+        "재하는 아무 말도 못 해요.",
+        "“그래도 고마워.” 유리가 말해요. 유리는 먼저 안 가요. 재하 옆에 서 있어요. 둘은 같이 버스를 기다려요. 나는 먼저 집에 가요."
+      ],
+      "english": [
+        "The people go home without hearing “The Sea.” Nobody is happy.",
+        "After the concert Jaeha waits for Yuri outside. I’m with him. It’s raining. But Jaeha doesn’t leave. At last Yuri comes out.",
+        "“Yuri, I’m sorry. I told a lie. I’m really sorry.”",
+        "“I’ve been waiting for those words for years,” says Yuri. “But now our band is finished. The truth is, I wanted to do ‘The Sea’ tonight too. And everyone has gone home. Why didn’t you say it sooner?”",
+        "Jaeha can’t say anything.",
+        "“Thank you anyway,” says Yuri. She doesn’t leave first. She stands next to Jaeha. The two of them wait for the bus together. I go home first."
+      ]
+    },
+    {
+      "id": "radio",
+      "text": [
+        "“맞아. 나는 라디오에서 거짓말을 했어. 그러니까 라디오에서 사실을 말해야 해.” 재하가 말해요. 유리는 이미 갔어요.",
+        "다음 주에 재하가 다시 라디오에 나가요. 나는 집에서 라디오를 듣고 있어요.",
+        "“제가 몇 년 전에 여기서 거짓말을 했어요. ‘바다’는 유리하고 같이 만든 노래예요. 유리야, 정말 미안해.”",
+        "그리고 바로 유리가 나한테 전화를 해요.",
+        "“라디오 들었어? 재하한테 말해 줘. 아니야. 내가 직접 전화를 할게.”",
+        "이제 두 사람은 나한테 전화를 안 해요. 둘이 직접 얘기해요. 나는 요즘 아주 조용히 잘 살고 있어요."
+      ],
+      "english": [
+        "“You’re right. I lied on the radio. So I have to tell the truth on the radio,” says Jaeha. Yuri is already gone.",
+        "The next week, Jaeha goes on the radio again. I’m listening to the radio at home.",
+        "“I told a lie here a few years ago. I made ‘The Sea’ together with Yuri. Yuri, I’m really sorry.”",
+        "And right away Yuri calls me.",
+        "“Did you hear the radio? Tell Jaeha… No. I’ll call him myself.”",
+        "Now the two of them don’t call me. They talk to each other directly. These days I’m living very quietly and well."
+      ]
+    },
+    {
+      "id": "cold",
+      "text": [
+        "“응. 잘 지내. 너는 정말 좋은 친구야.” 유리가 나한테 말해요. 그리고 재하를 한 번 보고, 그냥 나가요.",
+        "재하는 그대로 서 있어요. “왜 말을 못 했지?” 재하가 말해요. “시간은 몇 년이나 있었어.”",
+        "나는 차를 타고 집에 가요. 라디오에서 ‘바다’가 나와요. 두 사람이 같이 노래를 하고 있어요.",
+        "노래에서는 두 사람이 아주 좋은 친구 같아요."
+      ],
+      "english": [
+        "“Yeah. Take care. You’re a really good friend,” Yuri says to me. She looks at Jaeha once, and just goes out.",
+        "Jaeha is still standing there. “Why couldn’t I say it?” says Jaeha. “I had years.”",
+        "I get in the car and go home. “The Sea” comes on the radio. The two of them are singing together.",
+        "In the song, the two of them sound like very good friends."
+      ]
+    }
+  ]
+}

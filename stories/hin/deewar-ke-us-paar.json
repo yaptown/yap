@@ -1,0 +1,505 @@
+{
+  "language": "hin",
+  "grams": 4000,
+  "choice_grams": 2000,
+  "title": "दीवार के उस पार",
+  "title_english": "On the Other Side of the Wall",
+  "genre": "historical",
+  "names": [
+    "लाहौर",
+    "अमृत",
+    "रहमान",
+    "अमृतसर",
+    "पाकिस्तान",
+    "1947"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "सिख",
+        "सिखों"
+      ],
+      "english": "Sikh (person)"
+    },
+    {
+      "forms": [
+        "गली"
+      ],
+      "english": "lane, small street"
+    },
+    {
+      "forms": [
+        "छिप",
+        "छिपे"
+      ],
+      "english": "hide"
+    },
+    {
+      "forms": [
+        "बुर्का"
+      ],
+      "english": "burqa"
+    },
+    {
+      "forms": [
+        "तलाशी"
+      ],
+      "english": "search (घर की तलाशी लेना: to search a house)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "यह 1947 की बात है। लाहौर अब पाकिस्तान में था। वहाँ सिख सुरक्षित नहीं थे, और अमृतसर में मुसलमान सुरक्षित नहीं थे। हर रात लोग एक-दूसरे को मार रहे थे।",
+        "मैं और मेरे पति रहमान मुसलमान हैं। हमारी पड़ोसी अमृत जी सिख थीं। वे डॉक्टर थीं, और हमारी गली में सब लोग उनके पास जाते थे।",
+        "अमृत जी के पति पहले से अमृतसर में थे। एक रात अमृत जी और उनका छोटा बेटा हमारे घर में छिपे थे। स्कूल के सामने सेना का एक ट्रक खड़ा था। सुबह वह सिखों को लेकर अमृतसर जाने वाला था। अगला ट्रक दस दिन बाद आने वाला था। हमें उन दोनों को इस ट्रक तक ले जाना था।",
+        "लेकिन तभी बाहर शोर हुआ। हमारी ही गली के कुछ आदमी हमारे घर के सामने थे।",
+        "“ये लोग अमृत जी के घर की तलाशी ले चुके हैं,” रहमान ने कहा। “अब ये हमारे घर की तलाशी लेना चाहते हैं।” अमृत जी का खाली घर हमारी दीवार के उस पार था, और उस दीवार में एक छोटा दरवाज़ा था। उसके बारे में सिर्फ़ हमें और अमृत जी को पता था।"
+      ],
+      "english": [
+        "This was in 1947. Lahore was now in Pakistan. Sikhs weren't safe there, and in Amritsar Muslims weren't safe. Every night people were killing each other.",
+        "My husband Rahman and I are Muslims. Our neighbour Amrit-ji was a Sikh. She was a doctor, and everybody in our lane went to her.",
+        "Amrit-ji's husband was already in Amritsar. One night Amrit-ji and her little son were hiding in our house. An army truck was standing in front of the school. In the morning it was going to take Sikhs to Amritsar. The next truck was going to come ten days later. We had to get the two of them to this one.",
+        "But just then there was a noise outside. Some men from our own lane were in front of our house.",
+        "“These men have already searched Amrit-ji's house,” said Rahman. “Now they want to search ours.” Amrit-ji's empty house was on the other side of our wall, and in that wall there was a small door. Only we and Amrit-ji knew about it."
+      ],
+      "choices": [
+        {
+          "english": "Go out and talk to the men.",
+          "answers": [
+            "मैं बाहर जाकर उनसे बात करती हूँ।",
+            "मैं उनसे बात करती हूँ।"
+          ],
+          "to": "gate"
+        },
+        {
+          "english": "Take Amrit and her son to their empty house.",
+          "answers": [
+            "अमृत जी, आप लोग अपने खाली घर में चलिए।",
+            "अमृत जी, मेरे साथ अपने खाली घर में चलिए।"
+          ],
+          "to": "wall"
+        }
+      ]
+    },
+    {
+      "id": "gate",
+      "text": [
+        "मैं अकेली बाहर गई। सबसे आगे हमारा दूध वाला था। वह कई सालों से हमारे घर दूध ला रहा था। अब उसके हाथ में तलवार थी।",
+        "“बहन जी, हम डॉक्टर अमृत को ढूँढ रहे हैं,” उसने कहा। “वे अपने घर में नहीं हैं। क्या वे आपके घर में हैं?”"
+      ],
+      "english": [
+        "I went out alone. At the very front was our milkman. He had been bringing milk to our house for many years. Now there was a sword in his hand.",
+        "“Sister, we're looking for Doctor Amrit,” he said. “She isn't in her house. Is she in yours?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that she went to the station last night.",
+          "answers": [
+            "वे कल रात स्टेशन गई थीं।",
+            "वे रात को स्टेशन गई थीं।"
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Say that they can't come into your house.",
+          "answers": [
+            "आप लोग मेरे घर में नहीं आ सकते।",
+            "आप लोग अंदर नहीं आ सकते हैं।"
+          ],
+          "to": "refuse"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "“स्टेशन?” दूध वाले ने कहा। “ठीक है, हम वहाँ जाकर देखेंगे। लेकिन अगर वे वहाँ नहीं हैं, तो हम वापस आएँगे, और तब हम आपके घर के अंदर भी देखेंगे।”",
+        "वे लोग स्टेशन की तरफ़ चले गए। मैंने अंदर जाकर रहमान और अमृत जी को सब कुछ बताया।",
+        "“स्टेशन दूर नहीं है,” रहमान ने कहा। “वे एक घंटे में वापस आ जाएँगे।”"
+      ],
+      "english": [
+        "“The station?” said the milkman. “All right, we'll go there and look. But if she isn't there, we'll come back, and then we'll look inside your house too.”",
+        "The men went off towards the station. I went inside and told Rahman and Amrit-ji everything.",
+        "“The station isn't far,” said Rahman. “They'll be back in an hour.”"
+      ],
+      "choices": [
+        {
+          "english": "Go to the school with the two of them now.",
+          "answers": [
+            "अमृत जी, चलिए, हम अभी स्कूल चलते हैं।",
+            "चलिए, हम अभी स्कूल चलते हैं।"
+          ],
+          "to": "road"
+        },
+        {
+          "english": "Hide them in their own empty house.",
+          "answers": [
+            "अमृत जी, आप अपने घर में छिप जाइए।",
+            "आप लोग अपने खाली घर में छिप जाइए।"
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "refuse",
+      "text": [
+        "“तो वे अंदर ही हैं,” दूध वाले ने कहा, और सब लोग आगे आ गए।",
+        "रहमान भी बाहर आए और मेरे साथ खड़े हो गए। “यह हमारा घर है,” उन्होंने कहा। “अंदर जाने से पहले आपको हम दोनों को मारना होगा।”",
+        "दूध वाला रुक गया। वह हमें मारना नहीं चाहता था। पिछले साल उसकी छोटी बेटी बहुत बीमार थी, और अमृत जी ने उसे बचा लिया था।"
+      ],
+      "english": [
+        "“Then she is inside,” said the milkman, and they all came forward.",
+        "Rahman came out too and stood with me. “This is our house,” he said. “Before you go inside, you'll have to kill us both.”",
+        "The milkman stopped. He didn't want to kill us. Last year his little daughter was very ill, and Amrit-ji had saved her."
+      ],
+      "choices": [
+        {
+          "english": "Remind him that his daughter is alive because of Amrit.",
+          "answers": [
+            "आपकी बेटी अमृत जी की वजह से ज़िंदा है।",
+            "अमृत जी की वजह से आपकी बेटी ज़िंदा है।"
+          ],
+          "to": "daughter"
+        },
+        {
+          "english": "Offer them all your money to go away.",
+          "answers": [
+            "हमारे सारे पैसे ले लीजिए और जाइए।",
+            "हमारा सारा पैसा ले लीजिए और जाइए।"
+          ],
+          "to": "money"
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "text": [
+        "मैंने उन्हें घर का सारा पैसा दे दिया। उन्होंने पैसा ले लिया और जाने लगे।",
+        "“आज हम जा रहे हैं,” उनमें से एक ने कहा। “लेकिन हम फिर आएँगे, और तब हम आपके घर के अंदर भी देखेंगे।”",
+        "हम अंदर गए। अमृत जी ने सब कुछ सुन लिया था। “आपने मेरे लिए अपना सारा पैसा दे दिया!” उन्होंने कहा।"
+      ],
+      "english": [
+        "I gave them all the money in the house. They took it and began to leave.",
+        "“We're going now,” said one of them. “But we'll come again, and then we'll look inside your house too.”",
+        "We went inside. Amrit-ji had heard everything. “You gave away all your money for me!” she said."
+      ],
+      "choices": [
+        {
+          "english": "Go to the school with the two of them now.",
+          "answers": [
+            "अमृत जी, चलिए, हम अभी स्कूल चलते हैं।",
+            "चलिए, हम अभी स्कूल चलते हैं।"
+          ],
+          "to": "road"
+        },
+        {
+          "english": "Hide them in their own empty house.",
+          "answers": [
+            "अमृत जी, आप अपने घर में छिप जाइए।",
+            "आप लोग अपने खाली घर में छिप जाइए।"
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "wall",
+      "text": [
+        "मैं उन दोनों को दीवार के उस पार, उनके घर में ले गई। वहाँ सारा सामान गायब था।",
+        "उधर रहमान ने बाहर का दरवाज़ा खोल दिया। वे लोग हमारे घर में आ गए। हम दीवार के इस पार से सब कुछ सुन सकते थे।",
+        "“यहाँ तो कोई नहीं है,” हमारे दूध वाले ने कहा। “लेकिन रहमान भाई, ये छोटे जूते कहाँ से आए? आपके तो बच्चे नहीं हैं।”",
+        "वे अमृत जी के बेटे के जूते थे। वे हमारे घर में ही रह गए थे। रहमान ने कोई जवाब नहीं दिया।"
+      ],
+      "english": [
+        "I took the two of them to the other side of the wall, into their house. All their things were gone.",
+        "Over there, Rahman opened the front door. The men came into our house. From this side of the wall we could hear everything.",
+        "“There's nobody here,” said our milkman. “But Rahman bhai, where did these little shoes come from? You don't have any children.”",
+        "They were Amrit-ji's son's shoes. They had been left behind in our house. Rahman gave no answer."
+      ],
+      "choices": [
+        {
+          "english": "Go back to Rahman.",
+          "answers": [
+            "मुझे रहमान के पास वापस जाना है।",
+            "मैं रहमान के पास वापस जा रही हूँ।"
+          ],
+          "to": "shoe"
+        },
+        {
+          "english": "Leave for the school with Amrit and her son.",
+          "answers": [
+            "अमृत जी, चलिए, हम अभी स्कूल चलते हैं।",
+            "चलिए, हम अभी स्कूल चलते हैं।"
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "shoe",
+      "text": [
+        "मैं वापस अपने घर में आई। दूध वाले के एक हाथ में तलवार थी, और दूसरे हाथ में वे जूते।",
+        "“बहन जी, आप कहाँ थीं?” उसने मुझसे पूछा। “मुझे डर लग रहा था, इसलिए मैं पीछे के रास्ते से बाहर चली गई थी,” मैंने कहा। “तो आप बताइए, ये जूते कहाँ से आए?”",
+        "पिछले साल उसकी छोटी बेटी बहुत बीमार थी, और अमृत जी ने उसे बचा लिया था।"
+      ],
+      "english": [
+        "I came back into my own house. In one hand the milkman had a sword, and in the other those shoes.",
+        "“Sister, where were you?” he asked me. “I was scared, so I had gone out by the back way,” I said. “Then you tell me, where did these shoes come from?”",
+        "Last year his little daughter was very ill, and Amrit-ji had saved her."
+      ],
+      "choices": [
+        {
+          "english": "Say that they're your sister's son's shoes.",
+          "answers": [
+            "ये मेरी बहन के बेटे के जूते हैं।",
+            "ये जूते मेरी बहन के बेटे के हैं।"
+          ],
+          "to": "calm"
+        },
+        {
+          "english": "Remind him that his daughter is alive because of Amrit.",
+          "answers": [
+            "आपकी बेटी अमृत जी की वजह से ज़िंदा है।",
+            "अमृत जी की वजह से आपकी बेटी ज़िंदा है।"
+          ],
+          "to": "daughter"
+        }
+      ]
+    },
+    {
+      "id": "calm",
+      "text": [
+        "“मेरी बहन कल यहाँ आई थी, और उसका बेटा भी,” मैंने कहा।",
+        "दूध वाले ने जूते मुझे दे दिए। “ठीक है,” उसने कहा। “लेकिन अगर आपको डॉक्टर अमृत की कोई खबर मिले, तो हमें बता दीजिए। हम कल फिर आएँगे।” और वे लोग चले गए।",
+        "मैं और रहमान दीवार के उस पार गए, और मैंने अमृत जी के बेटे को उसके जूते दे दिए।"
+      ],
+      "english": [
+        "“My sister came here yesterday, and her son too,” I said.",
+        "The milkman gave me the shoes. “All right,” he said. “But if you get any news of Doctor Amrit, tell us. We'll come again tomorrow.” And the men left.",
+        "Rahman and I went to the other side of the wall, and I gave Amrit-ji's son his shoes."
+      ],
+      "choices": [
+        {
+          "english": "Go to the school with the two of them now.",
+          "answers": [
+            "अमृत जी, चलिए, हम अभी स्कूल चलते हैं।",
+            "चलिए, हम अभी स्कूल चलते हैं।"
+          ],
+          "to": "road"
+        },
+        {
+          "english": "Hide them here in their own house.",
+          "answers": [
+            "अमृत जी, आप अपने घर में छिप जाइए।",
+            "आप लोग यहीं छिप जाइए।"
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "मैंने बाहर देखा। गली में अभी कोई नहीं था, लेकिन आगे सड़क पर दो आदमी खड़े थे। हमें उनके सामने से जाना था।",
+        "“वे हमें देख लेंगे,” अमृत जी ने कहा।",
+        "तभी मैंने रहमान की आवाज़ सुनी। “ये जूते मेरी बहन के बेटे के हैं,” उन्होंने दूध वाले से कहा। वे लोग चले गए, और रहमान बच्चे के जूते लेकर हमारे पास आ गए।"
+      ],
+      "english": [
+        "I looked outside. There was nobody in the lane right now, but further on, on the road, two men were standing. We had to go past them.",
+        "“They'll see us,” said Amrit-ji.",
+        "Just then I heard Rahman's voice. “These shoes are my sister's son's,” he said to the milkman. The men went away, and Rahman came over to us with the child's shoes."
+      ],
+      "choices": [
+        {
+          "english": "Say that you still have to go to the school now.",
+          "answers": [
+            "फिर भी हमें अभी स्कूल जाना है।",
+            "फिर भी हमें स्कूल जाना है।"
+          ],
+          "to": "road"
+        },
+        {
+          "english": "Hide them here in their own house.",
+          "answers": [
+            "अमृत जी, आप अपने घर में छिप जाइए।",
+            "आप लोग यहीं छिप जाइए।"
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "daughter",
+      "text": [
+        "दूध वाला बहुत देर तक चुप रहा। “हाँ,” उसने कहा। “डॉक्टर अमृत ने मेरी बेटी को बचा लिया था।”",
+        "फिर उसने बाकी लोगों से कहा, “यहाँ कोई नहीं है। तुम लोग घर जाओ।” सब लोग उससे डर रहे थे, इसलिए वे चले गए। लेकिन वह वहीं खड़ा रहा।",
+        "“मुझे पता है कि वे यहीं हैं,” उसने मुझसे कहा। “उन्हें आज ही यहाँ से ले जाइए। कल दूसरे लोग आएँगे, और मैं उन्हें नहीं रोक सकता।”"
+      ],
+      "english": [
+        "The milkman was silent for a long time. “Yes,” he said. “Doctor Amrit saved my daughter.”",
+        "Then he said to the others, “There's nobody here. Go home, all of you.” They were all afraid of him, so they left. But he stayed standing there.",
+        "“I know that she's here,” he said to me. “Take her away from here today. Tomorrow other people will come, and I can't stop them.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him to help you.",
+          "answers": [
+            "क्या आप हमारी मदद करेंगे?",
+            "हमारी मदद कीजिए।"
+          ],
+          "to": "end_milk"
+        },
+        {
+          "english": "Tell him that you're going with them yourself.",
+          "answers": [
+            "मैं खुद उनके साथ जा रही हूँ।",
+            "मैं उनके साथ खुद जा रही हूँ।"
+          ],
+          "to": "road"
+        }
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "“आपका घर वे लोग देख चुके हैं,” मैंने अमृत जी से कहा। “अब उसमें कोई नहीं जाएगा। और दस दिन बाद दूसरा ट्रक आएगा।”",
+        "“और अगर किसी को दीवार का वह छोटा दरवाज़ा मिल गया?” अमृत जी ने पूछा। “तब वे आप दोनों को भी मार देंगे। नहीं। मैं और मेरा बेटा आज ही जाएँगे, और अकेले जाएँगे।”",
+        "मुझे भी डर लग रहा था। “तुम बताओ,” रहमान ने मुझसे कहा। “हम क्या करें?”"
+      ],
+      "english": [
+        "“Those men have already looked through your house,” I said to Amrit-ji. “Nobody will go into it now. And in ten days another truck will come.”",
+        "“And what if somebody finds that small door in the wall?” asked Amrit-ji. “Then they'll kill the two of you as well. No. My son and I will go today, and we'll go alone.”",
+        "I was afraid too. “You tell me,” Rahman said to me. “What should we do?”"
+      ],
+      "choices": [
+        {
+          "english": "Insist that they stay and hide.",
+          "answers": [
+            "नहीं, आप लोग अपने घर में छिप जाइए।",
+            "नहीं, आपको यहीं रहना है।"
+          ],
+          "to": "end_stay"
+        },
+        {
+          "english": "Say that you're going to the school with them.",
+          "answers": [
+            "मैं भी आपके साथ स्कूल जा रही हूँ।",
+            "मुझे भी आपके साथ जाना है।"
+          ],
+          "to": "road"
+        },
+        {
+          "english": "Let them go alone.",
+          "answers": [
+            "ठीक है, आप लोग अकेले जाइए।",
+            "ठीक है, आप अकेले जाइए।"
+          ],
+          "to": "end_alone"
+        }
+      ]
+    },
+    {
+      "id": "road",
+      "text": [
+        "मैंने अमृत जी को अपना बुर्का दे दिया। अब कोई उनका चेहरा नहीं देख सकता था। उनके बेटे के सिर पर रहमान की टोपी थी। रहमान घर पर रुक गए, ताकि वहाँ किसी को शक न हो।",
+        "मैंने बच्चे का हाथ पकड़ा, और हम तीनों स्कूल की तरफ़ चले। ट्रक सामने ही था। लेकिन सड़क पर दो आदमी खड़े थे, और उन्होंने हमें देख लिया।",
+        "“रुको! तुम लोग इतनी रात को कहाँ जा रहे हो?” एक ने पूछा। “और यह औरत कौन है?”"
+      ],
+      "english": [
+        "I gave Amrit-ji my burqa. Now nobody could see her face. Her son had Rahman's cap on his head. Rahman stayed at home, so that nobody there would suspect anything.",
+        "I took the child's hand, and the three of us walked towards the school. The truck was right in front of us. But two men were standing on the road, and they saw us.",
+        "“Stop! Where are you going so late at night?” one asked. “And who is this woman?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that she's your sister and she's ill.",
+          "answers": [
+            "यह मेरी बहन है, और यह बीमार है।",
+            "यह मेरी बहन है। यह बहुत बीमार है।"
+          ],
+          "to": "end_truck"
+        },
+        {
+          "english": "Tell Amrit to run.",
+          "answers": [
+            "अमृत जी, भाग जाइए!",
+            "भाग जाइए, अमृत जी!"
+          ],
+          "to": "end_run"
+        }
+      ]
+    },
+    {
+      "id": "end_truck",
+      "text": [
+        "“हम अस्पताल जा रहे हैं,” मैंने कहा। अमृत जी बीमार औरत की तरह चल रही थीं। उन लोगों ने हमें जाने दिया।",
+        "ट्रक के पास अमृत जी ने मुझे अपने घर की चाबी दी। “जब तक मैं वापस नहीं आती, इसे अपने पास रखिए,” उन्होंने कहा।",
+        "बाद में कुछ लोग हमारे घर आए, लेकिन उन्हें वहाँ कोई नहीं मिला। अमृत जी आज तक वापस नहीं आई हैं। अब उनके घर में एक मुसलमान परिवार रहता है। वे लोग अमृतसर से आए हैं, और उनका घर भी वहीं रह गया।",
+        "हर साल मुझे अमृत जी की एक चिट्ठी मिलती है। वह चाबी आज भी मेरे पास है।"
+      ],
+      "english": [
+        "“We're going to the hospital,” I said. Amrit-ji was walking like a sick woman. The men let us go.",
+        "By the truck Amrit-ji gave me the key to her house. “Keep this with you until I come back,” she said.",
+        "Later some people came to our house, but they didn't find anybody there. To this day Amrit-ji hasn't come back. Now a Muslim family lives in her house. They came from Amritsar, and their own house was left behind there too.",
+        "Every year I get a letter from Amrit-ji. I still have that key today."
+      ]
+    },
+    {
+      "id": "end_run",
+      "text": [
+        "अमृत जी और उनका बेटा ट्रक तक पहुँच गए। एक सैनिक ने उन्हें अंदर बैठा लिया। उसके हाथ में बंदूक थी, इसलिए वे दो आदमी चले गए, और मैं घर वापस आई।",
+        "लेकिन उन लोगों ने अमृत जी का नाम सुन लिया था। अगले दिन पूरी गली को पता था कि वे हमारे घर में छिपे थे। रात को कुछ लोगों ने हमारे घर में आग लगा दी। मैं और रहमान पीछे के रास्ते से बच गए।",
+        "अब हम दूसरे शहर में रहते हैं। एक दिन मैंने रहमान से पूछा, “क्या हमने सही किया?” “हाँ,” उन्होंने कहा। “घर तो फिर से बन सकता है।”"
+      ],
+      "english": [
+        "Amrit-ji and her son got to the truck. A soldier got them inside. He had a gun in his hand, so the two men went away, and I came back home.",
+        "But the two men had heard Amrit-ji's name. The next day the whole lane knew that she and her son had been hiding in our house. At night some people set fire to our house. Rahman and I got away by the back way.",
+        "Now we live in another city. One day I asked Rahman, “Did we do the right thing?” “Yes,” he said. “A house can be built again.”"
+      ]
+    },
+    {
+      "id": "end_milk",
+      "text": [
+        "“मैं घर से अपनी दूध की गाड़ी लेकर आता हूँ,” दूध वाले ने कहा। “मैं रोज़ सुबह उसमें दूध लेकर जाता हूँ। सब लोग मुझे जानते हैं।”",
+        "अमृत जी और उनका बेटा गाड़ी में सामान के नीचे छिप गए। सड़क पर कुछ लोगों ने दूध वाले को देखा, लेकिन किसी ने कुछ नहीं पूछा। वे दोनों ट्रक तक पहुँच गए।",
+        "अगली सुबह वह हमारे घर दूध लेकर आया। “उस रात मैं उन्हें मारने आया था,” उसने मुझसे कहा। “यह मैं कभी नहीं भूल सकता।”"
+      ],
+      "english": [
+        "“I'll go and get my milk cart from home,” said the milkman. “I go out with milk in it every morning. Everybody knows me.”",
+        "Amrit-ji and her son hid in the cart under the things in it. On the road some people saw the milkman, but nobody asked anything. The two of them got to the truck.",
+        "The next morning he came to our house with milk. “That night I came to kill her,” he said to me. “I can never forget that.”"
+      ]
+    },
+    {
+      "id": "end_stay",
+      "text": [
+        "वे दोनों दस दिन अपने ही घर में छिपे रहे। बच्चा सारा दिन चुप रहता था। मैं हर रात दीवार के उस पार उनके लिए खाना लेकर जाती थी।",
+        "वे आदमी फिर आए और उन्होंने हमारे घर की तलाशी ली। लेकिन उस दिन हमने दीवार के सामने एक बड़ी मेज़ रख दी थी, और किसी ने वह छोटा दरवाज़ा नहीं देखा।",
+        "फिर सेना का दूसरा ट्रक आया। रहमान स्कूल गए, और कुछ सैनिक उनके साथ हमारी गली तक आए। अमृत जी और उनका बेटा सब लोगों के सामने अपने घर से निकले और उनके साथ चले गए।",
+        "उस दिन के बाद गली में कई लोग हमसे बात नहीं करते थे। लेकिन वे दोनों ज़िंदा थे।"
+      ],
+      "english": [
+        "The two of them stayed hidden in their own house for ten days. The child kept quiet all day long. Every night I went to the other side of the wall with food for them.",
+        "Those men came again and searched our house. But that day we had put a big table in front of the wall, and nobody saw the small door.",
+        "Then another army truck came. Rahman went to the school, and some soldiers came with him right up to our lane. Amrit-ji and her son came out of their house in front of everybody and left with the soldiers.",
+        "After that day many people in the lane didn't talk to us. But the two of them were alive."
+      ]
+    },
+    {
+      "id": "end_alone",
+      "text": [
+        "मैंने अमृत जी को अपना बुर्का दे दिया। उन्होंने अपने बेटे का हाथ पकड़ा, और वे दोनों चले गए। मैंने दरवाज़ा बंद कर दिया। वे आदमी फिर हमारे घर आए, लेकिन उन्हें वहाँ कोई नहीं मिला।",
+        "सुबह मैं स्कूल गई। ट्रक चला गया था, और वहाँ किसी को नहीं पता था कि वे दोनों उसमें थे या नहीं।",
+        "उसके बाद मैंने अमृतसर से आए कई लोगों से पूछा, लेकिन मुझे अमृत जी की कोई खबर नहीं मिली। वह रास्ता सिर्फ़ दस मिनट का था। मुझे उनके साथ जाना चाहिए था।"
+      ],
+      "english": [
+        "I gave Amrit-ji my burqa. She took her son's hand, and the two of them left. I closed the door. Those men came to our house again, but they didn't find anybody there.",
+        "In the morning I went to the school. The truck had already gone, and nobody there knew whether the two of them had been in it or not.",
+        "After that I asked many people who had come from Amritsar, but I got no news of Amrit-ji. It was only a ten-minute walk. I should have gone with them."
+      ]
+    }
+  ]
+}

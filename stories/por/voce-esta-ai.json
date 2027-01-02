@@ -1,0 +1,335 @@
+{
+  "language": "por",
+  "grams": 100,
+  "choice_grams": 100,
+  "title": "Você está aí?",
+  "title_english": "Are You in There?",
+  "genre": "everyday",
+  "names": [
+    "Sofia"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "esconde-esconde"
+      ],
+      "english": "hide and seek"
+    },
+    {
+      "forms": [
+        "cadê"
+      ],
+      "english": "where is, where are"
+    },
+    {
+      "forms": [
+        "armário"
+      ],
+      "english": "wardrobe"
+    },
+    {
+      "forms": [
+        "aí"
+      ],
+      "english": "there, in there (where you are)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Hoje é esconde-esconde com a Sofia.",
+        "Cadê ela? Aqui não está. Lá também não. Será que ela está no armário?"
+      ],
+      "english": [
+        "Today it's hide and seek with Sofia.",
+        "Where is she? She isn't here. She isn't over there either. Could she be in the wardrobe?"
+      ],
+      "choices": [
+        {
+          "english": "Ask Sofia where she is.",
+          "answers": [
+            "Cadê você, Sofia?",
+            "Sofia, cadê você?",
+            "Cadê você?"
+          ],
+          "to": "where"
+        },
+        {
+          "english": "Ask her if she's in the wardrobe.",
+          "answers": [
+            "Você está no armário?",
+            "Sofia, você está no armário?",
+            "Você está aí, no armário?"
+          ],
+          "to": "ward"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "text": [
+        "— Aqui, no armário!",
+        "— No armário?",
+        "— Não, não, não! No armário, não!"
+      ],
+      "english": [
+        "“Here, in the wardrobe!”",
+        "“In the wardrobe?”",
+        "“No, no, no! Not in the wardrobe!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask who's in there.",
+          "answers": [
+            "Quem está aí?",
+            "Quem é que está aí?"
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Say that Sofia isn't in the wardrobe.",
+          "answers": [
+            "A Sofia não está no armário.",
+            "Ela não está no armário.",
+            "No armário ela não está."
+          ],
+          "to": "play"
+        }
+      ]
+    },
+    {
+      "id": "ward",
+      "text": [
+        "— Não! A Sofia não está aqui!"
+      ],
+      "english": [
+        "“No! Sofia isn't here!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask who's in there.",
+          "answers": [
+            "Quem está aí?",
+            "Quem é que está aí?"
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Say that Sofia isn't in the wardrobe.",
+          "answers": [
+            "A Sofia não está no armário.",
+            "Ela não está no armário.",
+            "No armário ela não está."
+          ],
+          "to": "play"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "— Eu sou o armário!"
+      ],
+      "english": [
+        "“I'm the wardrobe!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask the wardrobe where Sofia is.",
+          "answers": [
+            "Armário, cadê a Sofia?",
+            "Por favor, armário, cadê a Sofia?",
+            "Cadê a Sofia, armário?"
+          ],
+          "to": "askw"
+        },
+        {
+          "english": "Tell her that she isn't a wardrobe, she's Sofia.",
+          "answers": [
+            "Você não é um armário, você é a Sofia.",
+            "Você não é o armário, você é a Sofia.",
+            "Você não é um armário. Você é a Sofia!"
+          ],
+          "to": "caught"
+        }
+      ]
+    },
+    {
+      "id": "askw",
+      "text": [
+        "— A Sofia? Ela não está aqui. Ela está… lá!",
+        "Mas lá ela também não está."
+      ],
+      "english": [
+        "“Sofia? She isn't here. She's… over there!”",
+        "But she isn't over there either."
+      ],
+      "choices": [
+        {
+          "english": "Say that you don't know where Sofia is.",
+          "answers": [
+            "Não sei cadê a Sofia.",
+            "Eu não sei cadê a Sofia."
+          ],
+          "to": "win"
+        },
+        {
+          "english": "Tell her that she isn't a wardrobe, she's Sofia.",
+          "answers": [
+            "Você não é um armário, você é a Sofia.",
+            "Você não é o armário, você é a Sofia.",
+            "Você não é um armário. Você é a Sofia!"
+          ],
+          "to": "caught"
+        }
+      ]
+    },
+    {
+      "id": "win",
+      "text": [
+        "— Aqui! Aqui!",
+        "— É você, Sofia?",
+        "— É! Eu sou a Sofia!",
+        "A Sofia não está mais no armário.",
+        "— Agora é você!",
+        "E agora, no armário, só eu.",
+        "— Cadê você? Quem está aí?"
+      ],
+      "english": [
+        "“Here! Here!”",
+        "“Is it you, Sofia?”",
+        "“Yes! I'm Sofia!”",
+        "Sofia isn't in the wardrobe anymore.",
+        "“Now it's your turn!”",
+        "And now, in the wardrobe, just me.",
+        "“Where are you? Who's in there?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're the wardrobe.",
+          "answers": [
+            "Eu sou o armário."
+          ],
+          "to": "iam"
+        },
+        {
+          "english": "Tell her that you're here, in the wardrobe.",
+          "answers": [
+            "Aqui, no armário!",
+            "Aqui, Sofia, no armário!"
+          ],
+          "to": "itsme"
+        }
+      ]
+    },
+    {
+      "id": "caught",
+      "text": [
+        "— Eu? A Sofia? Não… É, eu sou a Sofia.",
+        "A Sofia não está mais no armário.",
+        "— Agora é você!",
+        "E agora, no armário, só eu.",
+        "— Cadê você? Quem está aí?"
+      ],
+      "english": [
+        "“Me? Sofia? No… Yes, I'm Sofia.”",
+        "Sofia isn't in the wardrobe anymore.",
+        "“Now it's your turn!”",
+        "And now, in the wardrobe, just me.",
+        "“Where are you? Who's in there?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're the wardrobe.",
+          "answers": [
+            "Eu sou o armário."
+          ],
+          "to": "iam"
+        },
+        {
+          "english": "Tell her that you're here, in the wardrobe.",
+          "answers": [
+            "Aqui, no armário!",
+            "Aqui, Sofia, no armário!"
+          ],
+          "to": "itsme"
+        }
+      ]
+    },
+    {
+      "id": "play",
+      "text": [
+        "— Está! Está! A Sofia está aqui!",
+        "A Sofia não está mais no armário.",
+        "— Agora é você!",
+        "E agora, no armário, só eu.",
+        "— Cadê você? Você está aí?"
+      ],
+      "english": [
+        "“Yes, she is! She is! Sofia is here!”",
+        "Sofia isn't in the wardrobe anymore.",
+        "“Now it's your turn!”",
+        "And now, in the wardrobe, just me.",
+        "“Where are you? Are you in there?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her no, not here.",
+          "answers": [
+            "Não, aqui não.",
+            "Aqui não."
+          ],
+          "to": "nothere"
+        },
+        {
+          "english": "Tell her that you're here, in the wardrobe.",
+          "answers": [
+            "Aqui, no armário!",
+            "Aqui, Sofia, no armário!"
+          ],
+          "to": "itsme"
+        }
+      ]
+    },
+    {
+      "id": "iam",
+      "text": [
+        "— Não, não! Eu sou o armário!",
+        "— Você era o armário. Agora, não.",
+        "— Não, não, não! Eu sou o armário, e você não!"
+      ],
+      "english": [
+        "“No, no! I'm the wardrobe!”",
+        "“You were the wardrobe. Not now.”",
+        "“No, no, no! I'm the wardrobe, and you're not!”"
+      ]
+    },
+    {
+      "id": "nothere",
+      "text": [
+        "— Aí não? E cadê você?",
+        "Agora ela está lá, e lá, e lá. E eu? No armário.",
+        "— Por favor, cadê você?",
+        "— Aqui, Sofia!"
+      ],
+      "english": [
+        "“Not in there? So where are you?”",
+        "Now she's over there, and there, and there. And me? In the wardrobe.",
+        "“Please, where are you?”",
+        "“Here, Sofia!”"
+      ]
+    },
+    {
+      "id": "itsme",
+      "text": [
+        "— É você! Mais! Eu quero mais!",
+        "Cadê a Sofia agora? No armário."
+      ],
+      "english": [
+        "“It's you! More! I want more!”",
+        "Where's Sofia now? In the wardrobe."
+      ]
+    }
+  ]
+}

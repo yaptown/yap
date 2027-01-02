@@ -1,0 +1,620 @@
+{
+  "language": "por",
+  "grams": 1500,
+  "choice_grams": 1000,
+  "title": "Hoje eu cozinho",
+  "title_english": "Today I'm Cooking",
+  "genre": "workplace comedy",
+  "names": [
+    "Zuleica",
+    "Barreto"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "cozinhar",
+        "cozinho",
+        "cozinha",
+        "cozinheiro",
+        "cozinheiros",
+        "cozinheira"
+      ],
+      "english": "to cook (a cozinha: the kitchen; o cozinheiro: the cook)"
+    },
+    {
+      "forms": [
+        "prato",
+        "pratos"
+      ],
+      "english": "plate, dish"
+    },
+    {
+      "forms": [
+        "lavar",
+        "lavo",
+        "lava"
+      ],
+      "english": "to wash"
+    },
+    {
+      "forms": [
+        "feijão"
+      ],
+      "english": "beans"
+    },
+    {
+      "forms": [
+        "restaurante"
+      ],
+      "english": "restaurant"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "A Zuleica tem um restaurante pequeno, e eu trabalho na cozinha. Mas eu não cozinho. Eu só lavo os pratos. Só sei fazer uma coisa: o feijão da minha mãe.",
+        "Hoje o cozinheiro diz:",
+        "— Acabou! Não quero mais trabalhar aqui. Encontrei um trabalho melhor.",
+        "E ele sai. Um minuto depois, a Zuleica vem falar comigo.",
+        "— O Barreto está aqui! O trabalho dele é comer e escrever sobre a comida. Amanhã todo mundo vai ler! A comida tem que ser muito boa, ou ninguém mais vem aqui. Onde está o cozinheiro?",
+        "— Ele saiu, e não vai voltar.",
+        "— Mas eu não sei cozinhar!"
+      ],
+      "english": [
+        "Zuleica has a small restaurant, and I work in the kitchen. But I don’t cook. I only wash the dishes. I only know how to make one thing: my mother’s beans.",
+        "Today the cook says:",
+        "“That’s it! I don’t want to work here anymore. I’ve found a better job.”",
+        "And he leaves. A minute later, Zuleica comes to talk to me.",
+        "“Barreto is here! His job is to eat and write about the food. Tomorrow everybody’s going to read it! The food has to be very good, or nobody will come here anymore. Where’s the cook?”",
+        "“He left, and he isn’t coming back.”",
+        "“But I can’t cook!”"
+      ],
+      "choices": [
+        {
+          "english": "Go after the cook.",
+          "answers": [
+            "Vou atrás do cozinheiro.",
+            "Vou falar com o cozinheiro.",
+            "Eu vou atrás do cozinheiro."
+          ],
+          "to": "atras"
+        },
+        {
+          "english": "Say that you can cook.",
+          "answers": [
+            "Eu sei cozinhar.",
+            "Eu posso cozinhar."
+          ],
+          "to": "sei"
+        },
+        {
+          "english": "Say that you two should tell Barreto the truth.",
+          "answers": [
+            "Vamos dizer a verdade para o Barreto.",
+            "A gente tem que dizer a verdade.",
+            "Temos que dizer a verdade."
+          ],
+          "to": "verdade"
+        }
+      ]
+    },
+    {
+      "id": "atras",
+      "text": [
+        "O cozinheiro está lá fora, no carro dele.",
+        "— Espera! O Barreto está aqui! Você pode cozinhar só para ele?",
+        "— O Barreto? Ele sempre fala mal dos cozinheiros. Eu não cozinho para esse homem!",
+        "E ele sai com o carro. Na cozinha, a Zuleica está esperando.",
+        "— Ele não quer voltar? E agora? O Barreto pediu o prato do cozinheiro! Você sabe cozinhar?",
+        "— Eu só sei fazer o feijão da minha mãe.",
+        "— Feijão? Mas não foi isso que ele pediu! Olha, o livro do cozinheiro ainda está aqui. Ele diz como fazer esse prato."
+      ],
+      "english": [
+        "The cook is outside, in his car.",
+        "“Wait! Barreto is here! Can you cook just for him?”",
+        "“Barreto? He always speaks badly of cooks. I’m not cooking for that man!”",
+        "And he drives off. In the kitchen, Zuleica is waiting.",
+        "“He doesn’t want to come back? Now what? Barreto ordered the cook’s dish! Can you cook?”",
+        "“I only know how to make my mother’s beans.”",
+        "“Beans? But that isn’t what he ordered! Look, the cook’s book is still here. It says how to make that dish.”"
+      ],
+      "choices": [
+        {
+          "english": "Say you'll make beans.",
+          "answers": [
+            "Vou fazer feijão.",
+            "Eu vou fazer feijão."
+          ],
+          "to": "feijao"
+        },
+        {
+          "english": "Say you'll make the cook's dish.",
+          "answers": [
+            "Vou fazer o prato do cozinheiro.",
+            "Eu vou fazer o prato do cozinheiro.",
+            "Vou fazer o prato dele."
+          ],
+          "to": "especial"
+        }
+      ]
+    },
+    {
+      "id": "sei",
+      "text": [
+        "— Você? — diz Zuleica. — Mas você só lava os pratos!",
+        "— Eu sei fazer o feijão da minha mãe.",
+        "— Feijão? Mas o Barreto pediu o prato do cozinheiro! Olha, o livro do cozinheiro ainda está aqui. Ele diz como fazer esse prato."
+      ],
+      "english": [
+        "“You?” says Zuleica. “But you only wash the dishes!”",
+        "“I know how to make my mother’s beans.”",
+        "“Beans? But Barreto ordered the cook’s dish! Look, the cook’s book is still here. It says how to make that dish.”"
+      ],
+      "choices": [
+        {
+          "english": "Say you'll make beans.",
+          "answers": [
+            "Vou fazer feijão.",
+            "Eu vou fazer feijão."
+          ],
+          "to": "feijao"
+        },
+        {
+          "english": "Say you'll make the cook's dish.",
+          "answers": [
+            "Vou fazer o prato do cozinheiro.",
+            "Eu vou fazer o prato do cozinheiro.",
+            "Vou fazer o prato dele."
+          ],
+          "to": "especial"
+        }
+      ]
+    },
+    {
+      "id": "verdade",
+      "text": [
+        "Eu vou com a Zuleica falar com o Barreto.",
+        "— O senhor pediu o prato do cozinheiro — diz ela. — Mas ele saiu hoje, e não vai mais trabalhar aqui.",
+        "— E você, quem é? — diz ele para mim.",
+        "— Eu lavo os pratos.",
+        "— Eu vim de muito longe para comer. Ninguém aqui sabe cozinhar?"
+      ],
+      "english": [
+        "I go with Zuleica to talk to Barreto.",
+        "“You ordered the cook’s dish,” she says. “But he left today, and he isn’t going to work here anymore.”",
+        "“And who are you?” he says to me.",
+        "“I wash the dishes.”",
+        "“I’ve come from very far away to eat. Can’t anybody here cook?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you can make beans.",
+          "answers": [
+            "Eu sei fazer feijão.",
+            "Eu posso fazer feijão."
+          ],
+          "to": "feijao2"
+        },
+        {
+          "english": "Say no, nobody can cook.",
+          "answers": [
+            "Não, ninguém sabe cozinhar.",
+            "Não, ninguém.",
+            "Ninguém aqui sabe cozinhar."
+          ],
+          "to": "critico"
+        }
+      ]
+    },
+    {
+      "id": "critico",
+      "text": [
+        "— Então eu cozinho! — diz Barreto. — Sei tudo sobre comida. Não pode ser tão difícil.",
+        "Uma hora depois, ele sai da cozinha com três pratos: um para ele, um para a Zuleica e um para mim.",
+        "Eu como um pouco. É muito, muito ruim.",
+        "— E aí? — diz ele, muito feliz. — Está bom?"
+      ],
+      "english": [
+        "“Then I’ll cook!” says Barreto. “I know everything about food. It can’t be so difficult.”",
+        "An hour later, he comes out of the kitchen with three plates: one for him, one for Zuleica and one for me.",
+        "I eat a little. It’s very, very bad.",
+        "“Well?” he says, very happy. “Is it good?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him it isn't good.",
+          "answers": [
+            "Não está bom.",
+            "Não, não está bom."
+          ],
+          "to": "fim_ruim"
+        },
+        {
+          "english": "Tell him it's very good.",
+          "answers": [
+            "Está muito bom.",
+            "É muito bom.",
+            "Está muito bom, senhor."
+          ],
+          "to": "fim_bom"
+        }
+      ]
+    },
+    {
+      "id": "especial",
+      "text": [
+        "Esse prato é muito difícil. A Zuleica está com o livro e me diz o que fazer.",
+        "Uma hora depois, o prato está pronto. Mas é muito estranho. Não parece comida.",
+        "— E agora? — diz Zuleica. — O Barreto está esperando há muito tempo!"
+      ],
+      "english": [
+        "This dish is very difficult. Zuleica has the book and tells me what to do.",
+        "An hour later, the dish is ready. But it’s very strange. It doesn’t look like food.",
+        "“Now what?” says Zuleica. “Barreto has been waiting for a long time!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that he can eat it.",
+          "answers": [
+            "Ele pode comer isso.",
+            "O Barreto pode comer isso.",
+            "Ele pode comer esse prato."
+          ],
+          "to": "servido"
+        },
+        {
+          "english": "Say no, you'll make beans.",
+          "answers": [
+            "Não, vou fazer feijão.",
+            "Não. Eu vou fazer feijão.",
+            "Vou fazer feijão."
+          ],
+          "to": "feijao"
+        }
+      ]
+    },
+    {
+      "id": "servido",
+      "text": [
+        "O Barreto come um pouco. Depois ele tem que beber toda a água.",
+        "— Quem fez isso? — diz ele."
+      ],
+      "english": [
+        "Barreto eats a little. Then he has to drink all the water.",
+        "“Who made this?” he says."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you made it.",
+          "answers": [
+            "Eu fiz.",
+            "Eu fiz isso.",
+            "Eu fiz esse prato."
+          ],
+          "to": "fui"
+        },
+        {
+          "english": "Tell him that the cook made it.",
+          "answers": [
+            "O cozinheiro fez.",
+            "Foi o cozinheiro.",
+            "O cozinheiro fez isso."
+          ],
+          "to": "fim_culpa"
+        }
+      ]
+    },
+    {
+      "id": "fui",
+      "text": [
+        "— É você que cozinha aqui?",
+        "— Não. O cozinheiro saiu hoje. Eu só lavo os pratos. Só sei fazer feijão.",
+        "— Então lava este prato — diz ele. — Depois, faz feijão para mim.",
+        "Eu lavo o prato. Depois eu cozinho o feijão.",
+        "Um tempo depois, a Zuleica vem falar comigo:",
+        "— O Barreto quer ir embora! O feijão está pronto?",
+        "— Quase. Precisa de mais uma hora."
+      ],
+      "english": [
+        "“Are you the one who cooks here?”",
+        "“No. The cook left today. I only wash the dishes. I only know how to make beans.”",
+        "“Then wash this plate,” he says. “After that, make me some beans.”",
+        "I wash the plate. Then I cook the beans.",
+        "Some time later, Zuleica comes to talk to me:",
+        "“Barreto wants to leave! Are the beans ready?”",
+        "“Almost. They need another hour.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that he has to wait.",
+          "answers": [
+            "Ele tem que esperar.",
+            "Ele precisa esperar.",
+            "O Barreto tem que esperar."
+          ],
+          "to": "prova2"
+        },
+        {
+          "english": "Say that he can eat the beans now.",
+          "answers": [
+            "Ele pode comer o feijão agora.",
+            "Ele pode comer agora.",
+            "O Barreto pode comer agora."
+          ],
+          "to": "fim_cedo"
+        }
+      ]
+    },
+    {
+      "id": "feijao",
+      "text": [
+        "Eu cozinho o feijão. Um tempo depois, a Zuleica vem falar comigo:",
+        "— O Barreto quer ir embora! O feijão está pronto?",
+        "— Quase. Precisa de mais uma hora."
+      ],
+      "english": [
+        "I cook the beans. Some time later, Zuleica comes to talk to me:",
+        "“Barreto wants to leave! Are the beans ready?”",
+        "“Almost. They need another hour.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that he has to wait.",
+          "answers": [
+            "Ele tem que esperar.",
+            "Ele precisa esperar.",
+            "O Barreto tem que esperar."
+          ],
+          "to": "prova"
+        },
+        {
+          "english": "Say that he can eat the beans now.",
+          "answers": [
+            "Ele pode comer o feijão agora.",
+            "Ele pode comer agora.",
+            "O Barreto pode comer agora."
+          ],
+          "to": "fim_cedo"
+        }
+      ]
+    },
+    {
+      "id": "feijao2",
+      "text": [
+        "— Então faz o feijão — diz ele.",
+        "Eu cozinho o feijão. Um tempo depois, a Zuleica vem falar comigo:",
+        "— O Barreto quer ir embora! O feijão está pronto?",
+        "— Quase. Precisa de mais uma hora."
+      ],
+      "english": [
+        "“Then make the beans,” he says.",
+        "I cook the beans. Some time later, Zuleica comes to talk to me:",
+        "“Barreto wants to leave! Are the beans ready?”",
+        "“Almost. They need another hour.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that he has to wait.",
+          "answers": [
+            "Ele tem que esperar.",
+            "Ele precisa esperar.",
+            "O Barreto tem que esperar."
+          ],
+          "to": "prova2"
+        },
+        {
+          "english": "Say that he can eat the beans now.",
+          "answers": [
+            "Ele pode comer o feijão agora.",
+            "Ele pode comer agora.",
+            "O Barreto pode comer agora."
+          ],
+          "to": "fim_cedo"
+        }
+      ]
+    },
+    {
+      "id": "prova",
+      "text": [
+        "O Barreto espera, mas não está feliz.",
+        "Finalmente, o feijão está pronto. Ele come tudo e quer mais. Depois ele diz:",
+        "— Eu queria outra coisa. Mas isso é muito melhor! Quem fez este feijão?"
+      ],
+      "english": [
+        "Barreto waits, but he isn’t happy.",
+        "At last the beans are ready. He eats them all and wants more. Then he says:",
+        "“I wanted something else. But this is much better! Who made these beans?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you made them.",
+          "answers": [
+            "Eu fiz.",
+            "Eu fiz o feijão.",
+            "Eu fiz isso."
+          ],
+          "to": "oferta"
+        },
+        {
+          "english": "Tell him that Zuleica made them.",
+          "answers": [
+            "A Zuleica fez.",
+            "Foi a Zuleica.",
+            "A Zuleica fez o feijão."
+          ],
+          "to": "fim_zuleica"
+        }
+      ]
+    },
+    {
+      "id": "oferta",
+      "text": [
+        "— É você que cozinha aqui?",
+        "— Não. Eu só lavo os pratos.",
+        "— Mas você tem que cozinhar! — diz Barreto. — Eu tenho um amigo com um lugar como este, mas muito grande. Ele precisa de alguém na cozinha. Quer trabalhar lá?",
+        "A Zuleica olha para mim, mas não diz nada."
+      ],
+      "english": [
+        "“Are you the one who cooks here?”",
+        "“No. I only wash the dishes.”",
+        "“But you have to cook!” says Barreto. “I have a friend with a place like this one, but very big. He needs somebody in the kitchen. Do you want to work there?”",
+        "Zuleica looks at me, but says nothing."
+      ],
+      "choices": [
+        {
+          "english": "Say yes, you want to work there.",
+          "answers": [
+            "Sim, eu quero trabalhar lá.",
+            "Eu quero trabalhar lá.",
+            "Quero trabalhar lá."
+          ],
+          "to": "fim_vou"
+        },
+        {
+          "english": "Say you want to stay here, but you won't wash the dishes anymore.",
+          "answers": [
+            "Quero ficar aqui, mas não vou mais lavar os pratos.",
+            "Eu quero ficar aqui, mas não vou mais lavar os pratos.",
+            "Vou ficar aqui, mas não vou mais lavar os pratos."
+          ],
+          "to": "fim_fico"
+        }
+      ]
+    },
+    {
+      "id": "prova2",
+      "text": [
+        "O Barreto espera, mas não está feliz.",
+        "Finalmente, o feijão está pronto. Ele come tudo e quer mais. Depois ele diz:",
+        "— Que feijão bom! E você só lava os pratos? Você tem que cozinhar! Eu tenho um amigo com um lugar como este, mas muito grande. Ele precisa de alguém na cozinha. Quer trabalhar lá?",
+        "A Zuleica olha para mim, mas não diz nada."
+      ],
+      "english": [
+        "Barreto waits, but he isn’t happy.",
+        "At last the beans are ready. He eats them all and wants more. Then he says:",
+        "“What good beans! And you only wash the dishes? You have to cook! I have a friend with a place like this one, but very big. He needs somebody in the kitchen. Do you want to work there?”",
+        "Zuleica looks at me, but says nothing."
+      ],
+      "choices": [
+        {
+          "english": "Say yes, you want to work there.",
+          "answers": [
+            "Sim, eu quero trabalhar lá.",
+            "Eu quero trabalhar lá.",
+            "Quero trabalhar lá."
+          ],
+          "to": "fim_vou"
+        },
+        {
+          "english": "Say you want to stay here, but you won't wash the dishes anymore.",
+          "answers": [
+            "Quero ficar aqui, mas não vou mais lavar os pratos.",
+            "Eu quero ficar aqui, mas não vou mais lavar os pratos.",
+            "Vou ficar aqui, mas não vou mais lavar os pratos."
+          ],
+          "to": "fim_fico"
+        }
+      ]
+    },
+    {
+      "id": "fim_vou",
+      "text": [
+        "Agora eu trabalho para o amigo do Barreto. Na cozinha dele tem dez pessoas, e eu cozinho o feijão.",
+        "Todo mundo gosta do meu feijão, e eu não lavo mais nenhum prato.",
+        "Às vezes eu vou comer na Zuleica. O cozinheiro de lá é muito ruim, mas eu nunca disse isso para ela."
+      ],
+      "english": [
+        "Now I work for Barreto’s friend. There are ten people in his kitchen, and I cook the beans.",
+        "Everybody likes my beans, and I don’t wash a single plate anymore.",
+        "Sometimes I go to eat at Zuleica’s. The cook there is very bad, but I’ve never told her that."
+      ]
+    },
+    {
+      "id": "fim_fico",
+      "text": [
+        "— Mas então quem vai lavar os pratos? — diz Zuleica.",
+        "O Barreto olha para ela. Eu também.",
+        "Ele disse para todo mundo que o nosso feijão é o melhor. Agora sempre tem gente lá fora, esperando para comer.",
+        "Eu cozinho. A Zuleica lava os pratos."
+      ],
+      "english": [
+        "“But then who’s going to wash the dishes?” says Zuleica.",
+        "Barreto looks at her. So do I.",
+        "He told everybody that our beans are the best. Now there are always people outside, waiting to eat.",
+        "I cook. Zuleica washes the dishes."
+      ]
+    },
+    {
+      "id": "fim_zuleica",
+      "text": [
+        "— A senhora é uma grande cozinheira! — diz ele para a Zuleica.",
+        "— Eu sei — diz ela, e não olha para mim.",
+        "Agora todo mundo quer comer o feijão da Zuleica. Todos os dias eu cozinho, e ela fala com as pessoas.",
+        "Depois eu lavo os pratos."
+      ],
+      "english": [
+        "“You’re a great cook!” he says to Zuleica.",
+        "“I know,” she says, and doesn’t look at me.",
+        "Now everybody wants to eat Zuleica’s beans. Every day I cook, and she talks to the people.",
+        "Afterwards I wash the dishes."
+      ]
+    },
+    {
+      "id": "fim_culpa",
+      "text": [
+        "— Então esse cozinheiro não sabe cozinhar! — diz Barreto.",
+        "Ele diz isso para todo mundo. O cozinheiro perdeu o outro trabalho. E ninguém mais quer comer na Zuleica.",
+        "O cozinheiro não fez nada de errado. Eu fiz aquele prato, e não disse a verdade."
+      ],
+      "english": [
+        "“Then that cook can’t cook!” says Barreto.",
+        "He tells everybody that. The cook lost his other job. And nobody wants to eat at Zuleica’s anymore.",
+        "The cook did nothing wrong. I made that dish, and I didn’t tell the truth."
+      ]
+    },
+    {
+      "id": "fim_cedo",
+      "text": [
+        "O Barreto come um pouco, mas só um pouco.",
+        "— Este feijão não está pronto — diz ele, e sai.",
+        "Uma hora depois, o feijão está muito bom. Mas o Barreto não está mais aqui.",
+        "Ele diz para todo mundo que a nossa comida é ruim. Agora quase ninguém vem aqui, e eu quase não tenho pratos para lavar."
+      ],
+      "english": [
+        "Barreto eats a little, but only a little.",
+        "“These beans aren’t ready,” he says, and leaves.",
+        "An hour later, the beans are very good. But Barreto isn’t here anymore.",
+        "He tells everybody that our food is bad. Now hardly anybody comes here, and I have hardly any dishes to wash."
+      ]
+    },
+    {
+      "id": "fim_ruim",
+      "text": [
+        "Então o Barreto também come um pouco.",
+        "— É verdade — diz ele. — É muito ruim!",
+        "Agora ele diz para todo mundo: “Cozinhar é muito mais difícil do que comer”.",
+        "A Zuleica já tem um novo cozinheiro. Às vezes o Barreto vem comer aqui. Mas ele não pode entrar na cozinha."
+      ],
+      "english": [
+        "Then Barreto eats a little too.",
+        "“It’s true,” he says. “It’s very bad!”",
+        "Now he tells everybody, “Cooking is much more difficult than eating.”",
+        "Zuleica already has a new cook. Sometimes Barreto comes to eat here. But he can’t go into the kitchen."
+      ]
+    },
+    {
+      "id": "fim_bom",
+      "text": [
+        "— Eu sabia! — diz ele, e come tudo. — Eu vou ser o cozinheiro daqui!",
+        "Agora ele não quer mais escrever. Todos os dias ele está na nossa cozinha, muito feliz.",
+        "Quem come aqui uma vez não quer voltar. Mas ninguém diz a verdade para o Barreto. A Zuleica ainda está com medo: um dia ele pode voltar a escrever."
+      ],
+      "english": [
+        "“I knew it!” he says, and eats it all. “I’m going to be the cook here!”",
+        "Now he doesn’t want to write anymore. Every day he’s in our kitchen, very happy.",
+        "Whoever eats here once doesn’t want to come back. But nobody tells Barreto the truth. Zuleica is still afraid: one day he might start writing again."
+      ]
+    }
+  ]
+}

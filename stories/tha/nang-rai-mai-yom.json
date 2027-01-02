@@ -1,0 +1,400 @@
+{
+  "language": "tha",
+  "grams": 4000,
+  "choice_grams": 2000,
+  "title": "นางร้ายไม่ยอม",
+  "title_english": "The Villainess Says No",
+  "genre": "metafiction",
+  "names": [
+    "รสริน",
+    "ธนา"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "นางร้าย"
+      ],
+      "english": "villainess (the bad woman in a TV drama)"
+    },
+    {
+      "forms": [
+        "นางเอก"
+      ],
+      "english": "heroine (the good woman in a TV drama)"
+    },
+    {
+      "forms": [
+        "พระเอก"
+      ],
+      "english": "leading man, hero of a drama"
+    },
+    {
+      "forms": [
+        "ตอนจบ"
+      ],
+      "english": "last episode, ending"
+    },
+    {
+      "forms": [
+        "แก้"
+      ],
+      "english": "to change, to correct (something written)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "ฉันเขียนละครทีวี ในเรื่องนี้มีนางร้ายชื่อรสริน รสรินรักธนาที่เป็นพระเอก แต่ธนารักนางเอก รสรินก็เลยตบนางเอกแทบทุกวัน",
+        "คืนนี้ฉันต้องเขียนตอนจบ หัวหน้าโทรมาบอกว่าต้องส่งบทพรุ่งนี้เช้า แล้วเขาก็สั่งว่าตอนจบรสรินต้องตาย",
+        "ฉันเริ่มเขียนว่า “รสรินเดินเข้ามาในบ้าน แล้วตบนางเอก”",
+        "“ฉันไม่ทำ” เสียงผู้หญิงดังขึ้นข้างหลังฉัน",
+        "ฉันหันไปดู มีผู้หญิงใส่ชุดสีแดงคนหนึ่งนั่งอยู่บนเตียงของฉัน ชุดนั้นฉันเขียนให้รสรินใส่เอง ผู้หญิงคนนี้คือรสริน!"
+      ],
+      "english": [
+        "I write a television drama. The villainess in this one is called Rosarin. Rosarin loves Thana, the leading man. But Thana loves the heroine, so Rosarin slaps the heroine almost every day.",
+        "Tonight I have to write the last episode. My boss phoned to say he needs the script tomorrow morning. And his orders are that Rosarin has to die at the end.",
+        "I begin writing: “Rosarin walks into the house and slaps the heroine.”",
+        "“I won't do it,” says a woman's voice behind me.",
+        "I turn round. A woman in a red dress is sitting on my bed. I wrote that dress for Rosarin myself. This woman is Rosarin!"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why she won't do it.",
+          "answers": [
+            "ทำไมไม่ทำ",
+            "ทำไมคุณไม่ทำ",
+            "ทำไมไม่ทำล่ะ",
+            "ทำไมคุณถึงไม่ทำ"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell her that she has to do what you write.",
+          "answers": [
+            "คุณต้องทำตามที่ฉันเขียน",
+            "ต้องทำตามที่ฉันเขียน",
+            "คุณต้องทำตามบท"
+          ],
+          "to": "order"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“ฉันเบื่อ” รสรินบอก “ฉันตบนางเอกไปสามสิบครั้งแล้ว เพื่อผู้ชายคนเดียว ฉันมีบริษัท มีเงิน มีเพื่อน ทำไมฉันต้องแย่งธนาด้วย ทั้งเรื่องเขาพูดอยู่อย่างเดียวว่า ‘ผมรักคุณ’”",
+        "จริงด้วย ฉันไม่เคยเขียนอย่างอื่นให้ธนาพูดเลย",
+        "“แล้วคุณก็ให้ฉันทำแต่เรื่องไม่ดี แต่ไม่เคยเขียนว่าทำไม คนดูก็เลยเกลียดฉันกันหมด ตอนนี้หัวหน้าคุณยังจะให้ฉันตายอีก ตอนเขาโทรมาสั่งคุณ ฉันก็ได้ยิน”"
+      ],
+      "english": [
+        "“I'm bored,” says Rosarin. “I've slapped the heroine thirty times already, all for one man. I have a company, I have money, I have friends. Why do I have to fight over Thana? In the whole story he only ever says one thing: ‘I love you.’”",
+        "It's true. I've never written anything else for Thana to say.",
+        "“And you make me do nothing but bad things, but you never wrote why. So all the viewers hate me. And now your boss wants me to die as well. I heard him when he phoned you.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that the viewers like watching her.",
+          "answers": [
+            "คนชอบดูคุณนะ",
+            "แต่คนชอบดูคุณ",
+            "ทุกคนชอบดูคุณนะ"
+          ],
+          "to": "viewers"
+        },
+        {
+          "english": "Ask her how she wants the story to end.",
+          "answers": [
+            "คุณอยากให้เรื่องจบยังไง",
+            "อยากให้เรื่องจบยังไง",
+            "อยากให้มันจบยังไง",
+            "คุณอยากได้ตอนจบแบบไหน"
+          ],
+          "to": "want"
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "text": [
+        "ฉันเขียนอีกครั้งว่า “รสรินตบนางเอก” แต่รสรินลุกขึ้นมาแย่งกระดาษไปเขียนเอง แล้วส่งคืนมาให้ฉันอ่าน บนกระดาษเขียนว่า “รสรินตบธนา”",
+        "“ผู้ชายคนนี้น่าเบื่อมาก” รสรินบอก “ฉันมีบริษัท มีเงิน มีเพื่อน ทำไมฉันต้องแย่งเขาด้วย ทั้งเรื่องเขาพูดอยู่อย่างเดียวว่า ‘ผมรักคุณ’”",
+        "จริงด้วย ฉันไม่เคยเขียนอย่างอื่นให้ธนาพูดเลย",
+        "“แล้วคุณก็ให้ฉันทำแต่เรื่องไม่ดี แต่ไม่เคยเขียนว่าทำไม คนดูก็เลยเกลียดฉันกันหมด ตอนนี้หัวหน้าคุณยังจะให้ฉันตายอีก ตอนเขาโทรมาสั่งคุณ ฉันก็ได้ยิน”"
+      ],
+      "english": [
+        "I write it again: “Rosarin slaps the heroine.” But Rosarin gets up, grabs the paper and writes on it herself. Then she hands it back for me to read. The paper says, “Rosarin slaps Thana.”",
+        "“This man is so boring,” says Rosarin. “I have a company, I have money, I have friends. Why do I have to fight over him? In the whole story he only ever says one thing: ‘I love you.’”",
+        "It's true. I've never written anything else for Thana to say.",
+        "“And you make me do nothing but bad things, but you never wrote why. So all the viewers hate me. And now your boss wants me to die as well. I heard him when he phoned you.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that the viewers like watching her.",
+          "answers": [
+            "คนชอบดูคุณนะ",
+            "แต่คนชอบดูคุณ",
+            "ทุกคนชอบดูคุณนะ"
+          ],
+          "to": "viewers"
+        },
+        {
+          "english": "Ask her how she wants the story to end.",
+          "answers": [
+            "คุณอยากให้เรื่องจบยังไง",
+            "อยากให้เรื่องจบยังไง",
+            "อยากให้มันจบยังไง",
+            "คุณอยากได้ตอนจบแบบไหน"
+          ],
+          "to": "want"
+        }
+      ]
+    },
+    {
+      "id": "viewers",
+      "text": [
+        "ฉันเอาจดหมายจากคนดูมาให้รสรินอ่าน “ฉันเกลียดรสรินมาก แต่วันไหนไม่มีรสริน ฉันก็ไม่ดู” ป้าคนหนึ่งเขียนมาแบบนี้",
+        "รสรินอ่านแล้วก็ยิ้ม “แสดงว่าเขาดูเพราะฉัน ไม่ได้ดูเพราะธนา แล้วทำไมฉันต้องตายด้วยล่ะ”",
+        "“หัวหน้าคิดว่าถ้านางร้ายไม่ตาย คนดูจะไม่พอใจ ถ้าฉันไม่ทำตาม เขาอาจจะไม่ให้ฉันเขียนอีก” ฉันบอก"
+      ],
+      "english": [
+        "I give Rosarin a letter from a viewer to read. “I hate Rosarin so much. But on days when Rosarin isn't in it, I don't watch.” That's what one lady wrote.",
+        "Rosarin reads it and smiles. “So she watches because of me, not because of Thana. Then why do I have to die?”",
+        "“My boss thinks the viewers won't be happy if the villainess doesn't die. If I don't do as he says, he may not let me write anymore,” I say."
+      ],
+      "choices": [
+        {
+          "english": "Ask her how she wants the story to end.",
+          "answers": [
+            "คุณอยากให้เรื่องจบยังไง",
+            "อยากให้เรื่องจบยังไง",
+            "อยากให้มันจบยังไง",
+            "คุณอยากได้ตอนจบแบบไหน"
+          ],
+          "to": "want"
+        },
+        {
+          "english": "Tell her you're sorry, but she has to die.",
+          "answers": [
+            "ขอโทษนะ แต่คุณต้องตาย",
+            "ขอโทษ คุณต้องตาย",
+            "ฉันขอโทษ แต่คุณต้องตาย"
+          ],
+          "to": "die"
+        }
+      ]
+    },
+    {
+      "id": "want",
+      "text": [
+        "“ฉันไม่อยากตาย แล้วก็ไม่อยากแต่งงานกับใครด้วย” รสรินบอก “ฉันอยากทำสองอย่าง อย่างแรก ฉันอยากขอโทษนางเอก ฉันตบเขาไปตั้งสามสิบครั้ง เขาไม่เคยทำอะไรฉันเลย”",
+        "“อย่างที่สอง ฉันอยากไปอยู่ที่ทะเล ที่ไหนก็ได้ที่ไม่มีธนา”",
+        "เราคุยกันนานมาก ใกล้จะเช้าแล้ว ฉันมีเวลาเขียนได้แค่อย่างเดียว"
+      ],
+      "english": [
+        "“I don't want to die, and I don't want to marry anybody either,” says Rosarin. “There are two things I want to do. First, I want to apologise to the heroine. I've slapped her thirty times, and she never did anything to me.”",
+        "“Second, I want to go and live by the sea. Anywhere will do, as long as Thana isn't there.”",
+        "We've been talking for a very long time. It's nearly morning. I only have time to write one of them."
+      ],
+      "choices": [
+        {
+          "english": "Write that Rosarin says sorry to the heroine.",
+          "answers": [
+            "รสรินขอโทษนางเอก",
+            "รสรินไปขอโทษนางเอก",
+            "เขียนว่ารสรินขอโทษนางเอก"
+          ],
+          "to": "sorry"
+        },
+        {
+          "english": "Write that Rosarin goes to live by the sea.",
+          "answers": [
+            "รสรินไปอยู่ทะเล",
+            "รสรินไปอยู่ที่ทะเล",
+            "เขียนว่ารสรินไปอยู่ทะเล"
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "sorry",
+      "text": [
+        "ฉันเขียนว่ารสรินไปหานางเอกที่บ้าน แล้วบอกว่า “ขอโทษที่ตบเธอมาตลอด ฉันไม่อยากได้ธนาแล้ว”",
+        "นางเอกตอบว่า “ฉันก็เบื่อเขาเหมือนกัน เขาไม่เคยถามเลยว่าฉันเจ็บไหม” แล้วสองคนก็เปิดร้านอาหารด้วยกัน ธนามายืนหน้าร้าน แล้วพูดว่า “ผมรักคุณ” แต่ไม่มีใครรู้ว่าเขาพูดกับใคร",
+        "รสรินอ่านแล้วหัวเราะเสียงดัง ฉันส่งบทตอนเช้า แล้วหัวหน้าก็โทรมา “ไม่มีใครตายเลยเหรอ! แก้เดี๋ยวนี้เลย รสรินต้องตาย ไม่งั้นเรื่องหน้าฉันจะให้คนอื่นเขียน” เสียงเขาดังมาก รสรินก็ได้ยิน"
+      ],
+      "english": [
+        "I write that Rosarin goes to the heroine's house and says, “I'm sorry for slapping you all this time. I don't want Thana anymore.”",
+        "The heroine answers, “I'm bored with him too. He never once asked me if it hurt.” And the two of them open a restaurant together. Thana comes and stands in front of the restaurant and says, “I love you.” But nobody knows which of them he's talking to.",
+        "Rosarin reads it and laughs out loud. In the morning I send in the script, and my boss phones. “Nobody dies? Change it right now. Rosarin has to die, or I'll give the next drama to another writer.” His voice is so loud that Rosarin hears it too."
+      ],
+      "choices": [
+        {
+          "english": "Tell your boss that you won't change it.",
+          "answers": [
+            "ฉันไม่แก้ค่ะ",
+            "ผมไม่แก้ครับ",
+            "ไม่แก้ค่ะ",
+            "ไม่แก้ครับ"
+          ],
+          "to": "end_friends"
+        },
+        {
+          "english": "Tell Rosarin you're sorry, but she has to die.",
+          "answers": [
+            "ขอโทษนะ แต่คุณต้องตาย",
+            "ขอโทษ คุณต้องตาย",
+            "รสริน ฉันขอโทษ แต่คุณต้องตาย"
+          ],
+          "to": "die"
+        }
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "ฉันเขียนว่ารสรินเก็บกระเป๋า แล้วขับรถออกจากเมืองไปทางทะเล แล้วบนกระดาษก็มีคำที่ฉันไม่ได้เขียน ธนาขับรถตามมาจนทัน!",
+        "“อย่าไป” ธนาบอก “ผมรักคุณ”",
+        "“คุณรักนางเอก คุณไม่ได้รักฉัน” รสรินบอก “พูดอย่างอื่นไม่เป็นเหรอ”",
+        "ธนาคิดอยู่นานมาก แล้วก็ถามว่า “คุณกินข้าวหรือยัง”",
+        "รสรินที่นั่งอยู่บนเตียงหันมามองฉัน “คุณเขียนให้เขามาเหรอ”",
+        "“เปล่า เขามาเอง แล้วก็ถามเองด้วย” ฉันก็ตกใจเหมือนกัน ธนาไม่เคยถามอะไรใครเลย"
+      ],
+      "english": [
+        "I write that Rosarin packs her bags and drives out of the city towards the sea. And suddenly there are words on the paper that I didn't write. Thana has driven after her and caught up!",
+        "“Don't go,” says Thana. “I love you.”",
+        "“You love the heroine. You don't love me,” says Rosarin. “Can't you say anything else?”",
+        "Thana thinks for a very long time. Then he asks, “Have you eaten yet?”",
+        "Rosarin, sitting on my bed, turns and looks at me. “Did you make him come?”",
+        "“No. He came by himself, and he asked that by himself too.” I'm as surprised as she is. Thana has never asked anybody anything."
+      ],
+      "choices": [
+        {
+          "english": "Write that Rosarin goes to eat with Thana.",
+          "answers": [
+            "รสรินไปกินข้าวกับธนา",
+            "เขียนว่ารสรินไปกินข้าวกับธนา",
+            "รสรินกินข้าวกับธนา"
+          ],
+          "to": "end_dinner"
+        },
+        {
+          "english": "Write that Rosarin drives on without him.",
+          "answers": [
+            "รสรินขับรถต่อไป",
+            "รสรินขับรถต่อไปคนเดียว",
+            "รสรินไปคนเดียว",
+            "เขียนว่ารสรินขับรถต่อไป"
+          ],
+          "to": "end_go"
+        }
+      ]
+    },
+    {
+      "id": "die",
+      "text": [
+        "รสรินมองฉัน “ฉันจะไม่ยอมก็ได้นะ แต่ถ้าคุณไม่ได้เขียนละครอีก คุณก็คงแย่เหมือนกัน”",
+        "“ก็ได้ ฉันจะตายให้ แต่ขออย่างหนึ่ง ก่อนตาย ฉันขอพูดเอง คุณไม่ต้องเขียนให้”",
+        "หัวหน้าเคยบอกว่านางร้ายต้องตายโดยไม่พูดอะไร เพราะคนดูไม่อยากฟัง"
+      ],
+      "english": [
+        "Rosarin looks at me. “I could refuse, you know. But if you can't write dramas anymore, that would be hard on you too.”",
+        "“All right. I'll die for you. But I ask one thing. Before I die, let me do the talking. You don't have to write it for me.”",
+        "My boss once said that a villainess has to die without saying anything, because the viewers don't want to hear it."
+      ],
+      "choices": [
+        {
+          "english": "Tell her she can say what she wants.",
+          "answers": [
+            "คุณพูดได้เลย",
+            "อยากพูดอะไรก็พูดได้เลย",
+            "พูดสิ่งที่คุณอยากพูดเถอะ",
+            "ได้ คุณพูดเองได้"
+          ],
+          "to": "end_words"
+        },
+        {
+          "english": "Tell her no, she can't say anything.",
+          "answers": [
+            "ไม่ได้ ห้ามพูดอะไรทั้งนั้น",
+            "ไม่ได้ ห้ามพูด",
+            "ไม่ได้ คุณห้ามพูด"
+          ],
+          "to": "end_silent"
+        }
+      ]
+    },
+    {
+      "id": "end_friends",
+      "text": [
+        "รสรินยิ้มให้ฉัน แล้วก็หายไปจากห้อง หัวหน้าไม่มีเวลาหาคนมาแก้แล้ว ตอนจบของฉันก็เลยได้ออกทีวี มีคนเขียนมาบ่นเยอะมาก แต่ก็มีจดหมายจากผู้หญิงคนหนึ่งบอกว่า “ดูจบแล้ว ฉันโทรหาเพื่อนที่ไม่ได้คุยกันมาห้าปี”",
+        "หัวหน้าให้คนอื่นเขียนเรื่องต่อไปจริงๆ ตอนนี้ฉันไม่มีงานทำ",
+        "คืนหนึ่ง ฉันเห็นกระดาษแผ่นหนึ่งบนโต๊ะ บนนั้นเขียนว่า “มากินข้าวที่ร้านเราสิ ไม่ต้องจ่ายเงิน จากรสริน” ฉันก็เลยหยิบกระดาษแผ่นใหม่ แล้วเขียนว่าฉันเดินเข้าไปในร้านนั้น"
+      ],
+      "english": [
+        "Rosarin smiles at me, and disappears from the room. My boss has no time left to find somebody to change it, so my ending goes out on TV. A lot of people write in to complain. But there's also a letter from a woman who says, “After I watched it, I called a friend I hadn't talked to for five years.”",
+        "My boss really does give the next drama to someone else. Now I have no work.",
+        "One night I see a sheet of paper on my desk. It says, “Come and eat at our restaurant. You don't have to pay. From Rosarin.” So I take a new sheet of paper, and I write that I walk into that restaurant."
+      ]
+    },
+    {
+      "id": "end_dinner",
+      "text": [
+        "ฉันเขียนให้สองคนไปกินปลาที่ร้านเล็กๆ ใกล้ทะเล ธนาถามทั้งคืน ชอบเพลงอะไร กลัวอะไร ตอนเด็กๆ เป็นยังไง รสรินตอบทุกคำถาม แล้วก็เล่าว่าตอนเด็กไม่เคยมีใครรอรสรินกลับบ้านเลย",
+        "ส่วนธนาบอกว่า เขาไม่รู้เลยว่าทำไมเขาต้องรักนางเอก จริงด้วย ฉันก็ไม่เคยเขียนไว้",
+        "“ฉันยังไม่ได้รักเขานะ” รสรินบอกฉันก่อนหายไป “แต่คุยกับเขาก็ไม่น่าเบื่อแล้ว”",
+        "หัวหน้าไม่ชอบตอนจบนี้ แต่คนดูชอบ เขาก็เลยให้ฉันเขียนอีกเรื่อง ครั้งนี้พระเอกของฉันจะต้องรู้จักถามคนอื่นตั้งแต่ตอนแรก"
+      ],
+      "english": [
+        "I have the two of them go and eat fish at a little restaurant near the sea. Thana asks questions all night. What music do you like? What are you afraid of? What were you like as a child? Rosarin answers every one. And she tells him that when she was little, there was never anybody waiting for her to come home.",
+        "And Thana says he has no idea why he's supposed to love the heroine. It's true. I never wrote that either.",
+        "“I don't love him yet, you know,” Rosarin tells me before she disappears. “But he isn't boring to talk to now.”",
+        "My boss doesn't like this ending, but the viewers do, so he lets me write another drama. This time my leading man will know how to ask people questions from the very first episode."
+      ]
+    },
+    {
+      "id": "end_go",
+      "text": [
+        "ฉันเขียนว่า “รสรินขับรถต่อไป” แล้วก็หยุดคิดว่าจะให้ไปอยู่ทะเลที่ไหนดี",
+        "“ไม่ต้องคิดหรอก” รสรินลุกจากเตียง “ฉันเลือกเองได้” รสรินเปิดประตูห้องของฉัน แล้วก็เดินออกไป",
+        "หัวหน้าโกรธมากที่รสรินไม่ตาย แต่คนดูชอบ ปีต่อมาเขาก็เลยสั่งให้ฉันเขียนเรื่องของรสรินอีก ฉันนั่งเขียนทั้งคืน แต่รสรินไม่มา ไม่ว่าฉันจะเขียนให้พูดอะไร ก็ไม่เหมือนรสรินเลย",
+        "ฉันก็เลยบอกหัวหน้าว่าเรื่องของรสรินจบแล้ว ตอนนี้รสรินอยู่ที่ไหน ฉันก็ไม่รู้"
+      ],
+      "english": [
+        "I write, “Rosarin drives on.” Then I stop to think about which bit of the coast she should live on.",
+        "“You don't have to think about it,” says Rosarin, getting up from the bed. “I can choose for myself.” And she opens the door of my room and walks out.",
+        "My boss is furious that Rosarin doesn't die. But the viewers like it, so the next year he orders me to write about Rosarin again. I sit and write all night, but Rosarin doesn't come. Whatever I have her say, it doesn't sound like her at all.",
+        "So I tell my boss that Rosarin's story is over. Where she is now, even I don't know."
+      ]
+    },
+    {
+      "id": "end_words",
+      "text": [
+        "คืนที่ละครออกทีวี ฉันนั่งดูอยู่ที่บ้าน รสรินตกลงมาจากตึก ธนากับนางเอกวิ่งเข้ามา รสรินบอกว่า “ฉันทำผิดกับพวกเธอมาก ฉันขอโทษ แต่ไม่เคยมีใครถามฉันเลยว่าทำไมฉันถึงทำแบบนั้น” แล้วก็หลับตาลง",
+        "วันต่อมา คนดูโทรมาทั้งวัน พวกเขาโกรธที่รสรินตาย หัวหน้าก็เลยโกรธฉันด้วย ทั้งที่เขาเป็นคนสั่งเอง",
+        "เรื่องต่อไปของฉันก็มีนางร้ายอีก แต่ครั้งนี้ก่อนเริ่มเขียน ฉันถามก่อนว่า “คุณเป็นคนยังไง แล้วคุณอยากได้อะไร” แล้วฉันก็นั่งรอฟัง"
+      ],
+      "english": [
+        "The night the drama goes out on TV, I watch it at home. Rosarin falls from a building. Thana and the heroine come running. “I've done you both a lot of wrong, and I'm sorry,” says Rosarin. “But nobody ever asked me why I did it.” Then she closes her eyes.",
+        "The next day, viewers phone in all day long. They're angry that Rosarin died. So my boss is angry with me too, even though he ordered it himself.",
+        "My next drama has a villainess too. But this time, before I start writing, I ask first: “What kind of person are you, and what do you want?” Then I sit and wait to hear."
+      ]
+    },
+    {
+      "id": "end_silent",
+      "text": [
+        "“งั้นก็แล้วแต่คุณ ฉันไม่อยากสู้แล้ว” รสรินบอก แล้วก็หายไปจากห้อง ฉันเขียนว่ารสรินตกลงมาจากตึก แล้วก็ตายโดยไม่ได้พูดอะไรเลย",
+        "หัวหน้าชอบมาก คนดูก็พอใจ ธนากับนางเอกแต่งงานกัน ธนาพูดว่า “ผมรักคุณ”",
+        "ฉันได้เขียนอีกสามเรื่อง แต่ละเรื่องมีนางร้ายคนใหม่ ฉันเขียนให้ตบใคร นางร้ายก็ตบ ไม่มีใครมาบอกฉันว่า “ไม่” อีกเลย",
+        "แต่เวลาเขียนตอนกลางคืน ฉันชอบหันไปดูที่เตียง"
+      ],
+      "english": [
+        "“Then have it your way. I don't want to fight anymore,” says Rosarin, and she disappears from the room. I write that Rosarin falls from a building, and dies without saying a word.",
+        "My boss loves it, and the viewers are happy. Thana marries the heroine. “I love you,” says Thana.",
+        "I get to write three more dramas. Each one has a new villainess. Whoever I tell them to slap, they slap. Nobody ever comes and says “no” to me again.",
+        "But when I'm writing at night, I often turn round and look at the bed."
+      ]
+    }
+  ]
+}

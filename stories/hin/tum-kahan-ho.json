@@ -1,0 +1,309 @@
+{
+  "language": "hin",
+  "grams": 150,
+  "choice_grams": 150,
+  "title": "तुम कहाँ हो?",
+  "title_english": "Where are you?",
+  "genre": "comedy",
+  "names": [
+    "सलीम"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "फ़ोन"
+      ],
+      "english": "phone"
+    },
+    {
+      "forms": [
+        "घर"
+      ],
+      "english": "house, home"
+    },
+    {
+      "forms": [
+        "मम्मी"
+      ],
+      "english": "Mum"
+    },
+    {
+      "forms": [
+        "आओ",
+        "आ रहा"
+      ],
+      "english": "come! (आ रहा हूँ: I'm coming)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "आज मुझे सलीम के साथ काम करना है। तो अब मैं सलीम के घर पर हूँ।",
+        "लेकिन सलीम यहाँ नहीं है! यहाँ बस सलीम की मम्मी हैं।",
+        "अब सलीम फ़ोन पर है।",
+        "“सलीम, मैं यहाँ हूँ! तुम कहाँ हो?”",
+        "“मैं भी यहाँ हूँ! तुम कहाँ हो?”"
+      ],
+      "english": [
+        "Today I have to work with Salim. So now I'm at Salim's house.",
+        "But Salim isn't here! There's only Salim's mum here.",
+        "Now Salim is on the phone.",
+        "“Salim, I'm here! Where are you?”",
+        "“I'm here too! Where are you?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him: here where?",
+          "answers": [
+            "यहाँ कहाँ?",
+            "यहाँ? कहाँ?"
+          ],
+          "to": "where"
+        },
+        {
+          "english": "Tell him that there's only his mum here.",
+          "answers": [
+            "यहाँ बस तुम्हारी मम्मी हैं।",
+            "नहीं, यहाँ बस तुम्हारी मम्मी हैं।"
+          ],
+          "to": "mum"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "text": [
+        "“घर पर, तुम्हारी मम्मी के साथ!”",
+        "“मेरी मम्मी के साथ? लेकिन मैं तुम्हारी मम्मी के साथ हूँ!”",
+        "अरे! मैं सलीम के घर पर हूँ, और सलीम मेरे घर पर है!"
+      ],
+      "english": [
+        "“At the house, with your mum!”",
+        "“With my mum? But I'm with your mum!”",
+        "Oh! I'm at Salim's house, and Salim is at my house!"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to come here.",
+          "answers": [
+            "तुम यहाँ आओ।",
+            "सलीम, तुम यहाँ आओ।",
+            "यहाँ आओ।"
+          ],
+          "to": "no"
+        },
+        {
+          "english": "Tell him that you'll have to come there.",
+          "answers": [
+            "मुझे वहाँ आना होगा।",
+            "तो मुझे वहाँ आना होगा।"
+          ],
+          "to": "both"
+        }
+      ]
+    },
+    {
+      "id": "mum",
+      "text": [
+        "“मेरी मम्मी? तो तुम मेरे घर पर हो?”",
+        "“हाँ! और तुम?”",
+        "“मैं तुम्हारी मम्मी के साथ हूँ!”",
+        "अरे! मैं सलीम के घर पर हूँ, और सलीम मेरे घर पर है!"
+      ],
+      "english": [
+        "“My mum? So you're at my house?”",
+        "“Yes! And you?”",
+        "“I'm with your mum!”",
+        "Oh! I'm at Salim's house, and Salim is at my house!"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to come here.",
+          "answers": [
+            "तुम यहाँ आओ।",
+            "सलीम, तुम यहाँ आओ।",
+            "यहाँ आओ।"
+          ],
+          "to": "no"
+        },
+        {
+          "english": "Tell him that you'll have to come there.",
+          "answers": [
+            "मुझे वहाँ आना होगा।",
+            "तो मुझे वहाँ आना होगा।"
+          ],
+          "to": "both"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "“मैं? क्यों? नहीं, तुम यहाँ आओ!”"
+      ],
+      "english": [
+        "“Me? Why? No, you come here!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, he has to come here.",
+          "answers": [
+            "नहीं, तुम यहाँ आओ।",
+            "नहीं, तुम्हें यहाँ आना होगा।"
+          ],
+          "to": "comes"
+        },
+        {
+          "english": "Say yes, you'll have to come there.",
+          "answers": [
+            "हाँ, मुझे वहाँ आना होगा।"
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "“नहीं, नहीं! मैं…”",
+        "अरे! अब फ़ोन पर कोई नहीं है। सलीम आ रहा है, या नहीं? मुझे कुछ नहीं पता है।",
+        "सलीम की मम्मी को भी कुछ नहीं पता है।",
+        "“बेटा, अब क्या करना है?”"
+      ],
+      "english": [
+        "“No, no! I'm…”",
+        "Oh! Now there's nobody on the phone. Is Salim coming, or not? I have no idea.",
+        "Salim's mum has no idea either.",
+        "“What do we do now, dear?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you think Salim is coming.",
+          "answers": [
+            "मुझे लगता है कि सलीम आ रहा है।",
+            "मुझे लगता है, सलीम आ रहा है।",
+            "मुझे लगता है कि वह आ रहा है।"
+          ],
+          "to": "wait"
+        },
+        {
+          "english": "Tell her that you have to go home.",
+          "answers": [
+            "मुझे घर जाना है।",
+            "मुझे घर वापस जाना है।",
+            "अब मुझे घर जाना है।"
+          ],
+          "to": "swap"
+        }
+      ]
+    },
+    {
+      "id": "swap",
+      "text": [
+        "अब मैं घर पर हूँ। लेकिन सलीम यहाँ नहीं है!",
+        "“मम्मी, सलीम कहाँ है?”",
+        "“वह अभी यहाँ था, बेटा!”",
+        "और अब सलीम फ़ोन पर है।",
+        "“मैं अब अपने घर पर हूँ! तुम कहाँ हो?”",
+        "“मैं भी अब अपने घर पर हूँ!”"
+      ],
+      "english": [
+        "Now I'm at home. But Salim isn't here!",
+        "“Mum, where's Salim?”",
+        "“He was here just now, dear!”",
+        "And now Salim is on the phone.",
+        "“I'm at my own house now! Where are you?”",
+        "“I'm at my own house now too!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that there's no work today.",
+          "answers": [
+            "आज कोई काम नहीं है।",
+            "सलीम, आज कोई काम नहीं है।",
+            "तो आज कोई काम नहीं है।"
+          ],
+          "to": "nowork"
+        },
+        {
+          "english": "Say that the two of you can work on the phone.",
+          "answers": [
+            "हम फ़ोन पर काम कर सकते हैं।",
+            "हम फ़ोन पर भी काम कर सकते हैं।"
+          ],
+          "to": "phone"
+        }
+      ]
+    },
+    {
+      "id": "comes",
+      "text": [
+        "“हाँ, हाँ, मैं आ रहा हूँ!”",
+        "और अब सलीम भी यहाँ है।",
+        "“मैं यहाँ हूँ! अब क्या करना है?”",
+        "“काम, सलीम! बहुत काम!”"
+      ],
+      "english": [
+        "“Yes, yes, I'm coming!”",
+        "And now Salim is here too.",
+        "“I'm here! What do we have to do now?”",
+        "“Work, Salim! A lot of work!”"
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "“हाँ, आओ! मैं यहाँ हूँ!”",
+        "अब मैं घर पर हूँ। और सलीम भी यहाँ है, मम्मी के साथ।",
+        "अब हम सब यहाँ हैं, और हम काम कर सकते हैं।"
+      ],
+      "english": [
+        "“Yes, come! I'm here!”",
+        "Now I'm at home. And Salim is here too, with Mum.",
+        "Now we're all here, and we can work."
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "और हाँ, अब सलीम यहाँ है!",
+        "“सलीम बेटा, तुम कहाँ थे?”",
+        "“मैं घर पर था, मम्मी! लेकिन इस घर में नहीं!”"
+      ],
+      "english": [
+        "And yes, now Salim is here!",
+        "“Salim, dear, where were you?”",
+        "“I was at the house, Mum! But not in this house!”"
+      ]
+    },
+    {
+      "id": "nowork",
+      "text": [
+        "“हाँ! आज हमें काम नहीं करना है!”",
+        "अब सलीम अपनी मम्मी के साथ है, और मैं अपनी मम्मी के साथ।",
+        "और काम? आज नहीं!"
+      ],
+      "english": [
+        "“Yes! We don't have to work today!”",
+        "Now Salim is with his mum, and I'm with mine.",
+        "And the work? Not today!"
+      ]
+    },
+    {
+      "id": "phone",
+      "text": [
+        "“हाँ! तुम वहाँ, और मैं यहाँ!”",
+        "तो मैं घर पर हूँ, सलीम भी घर पर है, और हम काम कर रहे हैं।",
+        "“सलीम, तुम वहाँ हो?”",
+        "“हाँ, मैं यहाँ हूँ!”"
+      ],
+      "english": [
+        "“Yes! You there, and me here!”",
+        "So I'm at home, Salim is at home too, and we're working.",
+        "“Salim, are you there?”",
+        "“Yes, I'm here!”"
+      ]
+    }
+  ]
+}

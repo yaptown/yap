@@ -1,0 +1,320 @@
+{
+  "language": "kor",
+  "grams": 100,
+  "choice_grams": 100,
+  "title": "나 여기 없어!",
+  "title_english": "I'm Not Here!",
+  "genre": "family comedy",
+  "names": [
+    "하준"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "숨바꼭질"
+      ],
+      "english": "hide and seek"
+    },
+    {
+      "forms": [
+        "옷장"
+      ],
+      "english": "wardrobe"
+    },
+    {
+      "forms": [
+        "어디"
+      ],
+      "english": "where"
+    },
+    {
+      "forms": [
+        "찾았다",
+        "찾았어",
+        "찾았어요",
+        "찾아요"
+      ],
+      "english": "found you! (찾아요: looks for)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "지금 우리는 숨바꼭질을 하고 있어요. 난 하준이를 찾아요.",
+        "“나 여기 없어!”",
+        "하준이예요. 우리 하준이는 옷장에 있어요."
+      ],
+      "english": [
+        "Right now we're playing hide and seek. I'm looking for Hajun.",
+        "“I'm not here!”",
+        "It's Hajun. Our little Hajun is in the wardrobe."
+      ],
+      "choices": [
+        {
+          "english": "Ask him where he is.",
+          "answers": [
+            "어디 있어?",
+            "하준아, 어디 있어?",
+            "너 어디 있어?"
+          ],
+          "to": "where"
+        },
+        {
+          "english": "Ask who is in the wardrobe.",
+          "answers": [
+            "옷장에 누가 있어?",
+            "누가 옷장에 있어?"
+          ],
+          "to": "who"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "text": [
+        "“하준아, 어디 있어?”",
+        "“나 여기 없어! 옷장에도 없어!”"
+      ],
+      "english": [
+        "“Hajun, where are you?”",
+        "“I'm not here! I'm not in the wardrobe, either!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask who is in the wardrobe.",
+          "answers": [
+            "옷장에 누가 있어?",
+            "누가 옷장에 있어?"
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Tell him that you've found him.",
+          "answers": [
+            "찾았다!",
+            "하준아, 찾았다!"
+          ],
+          "to": "found"
+        },
+        {
+          "english": "Tell him that you're not playing any more.",
+          "answers": [
+            "나 이제 안 해.",
+            "이제 안 해.",
+            "난 이제 안 해."
+          ],
+          "to": "quit"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "“옷장에 누가 있어?”",
+        "“나 없어! 여기는 그냥 옷장이야!”"
+      ],
+      "english": [
+        "“Who's in the wardrobe?”",
+        "“I'm not here! This is just a wardrobe!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you've found him.",
+          "answers": [
+            "찾았다!",
+            "하준아, 찾았다!"
+          ],
+          "to": "found"
+        },
+        {
+          "english": "Tell him that you're not playing any more.",
+          "answers": [
+            "나 이제 안 해.",
+            "이제 안 해.",
+            "난 이제 안 해."
+          ],
+          "to": "quit"
+        }
+      ]
+    },
+    {
+      "id": "found",
+      "text": [
+        "“찾았다! 하준이는 옷장에 있어!”",
+        "“왜 찾았어? 난 여기 없어!”",
+        "이제 하준이는 옷장에 없어요. 여기 있어요.",
+        "“다시! 다시!”"
+      ],
+      "english": [
+        "“Found you! Hajun is in the wardrobe!”",
+        "“Why did you find me? I'm not here!”",
+        "Now Hajun is out of the wardrobe. He's right here.",
+        "“Again! Again!”"
+      ],
+      "choices": [
+        {
+          "english": "Take a turn hiding: tell him that the wardrobe is yours now.",
+          "answers": [
+            "이제 옷장은 내 거야.",
+            "이제 옷장 내 거야.",
+            "옷장은 이제 내 거야."
+          ],
+          "to": "myturn"
+        },
+        {
+          "english": "Tell him that you're not playing any more.",
+          "answers": [
+            "나 이제 안 해.",
+            "이제 안 해.",
+            "난 이제 안 해."
+          ],
+          "to": "stop"
+        }
+      ]
+    },
+    {
+      "id": "quit",
+      "text": [
+        "“나 이제 안 해. 하준이가 없어.”",
+        "“안 돼! 나 여기 있어! 옷장에 있어!”"
+      ],
+      "english": [
+        "“I'm not playing any more. Hajun isn't here.”",
+        "“No! I'm here! I'm in the wardrobe!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you've found him.",
+          "answers": [
+            "찾았다!",
+            "하준아, 찾았다!"
+          ],
+          "to": "found2"
+        },
+        {
+          "english": "Tell him that he isn't here.",
+          "answers": [
+            "하준이는 여기 없어.",
+            "넌 여기 없어."
+          ],
+          "to": "tease"
+        }
+      ]
+    },
+    {
+      "id": "found2",
+      "text": [
+        "“그래? 옷장에 있어? 찾았다!”",
+        "“나 찾았어? 정말?”",
+        "이제 하준이는 옷장에 없어요. 여기 있어요.",
+        "“다시! 다시!”"
+      ],
+      "english": [
+        "“Oh? In the wardrobe? Found you!”",
+        "“You found me? Really?”",
+        "Now Hajun is out of the wardrobe. He's right here.",
+        "“Again! Again!”"
+      ]
+    },
+    {
+      "id": "tease",
+      "text": [
+        "“하지만 하준이는 여기 없어.”",
+        "이제 하준이는 옷장에 없어요. 여기 있어요.",
+        "“나야, 나! 하준이야! 나 진짜 여기 있어!”",
+        "“그래, 이제 찾았다!”"
+      ],
+      "english": [
+        "“But Hajun isn't here.”",
+        "Now Hajun is out of the wardrobe. He's right here.",
+        "“It's me, me! It's Hajun! I'm really here!”",
+        "“Yes, now I've found you!”"
+      ]
+    },
+    {
+      "id": "myturn",
+      "text": [
+        "“이제 옷장은 내 거야!”",
+        "이제 나는 옷장에 있어요. 하준이는 옷장에 없어요.",
+        "“어디 있어? 옷장에 있어?”"
+      ],
+      "english": [
+        "“The wardrobe is mine now!”",
+        "Now I'm in the wardrobe. Hajun isn't.",
+        "“Where are you? Are you in the wardrobe?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're not here.",
+          "answers": [
+            "나 여기 없어.",
+            "난 여기 없어.",
+            "나는 여기 없어."
+          ],
+          "to": "nothere"
+        },
+        {
+          "english": "Tell him that you're here.",
+          "answers": [
+            "나 여기 있어.",
+            "난 여기 있어.",
+            "나는 여기 있어."
+          ],
+          "to": "here"
+        }
+      ]
+    },
+    {
+      "id": "nothere",
+      "text": [
+        "“나 여기 없어!”",
+        "“없어? 진짜 없어?”",
+        "“그래, 여기 없어.”",
+        "“그럼 어디 있어?”",
+        "이제 하준이는 여기 없어요. 나를 찾아요.",
+        "“여기 있어? 여기도 없어? 어디 있어?”",
+        "난 그냥 옷장에 있어요."
+      ],
+      "english": [
+        "“I'm not here!”",
+        "“You're not? Really not?”",
+        "“Right, I'm not here.”",
+        "“Then where are you?”",
+        "Now Hajun is gone from here. He's looking for me.",
+        "“Are you here? Not here, either? Where are you?”",
+        "I just stay in the wardrobe."
+      ]
+    },
+    {
+      "id": "here",
+      "text": [
+        "“나 여기 있어!”",
+        "“찾았다! 찾았다! 옷장에 있어!”",
+        "하준이가 나를 찾았어요! 이제 난 옷장에 없어요. 하준이가 다시 옷장에 있어요.",
+        "“옷장은 내 거야! 다시!”"
+      ],
+      "english": [
+        "“I'm here!”",
+        "“Found you! Found you! You're in the wardrobe!”",
+        "Hajun found me! Now I'm out of the wardrobe. Hajun is in the wardrobe again.",
+        "“The wardrobe is mine! Again!”"
+      ]
+    },
+    {
+      "id": "stop",
+      "text": [
+        "“나 이제 안 해.”",
+        "“안 돼! 다시! 다시!”",
+        "이제 하준이는 다시 옷장에 있어요.",
+        "“나 여기 없어!”"
+      ],
+      "english": [
+        "“I'm not playing any more.”",
+        "“No! Again! Again!”",
+        "Now Hajun is in the wardrobe again.",
+        "“I'm not here!”"
+      ]
+    }
+  ]
+}

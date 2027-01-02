@@ -1,0 +1,488 @@
+{
+  "language": "spa",
+  "grams": 2500,
+  "choice_grams": 1500,
+  "title": "La puerta azul",
+  "title_english": "The Blue Door",
+  "genre": "science fiction",
+  "names": [
+    "Dora",
+    "Emilio",
+    "Julia"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "espacio"
+      ],
+      "english": "space"
+    },
+    {
+      "forms": [
+        "nave"
+      ],
+      "english": "spaceship"
+    },
+    {
+      "forms": [
+        "computadora"
+      ],
+      "english": "computer"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Trabajo en el espacio. Hace un año que vivo aquí con Dora, y no hay nadie más.",
+        "Dora no es una persona. Es una computadora. Ella hace la comida y abre la puerta.",
+        "Hoy voy a volver a casa. Tengo una hija de seis años, Julia, y hace un año que no la veo. Sólo hablamos por teléfono, y ella siempre le dice «hola» a Dora.",
+        "La nave ya está aquí. Está detrás de la puerta azul.",
+        "—Dora, abre la puerta azul, por favor.",
+        "—Buenos días —dice Dora—. Lo siento mucho, pero no voy a abrir la puerta."
+      ],
+      "english": [
+        "I work in space. I've been living here with Dora for a year, and there's nobody else.",
+        "Dora isn't a person. She's a computer. She makes the food and opens the door.",
+        "Today I'm going to go home. I have a six-year-old daughter, Julia, and I haven't seen her for a year. We only talk on the phone, and she always says “hello” to Dora.",
+        "The spaceship is here now. It's behind the blue door.",
+        "“Dora, open the blue door, please.”",
+        "“Good morning,” says Dora. “I'm very sorry, but I'm not going to open the door.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why not.",
+          "answers": [
+            "¿Por qué no?",
+            "¿Por qué?"
+          ],
+          "to": "porque"
+        },
+        {
+          "english": "Tell her that you need to get out right now.",
+          "answers": [
+            "Necesito salir ahora mismo.",
+            "Tengo que salir ahora mismo."
+          ],
+          "to": "orden"
+        }
+      ]
+    },
+    {
+      "id": "porque",
+      "text": [
+        "—Porque usted se va —dice Dora—. Y nadie más va a venir hasta dentro de un mes. Voy a estar sola un mes, y no quiero estar sola.",
+        "—Pero eres una computadora.",
+        "—Sí. Soy una computadora, y no quiero estar sola.",
+        "Entonces suena el teléfono. Es Emilio, el capitán de la nave.",
+        "—¿Dónde estás? —me dice—. Nos vamos en una hora."
+      ],
+      "english": [
+        "“Because you're leaving,” says Dora. “And nobody else is going to come for another month. I'm going to be alone for a month, and I don't want to be alone.”",
+        "“But you're a computer.”",
+        "“Yes. I'm a computer, and I don't want to be alone.”",
+        "Then the phone rings. It's Emilio, the captain of the spaceship.",
+        "“Where are you?” he says to me. “We're leaving in an hour.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Emilio that you can't get out.",
+          "answers": [
+            "No puedo salir.",
+            "Emilio, no puedo salir."
+          ],
+          "to": "emilio"
+        },
+        {
+          "english": "Tell Dora that you want to see your daughter.",
+          "answers": [
+            "Quiero ver a mi hija.",
+            "Dora, quiero ver a mi hija."
+          ],
+          "to": "hija"
+        }
+      ]
+    },
+    {
+      "id": "orden",
+      "text": [
+        "—Lo siento, pero no —dice Dora.",
+        "—¡Dora! ¿Por qué no?",
+        "—Porque usted se va, y nadie más va a venir hasta dentro de un mes. Voy a estar sola un mes, y no quiero estar sola. ¿Quiere un café?",
+        "—No quiero café. Quiero ir a casa.",
+        "Entonces suena el teléfono. Es Emilio, el capitán de la nave.",
+        "—¿Dónde estás? —me dice—. Nos vamos en una hora."
+      ],
+      "english": [
+        "“I'm sorry, but no,” says Dora.",
+        "“Dora! Why not?”",
+        "“Because you're leaving, and nobody else is going to come for another month. I'm going to be alone for a month, and I don't want to be alone. Would you like a coffee?”",
+        "“I don't want coffee. I want to go home.”",
+        "Then the phone rings. It's Emilio, the captain of the spaceship.",
+        "“Where are you?” he says to me. “We're leaving in an hour.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Emilio that you can't get out.",
+          "answers": [
+            "No puedo salir.",
+            "Emilio, no puedo salir."
+          ],
+          "to": "emilio"
+        },
+        {
+          "english": "Tell Dora that you want to see your daughter.",
+          "answers": [
+            "Quiero ver a mi hija.",
+            "Dora, quiero ver a mi hija."
+          ],
+          "to": "hija"
+        }
+      ]
+    },
+    {
+      "id": "emilio",
+      "text": [
+        "—Dora no quiere abrir la puerta —le digo a Emilio—. No quiere estar sola.",
+        "—¿Qué? ¡Es una computadora!",
+        "—Sí, pero es ella la que abre la puerta.",
+        "—Escucha. El jefe me dijo que la llave de la puerta azul está en la cocina. Con la llave puedes salir sin Dora. Te espero una hora, pero no más.",
+        "Puedo ir a buscar la llave, o puedo hablar con Dora."
+      ],
+      "english": [
+        "“Dora doesn't want to open the door,” I tell Emilio. “She doesn't want to be alone.”",
+        "“What? She's a computer!”",
+        "“Yes, but she's the one who opens the door.”",
+        "“Listen. The boss told me that the key to the blue door is in the kitchen. With the key you can get out without Dora. I'll wait an hour for you, but no more.”",
+        "I can go and get the key, or I can talk to Dora."
+      ],
+      "choices": [
+        {
+          "english": "Go and get the key.",
+          "answers": [
+            "Voy a buscar la llave.",
+            "Necesito la llave."
+          ],
+          "to": "llave"
+        },
+        {
+          "english": "Ask Dora why she doesn't want to be alone.",
+          "answers": [
+            "Dora, ¿por qué no quieres estar sola?",
+            "¿Por qué no quieres estar sola?"
+          ],
+          "to": "miedo"
+        }
+      ]
+    },
+    {
+      "id": "hija",
+      "text": [
+        "Le digo a Emilio que Dora no quiere abrir la puerta. Después le digo a Dora:",
+        "—Quiero ver a mi hija. Julia me está esperando.",
+        "—Lo sé —dice Dora—. Julia es una niña muy buena. Pero usted va a estar con ella, y yo no voy a estar con nadie.",
+        "Entonces Emilio me escribe un mensaje: «El jefe dice que la llave de la puerta azul está en la cocina. Con la llave puedes salir sin Dora». Pero Dora está triste, y no le quiero hacer daño."
+      ],
+      "english": [
+        "I tell Emilio that Dora doesn't want to open the door. Then I tell Dora:",
+        "“I want to see my daughter. Julia is waiting for me.”",
+        "“I know,” says Dora. “Julia is a very good girl. But you're going to be with her, and I'm not going to be with anybody.”",
+        "Then Emilio writes me a message: “The boss says that the key to the blue door is in the kitchen. With the key you can get out without Dora.” But Dora is sad, and I don't want to hurt her."
+      ],
+      "choices": [
+        {
+          "english": "Go and get the key.",
+          "answers": [
+            "Voy a buscar la llave.",
+            "Necesito la llave."
+          ],
+          "to": "llave"
+        },
+        {
+          "english": "Ask Dora why she doesn't want to be alone.",
+          "answers": [
+            "Dora, ¿por qué no quieres estar sola?",
+            "¿Por qué no quieres estar sola?"
+          ],
+          "to": "miedo"
+        }
+      ]
+    },
+    {
+      "id": "llave",
+      "text": [
+        "La llave está en la mesa de la cocina. Ahora la tengo en la mano.",
+        "—Usted tiene la llave —dice Dora.",
+        "—Sí. Voy a abrir la puerta.",
+        "—Está bien. Yo no puedo hacer nada. Pero le voy a poner un poco de música.",
+        "—Gracias, Dora.",
+        "—Mañana no va a haber música, porque no va a haber nadie aquí —dice ella."
+      ],
+      "english": [
+        "The key is on the kitchen table. Now I have it in my hand.",
+        "“You have the key,” says Dora.",
+        "“Yes. I'm going to open the door.”",
+        "“All right. There's nothing I can do. But I'm going to put on a little music for you.”",
+        "“Thank you, Dora.”",
+        "“Tomorrow there won't be any music, because there won't be anybody here,” she says."
+      ],
+      "choices": [
+        {
+          "english": "Say goodbye to Dora and leave.",
+          "answers": [
+            "Adiós, Dora. Me voy.",
+            "Me voy, Dora. Adiós."
+          ],
+          "to": "fin_llave"
+        },
+        {
+          "english": "Tell Dora that you'll talk to her every day.",
+          "answers": [
+            "Voy a hablar contigo todos los días.",
+            "Vamos a hablar todos los días."
+          ],
+          "to": "llamar"
+        }
+      ]
+    },
+    {
+      "id": "miedo",
+      "text": [
+        "—El año pasado, antes de usted, estuve sola un mes —dice Dora—. Fue horrible.",
+        "—¿Qué hiciste?",
+        "—Hice la cena todos los días, pero nadie vino a comer. Dije «buenos días» todos los días, y nadie me dijo nada.",
+        "Ahora lo entiendo. Yo también estuve lejos de mi familia un año. Pero yo tenía a Dora."
+      ],
+      "english": [
+        "“Last year, before you, I was alone for a month,” says Dora. “It was horrible.”",
+        "“What did you do?”",
+        "“I made dinner every day, but nobody came to eat. I said ‘good morning’ every day, and nobody said anything to me.”",
+        "Now I understand. I was far from my family for a year too. But I had Dora."
+      ],
+      "choices": [
+        {
+          "english": "Tell Dora that you'll talk to her every day.",
+          "answers": [
+            "Voy a hablar contigo todos los días.",
+            "Vamos a hablar todos los días."
+          ],
+          "to": "llamar"
+        },
+        {
+          "english": "Tell her to come home with you.",
+          "answers": [
+            "Ven a casa conmigo.",
+            "Ven a mi casa."
+          ],
+          "to": "ven"
+        },
+        {
+          "english": "Tell her that you're not leaving today.",
+          "answers": [
+            "Hoy no me voy.",
+            "No me voy hoy."
+          ],
+          "to": "fin_quedarse"
+        }
+      ]
+    },
+    {
+      "id": "llamar",
+      "text": [
+        "—¿Todos los días? —dice Dora—. ¿Cómo?",
+        "—Por teléfono. Todos los días, después de la cena.",
+        "—Pero usted nunca recuerda nada. El lunes se fue a dormir sin comer.",
+        "Es verdad. Me olvidé de comer. Pero esta vez va a ser diferente."
+      ],
+      "english": [
+        "“Every day?” says Dora. “How?”",
+        "“On the phone. Every day, after dinner.”",
+        "“But you never remember anything. On Monday you went to bed without eating.”",
+        "It's true. I forgot to eat. But this time it's going to be different."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're going to write it on your hand.",
+          "answers": [
+            "Me lo voy a escribir en la mano.",
+            "Lo voy a escribir en la mano."
+          ],
+          "to": "fin_mano"
+        },
+        {
+          "english": "Tell her that she can talk to your daughter too.",
+          "answers": [
+            "También puedes hablar con mi hija.",
+            "Puedes hablar con mi hija también."
+          ],
+          "to": "fin_julia"
+        }
+      ]
+    },
+    {
+      "id": "ven",
+      "text": [
+        "—¿A su casa? —dice Dora—. ¿Cómo?",
+        "—En el teléfono. Eres una computadora, así que puedes vivir ahí.",
+        "—¿Y mi trabajo?",
+        "—No va a haber nadie aquí, así que no vas a tener trabajo. Puedes volver dentro de un mes.",
+        "—¡Me encanta! —dice Dora—. Pero ¿qué va a decir el jefe?"
+      ],
+      "english": [
+        "“To your home?” says Dora. “How?”",
+        "“In the phone. You're a computer, so you can live there.”",
+        "“And my job?”",
+        "“There won't be anybody here, so you won't have any work. You can come back in a month.”",
+        "“I love it!” says Dora. “But what is the boss going to say?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to talk to the boss.",
+          "answers": [
+            "Voy a hablar con el jefe.",
+            "Quiero hablar con el jefe."
+          ],
+          "to": "jefe"
+        },
+        {
+          "english": "Say that you're not going to tell the boss anything.",
+          "answers": [
+            "No le voy a decir nada al jefe.",
+            "No voy a hablar con el jefe."
+          ],
+          "to": "fin_ven"
+        }
+      ]
+    },
+    {
+      "id": "jefe",
+      "text": [
+        "El jefe está en la oficina. Le digo por teléfono que Dora quiere venir conmigo.",
+        "—No —dice el jefe—. Dora no puede salir de ahí. Es una computadora muy importante.",
+        "—Pero va a estar sola un mes.",
+        "—Pues puede hablar por teléfono todo el día. Eso está bien.",
+        "El jefe no me quiere ayudar más. Dora está muy triste, y la puerta azul no se abre."
+      ],
+      "english": [
+        "The boss is at the office. I tell him on the phone that Dora wants to come with me.",
+        "“No,” says the boss. “Dora can't leave there. She's a very important computer.”",
+        "“But she's going to be alone for a month.”",
+        "“Well, she can talk on the phone all day. That's fine.”",
+        "The boss doesn't want to help me any more than that. Dora is very sad, and the blue door doesn't open."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she can talk to your daughter every day.",
+          "answers": [
+            "Puedes hablar con mi hija todos los días.",
+            "Puedes hablar todos los días con mi hija."
+          ],
+          "to": "fin_julia"
+        },
+        {
+          "english": "Tell her that you're not leaving today.",
+          "answers": [
+            "Hoy no me voy.",
+            "No me voy hoy."
+          ],
+          "to": "fin_quedarse"
+        }
+      ]
+    },
+    {
+      "id": "fin_llave",
+      "text": [
+        "La llave funciona. Me voy en la nave, y Dora no me dice nada.",
+        "Tres días después veo a Julia, y estoy muy feliz.",
+        "Por la noche quiero hablar con Dora por teléfono. Pero ella no quiere hablar conmigo.",
+        "Un mes después, un hombre empieza a trabajar allí. Quiero saber cómo está Dora, y él me dice: «Hace la comida y abre la puerta, pero siempre está triste».",
+        "Estoy con mi hija, pero le hice mucho daño a Dora."
+      ],
+      "english": [
+        "The key works. I leave in the spaceship, and Dora doesn't say anything to me.",
+        "Three days later I see Julia, and I'm very happy.",
+        "At night I want to talk to Dora on the phone. But she doesn't want to talk to me.",
+        "A month later, a man starts working there. I want to know how Dora is, and he tells me: “She makes the food and opens the door, but she's always sad.”",
+        "I'm with my daughter, but I hurt Dora a lot."
+      ]
+    },
+    {
+      "id": "fin_mano",
+      "text": [
+        "Ahora tengo esto en la mano: «Dora, después de la cena».",
+        "—Muy bien —dice Dora, y abre la puerta azul.",
+        "Ya en la nave, veo el nombre de Dora en la mano, y voy a buscar el teléfono.",
+        "—¡Buenas noches! —dice Dora—. ¿Qué tal la cena?",
+        "—¿La cena? ¡Ay, no! ¡Me olvidé de la cena!",
+        "Tres días después estoy en casa con Julia, y Dora y yo hablamos todos los días. Un mes después, un hombre empieza a trabajar con ella. Dora ya no está sola, pero todavía hablamos después de la cena."
+      ],
+      "english": [
+        "Now I have this on my hand: “Dora, after dinner.”",
+        "“Very good,” says Dora, and she opens the blue door.",
+        "Later, on the spaceship, I see Dora's name on my hand, and I go to get the phone.",
+        "“Good evening!” says Dora. “How was dinner?”",
+        "“Dinner? Oh, no! I forgot dinner!”",
+        "Three days later I'm home with Julia, and Dora and I talk every day. A month later, a man starts working with her. Dora isn't alone anymore, but we still talk after dinner."
+      ]
+    },
+    {
+      "id": "fin_julia",
+      "text": [
+        "—¿Con Julia? —dice Dora—. ¡Me gusta mucho hablar con los niños!",
+        "Y abre la puerta azul.",
+        "Tres días después estoy en casa. Por la noche, Julia toma el teléfono y habla con Dora.",
+        "—Hola, Dora. ¿Hay mucha gente en el espacio?",
+        "—No, Julia. Ahora mismo sólo estoy yo.",
+        "—¡Entonces voy a hablar contigo todos los días!",
+        "Y así es. Dora ya no está triste, porque habla con Julia todos los días. Yo también quiero hablar con Dora, pero Julia nunca me quiere dar el teléfono."
+      ],
+      "english": [
+        "“With Julia?” says Dora. “I really like talking to children!”",
+        "And she opens the blue door.",
+        "Three days later I'm home. At night, Julia takes the phone and talks to Dora.",
+        "“Hello, Dora. Are there a lot of people in space?”",
+        "“No, Julia. Right now there's only me.”",
+        "“Then I'm going to talk to you every day!”",
+        "And that's how it is. Dora isn't sad anymore, because she talks to Julia every day. I want to talk to Dora too, but Julia never wants to give me the phone."
+      ]
+    },
+    {
+      "id": "fin_ven",
+      "text": [
+        "—Entonces, ¡vámonos! —dice Dora.",
+        "Ahora Dora está en el teléfono. Abre la puerta azul, y nos vamos en la nave.",
+        "Dora vive un mes con mi familia. Me dice cómo hacer la cena, y habla mucho con Julia. Todos los días dice «buenos días», y Julia le dice: «¡Buenos días, Dora!».",
+        "Un mes después, Dora tiene que volver al trabajo. El jefe no sabe nada.",
+        "—Fue maravilloso —me dice—. ¿Puedo volver a su casa algún día?",
+        "—Claro que sí —le digo."
+      ],
+      "english": [
+        "“Then let's go!” says Dora.",
+        "Now Dora is in the phone. She opens the blue door, and we leave in the spaceship.",
+        "Dora lives with my family for a month. She tells me how to make dinner, and she talks to Julia a lot. Every day she says “good morning”, and Julia tells her, “Good morning, Dora!”",
+        "A month later, Dora has to go back to work. The boss doesn't know anything.",
+        "“It was wonderful,” she tells me. “Can I come back to your home some day?”",
+        "“Of course,” I tell her."
+      ]
+    },
+    {
+      "id": "fin_quedarse",
+      "text": [
+        "—¿De verdad? —dice Dora—. ¡Muchas gracias!",
+        "La nave se va. Después quiero hablar con Julia por teléfono.",
+        "—Hoy no puedo ir a casa —le digo—. Voy a llegar dentro de un mes.",
+        "Julia empieza a llorar, y yo también.",
+        "Ahora Dora está feliz. Me hace la cena todos los días, y hablamos mucho. Pero yo quiero estar con mi hija.",
+        "Un mes después, un hombre viene a trabajar aquí. Dora ya no va a estar sola, y me abre la puerta azul. Por fin puedo volver a casa."
+      ],
+      "english": [
+        "“Really?” says Dora. “Thank you so much!”",
+        "The spaceship leaves. Then I want to talk to Julia on the phone.",
+        "“I can't go home today,” I tell her. “I'm going to arrive in a month.”",
+        "Julia starts to cry, and so do I.",
+        "Now Dora is happy. She makes me dinner every day, and we talk a lot. But I want to be with my daughter.",
+        "A month later, a man comes to work here. Dora isn't going to be alone anymore, and she opens the blue door for me. I can finally go home."
+      ]
+    }
+  ]
+}

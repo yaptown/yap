@@ -1,0 +1,426 @@
+{
+  "language": "fra",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "On peut le rendre ?",
+  "title_english": "Can We Give Him Back?",
+  "genre": "family comedy",
+  "names": [
+    "Tom"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "rendre"
+      ],
+      "english": "to give back"
+    },
+    {
+      "forms": [
+        "bébé"
+      ],
+      "english": "baby"
+    },
+    {
+      "forms": [
+        "frère"
+      ],
+      "english": "brother"
+    },
+    {
+      "forms": [
+        "pleure"
+      ],
+      "english": "cries"
+    },
+    {
+      "forms": [
+        "rester"
+      ],
+      "english": "to stay"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Moi, c'est Tom. À la maison, il y a maman, papa et moi. C'est tout, et c'est très bien.",
+        "Mais aujourd'hui, maman et papa sont là avec un bébé.",
+        "— Regarde, Tom ! C'est ton frère ! me dit maman.",
+        "Je regarde le bébé. Il ne dit rien. Il ne fait rien. Et après, il pleure. Il pleure beaucoup !"
+      ],
+      "english": [
+        "I'm Tom. At home, there's Mom, Dad and me. That's all, and that's just fine.",
+        "But today, Mom and Dad are here with a baby.",
+        "“Look, Tom! It's your brother!” Mom says to me.",
+        "I look at the baby. He doesn't say anything. He doesn't do anything. And then he cries. He cries a lot!"
+      ],
+      "choices": [
+        {
+          "english": "Ask if you can give him back.",
+          "answers": [
+            "On peut le rendre ?",
+            "Est-ce qu'on peut le rendre ?"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Ask why he's crying.",
+          "answers": [
+            "Pourquoi il pleure ?",
+            "Pourquoi est-ce qu'il pleure ?"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "— Le rendre ? Non, Tom ! On ne peut pas rendre un bébé. Maintenant, il est à nous.",
+        "— Pour toujours ?",
+        "— Oui, me dit maman. Pour toujours.",
+        "Et le bébé pleure encore."
+      ],
+      "english": [
+        "“Give him back? No, Tom! You can't give back a baby. He's ours now.”",
+        "“Forever?”",
+        "“Yes,” Mom says to me. “Forever.”",
+        "And the baby is still crying."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you don't want a brother.",
+          "answers": [
+            "Je ne veux pas de frère.",
+            "Moi, je ne veux pas de frère."
+          ],
+          "to": "nobrother"
+        },
+        {
+          "english": "Ask why he's crying.",
+          "answers": [
+            "Pourquoi il pleure ?",
+            "Pourquoi est-ce qu'il pleure ?"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "— Il ne sait pas parler, me dit papa. Alors, quand il veut quelque chose, il pleure.",
+        "— Et qu'est-ce qu'il veut ?",
+        "— Je ne sais pas. Je crois qu'il veut être avec maman.",
+        "Mais moi aussi, je veux être avec maman !"
+      ],
+      "english": [
+        "“He can't talk,” Dad says to me. “So when he wants something, he cries.”",
+        "“And what does he want?”",
+        "“I don't know. I think he wants to be with Mom.”",
+        "But I want to be with Mom too!"
+      ],
+      "choices": [
+        {
+          "english": "Tell Mom that you need her.",
+          "answers": [
+            "Maman, j'ai besoin de toi.",
+            "J'ai besoin de toi, maman."
+          ],
+          "to": "need"
+        },
+        {
+          "english": "Say that you don't want a brother.",
+          "answers": [
+            "Je ne veux pas de frère.",
+            "Moi, je ne veux pas de frère."
+          ],
+          "to": "nobrother"
+        }
+      ]
+    },
+    {
+      "id": "need",
+      "text": [
+        "— Je sais, Tom, me dit maman. Mais là, je dois rester avec le bébé. Ce soir, d'accord ?",
+        "Mais ce soir, le bébé pleure encore. Maman est avec lui, et papa aussi. Et moi, je n'ai personne."
+      ],
+      "english": [
+        "“I know, Tom,” Mom says to me. “But right now, I have to stay with the baby. Tonight, all right?”",
+        "But tonight, the baby is crying again. Mom is with him, and so is Dad. And I have nobody."
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to leave.",
+          "answers": [
+            "Je vais partir.",
+            "Moi, je vais partir."
+          ],
+          "to": "door"
+        },
+        {
+          "english": "Tell the baby to go away.",
+          "answers": [
+            "Va-t'en !",
+            "Va-t'en, bébé !"
+          ],
+          "to": "shout"
+        }
+      ]
+    },
+    {
+      "id": "nobrother",
+      "text": [
+        "— Mais lui, il a besoin de toi, me dit papa.",
+        "Ce soir, le bébé pleure encore. Maman est avec lui, et papa aussi. Et moi, je n'ai personne."
+      ],
+      "english": [
+        "“But he needs you,” Dad says to me.",
+        "Tonight, the baby is crying again. Mom is with him, and so is Dad. And I have nobody."
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to leave.",
+          "answers": [
+            "Je vais partir.",
+            "Moi, je vais partir."
+          ],
+          "to": "door"
+        },
+        {
+          "english": "Tell the baby to go away.",
+          "answers": [
+            "Va-t'en !",
+            "Va-t'en, bébé !"
+          ],
+          "to": "shout"
+        }
+      ]
+    },
+    {
+      "id": "door",
+      "text": [
+        "J'ai de l'eau, j'ai de l'argent, et je suis à la porte de la maison.",
+        "— Tu vas où, Tom ? me dit papa.",
+        "— Là où il n'y a pas de bébé.",
+        "— Et moi, je peux partir avec toi ?"
+      ],
+      "english": [
+        "I have some water, I have some money, and I'm at the door of the house.",
+        "“Where are you going, Tom?” Dad says to me.",
+        "“Where there's no baby.”",
+        "“And me, can I leave with you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you're going to leave together.",
+          "answers": [
+            "Oui, on va partir ensemble.",
+            "D'accord, on va partir ensemble."
+          ],
+          "to": "endwalk"
+        },
+        {
+          "english": "Tell him no, he has to stay with the baby.",
+          "answers": [
+            "Non, tu dois rester avec le bébé.",
+            "Non. Toi, tu dois rester avec le bébé."
+          ],
+          "to": "try"
+        }
+      ]
+    },
+    {
+      "id": "try",
+      "text": [
+        "— Mais on a besoin de toi, Tom ! me dit papa.",
+        "Et le bébé pleure encore.",
+        "— Tu peux essayer de lui parler ? me dit papa. Avec maman et moi, il pleure toujours.",
+        "D'accord, je vais lui parler. Je regarde le bébé."
+      ],
+      "english": [
+        "“But we need you, Tom!” Dad says to me.",
+        "And the baby is still crying.",
+        "“Can you try to talk to him?” Dad says to me. “With Mom and me, he always cries.”",
+        "All right, I'll talk to him. I look at the baby."
+      ],
+      "choices": [
+        {
+          "english": "Tell the baby that you're his brother.",
+          "answers": [
+            "Je suis ton frère.",
+            "C'est moi, ton frère."
+          ],
+          "to": "calm"
+        },
+        {
+          "english": "Tell the baby to go away.",
+          "answers": [
+            "Va-t'en !",
+            "Va-t'en, bébé !"
+          ],
+          "to": "shout"
+        }
+      ]
+    },
+    {
+      "id": "calm",
+      "text": [
+        "Le bébé me regarde. Et il ne pleure plus !",
+        "— Oh, regarde ça ! dit maman. Avec moi, il pleure. Avec papa, il pleure. Mais avec toi, il ne pleure pas !",
+        "— Alors, Tom, me dit papa, c'est bien, un frère, non ?"
+      ],
+      "english": [
+        "The baby looks at me. And he isn't crying anymore!",
+        "“Oh, look at that!” says Mom. “With me, he cries. With Dad, he cries. But with you, he doesn't cry!”",
+        "“So, Tom,” Dad says to me, “it's nice to have a brother, isn't it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, the baby is yours.",
+          "answers": [
+            "Oui, il est à moi.",
+            "Oui, le bébé est à moi."
+          ],
+          "to": "endmine"
+        },
+        {
+          "english": "Tell him no, you want to give him back.",
+          "answers": [
+            "Non, je veux le rendre.",
+            "Non. Moi, je veux le rendre."
+          ],
+          "to": "endback"
+        },
+        {
+          "english": "Tell him that you want to be with Mom.",
+          "answers": [
+            "Je veux être avec maman.",
+            "Moi, je veux être avec maman."
+          ],
+          "to": "endmom"
+        }
+      ]
+    },
+    {
+      "id": "shout",
+      "text": [
+        "— Tom ! dit maman. On ne dit pas ça !",
+        "Mais le bébé me regarde. Et il ne pleure plus !",
+        "— Oh ! dit maman. Avec moi, il pleure. Avec papa, il pleure. Mais avec toi, il ne pleure pas !",
+        "— Alors, Tom, me dit papa, c'est bien, un frère, non ?"
+      ],
+      "english": [
+        "“Tom!” says Mom. “We don't say that!”",
+        "But the baby looks at me. And he isn't crying anymore!",
+        "“Oh!” says Mom. “With me, he cries. With Dad, he cries. But with you, he doesn't cry!”",
+        "“So, Tom,” Dad says to me, “it's nice to have a brother, isn't it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, the baby is yours.",
+          "answers": [
+            "Oui, il est à moi.",
+            "Oui, le bébé est à moi."
+          ],
+          "to": "endmine"
+        },
+        {
+          "english": "Tell him no, you want to give him back.",
+          "answers": [
+            "Non, je veux le rendre.",
+            "Non. Moi, je veux le rendre."
+          ],
+          "to": "endback"
+        },
+        {
+          "english": "Tell him that you want to be with Mom.",
+          "answers": [
+            "Je veux être avec maman.",
+            "Moi, je veux être avec maman."
+          ],
+          "to": "endmom"
+        }
+      ]
+    },
+    {
+      "id": "endmine",
+      "text": [
+        "— À toi ? me dit papa.",
+        "— Oui. C'est mon frère.",
+        "Et maintenant, quand le bébé pleure, je vais lui parler.",
+        "— Je suis là, bébé. C'est Tom.",
+        "Et il ne pleure plus. J'aime bien être son frère."
+      ],
+      "english": [
+        "“Yours?” Dad says to me.",
+        "“Yes. He's my brother.”",
+        "And now, when the baby cries, I go and talk to him.",
+        "“I'm here, baby. It's Tom.”",
+        "And he stops crying. I like being his brother."
+      ]
+    },
+    {
+      "id": "endback",
+      "text": [
+        "— D'accord, me dit papa. Mais on peut le rendre à qui ?",
+        "— À l'école ?",
+        "— Il n'y a personne à l'école, ce soir.",
+        "— Alors, d'accord pour ce soir. Mais juste ce soir !",
+        "Mais après, il est encore là. Et il est toujours là.",
+        "Et maintenant, ce n'est plus un bébé ! Il va à l'école avec moi, et il veut toujours me parler.",
+        "Et je ne veux plus le rendre."
+      ],
+      "english": [
+        "“All right,” Dad says to me. “But who can we give him back to?”",
+        "“To the school?”",
+        "“There's nobody at school tonight.”",
+        "“All right for tonight, then. But only tonight!”",
+        "But afterwards, he's still here. And he's always here.",
+        "And now he isn't a baby anymore! He goes to school with me, and he always wants to talk to me.",
+        "And I don't want to give him back anymore."
+      ]
+    },
+    {
+      "id": "endmom",
+      "text": [
+        "— Moi, je vais rester avec le bébé, dit papa. Toi, tu vas avec maman.",
+        "Et maintenant, il n'y a que maman et moi. Il n'y a pas de bébé, et c'est très bien.",
+        "— Toi aussi, tu es mon bébé, me dit maman.",
+        "— Mais non, maman. Le bébé, c'est lui. Moi, c'est Tom !",
+        "— Oui, Tom.",
+        "— Et demain, on peut le rendre ?",
+        "— Non, Tom."
+      ],
+      "english": [
+        "“I'm going to stay with the baby,” says Dad. “You go with Mom.”",
+        "And now there's only Mom and me. There's no baby, and it's just fine.",
+        "“You're my baby too,” Mom says to me.",
+        "“No, Mom. He's the baby. I'm Tom!”",
+        "“Yes, Tom.”",
+        "“And tomorrow, can we give him back?”",
+        "“No, Tom.”"
+      ]
+    },
+    {
+      "id": "endwalk",
+      "text": [
+        "Papa est avec moi, sans le bébé. On va par ici, on va par là. Il n'y a que nous deux, et papa a le temps de me parler.",
+        "— Et maintenant, où est-ce qu'on va ? me dit-il.",
+        "— À la maison.",
+        "— Mais il y a un bébé, à la maison !",
+        "— Je sais. Mais demain, on va encore partir, toi et moi. D'accord ?",
+        "— D'accord, me dit papa."
+      ],
+      "english": [
+        "Dad is with me, without the baby. We go this way, we go that way. There are only the two of us, and Dad has time to talk to me.",
+        "“And now, where are we going?” he says to me.",
+        "“Home.”",
+        "“But there's a baby at home!”",
+        "“I know. But tomorrow, we're going to leave again, you and me. All right?”",
+        "“All right,” Dad says to me."
+      ]
+    }
+  ]
+}

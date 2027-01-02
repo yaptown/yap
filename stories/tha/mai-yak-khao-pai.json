@@ -1,0 +1,371 @@
+{
+  "language": "tha",
+  "grams": 400,
+  "choice_grams": 400,
+  "title": "หนูไม่อยากเข้าไป",
+  "title_english": "I Don't Want to Go In",
+  "genre": "family",
+  "names": [
+    "ต้นกล้า"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "โรงเรียน"
+      ],
+      "english": "school"
+    },
+    {
+      "forms": [
+        "วันแรก"
+      ],
+      "english": "first day"
+    },
+    {
+      "forms": [
+        "หมี",
+        "ตุ๊กตาหมี"
+      ],
+      "english": "bear (ตุ๊กตาหมี: teddy bear)"
+    },
+    {
+      "forms": [
+        "ครู"
+      ],
+      "english": "teacher"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "ต้นกล้าเป็นลูกผม วันนี้เขาไปโรงเรียนวันแรก เขาเอาตุ๊กตาหมีมาด้วย",
+        "เราเดินมาที่โรงเรียนด้วยกัน เด็กคนอื่นเข้าไปแล้ว แต่ต้นกล้าหยุดเดิน",
+        "“พ่อ หนูไม่อยากเข้าไป”"
+      ],
+      "english": [
+        "Ton-kla is my son. Today is his first day at school. He has brought his teddy bear.",
+        "We walk to the school together. The other children have gone in. But Ton-kla stops walking.",
+        "“Daddy, I don't want to go in.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he doesn't want to go in.",
+          "answers": [
+            "ทำไมไม่อยากเข้าไป",
+            "ทำไมล่ะลูก",
+            "ทำไมลูกไม่อยากเข้าไป",
+            "ทำไมล่ะ"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him the other children have gone in.",
+          "answers": [
+            "เด็กคนอื่นเข้าไปแล้วนะ",
+            "คนอื่นเข้าไปแล้วนะ",
+            "เด็กคนอื่นเข้าไปแล้ว"
+          ],
+          "to": "others"
+        },
+        {
+          "english": "Ask him if he wants to go to work with you.",
+          "answers": [
+            "ไปทำงานกับพ่อไหม",
+            "อยากไปทำงานกับพ่อไหม",
+            "งั้นไปทำงานกับพ่อไหม"
+          ],
+          "to": "work"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“ถ้าหนูเข้าไป แล้วใครจะเล่นกับพ่อล่ะ”",
+        "“พ่อต้องไปทำงานนะลูก พ่อต้องไปขายรถ”",
+        "“แต่หนูอยากอยู่กับพ่อ”"
+      ],
+      "english": [
+        "“If I go in, who's going to play with you?”",
+        "“I have to go to work. I have to go and sell cars.”",
+        "“But I want to be with you.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you'll come back.",
+          "answers": [
+            "เดี๋ยวพ่อกลับมา",
+            "เดี๋ยวพ่อก็กลับมา",
+            "เดี๋ยวพ่อกลับมาหานะ",
+            "พ่อจะกลับมา"
+          ],
+          "to": "promise"
+        },
+        {
+          "english": "Tell him you'll go in with him.",
+          "answers": [
+            "พ่อจะเข้าไปด้วย",
+            "พ่อเข้าไปด้วย",
+            "พ่อจะเข้าไปกับลูก",
+            "งั้นพ่อเข้าไปด้วยนะ"
+          ],
+          "to": "inside"
+        }
+      ]
+    },
+    {
+      "id": "others",
+      "text": [
+        "“คนอื่นเข้าไปก็ได้ แต่ถ้าหนูเข้าไป ใครจะเล่นกับพ่อล่ะ”",
+        "“พ่อต้องไปทำงานนะลูก พ่อต้องไปขายรถ”",
+        "“แต่หนูอยากอยู่กับพ่อ”"
+      ],
+      "english": [
+        "“They can go in. But if I go in, who's going to play with you?”",
+        "“I have to go to work. I have to go and sell cars.”",
+        "“But I want to be with you.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you'll come back.",
+          "answers": [
+            "เดี๋ยวพ่อกลับมา",
+            "เดี๋ยวพ่อก็กลับมา",
+            "เดี๋ยวพ่อกลับมาหานะ",
+            "พ่อจะกลับมา"
+          ],
+          "to": "promise"
+        },
+        {
+          "english": "Tell him you'll go in with him.",
+          "answers": [
+            "พ่อจะเข้าไปด้วย",
+            "พ่อเข้าไปด้วย",
+            "พ่อจะเข้าไปกับลูก",
+            "งั้นพ่อเข้าไปด้วยนะ"
+          ],
+          "to": "inside"
+        }
+      ]
+    },
+    {
+      "id": "promise",
+      "text": [
+        "“แล้วที่ทำงานมีใครเล่นกับพ่อไหม”",
+        "“ไม่มีหรอก ทุกคนต้องทำงาน”",
+        "ต้นกล้ามองหมี แล้วก็เอามาให้ผม “งั้นพ่อเอาหมีไปทำงานด้วยสิ หมีจะเล่นกับพ่อเอง”"
+      ],
+      "english": [
+        "“And does anyone play with you at work?”",
+        "“No. Everyone has to work.”",
+        "Ton-kla looks at his bear. Then he brings it to me. “Then take the bear to work with you. The bear will play with you.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you'll take the bear.",
+          "answers": [
+            "ได้ พ่อจะเอาหมีไป",
+            "ได้ พ่อเอาหมีไปนะ",
+            "ก็ได้ พ่อจะเอาไป",
+            "ได้ พ่อจะพาหมีไป"
+          ],
+          "to": "beardad"
+        },
+        {
+          "english": "Tell him the bear should stay with him.",
+          "answers": [
+            "ให้หมีอยู่กับลูกดีกว่า",
+            "หมีอยู่กับลูกดีกว่า",
+            "ให้หมีอยู่กับต้นกล้าดีกว่า"
+          ],
+          "to": "bearchild"
+        }
+      ]
+    },
+    {
+      "id": "inside",
+      "text": [
+        "เราเข้าไปด้วยกัน มีครูกับเด็กๆ อยู่ในห้อง “ต้นกล้า มานั่งกับเพื่อนๆ นะคะ” ครูบอก",
+        "ต้นกล้านั่ง ผมก็นั่งด้วย",
+        "ครูมองผม “คุณพ่อจะเรียนด้วยเหรอคะ”"
+      ],
+      "english": [
+        "We go in together. The teacher and the children are in the classroom. “Ton-kla, come and sit with your friends,” says the teacher.",
+        "Ton-kla sits down. I sit down too.",
+        "The teacher looks at me. “Are you going to study with us too?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you want to stay with your son.",
+          "answers": [
+            "ครับ ผมอยากอยู่กับลูก",
+            "ครับ ผมอยากอยู่กับลูกครับ"
+          ],
+          "to": "stay"
+        },
+        {
+          "english": "Tell her no, you have to go to work.",
+          "answers": [
+            "ไม่ครับ ผมต้องไปทำงาน",
+            "ไม่ครับ ผมต้องไปทำงานแล้ว",
+            "ไม่ครับ ผมต้องไปทำงานครับ"
+          ],
+          "to": "insidebear"
+        }
+      ]
+    },
+    {
+      "id": "insidebear",
+      "text": [
+        "“พ่อจะไปแล้วเหรอ” ต้นกล้าถาม “ที่ทำงานมีใครเล่นกับพ่อไหม”",
+        "“ไม่มีหรอก ทุกคนต้องทำงาน แต่เดี๋ยวพ่อกลับมานะ”",
+        "ต้นกล้ามองหมี แล้วก็เอามาให้ผม “งั้นพ่อเอาหมีไปทำงานด้วยสิ หมีจะเล่นกับพ่อเอง”"
+      ],
+      "english": [
+        "“Are you going now?” Ton-kla asks. “Does anyone play with you at work?”",
+        "“No. Everyone has to work. But I'll come back.”",
+        "Ton-kla looks at his bear. Then he brings it to me. “Then take the bear to work with you. The bear will play with you.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you'll take the bear.",
+          "answers": [
+            "ได้ พ่อจะเอาหมีไป",
+            "ได้ พ่อเอาหมีไปนะ",
+            "ก็ได้ พ่อจะเอาไป",
+            "ได้ พ่อจะพาหมีไป"
+          ],
+          "to": "beardad"
+        },
+        {
+          "english": "Tell him the bear should stay with him.",
+          "answers": [
+            "ให้หมีอยู่กับลูกดีกว่า",
+            "หมีอยู่กับลูกดีกว่า",
+            "ให้หมีอยู่กับต้นกล้าดีกว่า"
+          ],
+          "to": "bearchild"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "text": [
+        "“ไป!”",
+        "ผมขายรถ ที่ทำงานผมมีแต่รถ ไม่มีเด็กเลย",
+        "มีคนมาดูรถ “รถเป็นไงครับ ดีไหม” เขาถาม “ดีมากครับ” ผมบอก",
+        "“แต่พ่อบอกแม่ว่ามันไม่ดี!” ต้นกล้าบอก",
+        "เขาก็เลยไม่ซื้อ “หนูช่วยพ่อทำงานแล้ว!” ต้นกล้าบอกผม"
+      ],
+      "english": [
+        "“Yes!”",
+        "I sell cars. At my work there are only cars, and no children at all.",
+        "A man comes to look at a car. “How is this car? Is it good?” he asks. “Very good,” I say.",
+        "“But you told Mummy it's no good!” says Ton-kla.",
+        "So the man doesn't buy it. “I helped you with your work!” Ton-kla tells me."
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he wants to go to school now.",
+          "answers": [
+            "ไปโรงเรียนไหม",
+            "อยากไปโรงเรียนไหม",
+            "ไปโรงเรียนกันไหม",
+            "ตอนนี้อยากไปโรงเรียนไหม"
+          ],
+          "to": "back"
+        },
+        {
+          "english": "Tell him to go and play with the bear.",
+          "answers": [
+            "ไปเล่นกับหมีนะ",
+            "ไปเล่นกับหมีสิ",
+            "ไปเล่นกับหมีก่อนนะ",
+            "ลูกไปเล่นกับหมีนะ"
+          ],
+          "to": "nosale"
+        }
+      ]
+    },
+    {
+      "id": "beardad",
+      "text": [
+        "“หมี อยู่กับพ่อนะ” ต้นกล้าบอกหมี แล้วเขาก็ไปหาเด็กคนอื่น",
+        "ผมพาหมีไปทำงาน ให้หมีนั่งอยู่ในรถที่ผมขาย มีคนมาซื้อรถ เพราะลูกเขาชอบหมี",
+        "แล้วผมก็พาหมีกลับมาที่โรงเรียน “พ่อ หมีเล่นกับพ่อไหม” ต้นกล้าถาม",
+        "“ไม่ได้เล่นเลยลูก หมีช่วยพ่อขายรถ!”"
+      ],
+      "english": [
+        "“Bear, you stay with Daddy,” Ton-kla tells the bear. Then he goes to join the other children.",
+        "I take the bear to work, and I sit it in a car I'm selling. Someone buys the car, because their child likes the bear.",
+        "Then I bring the bear back to the school. “Daddy, did the bear play with you?” Ton-kla asks.",
+        "“Not at all. The bear helped me sell a car!”"
+      ]
+    },
+    {
+      "id": "bearchild",
+      "text": [
+        "“ทำไมล่ะ”",
+        "“หมีก็มาโรงเรียนวันแรกเหมือนกัน หมีคงกลัว”",
+        "“ไม่ต้องกลัวนะหมี หนูอยู่นี่” แล้วต้นกล้าก็พาหมีไปเล่นกับเด็กคนอื่น",
+        "ผมไปทำงานได้แล้ว แต่ผมยังไม่อยากไป ผมมองเขาเล่นอยู่",
+        "ครูเดินมาหาผม “ยังไม่ไปทำงานเหรอคะคุณพ่อ”"
+      ],
+      "english": [
+        "“Why?”",
+        "“It's the bear's first day at school too. The bear is probably scared.”",
+        "“Don't be scared, Bear. I'm here.” And Ton-kla takes the bear to play with the other children.",
+        "I can go to work now. But I don't want to leave yet. I watch him play.",
+        "The teacher comes over to me. “Not off to work yet?”"
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "ผมนั่งอยู่กับเด็กๆ ครูอ่านเรื่องหมีให้เราฟัง แล้วก็ให้เด็กๆ เล่นกัน",
+        "ต้นกล้ามีเพื่อนใหม่แล้ว เขาเล่นกับเพื่อน ไม่มองผมเลย",
+        "“ต้นกล้า พ่อเล่นด้วยได้ไหม”",
+        "“ไม่ได้! พ่อไปทำงานได้แล้ว”"
+      ],
+      "english": [
+        "I sit with the children. The teacher reads us a story about a bear, and then she lets the children play.",
+        "Ton-kla has new friends already. He plays with them and doesn't look at me at all.",
+        "“Ton-kla, can I play too?”",
+        "“No! You can go to work now.”"
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "“ไปก็ได้ ที่นี่ไม่มีใครเล่นกับหนูเลย”",
+        "เรากลับไปที่โรงเรียน ต้นกล้าเข้าไปเล่นกับเด็กคนอื่นเลย",
+        "“ต้นกล้าไปไหนมาคะ” ครูถามผม",
+        "“ไปทำงานมาครับ”"
+      ],
+      "english": [
+        "“OK. Nobody here plays with me.”",
+        "We go back to the school. Ton-kla goes straight in to play with the other children.",
+        "“Where has Ton-kla been?” the teacher asks me.",
+        "“At work.”"
+      ]
+    },
+    {
+      "id": "nosale",
+      "text": [
+        "ต้นกล้าพาหมีไปเล่นในรถ แล้วก็มีคนมาดูรถอีก",
+        "“รถของพ่อไม่ดีนะ!” ต้นกล้าบอกเขา “พ่อบอกแม่เอง!”",
+        "วันนี้ผมขายรถไม่ได้เลย",
+        "“หนูชอบทำงาน! หนูมาอีกได้ไหม”",
+        "“ไม่ได้ลูก ต่อไปลูกต้องไปโรงเรียน”"
+      ],
+      "english": [
+        "Ton-kla takes the bear to play in a car. Then someone else comes to look at the cars.",
+        "“Daddy's cars are no good!” Ton-kla tells them. “He told Mummy so himself!”",
+        "I don't sell a single car today.",
+        "“I like working! Can I come again?”",
+        "“No. From now on you have to go to school.”"
+      ]
+    }
+  ]
+}

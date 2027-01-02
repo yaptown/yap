@@ -1,0 +1,479 @@
+{
+  "language": "por",
+  "grams": 300,
+  "choice_grams": 300,
+  "title": "É por ali!",
+  "title_english": "It's That Way!",
+  "genre": "comedy",
+  "names": [
+    "Geraldo"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "praia"
+      ],
+      "english": "beach"
+    },
+    {
+      "forms": [
+        "ali"
+      ],
+      "english": "over there (por ali: that way)"
+    },
+    {
+      "forms": [
+        "café"
+      ],
+      "english": "coffee; café"
+    },
+    {
+      "forms": [
+        "daqui"
+      ],
+      "english": "from here"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Eu quero ir para a praia, mas não sei onde é.",
+        "Tem um senhor aqui.",
+        "— Tudo bem? Eu sou o Geraldo."
+      ],
+      "english": [
+        "I want to go to the beach, but I don't know where it is.",
+        "There's an older man here.",
+        "“How are you? I'm Geraldo.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him where the beach is.",
+          "answers": [
+            "Onde é a praia?",
+            "Por favor, onde é a praia?",
+            "O senhor sabe onde é a praia?"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Ask him if he's from here.",
+          "answers": [
+            "O senhor é daqui?"
+          ],
+          "to": "local"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "— A praia? Eu sei onde é! É por ali.",
+        "— Por ali?",
+        "— Não, não. É por aqui."
+      ],
+      "english": [
+        "“The beach? I know where it is! It's that way.”",
+        "“That way?”",
+        "“No, no. It's this way.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if it's this way or that way.",
+          "answers": [
+            "É por aqui ou por ali?",
+            "Por aqui ou por ali?"
+          ],
+          "to": "press"
+        },
+        {
+          "english": "Agree to go this way.",
+          "answers": [
+            "Está bem, por aqui.",
+            "Tudo bem, por aqui.",
+            "Então vou por aqui.",
+            "Vou por aqui."
+          ],
+          "to": "go"
+        }
+      ]
+    },
+    {
+      "id": "local",
+      "text": [
+        "— Eu? Eu estou sempre por aqui. Eu sei tudo!",
+        "— Então, onde é a praia?",
+        "— A praia? É por ali. Não, não. É por aqui."
+      ],
+      "english": [
+        "“Me? I'm always around here. I know everything!”",
+        "“So where's the beach?”",
+        "“The beach? It's that way. No, no. It's this way.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if it's this way or that way.",
+          "answers": [
+            "É por aqui ou por ali?",
+            "Por aqui ou por ali?"
+          ],
+          "to": "press"
+        },
+        {
+          "english": "Agree to go this way.",
+          "answers": [
+            "Está bem, por aqui.",
+            "Tudo bem, por aqui.",
+            "Então vou por aqui.",
+            "Vou por aqui."
+          ],
+          "to": "go"
+        }
+      ]
+    },
+    {
+      "id": "press",
+      "text": [
+        "— É por ali. Ou por aqui. É, acho que é por aqui!"
+      ],
+      "english": [
+        "“It's that way. Or this way. Yes, I think it's this way!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he doesn't know.",
+          "answers": [
+            "O senhor não sabe.",
+            "O senhor não sabe onde é."
+          ],
+          "to": "caught"
+        },
+        {
+          "english": "Ask him if he'll go with you.",
+          "answers": [
+            "O senhor vai comigo?",
+            "O senhor vai lá comigo?"
+          ],
+          "to": "with"
+        }
+      ]
+    },
+    {
+      "id": "go",
+      "text": [
+        "Eu vou por aqui, mas aqui não tem praia. Não tem nada!",
+        "Depois, estou de novo onde eu estava antes, e o Geraldo ainda está lá.",
+        "— E aí? Como foi na praia?",
+        "— Lá não tem praia!",
+        "— Não? Então é por ali."
+      ],
+      "english": [
+        "I go this way, but there's no beach here. There's nothing!",
+        "Later, I'm back where I was before, and Geraldo is still there.",
+        "“So? How was the beach?”",
+        "“There's no beach there!”",
+        "“No? Then it's that way.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he doesn't know.",
+          "answers": [
+            "O senhor não sabe.",
+            "O senhor não sabe onde é."
+          ],
+          "to": "caught"
+        },
+        {
+          "english": "Ask him if he'll go with you.",
+          "answers": [
+            "O senhor vai comigo?",
+            "O senhor vai lá comigo?"
+          ],
+          "to": "with"
+        },
+        {
+          "english": "Tell him you're going to talk to someone who knows.",
+          "answers": [
+            "Vou falar com alguém que sabe.",
+            "Eu vou falar com alguém que sabe."
+          ],
+          "to": "other"
+        }
+      ]
+    },
+    {
+      "id": "caught",
+      "text": [
+        "— Eu? Eu sei tudo!",
+        "— Tudo mesmo?",
+        "— Está bem, eu não sei. Eu não sou daqui, e eu também quero ir para a praia! Mas eu não gosto de dizer que não sei."
+      ],
+      "english": [
+        "“Me? I know everything!”",
+        "“Really everything?”",
+        "“All right, I don't know. I'm not from here, and I want to go to the beach too! But I don't like saying that I don't know.”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest that you two talk to someone.",
+          "answers": [
+            "Vamos falar com alguém.",
+            "Vamos falar com alguém!"
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Tell him that you're going without him.",
+          "answers": [
+            "Eu vou sem o senhor.",
+            "Vou sem o senhor."
+          ],
+          "to": "wander"
+        }
+      ]
+    },
+    {
+      "id": "with",
+      "text": [
+        "— Vou, sim! Vamos lá!",
+        "A gente vai, e vai, e vai.",
+        "— É aqui!",
+        "Mas aqui não tem praia. Só tem um café!"
+      ],
+      "english": [
+        "“Yes, I will! Let's go!”",
+        "We go, and go, and go.",
+        "“It's here!”",
+        "But there's no beach here. There's only a café!"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that this isn't the beach.",
+          "answers": [
+            "Isso não é a praia!",
+            "Isso aqui não é a praia!",
+            "Aqui não é a praia!",
+            "Não é a praia!"
+          ],
+          "to": "notbeach"
+        },
+        {
+          "english": "Say that you want a coffee.",
+          "answers": [
+            "Eu quero um café.",
+            "Quero um café.",
+            "Quero um café, por favor."
+          ],
+          "to": "coffee"
+        }
+      ]
+    },
+    {
+      "id": "notbeach",
+      "text": [
+        "— Não? Mas aqui é bom também!",
+        "Tem um cara no café. Eu vou falar com ele.",
+        "— Por favor, onde é a praia?",
+        "— A praia? É logo ali!",
+        "E o Geraldo:",
+        "— É isso mesmo! É logo ali! Eu sei tudo!"
+      ],
+      "english": [
+        "“No? But it's nice here too!”",
+        "There's a guy in the café. I'm going to talk to him.",
+        "“Where's the beach, please?”",
+        "“The beach? It's right over there!”",
+        "And Geraldo:",
+        "“That's right! It's right over there! I know everything!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Geraldo if he'll go with you.",
+          "answers": [
+            "O senhor vai comigo?",
+            "O senhor vai lá comigo?"
+          ],
+          "to": "invite"
+        },
+        {
+          "english": "Tell Geraldo that you're going without him.",
+          "answers": [
+            "Eu vou sem o senhor.",
+            "Vou sem o senhor."
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "text": [
+        "Tem mais alguém aqui: um cara com um café.",
+        "— Por favor, onde é a praia?",
+        "— A praia? É logo ali!",
+        "E o Geraldo:",
+        "— É isso mesmo! É logo ali! Eu sei tudo!"
+      ],
+      "english": [
+        "There's someone else here: a guy with a coffee.",
+        "“Where's the beach, please?”",
+        "“The beach? It's right over there!”",
+        "And Geraldo:",
+        "“That's right! It's right over there! I know everything!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Geraldo if he'll go with you.",
+          "answers": [
+            "O senhor vai comigo?",
+            "O senhor vai lá comigo?"
+          ],
+          "to": "invite"
+        },
+        {
+          "english": "Tell Geraldo that you're going without him.",
+          "answers": [
+            "Eu vou sem o senhor.",
+            "Vou sem o senhor."
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "invite",
+      "text": [
+        "— Vou! Eu também quero ir para a praia.",
+        "— Mas o senhor sabe onde é?",
+        "— Agora eu sei. Antes, não. Mas eu não gosto de dizer que não sei!",
+        "Então a gente vai, eu e ele. E lá está a praia!"
+      ],
+      "english": [
+        "“Yes! I want to go to the beach too.”",
+        "“But do you know where it is?”",
+        "“Now I do. Before, I didn't. But I don't like saying that I don't know!”",
+        "So we go, he and I. And there's the beach!"
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "— Está bem. Agora eu sei onde é!",
+        "Eu vou por ali, e lá está a praia!",
+        "Depois, tem mais alguém na praia. É o Geraldo!",
+        "— Tudo bem? A praia é aqui! Eu sei tudo!"
+      ],
+      "english": [
+        "“All right. Now I know where it is!”",
+        "I go that way, and there's the beach!",
+        "Later, there's someone else at the beach. It's Geraldo!",
+        "“How are you? The beach is here! I know everything!”"
+      ]
+    },
+    {
+      "id": "coffee",
+      "text": [
+        "— Eu também!",
+        "O café é bom, e o Geraldo não para de falar.",
+        "— E a praia?",
+        "— Está bem: eu não sei onde é a praia. Eu não sou daqui, mas eu não gosto de dizer que não sei!",
+        "Então hoje não tem praia. Mas tem café, e tem o Geraldo."
+      ],
+      "english": [
+        "“Me too!”",
+        "The coffee is good, and Geraldo doesn't stop talking.",
+        "“And the beach?”",
+        "“All right: I don't know where the beach is. I'm not from here, but I don't like saying that I don't know!”",
+        "So there's no beach today. But there's coffee, and there's Geraldo."
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "Tem um cara com um café.",
+        "— Por favor, onde é a praia?",
+        "— A praia? É logo ali!",
+        "A gente vai, eu e o Geraldo. E lá está a praia!",
+        "— Agora eu sei onde é a praia!",
+        "E agora ele sabe mesmo."
+      ],
+      "english": [
+        "There's a guy with a coffee.",
+        "“Where's the beach, please?”",
+        "“The beach? It's right over there!”",
+        "We go, Geraldo and I. And there's the beach!",
+        "“Now I know where the beach is!”",
+        "And now he really does."
+      ]
+    },
+    {
+      "id": "wander",
+      "text": [
+        "Eu vou por ali, depois por aqui, depois por ali de novo. Nada!",
+        "Agora tem mais alguém aqui comigo.",
+        "— Por favor, você sabe onde é a praia?"
+      ],
+      "english": [
+        "I go that way, then this way, then that way again. Nothing!",
+        "Now there's someone else here with me.",
+        "“Excuse me, do you know where the beach is?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them it's that way.",
+          "answers": [
+            "É por ali!",
+            "A praia é por ali."
+          ],
+          "to": "bluff"
+        },
+        {
+          "english": "Tell them that you don't know.",
+          "answers": [
+            "Eu não sei.",
+            "Não sei.",
+            "Não sei, não."
+          ],
+          "to": "honest"
+        }
+      ]
+    },
+    {
+      "id": "bluff",
+      "text": [
+        "— Por ali? Está bem!",
+        "E eu:",
+        "— Não, não. É por aqui!",
+        "Mas eu não sei onde é a praia. Eu nem sou daqui!",
+        "Agora eu sou como o Geraldo."
+      ],
+      "english": [
+        "“That way? All right!”",
+        "And me:",
+        "“No, no. It's this way!”",
+        "But I don't know where the beach is. I'm not even from here!",
+        "Now I'm like Geraldo."
+      ]
+    },
+    {
+      "id": "honest",
+      "text": [
+        "— Eu também não! Vamos falar com alguém?",
+        "— Vamos!",
+        "Tem um cara com um café.",
+        "— Por favor, onde é a praia?",
+        "— A praia? É logo ali!",
+        "Então a gente vai. E lá está a praia!"
+      ],
+      "english": [
+        "“Me neither! Shall we talk to someone?”",
+        "“Let's!”",
+        "There's a guy with a coffee.",
+        "“Where's the beach, please?”",
+        "“The beach? It's right over there!”",
+        "So we go. And there's the beach!"
+      ]
+    }
+  ]
+}

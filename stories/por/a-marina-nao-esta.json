@@ -1,0 +1,540 @@
+{
+  "language": "por",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "A Marina não está",
+  "title_english": "Marina Isn't Here",
+  "genre": "romance",
+  "names": [
+    "Marina",
+    "Fábio"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "mensagem"
+      ],
+      "english": "message"
+    },
+    {
+      "forms": [
+        "número"
+      ],
+      "english": "number"
+    },
+    {
+      "forms": [
+        "irmã"
+      ],
+      "english": "sister"
+    },
+    {
+      "forms": [
+        "desculpa"
+      ],
+      "english": "sorry (me desculpa: I'm sorry)"
+    },
+    {
+      "forms": [
+        "dia seguinte"
+      ],
+      "english": "next day (no dia seguinte: the next day)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Mais uma mensagem do Fábio!",
+        "— Oi! A Marina está? Amanhã todo mundo vai comer com a minha mãe, e a minha irmã ainda não sabe.",
+        "A Marina é irmã dele. Ele acha que esse é o número dela, e que eu estou em casa com ela. Mas é o meu número, e aqui não tem Marina.",
+        "Ele sempre quer falar com ela, e eu sempre tenho que dizer: “A Marina não está.” Eu não quero dizer a verdade, porque eu gosto muito de falar com ele."
+      ],
+      "english": [
+        "One more message from Fábio!",
+        "“Hi! Is Marina there? Tomorrow everyone's going to eat with my mother, and my sister doesn't know yet.”",
+        "Marina is his sister. He thinks this is her number, and that I'm at home with her. But it's my number, and there's no Marina here.",
+        "He always wants to talk to her, and I always have to say, “Marina isn't here.” I don't want to tell the truth, because I really like talking to him."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Marina isn't here.",
+          "answers": [
+            "A Marina não está.",
+            "Ela não está.",
+            "A Marina não está aqui."
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell him the truth: this isn't Marina's number.",
+          "answers": [
+            "Esse não é o número da Marina.",
+            "Esse não é o número dela.",
+            "Não é o número da Marina."
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "— Não está? Mas a minha mãe quer muito a Marina lá! Todo mundo já sabe, só ela não."
+      ],
+      "english": [
+        "“She isn't there? But my mother really wants Marina there! Everyone knows already except her.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're going to talk to her.",
+          "answers": [
+            "Eu vou falar com ela.",
+            "Vou falar com ela."
+          ],
+          "to": "promise"
+        },
+        {
+          "english": "Tell him the truth: this isn't Marina's number.",
+          "answers": [
+            "Esse não é o número da Marina.",
+            "Esse não é o número dela.",
+            "Não é o número da Marina."
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "promise",
+      "text": [
+        "— Você é demais! E você? Está tudo bem com você?",
+        "Ele quer falar comigo também! Mas como eu vou falar com a Marina? Eu não tenho o número dela!"
+      ],
+      "english": [
+        "“You're the best! And you? Is everything OK with you?”",
+        "He wants to talk to me too! But how am I going to talk to Marina? I don't have her number!"
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: this isn't Marina's number.",
+          "answers": [
+            "Esse não é o número da Marina.",
+            "Esse não é o número dela.",
+            "Não é o número da Marina."
+          ],
+          "to": "late"
+        },
+        {
+          "english": "Tell him yes, everything's OK.",
+          "answers": [
+            "Está tudo bem.",
+            "Sim, está tudo bem.",
+            "Tudo bem."
+          ],
+          "to": "nextday"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "— Como assim? Então você não está com a Marina?",
+        "— Não. Esse é o meu número, e aqui não tem Marina.",
+        "— Mas você disse que ela não estava! Por que você não queria me dizer a verdade?"
+      ],
+      "english": [
+        "“What do you mean? Then you aren't with Marina?”",
+        "“No. This is my number, and there's no Marina here.”",
+        "“But you said she wasn't there! Why didn't you want to tell me the truth?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you like talking to him.",
+          "answers": [
+            "Eu gosto de falar com você.",
+            "É que eu gosto de falar com você.",
+            "Porque eu gosto de falar com você."
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Tell him you're sorry.",
+          "answers": [
+            "Me desculpa.",
+            "Desculpa.",
+            "Me desculpa, por favor."
+          ],
+          "to": "sorry"
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "text": [
+        "— Como assim? Então você não está com a Marina?",
+        "— Não. Esse é o meu número, e aqui não tem Marina.",
+        "— E você não vai falar com ela? Por que você não queria me dizer a verdade?"
+      ],
+      "english": [
+        "“What do you mean? Then you aren't with Marina?”",
+        "“No. This is my number, and there's no Marina here.”",
+        "“And you're not going to talk to her? Why didn't you want to tell me the truth?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you like talking to him.",
+          "answers": [
+            "Eu gosto de falar com você.",
+            "É que eu gosto de falar com você.",
+            "Porque eu gosto de falar com você."
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Tell him you're sorry.",
+          "answers": [
+            "Me desculpa.",
+            "Desculpa.",
+            "Me desculpa, por favor."
+          ],
+          "to": "sorry"
+        }
+      ]
+    },
+    {
+      "id": "like",
+      "text": [
+        "— Você gosta de falar comigo?",
+        "— Eu gosto. Muito.",
+        "— Eu gosto de falar com você também. Mas agora eu preciso falar com a minha irmã, e não tenho o número certo!"
+      ],
+      "english": [
+        "“You like talking to me?”",
+        "“I do. A lot.”",
+        "“I like talking to you too. But right now I need to talk to my sister, and I don't have the right number!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if his mother has Marina's number.",
+          "answers": [
+            "A sua mãe tem o número da Marina?",
+            "A sua mãe tem o número dela?",
+            "Sua mãe tem o número dela?"
+          ],
+          "to": "found"
+        },
+        {
+          "english": "Ask him if he wants to talk to you tomorrow.",
+          "answers": [
+            "Você quer falar comigo amanhã?",
+            "Quer falar comigo amanhã?"
+          ],
+          "to": "tomorrow"
+        }
+      ]
+    },
+    {
+      "id": "tomorrow",
+      "text": [
+        "— Quero, sim! Mas hoje eu tenho que falar com a Marina. Como é que eu vou fazer isso? Eu não quero ir até a casa dela só para isso."
+      ],
+      "english": [
+        "“Yes, I do! But today I have to talk to Marina. How am I going to do that? I don't want to go all the way to her house just for that.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if his mother has Marina's number.",
+          "answers": [
+            "A sua mãe tem o número da Marina?",
+            "A sua mãe tem o número dela?",
+            "Sua mãe tem o número dela?"
+          ],
+          "to": "found"
+        },
+        {
+          "english": "Tell him that you don't know.",
+          "answers": [
+            "Eu não sei.",
+            "Não sei."
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "— Tudo bem. Então eu vou ter que ir até a casa dela. Até amanhã!",
+        "No dia seguinte, tem mais uma mensagem dele:",
+        "— Oi! A Marina está aqui com a gente, e agora eu tenho o número dela.",
+        "— Então você não precisa mais do meu número.",
+        "— Preciso, sim. Eu gosto de falar com você!"
+      ],
+      "english": [
+        "“That's OK. Then I'll have to go to her house. Talk to you tomorrow!”",
+        "The next day, there's one more message from him:",
+        "“Hi! Marina is here with us, and now I have her number.”",
+        "“Then you don't need my number anymore.”",
+        "“Yes, I do. I like talking to you!”"
+      ]
+    },
+    {
+      "id": "sorry",
+      "text": [
+        "— Tudo bem. Mas a minha mãe quer muito a Marina lá amanhã, e eu não tenho o número certo!"
+      ],
+      "english": [
+        "“It's OK. But my mother really wants Marina there tomorrow, and I don't have the right number!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if his mother has Marina's number.",
+          "answers": [
+            "A sua mãe tem o número da Marina?",
+            "A sua mãe tem o número dela?",
+            "Sua mãe tem o número dela?"
+          ],
+          "to": "foundsorry"
+        },
+        {
+          "english": "Tell him that you have to go.",
+          "answers": [
+            "Eu tenho que ir.",
+            "Tenho que ir."
+          ],
+          "to": "bye"
+        }
+      ]
+    },
+    {
+      "id": "found",
+      "text": [
+        "— A minha mãe? Tem, sim! Eu vou falar com ela.",
+        "Depois, tem mais uma mensagem:",
+        "— Agora eu tenho o número certo! No número dela tem um dois, e no seu tem um três. O seu número é quase o dela!",
+        "— E a Marina? Ela vai?",
+        "— Vai, sim! E você? Quer comer com a gente amanhã?"
+      ],
+      "english": [
+        "“My mother? Yes, she does! I'll talk to her.”",
+        "Afterwards, there's one more message:",
+        "“Now I have the right number! Her number has a two in it, and yours has a three. Your number is almost hers!”",
+        "“And Marina? Is she going?”",
+        "“Yes, she is! And you? Do you want to eat with us tomorrow?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you do.",
+          "answers": [
+            "Quero, sim!",
+            "Sim, eu quero.",
+            "Eu quero!",
+            "Quero ir, sim."
+          ],
+          "to": "lunch"
+        },
+        {
+          "english": "Tell him not tomorrow, and ask about the day after.",
+          "answers": [
+            "Amanhã não. Pode ser depois de amanhã?",
+            "Amanhã não, mas pode ser depois de amanhã?",
+            "Pode ser depois de amanhã?"
+          ],
+          "to": "later"
+        }
+      ]
+    },
+    {
+      "id": "foundsorry",
+      "text": [
+        "— A minha mãe? Tem, sim! Eu vou falar com ela.",
+        "Depois, tem mais uma mensagem:",
+        "— Agora eu tenho o número certo! No número dela tem um dois, e no seu tem um três. O seu número é quase o dela! E a Marina vai comer com a gente!",
+        "Então ele não precisa mais do meu número."
+      ],
+      "english": [
+        "“My mother? Yes, she does! I'll talk to her.”",
+        "Afterwards, there's one more message:",
+        "“Now I have the right number! Her number has a two in it, and yours has a three. Your number is almost hers! And Marina is going to eat with us!”",
+        "So he doesn't need my number anymore."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you like talking to him.",
+          "answers": [
+            "Eu gosto de falar com você.",
+            "Eu gosto muito de falar com você."
+          ],
+          "to": "invite"
+        },
+        {
+          "english": "Tell him that you have to go.",
+          "answers": [
+            "Eu tenho que ir.",
+            "Tenho que ir."
+          ],
+          "to": "bye2"
+        }
+      ]
+    },
+    {
+      "id": "invite",
+      "text": [
+        "— É mesmo?",
+        "— É, sim. É por isso que eu não queria te dizer a verdade.",
+        "— Eu gosto de falar com você também. Quer comer com a gente amanhã?"
+      ],
+      "english": [
+        "“Really?”",
+        "“Yes. That's why I didn't want to tell you the truth.”",
+        "“I like talking to you too. Do you want to eat with us tomorrow?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you do.",
+          "answers": [
+            "Quero, sim!",
+            "Sim, eu quero.",
+            "Eu quero!",
+            "Quero ir, sim."
+          ],
+          "to": "lunch"
+        },
+        {
+          "english": "Tell him not tomorrow, and ask about the day after.",
+          "answers": [
+            "Amanhã não. Pode ser depois de amanhã?",
+            "Amanhã não, mas pode ser depois de amanhã?",
+            "Pode ser depois de amanhã?"
+          ],
+          "to": "later"
+        }
+      ]
+    },
+    {
+      "id": "lunch",
+      "text": [
+        "No dia seguinte, eu estou lá, e todo mundo quer falar comigo.",
+        "— Oi! Eu sou a Marina. E você, quem é?",
+        "— O meu número é quase o seu.",
+        "— Ah, então é você! O meu irmão só quer falar de você!",
+        "— É mesmo, Fábio?",
+        "— É, sim. Eu gosto muito de falar com você."
+      ],
+      "english": [
+        "The next day, I'm there, and everyone wants to talk to me.",
+        "“Hi! I'm Marina. And who are you?”",
+        "“My number is almost yours.”",
+        "“Oh, so it's you! All my brother wants to talk about is you!”",
+        "“Really, Fábio?”",
+        "“Yes, really. I really like talking to you.”"
+      ]
+    },
+    {
+      "id": "later",
+      "text": [
+        "— Depois de amanhã? Pode, sim! Vou esperar!",
+        "Eu estou muito feliz!",
+        "No dia seguinte, tem mais uma mensagem. Mas não é do Fábio. É de um número que é quase o meu!",
+        "— Oi! Aqui é a Marina. O meu irmão só quer falar de você. Você gosta dele também?",
+        "— Eu gosto, sim. Muito."
+      ],
+      "english": [
+        "“The day after tomorrow? Yes, of course! I'll be waiting!”",
+        "I'm very happy!",
+        "The next day, there's one more message. But it isn't from Fábio. It's from a number that's almost mine!",
+        "“Hi! This is Marina. All my brother wants to talk about is you. Do you like him too?”",
+        "“Yes, I do. A lot.”"
+      ]
+    },
+    {
+      "id": "bye",
+      "text": [
+        "— Está bem.",
+        "No dia seguinte, não tem mensagem do Fábio. E depois disso, nada.",
+        "A Marina estava lá com a mãe dela ou não? Eu não sei. E o Fábio não sabe que eu gosto de falar com ele."
+      ],
+      "english": [
+        "“All right.”",
+        "The next day, there's no message from Fábio. And after that, nothing.",
+        "Was Marina there with her mother or not? I don't know. And Fábio doesn't know that I like talking to him."
+      ]
+    },
+    {
+      "id": "bye2",
+      "text": [
+        "— Está bem. Então é isso.",
+        "Depois disso, não tem mais mensagem do Fábio. Ele já tem o número certo.",
+        "E ele não sabe que eu gosto de falar com ele."
+      ],
+      "english": [
+        "“All right. That's it, then.”",
+        "After that, there are no more messages from Fábio. He has the right number now.",
+        "And he doesn't know that I like talking to him."
+      ]
+    },
+    {
+      "id": "nextday",
+      "text": [
+        "No dia seguinte, tem mais uma mensagem:",
+        "— A Marina ainda não está aqui, e a minha mãe não está feliz. O que aconteceu?"
+      ],
+      "english": [
+        "The next day, there's one more message:",
+        "“Marina still isn't here, and my mother isn't happy. What happened?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: this isn't Marina's number.",
+          "answers": [
+            "Esse não é o número da Marina.",
+            "Esse não é o número dela.",
+            "Não é o número da Marina."
+          ],
+          "to": "endtruth"
+        },
+        {
+          "english": "Tell him that Marina doesn't want to go.",
+          "answers": [
+            "A Marina não quer ir.",
+            "Ela não quer ir."
+          ],
+          "to": "endlie"
+        }
+      ]
+    },
+    {
+      "id": "endtruth",
+      "text": [
+        "— Como assim? Você não está com ela?",
+        "— Não. É o meu número. Me desculpa. É que eu gosto de falar com você.",
+        "— Eu gosto também. Mas a minha mãe queria a Marina aqui hoje. Agora eu tenho que ir até a casa dela.",
+        "— E a gente?",
+        "— Depois a gente vai ter que falar disso. Mas agora só a verdade, está bem?"
+      ],
+      "english": [
+        "“What do you mean? Aren't you with her?”",
+        "“No. It's my number. I'm sorry. The thing is, I like talking to you.”",
+        "“I like it too. But my mother wanted Marina here today. Now I have to go over to her house.”",
+        "“And what about us?”",
+        "“Later we're going to have to talk about that. But from now on only the truth, all right?”"
+      ]
+    },
+    {
+      "id": "endlie",
+      "text": [
+        "— Ela não quer?",
+        "Depois, tem mais uma mensagem:",
+        "— A minha mãe tem o número da Marina, e não é esse. A minha irmã não sabe quem você é. E ela quer comer com a gente, sim! Não quero mais falar com você.",
+        "Eu só queria falar com o Fábio, e agora ele não quer mais falar comigo."
+      ],
+      "english": [
+        "“She doesn't want to?”",
+        "Afterwards, there's one more message:",
+        "“My mother has Marina's number, and it isn't this one. My sister doesn't know who you are. And she does want to eat with us! I don't want to talk to you anymore.”",
+        "I only wanted to talk to Fábio, and now he doesn't want to talk to me anymore."
+      ]
+    }
+  ]
+}

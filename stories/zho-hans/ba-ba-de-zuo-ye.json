@@ -1,0 +1,419 @@
+{
+  "language": "zho-hans",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "爸爸的作业",
+  "title_english": "Dad's Homework",
+  "genre": "school",
+  "names": [
+    "郑",
+    "罗小龙",
+    "小龙"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "作业"
+      ],
+      "english": "homework"
+    },
+    {
+      "forms": [
+        "分",
+        "五分",
+        "一分",
+        "满分"
+      ],
+      "english": "point, mark (五分: five points; 满分: full marks)"
+    },
+    {
+      "forms": [
+        "字"
+      ],
+      "english": "written character, handwriting"
+    },
+    {
+      "forms": [
+        "送货"
+      ],
+      "english": "to deliver goods"
+    },
+    {
+      "forms": [
+        "第二天"
+      ],
+      "english": "the next day"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "学生都回家了，我还在办公室看作业。突然，罗小龙的爸爸走了进来，拿着他儿子的作业。小龙站在门外面，不敢进来。",
+        "“郑老师，满分是五分，您为什么只给我儿子一分？”他生气地问。",
+        "这次的作业是写“我的爸爸”。小龙的作业上，字很小，非常漂亮，写的是：",
+        "“我爸爸又年轻又聪明，什么都会做。他说的话都是对的，所有人都喜欢他。”",
+        "“写得多好啊！”小龙的爸爸说。"
+      ],
+      "english": [
+        "The students have all gone home, and I'm still in the office, looking at homework. Suddenly Luo Xiaolong's father walks in, holding his son's homework. Xiaolong stands outside the door, afraid to come in.",
+        "“Teacher Zheng, full marks is five points. Why did you only give my son one?” he asks angrily.",
+        "This time the homework was to write about “My Dad.” On Xiaolong's homework, the writing is small and very pretty. It says:",
+        "“My dad is young and clever, and he can do anything. Everything he says is right, and everybody likes him.”",
+        "“It's so well written!” says Xiaolong's father."
+      ],
+      "choices": [
+        {
+          "english": "Ask him if Xiaolong wrote it himself.",
+          "answers": [
+            "这是小龙自己写的吗？",
+            "小龙自己写的吗？",
+            "作业是小龙自己写的吗？"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Tell him you don't think it's well written.",
+          "answers": [
+            "我觉得写得不好。",
+            "这个作业写得不好。",
+            "写得不好。"
+          ],
+          "to": "bad"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "“当然是！”他说，“我儿子的作业，还能是谁写的？”",
+        "我找到小龙以前的作业，放在旁边。小龙的字很大，一点也不漂亮。",
+        "小龙的爸爸看了看，坐下了。",
+        "“好吧，”他说，“是我写的。”",
+        "“所以只有一分，”我说，“小龙的作业，应该小龙自己写。”"
+      ],
+      "english": [
+        "“Of course he did!” he says. “It's my son's homework. Who else could have written it?”",
+        "I find some of Xiaolong's earlier homework and put it beside this one. Xiaolong's handwriting is big and not at all pretty.",
+        "Xiaolong's father takes a look and sits down.",
+        "“All right,” he says. “I wrote it.”",
+        "“That's why it only got one point,” I say. “Xiaolong's homework should be written by Xiaolong.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he wrote it for Xiaolong.",
+          "answers": [
+            "您为什么帮他写？",
+            "您为什么帮小龙写？",
+            "为什么是您写的？"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him OK, you'll give him five points.",
+          "answers": [
+            "好吧，我给您五分。",
+            "好，我给您五分。",
+            "那我给您五分吧。"
+          ],
+          "to": "five"
+        }
+      ]
+    },
+    {
+      "id": "bad",
+      "text": [
+        "“哪里不好？”他更生气了。",
+        "“里面没有你们自己的事，”我说，“爸爸跟他一起做过什么，说过什么，他都没写。”",
+        "“写得很好！”他说，“我写了一个晚上！”",
+        "“您写的？”我问。",
+        "他知道自己说得太多了。“好吧，”他坐下说，“是我写的。”"
+      ],
+      "english": [
+        "“What's wrong with it?” He gets even angrier.",
+        "“There's nothing in it about the two of you,” I say. “What his dad has done with him, what his dad has said to him: he didn't write about any of that.”",
+        "“It's very well written!” he says. “I spent a whole evening writing it!”",
+        "“You wrote it?” I ask.",
+        "He knows he's said too much. “All right,” he says, sitting down. “I wrote it.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he wrote it for Xiaolong.",
+          "answers": [
+            "您为什么帮他写？",
+            "您为什么帮小龙写？",
+            "为什么是您写的？"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him OK, you'll give him five points.",
+          "answers": [
+            "好吧，我给您五分。",
+            "好，我给您五分。",
+            "那我给您五分吧。"
+          ],
+          "to": "five"
+        }
+      ]
+    },
+    {
+      "id": "five",
+      "text": [
+        "“谢谢您，郑老师！”他高兴地站起来，对站在外面的小龙说：“回家了！”",
+        "小龙走了进来，站在他爸爸旁边。他一直看着我，好像有话想说。"
+      ],
+      "english": [
+        "“Thank you, Teacher Zheng!” He stands up happily and says to Xiaolong, who is standing outside, “We're going home!”",
+        "Xiaolong walks in and stands next to his dad. He keeps looking at me as if he has something to say."
+      ],
+      "choices": [
+        {
+          "english": "Ask Xiaolong what he wants to say.",
+          "answers": [
+            "小龙，你想说什么？",
+            "你想说什么？",
+            "你有话想说吗？"
+          ],
+          "to": "boyf"
+        },
+        {
+          "english": "Say goodbye to him.",
+          "answers": [
+            "再见，小龙。",
+            "小龙，再见。",
+            "再见！"
+          ],
+          "to": "bye"
+        }
+      ]
+    },
+    {
+      "id": "bye",
+      "text": [
+        "“再见，老师。”小龙说。他跟在爸爸后面，慢慢地走了。",
+        "下次的作业是写“我的老师”。小龙的作业上，字还是很小，非常漂亮：",
+        "“郑老师又年轻又聪明，总是很开心，是世界上最好的老师。”",
+        "我知道这是谁写的。写得真不错，可是我到现在也不知道，小龙自己会写什么。"
+      ],
+      "english": [
+        "“Goodbye, teacher,” says Xiaolong. He walks off slowly behind his dad.",
+        "The next homework is to write about “My Teacher.” On Xiaolong's homework, the writing is again small and very pretty:",
+        "“Teacher Zheng is young and clever and always in a good mood, and is the best teacher in the world.”",
+        "I know who wrote this. It's really not bad. But I still don't know what Xiaolong himself would write."
+      ]
+    },
+    {
+      "id": "boyf",
+      "text": [
+        "“爸爸帮我写作业的时候，让我去睡觉。”小龙说。",
+        "他走到我旁边，不想让他爸爸听到：“其实我也写了。爸爸睡着了，我就自己写了。可是我不敢告诉他，所以我给您的是他写的。您别给我爸爸看，他会不开心的。”他把作业给了我。",
+        "作业上写着：“我爸爸是开车送货的，经常不在家。他每次回家都说‘我累了’，然后就睡觉。有一次，他拉着我的手睡着了。我怕他醒来，不敢走，在他旁边坐了一个晚上。我很高兴。”",
+        "“他写了什么？”小龙的爸爸问我。"
+      ],
+      "english": [
+        "“When Dad was doing my homework for me, he told me to go to bed,” says Xiaolong.",
+        "He comes up beside me so that his dad won't hear. “Actually, I wrote one too. I wrote it myself, after Dad fell asleep. But I didn't dare tell him, so the one I handed in was his. Please don't show it to my dad. He'd be unhappy.” He gives me his homework.",
+        "The homework says: “My dad drives deliveries, and he's often away. Every time he comes home he says 'I'm tired,' and then he goes to sleep. Once he fell asleep holding my hand. I was afraid of waking him, so I didn't dare leave, and I sat beside him all night. I was very happy.”",
+        "“What did he write?” Xiaolong's father asks me."
+      ],
+      "choices": [
+        {
+          "english": "Give it to him and tell him to read it himself.",
+          "answers": [
+            "您自己看吧。",
+            "您自己看看吧。",
+            "给您，您自己看吧。"
+          ],
+          "to": "show"
+        },
+        {
+          "english": "Tell him he should ask Xiaolong.",
+          "answers": [
+            "您问小龙吧。",
+            "您自己问小龙吧。",
+            "您应该问小龙。"
+          ],
+          "to": "talk"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“我是开车送货的，经常不在家，”他说，“那天我回到家，看见小龙坐在那里，一个字都没写。他说：‘我不知道写什么。’”",
+        "“我说：‘写我啊！’他说：‘我知道。可是写你什么呢？’”",
+        "他看着自己的手。“我就让他去睡觉，自己写了。我不想让您知道，我儿子不了解他爸爸。”"
+      ],
+      "english": [
+        "“I drive deliveries, and I'm often away from home,” he says. “That day I got home and saw Xiaolong sitting there. He hadn't written a single word. He said, 'I don't know what to write.'”",
+        "“I said, 'Write about me!' He said, 'I know. But write what about you?'”",
+        "He looks at his hands. “So I sent him to bed and wrote it myself. I didn't want you to know that my son doesn't know his own father.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to let Xiaolong come in.",
+          "answers": [
+            "让小龙进来吧。",
+            "叫小龙进来吧。",
+            "请让小龙进来。"
+          ],
+          "to": "boy"
+        },
+        {
+          "english": "Tell him you have homework for him too.",
+          "answers": [
+            "我也给您一个作业。",
+            "那我也给您一个作业。",
+            "您也有作业了。"
+          ],
+          "to": "hw"
+        }
+      ]
+    },
+    {
+      "id": "boy",
+      "text": [
+        "小龙慢慢地走进来。",
+        "“小龙，你爸爸都告诉我了，”我说，“没关系。”",
+        "小龙走到我旁边，不想让他爸爸听到：“老师，其实我也写了。爸爸睡着了，我就自己写了。可是我不敢告诉他，所以我给您的是他写的。您别给我爸爸看，他会不开心的。”他把作业给了我。",
+        "作业上写着：“我爸爸是开车送货的，经常不在家。他每次回家都说‘我累了’，然后就睡觉。有一次，他拉着我的手睡着了。我怕他醒来，不敢走，在他旁边坐了一个晚上。我很高兴。”",
+        "“他写了什么？”小龙的爸爸问我。"
+      ],
+      "english": [
+        "Xiaolong walks in slowly.",
+        "“Xiaolong, your dad has told me everything,” I say. “It's all right.”",
+        "Xiaolong comes up beside me so that his dad won't hear. “Teacher, actually, I wrote one too. I wrote it myself, after Dad fell asleep. But I didn't dare tell him, so the one I handed in was his. Please don't show it to my dad. He'd be unhappy.” He gives me his homework.",
+        "The homework says: “My dad drives deliveries, and he's often away. Every time he comes home he says 'I'm tired,' and then he goes to sleep. Once he fell asleep holding my hand. I was afraid of waking him, so I didn't dare leave, and I sat beside him all night. I was very happy.”",
+        "“What did he write?” Xiaolong's father asks me."
+      ],
+      "choices": [
+        {
+          "english": "Give it to him and tell him to read it himself.",
+          "answers": [
+            "您自己看吧。",
+            "您自己看看吧。",
+            "给您，您自己看吧。"
+          ],
+          "to": "show"
+        },
+        {
+          "english": "Tell him he should ask Xiaolong.",
+          "answers": [
+            "您问小龙吧。",
+            "您自己问小龙吧。",
+            "您应该问小龙。"
+          ],
+          "to": "talk"
+        }
+      ]
+    },
+    {
+      "id": "show",
+      "text": [
+        "小龙看见我把作业给了他爸爸，就跑出去了。",
+        "他爸爸看了一遍，又看了一遍。“他在我旁边坐了一个晚上？”他说，“我真的不知道。”然后他也跑了出去。",
+        "后来，他换了一个工作，每天晚上都能回家。我想，我做得对。",
+        "可是从那天开始，小龙的作业里只有天气、火车和猫。他自己的事，他再也没有写过。"
+      ],
+      "english": [
+        "When Xiaolong sees me give his father the homework, he runs out.",
+        "His father reads it once, and then once more. “He sat beside me all night?” he says. “I really didn't know.” Then he runs out too.",
+        "Later he changes jobs, and now he can be home every night. I think I did the right thing.",
+        "But ever since that day, Xiaolong's homework has only been about the weather, trains and cats. He's never again written about himself."
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "我把作业还给了小龙。他爸爸问他：“你写了什么？”",
+        "“我写了你睡觉的事。”小龙说。",
+        "“我睡觉？那有什么可写的？”",
+        "“你在家的时候，都在睡觉啊。”",
+        "他爸爸拉着小龙的手。“今天我不睡了，”他说，“你想去哪里玩？”",
+        "第二天早上我来上班的时候，小龙已经在等我了。“我给爸爸看了。”他说，又把作业给了我。作业下面多了几个字，是他爸爸写的：“他写得比我好。”",
+        "我给了五分。"
+      ],
+      "english": [
+        "I give the homework back to Xiaolong. His father asks him, “What did you write?”",
+        "“I wrote about you sleeping,” says Xiaolong.",
+        "“Me sleeping? What is there to write about that?”",
+        "“When you're home, you're always asleep.”",
+        "His father takes Xiaolong's hand. “I'm not sleeping today,” he says. “Where do you want to go and play?”",
+        "When I come to work the next morning, Xiaolong is already waiting for me. “I showed it to Dad,” he says, and gives me the homework again. A few words have been added at the bottom, written by his dad: “He writes better than me.”",
+        "I give it five points."
+      ]
+    },
+    {
+      "id": "hw",
+      "text": [
+        "“给我作业？”他问。",
+        "“对。您写了‘我的爸爸’，现在请您写‘我的儿子’，明天给我。”",
+        "“没问题，”他说，“我儿子的事，我当然会写。”",
+        "可是他再来的时候，好像一个晚上都没睡。他的作业上只写着：“我儿子叫罗小龙，他是个好孩子。”",
+        "“我不知道他喜欢什么，也不知道他的朋友是谁，”他说，“郑老师，您每天都能看见他，您告诉我吧。”"
+      ],
+      "english": [
+        "“Homework for me?” he asks.",
+        "“Yes. You've written 'My Dad.' Now please write 'My Son,' and give it to me tomorrow.”",
+        "“No problem,” he says. “Of course I can write about my own son.”",
+        "But when he comes back, he looks as if he hasn't slept all night. All his homework says is: “My son is called Luo Xiaolong. He's a good boy.”",
+        "“I don't know what he likes, and I don't know who his friends are,” he says. “Teacher Zheng, you see him every day. Please tell me.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you'll tell him.",
+          "answers": [
+            "好，我告诉您。",
+            "好的，我告诉您。",
+            "好吧，我告诉您。"
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Tell him to go and ask Xiaolong.",
+          "answers": [
+            "您去问小龙吧。",
+            "您应该去问小龙。",
+            "您自己去问小龙吧。"
+          ],
+          "to": "son"
+        }
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "我告诉他，小龙最喜欢画船，最怕狗。他坐在我旁边，都写了下来。",
+        "他的作业很不错，我给了五分。他高兴地把作业拿回家，给小龙看。",
+        "后来，小龙告诉我，他爸爸写得不对。",
+        "“我已经不画船了，”他说，“我现在画飞机。”",
+        "“你告诉你爸爸了吗？”我问。",
+        "“没有，”小龙说，“他没问我。”"
+      ],
+      "english": [
+        "I tell him that Xiaolong's favorite thing is drawing boats, and that what he fears most is dogs. He sits beside me and writes it all down.",
+        "His homework is pretty good, and I give it five points. He takes it home happily to show Xiaolong.",
+        "Later, Xiaolong tells me that his dad got it wrong.",
+        "“I don't draw boats anymore,” he says. “I draw airplanes now.”",
+        "“Did you tell your dad?” I ask.",
+        "“No,” says Xiaolong. “He didn't ask me.”"
+      ]
+    },
+    {
+      "id": "son",
+      "text": [
+        "过了几天，他才把作业拿来。这次他写了很多：",
+        "“我儿子喜欢画飞机。他说，如果我开飞机，回家就快了。他最好的朋友是一只猫，我也见过了。昨天我要去上班，可是找不到钥匙。后来，我在小龙的床上找到了。他说，没有钥匙，我就不能走了。”",
+        "“写得真好，”我说，“可是有两个字不对。您回家跟小龙一起再看看吧。”",
+        "这次他没有生气。他对站在外面的小龙说：“今晚，你得帮爸爸写作业！”"
+      ],
+      "english": [
+        "It's several days before he brings me the homework. This time he's written a lot:",
+        "“My son likes drawing airplanes. He says that if I flew a plane, I could get home faster. His best friend is a cat, and I've met it too. Yesterday I had to go to work, but I couldn't find my keys. Later I found them on Xiaolong's bed. He said that without the keys, I couldn't leave.”",
+        "“This is really good,” I say. “But two of the characters are wrong. Please go home and look at it again together with Xiaolong.”",
+        "This time he doesn't get angry. He says to Xiaolong, who is standing outside, “Tonight you have to help Dad with his homework!”"
+      ]
+    }
+  ]
+}

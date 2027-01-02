@@ -1,0 +1,542 @@
+{
+  "language": "tha",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "ขาดใบเดียว",
+  "title_english": "Just One Paper Missing",
+  "genre": "satire",
+  "names": [
+    "มาลี"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "บัตร"
+      ],
+      "english": "card (here: an identity card)"
+    },
+    {
+      "forms": [
+        "ใบรับรอง",
+        "ใบ"
+      ],
+      "english": "certificate (ใบ: a sheet of paper; also counts them)"
+    },
+    {
+      "forms": [
+        "ขาด"
+      ],
+      "english": "to be missing, to lack"
+    },
+    {
+      "forms": [
+        "โต๊ะ"
+      ],
+      "english": "desk, table"
+    },
+    {
+      "forms": [
+        "คู่มือ"
+      ],
+      "english": "rule book, manual"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "บัตรของผมหาย แต่พรุ่งนี้ผมเริ่มงานใหม่ แล้วเขาต้องดูบัตรก่อน วันนี้ผมก็เลยมาขอบัตรใหม่",
+        "ในห้องมีสองโต๊ะ ที่โต๊ะหนึ่งมีผู้หญิงชื่อมาลีนั่งอยู่ ที่โต๊ะสองไม่มีใครเลย",
+        "“บัตรผมหายครับ ผมมาขอบัตรใหม่”",
+        "“ได้ค่ะ แต่คุณยังขาดใบรับรองอีกใบหนึ่งค่ะ ต้องไปเอาที่โต๊ะสอง” มาลีบอก"
+      ],
+      "english": [
+        "I've lost my identity card. But I start a new job tomorrow, and they need to see my card first. So today I've come to ask for a new one.",
+        "There are two desks in the room. A woman called Malee is sitting at Desk One. There's nobody at Desk Two.",
+        "“I've lost my card. I've come to ask for a new one.”",
+        "“Certainly. But you're still missing one certificate. You have to get it from Desk Two,” says Malee."
+      ],
+      "choices": [
+        {
+          "english": "Ask her what certificate it is.",
+          "answers": [
+            "ใบรับรองอะไรครับ",
+            "เป็นใบรับรองอะไรครับ",
+            "ใบอะไรครับ"
+          ],
+          "to": "what"
+        },
+        {
+          "english": "Tell her you'll go to Desk Two.",
+          "answers": [
+            "งั้นผมไปโต๊ะสองนะครับ",
+            "ผมจะไปที่โต๊ะสองครับ",
+            "ผมไปโต๊ะสองนะครับ"
+          ],
+          "to": "desk2"
+        }
+      ]
+    },
+    {
+      "id": "what",
+      "text": [
+        "“เป็นใบที่บอกว่าคุณเป็นใคร ถ้าไม่มี ฉันก็ไม่รู้ว่าคุณเป็นใครค่ะ”",
+        "“ผมบอกชื่อให้ได้ครับ”",
+        "“ใครก็บอกชื่อได้ค่ะ ต้องมีใบรับรองจากโต๊ะสองเท่านั้น”"
+      ],
+      "english": [
+        "“It's the paper that says who you are. Without it, I don't know who you are.”",
+        "“I can tell you my name.”",
+        "“Anyone can tell me a name. It has to be the certificate from Desk Two.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask if you can call your mother.",
+          "answers": [
+            "ผมโทรหาแม่ได้ไหมครับ",
+            "โทรหาแม่ผมได้ไหมครับ แม่รู้ว่าผมเป็นใคร",
+            "ผมจะโทรหาแม่ครับ"
+          ],
+          "to": "mother"
+        },
+        {
+          "english": "Tell her you'll go to Desk Two.",
+          "answers": [
+            "งั้นผมไปโต๊ะสองนะครับ",
+            "ผมจะไปที่โต๊ะสองครับ",
+            "ผมไปโต๊ะสองนะครับ"
+          ],
+          "to": "desk2"
+        }
+      ]
+    },
+    {
+      "id": "mother",
+      "text": [
+        "ผมโทรหาแม่ แล้วให้แม่คุยกับมาลี",
+        "ผมได้ยินเสียงแม่พูดว่า “ใช่ค่ะ ลูกฉันเอง เขาทำบัตรหายอีกแล้วเหรอคะ”",
+        "มาลีฟังจนจบ แล้วก็บอกผมว่า “คุณแม่พูดดีมากค่ะ แต่คุณแม่ไม่ใช่ใบรับรอง”"
+      ],
+      "english": [
+        "I call my mother and have her talk to Malee.",
+        "I hear Mom's voice saying, “Yes, that's my son. Has he lost his card again?”",
+        "Malee listens to the end, and then tells me, “Your mother speaks very nicely. But your mother isn't a certificate.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll go to Desk Two.",
+          "answers": [
+            "งั้นผมไปโต๊ะสองนะครับ",
+            "ผมจะไปที่โต๊ะสองครับ",
+            "ผมไปโต๊ะสองนะครับ"
+          ],
+          "to": "desk2"
+        },
+        {
+          "english": "Give up: tell her you don't want the card any more.",
+          "answers": [
+            "ผมไม่เอาบัตรแล้วครับ",
+            "ไม่เอาแล้วครับ",
+            "งั้นผมไม่เอาแล้วครับ"
+          ],
+          "to": "end_give"
+        }
+      ]
+    },
+    {
+      "id": "desk2",
+      "text": [
+        "ผมเดินไปที่โต๊ะสอง มาลีก็เดินมาด้วย แล้วก็นั่งที่โต๊ะสอง “สวัสดีค่ะ มาเรื่องอะไรคะ”",
+        "“คุณมาลี เราเพิ่งคุยกันที่โต๊ะหนึ่งนะครับ”",
+        "“นั่นโต๊ะหนึ่งค่ะ นี่โต๊ะสอง คนที่เคยนั่งโต๊ะนี้เลิกทำงานไปแล้ว ฉันก็เลยต้องนั่งสองโต๊ะค่ะ”",
+        "“ครับ… ผมมาขอใบรับรองครับ”",
+        "“ได้ค่ะ ขอดูบัตรก่อนนะคะ”"
+      ],
+      "english": [
+        "I walk over to Desk Two. Malee walks over too, and sits down at Desk Two. “Hello. What can I do for you?”",
+        "“Malee, we were just talking at Desk One.”",
+        "“That was Desk One. This is Desk Two. The person who used to sit at this desk doesn't work here any more, so I have to sit at both.”",
+        "“Right… I've come for the certificate.”",
+        "“Certainly. May I see your card first?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that your card is lost.",
+          "answers": [
+            "บัตรผมหายครับ",
+            "บัตรของผมหายครับ",
+            "ผมไม่มีบัตรครับ บัตรหาย"
+          ],
+          "to": "loop"
+        },
+        {
+          "english": "Ask her why she has to see your card.",
+          "answers": [
+            "ทำไมต้องดูบัตรครับ",
+            "ทำไมต้องดูบัตรก่อนครับ",
+            "ทำไมต้องดูบัตรผมครับ"
+          ],
+          "to": "know"
+        }
+      ]
+    },
+    {
+      "id": "know",
+      "text": [
+        "“ถ้าไม่ดูบัตร ฉันก็ไม่รู้ว่าคุณเป็นใครค่ะ ฉันจะเขียนใบรับรองให้ไม่ได้”",
+        "“แต่บัตรผมหาย ผมถึงมาที่นี่ไงครับ”",
+        "“งั้นไปขอบัตรใหม่ที่โต๊ะหนึ่งก่อนค่ะ แล้วก็มาเอาใบรับรองที่นี่”",
+        "ถ้าไม่มีบัตร ผมก็ไม่ได้ใบรับรอง ถ้าไม่มีใบรับรอง ผมก็ไม่ได้บัตร"
+      ],
+      "english": [
+        "“If I don't see your card, I don't know who you are. I can't write you the certificate.”",
+        "“But my card is lost. That's why I'm here!”",
+        "“Then go and ask for a new card at Desk One first, and come here for the certificate afterwards.”",
+        "Without the card, I can't get the certificate. Without the certificate, I can't get the card."
+      ],
+      "choices": [
+        {
+          "english": "Ask to talk to her boss.",
+          "answers": [
+            "ผมขอคุยกับหัวหน้าได้ไหมครับ",
+            "ขอคุยกับหัวหน้าหน่อยครับ",
+            "ผมอยากคุยกับหัวหน้าครับ"
+          ],
+          "to": "boss"
+        },
+        {
+          "english": "Ask her what she would do if her card were lost.",
+          "answers": [
+            "ถ้าบัตรคุณหาย คุณจะทำยังไงครับ",
+            "ถ้าบัตรของคุณหาย คุณจะทำอะไรครับ",
+            "ถ้าบัตรคุณหายล่ะครับ"
+          ],
+          "to": "hers"
+        },
+        {
+          "english": "Give up: tell her you don't want the card any more.",
+          "answers": [
+            "ผมไม่เอาบัตรแล้วครับ",
+            "ไม่เอาแล้วครับ",
+            "งั้นผมไม่เอาแล้วครับ"
+          ],
+          "to": "end_give"
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "text": [
+        "“บัตรหายก็ต้องไปขอบัตรใหม่ที่โต๊ะหนึ่งค่ะ”",
+        "“แต่โต๊ะหนึ่งบอกว่า ต้องมีใบรับรองจากโต๊ะสองก่อน”",
+        "“ใช่ค่ะ คุณเข้าใจแล้วนี่คะ” มาลียิ้ม",
+        "ถ้าไม่มีบัตร ผมก็ไม่ได้ใบรับรอง ถ้าไม่มีใบรับรอง ผมก็ไม่ได้บัตร"
+      ],
+      "english": [
+        "“If your card is lost, you have to ask for a new one at Desk One.”",
+        "“But Desk One says I need the certificate from Desk Two first.”",
+        "“Yes. You've understood it perfectly,” Malee smiles.",
+        "Without the card, I can't get the certificate. Without the certificate, I can't get the card."
+      ],
+      "choices": [
+        {
+          "english": "Ask to talk to her boss.",
+          "answers": [
+            "ผมขอคุยกับหัวหน้าได้ไหมครับ",
+            "ขอคุยกับหัวหน้าหน่อยครับ",
+            "ผมอยากคุยกับหัวหน้าครับ"
+          ],
+          "to": "boss"
+        },
+        {
+          "english": "Ask her what she would do if her card were lost.",
+          "answers": [
+            "ถ้าบัตรคุณหาย คุณจะทำยังไงครับ",
+            "ถ้าบัตรของคุณหาย คุณจะทำอะไรครับ",
+            "ถ้าบัตรคุณหายล่ะครับ"
+          ],
+          "to": "hers"
+        },
+        {
+          "english": "Give up: tell her you don't want the card any more.",
+          "answers": [
+            "ผมไม่เอาบัตรแล้วครับ",
+            "ไม่เอาแล้วครับ",
+            "งั้นผมไม่เอาแล้วครับ"
+          ],
+          "to": "end_give"
+        }
+      ]
+    },
+    {
+      "id": "hers",
+      "text": [
+        "มาลีมองไปที่ห้องหัวหน้า แล้วก็บอกผมว่า “อย่าบอกใครนะคะ บัตรฉันก็หายค่ะ หายมาสามปีแล้ว”",
+        "“แล้วทำไมไม่ทำบัตรใหม่ล่ะครับ คุณทำงานที่นี่นะครับ”",
+        "“ฉันก็ขาดใบรับรองจากโต๊ะสองเหมือนกันค่ะ ฉันเขียนให้ตัวเองไม่ได้ ต้องให้คนอื่นเขียนให้”"
+      ],
+      "english": [
+        "Malee looks over at her boss's room, and then tells me, “Don't tell anyone, but my card is lost too. It's been lost for three years.”",
+        "“Then why don't you make a new card? You work here!”",
+        "“I'm missing the certificate from Desk Two too. I can't write one for myself. Somebody else has to write it for me.”"
+      ],
+      "choices": [
+        {
+          "english": "Offer to sit at Desk Two for her.",
+          "answers": [
+            "ให้ผมนั่งโต๊ะสองไหมครับ",
+            "ผมนั่งโต๊ะสองให้ไหมครับ",
+            "ผมจะนั่งโต๊ะสองให้ครับ"
+          ],
+          "to": "sit"
+        },
+        {
+          "english": "Suggest going to see the boss together.",
+          "answers": [
+            "เราไปหาหัวหน้าด้วยกันไหมครับ",
+            "ไปหาหัวหน้าด้วยกันเถอะครับ",
+            "เราไปคุยกับหัวหน้าด้วยกันเถอะครับ"
+          ],
+          "to": "both"
+        }
+      ]
+    },
+    {
+      "id": "sit",
+      "text": [
+        "ผมนั่งที่โต๊ะสอง มาลีเดินออกไป แล้วก็เดินกลับเข้ามาใหม่",
+        "“สวัสดีค่ะ ฉันชื่อมาลี บัตรฉันหาย ฉันมาขอใบรับรองค่ะ”",
+        "ในคู่มือที่โต๊ะสองเขียนไว้ว่า “ก่อนให้ใบรับรอง ต้องดูบัตร”"
+      ],
+      "english": [
+        "I sit down at Desk Two. Malee walks out, and then walks back in again.",
+        "“Hello. My name is Malee. I've lost my card, and I've come for the certificate.”",
+        "In the rule book on Desk Two it's written: “Before giving out the certificate, you must see the card.”"
+      ],
+      "choices": [
+        {
+          "english": "Write the certificate for her.",
+          "answers": [
+            "ได้ครับ ผมจะเขียนให้",
+            "ผมเขียนใบรับรองให้ครับ",
+            "ได้ครับ เดี๋ยวผมเขียนให้"
+          ],
+          "to": "end_sit"
+        },
+        {
+          "english": "Ask to see her card.",
+          "answers": [
+            "ขอดูบัตรหน่อยครับ",
+            "ขอดูบัตรก่อนครับ",
+            "ผมขอดูบัตรก่อนครับ"
+          ],
+          "to": "end_rule"
+        }
+      ]
+    },
+    {
+      "id": "boss",
+      "text": [
+        "ผมเข้าไปในห้องหัวหน้า แล้วก็เล่าทุกอย่างให้เขาฟัง",
+        "“ผมเข้าใจครับ แต่เรามีคู่มือที่ทุกคนต้องทำตาม ในนั้นเขียนไว้ว่า ‘ก่อนให้ใบรับรอง ต้องดูบัตร’”",
+        "“แล้วใครเขียนคู่มือนั้นครับ”",
+        "“ผมเขียนเองครับ” หัวหน้าตอบ"
+      ],
+      "english": [
+        "I go into the boss's room and tell him everything.",
+        "“I understand. But we have a rule book that everyone has to follow. In it is written: ‘Before giving out the certificate, you must see the card.’”",
+        "“And who wrote that rule book?”",
+        "“I wrote it myself,” the boss answers."
+      ],
+      "choices": [
+        {
+          "english": "Ask him to write it differently.",
+          "answers": [
+            "เขียนใหม่ได้ไหมครับ",
+            "คุณเขียนใหม่ได้ไหมครับ",
+            "ช่วยเขียนใหม่ได้ไหมครับ"
+          ],
+          "to": "end_rewrite"
+        },
+        {
+          "english": "Ask him what he'd do if his own card were lost.",
+          "answers": [
+            "ถ้าบัตรคุณหายล่ะครับ",
+            "ถ้าบัตรคุณหาย คุณจะทำยังไงครับ",
+            "ถ้าบัตรหัวหน้าหายล่ะครับ"
+          ],
+          "to": "bosslost"
+        },
+        {
+          "english": "Ask if you can work at Desk Two.",
+          "answers": [
+            "ผมทำงานที่โต๊ะสองได้ไหมครับ",
+            "ให้ผมทำงานที่โต๊ะสองได้ไหมครับ",
+            "ผมขอทำงานที่โต๊ะสองครับ"
+          ],
+          "to": "end_job"
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "มาลีกลัวหัวหน้านิดหน่อย แต่ก็ไปกับผม เราเล่าทุกอย่างให้หัวหน้าฟัง",
+        "“บัตรมาลีหายสามปีแล้วเหรอ แล้วมาทำงานได้ยังไง”",
+        "“ไม่เคยมีใครขอดูค่ะ” มาลีตอบ",
+        "“ผมอยากช่วยคุณสองคนนะ แต่เรามีคู่มือที่ทุกคนต้องทำตาม ในนั้นเขียนไว้ว่า ‘ก่อนให้ใบรับรอง ต้องดูบัตร’ ผมเขียนเอง” หัวหน้าบอก"
+      ],
+      "english": [
+        "Malee is a little afraid of the boss, but she comes with me. We tell him everything.",
+        "“Malee's card has been lost for three years? Then how can she come to work?”",
+        "“Nobody has ever asked to see it,” Malee answers.",
+        "“I'd like to help you both. But we have a rule book that everyone has to follow. In it is written: ‘Before giving out the certificate, you must see the card.’ I wrote it myself,” says the boss."
+      ],
+      "choices": [
+        {
+          "english": "Ask him to write it differently.",
+          "answers": [
+            "เขียนใหม่ได้ไหมครับ",
+            "คุณเขียนใหม่ได้ไหมครับ",
+            "ช่วยเขียนใหม่ได้ไหมครับ"
+          ],
+          "to": "end_rewrite"
+        },
+        {
+          "english": "Ask if you can work at Desk Two.",
+          "answers": [
+            "ผมทำงานที่โต๊ะสองได้ไหมครับ",
+            "ให้ผมทำงานที่โต๊ะสองได้ไหมครับ",
+            "ผมขอทำงานที่โต๊ะสองครับ"
+          ],
+          "to": "end_job"
+        }
+      ]
+    },
+    {
+      "id": "bosslost",
+      "text": [
+        "“ของผมไม่หายหรอก อยู่ในกระเป๋านี่ไง”",
+        "เขาหาในกระเป๋า หาอีกครั้ง แล้วก็เรียกมาลี “มาลี! บัตรผมหายไปไหน”",
+        "“ขอบัตรใหม่ที่โต๊ะหนึ่งได้ค่ะหัวหน้า” มาลีตอบ “แต่หัวหน้ายังขาดใบรับรองจากโต๊ะสองนะคะ”"
+      ],
+      "english": [
+        "“Mine isn't lost. It's right here in my bag.”",
+        "He looks in his bag. He looks again. Then he calls Malee. “Malee! Where has my card gone?”",
+        "“You can ask for a new card at Desk One, boss,” Malee answers. “But you're still missing the certificate from Desk Two.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him to write it differently.",
+          "answers": [
+            "เขียนใหม่ได้ไหมครับ",
+            "คุณเขียนใหม่ได้ไหมครับ",
+            "ช่วยเขียนใหม่ได้ไหมครับ"
+          ],
+          "to": "end_rewrite"
+        },
+        {
+          "english": "Ask if you can work at Desk Two.",
+          "answers": [
+            "ผมทำงานที่โต๊ะสองได้ไหมครับ",
+            "ให้ผมทำงานที่โต๊ะสองได้ไหมครับ",
+            "ผมขอทำงานที่โต๊ะสองครับ"
+          ],
+          "to": "end_jobboss"
+        }
+      ]
+    },
+    {
+      "id": "end_rewrite",
+      "text": [
+        "หัวหน้าคิดอยู่นาน แล้วก็เขียนลงไปในคู่มือว่า “ถ้าบัตรหาย ไม่ต้องดูบัตร”",
+        "“แค่นี้เองเหรอครับ” ผมถาม",
+        "“แค่นี้เองครับ ไม่เคยมีใครขอให้ผมเขียนใหม่เลย”",
+        "มาลีให้ใบรับรองผมที่โต๊ะสอง แล้วก็ให้บัตรใหม่ผมที่โต๊ะหนึ่ง วันนี้ทุกคนที่บัตรหายได้บัตรใหม่กันหมด พรุ่งนี้ผมไปทำงานได้แล้ว"
+      ],
+      "english": [
+        "The boss thinks for a long time. Then he writes in the rule book: “If the card is lost, you don't have to see the card.”",
+        "“Is that all it takes?” I ask.",
+        "“That's all. Nobody ever asked me to write it differently.”",
+        "Malee gives me the certificate at Desk Two, and then a new card at Desk One. Today everybody who has lost a card gets a new one. Now I can go to work tomorrow."
+      ]
+    },
+    {
+      "id": "end_job",
+      "text": [
+        "“ดีเลย! เราหาคนมานั่งโต๊ะสองมานานแล้ว” หัวหน้าบอก “เริ่มวันนี้ได้ไหม”",
+        "ผมก็เลยไม่ต้องไปทำงานใหม่ที่อื่นแล้ว ผมทำงานที่โต๊ะสอง",
+        "แล้วก็มีคนมาที่โต๊ะสอง เป็นมาลี “สวัสดีค่ะ บัตรฉันก็หายเหมือนกัน ฉันมาขอใบรับรองค่ะ”",
+        "ผมไม่ขอดูบัตร เพราะผมรู้ว่ามาลีเป็นใคร ผมเขียนใบรับรองให้เลย",
+        "“งั้นฉันก็เขียนให้คุณเหมือนกันค่ะ” มาลีบอก แล้วเราก็ได้บัตรใหม่กันสองคน"
+      ],
+      "english": [
+        "“Great! We've been looking for someone for Desk Two for a long time,” says the boss. “Can you start today?”",
+        "So I don't have to go to that other new job any more. I work at Desk Two.",
+        "Then someone comes to Desk Two. It's Malee. “Hello. My card is lost too. I've come for the certificate.”",
+        "I don't ask to see her card, because I know who Malee is. I just write her the certificate.",
+        "“Then I'll write one for you too,” says Malee. And we both get new cards."
+      ]
+    },
+    {
+      "id": "end_jobboss",
+      "text": [
+        "“ดีเลย! เราหาคนมานั่งโต๊ะสองมานานแล้ว” หัวหน้าบอก “เริ่มวันนี้ได้ไหม”",
+        "ผมไปนั่งที่โต๊ะสอง แล้วก็มีคนมา เป็นหัวหน้า “บัตรผมหาย ผมมาขอใบรับรองครับ”",
+        "“ได้ครับ” ผมตอบ “ขอดูบัตรก่อนนะครับ”",
+        "หัวหน้ามองหน้าผม แล้วก็เขียนลงไปในคู่มือเลยว่า “ถ้าบัตรหาย ไม่ต้องดูบัตร” วันนี้หัวหน้าก็เลยได้บัตรใหม่ ผมก็ได้ด้วย"
+      ],
+      "english": [
+        "“Great! We've been looking for someone for Desk Two for a long time,” says the boss. “Can you start today?”",
+        "I go and sit at Desk Two. Then someone comes. It's the boss. “I've lost my card. I've come for the certificate.”",
+        "“Certainly,” I answer. “May I see your card first?”",
+        "The boss looks at me. Then he writes in the rule book right away: “If the card is lost, you don't have to see the card.” So today the boss gets a new card, and so do I."
+      ]
+    },
+    {
+      "id": "end_sit",
+      "text": [
+        "ผมเขียนใบรับรองให้มาลี แล้วมาลีก็เขียนใบรับรองให้ผม ไม่มีใครขอดูบัตรใครเลย",
+        "แล้วเราก็ไปที่โต๊ะหนึ่ง มาลีทำบัตรใหม่ให้ผม แล้วก็ทำให้ตัวเองด้วย",
+        "“สามปีแล้วนะคะ” มาลีมองบัตรของตัวเอง “ขอบคุณมากค่ะ”"
+      ],
+      "english": [
+        "I write the certificate for Malee, and Malee writes the certificate for me. Nobody asks to see anybody's card.",
+        "Then we go to Desk One. Malee makes a new card for me, and one for herself too.",
+        "“Three years,” says Malee, looking at her card. “Thank you very much.”"
+      ]
+    },
+    {
+      "id": "end_rule",
+      "text": [
+        "“ฉันไม่มีบัตรค่ะ บัตรหาย ฉันถึงมาขอใบรับรองไงคะ”",
+        "“งั้นผมให้ใบรับรองไม่ได้ครับ ในคู่มือเขียนไว้แบบนี้”",
+        "“คุณทำงานดีมากค่ะ” มาลีบอก “ตอนนี้คุณเข้าใจฉันแล้วใช่ไหมคะ”",
+        "ผมเข้าใจแล้ว แต่วันนี้ผมไม่ได้บัตร มาลีก็ไม่ได้เหมือนกัน"
+      ],
+      "english": [
+        "“I don't have a card. It's lost. That's why I've come for the certificate!”",
+        "“Then I can't give you the certificate. That's what's written in the rule book.”",
+        "“You're very good at this job,” says Malee. “Now you understand me, don't you?”",
+        "I do understand. But I don't get a card today, and neither does Malee."
+      ]
+    },
+    {
+      "id": "end_give",
+      "text": [
+        "ผมไปทำงานใหม่โดยไม่มีบัตร แล้วก็บอกหัวหน้าคนใหม่ว่าบัตรหาย",
+        "“ไม่มีบัตรก็ได้ครับ” เขาบอก",
+        "“จริงเหรอครับ ขอบคุณมากครับ!”",
+        "“แต่ต้องมีใบรับรองที่บอกว่าคุณเป็นใคร ไปขอได้ที่ที่เขาทำบัตรนะครับ อยู่ที่โต๊ะสอง”",
+        "ผมเพิ่งมาจากที่นั่นเอง"
+      ],
+      "english": [
+        "I go to my new job without a card, and tell my new boss that it's lost.",
+        "“It's OK if you don't have a card,” he says.",
+        "“Really? Thank you very much!”",
+        "“But you need a certificate that says who you are. You can get one at the place where they make the cards. It's at Desk Two.”",
+        "And I've only just come from there."
+      ]
+    }
+  ]
+}

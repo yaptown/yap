@@ -1,0 +1,519 @@
+{
+  "language": "spa",
+  "grams": 3000,
+  "choice_grams": 1500,
+  "title": "Dile que estoy bien",
+  "title_english": "Tell Her I'm Fine",
+  "genre": "hospital drama",
+  "names": [
+    "Ernesto",
+    "Pilar"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "enfermera"
+      ],
+      "english": "nurse"
+    },
+    {
+      "forms": [
+        "operar",
+        "operan"
+      ],
+      "english": "to operate"
+    },
+    {
+      "forms": [
+        "carta"
+      ],
+      "english": "letter"
+    },
+    {
+      "forms": [
+        "doctora"
+      ],
+      "english": "doctor (a woman)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "inicio",
+      "text": [
+        "Soy enfermera, y trabajo de noche en el hospital. En la habitación siete está Ernesto. Tiene un problema en el corazón, y mañana a las siete lo van a operar.",
+        "Es peligroso. Ernesto puede morir, y él lo sabe.",
+        "—¿Me puedes ayudar? —me dice—. Mi hija Pilar no sabe que estoy aquí. Siempre hablo con ella por la noche, pero hoy todavía no.",
+        "—¿Y qué puedo hacer yo?",
+        "—¿Puedes hablar tú con ella? Si hablo yo, voy a llorar, y va a saber la verdad. Dile que somos amigos, que estoy en tu casa, y que estoy muy bien."
+      ],
+      "english": [
+        "I'm a nurse, and I work nights at the hospital. In room seven is Ernesto. He has a problem with his heart, and tomorrow at seven they're going to operate on him.",
+        "It's dangerous. Ernesto could die, and he knows it.",
+        "“Can you help me?” he says to me. “My daughter Pilar doesn't know that I'm here. I always talk to her at night, but today I haven't yet.”",
+        "“And what can I do?”",
+        "“Can you talk to her? If I talk, I'm going to cry, and she's going to know the truth. Tell her that we're friends, that I'm at your house, and that I'm very well.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask why he doesn't want to tell the truth.",
+          "answers": [
+            "¿Por qué no quiere decir la verdad?",
+            "¿Y por qué no quiere decir la verdad?"
+          ],
+          "to": "porque"
+        },
+        {
+          "english": "Say that you can't, because it isn't true.",
+          "answers": [
+            "No puedo decir eso. No es verdad.",
+            "No puedo, porque no es verdad."
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "porque",
+      "text": [
+        "—Porque mañana a las diez tiene que hacer el examen más importante de su vida —dice Ernesto—. Quiere ser doctora desde que era una niña. Si sabe que me van a operar, va a quedarse aquí conmigo, y no va a hacer el examen.",
+        "—Pero usted puede morir —le digo—. ¿No debería saberlo ella?",
+        "—Primero el examen —dice Ernesto—. Después, la verdad."
+      ],
+      "english": [
+        "“Because tomorrow at ten she has to take the most important exam of her life,” says Ernesto. “She has wanted to be a doctor since she was a little girl. If she knows that they're going to operate on me, she's going to stay here with me, and she isn't going to take the exam.”",
+        "“But you could die,” I tell him. “Shouldn't she know?”",
+        "“First the exam,” says Ernesto. “Afterwards, the truth.”"
+      ],
+      "choices": [
+        {
+          "english": "Agree to talk to his daughter.",
+          "answers": [
+            "Está bien, voy a hablar con Pilar.",
+            "Sí, voy a hablar con ella."
+          ],
+          "to": "llamar"
+        },
+        {
+          "english": "Tell him that he has to talk to her himself.",
+          "answers": [
+            "Usted tiene que hablar con ella.",
+            "Tiene que hablar usted con Pilar."
+          ],
+          "to": "el"
+        },
+        {
+          "english": "Ask him if he wants to write a letter.",
+          "answers": [
+            "¿Quiere escribir una carta?",
+            "¿Le quiere escribir una carta?"
+          ],
+          "to": "carta"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "—Por favor, escúchame —dice Ernesto—. Mañana a las diez, Pilar tiene que hacer el examen más importante de su vida. Quiere ser doctora desde que era una niña. Si sabe que me van a operar, va a quedarse aquí conmigo, y no va a hacer el examen.",
+        "Ahora lo entiendo mejor. Pero creo que Pilar también debería saber la verdad. Mañana puede ser demasiado tarde."
+      ],
+      "english": [
+        "“Please, listen to me,” says Ernesto. “Tomorrow at ten, Pilar has to take the most important exam of her life. She has wanted to be a doctor since she was a little girl. If she knows that they're going to operate on me, she's going to stay here with me, and she isn't going to take the exam.”",
+        "Now I understand him better. But I think that Pilar should know the truth too. Tomorrow could be too late."
+      ],
+      "choices": [
+        {
+          "english": "Agree to talk to his daughter.",
+          "answers": [
+            "Está bien, voy a hablar con Pilar.",
+            "Sí, voy a hablar con ella."
+          ],
+          "to": "llamar"
+        },
+        {
+          "english": "Tell him that he has to talk to her himself.",
+          "answers": [
+            "Usted tiene que hablar con ella.",
+            "Tiene que hablar usted con Pilar."
+          ],
+          "to": "el"
+        },
+        {
+          "english": "Ask him if he wants to write a letter.",
+          "answers": [
+            "¿Quiere escribir una carta?",
+            "¿Le quiere escribir una carta?"
+          ],
+          "to": "carta"
+        }
+      ]
+    },
+    {
+      "id": "llamar",
+      "text": [
+        "Hablo con Pilar por teléfono. Ernesto escucha desde la cama.",
+        "—Hola, Pilar. Tu padre y yo somos amigos. Hoy está en mi casa, y está muy bien.",
+        "—¿Y por qué no habla él conmigo? —dice Pilar—. Siempre hablamos por la noche.",
+        "No sé qué decir. Ernesto tampoco dice nada.",
+        "—La verdad, por favor —dice Pilar—. ¿Mi padre está bien?"
+      ],
+      "english": [
+        "I talk to Pilar on the telephone. Ernesto listens from the bed.",
+        "“Hello, Pilar. Your father and I are friends. Today he's at my house, and he's very well.”",
+        "“And why doesn't he talk to me?” says Pilar. “We always talk at night.”",
+        "I don't know what to say. Ernesto doesn't say anything either.",
+        "“The truth, please,” says Pilar. “Is my father all right?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: her father isn't well.",
+          "answers": [
+            "No, tu padre no está bien.",
+            "No, no está bien."
+          ],
+          "to": "verdad"
+        },
+        {
+          "english": "Tell her again that he's fine.",
+          "answers": [
+            "Sí, tu padre está muy bien.",
+            "Sí, está muy bien."
+          ],
+          "to": "mentira"
+        }
+      ]
+    },
+    {
+      "id": "el",
+      "text": [
+        "—No puedo —dice Ernesto—. Tengo miedo, y ella lo va a saber enseguida.",
+        "Un minuto después, suena el teléfono de Ernesto. Es Pilar.",
+        "—¿Puedes hablar tú? —me dice—. Por favor. Sólo tienes que decir que estoy bien."
+      ],
+      "english": [
+        "“I can't,” says Ernesto. “I'm scared, and she's going to know it right away.”",
+        "A minute later, Ernesto's telephone rings. It's Pilar.",
+        "“Can you talk?” he says to me. “Please. You only have to say that I'm fine.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no: he has to talk to her.",
+          "answers": [
+            "No, usted tiene que hablar con ella.",
+            "No. Tiene que hablar usted."
+          ],
+          "to": "habla"
+        },
+        {
+          "english": "Take the phone and tell Pilar that her father is fine.",
+          "answers": [
+            "Hola, Pilar. Tu padre está muy bien.",
+            "Tu padre está muy bien."
+          ],
+          "to": "mentira"
+        }
+      ]
+    },
+    {
+      "id": "carta",
+      "text": [
+        "A Ernesto le gusta la idea, y empieza a escribir. Una hora después, puedo leer la carta:",
+        "«Pilar: Estoy en el hospital. Tengo un problema en el corazón, y me tienen que operar. No te lo dije antes por el examen. Te quiero mucho. Papá».",
+        "—La carta es para mañana —me dice Ernesto—. Quiero que ella haga primero el examen."
+      ],
+      "english": [
+        "Ernesto likes the idea, and he starts to write. An hour later, I can read the letter:",
+        "“Pilar: I'm in the hospital. I have a problem with my heart, and they have to operate on me. I didn't tell you before because of the exam. I love you very much. Dad.”",
+        "“The letter is for tomorrow,” Ernesto tells me. “I want her to take the exam first.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Pilar has to know the truth today.",
+          "answers": [
+            "Pilar tiene que saber la verdad hoy.",
+            "No, Pilar tiene que saber la verdad hoy."
+          ],
+          "to": "habla"
+        },
+        {
+          "english": "Agree to wait until tomorrow.",
+          "answers": [
+            "Está bien, voy a esperar hasta mañana.",
+            "Voy a esperar hasta mañana."
+          ],
+          "to": "manana"
+        }
+      ]
+    },
+    {
+      "id": "verdad",
+      "text": [
+        "—Está en el hospital —le digo—. Tiene un problema en el corazón, y mañana a las siete lo van a operar.",
+        "—¡Voy para allá! —dice Pilar.",
+        "—¿Por qué le dijiste que estoy aquí? —me dice Ernesto.",
+        "—Lo siento —le digo—. Es su hija, y quería saber la verdad.",
+        "Una hora después, Pilar entra corriendo. Ernesto la ve y empieza a llorar, pero está feliz.",
+        "—Es mejor así —me dice—. Gracias.",
+        "Más tarde, cuando Ernesto está durmiendo, Pilar habla conmigo.",
+        "—El examen es mañana a las diez —me dice—. ¿Qué hago?"
+      ],
+      "english": [
+        "“He's in the hospital,” I tell her. “He has a problem with his heart, and tomorrow at seven they're going to operate on him.”",
+        "“I'm on my way!” says Pilar.",
+        "“Why did you tell her that I'm here?” Ernesto says to me.",
+        "“I'm sorry,” I tell him. “She's your daughter, and she wanted to know the truth.”",
+        "An hour later, Pilar comes running in. Ernesto sees her and starts to cry, but he's happy.",
+        "“It's better this way,” he tells me. “Thank you.”",
+        "Later, when Ernesto is sleeping, Pilar talks to me.",
+        "“The exam is tomorrow at ten,” she tells me. “What do I do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she has to take the exam.",
+          "answers": [
+            "Tienes que hacer el examen.",
+            "Debes hacer el examen."
+          ],
+          "to": "va"
+        },
+        {
+          "english": "Tell her to stay with her father.",
+          "answers": [
+            "Quédate aquí con tu padre.",
+            "Quédate aquí con él."
+          ],
+          "to": "queda"
+        }
+      ]
+    },
+    {
+      "id": "habla",
+      "text": [
+        "Ernesto piensa un momento.",
+        "—Tienes razón —me dice—. Quiero verla esta noche.",
+        "Luego habla con su hija por teléfono.",
+        "—Pilar, estoy en el hospital. Tengo un problema en el corazón, y mañana a las siete me van a operar. No te lo quería decir por el examen.",
+        "—¡Papá! ¡Voy para allá!",
+        "Una hora después, Pilar entra corriendo. Ernesto la ve y empieza a llorar, pero está feliz.",
+        "Más tarde, cuando Ernesto está durmiendo, Pilar habla conmigo.",
+        "—El examen es mañana a las diez —me dice—. ¿Qué hago?"
+      ],
+      "english": [
+        "Ernesto thinks for a moment.",
+        "“You're right,” he tells me. “I want to see her tonight.”",
+        "Then he talks to his daughter on the telephone.",
+        "“Pilar, I'm in the hospital. I have a problem with my heart, and tomorrow at seven they're going to operate on me. I didn't want to tell you because of the exam.”",
+        "“Dad! I'm on my way!”",
+        "An hour later, Pilar comes running in. Ernesto sees her and starts to cry, but he's happy.",
+        "Later, when Ernesto is sleeping, Pilar talks to me.",
+        "“The exam is tomorrow at ten,” she tells me. “What do I do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she has to take the exam.",
+          "answers": [
+            "Tienes que hacer el examen.",
+            "Debes hacer el examen."
+          ],
+          "to": "va"
+        },
+        {
+          "english": "Tell her to stay with her father.",
+          "answers": [
+            "Quédate aquí con tu padre.",
+            "Quédate aquí con él."
+          ],
+          "to": "queda"
+        }
+      ]
+    },
+    {
+      "id": "mentira",
+      "text": [
+        "Le digo a Pilar que su padre y yo somos amigos, y que está durmiendo en mi casa. Ella piensa que es verdad.",
+        "—Está bien —me dice—. Dile que lo quiero mucho.",
+        "Se lo digo a Ernesto, y él empieza a llorar.",
+        "Ernesto no puede dormir en toda la noche. A las seis voy a verlo. Lo van a operar dentro de una hora.",
+        "—Ahora tengo miedo —me dice—. Quiero ver a mi hija. ¿Qué hago?"
+      ],
+      "english": [
+        "I tell Pilar that her father and I are friends, and that he's sleeping at my house. She thinks it's true.",
+        "“All right,” she says to me. “Tell him that I love him very much.”",
+        "I tell Ernesto, and he starts to cry.",
+        "Ernesto can't sleep all night. At six I go to see him. They're going to operate on him in an hour.",
+        "“Now I'm scared,” he tells me. “I want to see my daughter. What do I do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he has to call her now.",
+          "answers": [
+            "Tiene que llamar a Pilar ahora.",
+            "Usted tiene que hablar con ella ahora mismo."
+          ],
+          "to": "siete"
+        },
+        {
+          "english": "Tell him that first she has to take the exam.",
+          "answers": [
+            "Primero ella tiene que hacer el examen.",
+            "Pilar tiene que hacer el examen primero."
+          ],
+          "to": "tarde"
+        }
+      ]
+    },
+    {
+      "id": "manana",
+      "text": [
+        "Ernesto duerme un poco. A las seis de la mañana, suena el teléfono. Es Pilar. Ernesto no quiere llorar delante de ella, así que hablo yo.",
+        "—¿Quién es usted? —me dice—. ¿Dónde está mi padre? Anoche no me llamó, y no pude dormir.",
+        "Lo van a operar dentro de una hora."
+      ],
+      "english": [
+        "Ernesto sleeps a little. At six in the morning, the telephone rings. It's Pilar. Ernesto doesn't want to cry in front of her, so I talk.",
+        "“Who are you?” she says to me. “Where is my father? He didn't call me last night, and I couldn't sleep.”",
+        "They're going to operate on him in an hour."
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: her father isn't well.",
+          "answers": [
+            "Tu padre no está bien.",
+            "Tu padre no está muy bien."
+          ],
+          "to": "siete2"
+        },
+        {
+          "english": "Tell her that he's fine, and that she has to take the exam.",
+          "answers": [
+            "Tu padre está bien. Tienes que hacer el examen.",
+            "Está bien. Tienes que hacer el examen."
+          ],
+          "to": "leer"
+        }
+      ]
+    },
+    {
+      "id": "va",
+      "text": [
+        "Pilar se queda con su padre toda la noche. A las siete, el médico viene por él.",
+        "—Ve a hacer el examen, hija —le dice Ernesto—. Nos vemos después.",
+        "Yo ya puedo ir a casa, pero me siento a esperar. A las diez, el médico me dice que todo salió bien.",
+        "Por la tarde, Pilar entra corriendo.",
+        "—¿Cómo está mi padre?",
+        "—Muy bien —le digo—. ¿Y el examen?",
+        "—¡Muy bien también!",
+        "Ernesto abre los ojos, y lo primero que ve es a su hija."
+      ],
+      "english": [
+        "Pilar stays with her father all night. At seven, the doctor comes to get him.",
+        "“Go and take the exam, daughter,” Ernesto tells her. “See you afterwards.”",
+        "I can go home now, but I sit down to wait. At ten, the doctor tells me that everything went well.",
+        "In the afternoon, Pilar comes running in.",
+        "“How is my father?”",
+        "“Very well,” I tell her. “And the exam?”",
+        "“Very well too!”",
+        "Ernesto opens his eyes, and the first thing he sees is his daughter."
+      ]
+    },
+    {
+      "id": "queda",
+      "text": [
+        "Pilar se queda con su padre toda la noche. A las siete, el médico viene por él. A las diez, Pilar todavía está en el hospital, esperando. No va a hacer el examen.",
+        "Por fin, el médico nos dice que todo salió bien. Ernesto abre los ojos y ve a su hija.",
+        "—¿Y el examen? —le dice.",
+        "—Puedo hacerlo el año que viene —dice Pilar—. Hoy quería estar contigo.",
+        "Ernesto está un poco triste por el examen. Pero también está muy feliz, porque su hija está con él."
+      ],
+      "english": [
+        "Pilar stays with her father all night. At seven, the doctor comes to get him. At ten, Pilar is still in the hospital, waiting. She isn't going to take the exam.",
+        "At last, the doctor tells us that everything went well. Ernesto opens his eyes and sees his daughter.",
+        "“And the exam?” he says to her.",
+        "“I can take it next year,” says Pilar. “Today I wanted to be with you.”",
+        "Ernesto is a little sad about the exam. But he's also very happy, because his daughter is with him."
+      ]
+    },
+    {
+      "id": "siete",
+      "text": [
+        "Ernesto habla con su hija por teléfono y le dice la verdad. Ella sale de casa enseguida, pero vive lejos, y sólo puede estar cinco minutos con su padre.",
+        "—¿Por qué no querías decirme la verdad? —le dice.",
+        "—Por el examen. Lo siento, hija.",
+        "El médico viene a buscar a Ernesto, y Pilar se va a hacer el examen. Quiere hacerlo bien, pero sólo piensa en su padre.",
+        "Todo sale bien, y por la tarde están juntos otra vez.",
+        "—No sé si me salió bien el examen —dice Pilar—. Pero antes estuve contigo, y eso es lo más importante."
+      ],
+      "english": [
+        "Ernesto talks to his daughter on the telephone and tells her the truth. She leaves home right away, but she lives far away, and she can only be with her father for five minutes.",
+        "“Why didn't you want to tell me the truth?” she says to him.",
+        "“Because of the exam. I'm sorry, daughter.”",
+        "The doctor comes to get Ernesto, and Pilar goes off to take the exam. She wants to do it well, but she only thinks about her father.",
+        "Everything goes well, and in the afternoon they're together again.",
+        "“I don't know if the exam went well for me,” says Pilar. “But before that I was with you, and that's the most important thing.”"
+      ]
+    },
+    {
+      "id": "siete2",
+      "text": [
+        "Le digo a Pilar dónde está su padre, y que lo van a operar. Ella sale de casa enseguida, pero vive lejos, y sólo puede estar cinco minutos con su padre.",
+        "La carta está en la mesa. Pilar la lee y empieza a llorar.",
+        "—Papá, siempre puedes decirme la verdad —le dice.",
+        "—Lo siento, hija.",
+        "El médico viene a buscar a Ernesto, y Pilar se va a hacer el examen. Quiere hacerlo bien, pero sólo piensa en su padre.",
+        "Todo sale bien, y por la tarde están juntos otra vez.",
+        "—No sé si me salió bien el examen —dice Pilar—. Pero antes estuve contigo, y eso es lo más importante."
+      ],
+      "english": [
+        "I tell Pilar where her father is, and that they're going to operate on him. She leaves home right away, but she lives far away, and she can only be with her father for five minutes.",
+        "The letter is on the table. Pilar reads it and starts to cry.",
+        "“Dad, you can always tell me the truth,” she says to him.",
+        "“I'm sorry, daughter.”",
+        "The doctor comes to get Ernesto, and Pilar goes off to take the exam. She wants to do it well, but she only thinks about her father.",
+        "Everything goes well, and in the afternoon they're together again.",
+        "“I don't know if the exam went well for me,” says Pilar. “But before that I was with you, and that's the most important thing.”"
+      ]
+    },
+    {
+      "id": "tarde",
+      "text": [
+        "A las siete operan a Ernesto, y todo sale bien. A las diez, Pilar hace el examen.",
+        "Por la tarde, Ernesto habla con su hija por teléfono y le dice la verdad. Una hora después, ella entra en la habitación.",
+        "—¡Papá, podrías haber muerto! —le dice—. ¡Y yo estaba haciendo el examen! ¡No sabía nada!",
+        "—Sólo te quería ayudar —dice Ernesto.",
+        "Yo todavía estoy en el hospital, porque quería ver a Ernesto antes de ir a casa.",
+        "—Yo soy la mujer que te dijo por teléfono que todo estaba bien —le digo a Pilar—. Lo siento mucho.",
+        "Ella no me quiere hablar, y lo entiendo. Yo sabía la verdad, y no se la dije."
+      ],
+      "english": [
+        "At seven they operate on Ernesto, and everything goes well. At ten, Pilar takes the exam.",
+        "In the afternoon, Ernesto talks to his daughter on the telephone and tells her the truth. An hour later, she comes into the room.",
+        "“Dad, you could have died!” she says to him. “And I was taking the exam! I didn't know anything!”",
+        "“I only wanted to help you,” says Ernesto.",
+        "I'm still at the hospital, because I wanted to see Ernesto before going home.",
+        "“I'm the woman who told you on the telephone that everything was fine,” I tell Pilar. “I'm very sorry.”",
+        "She doesn't want to talk to me, and I understand. I knew the truth, and I didn't tell her."
+      ]
+    },
+    {
+      "id": "leer",
+      "text": [
+        "Le digo a Pilar que somos amigos, y que su padre está durmiendo en mi casa. Ella todavía tiene miedo, pero va a hacer el examen.",
+        "A las siete operan a Ernesto, y todo sale bien.",
+        "Por la tarde, Ernesto habla con su hija y le dice que está en el hospital. Una hora después, ella entra en la habitación. La carta está en la mesa, y Pilar la lee dos veces.",
+        "—El examen me salió mal —dice Pilar—. No pude dormir, y sólo podía pensar en ti.",
+        "—Lo siento mucho —dice Ernesto—. Yo sólo te quería ayudar.",
+        "—Ya lo sé, papá. Pero la próxima vez, dime la verdad.",
+        "Pilar puede hacer el examen otra vez el año que viene. Hoy se queda con su padre."
+      ],
+      "english": [
+        "I tell Pilar that we're friends, and that her father is sleeping at my house. She's still scared, but she goes to take the exam.",
+        "At seven they operate on Ernesto, and everything goes well.",
+        "In the afternoon, Ernesto talks to his daughter and tells her that he's in the hospital. An hour later, she comes into the room. The letter is on the table, and Pilar reads it twice.",
+        "“The exam went badly for me,” says Pilar. “I couldn't sleep, and I could only think about you.”",
+        "“I'm very sorry,” says Ernesto. “I only wanted to help you.”",
+        "“I know, Dad. But next time, tell me the truth.”",
+        "Pilar can take the exam again next year. Today she stays with her father."
+      ]
+    }
+  ]
+}

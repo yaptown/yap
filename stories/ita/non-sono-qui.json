@@ -1,0 +1,317 @@
+{
+  "language": "ita",
+  "grams": 100,
+  "choice_grams": 100,
+  "title": "Non sono qui!",
+  "title_english": "I'm Not Here!",
+  "genre": "play",
+  "names": [
+    "Viola"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "la mia sorellina"
+      ],
+      "english": "my little sister"
+    },
+    {
+      "forms": [
+        "nascondino"
+      ],
+      "english": "hide-and-seek"
+    },
+    {
+      "forms": [
+        "dove",
+        "dov'è"
+      ],
+      "english": "where"
+    },
+    {
+      "forms": [
+        "armadio",
+        "nell'armadio"
+      ],
+      "english": "wardrobe"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Oggi sono a casa con Viola, la mia sorellina.",
+        "«Nascondino! Nascondino!»",
+        "E ora dov'è Viola? È nell'armadio.",
+        "«Non sono qui!»"
+      ],
+      "english": [
+        "Today I'm at home with Viola, my little sister.",
+        "“Hide-and-seek! Hide-and-seek!”",
+        "And now where is Viola? She's in the wardrobe.",
+        "“I'm not here!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask where Viola is.",
+          "answers": [
+            "Dov'è Viola?",
+            "E dov'è Viola?",
+            "Ma dov'è Viola?"
+          ],
+          "to": "where"
+        },
+        {
+          "english": "Tell her that she's in the wardrobe.",
+          "answers": [
+            "Sei nell'armadio.",
+            "Viola, sei nell'armadio.",
+            "Tu sei nell'armadio."
+          ],
+          "to": "told"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "text": [
+        "«Viola non è qui! E non è nell'armadio!»"
+      ],
+      "english": [
+        "“Viola isn't here! And she isn't in the wardrobe!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask if it's just a wardrobe.",
+          "answers": [
+            "È solo un armadio?",
+            "Questo è solo un armadio?",
+            "Ma è solo un armadio?"
+          ],
+          "to": "wardrobe"
+        },
+        {
+          "english": "Tell her that Viola isn't home.",
+          "answers": [
+            "Viola non è a casa."
+          ],
+          "to": "nothome"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "«Non è vero! Nell'armadio non ci sono!»"
+      ],
+      "english": [
+        "“That's not true! I'm not in the wardrobe!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask if it's just a wardrobe.",
+          "answers": [
+            "È solo un armadio?",
+            "Questo è solo un armadio?",
+            "Ma è solo un armadio?"
+          ],
+          "to": "wardrobe"
+        },
+        {
+          "english": "Tell her it's true, she isn't there.",
+          "answers": [
+            "È vero, non ci sei.",
+            "Sì, è vero, non ci sei."
+          ],
+          "to": "agree"
+        }
+      ]
+    },
+    {
+      "id": "wardrobe",
+      "text": [
+        "«Sì! Sono solo un armadio!»",
+        "«Tu sei un armadio?»",
+        "«Sì, io sono un armadio. E Viola non è qui»."
+      ],
+      "english": [
+        "“Yes! I'm just a wardrobe!”",
+        "“You're a wardrobe?”",
+        "“Yes, I'm a wardrobe. And Viola isn't here.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask the wardrobe where Viola is.",
+          "answers": [
+            "Armadio, dov'è Viola?",
+            "E dov'è Viola, armadio?"
+          ],
+          "to": "asks"
+        },
+        {
+          "english": "Tell her that she's Viola.",
+          "answers": [
+            "Tu sei Viola.",
+            "Sei Viola."
+          ],
+          "to": "caught"
+        }
+      ]
+    },
+    {
+      "id": "asks",
+      "text": [
+        "«Io non so niente! Sono un armadio!»"
+      ],
+      "english": [
+        "“I don't know anything! I'm a wardrobe!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Viola that you don't know where she is.",
+          "answers": [
+            "Non so dove sei.",
+            "Viola, non so dove sei.",
+            "Non so dove sei, Viola."
+          ],
+          "to": "wins"
+        },
+        {
+          "english": "Say: no hide-and-seek.",
+          "answers": [
+            "Niente nascondino.",
+            "Niente nascondino, Viola."
+          ],
+          "to": "more"
+        }
+      ]
+    },
+    {
+      "id": "nothome",
+      "text": [
+        "«Sì che sono a casa!»",
+        "«E dove sei?»",
+        "«Qui, nell'armadio!»"
+      ],
+      "english": [
+        "“Yes, I am home!”",
+        "“And where are you?”",
+        "“Here, in the wardrobe!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it isn't true.",
+          "answers": [
+            "Non è vero.",
+            "Non è vero, Viola."
+          ],
+          "to": "proof"
+        },
+        {
+          "english": "Tell her that she's in the wardrobe.",
+          "answers": [
+            "Viola, sei nell'armadio.",
+            "Sei nell'armadio.",
+            "Tu sei nell'armadio."
+          ],
+          "to": "told2"
+        }
+      ]
+    },
+    {
+      "id": "agree",
+      "text": [
+        "«E se non ci sono, niente nascondino?»",
+        "«Niente nascondino».",
+        "«Ma io ci sono! Sono qui, nell'armadio!»"
+      ],
+      "english": [
+        "“And if I'm not here, no hide-and-seek?”",
+        "“No hide-and-seek.”",
+        "“But I am here! I'm here, in the wardrobe!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it isn't true.",
+          "answers": [
+            "Non è vero.",
+            "Non è vero, Viola."
+          ],
+          "to": "proof"
+        },
+        {
+          "english": "Tell her that she's in the wardrobe.",
+          "answers": [
+            "Viola, sei nell'armadio.",
+            "Sei nell'armadio.",
+            "Tu sei nell'armadio."
+          ],
+          "to": "told2"
+        }
+      ]
+    },
+    {
+      "id": "caught",
+      "text": [
+        "«Sì, sono Viola. Ma adesso tu nell'armadio!»",
+        "E così ora nell'armadio ci sono io. Ora sono un armadio!"
+      ],
+      "english": [
+        "“Yes, I'm Viola. But now you in the wardrobe!”",
+        "And so now I'm the one in the wardrobe. Now I'm a wardrobe!"
+      ]
+    },
+    {
+      "id": "told2",
+      "text": [
+        "«Ma come? Io non ho detto niente!»",
+        "Non è vero. Ma ora Viola non è nell'armadio: è qui.",
+        "«Non è vero! Non sono nell'armadio!»",
+        "Ora sì, è vero."
+      ],
+      "english": [
+        "“What? I didn't say anything!”",
+        "That isn't true. But now Viola isn't in the wardrobe: she's here.",
+        "“That's not true! I'm not in the wardrobe!”",
+        "Now, yes, it's true."
+      ]
+    },
+    {
+      "id": "proof",
+      "text": [
+        "«Sì che è vero! Sono qui! Sono io!»",
+        "È vero, è qui. Ma adesso non è nell'armadio!"
+      ],
+      "english": [
+        "“Yes, it is! I'm here! It's me!”",
+        "It's true, she's here. But now she isn't in the wardrobe!"
+      ]
+    },
+    {
+      "id": "wins",
+      "text": [
+        "«Sono qui! Sono io!»",
+        "«Viola? Ma tu non sei un armadio?»",
+        "«Ora non sono un armadio! Ora sono Viola!»"
+      ],
+      "english": [
+        "“I'm here! It's me!”",
+        "“Viola? But aren't you a wardrobe?”",
+        "“I'm not a wardrobe now! Now I'm Viola!”"
+      ]
+    },
+    {
+      "id": "more",
+      "text": [
+        "«Ma sono io! Sono Viola! Nascondino, per favore!»",
+        "«Sì, Viola. Nascondino».",
+        "E ora dov'è Viola? È nell'armadio, come sempre."
+      ],
+      "english": [
+        "“But it's me! I'm Viola! Hide-and-seek, please!”",
+        "“Yes, Viola. Hide-and-seek.”",
+        "And now where is Viola? In the wardrobe, as always."
+      ]
+    }
+  ]
+}

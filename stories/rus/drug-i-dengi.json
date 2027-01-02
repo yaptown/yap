@@ -1,0 +1,560 @@
+{
+  "language": "rus",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "Мой друг",
+  "title_english": "My Friend",
+  "genre": "drama",
+  "names": [
+    "Костя",
+    "Костей",
+    "Кости",
+    "Косте",
+    "Рита",
+    "Рите",
+    "Риты"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "друг",
+        "друга"
+      ],
+      "english": "friend"
+    },
+    {
+      "forms": [
+        "вернул",
+        "верну"
+      ],
+      "english": "gave back"
+    },
+    {
+      "forms": [
+        "казино"
+      ],
+      "english": "casino"
+    },
+    {
+      "forms": [
+        "проиграл"
+      ],
+      "english": "lost (when gambling or playing)"
+    },
+    {
+      "forms": [
+        "будут"
+      ],
+      "english": "will be"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Костя — мой друг. Дома у него дети и Рита, их мать.",
+        "Раньше он уже говорил мне: «Мне нужно много денег для детей». И я сказал: «Конечно, вот деньги». Но он их ещё не вернул.",
+        "Сегодня мы с Костей на улице, и он говорит:",
+        "— Мне опять нужно немного денег. Завтра я тебе всё верну!"
+      ],
+      "english": [
+        "Kostya is my friend. At home he has his children and Rita, their mother.",
+        "He has already told me before, “I need a lot of money for the children.” And I said, “Of course, here's the money.” But he hasn't given it back yet.",
+        "Today Kostya and I are out on the street, and he says:",
+        "“I need a little money again. I'll give it all back to you tomorrow!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him what he needs the money for.",
+          "answers": [
+            "Зачем тебе деньги?",
+            "А зачем тебе деньги?",
+            "Зачем тебе эти деньги?",
+            "Для чего тебе деньги?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him that he still hasn't given back your money.",
+          "answers": [
+            "Ты ещё не вернул мне деньги.",
+            "Но ты ещё не вернул мне деньги.",
+            "Ты ещё не вернул деньги.",
+            "Ты мне ещё не вернул деньги."
+          ],
+          "to": "owed"
+        },
+        {
+          "english": "Ask him how much he needs.",
+          "answers": [
+            "Сколько тебе нужно?",
+            "А сколько тебе нужно?",
+            "Сколько тебе надо?",
+            "Сколько денег тебе нужно?"
+          ],
+          "to": "howmuch"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "— Для детей, — говорит Костя. — Им много чего нужно.",
+        "— Ты и раньше говорил, что это для детей.",
+        "— Да… Говорил.",
+        "Что-то тут не так."
+      ],
+      "english": [
+        "“For the children,” says Kostya. “There's a lot they need.”",
+        "“You said it was for the children before, too.”",
+        "“Yes… I did.”",
+        "Something isn't right here."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that this isn't for the children.",
+          "answers": [
+            "Это не для детей.",
+            "Нет, это не для детей.",
+            "Деньги не для детей.",
+            "Я думаю, это не для детей."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Say OK and give him the money.",
+          "answers": [
+            "Хорошо, вот деньги.",
+            "Хорошо. Вот деньги.",
+            "Вот деньги.",
+            "Ладно, вот деньги."
+          ],
+          "to": "gave"
+        }
+      ]
+    },
+    {
+      "id": "owed",
+      "text": [
+        "— Да, не вернул, — говорит Костя. — Но скоро я верну всё! Просто для детей опять много чего нужно.",
+        "Он и раньше так говорил. Что-то тут не так."
+      ],
+      "english": [
+        "“No, I haven't,” says Kostya. “But I'll give it all back soon! It's just that the children need a lot of things again.”",
+        "He said that before, too. Something isn't right here."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that this isn't for the children.",
+          "answers": [
+            "Это не для детей.",
+            "Нет, это не для детей.",
+            "Деньги не для детей.",
+            "Я думаю, это не для детей."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Say OK and give him the money.",
+          "answers": [
+            "Хорошо, вот деньги.",
+            "Хорошо. Вот деньги.",
+            "Вот деньги.",
+            "Ладно, вот деньги."
+          ],
+          "to": "gave"
+        }
+      ]
+    },
+    {
+      "id": "howmuch",
+      "text": [
+        "— Ну… Много, — говорит Костя. — Для детей мне нужно всё, что у тебя есть.",
+        "Но он говорил: «Немного»!"
+      ],
+      "english": [
+        "“Well… A lot,” says Kostya. “For the children, I need everything you have.”",
+        "But he said, “A little”!"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he needs so much.",
+          "answers": [
+            "Зачем так много?",
+            "Зачем тебе так много?",
+            "А зачем так много?",
+            "Почему так много?"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Say OK and give him the money.",
+          "answers": [
+            "Хорошо, вот деньги.",
+            "Хорошо. Вот деньги.",
+            "Вот деньги.",
+            "Ладно, вот деньги."
+          ],
+          "to": "gave"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "— Ладно, — говорит Костя. — Это не для детей. Это чтобы играть в казино. И раньше тоже. Всё, что у меня было, я проиграл.",
+        "А потом он говорит:",
+        "— Но сегодня будет не так! Сегодня я точно всё верну!"
+      ],
+      "english": [
+        "“All right,” says Kostya. “It isn't for the children. It's to play at the casino. And it was before, too. I've lost everything I had.”",
+        "And then he says:",
+        "“But today it won't be like that! Today I'll definitely give it all back!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, there won't be any money.",
+          "answers": [
+            "Нет, денег не будет.",
+            "Нет. Денег не будет.",
+            "Денег не будет."
+          ],
+          "to": "no"
+        },
+        {
+          "english": "Ask him if he has told Rita this.",
+          "answers": [
+            "Ты сказал это Рите?",
+            "А Рите ты это сказал?",
+            "Ты сказал об этом Рите?",
+            "Рите ты сказал?"
+          ],
+          "to": "rita"
+        },
+        {
+          "english": "Say OK and give him the money.",
+          "answers": [
+            "Хорошо, вот деньги.",
+            "Хорошо. Вот деньги.",
+            "Вот деньги.",
+            "Ладно, вот деньги."
+          ],
+          "to": "after"
+        }
+      ]
+    },
+    {
+      "id": "gave",
+      "text": [
+        "— Спасибо! Вот это друг! — говорит Костя. — А теперь мне надо домой.",
+        "Но куда это он? Его дом не там! Там казино."
+      ],
+      "english": [
+        "“Thank you! Now that's a friend!” says Kostya. “And now I have to go home.”",
+        "But where's he going? His home isn't that way! The casino is that way."
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he's going to the casino.",
+          "answers": [
+            "Ты в казино?",
+            "Костя, ты в казино?",
+            "Ты сейчас в казино?"
+          ],
+          "to": "caught"
+        },
+        {
+          "english": "Say, “See you tomorrow!”",
+          "answers": [
+            "До завтра!",
+            "До завтра, Костя!",
+            "Ну, до завтра!"
+          ],
+          "to": "afterfirst"
+        }
+      ]
+    },
+    {
+      "id": "caught",
+      "text": [
+        "— Да, — говорит Костя. — Это не для детей. И раньше это было не для детей. Всё, что у меня было, я проиграл в казино.",
+        "А потом он говорит:",
+        "— Вот деньги. Если они будут у меня, я пойду в казино. Лучше, если они будут у тебя.",
+        "И деньги опять у меня.",
+        "— Что мне теперь делать? — говорит он. — Каждый день я говорю: «Больше не буду». А потом я опять в казино."
+      ],
+      "english": [
+        "“Yes,” says Kostya. “It isn't for the children. And before, it wasn't for the children either. I've lost everything I had at the casino.”",
+        "And then he says:",
+        "“Here's the money. If I have it, I'll go to the casino. It's better if you have it.”",
+        "And I have the money again.",
+        "“What do I do now?” he says. “Every day I say, ‘I won't do it again.’ And then I'm at the casino again.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Rita needs to be told.",
+          "answers": [
+            "Надо сказать Рите.",
+            "Нужно сказать Рите.",
+            "Тебе надо сказать Рите.",
+            "Ты должен сказать Рите."
+          ],
+          "to": "rita"
+        },
+        {
+          "english": "Tell him that the two of you can tell Rita together.",
+          "answers": [
+            "Мы можем сказать Рите вместе.",
+            "Мы можем вместе сказать Рите.",
+            "Мы можем сказать ей вместе."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "— Но ты же мой друг! — говорит Костя. — Что мне теперь делать? Каждый день я говорю: «Больше не буду». А потом я опять в казино."
+      ],
+      "english": [
+        "“But you're my friend!” says Kostya. “What do I do now? Every day I say, ‘I won't do it again.’ And then I'm at the casino again.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Rita needs to be told.",
+          "answers": [
+            "Надо сказать Рите.",
+            "Нужно сказать Рите.",
+            "Тебе надо сказать Рите.",
+            "Ты должен сказать Рите."
+          ],
+          "to": "rita"
+        },
+        {
+          "english": "Tell him that the two of you can tell Rita together.",
+          "answers": [
+            "Мы можем сказать Рите вместе.",
+            "Мы можем вместе сказать Рите.",
+            "Мы можем сказать ей вместе."
+          ],
+          "to": "home"
+        },
+        {
+          "english": "Tell him that he's not your friend any more.",
+          "answers": [
+            "Ты мне больше не друг.",
+            "Ты больше мне не друг.",
+            "Ты больше не мой друг."
+          ],
+          "to": "end"
+        }
+      ]
+    },
+    {
+      "id": "rita",
+      "text": [
+        "— Я ничего не сказал Рите, — говорит Костя. — Сейчас она меня любит. А что будет, если ей сказать?"
+      ],
+      "english": [
+        "“I haven't told Rita anything,” says Kostya. “Right now she loves me. And what will happen if I tell her?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you'll go home with him.",
+          "answers": [
+            "Я пойду домой с тобой.",
+            "Я пойду с тобой домой.",
+            "Я пойду с тобой."
+          ],
+          "to": "home"
+        },
+        {
+          "english": "Tell him that he has to tell her himself.",
+          "answers": [
+            "Ты должен сам ей сказать.",
+            "Ты должен сказать ей сам.",
+            "Ты должен сам сказать ей."
+          ],
+          "to": "self"
+        }
+      ]
+    },
+    {
+      "id": "self",
+      "text": [
+        "— Хорошо, — говорит Костя. — Я пойду домой.",
+        "А потом мы опять вместе на улице, и он говорит:",
+        "— Я ей всё сказал. Она сейчас не хочет со мной говорить. Но она дома, и дети тоже дома.",
+        "— Это уже хорошо. А ты как?",
+        "— Лучше, — говорит Костя."
+      ],
+      "english": [
+        "“All right,” says Kostya. “I'll go home.”",
+        "And later we're out on the street together again, and he says:",
+        "“I told her everything. She doesn't want to talk to me right now. But she's at home, and the children are at home too.”",
+        "“That's something. And how are you?”",
+        "“Better,” says Kostya."
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "— Вместе? Хорошо, — говорит Костя.",
+        "Скоро мы у Кости дома. Рита тоже здесь.",
+        "— Рита, денег у нас больше нет, — говорит Костя. — Я всё проиграл в казино. И его деньги тоже.",
+        "— Почему ты раньше не сказал? — говорит Рита.",
+        "А потом она говорит мне:",
+        "— У меня есть ещё немного денег. Тебе сейчас нужно?"
+      ],
+      "english": [
+        "“Together? All right,” says Kostya.",
+        "Soon we're at Kostya's home. Rita is here too.",
+        "“Rita, we have no money left,” says Kostya. “I lost it all at the casino. And his money too.”",
+        "“Why didn't you say so before?” says Rita.",
+        "And then she says to me:",
+        "“I still have a little money. Do you need it now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that there's no need now.",
+          "answers": [
+            "Сейчас не нужно.",
+            "Нет, сейчас не надо.",
+            "Нет, сейчас не нужно.",
+            "Нет, не сейчас."
+          ],
+          "to": "wait"
+        },
+        {
+          "english": "Tell her yes, now, please.",
+          "answers": [
+            "Да, сейчас, пожалуйста.",
+            "Да, сейчас.",
+            "Сейчас, пожалуйста.",
+            "Да, пожалуйста."
+          ],
+          "to": "pay"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "— Спасибо, — говорит Рита.",
+        "Теперь деньги Кости всегда у Риты. И каждый день он говорит мне: «Сегодня я не был в казино».",
+        "Он ещё не всё мне вернул. Но у меня есть друг."
+      ],
+      "english": [
+        "“Thank you,” says Rita.",
+        "Now Rita always keeps Kostya's money. And every day he tells me, “I wasn't at the casino today.”",
+        "He hasn't given everything back to me yet. But I have a friend."
+      ]
+    },
+    {
+      "id": "pay",
+      "text": [
+        "— Хорошо, — говорит Рита. — Вот они.",
+        "Теперь деньги есть у меня, а у них совсем ничего нет.",
+        "Косте нужно было много работать, и потом он мне всё вернул. Но он больше не хочет со мной говорить."
+      ],
+      "english": [
+        "“All right,” says Rita. “Here it is.”",
+        "Now I'm the one with money, and they have nothing at all.",
+        "Kostya had to work a lot, and later he gave me back everything. But he doesn't want to talk to me any more."
+      ]
+    },
+    {
+      "id": "after",
+      "text": [
+        "Это было вчера. А сегодня Костя опять здесь.",
+        "— Я был в казино, — говорит он. — Я опять всё проиграл. Мне нужно ещё!"
+      ],
+      "english": [
+        "That was yesterday. And today Kostya is here again.",
+        "“I was at the casino,” he says. “I lost it all again. I need more!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, there won't be any more money.",
+          "answers": [
+            "Нет, денег больше не будет.",
+            "Денег больше не будет.",
+            "Нет. Денег больше не будет.",
+            "Нет, больше денег не будет."
+          ],
+          "to": "gavend"
+        },
+        {
+          "english": "Tell him that Rita needs to be told.",
+          "answers": [
+            "Надо сказать Рите.",
+            "Нужно сказать Рите.",
+            "Тебе надо сказать Рите.",
+            "Ты должен сказать Рите."
+          ],
+          "to": "rita"
+        }
+      ]
+    },
+    {
+      "id": "afterfirst",
+      "text": [
+        "Это было вчера. А сегодня Костя опять здесь.",
+        "— Я должен сказать: это было не для детей, — говорит он. — Это было, чтобы играть в казино. И раньше тоже. Я всё проиграл. Но сегодня я всё верну! Мне нужно ещё!"
+      ],
+      "english": [
+        "That was yesterday. And today Kostya is here again.",
+        "“I have to tell you: it wasn't for the children,” he says. “It was to play at the casino. And before, too. I've lost it all. But today I'll give it all back! I need more!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, there won't be any more money.",
+          "answers": [
+            "Нет, денег больше не будет.",
+            "Денег больше не будет.",
+            "Нет. Денег больше не будет.",
+            "Нет, больше денег не будет."
+          ],
+          "to": "gavend"
+        },
+        {
+          "english": "Tell him that Rita needs to be told.",
+          "answers": [
+            "Надо сказать Рите.",
+            "Нужно сказать Рите.",
+            "Тебе надо сказать Рите.",
+            "Ты должен сказать Рите."
+          ],
+          "to": "rita"
+        }
+      ]
+    },
+    {
+      "id": "gavend",
+      "text": [
+        "— Тогда ты мне не друг! — говорит Костя.",
+        "И вот его здесь уже нет. Деньги он мне так и не вернул.",
+        "И друга у меня больше нет."
+      ],
+      "english": [
+        "“Then you're no friend of mine!” says Kostya.",
+        "And now he's gone. He never did give me my money back.",
+        "And I don't have a friend any more."
+      ]
+    },
+    {
+      "id": "end",
+      "text": [
+        "— Ну и не надо! — говорит Костя.",
+        "И вот его здесь уже нет.",
+        "У меня есть деньги, но друга у меня больше нет. А у него дома Рита и дети. Кто теперь может им помочь?"
+      ],
+      "english": [
+        "“Fine, then!” says Kostya.",
+        "And now he's gone.",
+        "I have money, but I don't have a friend any more. And he has Rita and the children at home. Who can help them now?"
+      ]
+    }
+  ]
+}

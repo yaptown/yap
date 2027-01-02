@@ -1,0 +1,470 @@
+{
+  "language": "tha",
+  "grams": 3000,
+  "choice_grams": 1500,
+  "title": "ยักษ์หางาน",
+  "title_english": "The Ogre Who Wanted a Job",
+  "genre": "fairy tale",
+  "names": [
+    "บัวคำ",
+    "กุมภ์"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "ยักษ์",
+        "ยักษ์ตนหนึ่ง"
+      ],
+      "english": "ogre, giant (ยักษ์ตนหนึ่ง: an ogre; ตน counts ogres)"
+    },
+    {
+      "forms": [
+        "วัด"
+      ],
+      "english": "temple"
+    },
+    {
+      "forms": [
+        "ระฆัง",
+        "ตีระฆัง"
+      ],
+      "english": "bell (ตีระฆัง: to ring the bell)"
+    },
+    {
+      "forms": [
+        "กลางคืน"
+      ],
+      "english": "at night, night-time"
+    },
+    {
+      "forms": [
+        "เกาะ"
+      ],
+      "english": "to perch, to land on (of a bird)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "ข้าเฝ้าประตูวัดนี้ตอนกลางคืนมาทั้งชีวิต ในวัดมีระฆังทองใบใหญ่ ขโมยอยากได้มัน ก็เลยต้องมีคนเฝ้าทุกคืน",
+        "แต่ตอนนี้ข้าแก่แล้ว ตาก็ไม่ดี ตอนมืดๆ ข้ามองอะไรไม่เห็นเลย เราหาคนมาทำงานแทนข้ามานานแล้ว แต่ไม่มีใครอยากทำ",
+        "เย็นนี้ ยักษ์ตนหนึ่งเดินออกมาจากป่า เขาสูงเหมือนต้นไม้ แล้วก็ฟันใหญ่มาก ทุกคนวิ่งหนีเข้าบ้าน เหลือแค่ข้ากับบัวคำ หัวหน้าหมู่บ้าน",
+        "ยักษ์นั่งลงหน้าประตูวัด “ข้าชื่อกุมภ์” เขาบอก “ข้าได้ยินคนที่เข้ามาในป่าคุยกันว่า ที่นี่หาคนเฝ้าประตู ข้าอยากได้งานนี้”"
+      ],
+      "english": [
+        "I've guarded the gate of this temple at night all my life. Inside there's a big gold bell. Thieves want it, so somebody has to stand guard every night.",
+        "But I'm old now, and my eyes are bad. In the dark I can't see a thing. We've been looking for someone to take over from me for ages, but nobody wants to do it.",
+        "This evening, an ogre walks out of the forest. He's as tall as a tree, and he has very big teeth. Everyone runs into their houses. Only I am left, with Buakham, the head of the village.",
+        "The ogre sits down in front of the temple gate. “My name is Kum,” he says. “I heard some people in the forest say that you're looking for someone to guard the gate. I'd like the job.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he wants this job.",
+          "answers": [
+            "ทำไมเจ้าอยากได้งานนี้",
+            "เจ้าอยากทำงานนี้ทำไม",
+            "ทำไมถึงอยากทำงานที่นี่"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Ask him what he eats.",
+          "answers": [
+            "เจ้ากินอะไร",
+            "เจ้าชอบกินอะไร",
+            "เจ้ากินอะไรบ้าง"
+          ],
+          "to": "eat"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“ตั้งแต่ปู่ของข้าตาย ข้าก็อยู่ในป่าคนเดียว” กุมภ์ตอบ “ใครเห็นข้าก็วิ่งหนี ข้าเหงา ข้าอยากอยู่ใกล้ๆ คน อยากได้ยินคนคุยกัน แค่นั้นก็พอแล้ว”",
+        "“แล้วเจ้ากินคนไหม” บัวคำถาม",
+        "“ไม่กิน ข้ากินข้าวกับปลา ปู่ของข้าเคยกินคน แต่ปู่บอกว่าไม่อร่อย”",
+        "บัวคำเรียกชาวบ้านออกมาคุยกัน “อย่าให้ยักษ์มาอยู่ใกล้ลูกหลานเรานะ” ผู้ชายคนหนึ่งบอก “งั้นเจ้าจะเฝ้าประตูเองไหมล่ะ” บัวคำถามเขา",
+        "ผู้ชายคนนั้นไม่อยากทำ บัวคำก็เลยบอกข้าว่า “เจ้าทำงานนี้มานาน เจ้ารู้ดีที่สุด เจ้าเป็นคนเลือกเถอะ”"
+      ],
+      "english": [
+        "“Since my grandfather died, I've lived alone in the forest,” Kum answers. “Everyone who sees me runs away. I'm lonely. I'd like to be near people, and hear them talking. That would be enough.”",
+        "“And do you eat people?” asks Buakham.",
+        "“No. I eat rice and fish. My grandfather ate people once, but he said they weren't tasty.”",
+        "Buakham calls the villagers out to talk it over. “Don't let an ogre live near our children,” says one man. “Then will you guard the gate yourself?” Buakham asks him.",
+        "The man doesn't want to. So Buakham tells me, “You've done this job for a long time. You know it best. You choose.”"
+      ],
+      "choices": [
+        {
+          "english": "Give Kum the job.",
+          "answers": [
+            "ข้าให้เจ้าทำงานนี้",
+            "เจ้าได้งานแล้ว",
+            "เจ้าเริ่มงานคืนนี้เลย"
+          ],
+          "to": "hired"
+        },
+        {
+          "english": "Tell Kum that you can't give him the job.",
+          "answers": [
+            "ข้าให้เจ้าทำงานนี้ไม่ได้",
+            "ขอโทษ ข้าให้เจ้าทำงานนี้ไม่ได้",
+            "ข้าให้งานนี้กับเจ้าไม่ได้"
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "eat",
+      "text": [
+        "“ข้าวกับปลา” กุมภ์ตอบ",
+        "“แล้วคนล่ะ” บัวคำถาม",
+        "“ไม่กิน ปู่ของข้าเคยกิน แต่ปู่บอกว่าไม่อร่อย” กุมภ์บอก “ข้าแค่อยากอยู่ใกล้ๆ คน ตั้งแต่ปู่ตาย ข้าก็อยู่ในป่าคนเดียว ใครเห็นข้าก็วิ่งหนี ข้าเหงา”",
+        "บัวคำเรียกชาวบ้านออกมาคุยกัน “อย่าให้ยักษ์มาอยู่ใกล้ลูกหลานเรานะ” ผู้ชายคนหนึ่งบอก “งั้นเจ้าจะเฝ้าประตูเองไหมล่ะ” บัวคำถามเขา",
+        "ผู้ชายคนนั้นไม่อยากทำ บัวคำก็เลยบอกข้าว่า “เจ้าทำงานนี้มานาน เจ้ารู้ดีที่สุด เจ้าเป็นคนเลือกเถอะ”"
+      ],
+      "english": [
+        "“Rice and fish,” Kum answers.",
+        "“And people?” asks Buakham.",
+        "“No. My grandfather did once, but he said they weren't tasty,” says Kum. “I only want to be near people. Since my grandfather died, I've lived alone in the forest. Everyone who sees me runs away. I'm lonely.”",
+        "Buakham calls the villagers out to talk it over. “Don't let an ogre live near our children,” says one man. “Then will you guard the gate yourself?” Buakham asks him.",
+        "The man doesn't want to. So Buakham tells me, “You've done this job for a long time. You know it best. You choose.”"
+      ],
+      "choices": [
+        {
+          "english": "Give Kum the job.",
+          "answers": [
+            "ข้าให้เจ้าทำงานนี้",
+            "เจ้าได้งานแล้ว",
+            "เจ้าเริ่มงานคืนนี้เลย"
+          ],
+          "to": "hired"
+        },
+        {
+          "english": "Tell Kum that you can't give him the job.",
+          "answers": [
+            "ข้าให้เจ้าทำงานนี้ไม่ได้",
+            "ขอโทษ ข้าให้เจ้าทำงานนี้ไม่ได้",
+            "ข้าให้งานนี้กับเจ้าไม่ได้"
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "hired",
+      "text": [
+        "กุมภ์ดีใจมาก เขายิ้ม แล้วชาวบ้านก็วิ่งหนีอีกครั้ง",
+        "ข้าสอนงานให้เขา “เดินดูรอบกำแพงวัดบ่อยๆ ได้ยินเสียงอะไรก็ไปดู แล้วก็ห้ามหลับ”",
+        "ฟ้าเริ่มมืด ข้ากำลังจะกลับบ้านไปนอน แต่กุมภ์เรียกข้าไว้ “เดี๋ยวก่อน ที่นี่มีผีไหม”",
+        "“เจ้ากลัวผีเหรอ” ข้าถาม",
+        "“กลัวมาก” กุมภ์ตอบ"
+      ],
+      "english": [
+        "Kum is delighted. He smiles, and the villagers run away again.",
+        "I teach him the job. “Walk around the temple wall often. If you hear a noise, go and look. And no sleeping.”",
+        "It's getting dark, and I'm about to go home to bed, but Kum calls me back. “Wait. Are there ghosts here?”",
+        "“Are you afraid of ghosts?” I ask.",
+        "“Very,” Kum answers."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that there are no ghosts here.",
+          "answers": [
+            "ที่นี่ไม่มีผี",
+            "ไม่มีผีหรอก",
+            "ไม่ต้องกลัว ที่นี่ไม่มีผี"
+          ],
+          "to": "home"
+        },
+        {
+          "english": "Tell him that you'll stay with him tonight.",
+          "answers": [
+            "คืนนี้ข้าจะอยู่กับเจ้า",
+            "ข้าจะอยู่เป็นเพื่อนเจ้า",
+            "คืนนี้ข้าจะอยู่ด้วย"
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "“งั้นก็ดี” กุมภ์บอก ข้ากลับบ้าน แล้วก็หลับสบายถึงเช้า",
+        "ตอนเช้า ระฆังยังอยู่ แต่มีขโมยคนหนึ่งนั่งอยู่บนต้นไม้ เขาเห็นกุมภ์แล้วกลัวมาก ก็เลยหนีขึ้นไปบนนั้น แล้วก็ไม่กล้าลงมาทั้งคืน",
+        "“ข้านึกว่าเขาเป็นผี” กุมภ์บอก “ข้าก็เลยไม่กล้าเข้าไปใกล้ๆ เหมือนกัน” ข้าเรียกขโมยลงมา เขาก็วิ่งหนีไปเลย",
+        "หลังจากนั้นก็ไม่มีขโมยมาอีกเลย กุมภ์ตั้งใจทำงานมาก เขาไม่กลับเข้าป่าเลย นั่งเฝ้าอยู่หน้าประตูทั้งวันทั้งคืน แต่ชาวบ้านกลัวเขา ก็เลยไม่มาวัด เด็กๆ ไม่มาเล่น ไม่มีใครมาตีระฆัง",
+        "ผ่านไปสิบวัน บัวคำก็มาหาข้า “วัดปลอดภัยแล้ว แต่ไม่มีคนเลย หลานข้าก็ไม่ได้มาเล่นที่นี่” “เพราะข้าใช่ไหม” กุมภ์ถาม"
+      ],
+      "english": [
+        "“That's good, then,” says Kum. I go home, and I sleep well until morning.",
+        "In the morning the bell is still there. But there's a thief sitting in a tree. He saw Kum and was so scared that he fled up there, and all night he didn't dare come down.",
+        "“I thought he was a ghost,” says Kum. “So I didn't dare go near him either.” I call the thief down, and he runs straight off.",
+        "After that, no more thieves come. Kum takes his work very seriously. He never goes back to the forest. He sits guarding in front of the gate all day and all night. But the villagers are afraid of him, so they don't come to the temple. The children don't come to play. Nobody comes to ring the bell.",
+        "After ten days, Buakham comes to see me. “The temple is safe now, but there's nobody in it. My granddaughter hasn't been here to play either.” “Because of me, isn't it?” asks Kum."
+      ],
+      "choices": [
+        {
+          "english": "Ask Kum to come only at night.",
+          "answers": [
+            "เจ้ามาแค่ตอนกลางคืนได้ไหม",
+            "มาแค่กลางคืนก็พอ",
+            "เจ้าทำงานแค่ตอนกลางคืนนะ"
+          ],
+          "to": "end_night"
+        },
+        {
+          "english": "Ask Kum to stand still when people come.",
+          "answers": [
+            "ตอนคนมา เจ้ายืนเฉยๆ ได้ไหม",
+            "ถ้ามีคนมา เจ้าก็ยืนเฉยๆ นะ"
+          ],
+          "to": "stand"
+        },
+        {
+          "english": "Ask Buakham to bring her granddaughter to meet Kum.",
+          "answers": [
+            "พาหลานมาหากุมภ์หน่อย",
+            "พาหลานของเจ้ามาหากุมภ์ได้ไหม",
+            "บัวคำ พาหลานมาเจอกุมภ์สิ"
+          ],
+          "to": "end_bell"
+        }
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "เรานั่งด้วยกันหน้าประตูวัด กุมภ์เล่าเรื่องในป่าให้ข้าฟัง ข้าก็เล่าเรื่องคนในหมู่บ้านให้เขาฟัง เขาอยากรู้ทุกเรื่องเลย",
+        "แล้วเราก็ได้ยินเสียงคนข้ามกำแพงเข้ามา “ผี!” กุมภ์ตะโกน “ยักษ์!” ผู้ชายสองคนตะโกน แล้วก็วิ่งหนีไป",
+        "“นั่นไม่ใช่ผี นั่นขโมย” ข้าบอก “อ๋อ” กุมภ์บอก “งั้นก็ดี”",
+        "หลังจากนั้นก็ไม่มีขโมยมาอีกเลย กุมภ์ตั้งใจทำงานมาก เขาไม่กลับเข้าป่าเลย นั่งเฝ้าอยู่หน้าประตูทั้งวันทั้งคืน แต่ชาวบ้านกลัวเขา ก็เลยไม่มาวัด เด็กๆ ไม่มาเล่น ไม่มีใครมาตีระฆัง",
+        "ผ่านไปสิบวัน บัวคำก็มาหาข้า “วัดปลอดภัยแล้ว แต่ไม่มีคนเลย หลานข้าก็ไม่ได้มาเล่นที่นี่” “เพราะข้าใช่ไหม” กุมภ์ถาม"
+      ],
+      "english": [
+        "We sit together in front of the temple gate. Kum tells me about the forest, and I tell him about the people in the village. He wants to know everything.",
+        "Then we hear people climbing in over the wall. “Ghosts!” yells Kum. “An ogre!” yell two men. And they run away.",
+        "“Those weren't ghosts. Those were thieves,” I say. “Oh,” says Kum. “That's all right, then.”",
+        "After that, no more thieves come. Kum takes his work very seriously. He never goes back to the forest. He sits guarding in front of the gate all day and all night. But the villagers are afraid of him, so they don't come to the temple. The children don't come to play. Nobody comes to ring the bell.",
+        "After ten days, Buakham comes to see me. “The temple is safe now, but there's nobody in it. My granddaughter hasn't been here to play either.” “Because of me, isn't it?” asks Kum."
+      ],
+      "choices": [
+        {
+          "english": "Ask Kum to come only at night.",
+          "answers": [
+            "เจ้ามาแค่ตอนกลางคืนได้ไหม",
+            "มาแค่กลางคืนก็พอ",
+            "เจ้าทำงานแค่ตอนกลางคืนนะ"
+          ],
+          "to": "end_night"
+        },
+        {
+          "english": "Ask Kum to stand still when people come.",
+          "answers": [
+            "ตอนคนมา เจ้ายืนเฉยๆ ได้ไหม",
+            "ถ้ามีคนมา เจ้าก็ยืนเฉยๆ นะ"
+          ],
+          "to": "stand"
+        },
+        {
+          "english": "Ask Buakham to bring her granddaughter to meet Kum.",
+          "answers": [
+            "พาหลานมาหากุมภ์หน่อย",
+            "พาหลานของเจ้ามาหากุมภ์ได้ไหม",
+            "บัวคำ พาหลานมาเจอกุมภ์สิ"
+          ],
+          "to": "end_bell"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "“ข้าเข้าใจ” กุมภ์บอก แล้วเขาก็เดินกลับเข้าป่าไปคนเดียว",
+        "คืนนั้นข้าเฝ้าประตูเอง ข้าได้ยินเสียงคนข้ามกำแพง แต่มันมืด ข้ามองไม่เห็นใครเลย ข้าตะโกนเรียกชาวบ้าน แต่ก็ไม่ทัน ระฆังทองหายไปแล้ว",
+        "ตอนเช้า ชาวบ้านกำลังจะออกไปตามหา แต่กุมภ์เดินออกมาจากป่าก่อน เขาถือระฆังมาด้วยมือเดียว",
+        "“เมื่อคืนมีผู้ชายสองคนช่วยกันยกนี่ผ่านบ้านข้า” เขาบอก “เขาเห็นข้าก็ทิ้งมัน แล้ววิ่งหนีไป ข้าอยู่ในป่าก็ได้ยินเสียงระฆังวัดทุกวัน ข้ารู้ว่ามันเป็นของพวกเจ้า ก็เลยเอามาคืน”",
+        "คราวนี้ไม่มีใครวิ่งหนี ทุกคนมองข้า"
+      ],
+      "english": [
+        "“I understand,” says Kum. And he walks back into the forest, alone.",
+        "That night I guard the gate myself. I hear someone climbing over the wall, but it's dark and I can't see anyone. I shout for the villagers, but it's too late. The gold bell is gone.",
+        "In the morning, the villagers are about to go out and look for it, but before they can, Kum walks out of the forest. He's carrying the bell in one hand.",
+        "“Last night two men came past my home, carrying this between them,” he says. “When they saw me, they dropped it and ran away. In the forest I hear the temple bell every day. I knew it was yours, so I've brought it back.”",
+        "This time nobody runs away. Everyone looks at me."
+      ],
+      "choices": [
+        {
+          "english": "Give Kum the job.",
+          "answers": [
+            "ข้าให้เจ้าทำงานนี้",
+            "เจ้าได้งานแล้ว",
+            "เจ้าเริ่มงานคืนนี้เลย"
+          ],
+          "to": "back"
+        },
+        {
+          "english": "Thank Kum, and ask him what he'd like in return.",
+          "answers": [
+            "ขอบคุณมาก เจ้าอยากได้อะไร",
+            "ขอบคุณนะ เจ้าต้องการอะไร",
+            "ขอบคุณ เจ้าอยากได้อะไรไหม"
+          ],
+          "to": "end_rice"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "“จริงเหรอ!” กุมภ์ดีใจมาก เขาเอาระฆังไปไว้ที่เดิม แล้วก็เริ่มงานคืนนั้นเลย",
+        "หลังจากนั้นก็ไม่มีขโมยมาอีกเลย กุมภ์ตั้งใจทำงานมาก เขาไม่กลับเข้าป่าเลย นั่งเฝ้าอยู่หน้าประตูทั้งวันทั้งคืน ชาวบ้านขอบใจเขา แต่ก็ไม่กล้าให้เด็กๆ อยู่ใกล้ยักษ์ เด็กๆ ก็เลยไม่มาเล่น ไม่มีใครมาตีระฆัง",
+        "ผ่านไปสิบวัน บัวคำก็มาหาข้า “วัดปลอดภัยแล้ว แต่ไม่มีคนเลย หลานข้าก็ไม่ได้มาเล่นที่นี่” “เพราะข้าใช่ไหม” กุมภ์ถาม"
+      ],
+      "english": [
+        "“Really?” Kum is delighted. He puts the bell back in its place, and he starts work that same night.",
+        "After that, no more thieves come. Kum takes his work very seriously. He never goes back to the forest. He sits guarding in front of the gate all day and all night. The villagers are grateful to him, but they don't dare let their children be near an ogre. So the children don't come to play. Nobody comes to ring the bell.",
+        "After ten days, Buakham comes to see me. “The temple is safe now, but there's nobody in it. My granddaughter hasn't been here to play either.” “Because of me, isn't it?” asks Kum."
+      ],
+      "choices": [
+        {
+          "english": "Ask Kum to come only at night.",
+          "answers": [
+            "เจ้ามาแค่ตอนกลางคืนได้ไหม",
+            "มาแค่กลางคืนก็พอ",
+            "เจ้าทำงานแค่ตอนกลางคืนนะ"
+          ],
+          "to": "end_night"
+        },
+        {
+          "english": "Ask Kum to stand still when people come.",
+          "answers": [
+            "ตอนคนมา เจ้ายืนเฉยๆ ได้ไหม",
+            "ถ้ามีคนมา เจ้าก็ยืนเฉยๆ นะ"
+          ],
+          "to": "stand"
+        },
+        {
+          "english": "Ask Buakham to bring her granddaughter to meet Kum.",
+          "answers": [
+            "พาหลานมาหากุมภ์หน่อย",
+            "พาหลานของเจ้ามาหากุมภ์ได้ไหม",
+            "บัวคำ พาหลานมาเจอกุมภ์สิ"
+          ],
+          "to": "end_bell"
+        }
+      ]
+    },
+    {
+      "id": "stand",
+      "text": [
+        "“ได้สิ ง่ายมาก” กุมภ์บอก ตอนเช้าเขายืนข้างประตูวัด ไม่ขยับเลย เหมือนเป็นหิน",
+        "วันแรก ชาวบ้านไม่กล้าเข้าใกล้ ได้แต่ยืนดู วันที่สอง บางคนเดินผ่านประตูเข้าไป วันที่สาม เด็กๆ ก็กลับมาเล่น มีนกบินมาเกาะบนหัวกุมภ์ เขาก็ยังไม่ขยับ",
+        "แล้วหลานของบัวคำก็ขึ้นไปเดินเล่นบนกำแพง แล้วก็ตกลงมา แต่กุมภ์เอามือรับไว้ได้ทัน",
+        "ทุกคนตกใจมาก แต่เด็กหัวเราะ “เอาอีก!”",
+        "“ข้าขอโทษ” กุมภ์บอกข้า “ข้าขยับไปแล้ว”"
+      ],
+      "english": [
+        "“Of course. That's very easy,” says Kum. In the morning he stands beside the temple gate and doesn't move at all, as if he were made of stone.",
+        "The first day, the villagers don't dare come near. They only stand and watch. The second day, some of them walk in through the gate. The third day, the children are back to play. A bird flies down and perches on Kum's head, and still he doesn't move.",
+        "Then Buakham's granddaughter climbs up to walk along the wall, and she falls. But Kum catches her in his hand just in time.",
+        "Everyone is shocked. But the girl laughs. “Again!”",
+        "“I'm sorry,” Kum tells me. “I moved.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he doesn't have to stand still any more.",
+          "answers": [
+            "ไม่ต้องยืนเฉยๆ แล้ว",
+            "เจ้าไม่ต้องยืนเฉยๆ แล้วนะ",
+            "เจ้าไม่ต้องยืนเฉยๆ อีกแล้ว"
+          ],
+          "to": "end_move"
+        },
+        {
+          "english": "Tell him that it's all right, and to go on standing still.",
+          "answers": [
+            "ไม่เป็นไร ยืนเฉยๆ ต่อนะ",
+            "ไม่เป็นไร ยืนเฉยๆ ต่อไปเถอะ",
+            "ไม่เป็นไร กลับไปยืนเฉยๆ นะ"
+          ],
+          "to": "end_stone"
+        }
+      ]
+    },
+    {
+      "id": "end_night",
+      "text": [
+        "“ได้” กุมภ์บอก ตั้งแต่นั้นมา เขามาตอนมืด แล้วก็กลับเข้าป่าก่อนเช้าทุกวัน",
+        "ชาวบ้านก็กลับมาที่วัด มีคนตีระฆังทุกเช้า เด็กๆ วิ่งเล่นกันเสียงดัง แต่ไม่มีใครเห็นกุมภ์ บางคนลืมไปแล้วว่ามีเขาอยู่",
+        "ข้าไม่ลืม ทุกเย็นข้าเอาข้าวกับปลาไปรอเขาที่ประตู เขากินไป ข้าก็เล่าให้เขาฟังไป ว่าวันนี้ใครมาวัดบ้าง แล้วเขาคุยอะไรกัน"
+      ],
+      "english": [
+        "“All right,” says Kum. From then on he comes when it's dark, and goes back into the forest before morning, every day.",
+        "The villagers come back to the temple. Someone rings the bell every morning, and the children run around noisily. But nobody sees Kum. Some people have forgotten that he exists.",
+        "I haven't. Every evening I take rice and fish and wait for him at the gate. While he eats, I tell him who came to the temple today, and what they talked about."
+      ]
+    },
+    {
+      "id": "end_bell",
+      "text": [
+        "เย็นนั้น บัวคำพาหลานมา เด็กมองกุมภ์ตั้งแต่เท้าขึ้นไปถึงหัว “ขอขึ้นไปนั่งข้างบนได้ไหม”",
+        "บัวคำกลัวมาก แต่ก็ให้หลานขึ้นไป กุมภ์ค่อยๆ ยกเด็กขึ้นไปนั่งบนหัวของเขา แล้วก็พาเดินไปที่ระฆัง",
+        "เด็กตีระฆัง ดังไปทั้งหมู่บ้าน ชาวบ้านไม่ได้ยินเสียงนี้มาหลายวันแล้ว ก็เลยรีบวิ่งมาดู แล้วก็เห็นเด็กนั่งหัวเราะอยู่บนหัวยักษ์",
+        "“ข้าขอขึ้นไปบ้าง!” เด็กอีกคนตะโกน กุมภ์ยกเด็กขึ้นลงจนมืด ข้านั่งดูอยู่หน้าประตู วันนี้วัดเสียงดังมาก ข้าชอบ"
+      ],
+      "english": [
+        "That evening Buakham brings her granddaughter. The girl looks at Kum from his feet to his head. “Can I go up and sit on top?”",
+        "Buakham is very frightened, but she lets her granddaughter go up. Slowly and gently, Kum lifts the girl up to sit on his head, and walks her over to the bell.",
+        "The girl rings the bell, and the whole village hears it. The villagers haven't heard that sound for days, so they come running to see. And they see a girl sitting on an ogre's head, laughing.",
+        "“I want to go up too!” another child shouts. Kum lifts children up and down until it's dark. I sit and watch in front of the gate. The temple is very noisy today. I like it."
+      ]
+    },
+    {
+      "id": "end_rice",
+      "text": [
+        "กุมภ์คิดอยู่นาน “ถ้าข้าทำงานที่นี่ไม่ได้ ข้าก็อยากกินข้าวกับคนสักครั้ง” เขาตอบ",
+        "คืนนั้นเรากินข้าวกับเขาที่หน้าวัด ผู้ชายที่กลัวกุมภ์ที่สุดนั่งอยู่ไกลที่สุด แต่เขาก็มา",
+        "กุมภ์กินข้าวเยอะมาก นั่งฟังคนคุยกันนานมาก แล้วก็กลับเข้าป่า เขาไม่ได้งานเฝ้าประตู แต่หลังจากนั้น เขาก็ออกมากินข้าวกับเราทุกเดือน",
+        "ส่วนข้าก็ยังเฝ้าประตูอยู่ แต่ตอนนี้ชาวบ้านมานั่งเป็นเพื่อนข้าทุกคืน คืนละคน"
+      ],
+      "english": [
+        "Kum thinks for a long time. “If I can't work here, then I'd like to eat with people, just once,” he answers.",
+        "That night we eat with him in front of the temple. The man who's most afraid of Kum sits the furthest away. But he comes.",
+        "Kum eats a lot, and sits listening to people talk for a very long time, and then goes back into the forest. He doesn't get the job at the gate. But after that, he comes out to eat with us every month.",
+        "As for me, I still guard the gate. But now the villagers come and keep me company every night, one person a night."
+      ]
+    },
+    {
+      "id": "end_move",
+      "text": [
+        "กุมภ์นั่งลง เด็กๆ ก็วิ่งเข้าไปหาเขา ไม่มีพ่อแม่คนไหนเรียกลูกกลับ",
+        "ตั้งแต่วันนั้น เด็กๆ ชอบขึ้นไปบนกำแพง แล้วก็โดดลงมาให้กุมภ์รับ โดดแล้วโดดอีก ทั้งวัน",
+        "“งานนี้เหนื่อยกว่าเฝ้าประตูอีก” กุมภ์บ่นกับข้า แต่พรุ่งนี้เช้า เขาก็จะมายืนรอเด็กๆ ที่กำแพงเหมือนเดิม"
+      ],
+      "english": [
+        "Kum sits down, and the children run to him. Not one parent calls their child back.",
+        "From that day on, the children love climbing up on the wall and jumping down for Kum to catch them. They jump and jump again, all day long.",
+        "“This job is more tiring than guarding the gate,” Kum complains to me. But tomorrow morning he'll be standing by the wall, waiting for the children, just the same."
+      ]
+    },
+    {
+      "id": "end_stone",
+      "text": [
+        "กุมภ์กลับไปยืนเฉยๆ เขาบอกว่าเขาชอบงานนี้ เพราะได้ฟังคนคุยกันทั้งวัน",
+        "หลายปีผ่านไป ข้าแก่จนเดินไม่ค่อยได้แล้ว ส่วนกุมภ์ก็ขยับน้อยลงเรื่อยๆ แล้ววันหนึ่ง เขาก็กลายเป็นหินจริงๆ แต่ก็ยังไม่มีขโมยคนไหนกล้าเข้ามา",
+        "คนจากเมืองอื่นมาเห็นเขา แล้วก็กลับไปทำยักษ์หินไว้ที่วัดของตัวเองบ้าง",
+        "ถ้าเจ้าไปวัด แล้วเห็นยักษ์ยืนอยู่หน้าประตู ก็ช่วยยิ้มให้เขาด้วยนะ"
+      ],
+      "english": [
+        "Kum goes back to standing still. He says that he likes this job, because he gets to listen to people talking all day.",
+        "Many years go by. I am so old now that I can hardly walk. And Kum moves less and less. And one day, he really does turn to stone. But still no thief dares to come in.",
+        "People from other towns see him, and they go home and make stone ogres for their own temples.",
+        "If you go to a temple and see an ogre standing at the gate, give him a smile."
+      ]
+    }
+  ]
+}

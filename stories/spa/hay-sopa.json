@@ -1,0 +1,278 @@
+{
+  "language": "spa",
+  "grams": 100,
+  "choice_grams": 100,
+  "title": "Hoy hay sopa",
+  "title_english": "Today There's Soup",
+  "genre": "everyday",
+  "names": [
+    "Tito"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "sopa"
+      ],
+      "english": "soup"
+    },
+    {
+      "forms": [
+        "hijo"
+      ],
+      "english": "son"
+    },
+    {
+      "forms": [
+        "gato"
+      ],
+      "english": "cat"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Tito es mi hijo. Hoy hay sopa para él.",
+        "—¿Qué es esto?"
+      ],
+      "english": [
+        "Tito is my son. Today there's soup for him.",
+        "“What is this?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's soup.",
+          "answers": [
+            "Es sopa.",
+            "Esto es sopa."
+          ],
+          "to": "soup"
+        },
+        {
+          "english": "Tell him that it's something you like.",
+          "answers": [
+            "Es algo que me gusta."
+          ],
+          "to": "like"
+        }
+      ]
+    },
+    {
+      "id": "soup",
+      "text": [
+        "—¿Sopa? ¡No! No me gusta la sopa.",
+        "—¿Por qué no?",
+        "—No sé. No me gusta."
+      ],
+      "english": [
+        "“Soup? No! I don't like soup.”",
+        "“Why not?”",
+        "“I don't know. I don't like it.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that there's nothing else.",
+          "answers": [
+            "No hay nada más."
+          ],
+          "to": "more"
+        },
+        {
+          "english": "Say please.",
+          "answers": [
+            "Por favor.",
+            "Por favor, Tito."
+          ],
+          "to": "please"
+        }
+      ]
+    },
+    {
+      "id": "like",
+      "text": [
+        "—Pero ¿qué es?",
+        "—Es sopa.",
+        "—¿Sopa? ¡No! No me gusta la sopa."
+      ],
+      "english": [
+        "“But what is it?”",
+        "“It's soup.”",
+        "“Soup? No! I don't like soup.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that there's nothing else.",
+          "answers": [
+            "No hay nada más."
+          ],
+          "to": "more"
+        },
+        {
+          "english": "Say please.",
+          "answers": [
+            "Por favor.",
+            "Por favor, Tito."
+          ],
+          "to": "please"
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "text": [
+        "—¿Nada?",
+        "—Nada. Hoy solo hay sopa.",
+        "—¿Y para el gato? ¿Qué hay para el gato?"
+      ],
+      "english": [
+        "“Nothing?”",
+        "“Nothing. Today there's only soup.”",
+        "“And for the cat? What is there for the cat?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that there's soup for the cat.",
+          "answers": [
+            "Hay sopa para el gato.",
+            "Para el gato hay sopa."
+          ],
+          "to": "catsoup"
+        },
+        {
+          "english": "Tell him that you don't know.",
+          "answers": [
+            "No sé."
+          ],
+          "to": "dunno"
+        }
+      ]
+    },
+    {
+      "id": "please",
+      "text": [
+        "—No, no y no. ¡No quiero sopa!",
+        "—Hoy solo hay sopa.",
+        "—¿Y para el gato? ¿Qué hay para el gato?"
+      ],
+      "english": [
+        "“No, no and no. I don't want soup!”",
+        "“Today there's only soup.”",
+        "“And for the cat? What is there for the cat?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that there's soup for the cat.",
+          "answers": [
+            "Hay sopa para el gato.",
+            "Para el gato hay sopa."
+          ],
+          "to": "catsoup"
+        },
+        {
+          "english": "Tell him that you don't know.",
+          "answers": [
+            "No sé."
+          ],
+          "to": "dunno"
+        }
+      ]
+    },
+    {
+      "id": "catsoup",
+      "text": [
+        "—¿Esto es para el gato? ¿Todo?"
+      ],
+      "english": [
+        "“This is for the cat? All of it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, it's for the cat.",
+          "answers": [
+            "Sí, es para el gato.",
+            "Sí, la sopa es para el gato."
+          ],
+          "to": "eats"
+        },
+        {
+          "english": "Tell him no, it's for Tito.",
+          "answers": [
+            "No, es para Tito.",
+            "No, esto es para Tito."
+          ],
+          "to": "leaves"
+        }
+      ]
+    },
+    {
+      "id": "dunno",
+      "text": [
+        "—Yo creo que la sopa es para el gato.",
+        "—¿Por qué?",
+        "—Yo no quiero sopa. Y creo que él sí."
+      ],
+      "english": [
+        "“I think the soup is for the cat.”",
+        "“Why?”",
+        "“I don't want soup. And I think he does.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that now the soup is for the cat.",
+          "answers": [
+            "Ahora la sopa es para el gato.",
+            "Sí, ahora es para el gato."
+          ],
+          "to": "catgone"
+        },
+        {
+          "english": "Tell him no, it's for Tito.",
+          "answers": [
+            "No, es para Tito.",
+            "No, esto es para Tito."
+          ],
+          "to": "leaves"
+        }
+      ]
+    },
+    {
+      "id": "eats",
+      "text": [
+        "—¡No! ¡No es para él! ¡Ahora sí me gusta la sopa!",
+        "Así que la sopa es para Tito.",
+        "—¡Más! ¡Más sopa, por favor!"
+      ],
+      "english": [
+        "“No! It isn't for him! Now I do like soup!”",
+        "So the soup is for Tito.",
+        "“More! More soup, please!”"
+      ]
+    },
+    {
+      "id": "leaves",
+      "text": [
+        "—¡No! ¡No quiero!",
+        "Y Tito ya no está aquí.",
+        "Así que ahora la sopa es para el gato."
+      ],
+      "english": [
+        "“No! I don't want it!”",
+        "And Tito isn't here anymore.",
+        "So now the soup is for the cat."
+      ]
+    },
+    {
+      "id": "catgone",
+      "text": [
+        "Ahora hay sopa para el gato.",
+        "¡Pero el gato ya no está aquí!",
+        "—Eso es que no."
+      ],
+      "english": [
+        "Now there's soup for the cat.",
+        "But the cat isn't here anymore!",
+        "“That means no.”"
+      ]
+    }
+  ]
+}

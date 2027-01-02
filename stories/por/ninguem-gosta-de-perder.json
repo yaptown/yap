@@ -1,0 +1,559 @@
+{
+  "language": "por",
+  "grams": 1250,
+  "choice_grams": 1000,
+  "title": "Ninguém gosta de perder",
+  "title_english": "Nobody Likes to Lose",
+  "genre": "sport",
+  "names": [
+    "Jonas",
+    "Ramiro",
+    "Tadeu",
+    "Brasil"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "pênalti"
+      ],
+      "english": "penalty (kick)"
+    },
+    {
+      "forms": [
+        "gol"
+      ],
+      "english": "goal"
+    },
+    {
+      "forms": [
+        "jogo"
+      ],
+      "english": "game, match"
+    },
+    {
+      "forms": [
+        "perder",
+        "perde",
+        "perderem"
+      ],
+      "english": "to lose; to miss (a penalty)"
+    },
+    {
+      "forms": [
+        "campeão",
+        "campeões"
+      ],
+      "english": "champion"
+    },
+    {
+      "forms": [
+        "treinador"
+      ],
+      "english": "coach"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Hoje é o jogo mais difícil de todos. Se a gente ganhar, a gente é campeão do Brasil. Se ninguém ganhar, os campeões são eles, como antes.",
+        "Também é o último jogo da minha vida. Depois de hoje, eu vou parar de jogar, e não tenho outro trabalho. A minha filha ainda está na escola, e a gente precisa de dinheiro.",
+        "Antes do jogo, um homem vem falar comigo. É o Ramiro. Todo mundo sabe quem é o Ramiro: ele tem muito dinheiro.",
+        "— Se vocês perderem hoje, eu vou ganhar muito dinheiro — diz ele. — Quando tem um pênalti, ele é sempre seu, não é?",
+        "— É.",
+        "— Então hoje, na hora do pênalti, você tem que perder. Ninguém vai saber. E depois do jogo eu vou te dar muito dinheiro. Você nunca mais vai ter que trabalhar."
+      ],
+      "english": [
+        "Today is the hardest match of all. If we win, we're the champions of Brazil. If nobody wins, they're the champions, like before.",
+        "It's also the last match of my life. After today I'm going to stop playing, and I don't have another job. My daughter is still in school, and we need money.",
+        "Before the match, a man comes to talk to me. It's Ramiro. Everybody knows who Ramiro is: he has a lot of money.",
+        "“If you lose today, I'm going to win a lot of money,” he says. “When there's a penalty, it's always yours, isn't it?”",
+        "“Yes.”",
+        "“So today, when it's time for the penalty, you have to miss. Nobody will know. And after the match I'm going to give you a lot of money. You'll never have to work again.”"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, you're going to miss the penalty.",
+          "answers": [
+            "Está bem, eu vou perder o pênalti.",
+            "Tudo bem, vou perder o pênalti.",
+            "Está bem, vou perder."
+          ],
+          "to": "jonas_yes"
+        },
+        {
+          "english": "Say you don't want his money.",
+          "answers": [
+            "Eu não quero o seu dinheiro.",
+            "Não quero o seu dinheiro."
+          ],
+          "to": "jonas_no"
+        }
+      ]
+    },
+    {
+      "id": "jonas_yes",
+      "text": [
+        "— Muito bem. Até mais tarde — diz Ramiro.",
+        "Depois vem o Jonas. Ele é um de nós. Ainda é um garoto, mas é muito bom.",
+        "— Minha mãe está aqui! — diz ele. — Ela nunca me viu jogar com vocês!",
+        "Então ele olha para o Ramiro.",
+        "— O que o Ramiro queria?"
+      ],
+      "english": [
+        "“Very good. See you later,” says Ramiro.",
+        "Then Jonas comes. He's one of us. He's still a kid, but he's very good.",
+        "“My mother's here!” he says. “She's never seen me play with you!”",
+        "Then he looks at Ramiro.",
+        "“What did Ramiro want?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that he only wanted to talk about the match.",
+          "answers": [
+            "Ele só queria falar do jogo.",
+            "Só queria falar do jogo.",
+            "Só queria falar sobre o jogo."
+          ],
+          "to": "match_sold"
+        },
+        {
+          "english": "Tell him the truth: he's going to give you money to miss.",
+          "answers": [
+            "Ele vai me dar dinheiro para perder um pênalti.",
+            "Ele vai me dar dinheiro para perder o pênalti."
+          ],
+          "to": "jonas_knows"
+        }
+      ]
+    },
+    {
+      "id": "jonas_knows",
+      "text": [
+        "— Para perder? — diz Jonas. — E você disse que sim?",
+        "— Depois de hoje eu não tenho trabalho, Jonas. E a minha filha precisa de mim.",
+        "— E a gente? Todo mundo aqui quer ganhar! Eu jogo porque quero ser como você."
+      ],
+      "english": [
+        "“To lose?” says Jonas. “And you said yes?”",
+        "“After today I don't have a job, Jonas. And my daughter needs me.”",
+        "“And us? Everybody here wants to win! I play because I want to be like you.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you don't want the money anymore.",
+          "answers": [
+            "Não quero mais o dinheiro.",
+            "Eu não quero mais o dinheiro.",
+            "Não quero mais esse dinheiro."
+          ],
+          "to": "match_clean"
+        },
+        {
+          "english": "Tell him you're sorry, but you need the money.",
+          "answers": [
+            "Desculpe, mas eu preciso do dinheiro.",
+            "Desculpe, eu preciso do dinheiro."
+          ],
+          "to": "end_out"
+        }
+      ]
+    },
+    {
+      "id": "jonas_no",
+      "text": [
+        "— É melhor você pensar bem — diz Ramiro. — Ninguém gosta de perder, mas todo mundo gosta de dinheiro.",
+        "Depois vem o Jonas. Ele é um de nós. Ainda é um garoto, mas é muito bom.",
+        "— Minha mãe está aqui! — diz ele. — Ela nunca me viu jogar com vocês!",
+        "Então ele olha para o Ramiro.",
+        "— O que o Ramiro queria?"
+      ],
+      "english": [
+        "“You'd better think carefully,” says Ramiro. “Nobody likes to lose, but everybody likes money.”",
+        "Then Jonas comes. He's one of us. He's still a kid, but he's very good.",
+        "“My mother's here!” he says. “She's never seen me play with you!”",
+        "Then he looks at Ramiro.",
+        "“What did Ramiro want?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: he wanted to give you money to miss.",
+          "answers": [
+            "Ele queria me dar dinheiro para perder um pênalti.",
+            "Ele queria me dar dinheiro para perder o pênalti."
+          ],
+          "to": "jonas_proud"
+        },
+        {
+          "english": "Say it isn't important: let's play.",
+          "answers": [
+            "Não importa. Vamos jogar.",
+            "Não importa, vamos jogar."
+          ],
+          "to": "match_clean"
+        }
+      ]
+    },
+    {
+      "id": "jonas_proud",
+      "text": [
+        "— E o que você disse?",
+        "— Eu disse que não.",
+        "— Mas você vai parar de jogar — diz Jonas. — Você não precisa do dinheiro?",
+        "— Preciso.",
+        "— E na hora do pênalti? Você não vai pensar no dinheiro?"
+      ],
+      "english": [
+        "“And what did you say?”",
+        "“I said no.”",
+        "“But you're going to stop playing,” says Jonas. “Don't you need the money?”",
+        "“I do.”",
+        "“And when it's time for the penalty? Won't you think about the money?”"
+      ],
+      "choices": [
+        {
+          "english": "Say no, you don't want to lose.",
+          "answers": [
+            "Não. Eu não quero perder.",
+            "Não, eu não quero perder.",
+            "Não. Não quero perder."
+          ],
+          "to": "match_clean"
+        },
+        {
+          "english": "Say that the penalty is his, then.",
+          "answers": [
+            "O pênalti é seu.",
+            "Então o pênalti é seu.",
+            "O pênalti é seu, Jonas."
+          ],
+          "to": "match_jonas"
+        }
+      ]
+    },
+    {
+      "id": "match_clean",
+      "text": [
+        "O jogo é difícil. A gente precisa de um gol, ou os campeões são eles de novo.",
+        "Quase não temos mais tempo, e ainda não tem gol. Então, o Jonas está no chão. Pênalti!",
+        "Eu conheço bem o Tadeu, que está no gol deles. Ele é rápido, mas nunca espera. Se você espera um pouco, ele já está no chão.",
+        "O Jonas vem falar comigo.",
+        "— Posso ir eu? — diz ele. — Eu conheço o Tadeu também. E a minha mãe está aqui!"
+      ],
+      "english": [
+        "It's a hard match. We need a goal, or they're the champions again.",
+        "We have almost no time left, and still no goal. Then Jonas is on the ground. Penalty!",
+        "I know Tadeu, who's in their goal, very well. He's fast, but he never waits. If you wait a little, he's already on the ground.",
+        "Jonas comes to talk to me.",
+        "“Can I do it?” he says. “I know Tadeu too. And my mother's here!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that the penalty is his.",
+          "answers": [
+            "O pênalti é seu.",
+            "Esse pênalti é seu, Jonas.",
+            "É seu, Jonas."
+          ],
+          "to": "end_jonas"
+        },
+        {
+          "english": "Do it yourself, and wait for Tadeu to go first.",
+          "answers": [
+            "Vou esperar o Tadeu ir primeiro.",
+            "Eu vou esperar o Tadeu.",
+            "Eu vou esperar um pouco."
+          ],
+          "to": "end_goal"
+        },
+        {
+          "english": "Do it yourself, right now, very fast.",
+          "answers": [
+            "Eu vou agora, muito rápido.",
+            "Vou agora mesmo, muito rápido."
+          ],
+          "to": "missed"
+        }
+      ]
+    },
+    {
+      "id": "match_sold",
+      "text": [
+        "O jogo é difícil. A gente precisa de um gol, ou os campeões são eles de novo.",
+        "Quase não temos mais tempo, e ainda não tem gol. Então, o Jonas está no chão. Pênalti!",
+        "Eu conheço bem o Tadeu, que está no gol deles. Ele é rápido, mas nunca espera. Se você espera um pouco, ele já está no chão.",
+        "Todo mundo olha para mim. O Ramiro também.",
+        "O Jonas vem falar comigo.",
+        "— Vai lá! — diz ele. — Você é o melhor, e o Tadeu nunca espera!"
+      ],
+      "english": [
+        "It's a hard match. We need a goal, or they're the champions again.",
+        "We have almost no time left, and still no goal. Then Jonas is on the ground. Penalty!",
+        "I know Tadeu, who's in their goal, very well. He's fast, but he never waits. If you wait a little, he's already on the ground.",
+        "Everybody looks at me. Ramiro does too.",
+        "Jonas comes to talk to me.",
+        "“Go on!” he says. “You're the best, and Tadeu never waits!”"
+      ],
+      "choices": [
+        {
+          "english": "Miss the penalty.",
+          "answers": [
+            "Eu vou perder o pênalti.",
+            "Vou perder o pênalti.",
+            "Vou perder."
+          ],
+          "to": "sold"
+        },
+        {
+          "english": "Score a goal.",
+          "answers": [
+            "Eu vou fazer o gol.",
+            "Vou fazer o gol.",
+            "Eu quero fazer o gol."
+          ],
+          "to": "end_goal"
+        },
+        {
+          "english": "Give the penalty to Jonas.",
+          "answers": [
+            "O pênalti é seu, Jonas.",
+            "Jonas, esse pênalti é seu.",
+            "É seu, Jonas."
+          ],
+          "to": "end_jonas"
+        }
+      ]
+    },
+    {
+      "id": "missed",
+      "text": [
+        "Eu vou rápido, mas o Tadeu também. Não é gol.",
+        "E o jogo acabou.",
+        "— Eu sei que você queria ganhar — diz Jonas. — Todo mundo perde um pênalti um dia.",
+        "Depois vem o Ramiro, com o dinheiro.",
+        "— Muito bem! — diz ele. — Todo mundo gosta de dinheiro, não é? Aqui está o seu.",
+        "Ele acha que eu perdi por ele. Mas eu queria ganhar."
+      ],
+      "english": [
+        "I go fast, but so does Tadeu. It isn't a goal.",
+        "And the match is over.",
+        "“I know you wanted to win,” says Jonas. “Everybody misses a penalty some day.”",
+        "Then Ramiro comes, with the money.",
+        "“Very good!” he says. “Everybody likes money, don't they? Here's yours.”",
+        "He thinks I missed for him. But I wanted to win."
+      ],
+      "choices": [
+        {
+          "english": "Take the money.",
+          "answers": [
+            "Eu quero o dinheiro.",
+            "Está bem, eu quero o dinheiro."
+          ],
+          "to": "end_money"
+        },
+        {
+          "english": "Tell him you don't want his money.",
+          "answers": [
+            "Eu não quero o seu dinheiro.",
+            "Não quero o seu dinheiro.",
+            "Não quero esse dinheiro."
+          ],
+          "to": "end_no_money"
+        }
+      ]
+    },
+    {
+      "id": "sold",
+      "text": [
+        "É fácil perder um pênalti. Não é gol, e o jogo acabou.",
+        "O Ramiro está muito feliz. Ele vem com o dinheiro, e agora o dinheiro é meu. Mais ninguém sabe disso.",
+        "O Jonas não está feliz, mas vem falar comigo.",
+        "— Todo mundo perde um pênalti um dia — diz ele. — Para mim, você ainda é o melhor."
+      ],
+      "english": [
+        "It's easy to miss a penalty. It isn't a goal, and the match is over.",
+        "Ramiro is very happy. He comes with the money, and now the money is mine. Nobody else knows about it.",
+        "Jonas isn't happy, but he comes to talk to me.",
+        "“Everybody misses a penalty some day,” he says. “To me, you're still the best.”"
+      ],
+      "choices": [
+        {
+          "english": "Don't tell him the truth. Say he's a good friend.",
+          "answers": [
+            "Você é um bom amigo, Jonas.",
+            "Você é um bom amigo."
+          ],
+          "to": "end_money"
+        },
+        {
+          "english": "Tell him the truth: it was for money.",
+          "answers": [
+            "Foi por dinheiro.",
+            "Foi pelo dinheiro.",
+            "Eu fiz isso por dinheiro."
+          ],
+          "to": "end_truth"
+        }
+      ]
+    },
+    {
+      "id": "end_goal",
+      "text": [
+        "O Tadeu não espera. Eu, sim. Ele já está no chão. Gol!",
+        "O jogo é nosso! A gente é campeão do Brasil!",
+        "O Ramiro não quer falar comigo. Ele perdeu muito dinheiro hoje, e ninguém gosta de perder.",
+        "Mas o nosso treinador quer falar comigo.",
+        "— A gente precisa de alguém para trabalhar com as crianças — diz ele. — Elas querem jogar como você.",
+        "Então eu ainda tenho um trabalho. E a minha filha já quer jogar também."
+      ],
+      "english": [
+        "Tadeu doesn't wait. I do. He's already on the ground. Goal!",
+        "The match is ours! We're the champions of Brazil!",
+        "Ramiro doesn't want to talk to me. He lost a lot of money today, and nobody likes to lose.",
+        "But our coach wants to talk to me.",
+        "“We need someone to work with the children,” he says. “They want to play like you.”",
+        "So I still have a job. And my daughter already wants to play too."
+      ]
+    },
+    {
+      "id": "match_jonas",
+      "text": [
+        "O jogo é muito difícil. A gente precisa de um gol, ou os campeões são eles de novo.",
+        "Quase não temos mais tempo, e ainda não tem gol. Então, pênalti para a gente!",
+        "O pênalti é do Jonas. Mas ele vem falar comigo.",
+        "— Estou com medo — diz ele. — O Tadeu está no gol, e ele é muito rápido.",
+        "Eu conheço bem o Tadeu. Ele é rápido, mas nunca espera. Se você espera um pouco, ele já está no chão."
+      ],
+      "english": [
+        "It's a very hard match. We need a goal, or they're the champions again.",
+        "We have almost no time left, and still no goal. Then, a penalty for us!",
+        "The penalty is Jonas's. But he comes to talk to me.",
+        "“I'm scared,” he says. “Tadeu is in goal, and he's very fast.”",
+        "I know Tadeu well. He's fast, but he never waits. If you wait a little, he's already on the ground."
+      ],
+      "choices": [
+        {
+          "english": "Tell Jonas to wait for Tadeu to go first.",
+          "answers": [
+            "Você tem que esperar o Tadeu ir primeiro.",
+            "Você tem que esperar o Tadeu.",
+            "Você tem que esperar um pouco."
+          ],
+          "to": "end_jonas"
+        },
+        {
+          "english": "Tell him that you're going to do it, then.",
+          "answers": [
+            "Então vou eu.",
+            "Tudo bem, vou eu.",
+            "Então o pênalti é meu."
+          ],
+          "to": "end_goal"
+        }
+      ]
+    },
+    {
+      "id": "end_jonas",
+      "text": [
+        "O Jonas sabe como é o Tadeu, e espera um pouco. O Tadeu não espera: ele já está no chão. Gol!",
+        "O jogo é nosso! A gente é campeão do Brasil!",
+        "O Jonas vai até a mãe dele.",
+        "— Você viu, mãe?",
+        "— Eu vi! Esse é o meu filho! — ela diz para todo mundo.",
+        "O Ramiro perdeu muito dinheiro hoje, e não quer falar comigo.",
+        "Eu não fiz o gol. Ainda não tenho dinheiro, e não tenho outro trabalho. Mas hoje eu estou feliz."
+      ],
+      "english": [
+        "Jonas knows what Tadeu is like, and he waits a little. Tadeu doesn't wait: he's already on the ground. Goal!",
+        "The match is ours! We're the champions of Brazil!",
+        "Jonas goes over to his mother.",
+        "“Did you see, Mum?”",
+        "“I saw! That's my son!” she tells everybody.",
+        "Ramiro lost a lot of money today, and he doesn't want to talk to me.",
+        "I didn't score the goal. I still don't have money, and I don't have another job. But today I'm happy."
+      ]
+    },
+    {
+      "id": "end_out",
+      "text": [
+        "O Jonas não quer mais falar comigo. Ele vai falar com o nosso treinador, e depois o treinador vem falar comigo.",
+        "— Você quer perder? Então hoje você não vai jogar.",
+        "Eu só posso ver o jogo. Mais tarde tem um pênalti, e é do Jonas. Gol! O jogo é nosso! A gente é campeão do Brasil!",
+        "Mas ninguém vem falar comigo.",
+        "O Ramiro não vai me dar nada, porque o pênalti não era meu. Era o último jogo da minha vida, e eu não estava lá com eles."
+      ],
+      "english": [
+        "Jonas doesn't want to talk to me anymore. He goes to talk to our coach, and then the coach comes to talk to me.",
+        "“You want to lose? Then you're not going to play today.”",
+        "I can only watch the match. Later there's a penalty, and it's Jonas's. Goal! The match is ours! We're the champions of Brazil!",
+        "But nobody comes to talk to me.",
+        "Ramiro isn't going to give me anything, because the penalty wasn't mine. It was the last match of my life, and I wasn't out there with them."
+      ]
+    },
+    {
+      "id": "end_money",
+      "text": [
+        "Agora eu tenho muito dinheiro, e não preciso trabalhar.",
+        "Mas a minha filha não sabe de nada.",
+        "— Papai, você nunca perde um pênalti — diz ela. — O que aconteceu?",
+        "— O Tadeu foi muito rápido.",
+        "— E de onde veio todo esse dinheiro?",
+        "— Do meu trabalho.",
+        "Não posso dizer a verdade para ela."
+      ],
+      "english": [
+        "Now I have a lot of money, and I don't need to work.",
+        "But my daughter doesn't know anything about it.",
+        "“Daddy, you never miss a penalty,” she says. “What happened?”",
+        "“Tadeu was very fast.”",
+        "“And where did all this money come from?”",
+        "“From my work.”",
+        "I can't tell her the truth."
+      ]
+    },
+    {
+      "id": "end_no_money",
+      "text": [
+        "— Mas você perdeu! — diz Ramiro.",
+        "— Eu perdi, mas não foi por você. Eu queria fazer o gol.",
+        "O Ramiro vai para casa com o dinheiro dele.",
+        "Depois vem a minha filha.",
+        "— Você perdeu, papai.",
+        "— Eu sei. Ninguém gosta de perder.",
+        "— E agora? O que você vai fazer?",
+        "— Agora eu tenho que encontrar um trabalho.",
+        "— Você pode me ajudar — diz ela. — Eu quero jogar como você."
+      ],
+      "english": [
+        "“But you missed!” says Ramiro.",
+        "“I missed, but it wasn't for you. I wanted to score.”",
+        "Ramiro goes home with his money.",
+        "Then my daughter comes.",
+        "“You lost, Daddy.”",
+        "“I know. Nobody likes to lose.”",
+        "“And now? What are you going to do?”",
+        "“Now I have to find a job.”",
+        "“You can help me,” she says. “I want to play like you.”"
+      ]
+    },
+    {
+      "id": "end_truth",
+      "text": [
+        "— Por dinheiro? — diz Jonas. — Eu queria ser como você. Agora não quero mais.",
+        "Eu ainda estou com o dinheiro do Ramiro. Então eu vou falar com o nosso treinador.",
+        "— Esse dinheiro é do Ramiro. Eu perdi o pênalti por causa dele.",
+        "Agora todo mundo sabe a verdade. A polícia quer falar com o Ramiro, e comigo também.",
+        "Mais tarde, o Jonas vem falar comigo.",
+        "— O que você fez não foi certo — diz ele. — Mas pelo menos você disse a verdade."
+      ],
+      "english": [
+        "“For money?” says Jonas. “I wanted to be like you. Now I don't anymore.”",
+        "I still have Ramiro's money with me. So I go and talk to our coach.",
+        "“This money is Ramiro's. I missed the penalty because of him.”",
+        "Now everybody knows the truth. The police want to talk to Ramiro, and to me too.",
+        "Later, Jonas comes to talk to me.",
+        "“What you did wasn't right,” he says. “But at least you told the truth.”"
+      ]
+    }
+  ]
+}

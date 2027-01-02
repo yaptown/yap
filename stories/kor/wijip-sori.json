@@ -1,0 +1,365 @@
+{
+  "language": "kor",
+  "grams": 300,
+  "choice_grams": 300,
+  "title": "쿵쿵쿵!",
+  "title_english": "Thump, Thump, Thump!",
+  "genre": "everyday",
+  "names": [
+    "도윤"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "윗집",
+        "아랫집"
+      ],
+      "english": "the flat upstairs (아랫집: the flat downstairs)"
+    },
+    {
+      "forms": [
+        "밤"
+      ],
+      "english": "night"
+    },
+    {
+      "forms": [
+        "뛰어",
+        "뛰어요",
+        "뛰지 마",
+        "뛰지 마세요",
+        "뛰어도 돼요",
+        "뛸게요"
+      ],
+      "english": "run, jump around (뛰지 마: don’t run)"
+    },
+    {
+      "forms": [
+        "쿵쿵쿵"
+      ],
+      "english": "thump, thump, thump"
+    },
+    {
+      "forms": [
+        "누구세요"
+      ],
+      "english": "who is it? (polite)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "지금은 밤이에요. 난 내일 일이 있어요. 하지만 못 자요.",
+        "쿵쿵쿵! 또 윗집이에요. 윗집은 밤에 계속 뛰어요.",
+        "오늘은 내가 윗집에 가요.",
+        "“누구세요? 난 도윤이예요!”"
+      ],
+      "english": [
+        "It’s night. I have work tomorrow. But I can’t sleep.",
+        "Thump, thump, thump! It’s the flat upstairs again. The people upstairs keep running around at night.",
+        "Tonight I’m the one who goes upstairs.",
+        "“Who are you? I’m Doyun!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the little boy, Doyun, that you’re from downstairs.",
+          "answers": [
+            "난 아랫집 사람이야.",
+            "나는 아랫집 사람이야.",
+            "아랫집 사람이야."
+          ],
+          "to": "down"
+        },
+        {
+          "english": "Ask the little boy, Doyun, who’s running.",
+          "answers": [
+            "누가 뛰어?",
+            "누가 계속 뛰어?",
+            "누가 밤에 뛰어?"
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Tell the little boy, Doyun, that you can’t sleep.",
+          "answers": [
+            "난 못 자.",
+            "나 못 자.",
+            "난 지금 못 자."
+          ],
+          "to": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "down",
+      "text": [
+        "“아랫집이요? 그럼 우리랑 같이 뛰어요!”",
+        "“너는 왜 밤에 뛰어?”",
+        "“아빠는 계속 일을 해요. 그래서 밤에만 집에 있어요. 그래서 우리는 밤에 뛰어요!”"
+      ],
+      "english": [
+        "“From downstairs? Then come and run with us!”",
+        "“Why do you run at night?”",
+        "“Dad works all the time. So he’s only home at night. So we run at night!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Doyun not to run at night.",
+          "answers": [
+            "밤에는 뛰지 마.",
+            "밤에 뛰지 마."
+          ],
+          "to": "nokid"
+        },
+        {
+          "english": "Ask Doyun where his dad is.",
+          "answers": [
+            "아빠는 어디 있어?",
+            "아빠 어디 있어?"
+          ],
+          "to": "dad"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "“나랑 아빠요! 밤에는 꼭 같이 뛰어요!”",
+        "“난 아랫집 사람이야. 왜 밤에 뛰어?”",
+        "“아빠는 계속 일을 해요. 그래서 밤에만 집에 있어요. 그래서 우리는 밤에 뛰어요!”"
+      ],
+      "english": [
+        "“Me and Dad! We always run together at night!”",
+        "“I’m from downstairs. Why do you run at night?”",
+        "“Dad works all the time. So he’s only home at night. So we run at night!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Doyun not to run at night.",
+          "answers": [
+            "밤에는 뛰지 마.",
+            "밤에 뛰지 마."
+          ],
+          "to": "nokid"
+        },
+        {
+          "english": "Ask Doyun where his dad is.",
+          "answers": [
+            "아빠는 어디 있어?",
+            "아빠 어디 있어?"
+          ],
+          "to": "dad"
+        }
+      ]
+    },
+    {
+      "id": "sleep",
+      "text": [
+        "“왜 못 자요?”",
+        "“난 아랫집 사람이야. 밤에 계속 쿵쿵쿵이야. 너는 왜 밤에 뛰어?”",
+        "“아빠는 계속 일을 해요. 그래서 밤에만 집에 있어요. 그래서 우리는 밤에 뛰어요!”"
+      ],
+      "english": [
+        "“Why can’t you sleep?”",
+        "“I’m from downstairs. It’s thump, thump, thump all night. Why do you run at night?”",
+        "“Dad works all the time. So he’s only home at night. So we run at night!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Doyun not to run at night.",
+          "answers": [
+            "밤에는 뛰지 마.",
+            "밤에 뛰지 마."
+          ],
+          "to": "nokid"
+        },
+        {
+          "english": "Ask Doyun where his dad is.",
+          "answers": [
+            "아빠는 어디 있어?",
+            "아빠 어디 있어?"
+          ],
+          "to": "dad"
+        }
+      ]
+    },
+    {
+      "id": "nokid",
+      "text": [
+        "“그럼 난 언제 아빠랑 뛰어요?”",
+        "도윤이 아빠도 여기 와요.",
+        "“도윤아, 무슨 일이야?”",
+        "“전 아랫집 사람이에요. 밤에 계속 쿵쿵쿵이에요. 그래서 못 자요.”",
+        "“우리 때문에요? 우리가 그렇게 많이 뛰어요?”",
+        "“아빠, 그럼 우리 이제 못 뛰어? 제발! 오늘 밤만!”"
+      ],
+      "english": [
+        "“Then when do I get to run with Dad?”",
+        "Doyun’s dad comes over too.",
+        "“Doyun, what’s going on?”",
+        "“I’m from downstairs. It’s thump, thump, thump all night. So I can’t sleep.”",
+        "“Because of us? Do we really run that much?”",
+        "“Dad, so we can’t run any more? Please! Just tonight!”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest to Doyun’s dad that you go to your place together and see.",
+          "answers": [
+            "우리 집에 같이 가 봐요.",
+            "저랑 같이 우리 집에 가 봐요.",
+            "같이 우리 집에 가 봐요."
+          ],
+          "to": "hear"
+        },
+        {
+          "english": "Tell Doyun’s dad that tonight it’s OK to run.",
+          "answers": [
+            "오늘은 뛰어도 돼요.",
+            "오늘은 괜찮아요. 뛰어도 돼요.",
+            "오늘 밤은 뛰어도 돼요."
+          ],
+          "to": "allow"
+        }
+      ]
+    },
+    {
+      "id": "dad",
+      "text": [
+        "“아빠! 이리 와! 아랫집 사람이 왔어!”",
+        "도윤이 아빠도 여기 와요.",
+        "“아, 아랫집이요? 무슨 일이에요?”",
+        "“밤에 계속 쿵쿵쿵이에요. 그래서 못 자요.”",
+        "“우리 때문에요? 우리가 그렇게 많이 뛰어요?”",
+        "“아빠, 그럼 우리 이제 못 뛰어? 제발! 오늘 밤만!”"
+      ],
+      "english": [
+        "“Dad! Come here! Someone from downstairs is here!”",
+        "Doyun’s dad comes over too.",
+        "“Oh, from downstairs? What’s the matter?”",
+        "“It’s thump, thump, thump all night. So I can’t sleep.”",
+        "“Because of us? Do we really run that much?”",
+        "“Dad, so we can’t run any more? Please! Just tonight!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Doyun’s dad not to run at night.",
+          "answers": [
+            "밤에는 뛰지 마세요.",
+            "밤에 뛰지 마세요."
+          ],
+          "to": "quiet"
+        },
+        {
+          "english": "Suggest to Doyun’s dad that you go to your place together and see.",
+          "answers": [
+            "우리 집에 같이 가 봐요.",
+            "저랑 같이 우리 집에 가 봐요.",
+            "같이 우리 집에 가 봐요."
+          ],
+          "to": "hear"
+        },
+        {
+          "english": "Tell Doyun’s dad that tonight it’s OK to run.",
+          "answers": [
+            "오늘은 뛰어도 돼요.",
+            "오늘은 괜찮아요. 뛰어도 돼요.",
+            "오늘 밤은 뛰어도 돼요."
+          ],
+          "to": "allow"
+        }
+      ]
+    },
+    {
+      "id": "hear",
+      "text": [
+        "“네, 같이 가 봐요. 도윤아, 너는 여기서 뛰어 봐!”",
+        "이제 도윤이 아빠는 우리 집에 있어요. 도윤이는 윗집에 혼자 있어요.",
+        "쿵쿵쿵! 쿵쿵쿵!",
+        "“이게 다 우리 도윤이예요? 도윤이 혼자요? 아, 이렇게는 안 돼요! 그런데 전 밤에만 집에 있어요. 그럼 도윤이랑 언제 뛰어요?”"
+      ],
+      "english": [
+        "“OK, let’s go and see. Doyun, you try running here!”",
+        "Now Doyun’s dad is at my place. Doyun is upstairs on his own.",
+        "Thump, thump, thump! Thump, thump, thump!",
+        "“All this is our Doyun? Just Doyun? Oh, we can’t go on like this! But I’m only home at night. So when do I get to run with Doyun?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Doyun’s dad not to run at night.",
+          "answers": [
+            "밤에는 뛰지 마세요.",
+            "밤에 뛰지 마세요."
+          ],
+          "to": "quiet"
+        },
+        {
+          "english": "Suggest that you all run here together.",
+          "answers": [
+            "여기서 같이 뛰어요.",
+            "여기서 다 같이 뛰어요.",
+            "우리 여기서 같이 뛰어요."
+          ],
+          "to": "join"
+        }
+      ]
+    },
+    {
+      "id": "quiet",
+      "text": [
+        "“네. 이제 밤에는 안 뛸게요.”",
+        "그리고 정말 밤에 아무도 안 뛰어요. 나도 잘 자요.",
+        "그런데 도윤이는요?",
+        "난 다시 윗집에 가요.",
+        "“도윤아, 이제 밤에 아빠랑 뭐 해?”",
+        "“그냥 같이 있어요. 아빠가 말을 많이 해요. 나도 말을 많이 해요. 난 그게 더 좋아요!”"
+      ],
+      "english": [
+        "“All right. We won’t run at night any more.”",
+        "And nobody does run at night. I sleep well too.",
+        "But what about Doyun?",
+        "I go upstairs again.",
+        "“Doyun, what do you do with your dad at night now?”",
+        "“We just spend time together. Dad talks a lot. I talk a lot too. I like that better!”"
+      ]
+    },
+    {
+      "id": "allow",
+      "text": [
+        "“정말요? 정말 뛰어도 돼요?”",
+        "“네. 하지만 오늘 밤만요.”",
+        "“아빠, 빨리! 빨리!”",
+        "난 다시 집에 와요. 쿵쿵쿵! 도윤이가 뛰어요. 쿵쿵쿵! 아빠도 뛰어요.",
+        "그리고 이제… 아무도 안 뛰어요. 도윤이도 자요. 도윤이 아빠도 자요. 그리고 나도 이제 자요."
+      ],
+      "english": [
+        "“Really? Is it really OK to run?”",
+        "“Yes. But only tonight.”",
+        "“Dad, quick! Quick!”",
+        "I come back home. Thump, thump, thump! Doyun is running. Thump, thump, thump! His dad is running too.",
+        "And now… nobody’s running. Doyun is asleep. His dad is asleep. And now I’m going to sleep too."
+      ]
+    },
+    {
+      "id": "join",
+      "text": [
+        "“여기서요? 정말 괜찮아요?”",
+        "“네! 여기서 뛰어요. 그럼 윗집에서는 아무도 안 뛰어요!”",
+        "도윤이 아빠가 윗집에 가요. 그리고 곧 도윤이랑 같이 다시 와요.",
+        "우리는 다 같이 뛰어요. 쿵쿵쿵! 정말 좋아요!",
+        "어? 어떤 사람이 왔어요.",
+        "“전 아랫집 사람이에요. 지금은 밤이에요! 뛰지 마세요!”",
+        "아… 우리도 윗집이에요."
+      ],
+      "english": [
+        "“Here? Is that really OK?”",
+        "“Yes! Run here. Then nobody will be running upstairs!”",
+        "Doyun’s dad goes upstairs. And soon he comes back with Doyun.",
+        "We all run around together. Thump, thump, thump! It’s really great!",
+        "Huh? Somebody has come.",
+        "“I’m from downstairs. It’s night! Don’t run!”",
+        "Oh… We’re the flat upstairs too."
+      ]
+    }
+  ]
+}

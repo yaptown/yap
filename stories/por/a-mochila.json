@@ -1,0 +1,666 @@
+{
+  "language": "por",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "A mochila",
+  "title_english": "The Backpack",
+  "genre": "spy thriller",
+  "names": [
+    "Valter"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "mochila"
+      ],
+      "english": "backpack"
+    },
+    {
+      "forms": [
+        "ônibus"
+      ],
+      "english": "bus"
+    },
+    {
+      "forms": [
+        "prefeito"
+      ],
+      "english": "mayor"
+    },
+    {
+      "forms": [
+        "caderno"
+      ],
+      "english": "notebook"
+    },
+    {
+      "forms": [
+        "polícia"
+      ],
+      "english": "police (eu sou da polícia: I'm a police officer)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Esta noite eu só quero ir para casa, mas o ônibus ainda não chegou.",
+        "Então um garoto vem até aqui, muito rápido, com uma mochila.",
+        "— Valter! Isso é para você! Não deixe ninguém ver!",
+        "Agora a mochila está comigo. Mas eu não sou o Valter."
+      ],
+      "english": [
+        "Tonight I just want to go home, but the bus hasn't arrived yet.",
+        "Then a boy comes over here, very fast, with a backpack.",
+        "“Valter! This is for you! Don't let anyone see it!”",
+        "Now I have the backpack. But I'm not Valter."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're not Valter.",
+          "answers": [
+            "Eu não sou o Valter!",
+            "Não sou o Valter."
+          ],
+          "to": "boy"
+        },
+        {
+          "english": "Say that you want to see what's in the backpack.",
+          "answers": [
+            "Eu quero ver o que tem na mochila.",
+            "Quero ver o que tem na mochila.",
+            "Vou ver o que tem na mochila."
+          ],
+          "to": "open"
+        }
+      ]
+    },
+    {
+      "id": "boy",
+      "text": [
+        "— Não? Nossa! — diz o garoto. — Olha, na mochila tem um caderno do prefeito. O dinheiro da água está com ele, e está tudo aí no caderno!",
+        "Na minha casa não tem água há muito tempo. O prefeito sempre diz que não tem dinheiro.",
+        "— O Valter vem aqui para me encontrar. Ele vai escrever sobre isso, e as pessoas vão saber a verdade — diz o garoto. — Mas eu não posso esperar! Um homem do prefeito está atrás de mim. Ele vai dizer que é da polícia, mas não é verdade!",
+        "— E a mochila?",
+        "— É para o Valter! Por favor, você tem que me ajudar!",
+        "E o garoto não está mais aqui. A mochila ainda está comigo."
+      ],
+      "english": [
+        "“No? Oh my!” says the boy. “Look, in the backpack there's a notebook of the mayor's. He has the water money, and it's all there in the notebook!”",
+        "At my house there hasn't been any water for a long time. The mayor always says there's no money.",
+        "“Valter is coming here to meet me. He's going to write about it, and people will know the truth,” says the boy. “But I can't wait! One of the mayor's men is after me. He'll say he's from the police, but it isn't true!”",
+        "“And the backpack?”",
+        "“It's for Valter! Please, you have to help me!”",
+        "And the boy is gone already. I still have the backpack."
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to find Valter.",
+          "answers": [
+            "Eu vou encontrar o Valter.",
+            "Vou encontrar o Valter.",
+            "Eu quero encontrar o Valter."
+          ],
+          "to": "find"
+        },
+        {
+          "english": "Say that you're going to read the notebook.",
+          "answers": [
+            "Eu vou ler o caderno.",
+            "Vou ler o caderno.",
+            "Quero ler o caderno."
+          ],
+          "to": "read"
+        },
+        {
+          "english": "Say that you have nothing to do with this.",
+          "answers": [
+            "Eu não tenho nada a ver com isso.",
+            "Não tenho nada a ver com isso.",
+            "Isso não é comigo."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "open",
+      "text": [
+        "O garoto não está mais aqui. Na mochila tem um caderno do prefeito, e isso aqui:",
+        "“Valter: o dinheiro da água está com o prefeito. Está tudo no caderno. Você precisa escrever sobre isso, e aí as pessoas vão saber a verdade.",
+        "Um homem do prefeito está atrás de mim. Ele vai dizer que é da polícia, mas não é verdade.”",
+        "Na minha casa não tem água há muito tempo. O prefeito sempre diz que não tem dinheiro."
+      ],
+      "english": [
+        "The boy is gone already. In the backpack there's a notebook of the mayor's, and this here:",
+        "“Valter: the mayor has the water money. It's all in the notebook. You need to write about it, and then people will know the truth.",
+        "One of the mayor's men is after me. He'll say he's from the police, but it isn't true.”",
+        "At my house there hasn't been any water for a long time. The mayor always says there's no money."
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to find Valter.",
+          "answers": [
+            "Eu vou encontrar o Valter.",
+            "Vou encontrar o Valter.",
+            "Eu quero encontrar o Valter."
+          ],
+          "to": "find"
+        },
+        {
+          "english": "Say that you're going to read the notebook.",
+          "answers": [
+            "Eu vou ler o caderno.",
+            "Vou ler o caderno.",
+            "Quero ler o caderno."
+          ],
+          "to": "read"
+        },
+        {
+          "english": "Say that you have nothing to do with this.",
+          "answers": [
+            "Eu não tenho nada a ver com isso.",
+            "Não tenho nada a ver com isso.",
+            "Isso não é comigo."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "find",
+      "text": [
+        "— Você é o Valter?",
+        "— Não.",
+        "— E o senhor?",
+        "— Também não.",
+        "Então um homem vem até aqui. Ele quer encontrar alguém.",
+        "— Oi. Eu sou da polícia. Você viu um garoto com uma mochila?",
+        "A mochila está atrás de mim."
+      ],
+      "english": [
+        "“Are you Valter?”",
+        "“No.”",
+        "“And you, sir?”",
+        "“Me neither.”",
+        "Then a man comes over here. He's trying to find somebody.",
+        "“Hi. I'm from the police. Have you seen a boy with a backpack?”",
+        "The backpack is behind me."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you didn't see anyone.",
+          "answers": [
+            "Não, não vi ninguém.",
+            "Não vi ninguém.",
+            "Eu não vi ninguém."
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Give him the backpack.",
+          "answers": [
+            "Aqui está a mochila.",
+            "Sim, aqui está a mochila.",
+            "Vi. Aqui está a mochila."
+          ],
+          "to": "gave"
+        },
+        {
+          "english": "Tell everybody that this man is the mayor's friend.",
+          "answers": [
+            "Esse homem é amigo do prefeito!",
+            "Pessoal, esse homem é amigo do prefeito!"
+          ],
+          "to": "shout"
+        }
+      ]
+    },
+    {
+      "id": "read",
+      "text": [
+        "Está tudo no caderno: o dinheiro da água, e o nome das pessoas que têm esse dinheiro agora. É muito dinheiro!",
+        "Então um homem vem até aqui. Ele quer encontrar alguém. O caderno já está na mochila, atrás de mim.",
+        "— Oi. Eu sou da polícia. Você viu um garoto com uma mochila?"
+      ],
+      "english": [
+        "It's all in the notebook: the water money, and the names of the people who have that money now. It's a lot of money!",
+        "Then a man comes over here. He's trying to find somebody. The notebook is already in the backpack, behind me.",
+        "“Hi. I'm from the police. Have you seen a boy with a backpack?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you didn't see anyone.",
+          "answers": [
+            "Não, não vi ninguém.",
+            "Não vi ninguém.",
+            "Eu não vi ninguém."
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Give him the backpack.",
+          "answers": [
+            "Aqui está a mochila.",
+            "Sim, aqui está a mochila.",
+            "Vi. Aqui está a mochila."
+          ],
+          "to": "gave"
+        },
+        {
+          "english": "Tell everybody that this man is the mayor's friend.",
+          "answers": [
+            "Esse homem é amigo do prefeito!",
+            "Pessoal, esse homem é amigo do prefeito!"
+          ],
+          "to": "shout"
+        }
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "Eu não quero saber disso. A mochila está ali atrás, e não está mais comigo.",
+        "Então um homem vem até aqui.",
+        "— Oi, pessoal. Eu sou da polícia. Alguém viu um garoto com uma mochila?",
+        "Deve ser o homem do prefeito. Mas ninguém viu nada, e ele ainda não viu a mochila.",
+        "E o meu ônibus está aqui."
+      ],
+      "english": [
+        "I don't want anything to do with it. The backpack is back there, and I don't have it anymore.",
+        "Then a man comes over here.",
+        "“Hi, everyone. I'm from the police. Has anybody seen a boy with a backpack?”",
+        "It must be the mayor's man. But nobody saw anything, and he hasn't seen the backpack yet.",
+        "And my bus is here."
+      ],
+      "choices": [
+        {
+          "english": "Say that the backpack is coming with you.",
+          "answers": [
+            "A mochila vai comigo.",
+            "A mochila vem comigo."
+          ],
+          "to": "bus"
+        },
+        {
+          "english": "Say that you're going home without the backpack.",
+          "answers": [
+            "Eu vou para casa sem a mochila.",
+            "Vou para casa sem a mochila."
+          ],
+          "to": "end_home"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "— Não? E o que é isso aí atrás?",
+        "— É a minha mochila.",
+        "— Eu quero ver o que tem aí.",
+        "E agora o meu ônibus está aqui."
+      ],
+      "english": [
+        "“No? And what's that back there?”",
+        "“It's my backpack.”",
+        "“I want to see what's in there.”",
+        "And now my bus is here."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you have to go.",
+          "answers": [
+            "Eu tenho que ir.",
+            "Tenho que ir.",
+            "Eu tenho que ir para casa."
+          ],
+          "to": "bus"
+        },
+        {
+          "english": "Give him the backpack.",
+          "answers": [
+            "Aqui está a mochila.",
+            "Tudo bem, aqui está a mochila.",
+            "Está bem, aqui está."
+          ],
+          "to": "gave"
+        },
+        {
+          "english": "Tell everybody that this man is the mayor's friend.",
+          "answers": [
+            "Esse homem é amigo do prefeito!",
+            "Pessoal, esse homem é amigo do prefeito!"
+          ],
+          "to": "shout"
+        }
+      ]
+    },
+    {
+      "id": "bus",
+      "text": [
+        "Agora eu estou no ônibus com a mochila. Mas o homem do prefeito viu a mochila, e ele também está aqui, atrás de mim!",
+        "Com todo mundo aqui, ele ainda não fez nada. Ele está esperando.",
+        "Então um homem que já estava no ônibus me diz:",
+        "— Desculpe, você viu um garoto com uma mochila? Ele queria me encontrar aqui, mas eu não vejo ninguém lá fora. Meu nome é Valter."
+      ],
+      "english": [
+        "Now I'm on the bus with the backpack. But the mayor's man saw the backpack, and he's here too, behind me!",
+        "With everybody here, he hasn't done anything yet. He's waiting.",
+        "Then a man who was already on the bus says to me:",
+        "“Excuse me, have you seen a boy with a backpack? He wanted to meet me here, but I don't see anyone outside. My name is Valter.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the backpack is for him.",
+          "answers": [
+            "A mochila é para você.",
+            "Essa mochila é para você.",
+            "Aqui está a sua mochila."
+          ],
+          "to": "end_news_bus"
+        },
+        {
+          "english": "Ask him how you can know that he's Valter.",
+          "answers": [
+            "Como eu sei que você é o Valter?",
+            "Como posso saber que você é o Valter?"
+          ],
+          "to": "proof_bus"
+        },
+        {
+          "english": "Read the notebook to everybody.",
+          "answers": [
+            "Pessoal, eu vou ler isso para vocês!",
+            "Eu vou ler o caderno para todo mundo.",
+            "Vou ler o caderno para as pessoas."
+          ],
+          "to": "end_all_bus"
+        }
+      ]
+    },
+    {
+      "id": "proof_bus",
+      "text": [
+        "— Você não me conhece, eu sei — diz ele. — Olha, o meu nome está aqui. E eu sei o que tem na mochila: um caderno do prefeito.",
+        "É verdade: o nome dele é Valter.",
+        "— O garoto viu o que o prefeito fez, e ele quer dizer a verdade. E eu quero escrever sobre isso. Você pode me ajudar?"
+      ],
+      "english": [
+        "“You don't know me, I know,” he says. “Look, my name is here. And I know what's in the backpack: a notebook of the mayor's.”",
+        "It's true: his name is Valter.",
+        "“The boy saw what the mayor did, and he wants to tell the truth. And I want to write about it. Can you help me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the backpack is for him.",
+          "answers": [
+            "A mochila é para você.",
+            "Essa mochila é para você.",
+            "Sim, a mochila é para você."
+          ],
+          "to": "end_news_bus"
+        },
+        {
+          "english": "Read the notebook to everybody.",
+          "answers": [
+            "Pessoal, eu vou ler isso para vocês!",
+            "Eu vou ler o caderno para todo mundo.",
+            "Vou ler o caderno para as pessoas."
+          ],
+          "to": "end_all_bus"
+        }
+      ]
+    },
+    {
+      "id": "shout",
+      "text": [
+        "Todo mundo olha para o homem.",
+        "— Amigo do prefeito? — diz uma mulher. — Então onde está a nossa água?",
+        "— É! Onde está o nosso dinheiro? — diz uma senhora.",
+        "O homem do prefeito não quer falar com elas. Ele só quer ir embora, e vai para o carro dele, muito rápido.",
+        "O meu ônibus está aqui, mas eu ainda não posso ir.",
+        "Depois outro homem quer falar comigo.",
+        "— Meu nome é Valter. Eu estou procurando um garoto com uma mochila. Ele queria me dar uma coisa."
+      ],
+      "english": [
+        "Everybody looks at the man.",
+        "“The mayor's friend?” says a woman. “Then where's our water?”",
+        "“Yeah! Where's our money?” says an old lady.",
+        "The mayor's man doesn't want to talk to them. He just wants to leave, and he goes to his car, very fast.",
+        "My bus is here, but I can't go yet.",
+        "Then another man wants to talk to me.",
+        "“My name is Valter. I'm looking for a boy with a backpack. He wanted to give me something.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the backpack is for him.",
+          "answers": [
+            "A mochila é para você.",
+            "Essa mochila é para você.",
+            "Aqui está a sua mochila."
+          ],
+          "to": "end_news"
+        },
+        {
+          "english": "Ask him how you can know that he's Valter.",
+          "answers": [
+            "Como eu sei que você é o Valter?",
+            "Como posso saber que você é o Valter?"
+          ],
+          "to": "proof"
+        },
+        {
+          "english": "Read the notebook to everybody.",
+          "answers": [
+            "Pessoal, eu vou ler isso para vocês!",
+            "Eu vou ler o caderno para todo mundo.",
+            "Vou ler o caderno para as pessoas."
+          ],
+          "to": "end_all"
+        }
+      ]
+    },
+    {
+      "id": "proof",
+      "text": [
+        "— Você não me conhece, eu sei — diz ele. — Olha, o meu nome está aqui. E eu sei o que tem na mochila: um caderno do prefeito.",
+        "É verdade: o nome dele é Valter.",
+        "— O garoto viu o que o prefeito fez, e ele quer dizer a verdade. E eu quero escrever sobre isso. Você pode me ajudar?"
+      ],
+      "english": [
+        "“You don't know me, I know,” he says. “Look, my name is here. And I know what's in the backpack: a notebook of the mayor's.”",
+        "It's true: his name is Valter.",
+        "“The boy saw what the mayor did, and he wants to tell the truth. And I want to write about it. Can you help me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the backpack is for him.",
+          "answers": [
+            "A mochila é para você.",
+            "Essa mochila é para você.",
+            "Sim, a mochila é para você."
+          ],
+          "to": "end_news"
+        },
+        {
+          "english": "Read the notebook to everybody.",
+          "answers": [
+            "Pessoal, eu vou ler isso para vocês!",
+            "Eu vou ler o caderno para todo mundo.",
+            "Vou ler o caderno para as pessoas."
+          ],
+          "to": "end_all"
+        }
+      ]
+    },
+    {
+      "id": "gave",
+      "text": [
+        "— Muito bem — diz o homem. Agora a mochila está com ele, e ele vai para o carro dele.",
+        "Então outro homem vem falar comigo.",
+        "— Desculpe, você viu um garoto com uma mochila? Ele queria me dar um caderno. Meu nome é Valter."
+      ],
+      "english": [
+        "“Very good,” says the man. Now he has the backpack, and he goes toward his car.",
+        "Then another man comes to talk to me.",
+        "“Excuse me, have you seen a boy with a backpack? He wanted to give me a notebook. My name is Valter.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that that man has the backpack.",
+          "answers": [
+            "A mochila está com aquele homem!",
+            "Aquele homem está com a mochila!"
+          ],
+          "to": "chase"
+        },
+        {
+          "english": "Tell him that you didn't see anyone.",
+          "answers": [
+            "Não, não vi ninguém.",
+            "Não vi ninguém.",
+            "Eu não vi ninguém."
+          ],
+          "to": "end_lost"
+        }
+      ]
+    },
+    {
+      "id": "chase",
+      "text": [
+        "O Valter e eu vamos atrás dele.",
+        "— Ei! — diz Valter. — Essa mochila não é sua!",
+        "As pessoas querem saber o que está acontecendo.",
+        "— Eu sou da polícia — diz o homem.",
+        "— Então vamos falar com a polícia agora! — diz Valter.",
+        "O homem não quer isso. Ele não quer mais a mochila, só quer ir embora. Agora a mochila está comigo de novo.",
+        "O meu ônibus está aqui, mas eu ainda não posso ir."
+      ],
+      "english": [
+        "Valter and I go after him.",
+        "“Hey!” says Valter. “That backpack isn't yours!”",
+        "People want to know what's going on.",
+        "“I'm from the police,” says the man.",
+        "“Then let's go talk to the police now!” says Valter.",
+        "The man doesn't want that. He doesn't want the backpack anymore, he just wants to leave. Now I have the backpack again.",
+        "My bus is here, but I can't go yet."
+      ],
+      "choices": [
+        {
+          "english": "Tell Valter that the backpack is for him.",
+          "answers": [
+            "A mochila é para você.",
+            "Essa mochila é para você.",
+            "Aqui está a sua mochila."
+          ],
+          "to": "end_news"
+        },
+        {
+          "english": "Read the notebook to everybody.",
+          "answers": [
+            "Pessoal, eu vou ler isso para vocês!",
+            "Eu vou ler o caderno para todo mundo.",
+            "Vou ler o caderno para as pessoas."
+          ],
+          "to": "end_all"
+        }
+      ]
+    },
+    {
+      "id": "end_news",
+      "text": [
+        "— Finalmente! — diz Valter. — Agora eu vou falar com a polícia. E amanhã as pessoas vão ler sobre isso!",
+        "E depois as pessoas só querem falar do prefeito.",
+        "Agora o prefeito é outro. E na minha casa, finalmente, tem água!"
+      ],
+      "english": [
+        "“At last!” says Valter. “Now I'm going to talk to the police. And tomorrow people are going to read about this!”",
+        "And after that, people only want to talk about the mayor.",
+        "Now there's a different mayor. And at my house, finally, there's water!"
+      ]
+    },
+    {
+      "id": "end_all",
+      "text": [
+        "As pessoas querem ouvir. Está tudo no caderno: o prefeito, os amigos dele e o nosso dinheiro.",
+        "— É o dinheiro da nossa água! — diz uma mulher.",
+        "— Vamos falar com o prefeito! — diz uma senhora. — Agora!",
+        "E hoje o ônibus não vai para a minha casa. Nós vamos todos para a casa do prefeito!",
+        "O Valter também vem. Ele já está pronto para escrever tudo!"
+      ],
+      "english": [
+        "People want to listen. It's all in the notebook: the mayor, his friends and our money.",
+        "“It's the money for our water!” says a woman.",
+        "“Let's go talk to the mayor!” says an old lady. “Now!”",
+        "And today the bus isn't going to my house. We're all going to the mayor's house!",
+        "Valter comes too. He's already ready to write it all down!"
+      ]
+    },
+    {
+      "id": "end_home",
+      "text": [
+        "Em casa ainda não tem água.",
+        "O prefeito diz que não tem dinheiro para isso, e ninguém quer saber se é verdade.",
+        "Eu sei que não é. Mas a mochila não está mais comigo, e agora eu não posso fazer nada."
+      ],
+      "english": [
+        "At home there still isn't any water.",
+        "The mayor says there's no money for that, and nobody wants to know if it's true.",
+        "I know it isn't. But I don't have the backpack anymore, and now I can't do anything."
+      ]
+    },
+    {
+      "id": "end_lost",
+      "text": [
+        "— Então ele não veio — diz Valter. — Sem o caderno eu não posso escrever nada.",
+        "E ele vai para casa. Eu também.",
+        "O homem não era da polícia. Agora o caderno está com o prefeito, e o dinheiro também.",
+        "E na minha casa ainda não tem água."
+      ],
+      "english": [
+        "“Then he didn't come,” says Valter. “Without the notebook I can't write anything.”",
+        "And he goes home. So do I.",
+        "The man wasn't from the police. Now the mayor has the notebook, and the money too.",
+        "And at my house there still isn't any water."
+      ]
+    },
+    {
+      "id": "end_news_bus",
+      "text": [
+        "O homem do prefeito vem até nós.",
+        "— Essa mochila é minha!",
+        "— Sua? — diz Valter. — Então vamos falar com a polícia!",
+        "Agora o ônibus todo olha para o homem. Ele não quer falar com a polícia. Ele só quer sair daqui, muito rápido.",
+        "— Agora eu posso escrever a verdade! — diz Valter. — Amanhã as pessoas vão ler sobre isso.",
+        "E depois as pessoas só querem falar do prefeito.",
+        "Agora o prefeito é outro. E na minha casa, finalmente, tem água!"
+      ],
+      "english": [
+        "The mayor's man comes up to us.",
+        "“That backpack is mine!”",
+        "“Yours?” says Valter. “Then let's go talk to the police!”",
+        "Now the whole bus looks at the man. He doesn't want to talk to the police. He just wants to get out of here, very fast.",
+        "“Now I can write the truth!” says Valter. “Tomorrow people are going to read about this.”",
+        "And after that, people only want to talk about the mayor.",
+        "Now there's a different mayor. And at my house, finally, there's water!"
+      ]
+    },
+    {
+      "id": "end_all_bus",
+      "text": [
+        "O ônibus todo quer ouvir. Está tudo no caderno: o prefeito, os amigos dele e o nosso dinheiro.",
+        "— É o dinheiro da nossa água! — diz uma mulher.",
+        "— Vamos falar com o prefeito! — diz uma senhora. — Agora!",
+        "E hoje o ônibus não vai para a minha casa. Nós vamos todos para a casa do prefeito!",
+        "O Valter já está pronto para escrever tudo. E o homem do prefeito quer sair, mas agora ele tem que ir com a gente!"
+      ],
+      "english": [
+        "The whole bus wants to listen. It's all in the notebook: the mayor, his friends and our money.",
+        "“It's the money for our water!” says a woman.",
+        "“Let's go talk to the mayor!” says an old lady. “Now!”",
+        "And today the bus isn't going to my house. We're all going to the mayor's house!",
+        "Valter is already ready to write it all down. And the mayor's man wants to get off, but now he has to come with us!"
+      ]
+    }
+  ]
+}

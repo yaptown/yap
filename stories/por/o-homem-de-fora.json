@@ -1,0 +1,614 @@
+{
+  "language": "por",
+  "grams": 1500,
+  "choice_grams": 1000,
+  "title": "O homem de fora",
+  "title_english": "The Man from Out of Town",
+  "genre": "western",
+  "names": [
+    "Tonho",
+    "Amparo",
+    "Umburana"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "poço",
+        "poços"
+      ],
+      "english": "well (for water)"
+    },
+    {
+      "forms": [
+        "coronel"
+      ],
+      "english": "colonel (here: a rich, powerful landowner)"
+    },
+    {
+      "forms": [
+        "cavar",
+        "cavo",
+        "cava",
+        "cavamos",
+        "cavando"
+      ],
+      "english": "to dig"
+    },
+    {
+      "forms": [
+        "arma"
+      ],
+      "english": "gun"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "A minha água acabou ontem. Finalmente estou em Umburana, um lugar pequeno, longe de tudo.",
+        "Tem muitas pessoas aqui. Mas, de repente, todo mundo vai para casa. Só uma mulher fica. Ela está com medo de mim, mas não quer ir embora."
+      ],
+      "english": [
+        "My water ran out yesterday. At last I’m in Umburana, a small place, far from everything.",
+        "There are a lot of people here. But suddenly everybody goes home. Only one woman stays. She’s afraid of me, but she doesn’t want to leave."
+      ],
+      "choices": [
+        {
+          "english": "Ask her for some water.",
+          "answers": [
+            "Você tem água?",
+            "Eu queria um pouco de água.",
+            "Um pouco de água, por favor."
+          ],
+          "to": "agua"
+        },
+        {
+          "english": "Ask her where everybody is.",
+          "answers": [
+            "Onde está todo mundo?",
+            "Onde estão as pessoas?",
+            "Onde estão todos?"
+          ],
+          "to": "medo"
+        }
+      ]
+    },
+    {
+      "id": "agua",
+      "text": [
+        "Ela vai pegar um pouco de água para mim.",
+        "— O único poço daqui é do coronel — diz ela. — Para beber, todo mundo tem que pagar.",
+        "— E por que todo mundo está com medo de mim?",
+        "— Eu sou a Amparo. Meu irmão, o Tonho, começou a cavar outro poço, e o coronel não quer isso. Um homem de fora vai chegar hoje para matar o meu irmão. É o senhor, não é?"
+      ],
+      "english": [
+        "She goes to get me a little water.",
+        "“The only well here is the colonel’s,” she says. “To drink, everybody has to pay.”",
+        "“And why is everybody afraid of me?”",
+        "“I’m Amparo. My brother, Tonho, has started to dig another well, and the colonel doesn’t want that. A man from out of town is going to arrive today to kill my brother. It’s you, isn’t it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her it isn't you: you dig wells.",
+          "answers": [
+            "Não sou eu. Eu cavo poços.",
+            "Não, eu cavo poços.",
+            "Não sou esse homem. Eu cavo poços."
+          ],
+          "to": "pocos"
+        },
+        {
+          "english": "Tell her that you want to talk to the colonel.",
+          "answers": [
+            "Quero falar com o coronel.",
+            "Eu quero falar com o coronel."
+          ],
+          "to": "coronel"
+        }
+      ]
+    },
+    {
+      "id": "medo",
+      "text": [
+        "— Em casa. Estão com medo do senhor — diz ela.",
+        "— De mim? Por quê?",
+        "— Eu sou a Amparo. Um homem de fora vai chegar hoje para matar o meu irmão, o Tonho. É o coronel que quer isso. O senhor é esse homem, não é?",
+        "— E por que o coronel quer matar o seu irmão?",
+        "— O único poço daqui é do coronel. Para beber, todo mundo tem que pagar. Mas o Tonho está cavando outro poço.",
+        "Ela ainda está com medo, mas vai pegar um pouco de água para mim."
+      ],
+      "english": [
+        "“At home. They’re afraid of you,” she says.",
+        "“Of me? Why?”",
+        "“I’m Amparo. A man from out of town is going to arrive today to kill my brother, Tonho. It’s the colonel who wants that. You’re that man, aren’t you?”",
+        "“And why does the colonel want to kill your brother?”",
+        "“The only well here is the colonel’s. To drink, everybody has to pay. But Tonho is digging another well.”",
+        "She’s still afraid, but she goes to get me a little water."
+      ],
+      "choices": [
+        {
+          "english": "Tell her it isn't you: you dig wells.",
+          "answers": [
+            "Não sou eu. Eu cavo poços.",
+            "Não, eu cavo poços.",
+            "Não sou esse homem. Eu cavo poços."
+          ],
+          "to": "pocos"
+        },
+        {
+          "english": "Tell her that you want to talk to the colonel.",
+          "answers": [
+            "Quero falar com o coronel.",
+            "Eu quero falar com o coronel."
+          ],
+          "to": "coronel"
+        }
+      ]
+    },
+    {
+      "id": "pocos",
+      "text": [
+        "— O senhor cava poços? — Agora ela não está mais com medo. — O meu irmão está cavando sozinho, e ainda não tem água no poço.",
+        "— E o outro homem?",
+        "— Se não é o senhor, ele ainda vai chegar. Não temos muito tempo."
+      ],
+      "english": [
+        "“You dig wells?” Now she isn’t afraid anymore. “My brother is digging alone, and there’s still no water in the well.”",
+        "“And the other man?”",
+        "“If it isn’t you, he’s still going to arrive. We don’t have much time.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to help her brother.",
+          "answers": [
+            "Vou ajudar o seu irmão.",
+            "Eu vou ajudar o seu irmão.",
+            "Vou ajudar o Tonho."
+          ],
+          "to": "tonho"
+        },
+        {
+          "english": "Say that you want to talk to the colonel first.",
+          "answers": [
+            "Primeiro quero falar com o coronel.",
+            "Primeiro vou falar com o coronel."
+          ],
+          "to": "coronel"
+        }
+      ]
+    },
+    {
+      "id": "coronel",
+      "text": [
+        "O coronel está em casa. Ele tem comida e água para dez pessoas.",
+        "— O senhor é o homem que eu estava esperando — diz ele. — Aqui está o seu dinheiro. O Tonho tem que morrer hoje.",
+        "Eu nunca vi tanto dinheiro."
+      ],
+      "english": [
+        "The colonel is at home. He has food and water for ten people.",
+        "“You’re the man I was waiting for,” he says. “Here’s your money. Tonho has to die today.”",
+        "I’ve never seen so much money."
+      ],
+      "choices": [
+        {
+          "english": "Tell him it isn't you: you dig wells.",
+          "answers": [
+            "Não sou eu. Eu cavo poços.",
+            "Não sou esse homem. Eu cavo poços."
+          ],
+          "to": "recusa"
+        },
+        {
+          "english": "Say all right, and take the money.",
+          "answers": [
+            "Está bem, eu quero o dinheiro.",
+            "Tudo bem, vou ficar com o dinheiro.",
+            "Tudo bem, eu quero o dinheiro."
+          ],
+          "to": "aceita"
+        }
+      ]
+    },
+    {
+      "id": "recusa",
+      "text": [
+        "Agora ele não está feliz.",
+        "— O senhor cava poços? Então pode ficar com o dinheiro, mas tem que sair daqui agora. Se o Tonho encontrar água, eu vou perder muito mais. O outro homem vai chegar hoje. Se o senhor ajudar o Tonho, vai morrer com ele."
+      ],
+      "english": [
+        "Now he isn’t happy.",
+        "“You dig wells? Then you can keep the money, but you have to get out of here now. If Tonho finds water, I’m going to lose much more. The other man is going to arrive today. If you help Tonho, you’re going to die with him.”"
+      ],
+      "choices": [
+        {
+          "english": "Take the money and leave.",
+          "answers": [
+            "Está bem, eu vou sair daqui com o dinheiro.",
+            "Vou ficar com o dinheiro e sair daqui.",
+            "Quero o dinheiro. Vou sair daqui."
+          ],
+          "to": "estrada"
+        },
+        {
+          "english": "Say you don't want the money: you're going to help Tonho.",
+          "answers": [
+            "Não quero o dinheiro. Vou ajudar o Tonho.",
+            "Não quero o seu dinheiro. Eu vou ajudar o Tonho."
+          ],
+          "to": "tonho2"
+        }
+      ]
+    },
+    {
+      "id": "aceita",
+      "text": [
+        "Agora o dinheiro está comigo, e o coronel acha que eu vou matar o Tonho. Mas eu não vou matar ninguém. Eu cavo poços.",
+        "O outro homem ainda não chegou."
+      ],
+      "english": [
+        "Now I have the money, and the colonel thinks I’m going to kill Tonho. But I’m not going to kill anybody. I dig wells.",
+        "The other man hasn’t arrived yet."
+      ],
+      "choices": [
+        {
+          "english": "Decide that Tonho has to know about this.",
+          "answers": [
+            "O Tonho tem que saber disso.",
+            "O Tonho precisa saber disso.",
+            "O Tonho tem que saber de tudo."
+          ],
+          "to": "plano"
+        },
+        {
+          "english": "Leave with the money.",
+          "answers": [
+            "Vou sair daqui com o dinheiro.",
+            "Vou ficar com o dinheiro e sair daqui.",
+            "Eu vou sair daqui com o dinheiro."
+          ],
+          "to": "estrada"
+        }
+      ]
+    },
+    {
+      "id": "tonho",
+      "text": [
+        "O Tonho está no poço, cavando. A Amparo vem comigo.",
+        "— O senhor é o homem de fora? — diz ele. — Espere só um pouco. Eu quero encontrar água antes de morrer.",
+        "— Eu não quero matar ninguém. Eu cavo poços. O outro homem vai chegar hoje.",
+        "É um lugar muito bom para um poço, e eu acho que tem água ali."
+      ],
+      "english": [
+        "Tonho is in the well, digging. Amparo comes with me.",
+        "“Are you the man from out of town?” he says. “Wait just a little. I want to find water before I die.”",
+        "“I don’t want to kill anybody. I dig wells. The other man is going to arrive today.”",
+        "It’s a very good place for a well, and I think there’s water there."
+      ],
+      "choices": [
+        {
+          "english": "Tell him: let's dig together.",
+          "answers": [
+            "Vamos cavar juntos.",
+            "Então vamos cavar juntos.",
+            "Eu vou cavar com você."
+          ],
+          "to": "noite"
+        },
+        {
+          "english": "Tell him that he has to leave Umburana.",
+          "answers": [
+            "Você tem que sair de Umburana.",
+            "Você tem que ir embora.",
+            "Você tem que sair daqui."
+          ],
+          "to": "fuga"
+        }
+      ]
+    },
+    {
+      "id": "tonho2",
+      "text": [
+        "A Amparo está lá fora. Ela veio atrás de mim.",
+        "— Eu já sei de tudo — diz ela. — O senhor não quer o dinheiro do coronel! Venha comigo.",
+        "O Tonho está no poço, cavando.",
+        "— O senhor é o homem de fora? — diz ele. — Espere só um pouco. Eu quero encontrar água antes de morrer.",
+        "— Eu não quero matar ninguém. Eu cavo poços. O outro homem vai chegar hoje.",
+        "É um lugar muito bom para um poço, e eu acho que tem água ali."
+      ],
+      "english": [
+        "Amparo is outside. She followed me here.",
+        "“I know everything now,” she says. “You don’t want the colonel’s money! Come with me.”",
+        "Tonho is in the well, digging.",
+        "“Are you the man from out of town?” he says. “Wait just a little. I want to find water before I die.”",
+        "“I don’t want to kill anybody. I dig wells. The other man is going to arrive today.”",
+        "It’s a very good place for a well, and I think there’s water there."
+      ],
+      "choices": [
+        {
+          "english": "Tell him: let's dig together.",
+          "answers": [
+            "Vamos cavar juntos.",
+            "Então vamos cavar juntos.",
+            "Eu vou cavar com você."
+          ],
+          "to": "noite"
+        },
+        {
+          "english": "Tell him that he has to leave Umburana.",
+          "answers": [
+            "Você tem que sair de Umburana.",
+            "Você tem que ir embora.",
+            "Você tem que sair daqui."
+          ],
+          "to": "fuga"
+        }
+      ]
+    },
+    {
+      "id": "plano",
+      "text": [
+        "O Tonho está no poço, cavando. Ainda não tem água.",
+        "— O senhor é o homem de fora? — diz ele. — Espere só um pouco. Eu quero encontrar água antes de morrer.",
+        "— Eu não sou esse homem. Eu cavo poços. Mas o coronel acha que sou eu, e o dinheiro dele já está comigo. O outro homem vai chegar hoje.",
+        "— E o que a gente vai fazer?"
+      ],
+      "english": [
+        "Tonho is in the well, digging. There’s no water yet.",
+        "“Are you the man from out of town?” he says. “Wait just a little. I want to find water before I die.”",
+        "“I’m not that man. I dig wells. But the colonel thinks it’s me, and I already have his money. The other man is going to arrive today.”",
+        "“And what are we going to do?”"
+      ],
+      "choices": [
+        {
+          "english": "Say you'll tell the colonel that Tonho is dead.",
+          "answers": [
+            "Vou dizer ao coronel que você está morto.",
+            "Vou dizer para o coronel que você está morto.",
+            "Vou dizer que você está morto."
+          ],
+          "to": "morto"
+        },
+        {
+          "english": "Say that you'll give the money to the other man.",
+          "answers": [
+            "Vou dar o dinheiro para o outro homem.",
+            "Eu vou dar o dinheiro para o outro homem."
+          ],
+          "to": "pago"
+        }
+      ]
+    },
+    {
+      "id": "noite",
+      "text": [
+        "A gente cava até a noite.",
+        "— Água! — diz Tonho.",
+        "É verdade. Agora tem um pouco de água no poço.",
+        "Então a Amparo diz:",
+        "— Ele chegou!",
+        "Um homem vem até o poço. Ele tem uma arma.",
+        "— Quem é o Tonho? — diz ele.",
+        "— Sou eu."
+      ],
+      "english": [
+        "We dig until night.",
+        "“Water!” says Tonho.",
+        "It’s true. Now there’s a little water in the well.",
+        "Then Amparo says:",
+        "“He’s here!”",
+        "A man comes up to the well. He has a gun.",
+        "“Who’s Tonho?” he says.",
+        "“I am.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask the man if he wants some water.",
+          "answers": [
+            "Você quer um pouco de água?",
+            "Quer um pouco de água?",
+            "O senhor quer água?"
+          ],
+          "to": "fim_agua"
+        },
+        {
+          "english": "Tell the man he'll have to kill you too.",
+          "answers": [
+            "Você vai ter que me matar também.",
+            "Vai ter que me matar também."
+          ],
+          "to": "fim_todos"
+        }
+      ]
+    },
+    {
+      "id": "pago",
+      "text": [
+        "— E se ele me matar mesmo assim? — diz Tonho.",
+        "— Acho que ele quer o dinheiro, e não você.",
+        "À noite, o homem vem, com uma arma.",
+        "— Quem é o Tonho?",
+        "— Você veio por causa do dinheiro do coronel, não é? Está aqui. Agora é seu. Pode ir para casa.",
+        "— E eu não tenho que matar ninguém?",
+        "— Não, ninguém.",
+        "— Foi o melhor trabalho da minha vida — diz ele, e vai para casa.",
+        "O Tonho e eu cavamos a noite toda, e de manhã tem água no poço. Ninguém mais tem que pagar para beber, e ninguém mais quer trabalhar para o coronel."
+      ],
+      "english": [
+        "“And what if he kills me anyway?” says Tonho.",
+        "“I think he wants the money, and not you.”",
+        "At night the man comes, with a gun.",
+        "“Who’s Tonho?”",
+        "“You’ve come because of the colonel’s money, haven’t you? It’s here. Now it’s yours. You can go home.”",
+        "“And I don’t have to kill anybody?”",
+        "“No, nobody.”",
+        "“That was the best job of my life,” he says, and he goes home.",
+        "Tonho and I dig all night, and in the morning there’s water in the well. Nobody has to pay to drink anymore, and nobody wants to work for the colonel anymore."
+      ]
+    },
+    {
+      "id": "morto",
+      "text": [
+        "— E o Tonho? — diz o coronel.",
+        "— Está no poço.",
+        "Isso é verdade.",
+        "— Ele está morto?",
+        "— Está.",
+        "Isso não é verdade. Mas o coronel fica muito feliz.",
+        "À noite, o outro homem vem. Eu já estou esperando por ele. O coronel não pode ver esse homem.",
+        "— O Tonho já está morto. O dinheiro do coronel está aqui. É seu.",
+        "— Então posso voltar para casa — diz ele.",
+        "O Tonho fica no poço, sem ninguém saber, e nós cavamos juntos. Um dia, finalmente, tem água.",
+        "Todo mundo vem beber. O coronel também vem, e o Tonho está ali.",
+        "— Mas você está morto!",
+        "— Eu estava — diz Tonho. — Agora estou muito melhor. Quer água? Aqui ninguém tem que pagar."
+      ],
+      "english": [
+        "“And Tonho?” says the colonel.",
+        "“He’s in the well.”",
+        "That’s true.",
+        "“Is he dead?”",
+        "“Yes.”",
+        "That isn’t true. But the colonel is very happy.",
+        "At night the other man comes. I’m already waiting for him. The colonel mustn’t see this man.",
+        "“Tonho is already dead. The colonel’s money is here. It’s yours.”",
+        "“Then I can go home,” he says.",
+        "Tonho stays in the well, without anybody knowing, and we dig together. One day, at last, there’s water.",
+        "Everybody comes to drink. The colonel comes too, and there’s Tonho.",
+        "“But you’re dead!”",
+        "“I was,” says Tonho. “Now I’m much better. Do you want some water? Nobody has to pay here.”"
+      ]
+    },
+    {
+      "id": "estrada",
+      "text": [
+        "Já estou longe de Umburana quando um homem vem falar comigo. Ele tem uma arma.",
+        "— Onde fica Umburana? — diz ele. — O coronel está me esperando.",
+        "Agora eu sei quem ele é."
+      ],
+      "english": [
+        "I’m already far from Umburana when a man comes to talk to me. He has a gun.",
+        "“Where’s Umburana?” he says. “The colonel is waiting for me.”",
+        "Now I know who he is."
+      ],
+      "choices": [
+        {
+          "english": "Tell him it's that way.",
+          "answers": [
+            "É por ali.",
+            "Umburana é por ali."
+          ],
+          "to": "fim_perto"
+        },
+        {
+          "english": "Tell him that Tonho is already dead.",
+          "answers": [
+            "O Tonho já está morto.",
+            "O Tonho já morreu."
+          ],
+          "to": "fim_volta"
+        }
+      ]
+    },
+    {
+      "id": "fuga",
+      "text": [
+        "— E o poço? — diz Tonho. — Eu não quero esse poço só para mim. É para todo mundo.",
+        "— Tonho, eu não quero perder o meu irmão — diz Amparo.",
+        "Ele fica no poço por muito tempo, sem falar nada. Depois sai.",
+        "Mais tarde, à noite, nós três já estamos longe de Umburana.",
+        "Agora o Tonho e eu cavamos poços juntos. Mas Umburana só tem um, e lá todo mundo ainda tem que pagar para beber."
+      ],
+      "english": [
+        "“And the well?” says Tonho. “I don’t want this well just for me. It’s for everybody.”",
+        "“Tonho, I don’t want to lose my brother,” says Amparo.",
+        "He stays in the well for a long time, without saying anything. Then he gets out.",
+        "Later, at night, the three of us are already far from Umburana.",
+        "Now Tonho and I dig wells together. But Umburana only has one, and there everybody still has to pay to drink."
+      ]
+    },
+    {
+      "id": "fim_agua",
+      "text": [
+        "Ele espera um pouco. Depois diz:",
+        "— Quero. A minha água acabou ontem.",
+        "A Amparo vai pegar água para ele, e ele não consegue parar de beber.",
+        "— Quanto é?",
+        "— Nada — diz Tonho. — Aqui todo mundo pode beber.",
+        "— O coronel disse que até eu tinha que pagar.",
+        "Todo mundo sai de casa para ver a água. Agora as pessoas estão entre ele e o Tonho. Ninguém está com medo.",
+        "— Eu posso matar um homem — diz ele. — Não posso matar todo mundo.",
+        "E ele vai para casa.",
+        "Agora são dois poços, e ninguém mais tem que pagar para beber."
+      ],
+      "english": [
+        "He waits a little. Then he says:",
+        "“I do. My water ran out yesterday.”",
+        "Amparo goes to get him water, and he can’t stop drinking.",
+        "“How much is it?”",
+        "“Nothing,” says Tonho. “Everybody can drink here.”",
+        "“The colonel said that even I had to pay.”",
+        "Everybody comes out of their houses to see the water. Now the people are between him and Tonho. Nobody is afraid.",
+        "“I can kill one man,” he says. “I can’t kill everybody.”",
+        "And he goes home.",
+        "Now there are two wells, and nobody has to pay to drink anymore."
+      ]
+    },
+    {
+      "id": "fim_todos",
+      "text": [
+        "— Você, não — diz ele. — O dinheiro do coronel é só para matar um.",
+        "— Então você precisa de mais dinheiro — diz Amparo. — Porque eu também não vou sair daqui.",
+        "Uma mulher sai de casa e fica com a gente. Depois um homem. Depois todo mundo.",
+        "— É gente demais — diz o homem. — Vou falar com o coronel.",
+        "Mas o coronel não tem dinheiro para matar todo mundo. Mais tarde, o homem vai para casa, e ninguém morreu.",
+        "Agora são dois poços, e ninguém mais tem que pagar para beber."
+      ],
+      "english": [
+        "“Not you,” he says. “The colonel’s money is only for killing one.”",
+        "“Then you need more money,” says Amparo. “Because I’m not leaving here either.”",
+        "A woman comes out of her house and stands with us. Then a man. Then everybody.",
+        "“It’s too many people,” says the man. “I’m going to talk to the colonel.”",
+        "But the colonel doesn’t have the money to kill everybody. Later, the man goes home, and nobody has died.",
+        "Now there are two wells, and nobody has to pay to drink anymore."
+      ]
+    },
+    {
+      "id": "fim_perto",
+      "text": [
+        "Ele vai para Umburana. Eu não.",
+        "Muito tempo depois, alguém me fala de Umburana. O Tonho morreu no poço dele, e ainda não tinha água.",
+        "Eu tenho muito dinheiro agora. Mas eu sei cavar poços, sabia quem era aquele homem, e não fiz nada."
+      ],
+      "english": [
+        "He goes to Umburana. I don’t.",
+        "A long time later, someone tells me about Umburana. Tonho died in his well, and there was still no water in it.",
+        "I have a lot of money now. But I know how to dig wells, I knew who that man was, and I did nothing."
+      ]
+    },
+    {
+      "id": "fim_volta",
+      "text": [
+        "— Ele morreu? Quem matou ele?",
+        "— Não importa. O coronel não precisa mais de você.",
+        "— E o meu dinheiro?",
+        "— Está aqui.",
+        "Ele fica com todo o dinheiro do coronel, e agora eu não tenho nada.",
+        "— Então posso voltar para casa — diz ele.",
+        "O coronel ficou sem o homem e sem o dinheiro.",
+        "Muito tempo depois, alguém me fala de Umburana. Agora tem dois poços lá. Ninguém mais tem que pagar para beber.",
+        "O Tonho não sabe quem eu sou. Tudo bem."
+      ],
+      "english": [
+        "“He died? Who killed him?”",
+        "“It doesn’t matter. The colonel doesn’t need you anymore.”",
+        "“And my money?”",
+        "“It’s here.”",
+        "He takes all the colonel’s money, and now I have nothing.",
+        "“Then I can go home,” he says.",
+        "The colonel was left without his man and without his money.",
+        "A long time later, someone tells me about Umburana. There are two wells there now. Nobody has to pay to drink anymore.",
+        "Tonho doesn’t know who I am. That’s fine."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,372 @@
+{
+  "language": "deu",
+  "grams": 250,
+  "choice_grams": 250,
+  "title": "Nur ein bisschen",
+  "title_english": "Just a Little",
+  "genre": "comedy",
+  "names": [
+    "Marco"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Friseur"
+      ],
+      "english": "hairdresser"
+    },
+    {
+      "forms": [
+        "Haare"
+      ],
+      "english": "hair"
+    },
+    {
+      "forms": [
+        "bisschen"
+      ],
+      "english": "little, bit"
+    },
+    {
+      "forms": [
+        "kurz"
+      ],
+      "english": "short"
+    },
+    {
+      "forms": [
+        "Spiegel"
+      ],
+      "english": "mirror"
+    },
+    {
+      "forms": [
+        "gefällt"
+      ],
+      "english": "(it) pleases (me, you), I/you like it"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Marco ist mein Friseur. Ich mag ihn sehr. Aber für ihn sind meine Haare nur gut, wenn sie kurz sind.",
+        "Und ich? Ich mag sie so, wie sie sind. Nur ein bisschen kann ab.",
+        "„Da bist du ja! Was machen wir heute?“"
+      ],
+      "english": [
+        "Marco is my hairdresser. I like him a lot. But for him my hair is only good when it's short.",
+        "And me? I like it the way it is. Just a little can come off.",
+        "“There you are! What are we doing today?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him just a little off, please.",
+          "answers": [
+            "Nur ein bisschen ab, bitte.",
+            "Bitte nur ein bisschen ab."
+          ],
+          "to": "cut"
+        },
+        {
+          "english": "Tell him you don't know yet.",
+          "answers": [
+            "Ich weiß es noch nicht."
+          ],
+          "to": "dunno"
+        }
+      ]
+    },
+    {
+      "id": "dunno",
+      "text": [
+        "„Aber ich weiß es! Alles ab!“",
+        "„Alles?“",
+        "„Ja! Das wird sehr gut!“"
+      ],
+      "english": [
+        "“But I know! All of it off!”",
+        "“All of it?”",
+        "“Yes! It's going to be very good!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him just a little off, please.",
+          "answers": [
+            "Nur ein bisschen ab, bitte.",
+            "Bitte nur ein bisschen ab."
+          ],
+          "to": "cut"
+        },
+        {
+          "english": "Tell him OK, all of it off.",
+          "answers": [
+            "Gut, alles ab.",
+            "Gut, dann alles ab!"
+          ],
+          "to": "bald"
+        }
+      ]
+    },
+    {
+      "id": "cut",
+      "text": [
+        "„Ein bisschen. Gut, gut.“",
+        "Schon kommt was ab. Und noch was. Und noch mehr!",
+        "„Marco, das ist nicht nur ein bisschen!“",
+        "„Doch! Für mich ist das ein bisschen.“",
+        "Meine Haare sind jetzt hier sehr kurz, und da sind sie noch gar nicht kurz."
+      ],
+      "english": [
+        "“A little. Fine, fine.”",
+        "Some of it is coming off already. And some more. And even more!",
+        "“Marco, that's not just a little!”",
+        "“Yes, it is! For me that's a little.”",
+        "My hair is very short on this side now, and on that side it isn't short at all yet."
+      ],
+      "choices": [
+        {
+          "english": "Tell him to make it short on that side too.",
+          "answers": [
+            "Da bitte auch kurz.",
+            "Bitte da auch kurz.",
+            "Dann bitte da auch kurz."
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell him nothing more off, please.",
+          "answers": [
+            "Bitte nichts mehr ab!",
+            "Nichts mehr ab, bitte!"
+          ],
+          "to": "stop"
+        },
+        {
+          "english": "Tell him you want your hair back.",
+          "answers": [
+            "Ich will meine Haare zurück!",
+            "Ich möchte meine Haare zurück!"
+          ],
+          "to": "back"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "„Zurück? Gut. Hier, bitte.“",
+        "Und was hat er da für mich? Haare! Es sind meine Haare. Aber sie sind immer noch ab!",
+        "„So, und was machen wir jetzt?“"
+      ],
+      "english": [
+        "“Back? Fine. Here you are.”",
+        "And what does he have there for me? Hair! It's my hair. But it's still off!",
+        "“Right, and what do we do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to make it short on that side too.",
+          "answers": [
+            "Da bitte auch kurz.",
+            "Bitte da auch kurz.",
+            "Dann bitte da auch kurz."
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell him nothing more off, please.",
+          "answers": [
+            "Bitte nichts mehr ab!",
+            "Nichts mehr ab, bitte!"
+          ],
+          "to": "stop"
+        }
+      ]
+    },
+    {
+      "id": "stop",
+      "text": [
+        "„Aber hier ist es kurz, und da ist es nicht kurz!“",
+        "„Ja, ich weiß.“",
+        "„Und das ist wirklich gut so?“"
+      ],
+      "english": [
+        "“But on this side it's short, and on that side it isn't short!”",
+        "“Yes, I know.”",
+        "“And is it really good like that?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, it's good like this.",
+          "answers": [
+            "Ja, so ist es gut.",
+            "Ja, es ist gut so."
+          ],
+          "to": "go"
+        },
+        {
+          "english": "Tell him no, short on that side too, please.",
+          "answers": [
+            "Nein, bitte da auch kurz.",
+            "Nein, da bitte auch kurz."
+          ],
+          "to": "both"
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "„Sehr gut! Da ein bisschen … und noch ein bisschen … So!“",
+        "Jetzt ist es hier sehr kurz, und da ist es sehr, sehr kurz.",
+        "„Soll ich hier auch noch ein bisschen was machen?“"
+      ],
+      "english": [
+        "“Very good! A little there… and a little more… There!”",
+        "Now it's very short on this side, and on that side it's very, very short.",
+        "“Should I do a little more on this side too?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, nothing more off, please.",
+          "answers": [
+            "Nein, bitte nichts mehr ab!",
+            "Nein, nichts mehr ab, bitte!"
+          ],
+          "to": "short"
+        },
+        {
+          "english": "Tell him yes, a little more here.",
+          "answers": [
+            "Ja, hier noch ein bisschen.",
+            "Ja, bitte hier noch ein bisschen."
+          ],
+          "to": "all"
+        }
+      ]
+    },
+    {
+      "id": "short",
+      "text": [
+        "Marco hat einen Spiegel für mich. Meine Haare sind so kurz! Bin ich das wirklich?",
+        "„Und? Gefällt es dir?“"
+      ],
+      "english": [
+        "Marco has a mirror for me. My hair is so short! Is that really me?",
+        "“Well? Do you like it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you like it.",
+          "answers": [
+            "Es gefällt mir.",
+            "Das gefällt mir.",
+            "Ja, es gefällt mir.",
+            "Ja, das gefällt mir.",
+            "Es gefällt mir so."
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Tell him you don't like it.",
+          "answers": [
+            "Es gefällt mir nicht.",
+            "Das gefällt mir nicht.",
+            "Nein, es gefällt mir nicht.",
+            "Nein, das gefällt mir nicht."
+          ],
+          "to": "dislike"
+        }
+      ]
+    },
+    {
+      "id": "bald",
+      "text": [
+        "„Sehr gut!“",
+        "Schon kommt was ab. Und noch was. Und noch mehr! Und dann ist wirklich alles ab.",
+        "„So! Gefällt es dir?“"
+      ],
+      "english": [
+        "“Very good!”",
+        "Some of it is coming off already. And some more. And even more! And then all of it really is off.",
+        "“There! Do you like it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you like it.",
+          "answers": [
+            "Es gefällt mir.",
+            "Das gefällt mir.",
+            "Ja, es gefällt mir.",
+            "Ja, das gefällt mir.",
+            "Es gefällt mir so."
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Tell him you don't like it.",
+          "answers": [
+            "Es gefällt mir nicht.",
+            "Das gefällt mir nicht.",
+            "Nein, es gefällt mir nicht.",
+            "Nein, das gefällt mir nicht."
+          ],
+          "to": "dislike"
+        }
+      ]
+    },
+    {
+      "id": "like",
+      "text": [
+        "„Wirklich? Dann machen wir das jetzt immer so!“",
+        "„Ja, bitte! So ist es gut.“",
+        "Und Marco? Ich mag ihn jetzt noch mehr!"
+      ],
+      "english": [
+        "“Really? Then we'll always do it like this from now on!”",
+        "“Yes, please! It's good like this.”",
+        "And Marco? I like him even more now!"
+      ]
+    },
+    {
+      "id": "dislike",
+      "text": [
+        "„Aber es sind doch nur Haare!“",
+        "„Ja, aber es sind meine Haare!“",
+        "„Das wird schon wieder. Und dann machen wir nur ein bisschen.“"
+      ],
+      "english": [
+        "“But it's only hair!”",
+        "“Yes, but it's my hair!”",
+        "“It'll be all right again. And then we'll do just a little.”"
+      ]
+    },
+    {
+      "id": "all",
+      "text": [
+        "„Sehr gut! Hier noch ein bisschen, da noch ein bisschen …“",
+        "Und dann sind alle Haare ab.",
+        "„Marco! Da ist ja nichts mehr!“",
+        "„Ja! Hier nichts und da nichts. So ist es gut!“"
+      ],
+      "english": [
+        "“Very good! A little more here, a little more there…”",
+        "And then all the hair is off.",
+        "“Marco! There's nothing left!”",
+        "“Yes! Nothing here and nothing there. It's good like this!”"
+      ]
+    },
+    {
+      "id": "go",
+      "text": [
+        "Jetzt bin ich wieder zu Hause. Meine Haare sind hier kurz, und da sind sie nicht kurz. Alle haben es gesehen!",
+        "Vielleicht ist das doch nicht so gut. Aber ich habe noch Haare!"
+      ],
+      "english": [
+        "Now I'm home again. My hair is short on this side, and on that side it isn't short. Everyone saw it!",
+        "Maybe it isn't so good after all. But I still have hair!"
+      ]
+    }
+  ]
+}

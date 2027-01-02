@@ -1,0 +1,532 @@
+{
+  "language": "hin",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "गलत शादी",
+  "title_english": "The Wrong Wedding",
+  "genre": "comedy",
+  "names": [
+    "बंसल",
+    "अंकिता"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "दूल्हा",
+        "दूल्हे"
+      ],
+      "english": "groom"
+    },
+    {
+      "forms": [
+        "दुल्हन"
+      ],
+      "english": "bride"
+    },
+    {
+      "forms": [
+        "जूते",
+        "जूतों"
+      ],
+      "english": "shoes"
+    },
+    {
+      "forms": [
+        "बहन"
+      ],
+      "english": "sister"
+    },
+    {
+      "forms": [
+        "पूछा"
+      ],
+      "english": "asked"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "मैं अपने दोस्त की शादी में आया था। वहाँ का खाना बहुत अच्छा था, और मैं काफ़ी समय से खा रहा था।",
+        "फिर मैंने दूल्हे को देखा। अरे! वह मेरा दोस्त नहीं था!",
+        "सामने वाले घर में भी एक शादी थी, और वहाँ मैंने अपने दोस्त को देखा। मैं गलत शादी में था!",
+        "तब दुल्हन के पिताजी मेरे पास आए। “मैं बंसल हूँ,” उन्होंने कहा। “आप दूल्हे के दोस्त हैं ना? मुझे आपकी मदद चाहिए!”"
+      ],
+      "english": [
+        "I had come to my friend's wedding. The food there was very good, and I had been eating for quite a while.",
+        "Then I saw the groom. Oh! He wasn't my friend!",
+        "There was a wedding in the house opposite too, and there I saw my friend. I was at the wrong wedding!",
+        "Then the bride's father came up to me. “I'm Bansal,” he said. “You're the groom's friend, aren't you? I need your help!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you're the groom's friend.",
+          "answers": [
+            "जी हाँ, मैं दूल्हे का दोस्त हूँ।",
+            "हाँ, मैं दूल्हे का दोस्त हूँ।"
+          ],
+          "to": "yes"
+        },
+        {
+          "english": "Tell him that you're at the wrong wedding.",
+          "answers": [
+            "मैं गलत शादी में हूँ।",
+            "सॉरी, मैं गलत शादी में हूँ।"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "yes",
+      "text": [
+        "“बहुत अच्छा!” बंसल जी ने कहा। “दूल्हे के जूते दुल्हन की बहन अंकिता के पास हैं। हर शादी में यही होता है: जूते चाहिए, तो पैसे दो! फिर दूल्हे के दोस्त पैसे देते हैं।”",
+        "“लेकिन इस दूल्हे के सारे दोस्त अभी ट्रेन में हैं। सिर्फ़ आप यहाँ हैं! अंकिता भी मेरी ही लड़की है, लेकिन आज वह मेरी बात नहीं सुन रही है। और दूल्हा जूतों के बिना घर नहीं जा सकता। आप उससे बात कीजिए!”"
+      ],
+      "english": [
+        "“Very good!” said Bansal-ji. “The bride's sister, Ankita, has the groom's shoes. It happens at every wedding: if you want the shoes, give money! Then the groom's friends give money.”",
+        "“But all this groom's friends are still on the train. Only you are here! Ankita is my girl too, but today she isn't listening to me. And the groom can't go home without shoes. Please talk to her!”"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, and ask where Ankita is.",
+          "answers": [
+            "ठीक है, अंकिता कहाँ है?",
+            "अंकिता कहाँ है?"
+          ],
+          "to": "ankita"
+        },
+        {
+          "english": "Tell him the truth: you're at the wrong wedding.",
+          "answers": [
+            "सच यह है कि मैं गलत शादी में हूँ।",
+            "सॉरी, मैं गलत शादी में हूँ।"
+          ],
+          "to": "truth2"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "“गलत शादी?” बंसल जी ने कहा। “और हमारा खाना कैसा है?”",
+        "“बहुत अच्छा है,” मैंने कहा। “सॉरी।”",
+        "“कोई बात नहीं! लेकिन अब मेरी मदद कीजिए। दूल्हे के जूते दुल्हन की बहन अंकिता के पास हैं। हर शादी में यही होता है: जूते चाहिए, तो पैसे दो! फिर दूल्हे के दोस्त पैसे देते हैं।”",
+        "“लेकिन इस दूल्हे के सारे दोस्त अभी ट्रेन में हैं। अंकिता भी मेरी ही लड़की है, लेकिन आज वह मेरी बात नहीं सुन रही है। और दूल्हा जूतों के बिना घर नहीं जा सकता। आप उससे बात कीजिए!”"
+      ],
+      "english": [
+        "“The wrong wedding?” said Bansal-ji. “And how is our food?”",
+        "“It's very good,” I said. “I'm sorry.”",
+        "“Never mind! But now help me. The bride's sister, Ankita, has the groom's shoes. It happens at every wedding: if you want the shoes, give money! Then the groom's friends give money.”",
+        "“But all this groom's friends are still on the train. Ankita is my girl too, but today she isn't listening to me. And the groom can't go home without shoes. Please talk to her!”"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, and ask where Ankita is.",
+          "answers": [
+            "ठीक है, अंकिता कहाँ है?",
+            "अंकिता कहाँ है?"
+          ],
+          "to": "ankita2"
+        },
+        {
+          "english": "Say that you have to go to your friend's wedding.",
+          "answers": [
+            "मुझे अपने दोस्त की शादी में जाना है।",
+            "सॉरी, मुझे अपने दोस्त की शादी में जाना है।"
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "truth2",
+      "text": [
+        "“गलत शादी?” बंसल जी ने कहा। “तो आप यहाँ क्या कर रहे हैं?”",
+        "“खाना खा रहा हूँ,” मैंने कहा। “सॉरी। खाना बहुत अच्छा है।”",
+        "“कोई बात नहीं! लेकिन अंकिता मेरी बात नहीं सुन रही है, और दूल्हे के दोस्त यहाँ नहीं हैं। प्लीज़, आप ही उससे बात कीजिए!”"
+      ],
+      "english": [
+        "“The wrong wedding?” said Bansal-ji. “Then what are you doing here?”",
+        "“I'm eating,” I said. “I'm sorry. The food is very good.”",
+        "“Never mind! But Ankita isn't listening to me, and the groom's friends aren't here. Please, you talk to her!”"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, and ask where Ankita is.",
+          "answers": [
+            "ठीक है, अंकिता कहाँ है?",
+            "अंकिता कहाँ है?"
+          ],
+          "to": "ankita2"
+        },
+        {
+          "english": "Say that you have to go to your friend's wedding.",
+          "answers": [
+            "मुझे अपने दोस्त की शादी में जाना है।",
+            "सॉरी, मुझे अपने दोस्त की शादी में जाना है।"
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "ankita",
+      "text": [
+        "अंकिता ऊपर एक कमरे में थी। दूल्हे के जूते उसके हाथ में थे।",
+        "“तुम कौन हो?” उसने पूछा।",
+        "“मैं दूल्हे का दोस्त हूँ,” मैंने कहा। “मुझे उसके जूते चाहिए।”",
+        "“अच्छा? तो दूल्हे का नाम क्या है?”",
+        "मुझे उसका नाम नहीं पता था!"
+      ],
+      "english": [
+        "Ankita was upstairs in a room. The groom's shoes were in her hand.",
+        "“Who are you?” she asked.",
+        "“I'm the groom's friend,” I said. “I want his shoes.”",
+        "“Really? So what's the groom's name?”",
+        "I didn't know his name!"
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: you're at the wrong wedding.",
+          "answers": [
+            "मैं गलत शादी में हूँ।",
+            "सच यह है कि मैं गलत शादी में हूँ।"
+          ],
+          "to": "laugh"
+        },
+        {
+          "english": "Ask her how much money she wants.",
+          "answers": [
+            "तुम्हें कितने पैसे चाहिए?",
+            "कितने पैसे चाहिए?"
+          ],
+          "to": "money"
+        }
+      ]
+    },
+    {
+      "id": "ankita2",
+      "text": [
+        "अंकिता ऊपर एक कमरे में थी। दूल्हे के जूते उसके हाथ में थे।",
+        "“तुम कौन हो?” उसने पूछा। “दूल्हे के दोस्त?”"
+      ],
+      "english": [
+        "Ankita was upstairs in a room. The groom's shoes were in her hand.",
+        "“Who are you?” she asked. “The groom's friend?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: you're at the wrong wedding.",
+          "answers": [
+            "नहीं, मैं गलत शादी में हूँ।",
+            "मैं गलत शादी में हूँ।"
+          ],
+          "to": "laugh"
+        },
+        {
+          "english": "Tell her yes, and ask her how much money she wants.",
+          "answers": [
+            "हाँ। तुम्हें कितने पैसे चाहिए?",
+            "हाँ, तुम्हें कितने पैसे चाहिए?"
+          ],
+          "to": "money"
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "text": [
+        "“पैसे? हाँ, पैसे तो चाहिए!” अंकिता ने कहा। “तुम्हारे पास कितने हैं?”",
+        "मेरे पास कुछ पैसे थे। लेकिन वे मेरे दोस्त के लिए थे, क्योंकि आज उसकी शादी थी।",
+        "“मुझे वे सारे पैसे चाहिए,” अंकिता ने कहा।"
+      ],
+      "english": [
+        "“Money? Yes, I do want money!” said Ankita. “How much do you have?”",
+        "I had some money. But it was for my friend, because today was his wedding.",
+        "“I want all of it,” said Ankita."
+      ],
+      "choices": [
+        {
+          "english": "Give her all the money.",
+          "answers": [
+            "ठीक है, ये लो।",
+            "ये लो सारे पैसे।",
+            "ठीक है, सारे पैसे ले लो।"
+          ],
+          "to": "paid"
+        },
+        {
+          "english": "Tell her that you're at the wrong wedding, and this money is for your friend.",
+          "answers": [
+            "मैं गलत शादी में हूँ। ये पैसे मेरे दोस्त के लिए हैं।",
+            "मैं गलत शादी में हूँ, और ये पैसे मेरे दोस्त के लिए हैं।"
+          ],
+          "to": "laugh"
+        }
+      ]
+    },
+    {
+      "id": "laugh",
+      "text": [
+        "“गलत शादी में?” अंकिता ने कहा। “तो तुम यहाँ क्या कर रहे हो?”",
+        "“मेरे दोस्त की शादी सामने वाले घर में है,” मैंने कहा। “मैं यहाँ खाना खा रहा था, और फिर तुम्हारे पापा को मेरी मदद चाहिए थी।”",
+        "“तुम तो पागल हो!” अंकिता ने कहा। “लेकिन तुम अच्छे इंसान हो।”",
+        "“सच बात यह है,” उसने कहा। “मुझे पैसे नहीं, अपनी बहन चाहिए। वह आज दूल्हे के साथ जा रही है। उसके बिना मैं यहाँ क्या करूँ? लेकिन दूल्हा जूतों के बिना नहीं जाएगा। जब तक जूते मेरे पास हैं, मेरी बहन भी मेरे पास है।”"
+      ],
+      "english": [
+        "“At the wrong wedding?” said Ankita. “Then what are you doing here?”",
+        "“My friend's wedding is in the house opposite,” I said. “I was eating here, and then your dad needed my help.”",
+        "“You're crazy!” said Ankita. “But you're a good person.”",
+        "“The truth is this,” she said. “I don't want money, I want my sister. She's leaving with the groom today. What will I do here without her? But the groom won't go without shoes. As long as I have the shoes, I have my sister too.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to talk to her sister.",
+          "answers": [
+            "अपनी बहन से बात करो।",
+            "तुम अपनी बहन से बात करो।"
+          ],
+          "to": "sister"
+        },
+        {
+          "english": "Tell her that the groom can stay here tonight.",
+          "answers": [
+            "दूल्हा आज रात यहीं रुक सकता है।",
+            "दूल्हा आज रात यहाँ रुक सकता है।"
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "sister",
+      "text": [
+        "अंकिता जूते लेकर अपनी बहन के पास गई, और मैं भी उसके साथ गया।",
+        "“मत जा, दीदी,” अंकिता ने कहा।",
+        "“पागल!” दुल्हन ने कहा। “दूल्हे का घर यहाँ से दूर नहीं है, और हम हर दिन फ़ोन पर बात करेंगे। और मैं अभी नहीं, रात को जा रही हूँ।”",
+        "“ठीक है,” अंकिता ने कहा। अब दूल्हे को अपने जूते वापस मिल गए।",
+        "“तो अभी समय है,” अंकिता ने मुझसे कहा। “और तुम्हारे दोस्त की शादी?”"
+      ],
+      "english": [
+        "Ankita went to her sister with the shoes, and I went with her.",
+        "“Don't go, sis,” said Ankita.",
+        "“Silly!” said the bride. “The groom's house isn't far from here, and we'll talk on the phone every day. And I'm not going now, I'm going at night.”",
+        "“All right,” said Ankita. Now the groom got his shoes back.",
+        "“So there's still time,” Ankita said to me. “And your friend's wedding?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to come with you.",
+          "answers": [
+            "तुम भी मेरे साथ चलो।",
+            "मेरे साथ चलो।"
+          ],
+          "to": "end_two"
+        },
+        {
+          "english": "Tell her that you have to go there now.",
+          "answers": [
+            "मुझे अब वहाँ जाना है।",
+            "अब मुझे वहाँ जाना है।"
+          ],
+          "to": "end_friend"
+        }
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "“हाँ! आज रात सब यहीं रुक सकते हैं!” अंकिता ने कहा।",
+        "हमने बंसल जी से बात की, और फिर दूल्हे और दुल्हन से। सब लोग बहुत खुश थे, और दूल्हे को अपने जूते वापस मिल गए।",
+        "“और तुम्हारे दोस्त की शादी?” अंकिता ने मुझसे पूछा।"
+      ],
+      "english": [
+        "“Yes! Tonight everyone can stay here!” said Ankita.",
+        "We talked to Bansal-ji, and then to the groom and the bride. Everybody was very happy, and the groom got his shoes back.",
+        "“And your friend's wedding?” Ankita asked me."
+      ],
+      "choices": [
+        {
+          "english": "Tell her to come with you.",
+          "answers": [
+            "तुम भी मेरे साथ चलो।",
+            "मेरे साथ चलो।"
+          ],
+          "to": "end_two"
+        },
+        {
+          "english": "Tell her that you want to eat more here.",
+          "answers": [
+            "मुझे यहाँ और खाना है।"
+          ],
+          "to": "end_stay"
+        }
+      ]
+    },
+    {
+      "id": "paid",
+      "text": [
+        "अब मेरे सारे पैसे अंकिता के पास थे, और दूल्हे के जूते मेरे पास।",
+        "मैं जूते लेकर दूल्हे के पास गया। तब उसके असली दोस्त भी ट्रेन से आ गए।",
+        "“यह आदमी कौन है?” एक दोस्त ने दूल्हे से पूछा।",
+        "“मुझे नाम नहीं पता,” दूल्हे ने कहा। “लेकिन ये मेरे जूते लेकर आए हैं!”"
+      ],
+      "english": [
+        "Now Ankita had all my money, and I had the groom's shoes.",
+        "I went to the groom with the shoes. Then his real friends arrived from the train too.",
+        "“Who is this man?” one friend asked the groom.",
+        "“I don't know his name,” said the groom. “But he has brought my shoes!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them the truth: you're at the wrong wedding.",
+          "answers": [
+            "मैं गलत शादी में हूँ।",
+            "सच यह है कि मैं गलत शादी में हूँ।"
+          ],
+          "to": "end_paid"
+        },
+        {
+          "english": "Say that you have to go.",
+          "answers": [
+            "मुझे जाना है।",
+            "सॉरी, मुझे जाना है।"
+          ],
+          "to": "end_run"
+        }
+      ]
+    },
+    {
+      "id": "end_paid",
+      "text": [
+        "“गलत शादी में?” दूल्हे ने कहा। “और फिर भी आपने मेरी मदद की? आप बहुत अच्छे इंसान हैं!”",
+        "अंकिता भी वहीं थी। “मुझे लगा कि तुम दूल्हे के दोस्त हो!” उसने मुझसे कहा। “ये लो अपने पैसे। मुझे दूल्हे के पैसे चाहिए, तुम्हारे नहीं!”",
+        "मैं अपने पैसे लेकर सामने वाली शादी में गया। इस बार दूल्हा मेरा दोस्त था।"
+      ],
+      "english": [
+        "“At the wrong wedding?” said the groom. “And you still helped me? You're a very good person!”",
+        "Ankita was there too. “I thought you were the groom's friend!” she said to me. “Here's your money. I want the groom's money, not yours!”",
+        "I went to the wedding opposite with my money. This time the groom was my friend."
+      ]
+    },
+    {
+      "id": "end_run",
+      "text": [
+        "मैं जल्दी से बाहर निकल गया, और सामने वाली शादी में गया।",
+        "“माफ़ करना,” मैंने अपने दोस्त से कहा। “मेरे पास तुम्हारे लिए पैसे थे। लेकिन अब वे अंकिता के पास हैं।”",
+        "“अंकिता कौन है?” उसने पूछा।",
+        "“सामने वाली दुल्हन की बहन,” मैंने कहा। “मैं गलत शादी में था।”",
+        "“कोई बात नहीं,” मेरे दोस्त ने कहा। “अब तो तुम यहाँ हो! चलो, खाना खाओ!”"
+      ],
+      "english": [
+        "I quickly got out, and went to the wedding opposite.",
+        "“I'm sorry,” I said to my friend. “I had money for you. But now Ankita has it.”",
+        "“Who is Ankita?” he asked.",
+        "“The sister of the bride across the way,” I said. “I was at the wrong wedding.”",
+        "“Never mind,” said my friend. “You're here now! Come on, eat!”"
+      ]
+    },
+    {
+      "id": "end_friend",
+      "text": [
+        "मैं सामने वाले घर में गया। इस बार दूल्हा मेरा दोस्त था!",
+        "“तुम कहाँ थे?” उसने पूछा। “चलो, पहले खाना खाओ! आज का खाना बहुत अच्छा है!”",
+        "मुझे और खाना नहीं चाहिए था। लेकिन मेरा दोस्त बहुत खुश था, तो मैंने फिर से खाना शुरू कर दिया।"
+      ],
+      "english": [
+        "I went to the house opposite. This time the groom was my friend!",
+        "“Where were you?” he asked. “Come on, eat first! Today's food is very good!”",
+        "I didn't want any more food. But my friend was very happy, so I started eating again."
+      ]
+    },
+    {
+      "id": "end_two",
+      "text": [
+        "हम दोनों सामने वाली शादी में गए।",
+        "“तुम कहाँ थे?” मेरे दोस्त ने पूछा। “और यह कौन है?”",
+        "“मैं अंकिता हूँ,” उसने कहा। “मैं सामने वाली दुल्हन की बहन हूँ। तुम्हारा दोस्त हमारी शादी में खाना खा रहा था, तो अब मुझे तुम्हारी शादी में खाना है!”",
+        "हम सब साथ में बैठ गए। फिर मेरे दोस्त ने कहा, “अरे, मेरे जूते कहाँ हैं?”",
+        "जूते अंकिता के हाथ में थे!"
+      ],
+      "english": [
+        "The two of us went to the wedding opposite.",
+        "“Where were you?” asked my friend. “And who is this?”",
+        "“I'm Ankita,” she said. “I'm the sister of the bride across the way. Your friend was eating at our wedding, so now I want to eat at your wedding!”",
+        "We all sat down together. Then my friend said, “Hey, where are my shoes?”",
+        "The shoes were in Ankita's hand!"
+      ]
+    },
+    {
+      "id": "end_stay",
+      "text": [
+        "“और खाना?” बंसल जी ने कहा। “बहुत अच्छा! अब आप भी हमारे परिवार में हैं!”",
+        "तब मेरे दोस्त का फ़ोन आया। “मेरी शादी हो गई! तुम कहाँ हो?”",
+        "“सामने वाली शादी में,” मैंने कहा। “तुम अपनी दुल्हन को लेकर यहाँ आ जाओ। यहाँ खाना बहुत अच्छा है!”",
+        "रात को मेरा दोस्त और उसकी दुल्हन भी हमारे साथ थे। और खाना सच में बहुत अच्छा था।"
+      ],
+      "english": [
+        "“More food?” said Bansal-ji. “Very good! Now you're in our family too!”",
+        "Then my friend phoned. “I'm married now! Where are you?”",
+        "“At the wedding opposite,” I said. “Come over here with your bride. The food here is very good!”",
+        "At night my friend and his bride were with us too. And the food really was very good."
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "लेकिन घर के बाहर मुझे दूल्हा मिल गया। उसके पास जूते नहीं थे।",
+        "“आप मेरी मदद कर सकते हैं?” उसने पूछा। “मेरे जूते अंकिता के पास हैं, और मेरे दोस्त अभी तक नहीं आए।”"
+      ],
+      "english": [
+        "But outside the house I met the groom. He had no shoes on.",
+        "“Can you help me?” he asked. “Ankita has my shoes, and my friends still haven't come.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he wants your shoes.",
+          "answers": [
+            "क्या आपको मेरे जूते चाहिए?",
+            "आपको मेरे जूते चाहिए?"
+          ],
+          "to": "end_shoes"
+        },
+        {
+          "english": "Say all right, and ask where Ankita is.",
+          "answers": [
+            "ठीक है, अंकिता कहाँ है?",
+            "अंकिता कहाँ है?"
+          ],
+          "to": "ankita2"
+        },
+        {
+          "english": "Say you're sorry, you have to go.",
+          "answers": [
+            "सॉरी, मुझे जाना है।",
+            "मुझे जाना है।"
+          ],
+          "to": "end_friend"
+        }
+      ]
+    },
+    {
+      "id": "end_shoes",
+      "text": [
+        "“आपके जूते?” उसने कहा। “बहुत बहुत शुक्रिया!” अब वह अपनी दुल्हन के साथ घर जा सकता था।",
+        "मैं जूतों के बिना सामने वाली शादी में गया।",
+        "“तुम्हारे जूते कहाँ हैं?” मेरे दोस्त ने पूछा।",
+        "“एक दूल्हे के पास,” मैंने कहा।",
+        "“दूल्हा तो मैं हूँ!”",
+        "“हाँ, लेकिन आज मैं पहले गलत शादी में गया था।”"
+      ],
+      "english": [
+        "“Your shoes?” he said. “Thank you very, very much!” Now he could go home with his bride.",
+        "I went to the wedding opposite without shoes.",
+        "“Where are your shoes?” asked my friend.",
+        "“A groom has them,” I said.",
+        "“But I'm the groom!”",
+        "“Yes, but today I went to the wrong wedding first.”"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,436 @@
+{
+  "language": "tha",
+  "grams": 100,
+  "choice_grams": 100,
+  "title": "ของใคร",
+  "title_english": "Whose Is It?",
+  "genre": "family",
+  "names": [
+    "ต้นข้าว"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "ของขวัญ"
+      ],
+      "english": "present, gift"
+    },
+    {
+      "forms": [
+        "เสื้อ"
+      ],
+      "english": "shirt"
+    },
+    {
+      "forms": [
+        "เปิด"
+      ],
+      "english": "to open"
+    },
+    {
+      "forms": [
+        "ใส่"
+      ],
+      "english": "to put on, to wear"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "ต้นข้าวเป็นลูกของฉัน",
+        "ฉันมีของขวัญให้พ่อของต้นข้าว เป็นเสื้อ",
+        "“ของขวัญ! ของใครเหรอแม่”"
+      ],
+      "english": [
+        "Tonkhao is my child.",
+        "I have a present for Tonkhao’s dad. It’s a shirt.",
+        "“A present! Whose is it, Mom?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Tonkhao that it’s Dad’s.",
+          "answers": [
+            "ของพ่อ",
+            "นี่ของพ่อ",
+            "ของพ่อน่ะลูก"
+          ],
+          "to": "dad"
+        },
+        {
+          "english": "Say that you don’t know.",
+          "answers": [
+            "แม่ไม่รู้",
+            "ไม่รู้",
+            "ไม่รู้สิ"
+          ],
+          "to": "dunno"
+        }
+      ]
+    },
+    {
+      "id": "dad",
+      "text": [
+        "“ไม่ใช่ของหนูเหรอ”",
+        "“ไม่ใช่นะลูก ของพ่อ”",
+        "“แล้วของหนูล่ะ”"
+      ],
+      "english": [
+        "“It isn’t mine?”",
+        "“No, sweetie. It’s Dad’s.”",
+        "“Then what about mine?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that there isn’t one for Tonkhao.",
+          "answers": [
+            "ไม่มีของลูก",
+            "ของลูกไม่มี",
+            "ไม่มีให้ลูก"
+          ],
+          "to": "none"
+        },
+        {
+          "english": "Tell Tonkhao that it’s just a shirt.",
+          "answers": [
+            "แค่เสื้อ",
+            "นี่แค่เสื้อ",
+            "แค่เสื้อน่ะลูก"
+          ],
+          "to": "shirt"
+        },
+        {
+          "english": "Tell Tonkhao to take it to Dad.",
+          "answers": [
+            "ลูกเอาไปให้พ่อสิ",
+            "เอาไปให้พ่อสิ",
+            "เอาไปให้พ่อนะลูก"
+          ],
+          "to": "give"
+        }
+      ]
+    },
+    {
+      "id": "dunno",
+      "text": [
+        "“ถ้าแม่ไม่รู้ ก็เป็นของหนูสิ!”",
+        "“หนูจะเปิดแล้วนะ!”"
+      ],
+      "english": [
+        "“If you don’t know, then it’s mine!”",
+        "“I’m going to open it now!”"
+      ],
+      "choices": [
+        {
+          "english": "Say no, it’s Dad’s.",
+          "answers": [
+            "ไม่ได้ ของพ่อ",
+            "ไม่ได้นะ นี่ของพ่อ",
+            "ไม่ได้ลูก ของพ่อ"
+          ],
+          "to": "dad2"
+        },
+        {
+          "english": "Tell Tonkhao that it’s just a shirt.",
+          "answers": [
+            "แค่เสื้อ",
+            "นี่แค่เสื้อ",
+            "แค่เสื้อน่ะลูก"
+          ],
+          "to": "shirt2"
+        }
+      ]
+    },
+    {
+      "id": "dad2",
+      "text": [
+        "“แต่แม่บอกว่าแม่ไม่รู้!”",
+        "“นี่ของพ่อจริงๆ ลูก”",
+        "“แล้วของหนูล่ะ”"
+      ],
+      "english": [
+        "“But you said you didn’t know!”",
+        "“It really is Dad’s, sweetie.”",
+        "“Then what about mine?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that there isn’t one for Tonkhao.",
+          "answers": [
+            "ไม่มีของลูก",
+            "ของลูกไม่มี",
+            "ไม่มีให้ลูก"
+          ],
+          "to": "none"
+        },
+        {
+          "english": "Tell Tonkhao that it’s just a shirt.",
+          "answers": [
+            "แค่เสื้อ",
+            "นี่แค่เสื้อ",
+            "แค่เสื้อน่ะลูก"
+          ],
+          "to": "shirt"
+        },
+        {
+          "english": "Tell Tonkhao to take it to Dad.",
+          "answers": [
+            "ลูกเอาไปให้พ่อสิ",
+            "เอาไปให้พ่อสิ",
+            "เอาไปให้พ่อนะลูก"
+          ],
+          "to": "give"
+        }
+      ]
+    },
+    {
+      "id": "none",
+      "text": [
+        "“ทำไมพ่อมี แต่หนูไม่มี”",
+        "“หนูเปิดได้ไหม แค่เปิดดู”"
+      ],
+      "english": [
+        "“Why does Dad have one, but I don’t?”",
+        "“Can I open it? Just to look?”"
+      ],
+      "choices": [
+        {
+          "english": "Say OK, but just to look.",
+          "answers": [
+            "ได้ แต่แค่ดูนะ",
+            "ได้ แค่ดูนะ",
+            "เปิดได้ แต่แค่ดูนะ"
+          ],
+          "to": "open"
+        },
+        {
+          "english": "Tell Tonkhao that it’s just a shirt.",
+          "answers": [
+            "แค่เสื้อ",
+            "นี่แค่เสื้อ",
+            "แค่เสื้อน่ะลูก"
+          ],
+          "to": "shirt"
+        },
+        {
+          "english": "Tell Tonkhao to take it to Dad.",
+          "answers": [
+            "ลูกเอาไปให้พ่อสิ",
+            "เอาไปให้พ่อสิ",
+            "เอาไปให้พ่อนะลูก"
+          ],
+          "to": "give"
+        }
+      ]
+    },
+    {
+      "id": "give",
+      "text": [
+        "“หนูให้พ่อได้เหรอ”",
+        "“ได้สิ ของขวัญจากลูก แล้วก็จากแม่ด้วย”",
+        "“แล้วในนี้มีอะไรเหรอแม่”"
+      ],
+      "english": [
+        "“I can give it to Dad?”",
+        "“Of course. A present from you, and from me too.”",
+        "“So what’s in here, Mom?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Tonkhao that it’s a shirt.",
+          "answers": [
+            "เสื้อ",
+            "มีเสื้อ",
+            "เป็นเสื้อ"
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Tell Tonkhao to let Dad open it.",
+          "answers": [
+            "ให้พ่อเปิด",
+            "ให้พ่อเปิดนะ",
+            "ให้พ่อเปิดดูสิ"
+          ],
+          "to": "letdad"
+        }
+      ]
+    },
+    {
+      "id": "shirt",
+      "text": [
+        "“แค่เสื้อเหรอ หนูไม่เอาหรอก ให้พ่อก็ได้”",
+        "พ่อจะมาแล้ว แต่พ่อไม่รู้ว่ามีของขวัญ"
+      ],
+      "english": [
+        "“Just a shirt? I don’t want that. Dad can have it.”",
+        "Dad will be here soon. But he doesn’t know that there’s a present."
+      ],
+      "choices": [
+        {
+          "english": "Tell Tonkhao not to say that there’s a present.",
+          "answers": [
+            "ไม่ต้องบอกว่ามีของขวัญนะ",
+            "ไม่ต้องพูดว่ามีของขวัญนะ",
+            "ลูกไม่ต้องบอกว่ามีของขวัญนะ"
+          ],
+          "to": "secret"
+        },
+        {
+          "english": "Tell Tonkhao to take it to Dad.",
+          "answers": [
+            "ลูกเอาไปให้พ่อสิ",
+            "เอาไปให้พ่อสิ",
+            "เอาไปให้พ่อนะลูก"
+          ],
+          "to": "told"
+        }
+      ]
+    },
+    {
+      "id": "shirt2",
+      "text": [
+        "“แค่เสื้อเหรอ หนูไม่เอาหรอก”",
+        "“นี่ของพ่อน่ะลูก”",
+        "“ของพ่อเหรอ แต่แม่บอกว่าแม่ไม่รู้!”",
+        "พ่อจะมาแล้ว แต่พ่อไม่รู้ว่ามีของขวัญ"
+      ],
+      "english": [
+        "“Just a shirt? I don’t want that.”",
+        "“It’s Dad’s, sweetie.”",
+        "“Dad’s? But you said you didn’t know!”",
+        "Dad will be here soon. But he doesn’t know that there’s a present."
+      ],
+      "choices": [
+        {
+          "english": "Tell Tonkhao not to say that there’s a present.",
+          "answers": [
+            "ไม่ต้องบอกว่ามีของขวัญนะ",
+            "ไม่ต้องพูดว่ามีของขวัญนะ",
+            "ลูกไม่ต้องบอกว่ามีของขวัญนะ"
+          ],
+          "to": "secret"
+        },
+        {
+          "english": "Tell Tonkhao to take it to Dad.",
+          "answers": [
+            "ลูกเอาไปให้พ่อสิ",
+            "เอาไปให้พ่อสิ",
+            "เอาไปให้พ่อนะลูก"
+          ],
+          "to": "told"
+        }
+      ]
+    },
+    {
+      "id": "open",
+      "text": [
+        "ต้นข้าวเปิดของขวัญ แล้วก็เอาเสื้อของพ่อมาใส่",
+        "“แม่ ดูสิ! ตอนนี้หนูเป็นพ่อแล้ว!”"
+      ],
+      "english": [
+        "Tonkhao opens the present, and then puts on Dad’s shirt.",
+        "“Mom, look! Now I’m Dad!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that this is Dad’s shirt.",
+          "answers": [
+            "นี่เสื้อของพ่อ",
+            "นี่เสื้อของพ่อนะ",
+            "เสื้อนี้ของพ่อนะ"
+          ],
+          "to": "back"
+        },
+        {
+          "english": "Ask: then what about Tonkhao?",
+          "answers": [
+            "แล้วต้นข้าวล่ะ",
+            "แล้วลูกล่ะ",
+            "แล้วลูกของแม่ล่ะ"
+          ],
+          "to": "play"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "พ่อมาแล้ว",
+        "“พ่อ! หนูมีเสื้อให้!”",
+        "พ่อเปิดของขวัญ เป็นเสื้อจริงๆ",
+        "พ่อเอาเสื้อมาใส่เลย"
+      ],
+      "english": [
+        "Dad is here.",
+        "“Dad! I have a shirt for you!”",
+        "Dad opens the present. It really is a shirt.",
+        "He puts it on right away."
+      ]
+    },
+    {
+      "id": "letdad",
+      "text": [
+        "ต้นข้าวเอาของขวัญไปให้พ่อ",
+        "“พ่อ นี่ของขวัญจากหนู! เปิดเลย!”",
+        "พ่อเปิดของขวัญ “เสื้อ! จากต้นข้าวเหรอ”",
+        "“จากหนู แล้วก็จากแม่ด้วย!”"
+      ],
+      "english": [
+        "Tonkhao takes the present to Dad.",
+        "“Dad, this is a present from me! Open it!”",
+        "Dad opens the present. “A shirt! From Tonkhao?”",
+        "“From me, and from Mom too!”"
+      ]
+    },
+    {
+      "id": "secret",
+      "text": [
+        "“ได้เลยแม่ หนูจะไม่บอกว่ามีของขวัญ”",
+        "แล้วพ่อก็มา",
+        "“พ่อ! ไม่มีของขวัญนะ! ไม่มีเสื้อนะ!”",
+        "“เสื้อเหรอ” พ่อพูด",
+        "ตอนนี้พ่อก็รู้ว่ามีเสื้อ"
+      ],
+      "english": [
+        "“OK, Mom. I won’t say that there’s a present.”",
+        "And then Dad comes.",
+        "“Dad! There’s no present! There’s no shirt!”",
+        "“A shirt?” says Dad.",
+        "So now Dad knows that there’s a shirt."
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "“ก็ได้ หนูให้พ่อก็ได้”",
+        "แล้วพ่อก็มา",
+        "“พ่อ นี่เสื้อของพ่อ”",
+        "พ่อเอาเสื้อมาใส่ ตอนนี้พ่อเป็นพ่อแล้ว"
+      ],
+      "english": [
+        "“OK. I’ll give it to Dad, then.”",
+        "And then Dad comes.",
+        "“Dad, this is your shirt.”",
+        "Dad puts on the shirt. Now Dad is Dad."
+      ]
+    },
+    {
+      "id": "play",
+      "text": [
+        "“ไม่มีต้นข้าวแล้ว! มีแค่พ่อ!”",
+        "แล้วพ่อก็มา",
+        "“พ่อ ดูสิ! หนูเป็นพ่อแล้ว!”",
+        "“แล้วพ่อเป็นใครล่ะ” พ่อพูด",
+        "“พ่อเป็นลูกของหนู!”"
+      ],
+      "english": [
+        "“There’s no Tonkhao anymore! There’s only Dad!”",
+        "And then Dad comes.",
+        "“Dad, look! I’m Dad now!”",
+        "“Then who am I?” says Dad.",
+        "“You’re my child!”"
+      ]
+    }
+  ]
+}

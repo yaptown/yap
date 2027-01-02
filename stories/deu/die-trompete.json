@@ -1,0 +1,433 @@
+{
+  "language": "deu",
+  "grams": 300,
+  "choice_grams": 300,
+  "title": "Die Trompete",
+  "title_english": "The Trumpet",
+  "genre": "everyday",
+  "names": [],
+  "extra_words": [
+    {
+      "forms": [
+        "Trompete"
+      ],
+      "english": "trumpet"
+    },
+    {
+      "forms": [
+        "Nachbar"
+      ],
+      "english": "neighbor"
+    },
+    {
+      "forms": [
+        "spielen",
+        "spielt",
+        "spiele"
+      ],
+      "english": "to play"
+    },
+    {
+      "forms": [
+        "schlafen",
+        "schlafe",
+        "Einschlafen"
+      ],
+      "english": "to sleep"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Ich will schlafen, aber es geht nicht. Mein Nachbar spielt Trompete!",
+        "So ist es immer. Ich will schlafen, und er spielt. Und er spielt nicht gut."
+      ],
+      "english": [
+        "I want to sleep, but it's no good. My neighbor is playing the trumpet!",
+        "It's always like this. I want to sleep, and he plays. And he doesn't play well."
+      ],
+      "choices": [
+        {
+          "english": "Decide to go to him.",
+          "answers": [
+            "Ich gehe zu ihm.",
+            "Ich gehe jetzt zu ihm."
+          ],
+          "to": "visit"
+        },
+        {
+          "english": "Shout that you want to sleep.",
+          "answers": [
+            "Ich will schlafen!",
+            "Hey, ich will schlafen!"
+          ],
+          "to": "shout"
+        }
+      ]
+    },
+    {
+      "id": "shout",
+      "text": [
+        "„Was?“",
+        "„Ich will schlafen!“",
+        "„Was? Ist da jemand? Ich spiele gerade Trompete!“",
+        "Und schon spielt er wieder."
+      ],
+      "english": [
+        "“What?”",
+        "“I want to sleep!”",
+        "“What? Is somebody there? I'm playing the trumpet!”",
+        "And he's already playing again."
+      ],
+      "choices": [
+        {
+          "english": "Decide to go to him.",
+          "answers": [
+            "Ich gehe zu ihm.",
+            "Ich gehe jetzt zu ihm."
+          ],
+          "to": "visit"
+        },
+        {
+          "english": "Shout that he doesn't play well.",
+          "answers": [
+            "Sie spielen nicht gut!",
+            "Hey, Sie spielen nicht gut!"
+          ],
+          "to": "insult"
+        }
+      ]
+    },
+    {
+      "id": "insult",
+      "text": [
+        "Jetzt spielt er nicht mehr. Sehr gut!",
+        "Aber dann kommt er mit der Trompete zu mir.",
+        "„Ich weiß, ich bin nicht gut. Also muss ich noch mehr spielen!“",
+        "„Aber wenn Sie spielen, kann ich nicht schlafen.“",
+        "„Oh! Aber ich kann nur jetzt spielen. Sonst bin ich nie zu Hause.“"
+      ],
+      "english": [
+        "Now he isn't playing anymore. Very good!",
+        "But then he comes over to my place with the trumpet.",
+        "“I know I'm not good. So I have to play even more!”",
+        "“But when you play, I can't sleep.”",
+        "“Oh! But I can only play now. I'm never home otherwise.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him not to play anymore today.",
+          "answers": [
+            "Bitte spielen Sie heute nicht mehr.",
+            "Spielen Sie heute bitte nicht mehr."
+          ],
+          "to": "stop"
+        },
+        {
+          "english": "Ask him if he can play something to fall asleep to.",
+          "answers": [
+            "Können Sie etwas zum Einschlafen spielen?",
+            "Können Sie was zum Einschlafen spielen?",
+            "Können Sie etwas zum Schlafen spielen?"
+          ],
+          "to": "lullaby"
+        },
+        {
+          "english": "Ask him if you can have a go at playing.",
+          "answers": [
+            "Kann ich auch mal spielen?",
+            "Kann ich mal spielen?"
+          ],
+          "to": "try"
+        }
+      ]
+    },
+    {
+      "id": "visit",
+      "text": [
+        "Da ist mein Nachbar, und da ist die Trompete.",
+        "„Oh, Sie sind es! Und? Wie war ich?“"
+      ],
+      "english": [
+        "There's my neighbor, and there's the trumpet.",
+        "“Oh, it's you! Well? How was I?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that was very good.",
+          "answers": [
+            "Das war sehr gut.",
+            "Sehr gut!"
+          ],
+          "to": "praise"
+        },
+        {
+          "english": "Tell him that wasn't good.",
+          "answers": [
+            "Das war nicht gut.",
+            "Das war nicht so gut."
+          ],
+          "to": "bad"
+        },
+        {
+          "english": "Tell him you can't sleep.",
+          "answers": [
+            "Ich kann nicht schlafen."
+          ],
+          "to": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "praise",
+      "text": [
+        "„Wirklich? Dann spiele ich noch etwas für Sie!“",
+        "Und er spielt für mich. Es ist nicht gut. Es ist gar nicht gut.",
+        "„Und? Noch mal?“"
+      ],
+      "english": [
+        "“Really? Then I'll play something else for you!”",
+        "And he plays for me. It isn't good. It isn't good at all.",
+        "“Well? Once more?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, once more, please.",
+          "answers": [
+            "Ja, noch mal, bitte.",
+            "Ja, bitte noch mal."
+          ],
+          "to": "allnight"
+        },
+        {
+          "english": "Tell him no, you want to sleep now.",
+          "answers": [
+            "Nein, ich will jetzt schlafen.",
+            "Nein, ich möchte jetzt schlafen.",
+            "Nein, jetzt will ich schlafen."
+          ],
+          "to": "tired"
+        }
+      ]
+    },
+    {
+      "id": "tired",
+      "text": [
+        "„Jetzt schon? Ich spiele aber noch.“",
+        "„Dann kann ich nicht schlafen!“",
+        "„Oh! Aber ich kann nur jetzt spielen. Sonst bin ich nie zu Hause.“"
+      ],
+      "english": [
+        "“Already? But I'm still going to play.”",
+        "“Then I can't sleep!”",
+        "“Oh! But I can only play now. I'm never home otherwise.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him not to play anymore today.",
+          "answers": [
+            "Bitte spielen Sie heute nicht mehr.",
+            "Spielen Sie heute bitte nicht mehr."
+          ],
+          "to": "stop"
+        },
+        {
+          "english": "Ask him if he can play something to fall asleep to.",
+          "answers": [
+            "Können Sie etwas zum Einschlafen spielen?",
+            "Können Sie was zum Einschlafen spielen?",
+            "Können Sie etwas zum Schlafen spielen?"
+          ],
+          "to": "lullaby"
+        },
+        {
+          "english": "Ask him if you can have a go at playing.",
+          "answers": [
+            "Kann ich auch mal spielen?",
+            "Kann ich mal spielen?"
+          ],
+          "to": "try"
+        }
+      ]
+    },
+    {
+      "id": "bad",
+      "text": [
+        "„Ich weiß. Also muss ich noch mehr spielen!“",
+        "„Aber wenn Sie spielen, kann ich nicht schlafen.“",
+        "„Oh! Aber ich kann nur jetzt spielen. Sonst bin ich nie zu Hause.“"
+      ],
+      "english": [
+        "“I know. So I have to play even more!”",
+        "“But when you play, I can't sleep.”",
+        "“Oh! But I can only play now. I'm never home otherwise.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him not to play anymore today.",
+          "answers": [
+            "Bitte spielen Sie heute nicht mehr.",
+            "Spielen Sie heute bitte nicht mehr."
+          ],
+          "to": "stop"
+        },
+        {
+          "english": "Ask him if he can play something to fall asleep to.",
+          "answers": [
+            "Können Sie etwas zum Einschlafen spielen?",
+            "Können Sie was zum Einschlafen spielen?",
+            "Können Sie etwas zum Schlafen spielen?"
+          ],
+          "to": "lullaby"
+        },
+        {
+          "english": "Ask him if you can have a go at playing.",
+          "answers": [
+            "Kann ich auch mal spielen?",
+            "Kann ich mal spielen?"
+          ],
+          "to": "try"
+        }
+      ]
+    },
+    {
+      "id": "sleep",
+      "text": [
+        "„Warum denn nicht?“",
+        "„Sie spielen Trompete!“",
+        "„Oh! Aber ich kann nur jetzt spielen. Sonst bin ich nie zu Hause.“"
+      ],
+      "english": [
+        "“Why not?”",
+        "“You're playing the trumpet!”",
+        "“Oh! But I can only play now. I'm never home otherwise.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him not to play anymore today.",
+          "answers": [
+            "Bitte spielen Sie heute nicht mehr.",
+            "Spielen Sie heute bitte nicht mehr."
+          ],
+          "to": "stop"
+        },
+        {
+          "english": "Ask him if he can play something to fall asleep to.",
+          "answers": [
+            "Können Sie etwas zum Einschlafen spielen?",
+            "Können Sie was zum Einschlafen spielen?",
+            "Können Sie etwas zum Schlafen spielen?"
+          ],
+          "to": "lullaby"
+        },
+        {
+          "english": "Ask him if you can have a go at playing.",
+          "answers": [
+            "Kann ich auch mal spielen?",
+            "Kann ich mal spielen?"
+          ],
+          "to": "try"
+        }
+      ]
+    },
+    {
+      "id": "stop",
+      "text": [
+        "„Gut, heute nicht mehr. Und morgen?“"
+      ],
+      "english": [
+        "“All right, no more today. And tomorrow?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him he can play again tomorrow.",
+          "answers": [
+            "Morgen können Sie wieder spielen.",
+            "Sie können morgen wieder spielen."
+          ],
+          "to": "tomorrow"
+        },
+        {
+          "english": "Tell him: not tomorrow either, please.",
+          "answers": [
+            "Morgen bitte auch nicht.",
+            "Bitte morgen auch nicht."
+          ],
+          "to": "never"
+        }
+      ]
+    },
+    {
+      "id": "tomorrow",
+      "text": [
+        "„Gut! Dann spiele ich morgen wieder.“",
+        "Jetzt spielt niemand mehr. Ich kann schlafen!",
+        "Aber nur heute. Morgen spielt mein Nachbar wieder Trompete."
+      ],
+      "english": [
+        "“Good! Then I'll play again tomorrow.”",
+        "Now nobody's playing anymore. I can sleep!",
+        "But only today. Tomorrow my neighbor will play the trumpet again."
+      ]
+    },
+    {
+      "id": "never",
+      "text": [
+        "„Aber ich kann doch nur spielen, wenn Sie schlafen. Dann spiele ich also nie mehr.“",
+        "Und wirklich, er spielt nicht mehr. Heute nicht und morgen auch nicht.",
+        "Jetzt kann ich also schlafen. Aber es geht nicht! Ich denke immer nur an ihn und die Trompete."
+      ],
+      "english": [
+        "“But I can only play when you're sleeping. So then I'll never play again.”",
+        "And sure enough, he doesn't play anymore. Not today, and not tomorrow either.",
+        "So now I can sleep. But it's no good! I keep thinking about him and the trumpet."
+      ]
+    },
+    {
+      "id": "lullaby",
+      "text": [
+        "„Etwas zum Einschlafen? Ja, da habe ich was!“",
+        "Dann ist er bei sich zu Hause und ich bei mir. Und er spielt.",
+        "Es ist sehr einfach, und das kann er wirklich gut! Er spielt es noch mal und noch mal.",
+        "Und ich schlafe."
+      ],
+      "english": [
+        "“Something to fall asleep to? Yes, I've got something!”",
+        "Then he's at his place and I'm at mine. And he plays.",
+        "It's very simple, and he can really play it well! He plays it again and again.",
+        "And I sleep."
+      ]
+    },
+    {
+      "id": "try",
+      "text": [
+        "„Sie? Ja, bitte! Hier ist die Trompete.“",
+        "Jetzt spiele ich. Ich spiele nicht gut, aber ich will immer noch mal. Und noch mal. Und noch mal!",
+        "„Und jetzt bitte die Trompete zurück! Ich möchte schlafen.“",
+        "„Schlafen? Aber ich spiele doch gerade!“"
+      ],
+      "english": [
+        "“You? Yes, please do! Here's the trumpet.”",
+        "Now I'm playing. I don't play well, but I keep wanting another go. And another. And another!",
+        "“And now the trumpet back, please! I'd like to sleep.”",
+        "“Sleep? But I'm playing right now!”"
+      ]
+    },
+    {
+      "id": "allnight",
+      "text": [
+        "Er spielt noch mal. Und noch mal. Und noch mal.",
+        "„Morgen spiele ich wieder für Sie! Kommen Sie?“",
+        "„Ja, ja …“",
+        "Und schon spielt er wieder. Heute kann ich nicht mehr schlafen, und morgen auch nicht."
+      ],
+      "english": [
+        "He plays once more. And once more. And once more.",
+        "“Tomorrow I'll play for you again! Will you come?”",
+        "“Yeah, yeah…”",
+        "And he's already playing again. I won't get any sleep today, and none tomorrow either."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,423 @@
+{
+  "language": "tha",
+  "grams": 1250,
+  "choice_grams": 1000,
+  "title": "กระเช้าปีใหม่",
+  "title_english": "The New Year Basket",
+  "genre": "comedy of manners",
+  "names": [
+    "วรรณา",
+    "เอก"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "กระเช้า"
+      ],
+      "english": "gift basket"
+    },
+    {
+      "forms": [
+        "ปีใหม่"
+      ],
+      "english": "New Year"
+    },
+    {
+      "forms": [
+        "ขนม"
+      ],
+      "english": "sweets, biscuits"
+    },
+    {
+      "forms": [
+        "การ์ด"
+      ],
+      "english": "card (with a greeting)"
+    },
+    {
+      "forms": [
+        "ใบ"
+      ],
+      "english": "(counts baskets)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "วันนี้วันปีใหม่ ฉันกับแฟนไปหาแม่ของเขา แฟนฉันชื่อเอก แม่ของเขาชื่อวรรณา แต่ฉันเรียกว่าแม่",
+        "เราเอากระเช้าขนมไปให้แม่ด้วย แต่ฉันไม่ได้ซื้อเอง หัวหน้าที่ทำงานให้ฉันมา ฉันไม่มีเวลาไปซื้อ ก็เลยเอามาให้แม่ เรื่องนี้ฉันยังไม่ได้บอกใคร",
+        "“ขอบคุณนะลูก แม่ก็มีกระเช้าให้หนูเหมือนกัน” แม่บอก",
+        "ในกระเช้าของแม่มีขนม แล้วก็มีการ์ด “สวัสดีปีใหม่ค่ะแม่ จากหนูกับเอก” ฉันเขียนการ์ดนี้เอง! นี่คือกระเช้าที่ฉันให้แม่ปีก่อน"
+      ],
+      "english": [
+        "Today is New Year's Day. My husband and I are visiting his mother. My husband is called Ek. His mother is called Wanna, but I call her Mom.",
+        "We've brought her a gift basket of sweets. But I didn't buy it. My boss at work gave it to me. I had no time to go and buy one, so I brought this one for Mom. I haven't told anyone.",
+        "“Thank you, dear. I have a basket for you too,” says Mom.",
+        "In Mom's basket there are sweets, and there's a card. “Happy New Year, Mom. From me and Ek.” I wrote this card myself! This is the basket I gave Mom last year."
+      ],
+      "choices": [
+        {
+          "english": "Thank her.",
+          "answers": [
+            "ขอบคุณค่ะแม่",
+            "ขอบคุณค่ะ",
+            "ขอบคุณมากค่ะแม่"
+          ],
+          "to": "thanks"
+        },
+        {
+          "english": "Tell her you gave her this basket last year.",
+          "answers": [
+            "นี่กระเช้าที่หนูให้แม่ปีก่อนค่ะ",
+            "หนูให้กระเช้าใบนี้กับแม่ปีก่อนค่ะ",
+            "ปีก่อนหนูให้กระเช้าใบนี้กับแม่ค่ะ"
+          ],
+          "to": "known"
+        },
+        {
+          "english": "Ask Ek to come outside and talk.",
+          "answers": [
+            "เอก ออกไปคุยกันหน่อย",
+            "เอก ไปคุยกันหน่อย",
+            "เอก ออกมาคุยกับฉันหน่อย"
+          ],
+          "to": "ek"
+        }
+      ]
+    },
+    {
+      "id": "ek",
+      "text": [
+        "“เอก นี่มันกระเช้าที่ฉันให้แม่ปีก่อน การ์ดของฉันยังอยู่ในนั้นเลย!”",
+        "เอกหัวเราะ “หมอห้ามแม่กินขนมน่ะ แม่คงไม่อยากให้เธอเสียใจ ก็เลยเก็บไว้ไม่บอกใคร แล้วก็ลืมไปแล้วว่าใครให้มา”",
+        "“แล้วทำไมเธอไม่บอกฉันเรื่องหมอ”",
+        "“ฉันก็ลืมเหมือนกัน ขอโทษนะ จะบอกแม่ก็ได้ ไม่บอกก็ได้ แม่ไม่โกรธหรอก”"
+      ],
+      "english": [
+        "“Ek, this is the basket I gave Mom last year. My card's still in it!”",
+        "Ek laughs. “The doctor's told her not to eat sweets. She probably didn't want you to be sad, so she put it away and didn't tell anyone. And then she forgot who gave it to her.”",
+        "“And why didn't you tell me about the doctor?”",
+        "“I forgot too. Sorry. You can tell her, or not tell her. She won't be angry.”"
+      ],
+      "choices": [
+        {
+          "english": "Say you'll go and tell Mom.",
+          "answers": [
+            "ฉันจะไปบอกแม่",
+            "ฉันจะบอกแม่",
+            "งั้นฉันจะบอกแม่"
+          ],
+          "to": "known"
+        },
+        {
+          "english": "Say you won't tell her: you'll just thank her.",
+          "answers": [
+            "ฉันไม่บอก ฉันจะขอบคุณแม่",
+            "ไม่บอกดีกว่า ฉันจะขอบคุณแม่",
+            "ฉันจะไม่บอก แค่ขอบคุณแม่ก็พอ"
+          ],
+          "to": "thanks"
+        }
+      ]
+    },
+    {
+      "id": "thanks",
+      "text": [
+        "“ขอบคุณค่ะแม่” ฉันพูดแล้วก็ยิ้ม",
+        "“กินเลยสิลูก ขนมนี้น่าจะอร่อยนะ” แม่บอก แม่คงไม่รู้ว่าฉันเห็นการ์ดแล้ว",
+        "ขนมนี้อยู่ในกระเช้ามาตั้งแต่ปีก่อน!"
+      ],
+      "english": [
+        "“Thank you, Mom,” I say, and smile.",
+        "“Go on, have some now, dear. These sweets should be good,” says Mom. She probably doesn't know that I've seen the card.",
+        "These sweets have been in the basket since last year!"
+      ],
+      "choices": [
+        {
+          "english": "Eat one.",
+          "answers": [
+            "ค่ะแม่ หนูจะกินค่ะ",
+            "หนูกินนะคะ",
+            "ได้ค่ะ หนูกินเลยนะคะ"
+          ],
+          "to": "eat"
+        },
+        {
+          "english": "Tell her you'll eat them at home.",
+          "answers": [
+            "หนูจะเอาไปกินที่บ้านค่ะ",
+            "หนูเอาไปกินที่บ้านนะคะ",
+            "เดี๋ยวหนูไปกินที่บ้านค่ะ"
+          ],
+          "to": "open_b"
+        }
+      ]
+    },
+    {
+      "id": "eat",
+      "text": [
+        "ฉันกินขนมไปนิดหน่อย ขนมเก่ามาก แต่แม่กำลังมองฉันอยู่",
+        "“เป็นยังไงบ้างลูก ชอบไหม”"
+      ],
+      "english": [
+        "I eat a little bit. The sweets are very old. But Mom is watching me.",
+        "“How is it, dear? Do you like it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you like it.",
+          "answers": [
+            "ชอบค่ะ",
+            "ชอบมากค่ะแม่",
+            "หนูชอบค่ะ"
+          ],
+          "to": "open_b"
+        },
+        {
+          "english": "Tell her that the sweets are old.",
+          "answers": [
+            "ขนมเก่าแล้วค่ะแม่",
+            "ขนมนี้เก่าแล้วค่ะ",
+            "แม่คะ ขนมนี้เก่ามากแล้ว"
+          ],
+          "to": "known"
+        }
+      ]
+    },
+    {
+      "id": "known",
+      "text": [
+        "แม่เอากระเช้าไปดู แล้วก็เจอการ์ดของฉัน แม่อ่านแล้วก็ต้องนั่งลง",
+        "“แม่ขอโทษนะลูก หมอไม่ให้แม่กินขนม แม่กลัวหนูเสียใจ ก็เลยไม่ได้บอก แล้วแม่ก็ลืมไปเลยว่าใครให้มา ลืมด้วยว่าขนมเก่าแล้ว”",
+        "“แต่กระเช้าปีนี้ แม่จะไม่เอาไปให้ใครแล้ว แม่จะเปิดเดี๋ยวนี้เลย”",
+        "แย่แล้ว! ในนั้นอาจจะมีการ์ดของหัวหน้าก็ได้"
+      ],
+      "english": [
+        "Mom takes the basket to have a look, and finds my card. She reads it, and has to sit down.",
+        "“I'm sorry, dear. The doctor won't let me eat sweets. I was afraid you'd be sad, so I didn't tell you. And then I completely forgot who gave it to me, and that the sweets were old.”",
+        "“But this year's basket, I'm not giving away to anyone. I'm going to open it right now.”",
+        "Oh no! There might be a card from my boss in it."
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: your boss gave it to you.",
+          "answers": [
+            "หัวหน้าให้หนูมาค่ะ",
+            "กระเช้าใบนี้หัวหน้าให้หนูมาค่ะ",
+            "หนูไม่ได้ซื้อเองค่ะ หัวหน้าให้มา"
+          ],
+          "to": "both_a"
+        },
+        {
+          "english": "Ask her not to open it yet.",
+          "answers": [
+            "อย่าเพิ่งเปิดนะคะแม่",
+            "แม่คะ อย่าเพิ่งเปิดนะคะ",
+            "แม่อย่าเพิ่งเปิดนะคะ"
+          ],
+          "to": "end_hide"
+        },
+        {
+          "english": "Tell her to go ahead and open it.",
+          "answers": [
+            "เปิดเลยค่ะแม่",
+            "แม่เปิดเลยค่ะ",
+            "ได้ค่ะ แม่เปิดเลย"
+          ],
+          "to": "open_a"
+        }
+      ]
+    },
+    {
+      "id": "open_a",
+      "text": [
+        "แม่เปิดกระเช้า ในนั้นมีการ์ดจริงๆ ด้วย แม่ก็เลยอ่านให้เราฟัง “ขอบคุณที่ช่วยงานผมมาทั้งปี จากหัวหน้า”",
+        "“หัวหน้าใครเนี่ย” แม่ถาม “แม่เลิกทำงานมานานแล้วนะ”",
+        "เอกก็มองฉันเหมือนกัน"
+      ],
+      "english": [
+        "Mom opens the basket. There really is a card in it, so she reads it to us. “Thank you for your help at work all year. From your boss.”",
+        "“Whose boss?” asks Mom. “I stopped working a long time ago.”",
+        "Ek is looking at me too."
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: your boss gave it to you.",
+          "answers": [
+            "หัวหน้าให้หนูมาค่ะ",
+            "กระเช้าใบนี้หัวหน้าให้หนูมาค่ะ",
+            "หนูไม่ได้ซื้อเองค่ะ หัวหน้าให้มา"
+          ],
+          "to": "both_a"
+        },
+        {
+          "english": "Lie: say it's Ek's boss.",
+          "answers": [
+            "หัวหน้าเอกค่ะ",
+            "หัวหน้าของเอกค่ะ",
+            "หัวหน้าเอกให้มาค่ะ"
+          ],
+          "to": "end_blame"
+        }
+      ]
+    },
+    {
+      "id": "open_b",
+      "text": [
+        "“ดีแล้วลูก งั้นแม่ขอเปิดกระเช้าของหนูบ้างนะ”",
+        "แม่เปิดกระเช้าที่ฉันเอามา ในนั้นมีการ์ดของหัวหน้าฉัน! แม่อ่านให้เราฟัง “ขอบคุณที่ช่วยงานผมมาทั้งปี จากหัวหน้า”",
+        "“หัวหน้าใครเนี่ย” แม่ถาม “แม่เลิกทำงานมานานแล้วนะ”"
+      ],
+      "english": [
+        "“Good, dear. Then let me open yours now.”",
+        "Mom opens the basket I brought. My boss's card is in it! She reads it to us. “Thank you for your help at work all year. From your boss.”",
+        "“Whose boss?” asks Mom. “I stopped working a long time ago.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: your boss gave it to you.",
+          "answers": [
+            "หัวหน้าให้หนูมาค่ะ",
+            "กระเช้าใบนี้หัวหน้าให้หนูมาค่ะ",
+            "หนูไม่ได้ซื้อเองค่ะ หัวหน้าให้มา"
+          ],
+          "to": "both_b"
+        },
+        {
+          "english": "Lie: say it's Ek's boss.",
+          "answers": [
+            "หัวหน้าเอกค่ะ",
+            "หัวหน้าของเอกค่ะ",
+            "หัวหน้าเอกให้มาค่ะ"
+          ],
+          "to": "end_blame"
+        }
+      ]
+    },
+    {
+      "id": "both_a",
+      "text": [
+        "“หนูไม่มีเวลาไปซื้อค่ะ ก็เลยเอากระเช้าที่หัวหน้าให้มาให้แม่ หนูขอโทษนะคะ”",
+        "แม่หัวเราะใหญ่เลย “งั้นหนูก็ทำเหมือนแม่เลยน่ะสิ!”",
+        "กระเช้าเก่าก็มีแต่ขนม กระเช้าใหม่ก็มีแต่ขนม แม่กินไม่ได้เลย"
+      ],
+      "english": [
+        "“I had no time to go and buy one, so I gave you the basket my boss gave me. I'm sorry.”",
+        "Mom laughs and laughs. “Then you did just what I did!”",
+        "There's nothing but sweets in the old basket, and nothing but sweets in the new one. Mom can't eat any of it."
+      ],
+      "choices": [
+        {
+          "english": "Suggest not giving each other baskets any more.",
+          "answers": [
+            "เราไม่ต้องให้กระเช้ากันแล้วนะคะ",
+            "เราเลิกให้กระเช้ากันเถอะค่ะ",
+            "ต่อไปเราไม่ต้องให้กระเช้ากันแล้วค่ะ"
+          ],
+          "to": "end_meal"
+        },
+        {
+          "english": "Suggest giving each other this same old basket every year.",
+          "answers": [
+            "เราเอากระเช้าเก่าใบนี้มาให้กันทุกปีนะคะ",
+            "เราให้กระเช้าเก่าใบนี้กันทุกปีเถอะค่ะ",
+            "ให้กระเช้าเก่าใบนี้กันทุกปีดีกว่าค่ะ"
+          ],
+          "to": "end_round"
+        }
+      ]
+    },
+    {
+      "id": "both_b",
+      "text": [
+        "“หนูไม่มีเวลาไปซื้อค่ะ ก็เลยเอากระเช้าที่หัวหน้าให้มาให้แม่ หนูขอโทษนะคะ”",
+        "แม่หัวเราะใหญ่เลย “แม่ก็ต้องขอโทษเหมือนกัน หมอไม่ให้แม่กินขนม กระเช้าที่แม่ให้หนู ก็มีคนให้แม่มา แต่แม่ลืมไปแล้วว่าใครให้มา แล้วก็จำไม่ได้ด้วยว่านานแค่ไหนแล้ว”",
+        "“หนูเองค่ะแม่ ปีก่อน” ฉันเอาการ์ดของฉันให้แม่ดู",
+        "กระเช้าเก่าก็มีแต่ขนม กระเช้าใหม่ก็มีแต่ขนม แม่กินไม่ได้เลย"
+      ],
+      "english": [
+        "“I had no time to go and buy one, so I gave you the basket my boss gave me. I'm sorry.”",
+        "Mom laughs and laughs. “I have to say sorry too. The doctor won't let me eat sweets. The basket I gave you, somebody gave to me. But I've forgotten who, and how long ago.”",
+        "“It was me, Mom. Last year.” I show her my card.",
+        "There's nothing but sweets in the old basket, and nothing but sweets in the new one. Mom can't eat any of it."
+      ],
+      "choices": [
+        {
+          "english": "Suggest not giving each other baskets any more.",
+          "answers": [
+            "เราไม่ต้องให้กระเช้ากันแล้วนะคะ",
+            "เราเลิกให้กระเช้ากันเถอะค่ะ",
+            "ต่อไปเราไม่ต้องให้กระเช้ากันแล้วค่ะ"
+          ],
+          "to": "end_meal"
+        },
+        {
+          "english": "Suggest giving each other this same old basket every year.",
+          "answers": [
+            "เราเอากระเช้าเก่าใบนี้มาให้กันทุกปีนะคะ",
+            "เราให้กระเช้าเก่าใบนี้กันทุกปีเถอะค่ะ",
+            "ให้กระเช้าเก่าใบนี้กันทุกปีดีกว่าค่ะ"
+          ],
+          "to": "end_round"
+        }
+      ]
+    },
+    {
+      "id": "end_meal",
+      "text": [
+        "“ดีเลย” แม่บอก “มากินข้าวกับแม่ก็พอแล้ว” ส่วนขนมใหม่ ฉันกับเอกก็เอากลับไปกินเอง",
+        "เมื่อถึงปีใหม่อีกครั้ง เราไม่ได้เอาอะไรไปเลย แม่ทำอาหารรอเราอยู่ เรากินกันจนเดินไม่ค่อยได้",
+        "ก่อนกลับบ้าน แม่เอาปลาที่ทำไว้ให้เราไปกินต่อ ฉันขอดูก่อนว่ามีการ์ดอยู่ในนั้นไหม"
+      ],
+      "english": [
+        "“Great,” says Mom. “Just come and eat with me. That's enough.” Ek and I take the new sweets home to eat.",
+        "The next New Year we don't bring anything. Mom has cooked and is waiting for us. We eat until we can hardly walk.",
+        "Before we go home, Mom gives us some of the fish she cooked to eat later. I check first to see if there's a card in it."
+      ]
+    },
+    {
+      "id": "end_round",
+      "text": [
+        "“ดี! แม่ชอบ ไม่ต้องเสียเงินด้วย”",
+        "เราทิ้งขนมเก่า ฉันกับเอกเอาขนมใหม่ไปกิน แล้วก็เก็บกระเช้าเก่าไว้ ปีหนึ่งฉันให้แม่ อีกปีหนึ่งแม่ก็ให้ฉัน",
+        "ในกระเช้าไม่มีขนมแล้ว มีแต่การ์ด เพราะเราเขียนใหม่ทุกปี เราไม่เคยทิ้งเลย"
+      ],
+      "english": [
+        "“Good! I like it. And it won't cost us anything.”",
+        "We throw out the old sweets, Ek and I take the new ones to eat, and we keep the old basket. One year I give it to Mom, and the next year she gives it to me.",
+        "There are no sweets in the basket now, only cards, because we write a new one every year. We never throw any away."
+      ]
+    },
+    {
+      "id": "end_hide",
+      "text": [
+        "“ไม่ให้เปิดเหรอ” แม่ดูสงสัย “ก็ได้ลูก งั้นแม่เก็บไว้ก่อน แล้วค่อยเปิด” ฉันรอดแล้ว! แม่ยังไม่รู้เรื่องหัวหน้า",
+        "เมื่อถึงปีใหม่อีกครั้ง แม่ก็มีกระเช้าให้ฉันอีก ฉันจำกระเช้าใบนี้ได้ ในนั้นมีการ์ดของหัวหน้า “ขอบคุณที่ช่วยงานผมมาทั้งปี จากหัวหน้า”",
+        "“ครั้งนี้แม่ไม่ได้ลืมนะ” แม่ยิ้ม “แม่เปิดดูแล้ว เจอการ์ดนี้ ก็เลยเข้าใจ แม่คืนให้นะ หัวหน้าเขาให้หนู ไม่ได้ให้แม่”"
+      ],
+      "english": [
+        "“Not open it?” Mom looks puzzled. “All right, dear. I'll put it away and open it later.” I'm saved! Mom doesn't know about my boss yet.",
+        "The next New Year, Mom has a basket for me again. I recognize it. My boss's card is in it. “Thank you for your help at work all year. From your boss.”",
+        "“This time I didn't forget,” Mom smiles. “I opened it and found this card, and then I understood. I'm giving it back to you. Your boss gave it to you, not to me.”"
+      ]
+    },
+    {
+      "id": "end_blame",
+      "text": [
+        "เอกมองหน้าฉัน แล้วก็บอกแม่ว่า “ครับแม่ หัวหน้าผมเอง ผมเอามาให้แม่ ขอโทษครับ”",
+        "“ไม่เป็นไรหรอกลูก” แม่บอก แล้วก็ไม่ได้ถามอะไรอีก",
+        "ตอนขับรถกลับบ้าน เอกถามฉันว่า “นั่นหัวหน้าเธอใช่ไหม”",
+        "“ใช่ ฉันขอโทษนะ”",
+        "“งั้นเธอโทรหาแม่เลย บอกความจริงกับแม่” เอกหยุดรถ แล้วก็เอาโทรศัพท์ให้ฉัน"
+      ],
+      "english": [
+        "Ek looks at me, and then he tells Mom, “Yes, Mom, it's my boss. I brought it for you. I'm sorry.”",
+        "“That's all right, son,” says Mom, and she doesn't ask any more.",
+        "Driving home, Ek asks me, “That was your boss, wasn't it?”",
+        "“Yes. I'm sorry.”",
+        "“Then call Mom now and tell her the truth.” Ek stops the car and gives me the phone."
+      ]
+    }
+  ]
+}

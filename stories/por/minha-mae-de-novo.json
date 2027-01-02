@@ -1,0 +1,526 @@
+{
+  "language": "por",
+  "grams": 250,
+  "choice_grams": 250,
+  "title": "Minha mãe, de novo",
+  "title_english": "My Mother Again",
+  "genre": "romance",
+  "names": [
+    "Rodrigo"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "mãe"
+      ],
+      "english": "mother"
+    },
+    {
+      "forms": [
+        "telefone"
+      ],
+      "english": "telephone"
+    },
+    {
+      "forms": [
+        "gosto",
+        "gosta",
+        "gostei",
+        "gostou"
+      ],
+      "english": "I like (gosto de você: I like you)"
+    },
+    {
+      "forms": [
+        "diz",
+        "digo"
+      ],
+      "english": "says (digo: I say)"
+    },
+    {
+      "forms": [
+        "ficar"
+      ],
+      "english": "to stay"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Hoje eu estou com o Rodrigo, só eu e ele.",
+        "Eu gosto dele. Será que ele também gosta de mim?",
+        "E agora, o meu telefone! É a minha mãe, de novo.",
+        "— Quem é? — diz Rodrigo."
+      ],
+      "english": [
+        "Today I'm with Rodrigo, just him and me.",
+        "I like him. I wonder if he likes me too.",
+        "And now, my telephone! It's my mother, again.",
+        "“Who is it?” says Rodrigo."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's your mother.",
+          "answers": [
+            "É a minha mãe.",
+            "É minha mãe."
+          ],
+          "to": "mother"
+        },
+        {
+          "english": "Tell him that it's nobody.",
+          "answers": [
+            "Não é ninguém.",
+            "Ninguém."
+          ],
+          "to": "nobody"
+        }
+      ]
+    },
+    {
+      "id": "mother",
+      "text": [
+        "— Sua mãe? — diz Rodrigo. — Tudo bem! Você tem que falar com ela.",
+        "Então agora eu estou no telefone com a minha mãe.",
+        "— Onde você está? — diz minha mãe. — Com quem?"
+      ],
+      "english": [
+        "“Your mother?” says Rodrigo. “That's fine! You have to talk to her.”",
+        "So now I'm on the telephone with my mother.",
+        "“Where are you?” says my mother. “Who with?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell your mother that you're with Rodrigo.",
+          "answers": [
+            "Estou com o Rodrigo.",
+            "Eu estou com o Rodrigo.",
+            "Mãe, estou com o Rodrigo."
+          ],
+          "to": "withhim"
+        },
+        {
+          "english": "Tell your mother not now.",
+          "answers": [
+            "Agora não, mãe.",
+            "Mãe, agora não.",
+            "Agora não."
+          ],
+          "to": "cant"
+        }
+      ]
+    },
+    {
+      "id": "nobody",
+      "text": [
+        "Mas é o telefone de novo! E de novo!",
+        "— Não é ninguém? — diz Rodrigo. — Você tem alguém, não tem?"
+      ],
+      "english": [
+        "But there's the telephone again! And again!",
+        "“It's nobody?” says Rodrigo. “You have someone, don't you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, it's your mother.",
+          "answers": [
+            "Não, é a minha mãe.",
+            "Não! É a minha mãe."
+          ],
+          "to": "mother2"
+        },
+        {
+          "english": "Tell him that it's nothing.",
+          "answers": [
+            "Não é nada.",
+            "Não, não é nada."
+          ],
+          "to": "leaves"
+        }
+      ]
+    },
+    {
+      "id": "mother2",
+      "text": [
+        "— É só a sua mãe? — diz Rodrigo. — Então está tudo bem! Você tem que falar com ela.",
+        "Então agora eu estou no telefone com a minha mãe.",
+        "— Onde você está? — diz minha mãe. — Com quem?"
+      ],
+      "english": [
+        "“It's only your mother?” says Rodrigo. “Then everything's fine! You have to talk to her.”",
+        "So now I'm on the telephone with my mother.",
+        "“Where are you?” says my mother. “Who with?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell your mother that you're with Rodrigo.",
+          "answers": [
+            "Estou com o Rodrigo.",
+            "Eu estou com o Rodrigo.",
+            "Mãe, estou com o Rodrigo."
+          ],
+          "to": "withhim"
+        },
+        {
+          "english": "Tell your mother not now.",
+          "answers": [
+            "Agora não, mãe.",
+            "Mãe, agora não.",
+            "Agora não."
+          ],
+          "to": "cant"
+        }
+      ]
+    },
+    {
+      "id": "leaves",
+      "text": [
+        "— Você não quer me dizer quem é — diz Rodrigo. — Então eu não quero mais ficar aqui.",
+        "Agora estou em casa, sem ele. E o telefone, de novo.",
+        "— Com quem você está? — diz minha mãe.",
+        "— Com ninguém, mãe — digo. — Só com você."
+      ],
+      "english": [
+        "“You don't want to tell me who it is,” says Rodrigo. “Then I don't want to stay here any more.”",
+        "Now I'm at home, without him. And the telephone, again.",
+        "“Who are you with?” says my mother.",
+        "“With nobody, Mom,” I say. “Just with you.”"
+      ]
+    },
+    {
+      "id": "withhim",
+      "text": [
+        "— Rodrigo? — diz minha mãe. — Quem é esse? Você gosta dele?",
+        "E o Rodrigo está aqui comigo!"
+      ],
+      "english": [
+        "“Rodrigo?” says my mother. “Who's that? Do you like him?”",
+        "And Rodrigo is right here with me!"
+      ],
+      "choices": [
+        {
+          "english": "Tell your mother that you like him a lot.",
+          "answers": [
+            "Gosto muito dele.",
+            "Eu gosto muito dele.",
+            "Sim, gosto muito dele."
+          ],
+          "to": "likes"
+        },
+        {
+          "english": "Ask your mother if she wants to talk to him.",
+          "answers": [
+            "Você quer falar com ele?",
+            "Quer falar com ele?"
+          ],
+          "to": "talk"
+        }
+      ]
+    },
+    {
+      "id": "cant",
+      "text": [
+        "— Não? Então depois! — diz minha mãe.",
+        "E depois, o telefone de novo!",
+        "— Ela quer mesmo falar com você! — diz Rodrigo. — E se eu falar com ela?"
+      ],
+      "english": [
+        "“No? Later, then!” says my mother.",
+        "And then, the telephone again!",
+        "“She really wants to talk to you!” says Rodrigo. “What if I talk to her?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him all right.",
+          "answers": [
+            "Está bem.",
+            "Tudo bem."
+          ],
+          "to": "talk2"
+        },
+        {
+          "english": "Tell him that today you want it to be just the two of you.",
+          "answers": [
+            "Hoje, só eu e você.",
+            "Hoje, só você e eu.",
+            "Hoje eu quero ficar aqui só com você."
+          ],
+          "to": "justus"
+        }
+      ]
+    },
+    {
+      "id": "likes",
+      "text": [
+        "— Gosta? Então está tudo bem! — diz minha mãe.",
+        "Agora ela não está mais no telefone.",
+        "— Você gosta de mim? — diz Rodrigo."
+      ],
+      "english": [
+        "“You do? Then everything's fine!” says my mother.",
+        "Now she isn't on the telephone any more.",
+        "“You like me?” says Rodrigo."
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you like him.",
+          "answers": [
+            "Gosto, sim.",
+            "Gosto de você, sim.",
+            "Sim, gosto de você.",
+            "Sim, eu gosto de você."
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell him no.",
+          "answers": [
+            "Não.",
+            "Não gosto.",
+            "Não gosto, não."
+          ],
+          "to": "shy"
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "— Eu também gosto de você — diz Rodrigo.",
+        "E de novo o telefone! Mas não é o meu. É o dele.",
+        "— Quem é? — digo.",
+        "— É a minha mãe — diz Rodrigo. — É sempre ela!"
+      ],
+      "english": [
+        "“I like you too,” says Rodrigo.",
+        "And the telephone again! But it isn't mine. It's his.",
+        "“Who is it?” I say.",
+        "“It's my mother,” says Rodrigo. “It's always her!”"
+      ]
+    },
+    {
+      "id": "shy",
+      "text": [
+        "— Não? — diz Rodrigo. — Então está bem.",
+        "Mas não é isso! Eu gosto muito dele.",
+        "— O que foi? — diz Rodrigo."
+      ],
+      "english": [
+        "“No?” says Rodrigo. “All right, then.”",
+        "But that's not it! I like him a lot.",
+        "“What is it?” says Rodrigo."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you do like him.",
+          "answers": [
+            "Eu gosto de você, sim.",
+            "Gosto de você, sim.",
+            "Eu gosto de você."
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell him that it's nothing.",
+          "answers": [
+            "Não é nada.",
+            "Não foi nada."
+          ],
+          "to": "run"
+        }
+      ]
+    },
+    {
+      "id": "run",
+      "text": [
+        "Depois, estou em casa. E o telefone, de novo!",
+        "Mas não é a minha mãe. É o Rodrigo.",
+        "— Eu gosto de você — diz ele. — E você?",
+        "— Eu também gosto de você! — digo. — Muito!"
+      ],
+      "english": [
+        "Later, I'm at home. And the telephone, again!",
+        "But it isn't my mother. It's Rodrigo.",
+        "“I like you,” he says. “And you?”",
+        "“I like you too!” I say. “A lot!”"
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "— Quero! — diz minha mãe.",
+        "— Rodrigo — digo —, minha mãe quer falar com você.",
+        "Agora o Rodrigo está com o meu telefone.",
+        "— Tudo bem? — diz ele para a minha mãe. — Aqui é o Rodrigo!",
+        "E agora ele só quer falar com ela. E eu?"
+      ],
+      "english": [
+        "“I do!” says my mother.",
+        "“Rodrigo,” I say, “my mother wants to talk to you.”",
+        "Now Rodrigo has my telephone.",
+        "“How are you?” he says to my mother. “This is Rodrigo!”",
+        "And now he only wants to talk to her. What about me?"
+      ],
+      "choices": [
+        {
+          "english": "Ask him what she wants.",
+          "answers": [
+            "O que ela quer?",
+            "O que é que ela quer?",
+            "O que a minha mãe quer?"
+          ],
+          "to": "wants"
+        },
+        {
+          "english": "Ask him for your telephone.",
+          "answers": [
+            "O meu telefone, por favor.",
+            "Eu quero o meu telefone.",
+            "Quero o meu telefone, por favor."
+          ],
+          "to": "back"
+        }
+      ]
+    },
+    {
+      "id": "talk2",
+      "text": [
+        "Agora o Rodrigo está com o meu telefone.",
+        "— Tudo bem? — diz ele para a minha mãe. — Aqui é o Rodrigo!",
+        "E agora ele só quer falar com ela. E eu?"
+      ],
+      "english": [
+        "Now Rodrigo has my telephone.",
+        "“How are you?” he says to my mother. “This is Rodrigo!”",
+        "And now he only wants to talk to her. What about me?"
+      ],
+      "choices": [
+        {
+          "english": "Ask him what she wants.",
+          "answers": [
+            "O que ela quer?",
+            "O que é que ela quer?",
+            "O que a minha mãe quer?"
+          ],
+          "to": "wants"
+        },
+        {
+          "english": "Ask him for your telephone.",
+          "answers": [
+            "O meu telefone, por favor.",
+            "Eu quero o meu telefone.",
+            "Quero o meu telefone, por favor."
+          ],
+          "to": "back"
+        }
+      ]
+    },
+    {
+      "id": "wants",
+      "text": [
+        "Agora o Rodrigo não está mais no telefone.",
+        "— Ela quer a gente lá amanhã — diz ele. — A gente vai?"
+      ],
+      "english": [
+        "Now Rodrigo isn't on the telephone any more.",
+        "“She wants us there tomorrow,” he says. “Are we going?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you're going.",
+          "answers": [
+            "Vamos, sim.",
+            "Sim, a gente vai.",
+            "A gente vai, sim.",
+            "Sim, vamos."
+          ],
+          "to": "lunch"
+        },
+        {
+          "english": "Tell him no, you want it to be just the two of you.",
+          "answers": [
+            "Não, só eu e você.",
+            "Não, só você e eu."
+          ],
+          "to": "justus2"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "Agora eu estou com o telefone.",
+        "— Gostei dele! — diz minha mãe. — Amanhã eu quero falar com ele de novo!",
+        "Depois, ela não está mais no telefone.",
+        "— E agora? — diz Rodrigo. — O que a gente vai fazer?"
+      ],
+      "english": [
+        "Now I have the telephone.",
+        "“I liked him!” says my mother. “Tomorrow I want to talk to him again!”",
+        "Then she isn't on the telephone any more.",
+        "“And now?” says Rodrigo. “What are we going to do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that she likes him, and so do you.",
+          "answers": [
+            "Ela gosta de você, e eu também.",
+            "Minha mãe gosta de você, e eu também."
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell him that today you want it to be just the two of you.",
+          "answers": [
+            "Hoje, só eu e você.",
+            "Hoje, só você e eu.",
+            "Hoje eu quero ficar aqui só com você."
+          ],
+          "to": "justus"
+        }
+      ]
+    },
+    {
+      "id": "lunch",
+      "text": [
+        "Então a gente vai. Minha mãe gostou muito do Rodrigo.",
+        "Depois, o telefone de novo. É a minha mãe.",
+        "— Tudo bem, mãe? — digo.",
+        "— Tudo, mas eu não quero falar com você — diz ela. — Quero falar com o Rodrigo!"
+      ],
+      "english": [
+        "So we go. My mother liked Rodrigo a lot.",
+        "Afterwards, the telephone again. It's my mother.",
+        "“How are you, Mom?” I say.",
+        "“Fine, but I don't want to talk to you,” she says. “I want to talk to Rodrigo!”"
+      ]
+    },
+    {
+      "id": "justus",
+      "text": [
+        "— Só eu e você? — diz Rodrigo. — É isso que eu quero! Eu gosto de estar aqui com você.",
+        "E o telefone, de novo. É a minha mãe.",
+        "Mas agora eu não estou para ninguém. Só para ele."
+      ],
+      "english": [
+        "“Just you and me?” says Rodrigo. “That's what I want! I like being here with you.”",
+        "And the telephone, again. It's my mother.",
+        "But now I'm not in for anyone. Only for him."
+      ]
+    },
+    {
+      "id": "justus2",
+      "text": [
+        "— Está bem — diz Rodrigo. — Amanhã, só eu e você!",
+        "E o telefone, de novo. É a minha mãe.",
+        "Mas agora eu não estou para ninguém. Só para ele."
+      ],
+      "english": [
+        "“All right,” says Rodrigo. “Tomorrow, just you and me!”",
+        "And the telephone, again. It's my mother.",
+        "But now I'm not in for anyone. Only for him."
+      ]
+    }
+  ]
+}

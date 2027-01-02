@@ -1,0 +1,348 @@
+{
+  "language": "tha",
+  "grams": 250,
+  "choice_grams": 250,
+  "title": "นิดเดียว",
+  "title_english": "Just a Little",
+  "genre": "comedy",
+  "names": [
+    "สมศรี"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "ผม"
+      ],
+      "english": "hair (it's also a man's word for “I”)"
+    },
+    {
+      "forms": [
+        "ตัด",
+        "ตัดผม"
+      ],
+      "english": "to cut (ตัดผม: to cut hair, to get a haircut)"
+    },
+    {
+      "forms": [
+        "สั้น",
+        "สั้นๆ"
+      ],
+      "english": "short"
+    },
+    {
+      "forms": [
+        "นิดเดียว"
+      ],
+      "english": "just a little"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "วันนี้ผมมาตัดผมกับพี่สมศรี",
+        "พี่สมศรีชอบผมสั้น แต่ผมไม่ชอบ",
+        "“พี่ครับ ตัดนิดเดียวนะครับ”",
+        "“แค่นิดเดียวเหรอ ตัดสั้นๆ สิ เหมือนลูกของพี่เลย”"
+      ],
+      "english": [
+        "Today I've come to Somsri for a haircut.",
+        "Somsri likes short hair, but I don't.",
+        "“Just cut a little, please.”",
+        "“Only a little? Have it short! Just like my son.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you don't like short hair.",
+          "answers": [
+            "ผมไม่ชอบผมสั้นครับ",
+            "ไม่ชอบผมสั้นครับ"
+          ],
+          "to": "little"
+        },
+        {
+          "english": "Ask her what her son's hair is like.",
+          "answers": [
+            "ผมของเขาเป็นยังไงครับ",
+            "ผมเขาเป็นยังไงครับ"
+          ],
+          "to": "son"
+        }
+      ]
+    },
+    {
+      "id": "son",
+      "text": [
+        "“นั่นไง ลูกของพี่” พี่สมศรีบอก",
+        "เขายังเป็นเด็ก ผมสั้นเหมือนไม่มีผมเลย",
+        "“ผมไม่ชอบผมสั้นเลยครับ” เขาบอกผม “แต่แม่ชอบ”"
+      ],
+      "english": [
+        "“That's my son, there,” Somsri says.",
+        "He's still a child. His hair is so short that it's as if he had none.",
+        "“I don't like short hair at all,” he tells me. “But Mum does.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Somsri to cut just a little.",
+          "answers": [
+            "ตัดนิดเดียวนะครับ",
+            "พี่ครับ ตัดนิดเดียวนะครับ",
+            "ขอตัดนิดเดียวครับ"
+          ],
+          "to": "little"
+        },
+        {
+          "english": "Ask Somsri to cut it short like his.",
+          "answers": [
+            "ตัดสั้นๆ เหมือนเขาเลยครับ",
+            "ตัดให้เหมือนเขาเลยครับ",
+            "ผมอยากได้ผมสั้นเหมือนเขาครับ"
+          ],
+          "to": "short"
+        }
+      ]
+    },
+    {
+      "id": "little",
+      "text": [
+        "“ก็ได้ งั้นพี่ตัดให้นิดเดียวนะ”",
+        "พี่สมศรีตัดไปนิดเดียวจริงๆ ผมชอบมาก",
+        "“แต่พี่ว่ายังไม่สั้นเลย ขอตัดอีกนิดเดียวได้ไหม”"
+      ],
+      "english": [
+        "“All right, then I'll cut just a little.”",
+        "Somsri really does cut just a little. I like it a lot.",
+        "“But I don't think it's short yet. Can I cut just a little more?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her there's no need, you like it like this.",
+          "answers": [
+            "ไม่ต้องครับ ผมชอบแบบนี้",
+            "ไม่ต้องแล้วครับ ผมชอบแบบนี้"
+          ],
+          "to": "home"
+        },
+        {
+          "english": "Tell her all right, but just a little.",
+          "answers": [
+            "ก็ได้ครับ แต่นิดเดียวนะครับ",
+            "ได้ครับ แต่นิดเดียวนะครับ",
+            "ก็ได้ครับ แค่นิดเดียวนะครับ"
+          ],
+          "to": "more"
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "text": [
+        "พี่สมศรีตัดแล้วก็ตัดอีก นิดเดียวของพี่สมศรีไม่เหมือนนิดเดียวของผมเลย!",
+        "ตอนนี้ผมของผมสั้นแล้ว",
+        "“แต่ยังไม่เหมือนลูกของพี่นะ ตัดอีกไหม”"
+      ],
+      "english": [
+        "Somsri cuts, and cuts again. Somsri's “just a little” is nothing like my “just a little”!",
+        "Now my hair is short.",
+        "“But it isn't like my son's yet. Shall I cut more?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her not to cut any more.",
+          "answers": [
+            "ไม่ตัดแล้วครับ",
+            "อย่าตัดอีกเลยครับ",
+            "ไม่ต้องตัดแล้วครับ"
+          ],
+          "to": "stop"
+        },
+        {
+          "english": "Tell her to make it just like her son's.",
+          "answers": [
+            "ตัดให้เหมือนลูกของพี่เลยครับ",
+            "เอาเหมือนลูกของพี่เลยครับ"
+          ],
+          "to": "short"
+        }
+      ]
+    },
+    {
+      "id": "stop",
+      "text": [
+        "“ก็ได้ ไม่ตัดแล้ว”",
+        "ผมสั้นแบบนี้ ผมไม่ชอบเลย แต่พี่สมศรีถามว่า “ชอบไหม”"
+      ],
+      "english": [
+        "“All right, no more cutting.”",
+        "I don't like my hair this short at all. But Somsri asks, “Do you like it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you like it.",
+          "answers": [
+            "ชอบครับ",
+            "ผมชอบครับ",
+            "ชอบมากครับ"
+          ],
+          "to": "liked"
+        },
+        {
+          "english": "Tell her that you don't like it.",
+          "answers": [
+            "ไม่ชอบครับ",
+            "ผมไม่ชอบครับ",
+            "ผมไม่ชอบแบบนี้ครับ"
+          ],
+          "to": "disliked"
+        }
+      ]
+    },
+    {
+      "id": "liked",
+      "text": [
+        "“เห็นไหม พี่บอกแล้ว!”",
+        "เมื่อผมกลับมาตัดผมอีก พี่สมศรีก็ไม่ถามอะไรเลย ตัดสั้นๆ เลย",
+        "“ชอบแบบนี้ใช่ไหม พี่รู้!”"
+      ],
+      "english": [
+        "“You see? I told you!”",
+        "When I come back for another haircut, Somsri doesn't ask anything. She just cuts it short.",
+        "“You like it like this, right? I know!”"
+      ]
+    },
+    {
+      "id": "disliked",
+      "text": [
+        "“ไม่ชอบเหรอ งั้นพี่ไม่เอาเงินนะ”",
+        "เมื่อผมกลับมาตัดผมอีก พี่สมศรีก็ถามก่อนตัด “นิดเดียวใช่ไหม”",
+        "“ครับ นิดเดียว”",
+        "แล้วพี่สมศรีก็ตัดแค่นิดเดียวจริงๆ"
+      ],
+      "english": [
+        "“You don't like it? Then I won't take any money.”",
+        "When I come back for another haircut, Somsri asks before she cuts. “Just a little, right?”",
+        "“Yes, just a little.”",
+        "And Somsri really does cut just a little."
+      ]
+    },
+    {
+      "id": "short",
+      "text": [
+        "“ได้เลย!”",
+        "พี่สมศรีตัดเร็วมาก ตอนนี้ผมของผมสั้นมาก",
+        "“เหมือนลูกของพี่เลย! ชอบไหม”"
+      ],
+      "english": [
+        "“Sure!”",
+        "Somsri cuts very fast. Now my hair is very short.",
+        "“Just like my son! Do you like it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you like it.",
+          "answers": [
+            "ชอบครับ",
+            "ผมชอบครับ",
+            "ชอบมากครับ"
+          ],
+          "to": "shortliked"
+        },
+        {
+          "english": "Tell her that you don't like it.",
+          "answers": [
+            "ไม่ชอบครับ",
+            "ผมไม่ชอบครับ",
+            "ผมไม่ชอบแบบนี้ครับ"
+          ],
+          "to": "shortdisliked"
+        }
+      ]
+    },
+    {
+      "id": "shortliked",
+      "text": [
+        "“พี่ก็ชอบ!”",
+        "แล้วก็มีอีกคนเข้ามาตัดผม เขาเห็นผมของผม",
+        "“พี่ครับ” เขาบอกพี่สมศรี “ผมขอตัดนิดเดียวนะครับ นิดเดียวจริงๆ!”"
+      ],
+      "english": [
+        "“I like it too!”",
+        "Then someone else comes in for a haircut. He sees my hair.",
+        "“Excuse me,” he tells Somsri. “I'd like just a little off, please. Really just a little!”"
+      ]
+    },
+    {
+      "id": "shortdisliked",
+      "text": [
+        "“อะไรนะ บอกให้พี่ตัดแบบนี้ไม่ใช่เหรอ”",
+        "ผมบอกแบบนั้นจริงๆ พี่สมศรีก็แค่ทำให้",
+        "ผมกลับบ้าน แม่เห็นผมของผมแล้วบอกว่า “เหมือนเด็กเลย แม่ชอบ!”"
+      ],
+      "english": [
+        "“What? Didn't you tell me to cut it like this?”",
+        "I really did tell her that. Somsri just did it for me.",
+        "I go home. Mum sees my hair and says, “You look just like a child. I like it!”"
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "ผมให้เงินพี่สมศรี แล้วก็กลับบ้าน",
+        "แม่ดูผมของผม แล้วถามว่า “ทำไมยังไม่ไปตัดผม”"
+      ],
+      "english": [
+        "I pay Somsri, and I go home.",
+        "Mum looks at my hair and asks, “Why haven't you gone for a haircut yet?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you've had it cut, just a little.",
+          "answers": [
+            "ตัดแล้วครับ ตัดนิดเดียว",
+            "ผมตัดแล้วครับ แค่นิดเดียว",
+            "ไปตัดมาแล้วครับ แค่นิดเดียว"
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Tell her you don't want a haircut.",
+          "answers": [
+            "ผมไม่อยากตัดผมครับ",
+            "ไม่อยากตัดครับ",
+            "ผมไม่อยากตัดครับ"
+          ],
+          "to": "mumcuts"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "“ตัดแล้วเหรอ แม่ไม่เห็นรู้เลย! แล้วให้เงินเขาไปหรือเปล่า”",
+        "“ให้แล้วครับ”",
+        "“ให้เงินเขาไปแล้ว แต่ผมยังไม่สั้นเลยเนี่ยนะ!”",
+        "“ครับ ผมชอบแบบนี้”"
+      ],
+      "english": [
+        "“You have? I had no idea! And did you pay?”",
+        "“I did.”",
+        "“You paid, and your hair still isn't short?!”",
+        "“Yes. I like it like this.”"
+      ]
+    },
+    {
+      "id": "mumcuts",
+      "text": [
+        "“ไม่ได้ เดี๋ยวแม่ตัดให้!”",
+        "แม่ไม่รู้ว่าผมไปตัดมาแล้ว แล้วแม่ก็ชอบผมสั้นเหมือนกัน",
+        "แม่ตัด ตัด แล้วก็ตัดอีก ตอนนี้ผมของผมสั้นมากๆ"
+      ],
+      "english": [
+        "“Oh no. I'll cut it for you!”",
+        "Mum doesn't know that I've already had it cut. And Mum likes short hair too.",
+        "Mum cuts, and cuts, and cuts again. Now my hair is very, very short."
+      ]
+    }
+  ]
+}

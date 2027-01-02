@@ -1,0 +1,432 @@
+{
+  "language": "hin",
+  "grams": 4000,
+  "choice_grams": 2000,
+  "title": "बर्फ़ में होटल",
+  "title_english": "The Hotel in the Snow",
+  "genre": "whodunit",
+  "names": [
+    "मनाली",
+    "ठाकुर",
+    "नताशा",
+    "बोस"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "बर्फ़"
+      ],
+      "english": "snow"
+    },
+    {
+      "forms": [
+        "पैरों के निशान",
+        "निशान",
+        "निशानों"
+      ],
+      "english": "footprints"
+    },
+    {
+      "forms": [
+        "जादूगर"
+      ],
+      "english": "magician"
+    },
+    {
+      "forms": [
+        "उल्टा"
+      ],
+      "english": "backwards"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "बर्फ़ की वजह से सड़क दो दिन से बंद थी। न कोई आ सकता था, न जा सकता था। मैं मनाली के पास ठाकुर साहब के छोटे से होटल में था। मैं पुलिस में काम करता हूँ, लेकिन उस समय मेरी छुट्टी थी। होटल के पीछे एक बड़ा जंगल है। वहाँ बर्फ़ की वजह से हर साल लोग मर जाते हैं।",
+        "होटल में दो और मेहमान थे: बोस साहब और नताशा जी। बोस साहब जादूगर हैं। पहले उनका बहुत नाम था, लेकिन अब बहुत कम लोग उनका शो देखने आते हैं। नताशा जी उनके साथ शो में काम करती हैं।",
+        "उस सुबह बोस साहब गायब थे। मैं और ठाकुर साहब बाहर गए। बर्फ़ पर सिर्फ़ एक आदमी के पैरों के निशान थे। वे होटल से शुरू हुए, और सौ कदम बाद अचानक खत्म हो गए। उसके आगे बर्फ़ पर कुछ नहीं था।",
+        "ठाकुर साहब बहुत परेशान थे। “यह कैसे हो सकता है?” उन्होंने पूछा। “वे यहाँ तक आए, और फिर कहाँ गए?”"
+      ],
+      "english": [
+        "Because of the snow the road had been closed for two days. Nobody could come and nobody could leave. I was at Mr Thakur's little hotel near Manali. I work for the police, but at that time I was on holiday. Behind the hotel there's a big forest. Every year people die there because of the snow.",
+        "There were two other guests in the hotel: Mr Bose and Natasha-ji. Mr Bose is a magician. He used to be a big name, but now very few people come to see his show. Natasha-ji works with him in the show.",
+        "That morning Mr Bose was missing. Mr Thakur and I went outside. In the snow there were the footprints of only one man. They began at the hotel, and after a hundred steps they suddenly ended. Beyond that there was nothing on the snow.",
+        "Mr Thakur was very worried. “How can this be?” he asked. “He came this far, and then where did he go?”"
+      ],
+      "choices": [
+        {
+          "english": "Look at the footprints closely.",
+          "answers": [
+            "मैं ये निशान ध्यान से देखना चाहता हूँ।",
+            "मैं इन निशानों को ध्यान से देखना चाहता हूँ।"
+          ],
+          "to": "prints"
+        },
+        {
+          "english": "Go and look at Bose's room.",
+          "answers": [
+            "मुझे बोस साहब का कमरा देखना है।",
+            "मैं बोस साहब का कमरा देखना चाहता हूँ।"
+          ],
+          "to": "room"
+        },
+        {
+          "english": "Talk to Natasha.",
+          "answers": [
+            "मैं नताशा जी से बात करना चाहता हूँ।",
+            "मैं नताशा जी से बात करता हूँ।"
+          ],
+          "to": "natasha"
+        }
+      ]
+    },
+    {
+      "id": "prints",
+      "text": [
+        "दो बातें अजीब थीं। पहली बात: रात को बहुत देर तक बर्फ़ गिर रही थी, लेकिन इन निशानों के अंदर नई बर्फ़ नहीं थी। तो बर्फ़ रुक गई थी, और उसके बाद कोई यहाँ चला था।",
+        "दूसरी बात: उसके कदम बहुत छोटे थे। जब हम उल्टा चलते हैं, तब हमारे कदम ऐसे ही छोटे होते हैं।",
+        "तब मैं समझ गया। ये निशान बोस साहब के बाहर जाने के नहीं थे। ये उनके वापस आने के थे, और वे उल्टा चल रहे थे। वे अभी भी होटल में ही थे!"
+      ],
+      "english": [
+        "Two things were strange. The first: it had been snowing for a long time in the night, but there was no new snow inside these prints. So the snow had stopped, and after that somebody had walked here.",
+        "The second: his steps were very small. When we walk backwards, our steps are small just like that.",
+        "Then I understood. These weren't the footprints of Mr Bose going out. They were the footprints of him coming back, and he had been walking backwards. He was still in the hotel!"
+      ],
+      "choices": [
+        {
+          "english": "Tell Thakur that Bose is in the hotel.",
+          "answers": [
+            "बोस साहब होटल में ही हैं।",
+            "ठाकुर साहब, बोस साहब होटल में ही हैं।"
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Ask Natasha where Bose is.",
+          "answers": [
+            "नताशा जी, बोस साहब कहाँ हैं?",
+            "बोस साहब कहाँ हैं, नताशा जी?"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "room",
+      "text": [
+        "बोस साहब के कमरे में उनका सारा सामान था। उनके गरम कपड़े भी वहीं थे।",
+        "फिर मैंने उनके जूते देखे। उनके नीचे बर्फ़ का पानी था।",
+        "तब मैं समझ गया। बोस साहब रात को बाहर गए थे, लेकिन वे वापस भी आए थे। तो उनके वापस आने के निशान कहाँ थे? यह मैं नहीं समझ सका, लेकिन वे अभी भी होटल में ही थे।"
+      ],
+      "english": [
+        "All of Mr Bose's things were in his room. His warm clothes were there too.",
+        "Then I saw his shoes. Under them there was water from the snow.",
+        "Then I understood. Mr Bose had gone out in the night, but he had come back too. So where were the footprints of him coming back? That I couldn't work out, but he was still in the hotel."
+      ],
+      "choices": [
+        {
+          "english": "Tell Thakur that Bose is in the hotel.",
+          "answers": [
+            "बोस साहब होटल में ही हैं।",
+            "ठाकुर साहब, बोस साहब होटल में ही हैं।"
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Ask Natasha where Bose is.",
+          "answers": [
+            "नताशा जी, बोस साहब कहाँ हैं?",
+            "बोस साहब कहाँ हैं, नताशा जी?"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "natasha",
+      "text": [
+        "मैंने नताशा जी से बोस साहब के बारे में पूछा। “मुझे कुछ नहीं पता,” उन्होंने कहा। “मैं सारी रात सो रही थी।”",
+        "लेकिन थोड़ी देर बाद मैंने सुना कि वे ठाकुर साहब से धीरे से कह रही थीं, “मेरे कमरे में दो लोगों का नाश्ता भेज दीजिए।” अपने कमरे में तो वे अकेली थीं!",
+        "ठाकुर साहब ने इस पर ध्यान नहीं दिया। वे सिर्फ़ बोस साहब के बारे में सोच रहे थे। “शायद वे जंगल में हैं,” उन्होंने कहा। “मुझे वहाँ जाकर देखना होगा।”"
+      ],
+      "english": [
+        "I asked Natasha-ji about Mr Bose. “I don't know anything,” she said. “I was asleep all night.”",
+        "But a little later I heard her saying quietly to Mr Thakur, “Send breakfast for two to my room.” But she was alone in her room!",
+        "Mr Thakur paid no attention to this. He was thinking only about Mr Bose. “Maybe he's in the forest,” he said. “I'll have to go there and look.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Natasha who else is in her room.",
+          "answers": [
+            "नताशा जी, आपके कमरे में और कौन है?",
+            "आपके कमरे में और कौन है?"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Go to the forest with Thakur.",
+          "answers": [
+            "ठाकुर साहब, मैं आपके साथ आ रहा हूँ।",
+            "मैं भी आपके साथ आ रहा हूँ।"
+          ],
+          "to": "forest"
+        }
+      ]
+    },
+    {
+      "id": "forest",
+      "text": [
+        "जंगल का रास्ता बहुत मुश्किल था। ठाकुर साहब दो बार गिर गए।",
+        "हम बहुत आगे नहीं जा सके। मैंने देखा कि वहाँ किसी के पैरों के निशान नहीं थे।",
+        "तब मुझे दूसरा नाश्ता याद आया। नताशा जी के कमरे में कोई और भी था! मैंने ठाकुर साहब से कहा, “चलिए, पहले हम होटल में देखते हैं।” वापस आकर ठाकुर साहब आराम करने चले गए।"
+      ],
+      "english": [
+        "The way through the forest was very hard. Mr Thakur fell twice.",
+        "We couldn't get very far. I saw that there were nobody's footprints there.",
+        "Then I remembered the second breakfast. There was somebody else in Natasha-ji's room! I said to Mr Thakur, “Come on, let's look in the hotel first.” Once we were back, Mr Thakur went off to rest."
+      ],
+      "choices": [
+        {
+          "english": "Ask Natasha where Bose is.",
+          "answers": [
+            "नताशा जी, बोस साहब कहाँ हैं?",
+            "बोस साहब कहाँ हैं, नताशा जी?"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Look inside Natasha's room.",
+          "answers": [
+            "मैं नताशा जी का कमरा देखना चाहता हूँ।",
+            "मुझे नताशा जी का कमरा देखना है।"
+          ],
+          "to": "box"
+        }
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "“होटल में?” ठाकुर साहब ने कहा। “लेकिन मैंने हर कमरे में देखा है। सिर्फ़ नताशा जी के कमरे में नहीं देखा।”",
+        "“अगर वे होटल में नहीं मिले, तो मुझे जंगल में देखना होगा,” उन्होंने कहा। “मुझे डर लगता है, लेकिन बोस साहब मेरे मेहमान हैं।”",
+        "“पहले मैं नताशा जी के पास जाता हूँ,” मैंने कहा। “आप यहीं रुकिए।”"
+      ],
+      "english": [
+        "“In the hotel?” said Mr Thakur. “But I've looked in every room. The only one I haven't looked in is Natasha-ji's.”",
+        "“If he isn't found in the hotel, I'll have to look in the forest,” he said. “I'm afraid, but Mr Bose is my guest.”",
+        "“First I'll go to Natasha-ji,” I said. “You wait here.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Natasha where Bose is.",
+          "answers": [
+            "नताशा जी, बोस साहब कहाँ हैं?",
+            "बोस साहब कहाँ हैं, नताशा जी?"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Look inside Natasha's room.",
+          "answers": [
+            "मैं नताशा जी का कमरा देखना चाहता हूँ।",
+            "मुझे नताशा जी का कमरा देखना है।"
+          ],
+          "to": "box"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "“मुझे पता है कि वे होटल में ही हैं,” मैंने कहा। नताशा जी डर गईं। “किसी को मत बताइए,” उन्होंने धीरे से कहा। “वे मेरे कमरे में हैं, और बिल्कुल ठीक हैं। यह उनका सबसे बड़ा जादू है।”",
+        "“रात को जब बर्फ़ गिर रही थी, तब वे बाहर गए। नई बर्फ़ में उनके जाने के निशान गायब हो गए। जब बर्फ़ रुक गई, तो वे उल्टा चलते हुए वापस आए।”",
+        "“मैंने टीवी चैनल को फ़ोन कर दिया है। जब सड़क साफ़ हो जाएगी, तब टीवी वाले यहाँ आएँगे। फिर सब लोग उनका शो देखने आएँगे। हमें पैसों की बहुत ज़रूरत है।”"
+      ],
+      "english": [
+        "“I know that he's in the hotel,” I said. Natasha-ji got scared. “Don't tell anybody,” she said quietly. “He's in my room, and he's perfectly all right. This is his greatest magic trick.”",
+        "“In the night, when it was snowing, he went out. The prints from his going disappeared under the new snow. When the snow stopped, he came back walking backwards.”",
+        "“I've phoned the TV channel. When the road is clear, the TV people will come here. Then everybody will come to see his show. We need the money very badly.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to meet Bose.",
+          "answers": [
+            "मुझे बोस साहब से मिलना है।",
+            "मैं बोस साहब से मिलना चाहता हूँ।"
+          ],
+          "to": "bose"
+        },
+        {
+          "english": "Promise that nobody will find out.",
+          "answers": [
+            "मेरा वादा है, किसी को पता नहीं चलेगा।",
+            "मैं वादा करता हूँ, किसी को पता नहीं चलेगा।"
+          ],
+          "to": "secret"
+        }
+      ]
+    },
+    {
+      "id": "box",
+      "text": [
+        "“नहीं, अंदर मत जाइए!” नताशा जी ने कहा, लेकिन मैं उनके कमरे में चला गया। वहाँ बोस साहब आराम से बैठे थे, और वे नाश्ता कर रहे थे।",
+        "“आप बहुत होशियार हैं,” उन्होंने कहा। “रात को जब बर्फ़ गिर रही थी, तब मैं बाहर गया। नई बर्फ़ में मेरे जाने के निशान गायब हो गए। जब बर्फ़ रुक गई, तो मैं उल्टा चलते हुए वापस आया।”",
+        "“नताशा ने टीवी चैनल को फ़ोन कर दिया है। जब सड़क साफ़ हो जाएगी, तब टीवी वाले यहाँ आएँगे। फिर सब लोग मेरा शो देखने आएँगे। प्लीज़, किसी को मत बताइए।”"
+      ],
+      "english": [
+        "“No, don't go in!” said Natasha-ji, but I went into her room. There sat Mr Bose, quite comfortable, and he was having breakfast.",
+        "“You're very clever,” he said. “In the night, when it was snowing, I went out. The prints from my going disappeared under the new snow. When the snow stopped, I came back walking backwards.”",
+        "“Natasha has phoned the TV channel. When the road is clear, the TV people will come here. Then everybody will come to see my show. Please don't tell anybody.”"
+      ],
+      "choices": [
+        {
+          "english": "Promise that nobody will find out.",
+          "answers": [
+            "मेरा वादा है, किसी को पता नहीं चलेगा।",
+            "मैं वादा करता हूँ, किसी को पता नहीं चलेगा।"
+          ],
+          "to": "secret"
+        },
+        {
+          "english": "Say that you have to tell everybody the truth.",
+          "answers": [
+            "मुझे सबको सच बताना है।",
+            "मुझे सबको सच बताना होगा।"
+          ],
+          "to": "end_truth"
+        },
+        {
+          "english": "Tell him that he doesn't need to lie.",
+          "answers": [
+            "आपको झूठ बोलने की ज़रूरत नहीं है।",
+            "झूठ बोलने की ज़रूरत नहीं है।"
+          ],
+          "to": "end_show"
+        }
+      ]
+    },
+    {
+      "id": "bose",
+      "text": [
+        "नताशा जी मुझे अपने कमरे में ले गईं। वहाँ बोस साहब आराम से बैठे थे, और वे नाश्ता कर रहे थे।",
+        "“पिछले महीने मेरे शो में सिर्फ़ छह लोग आए,” उन्होंने मुझसे कहा। “बीस साल पहले मुझे देखने के लिए पूरा शहर आता था। प्लीज़, किसी को मत बताइए।”",
+        "“लेकिन ठाकुर साहब आपके लिए बहुत परेशान हैं,” मैंने कहा। “सिर्फ़ एक-दो दिन के लिए,” उन्होंने कहा।"
+      ],
+      "english": [
+        "Natasha-ji took me into her room. There sat Mr Bose, quite comfortable, and he was having breakfast.",
+        "“Last month only six people came to my show,” he said to me. “Twenty years ago the whole city used to come to see me. Please don't tell anybody.”",
+        "“But Mr Thakur is very worried about you,” I said. “Only for a day or two,” he said."
+      ],
+      "choices": [
+        {
+          "english": "Promise that nobody will find out.",
+          "answers": [
+            "मेरा वादा है, किसी को पता नहीं चलेगा।",
+            "मैं वादा करता हूँ, किसी को पता नहीं चलेगा।"
+          ],
+          "to": "secret"
+        },
+        {
+          "english": "Say that you have to tell everybody the truth.",
+          "answers": [
+            "मुझे सबको सच बताना है।",
+            "मुझे सबको सच बताना होगा।"
+          ],
+          "to": "end_truth"
+        },
+        {
+          "english": "Tell him that he doesn't need to lie.",
+          "answers": [
+            "आपको झूठ बोलने की ज़रूरत नहीं है।",
+            "झूठ बोलने की ज़रूरत नहीं है।"
+          ],
+          "to": "end_show"
+        }
+      ]
+    },
+    {
+      "id": "secret",
+      "text": [
+        "“क्या बोस साहब मिल गए?” ठाकुर साहब ने मुझसे पूछा। “नहीं,” मैंने कहा। “मैंने हर जगह देखा है।” यह झूठ था।",
+        "“तो मुझे पूरे जंगल में देखना होगा,” उन्होंने कहा, और वे अपने कमरे में चले गए।",
+        "रात को मैंने देखा कि उनका कमरा खाली था। वे अकेले जंगल में चले गए थे, और फिर से बर्फ़ गिर रही थी। वहाँ वे मर सकते थे।"
+      ],
+      "english": [
+        "“Have you found Mr Bose?” Mr Thakur asked me. “No,” I said. “I've looked everywhere.” It was a lie.",
+        "“Then I'll have to look through the whole forest,” he said, and he went to his room.",
+        "At night I saw that his room was empty. He had gone off into the forest alone, and it was snowing again. He could die there."
+      ],
+      "choices": [
+        {
+          "english": "Tell Bose to come with you.",
+          "answers": [
+            "बोस साहब, मेरे साथ चलिए।",
+            "बोस साहब, आप मेरे साथ आइए।"
+          ],
+          "to": "end_rescue"
+        },
+        {
+          "english": "Say that you're going alone.",
+          "answers": [
+            "मैं अकेला जा रहा हूँ।",
+            "मैं अकेला ही जा रहा हूँ।"
+          ],
+          "to": "end_silent"
+        }
+      ]
+    },
+    {
+      "id": "end_truth",
+      "text": [
+        "मैंने ठाकुर साहब को सब कुछ बता दिया। “आप ज़िंदा हैं!” उन्होंने बोस साहब से कहा। पहले वे बहुत खुश हुए, और फिर बहुत नाराज़।",
+        "फिर टीवी वाले आए, और बोस साहब ने उन्हें खुद सच बताया। लोगों ने उनका बहुत मज़ाक बनाया। उसके बाद उन्होंने अपना शो बंद कर दिया।",
+        "अब नताशा जी का अपना शो है। उन्होंने बोस साहब से हर जादू सीख लिया है, और बोस साहब सबसे आगे बैठकर उनका हर शो देखते हैं।"
+      ],
+      "english": [
+        "I told Mr Thakur everything. “You're alive!” he said to Mr Bose. First he was very happy, and then very angry.",
+        "Then the TV people came, and Mr Bose told them the truth himself. People made a lot of fun of him. After that he closed his show.",
+        "Now Natasha-ji has her own show. She has learned every trick from Mr Bose, and Mr Bose sits right at the front and watches her every show."
+      ]
+    },
+    {
+      "id": "end_show",
+      "text": [
+        "“यह जादू बहुत अच्छा है,” मैंने बोस साहब से कहा। “पहले ठाकुर साहब को सच बताइए, और फिर इसे टीवी पर कीजिए।”",
+        "वे मेरे साथ ठाकुर साहब के पास गए, और उन्होंने कहा, “मुझे माफ़ कर दीजिए।” फिर टीवी वाले आए। बोस साहब ने उनसे कहा, “आज रात मैं बर्फ़ में गायब हो जाऊँगा!” उस रात फिर से बर्फ़ गिर रही थी।",
+        "सुबह सब लोगों ने वे निशान देखे, और कोई नहीं समझ सका। तभी बोस साहब ने उनके पीछे से कहा, “नमस्ते!” पूरे देश ने यह टीवी पर देखा। अब उनके शो का टिकट मिलना बहुत मुश्किल है।"
+      ],
+      "english": [
+        "“This trick is very good,” I said to Mr Bose. “First tell Mr Thakur the truth, and then do it on TV.”",
+        "He went with me to Mr Thakur and said, “Please forgive me.” Then the TV people came. Mr Bose told them, “Tonight I'll vanish in the snow!” That night it was snowing again.",
+        "In the morning everybody saw those footprints, and nobody could work it out. Just then Mr Bose said from behind them, “Hello!” The whole country saw it on TV. Now it's very hard to get a ticket for his show."
+      ]
+    },
+    {
+      "id": "end_rescue",
+      "text": [
+        "“ठाकुर साहब आपको जंगल में ढूँढ रहे हैं,” मैंने कहा। बोस साहब तुरंत उठ गए। “यह मेरी गलती है,” उन्होंने कहा। हम दोनों जंगल में गए, और एक घंटे बाद हमें ठाकुर साहब मिल गए। उनके पैर में चोट लगी थी, और वे चल नहीं सकते थे।",
+        "“बोस साहब! आप ज़िंदा हैं!” ठाकुर साहब ने कहा। हम उन्हें होटल वापस ले आए, और बोस साहब ने उन्हें सच बता दिया। पहले ठाकुर साहब बहुत नाराज़ हुए।",
+        "लेकिन जब टीवी वाले आए, तो उन्होंने कहा, “यह जादूगर मुझे बचाने के लिए रात को जंगल में आया।” अब बोस साहब हर साल ठाकुर साहब के होटल में शो करते हैं, और होटल में एक भी कमरा खाली नहीं होता।"
+      ],
+      "english": [
+        "“Mr Thakur is looking for you in the forest,” I said. Mr Bose got up at once. “This is my fault,” he said. We both went into the forest, and after an hour we found Mr Thakur. His leg was hurt, and he couldn't walk.",
+        "“Mr Bose! You're alive!” said Mr Thakur. We brought him back to the hotel, and Mr Bose told him the truth. At first Mr Thakur was very angry.",
+        "But when the TV people came, he said, “This magician came into the forest at night to save me.” Now Mr Bose does a show at Mr Thakur's hotel every year, and there isn't a single empty room in the hotel."
+      ]
+    },
+    {
+      "id": "end_silent",
+      "text": [
+        "मैं सारी रात जंगल में था। सुबह मुझे ठाकुर साहब मिल गए। वे ज़िंदा थे, लेकिन ठंड की वजह से उनका एक पैर हमेशा के लिए खराब हो गया।",
+        "बोस साहब का जादू बहुत बड़ी खबर बन गया। कुछ दिन बाद वे अचानक टीवी पर वापस आए, और अब उनका फिर से बहुत नाम है।",
+        "ठाकुर साहब को आज भी नहीं पता कि मैंने उनसे झूठ बोला था। मुझे पता है, और मैं पुलिस वाला हूँ।"
+      ],
+      "english": [
+        "I was in the forest all night. In the morning I found Mr Thakur. He was alive, but because of the cold one of his feet was damaged for good.",
+        "Mr Bose's magic became very big news. A few days later he suddenly came back, on TV, and now he's a big name again.",
+        "To this day Mr Thakur doesn't know that I lied to him. I know, and I'm a policeman."
+      ]
+    }
+  ]
+}

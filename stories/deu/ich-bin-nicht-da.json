@@ -1,0 +1,387 @@
+{
+  "language": "deu",
+  "grams": 100,
+  "choice_grams": 100,
+  "title": "Ich bin nicht da!",
+  "title_english": "I'm Not Here!",
+  "genre": "family",
+  "names": [
+    "Mila"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Verstecken"
+      ],
+      "english": "hide-and-seek"
+    },
+    {
+      "forms": [
+        "spielen",
+        "spiele"
+      ],
+      "english": "to play"
+    },
+    {
+      "forms": [
+        "Kiste"
+      ],
+      "english": "box"
+    },
+    {
+      "forms": [
+        "wo"
+      ],
+      "english": "where"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Mila und ich spielen Verstecken. Hier ist eine Kiste.",
+        "„Ich bin nicht da!“",
+        "Das ist Mila. Sie ist in der Kiste!"
+      ],
+      "english": [
+        "Mila and I are playing hide-and-seek. Here's a box.",
+        "“I'm not here!”",
+        "That's Mila. She's in the box!"
+      ],
+      "choices": [
+        {
+          "english": "Ask where Mila is.",
+          "answers": [
+            "Wo ist Mila?",
+            "Und wo ist Mila?"
+          ],
+          "to": "where"
+        },
+        {
+          "english": "Tell her that she's in the box.",
+          "answers": [
+            "Du bist in der Kiste.",
+            "Mila, du bist in der Kiste.",
+            "Du bist in der Kiste, Mila."
+          ],
+          "to": "caught"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "text": [
+        "„Nicht in der Kiste! In der Kiste ist nichts!“"
+      ],
+      "english": [
+        "“Not in the box! There's nothing in the box!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want to get into the box.",
+          "answers": [
+            "Ich will in die Kiste."
+          ],
+          "to": "mine"
+        },
+        {
+          "english": "Tell her that then you're not here either.",
+          "answers": [
+            "Dann bin ich auch nicht da.",
+            "Dann bin ich auch nicht hier."
+          ],
+          "to": "away"
+        }
+      ]
+    },
+    {
+      "id": "caught",
+      "text": [
+        "„Bin ich nicht! Hier ist nur die Kiste. Mila ist nicht da!“"
+      ],
+      "english": [
+        "“I am not! There's only the box here. Mila isn't here!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask where Mila is then.",
+          "answers": [
+            "Wo ist Mila dann?",
+            "Und wo ist Mila dann?",
+            "Wo ist dann Mila?"
+          ],
+          "to": "dunno"
+        },
+        {
+          "english": "Tell her that you want to get into the box.",
+          "answers": [
+            "Ich will in die Kiste."
+          ],
+          "to": "mine"
+        }
+      ]
+    },
+    {
+      "id": "dunno",
+      "text": [
+        "„Ich weiß nicht, wo sie ist. Sie war heute nicht hier.“"
+      ],
+      "english": [
+        "“I don't know where she is. She hasn't been here today.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you know where Mila is.",
+          "answers": [
+            "Ich weiß, wo Mila ist.",
+            "Aber ich weiß, wo Mila ist.",
+            "Ich weiß, wo sie ist."
+          ],
+          "to": "know"
+        },
+        {
+          "english": "Tell her that then you're not here either.",
+          "answers": [
+            "Dann bin ich auch nicht da.",
+            "Dann bin ich auch nicht hier."
+          ],
+          "to": "away"
+        }
+      ]
+    },
+    {
+      "id": "know",
+      "text": [
+        "„Wo ist sie?“",
+        "„Hier, in der Kiste!“",
+        "„Da bin ich! Und jetzt du!“",
+        "Jetzt ist Mila nicht mehr in der Kiste."
+      ],
+      "english": [
+        "“Where is she?”",
+        "“Here, in the box!”",
+        "“Here I am! And now you!”",
+        "Now Mila isn't in the box anymore."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that now you're not here.",
+          "answers": [
+            "Jetzt bin ich nicht da.",
+            "Jetzt bin ich nicht hier."
+          ],
+          "to": "swap"
+        },
+        {
+          "english": "Tell her that you don't want to play anymore.",
+          "answers": [
+            "Ich will nicht mehr spielen."
+          ],
+          "to": "stop"
+        }
+      ]
+    },
+    {
+      "id": "away",
+      "text": [
+        "„Nicht? Wo bist du dann?“",
+        "Und da ist Mila! Sie ist nicht mehr in der Kiste."
+      ],
+      "english": [
+        "“You're not? Where are you then?”",
+        "And there's Mila! She isn't in the box anymore."
+      ],
+      "choices": [
+        {
+          "english": "Say: there you are!",
+          "answers": [
+            "Da bist du!",
+            "Da bist du, Mila!"
+          ],
+          "to": "found2"
+        },
+        {
+          "english": "Tell her that you're here.",
+          "answers": [
+            "Ich bin hier.",
+            "Hier bin ich.",
+            "Ich bin da."
+          ],
+          "to": "meet"
+        }
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "„Du nicht! Ich bin schon in der Kiste!“"
+      ],
+      "english": [
+        "“Not you! I'm already in the box!”"
+      ],
+      "choices": [
+        {
+          "english": "Say: there you are!",
+          "answers": [
+            "Da bist du!",
+            "Da bist du, Mila!"
+          ],
+          "to": "found"
+        },
+        {
+          "english": "Tell her that the box is for both of you.",
+          "answers": [
+            "Die Kiste ist für uns.",
+            "Die Kiste ist für dich und mich."
+          ],
+          "to": "both"
+        }
+      ]
+    },
+    {
+      "id": "found",
+      "text": [
+        "„Da bin ich! Und jetzt du!“",
+        "Jetzt ist Mila nicht mehr in der Kiste."
+      ],
+      "english": [
+        "“Here I am! And now you!”",
+        "Now Mila isn't in the box anymore."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that now you're not here.",
+          "answers": [
+            "Jetzt bin ich nicht da.",
+            "Jetzt bin ich nicht hier."
+          ],
+          "to": "swap"
+        },
+        {
+          "english": "Tell her that you don't want to play anymore.",
+          "answers": [
+            "Ich will nicht mehr spielen."
+          ],
+          "to": "stop"
+        }
+      ]
+    },
+    {
+      "id": "found2",
+      "text": [
+        "„Da bin ich! Und jetzt du!“"
+      ],
+      "english": [
+        "“Here I am! And now you!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that now you're not here.",
+          "answers": [
+            "Jetzt bin ich nicht da.",
+            "Jetzt bin ich nicht hier."
+          ],
+          "to": "swap"
+        },
+        {
+          "english": "Tell her that you don't want to play anymore.",
+          "answers": [
+            "Ich will nicht mehr spielen."
+          ],
+          "to": "stop"
+        }
+      ]
+    },
+    {
+      "id": "swap",
+      "text": [
+        "Jetzt bin ich in der Kiste.",
+        "„Wo bist du?“",
+        "Das ist Mila."
+      ],
+      "english": [
+        "Now I'm in the box.",
+        "“Where are you?”",
+        "That's Mila."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're not here.",
+          "answers": [
+            "Ich bin nicht da!",
+            "Ich bin nicht hier!"
+          ],
+          "to": "nothere"
+        },
+        {
+          "english": "Tell her that you're here.",
+          "answers": [
+            "Ich bin hier!",
+            "Hier bin ich!",
+            "Ich bin da!"
+          ],
+          "to": "here"
+        }
+      ]
+    },
+    {
+      "id": "nothere",
+      "text": [
+        "„Ich weiß, wo du bist! Du bist in der Kiste!“",
+        "„Bin ich nicht! Hier ist nur die Kiste.“"
+      ],
+      "english": [
+        "“I know where you are! You're in the box!”",
+        "“I am not! There's only the box here.”"
+      ]
+    },
+    {
+      "id": "here",
+      "text": [
+        "„Nicht so! So: ‚Ich bin nicht da!‘“",
+        "„Ich bin nicht da!“",
+        "„Und wo bist du dann?“"
+      ],
+      "english": [
+        "“Not like that! Like this: ‘I'm not here!’”",
+        "“I'm not here!”",
+        "“And where are you then?”"
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "Jetzt sind wir in der Kiste, Mila und ich.",
+        "„Wir sind nicht da!“ Das ist Mila.",
+        "„Hier ist nur die Kiste!“ Das bin ich."
+      ],
+      "english": [
+        "Now we're in the box, Mila and I.",
+        "“We're not here!” That's Mila.",
+        "“There's only the box here!” That's me."
+      ]
+    },
+    {
+      "id": "meet",
+      "text": [
+        "„Da bist du! Aber ich will nicht mehr Verstecken spielen. Ich will mit der Kiste spielen!“",
+        "Und so spielen wir jetzt mit der Kiste."
+      ],
+      "english": [
+        "“There you are! But I don't want to play hide-and-seek anymore. I want to play with the box!”",
+        "And so now we're playing with the box."
+      ]
+    },
+    {
+      "id": "stop",
+      "text": [
+        "„Du nicht? Dann spiele ich mit der Kiste.“",
+        "Und jetzt ist sie in der Kiste."
+      ],
+      "english": [
+        "“You don't? Then I'll play with the box.”",
+        "And now she's in the box."
+      ]
+    }
+  ]
+}

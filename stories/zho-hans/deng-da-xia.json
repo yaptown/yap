@@ -1,0 +1,528 @@
+{
+  "language": "zho-hans",
+  "grams": 1500,
+  "choice_grams": 1000,
+  "title": "等大侠",
+  "title_english": "Waiting for the Hero",
+  "genre": "martial arts",
+  "names": [
+    "萧十三",
+    "萧",
+    "赵",
+    "赵老大"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "大侠"
+      ],
+      "english": "great swordsman, hero"
+    },
+    {
+      "forms": [
+        "客栈"
+      ],
+      "english": "inn"
+    },
+    {
+      "forms": [
+        "剑"
+      ],
+      "english": "sword"
+    },
+    {
+      "forms": [
+        "一百"
+      ],
+      "english": "one hundred"
+    },
+    {
+      "forms": [
+        "第二天"
+      ],
+      "english": "the next day"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "晚上，我走进一家客栈。里面有很多人，可是没有人喝酒，也没有人说话。他们都在看我手里的剑。",
+        "“您就是大侠萧十三吧？”老板跑过来说，“您终于来了！赵老大每个月都来要钱，不给，他就打人。今晚他又要来了，我们都在等您！”",
+        "我不是萧大侠，我是个讲故事的。我在客栈里讲萧大侠一个人打一百个人的故事，客人喜欢听，就给我一点钱。可是我从来没见过他。",
+        "我的剑也不是真的，讲故事的时候才用。"
+      ],
+      "english": [
+        "In the evening I walk into an inn. There are a lot of people inside, but nobody is drinking and nobody is talking. They're all looking at the sword in my hand.",
+        "“You must be Xiao Shisan, the great swordsman!” says the innkeeper, running over. “You're here at last! Boss Zhao comes for our money every month, and if we don't pay, he beats people. He's coming again tonight. We've all been waiting for you!”",
+        "I'm not the great Xiao. I'm a storyteller. In inns I tell the story of how Xiao fought a hundred men all by himself, and if the guests like it, they give me a little money. But I've never met him.",
+        "My sword isn't real, either. I only use it for telling stories."
+      ],
+      "choices": [
+        {
+          "english": "Tell him you're not Xiao.",
+          "answers": [
+            "我不是萧大侠。",
+            "我不是萧十三。",
+            "对不起，我不是萧大侠。"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell him that yes, you're Xiao.",
+          "answers": [
+            "对，我就是萧十三。",
+            "对，我是萧大侠。",
+            "是的，我就是萧大侠。"
+          ],
+          "to": "yes"
+        },
+        {
+          "english": "Ask him who comes with Zhao.",
+          "answers": [
+            "谁会跟赵老大一起来？",
+            "谁跟他一起来？",
+            "他跟谁一起来？"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "“他的两个兄弟，”老板说，“一个月前，我儿子对他们说：‘不给！’赵老大就打了他。他的手到现在还拿不了东西。”",
+        "“他们只有三个人，”我说，“你们有这么多人，还怕他们？”",
+        "“可是我们都不会打。”老板说。"
+      ],
+      "english": [
+        "“His two brothers,” says the innkeeper. “A month ago my son told them, 'We won't pay!' So Boss Zhao beat him. He still can't hold anything in his hand.”",
+        "“There are only three of them,” I say. “There are so many of you, and you're afraid of them?”",
+        "“But none of us knows how to fight,” says the innkeeper."
+      ],
+      "choices": [
+        {
+          "english": "Tell him you're not Xiao.",
+          "answers": [
+            "我不是萧大侠。",
+            "我不是萧十三。",
+            "对不起，我不是萧大侠。"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell him not to worry: you're Xiao.",
+          "answers": [
+            "别担心，我就是萧十三。",
+            "别担心，我是萧大侠。",
+            "不用担心，我就是萧大侠。"
+          ],
+          "to": "yes"
+        }
+      ]
+    },
+    {
+      "id": "yes",
+      "text": [
+        "大家都很高兴。老板给我拿来了最好的酒，他的儿子也过来看我。",
+        "“听说你一个人打过一百个人，是真的吗？”孩子问。",
+        "那个故事是我自己想出来的。“是真的。”我说。",
+        "酒很好，可是我越来越害怕。我不会打，赵老大马上就要来了。"
+      ],
+      "english": [
+        "Everyone is delighted. The innkeeper brings me his best wine, and his son comes over to look at me, too.",
+        "“I heard you once fought a hundred men all by yourself. Is it true?” asks the boy.",
+        "I made that story up myself. “It's true,” I say.",
+        "The wine is good, but I'm getting more and more scared. I can't fight, and Boss Zhao will be here any moment."
+      ],
+      "choices": [
+        {
+          "english": "Say you're going outside for a look, and get away from here.",
+          "answers": [
+            "我出去看看。",
+            "我去外面看看。",
+            "我出去一下。"
+          ],
+          "to": "road"
+        },
+        {
+          "english": "Say you'll wait for Zhao right here.",
+          "answers": [
+            "我在这里等他。",
+            "我就在这里等赵老大。",
+            "我在这里等赵老大。"
+          ],
+          "to": "zhao"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "“不是？”老板的儿子说。这个孩子一直在看我的剑。“可是你有剑啊！”",
+        "我把剑给他看。“这不是真的。我是讲故事的，讲的就是萧大侠的故事。”",
+        "老板坐下了。“我们找了萧大侠三个月，”他说，“现在怎么办？赵老大和他的两个兄弟马上就要来了。”"
+      ],
+      "english": [
+        "“You're not?” says the innkeeper's son, a boy who has been looking at my sword the whole time. “But you have a sword!”",
+        "I show him the sword. “It isn't real. I'm a storyteller, and the stories I tell are about Xiao.”",
+        "The innkeeper sits down. “We've been looking for Xiao for three months,” he says. “What do we do now? Boss Zhao and his two brothers will be here any moment.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you can all fight them together.",
+          "answers": [
+            "我们可以一起打他们。",
+            "我们有很多人，一起打吧。",
+            "我们一起打他们吧。"
+          ],
+          "to": "no"
+        },
+        {
+          "english": "Offer to say that you're Xiao.",
+          "answers": [
+            "我可以说我是萧大侠。",
+            "我就说我是萧十三。",
+            "我告诉他，我是萧大侠。"
+          ],
+          "to": "plan"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "“可是我们都不会打！”客人们说。",
+        "“他们不知道啊，”我说，“我也不会，可是我跟你们在一起。”",
+        "门开了，赵老大和他的两个兄弟走进来。“钱呢？”他问。",
+        "“不给。”老板说。他的声音很小。",
+        "“你说什么？”",
+        "“不给！”老板的儿子说，“不给！”我说。然后所有的客人都走过来，一起说：“不给！”",
+        "赵老大的两个兄弟先跑了。赵老大看着这么多人，也跑了。他再也没来过。",
+        "几天后，真的萧大侠到了。“赵老大在哪儿？”他问。",
+        "“不用找他了，”老板高兴地说，“您请坐，喝酒！”"
+      ],
+      "english": [
+        "“But none of us knows how to fight!” say the guests.",
+        "“They don't know that,” I say. “I can't either, but I'm with you.”",
+        "The door opens, and Boss Zhao and his two brothers walk in. “Where's the money?” he asks.",
+        "“We won't pay,” says the innkeeper. His voice is very quiet.",
+        "“What did you say?”",
+        "“We won't pay!” says the innkeeper's son. “We won't pay!” I say. Then all the guests come over and say together, “We won't pay!”",
+        "Boss Zhao's two brothers are the first to run. Boss Zhao looks at all these people and runs too. He never comes back.",
+        "A few days later, the real Xiao arrives. “Where's Boss Zhao?” he asks.",
+        "“No need to look for him anymore,” the innkeeper says happily. “Please sit down and have some wine!”"
+      ]
+    },
+    {
+      "id": "plan",
+      "text": [
+        "“赵老大见过萧大侠吗？”我问。",
+        "“没有，”老板说，“可是，要是他想跟你打呢？”",
+        "“那我就跟他说话。我不会打，可是我很会说。”",
+        "门突然开了，赵老大和他的两个兄弟走进来。赵老大手里也有剑，那是真的。",
+        "“没有钱，”老板对他说，“可是我们有萧大侠！”",
+        "赵老大看着我。“听说你一个人打过一百个人，”他说，“来，跟我打吧！”"
+      ],
+      "english": [
+        "“Has Boss Zhao ever met Xiao?” I ask.",
+        "“No,” says the innkeeper. “But what if he wants to fight you?”",
+        "“Then I'll talk to him. I can't fight, but I'm very good at talking.”",
+        "Suddenly the door opens, and Boss Zhao and his two brothers walk in. Boss Zhao has a sword in his hand too, and that one is real.",
+        "“There's no money,” the innkeeper tells him. “But we have Xiao!”",
+        "Boss Zhao looks at me. “I hear you once fought a hundred men by yourself,” he says. “Come on, fight me!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to leave, because you don't want to kill anyone.",
+          "answers": [
+            "你走吧，我不想杀人。",
+            "快走吧，我不想杀人。",
+            "我不想杀人，你走吧。"
+          ],
+          "to": "bluff"
+        },
+        {
+          "english": "Tell him to sit down first and hear about the hundred men.",
+          "answers": [
+            "你先坐下，听我讲那一百个人的事。",
+            "先坐下，我给你讲那一百个人的事。",
+            "先坐下，听我讲一百个人的事。"
+          ],
+          "to": "story"
+        }
+      ]
+    },
+    {
+      "id": "zhao",
+      "text": [
+        "门突然开了，赵老大和他的两个兄弟走进来。赵老大手里也有剑，那是真的。",
+        "“没有钱，”老板对他说，“可是我们有萧大侠！”",
+        "赵老大看着我。“听说你一个人打过一百个人，”他说，“来，跟我打吧！”"
+      ],
+      "english": [
+        "Suddenly the door opens, and Boss Zhao and his two brothers walk in. Boss Zhao has a sword in his hand too, and that one is real.",
+        "“There's no money,” the innkeeper tells him. “But we have Xiao!”",
+        "Boss Zhao looks at me. “I hear you once fought a hundred men by yourself,” he says. “Come on, fight me!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to leave, because you don't want to kill anyone.",
+          "answers": [
+            "你走吧，我不想杀人。",
+            "快走吧，我不想杀人。",
+            "我不想杀人，你走吧。"
+          ],
+          "to": "bluff"
+        },
+        {
+          "english": "Tell him to sit down first and hear about the hundred men.",
+          "answers": [
+            "你先坐下，听我讲那一百个人的事。",
+            "先坐下，我给你讲那一百个人的事。",
+            "先坐下，听我讲一百个人的事。"
+          ],
+          "to": "story"
+        }
+      ]
+    },
+    {
+      "id": "bluff",
+      "text": [
+        "“我们走吧，”赵老大的一个兄弟说，“他能打一百个人，我们只有三个。”",
+        "“我不怕他。”赵老大说。可是他也没有过来。"
+      ],
+      "english": [
+        "“Let's go,” says one of Boss Zhao's brothers. “He can fight a hundred men, and there are only three of us.”",
+        "“I'm not afraid of him,” says Boss Zhao. But he doesn't come any closer, either."
+      ],
+      "choices": [
+        {
+          "english": "Tell him to come and take a look at your sword.",
+          "answers": [
+            "你来看看我的剑。",
+            "来看看我的剑吧。",
+            "你看看我的剑。"
+          ],
+          "to": "fake"
+        },
+        {
+          "english": "Tell the innkeeper to send his son outside, so he won't see this.",
+          "answers": [
+            "让孩子出去，别让他看到。",
+            "让孩子出去，不能让他看。",
+            "让你儿子出去，别让他看。"
+          ],
+          "to": "win"
+        }
+      ]
+    },
+    {
+      "id": "fake",
+      "text": [
+        "赵老大过来看了看，笑了。“这不是真的！你根本不是萧十三！”",
+        "他笑了很久，没有打我。可是他把客栈的钱都拿走了，连我的钱也拿走了。",
+        "“你为什么让他看你的剑？”老板的儿子问我。我回答不了。",
+        "“你走吧，”老板对我说，“别再来了。”",
+        "现在我有了一个新的故事，讲的是一个男人，他很会说话，可是不太聪明。客人们都很喜欢，他们不知道那个人就是我。"
+      ],
+      "english": [
+        "Boss Zhao comes over, takes a look and laughs. “This isn't real! You're not Xiao Shisan at all!”",
+        "He laughs for a long time, and he doesn't hit me. But he takes all the inn's money, and mine too.",
+        "“Why did you let him look at your sword?” the innkeeper's son asks me. I have no answer.",
+        "“Go,” the innkeeper tells me, “and don't come back.”",
+        "Now I have a new story. It's about a man who is very good at talking, but not too smart. The guests love it. They don't know that the man is me."
+      ]
+    },
+    {
+      "id": "win",
+      "text": [
+        "赵老大的两个兄弟听到这话，非常害怕。我什么都没做，他们就跑了。",
+        "“你们回来！”赵老大叫他们。他看看我，也跑了，跑得比他们还快。",
+        "大家喝酒，唱歌，非常高兴。第二天早上，我要走了，可是外面有很多人在等我。",
+        "“萧大侠，我们都听说了！”他们说，“我们那里也有一个赵老大，请您帮帮我们吧！”",
+        "我不能说我不是萧大侠。要是赵老大听说了，他一定会回来。所以我拿着我的剑，跟他们走了。"
+      ],
+      "english": [
+        "When Boss Zhao's two brothers hear this, they're terrified. I haven't done a thing, and they run away.",
+        "“Come back!” Boss Zhao calls after them. He looks at me, and then he runs out too, even faster than they did.",
+        "Everyone drinks and sings and is very happy. The next morning I'm about to leave, but there are a lot of people outside waiting for me.",
+        "“Master Xiao, we've all heard about it!” they say. “We have a Boss Zhao where we live, too. Please help us!”",
+        "I can't say that I'm not Xiao. If Boss Zhao heard about it, he'd be sure to come back. So I take my sword and go with them."
+      ]
+    },
+    {
+      "id": "story",
+      "text": [
+        "“好，”赵老大说，“你先讲，然后我们再打。”他和他的两个兄弟都坐下了。",
+        "讲故事是我的工作，我讲得很好。“有一次，我一个人在客栈里喝酒。我往外面一看，有一百个人在等我，手里都有剑！我先喝了酒，然后拿着剑，走了出去……”",
+        "我不讲了，我开始喝酒。",
+        "“后来呢？”赵老大马上问。"
+      ],
+      "english": [
+        "“All right,” says Boss Zhao. “You talk first, and after that we'll fight.” He and his two brothers sit down.",
+        "Telling stories is my job, and I'm good at it. “Once I was drinking wine in an inn, all alone. I looked outside, and there were a hundred men waiting for me, all with swords in their hands! First I finished my wine. Then I took my sword and walked out...”",
+        "I stop there and start drinking wine.",
+        "“And then what happened?” Boss Zhao asks at once."
+      ],
+      "choices": [
+        {
+          "english": "Tell him to come back tomorrow.",
+          "answers": [
+            "想知道就明天再来。",
+            "你明天再来听吧。",
+            "明天再来吧。"
+          ],
+          "to": "tomorrow"
+        },
+        {
+          "english": "Tell him that they all died.",
+          "answers": [
+            "他们都死了。",
+            "那一百个人都死了。",
+            "一百个人都死了。"
+          ],
+          "to": "win"
+        }
+      ]
+    },
+    {
+      "id": "tomorrow",
+      "text": [
+        "“明天？”赵老大非常生气。可是他太想知道后来的事了，所以他没有打我，也忘了要钱。",
+        "他真的又来了。每天晚上，我都讲到最重要的地方，然后说：“明天再来吧。”",
+        "现在他不要钱，也不打人了，因为他一打人，我就不讲了。",
+        "昨天老板的儿子问我：“这个故事什么时候结束？”",
+        "“不能结束。”我说。"
+      ],
+      "english": [
+        "“Tomorrow?” Boss Zhao is furious. But he wants so badly to know what happened next that he doesn't hit me, and he forgets to ask for the money.",
+        "He really does come back. Every night I get to the most important part, and then I say, “Come back tomorrow.”",
+        "He doesn't demand money or beat people now, because the moment he does, I stop telling the story.",
+        "Yesterday the innkeeper's son asked me, “When does this story end?”",
+        "“It can't end,” I said."
+      ]
+    },
+    {
+      "id": "road",
+      "text": [
+        "外面没有人。我走得很快，不想再回去了。突然，我看见一个男人过来了。他不年轻了，手里也有剑。",
+        "“请问，前面有客栈吗？”他问，“我是萧十三，有人在那里等我。”",
+        "我讲了那么多他的故事，今天终于见到他了。"
+      ],
+      "english": [
+        "There's nobody outside. I walk fast, and I don't want to go back. Suddenly I see a man coming toward me. He isn't young anymore, and he has a sword in his hand, too.",
+        "“Excuse me, is there an inn up ahead?” he asks. “I'm Xiao Shisan. There are people waiting for me there.”",
+        "I've told so many stories about him, and today I finally meet him."
+      ],
+      "choices": [
+        {
+          "english": "Tell him you'll go to the inn with him.",
+          "answers": [
+            "我跟您一起去。",
+            "我和您一起去客栈。",
+            "我们一起去吧。"
+          ],
+          "to": "back"
+        },
+        {
+          "english": "Tell him yes, it's right over there, and go on your way.",
+          "answers": [
+            "有，客栈就在那边。",
+            "有，就在那边。",
+            "有，就在那里。"
+          ],
+          "to": "alone"
+        },
+        {
+          "english": "Ask him if he really fought a hundred men.",
+          "answers": [
+            "您真的打过一百个人吗？",
+            "您一个人打过一百个人吗？",
+            "一百个人的事是真的吗？"
+          ],
+          "to": "hundred"
+        }
+      ]
+    },
+    {
+      "id": "hundred",
+      "text": [
+        "“一百个？”他笑了，“谁说的？我最多打过三个。”",
+        "“是我说的，”我说，“对不起，我是个讲故事的。”",
+        "“没关系，”他说，“听说赵老大他们也只有三个人。你跟我一起去吗？”"
+      ],
+      "english": [
+        "“A hundred?” he laughs. “Who says so? Three, at the most.”",
+        "“I do,” I say. “I'm sorry. I'm a storyteller.”",
+        "“That's all right,” he says. “I hear there are only three of them at the inn, too: Boss Zhao and two others. Are you coming with me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you'll go together.",
+          "answers": [
+            "好，我们一起去。",
+            "我跟您一起去。",
+            "好，我也去。"
+          ],
+          "to": "back"
+        },
+        {
+          "english": "Tell him that you're not going, because you're scared.",
+          "answers": [
+            "我不去，我害怕。",
+            "我怕，我不去了。",
+            "我不敢去。"
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "我们到客栈的时候，赵老大正在跟老板要钱。",
+        "“这位才是真的萧大侠！”我告诉大家。",
+        "“他？”赵老大笑了，拿着剑往萧大侠那边走。",
+        "萧大侠太快了，我什么都没看见。赵老大的剑突然就在萧大侠手里了。",
+        "“走吧，别再来了。”萧大侠说。赵老大和他的两个兄弟马上就跑了。",
+        "“那你是谁？”老板问我。",
+        "“我是个讲故事的，”我说，“对不起。”",
+        "老板的儿子问萧大侠：“你一个人打过一百个人，是真的吗？”",
+        "萧大侠笑着看我。“让他告诉你吧，”他说，“他是讲故事的。”"
+      ],
+      "english": [
+        "When we get to the inn, Boss Zhao is demanding money from the innkeeper.",
+        "“This man is the real Xiao!” I tell everyone.",
+        "“Him?” laughs Boss Zhao, and he walks toward Xiao with his sword.",
+        "Xiao is so fast that I don't see a thing. Suddenly Boss Zhao's sword is in Xiao's hand.",
+        "“Go, and don't come back,” says Xiao. Boss Zhao and his two brothers run off at once.",
+        "“Then who are you?” the innkeeper asks me.",
+        "“I'm a storyteller,” I say. “I'm sorry.”",
+        "The innkeeper's son asks Xiao, “Is it true that you once fought a hundred men all by yourself?”",
+        "Xiao looks at me and smiles. “Let him tell you,” he says. “He's the storyteller.”"
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "萧大侠一个人往客栈走，我一个人离开了。",
+        "几天后，我又在一家客栈里讲故事。一个客人说：“我也有个故事，这个是真的，是我朋友看到的。”",
+        "他讲的就是赵老大的事。萧大侠一走进客栈，就拿走了赵老大的剑。赵老大和他的兄弟都跑了，再也不敢来了。",
+        "“萧大侠来之前，还有一个人来过，他说他就是萧大侠，”客人说，“可是他跑了。”",
+        "“他为什么跑了？”大家问。",
+        "“谁知道呢？”他说。",
+        "我知道，可是我没有说。"
+      ],
+      "english": [
+        "Xiao walks on to the inn alone, and I leave, alone.",
+        "A few days later I'm telling stories in an inn again. “I have a story, too,” says a guest, “and this one is true. A friend of mine saw it.”",
+        "His story is about Boss Zhao. As soon as Xiao walked into the inn, he took Boss Zhao's sword away. Boss Zhao and his brothers ran away, and they don't dare come back.",
+        "“Before Xiao came, there was another man, and he said that he was Xiao,” says the guest. “But he ran away.”",
+        "“Why did he run away?” everyone asks.",
+        "“Who knows?” he says.",
+        "I know, but I don't say so."
+      ]
+    }
+  ]
+}

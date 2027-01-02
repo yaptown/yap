@@ -1,0 +1,451 @@
+{
+  "language": "fra",
+  "grams": 1250,
+  "choice_grams": 1000,
+  "title": "Un très beau vase",
+  "title_english": "A Very Beautiful Vase",
+  "genre": "comedy of manners",
+  "names": [
+    "Monique",
+    "Guillaume"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "vase",
+        "vases"
+      ],
+      "english": "vase"
+    },
+    {
+      "forms": [
+        "Noël"
+      ],
+      "english": "Christmas"
+    },
+    {
+      "forms": [
+        "cadeau",
+        "cadeaux"
+      ],
+      "english": "present"
+    },
+    {
+      "forms": [
+        "moche"
+      ],
+      "english": "ugly"
+    },
+    {
+      "forms": [
+        "dernier"
+      ],
+      "english": "last"
+    },
+    {
+      "forms": [
+        "contente",
+        "content"
+      ],
+      "english": "pleased, happy"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "C'est Noël. Guillaume et moi, on est chez sa mère, Monique, et c'est l'heure des cadeaux.",
+        "— Ça, c'est pour toi, me dit Monique.",
+        "C'est un grand vase, et il est très moche. Et je connais ce vase ! C'était mon cadeau pour Monique, à Noël dernier.",
+        "Moi, je l'ai toujours trouvé moche. Mais il y a des vases partout chez elle, alors je me suis dit : elle aime ça.",
+        "Et maintenant, elle a oublié, et il est pour moi !",
+        "— Alors, me dit Monique, il est beau, non ?"
+      ],
+      "english": [
+        "It's Christmas. Guillaume and I are at his mother Monique's house, and it's time for the presents.",
+        "“This is for you,” Monique says to me.",
+        "It's a big vase, and it's very ugly. And I know this vase! It was my present for Monique, last Christmas.",
+        "I've always found it ugly. But there are vases everywhere at her house, so I said to myself: she likes that.",
+        "And now she has forgotten, and it's for me!",
+        "“So,” Monique says to me, “it's beautiful, isn't it?”"
+      ],
+      "choices": [
+        {
+          "english": "Thank her, and tell her that you love it.",
+          "answers": [
+            "Merci, j'adore !",
+            "J'adore, merci."
+          ],
+          "to": "polite"
+        },
+        {
+          "english": "Ask her if she made it herself.",
+          "answers": [
+            "Vous l'avez fait vous-même ?",
+            "Vous avez fait ça vous-même ?"
+          ],
+          "to": "where"
+        },
+        {
+          "english": "Tell her that it's your vase.",
+          "answers": [
+            "C'est mon vase !",
+            "Mais c'est mon vase !"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "text": [
+        "— Moi ? Non ! me dit Monique. C'était un cadeau pour moi, mais il est trop beau. Alors, il est pour toi.",
+        "— C'était un cadeau de qui ?",
+        "— Ça, je ne sais pas !",
+        "Mais moi, je sais qui c'est. C'est moi !"
+      ],
+      "english": [
+        "“Me? No!” Monique says to me. “It was a present for me, but it's too beautiful. So it's for you.”",
+        "“Who was it a present from?”",
+        "“That, I don't know!”",
+        "But I know who it is. It's me!"
+      ],
+      "choices": [
+        {
+          "english": "Thank her, and tell her that you love it.",
+          "answers": [
+            "Merci, j'adore !",
+            "J'adore, merci."
+          ],
+          "to": "polite"
+        },
+        {
+          "english": "Tell her that it's your vase.",
+          "answers": [
+            "C'est mon vase !",
+            "Mais c'est mon vase !"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "polite",
+      "text": [
+        "— Oh, je suis très contente ! me dit Monique.",
+        "Mais Guillaume regarde le vase, lui aussi.",
+        "— Maman, dit-il, je connais ce vase. Il était déjà chez toi, non ?"
+      ],
+      "english": [
+        "“Oh, I'm very happy!” Monique says to me.",
+        "But Guillaume is looking at the vase too.",
+        "“Mum,” he says, “I know this vase. It was already at your house, wasn't it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, it isn't the same one.",
+          "answers": [
+            "Non, ce n'est pas le même.",
+            "Mais non, ce n'est pas le même."
+          ],
+          "to": "hush"
+        },
+        {
+          "english": "Tell Monique that it's your vase.",
+          "answers": [
+            "C'est mon vase !",
+            "Oui, c'est mon vase !"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "hush",
+      "text": [
+        "Guillaume me regarde, mais il ne dit plus rien. Et Monique regarde déjà un autre cadeau. Un peu plus tard, on est dehors, tous les deux.",
+        "— C'est le même ! me dit-il. C'était ton cadeau pour maman ! Pourquoi tu n'as pas dit la vérité ?",
+        "— Elle avait l'air si contente ! J'ai eu peur de lui dire la vérité.",
+        "— Et maintenant, qu'est-ce qu'on va en faire ?"
+      ],
+      "english": [
+        "Guillaume looks at me, but he doesn't say anything more. And Monique is already looking at another present. A little later, we're outside, the two of us.",
+        "“It is the same one!” he says to me. “It was your present for Mum! Why didn't you tell the truth?”",
+        "“She looked so happy! I was afraid to tell her the truth.”",
+        "“And now, what are we going to do with it?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that it's a present for his mother.",
+          "answers": [
+            "C'est un cadeau pour ta mère !",
+            "Il est pour ta mère !"
+          ],
+          "to": "endgame"
+        },
+        {
+          "english": "Tell him that you don't want this vase at home.",
+          "answers": [
+            "Je ne veux pas de ce vase chez nous.",
+            "Je ne veux pas de ce vase à la maison."
+          ],
+          "to": "endbreak"
+        },
+        {
+          "english": "Tell him that you have to tell his mother the truth.",
+          "answers": [
+            "Je dois dire la vérité à ta mère.",
+            "Je dois lui dire la vérité."
+          ],
+          "to": "truthlate"
+        }
+      ]
+    },
+    {
+      "id": "truthlate",
+      "text": [
+        "On va voir Monique, Guillaume et moi.",
+        "— Avant, ce vase, c'était mon cadeau pour vous !",
+        "— Oh… C'est vrai, me dit-elle. C'était toi. J'ai tellement de vases !",
+        "Et puis elle ne dit plus rien. Elle a peur que je sois en colère."
+      ],
+      "english": [
+        "Guillaume and I go to see Monique.",
+        "“Before, this vase was my present for you!”",
+        "“Oh… That's right,” she says to me. “It was you. I have so many vases!”",
+        "And then she doesn't say anything more. She's afraid that I'm angry."
+      ],
+      "choices": [
+        {
+          "english": "Ask her if it isn't ugly.",
+          "answers": [
+            "Il est moche, non ?",
+            "Il est moche, ce vase, non ?"
+          ],
+          "to": "honest"
+        },
+        {
+          "english": "Tell her that it isn't right to do that.",
+          "answers": [
+            "Ce n'est pas bien de faire ça.",
+            "Ce n'est pas bien, ça."
+          ],
+          "to": "hurt"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "— Ton vase ? me dit Monique.",
+        "— Oui. Avant, c'était mon cadeau pour vous !",
+        "— Oh… C'est vrai. C'était toi. J'ai tellement de vases !",
+        "Et puis elle ne dit plus rien. Elle a peur que je sois en colère."
+      ],
+      "english": [
+        "“Your vase?” Monique says to me.",
+        "“Yes. Before, it was my present for you!”",
+        "“Oh… That's right. It was you. I have so many vases!”",
+        "And then she doesn't say anything more. She's afraid that I'm angry."
+      ],
+      "choices": [
+        {
+          "english": "Ask her if it isn't ugly.",
+          "answers": [
+            "Il est moche, non ?",
+            "Il est moche, ce vase, non ?"
+          ],
+          "to": "honest"
+        },
+        {
+          "english": "Tell her that it isn't right to do that.",
+          "answers": [
+            "Ce n'est pas bien de faire ça.",
+            "Ce n'est pas bien, ça."
+          ],
+          "to": "hurt"
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "text": [
+        "Monique regarde le vase, puis elle me regarde.",
+        "— Oui, me dit-elle. Il est très, très moche !",
+        "— Mais il y a des vases partout, chez vous !",
+        "— Oui, parce que tout le monde me fait le même cadeau ! Et moi, je n'aime pas les vases !",
+        "— Et celui-là, dit Guillaume, qu'est-ce qu'on va en faire ?"
+      ],
+      "english": [
+        "Monique looks at the vase, then she looks at me.",
+        "“Yes,” she says to me. “It's very, very ugly!”",
+        "“But there are vases everywhere at your house!”",
+        "“Yes, because everybody gives me the same present! And I don't like vases!”",
+        "“And this one,” says Guillaume, “what are we going to do with it?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that it's a present for somebody else.",
+          "answers": [
+            "C'est un cadeau pour quelqu'un d'autre.",
+            "Il est pour quelqu'un d'autre."
+          ],
+          "to": "endmother"
+        },
+        {
+          "english": "Tell Guillaume that it's for him.",
+          "answers": [
+            "C'est pour toi, Guillaume.",
+            "Il est pour toi."
+          ],
+          "to": "endguillaume"
+        }
+      ]
+    },
+    {
+      "id": "hurt",
+      "text": [
+        "— C'est vrai, me dit Monique. Mais avec toi, c'est difficile. Tu viens ici à Noël, et on ne se parle jamais. Je ne sais pas qui tu es, alors je ne sais pas quoi te faire comme cadeau !",
+        "Elle a dit la vérité. Moi non plus, je ne la connais pas."
+      ],
+      "english": [
+        "“That's true,” Monique says to me. “But with you, it's difficult. You come here at Christmas, and we never talk to each other. I don't know who you are, so I don't know what to give you!”",
+        "She told the truth. I don't know her either."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you can talk now.",
+          "answers": [
+            "On peut se parler maintenant.",
+            "Maintenant, on peut se parler."
+          ],
+          "to": "endtalk"
+        },
+        {
+          "english": "Tell her that you want to leave.",
+          "answers": [
+            "Je veux partir.",
+            "Moi, je veux partir."
+          ],
+          "to": "endleave"
+        }
+      ]
+    },
+    {
+      "id": "endgame",
+      "text": [
+        "— D'accord, me dit Guillaume. Mais on va attendre un peu !",
+        "Et au Noël d'après, on a un grand cadeau pour Monique.",
+        "— Oh, un vase ! dit-elle. Merci, il est très…",
+        "Et puis elle regarde encore le vase.",
+        "— Mais je connais ce vase ! C'était mon cadeau pour toi !",
+        "— Oui. Et avant, c'était mon cadeau pour vous.",
+        "— Alors, personne ne veut de ce vase ? me dit-elle.",
+        "— Personne. Il est trop moche.",
+        "— Bien, me dit Monique. Alors, après moi, il est pour Guillaume !"
+      ],
+      "english": [
+        "“All right,” Guillaume says to me. “But we're going to wait a bit!”",
+        "And the next Christmas, we have a big present for Monique.",
+        "“Oh, a vase!” she says. “Thank you, it's very…”",
+        "And then she looks at the vase again.",
+        "“But I know this vase! It was my present for you!”",
+        "“Yes. And before that, it was my present for you.”",
+        "“So nobody wants this vase?” she says to me.",
+        "“Nobody. It's too ugly.”",
+        "“Good,” Monique says to me. “Then after me, it's for Guillaume!”"
+      ]
+    },
+    {
+      "id": "endbreak",
+      "text": [
+        "— D'accord, me dit Guillaume. Laisse-moi faire.",
+        "Un peu plus tard, on dit au revoir à Monique. C'est Guillaume qui a le vase. Et là, devant sa mère… Oh ! Le vase est tombé, et maintenant, il y en a partout !",
+        "— Oh ! Je suis désolé, maman, dit-il.",
+        "— Ce n'est rien, dit Monique. Maintenant, je peux le dire : il était tellement moche !",
+        "— Pour vous aussi ? Alors, je peux vous dire la vérité : avant, c'était mon cadeau pour vous !",
+        "— C'est vrai, c'était toi ! me dit-elle. Et moi, je t'ai fait le même cadeau ! Pourquoi tu n'as pas dit la vérité ?",
+        "Elle me regarde, et elle n'est pas en colère du tout.",
+        "— Alors, plus de cadeaux ! me dit-elle. À Noël, on va juste manger ensemble."
+      ],
+      "english": [
+        "“All right,” Guillaume says to me. “Leave it to me.”",
+        "A little later, we say goodbye to Monique. Guillaume is the one who has the vase. And then, in front of his mother… Oh! The vase has fallen, and now it's all over the place!",
+        "“Oh! I'm sorry, Mum,” he says.",
+        "“It's nothing,” says Monique. “Now I can say it: it was so ugly!”",
+        "“For you too? Then I can tell you the truth: before, it was my present for you!”",
+        "“That's right, it was you!” she says to me. “And I gave you the same present! Why didn't you tell the truth?”",
+        "She looks at me, and she isn't angry at all.",
+        "“Then no more presents!” she says to me. “At Christmas, we're just going to eat together.”"
+      ]
+    },
+    {
+      "id": "endmother",
+      "text": [
+        "— Pour qui ? dit Guillaume.",
+        "— Pour ma mère. Elle aime les vases !",
+        "Alors, le jour d'après, ma mère a un grand cadeau. Elle a l'air très contente, et nous, on ne dit rien.",
+        "Au Noël d'après, on est tous ensemble, chez nous, et ma mère a un cadeau pour Monique.",
+        "C'est encore le même vase ! Ma mère non plus, elle ne veut pas de ce vase.",
+        "Monique me regarde.",
+        "— Merci, dit-elle à ma mère. Il est très beau."
+      ],
+      "english": [
+        "“For whom?” says Guillaume.",
+        "“For my mother. She likes vases!”",
+        "So the day after, my mother has a big present. She looks very happy, and we don't say anything.",
+        "The next Christmas, we're all together, at our house, and my mother has a present for Monique.",
+        "It's the same vase again! My mother doesn't want this vase either.",
+        "Monique looks at me.",
+        "“Thank you,” she says to my mother. “It's very beautiful.”"
+      ]
+    },
+    {
+      "id": "endguillaume",
+      "text": [
+        "— Pour moi ? dit Guillaume. Oui, je veux bien ! Je n'ai rien dit, mais moi, je l'aime bien, ce vase.",
+        "— Quoi ? dit Monique. Mais il est moche !",
+        "— Pas pour moi.",
+        "Alors, maintenant, le vase est chez nous, et je dois le voir tous les jours. Guillaume est très content.",
+        "Et quand Monique est chez nous, elle me dit toujours :",
+        "— Il est vraiment moche, ton cadeau !"
+      ],
+      "english": [
+        "“For me?” says Guillaume. “Yes, I'd like that! I didn't say anything, but I quite like this vase.”",
+        "“What?” says Monique. “But it's ugly!”",
+        "“Not to me.”",
+        "So now the vase is at our house, and I have to see it every day. Guillaume is very happy.",
+        "And when Monique is at our house, she always says to me:",
+        "“It's really ugly, your present!”"
+      ]
+    },
+    {
+      "id": "endtalk",
+      "text": [
+        "— D'accord, me dit Monique. On va boire un verre, toi et moi. Et tu peux me dire « tu », tu sais.",
+        "On se parle beaucoup, ce soir-là. Elle me parle de Guillaume quand il était petit. Et moi aussi, je lui parle de moi.",
+        "Au Noël d'après, elle a encore un cadeau pour moi. Ce n'est pas un vase. C'est exactement ce que je voulais !"
+      ],
+      "english": [
+        "“All right,” Monique says to me. “We're going to have a drink, you and me. And you can say 'tu' to me, you know.”",
+        "We talk a lot that evening. She talks to me about Guillaume when he was little. And I talk to her about myself too.",
+        "The next Christmas, she has a present for me again. It isn't a vase. It's exactly what I wanted!"
+      ]
+    },
+    {
+      "id": "endleave",
+      "text": [
+        "— D'accord, me dit Monique. Au revoir.",
+        "On s'en va, Guillaume et moi, et il ne me parle pas.",
+        "Au Noël d'après, il est chez sa mère, et moi, je suis à la maison. Il n'y a personne avec moi, juste le vase.",
+        "Monique et moi, on ne se parle toujours pas."
+      ],
+      "english": [
+        "“All right,” Monique says to me. “Goodbye.”",
+        "We leave, Guillaume and I, and he doesn't talk to me.",
+        "The next Christmas, he's at his mother's house, and I'm at home. There's nobody with me, just the vase.",
+        "Monique and I still don't talk to each other."
+      ]
+    }
+  ]
+}

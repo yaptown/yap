@@ -1,0 +1,618 @@
+{
+  "language": "deu",
+  "grams": 1500,
+  "choice_grams": 1000,
+  "title": "Der Fremde",
+  "title_english": "The Stranger",
+  "genre": "western",
+  "names": [
+    "Jack",
+    "Jacks",
+    "Mary",
+    "Bill",
+    "Bills"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Fremder",
+        "Fremde"
+      ],
+      "english": "stranger"
+    },
+    {
+      "forms": [
+        "Pferd"
+      ],
+      "english": "horse"
+    },
+    {
+      "forms": [
+        "Revolver"
+      ],
+      "english": "revolver"
+    },
+    {
+      "forms": [
+        "fragt",
+        "frage"
+      ],
+      "english": "asks"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Den ganzen Tag habe ich keinen Menschen gesehen. Jetzt bin ich endlich in der Stadt. Mein Pferd und ich brauchen Wasser.",
+        "Aber was ist hier los? Die Leute sehen mich und gehen sofort ins Haus. Sie haben Angst vor mir!",
+        "Nur eine Frau bleibt draußen.",
+        "„Sie sind also Jack“, sagt sie. „Ich bin Mary. Sie sind hier, um mich zu töten.“"
+      ],
+      "english": [
+        "I haven’t seen a single person all day. Now I’m finally in town. My horse and I need water.",
+        "But what’s going on here? The people see me and go straight indoors. They’re afraid of me!",
+        "Only one woman stays outside.",
+        "“So you’re Jack,” she says. “I’m Mary. You’re here to kill me.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you're not Jack.",
+          "answers": [
+            "Ich bin nicht Jack.",
+            "Nein, ich bin nicht Jack."
+          ],
+          "to": "notjack"
+        },
+        {
+          "english": "Ask her who Jack is.",
+          "answers": [
+            "Wer ist Jack?",
+            "Wer ist denn Jack?"
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Tell her that your horse needs water.",
+          "answers": [
+            "Mein Pferd braucht Wasser."
+          ],
+          "to": "water"
+        }
+      ]
+    },
+    {
+      "id": "notjack",
+      "text": [
+        "„Nicht?“, sagt Mary. „Oh, das tut mir leid! Heute soll Jack kommen, und keiner von uns hat ihn je gesehen.“",
+        "„Und warum will er Sie töten?“, frage ich.",
+        "„Für Geld. Bill hat ihm geschrieben. Das hat er mir selbst gesagt. Ich soll Angst haben und von hier weg! Bill ist reich, und das Haus dort gehört ihm. Jetzt will er auch mein Haus haben, denn nur bei mir gibt es Wasser. Bei mir kann es sich jeder einfach holen. Aber Bill will Geld dafür haben, viel Geld.“",
+        "Dann bringt Mary Wasser für mein Pferd und für mich. Sie will nichts dafür haben."
+      ],
+      "english": [
+        "“You’re not?” says Mary. “Oh, I’m sorry! Jack is supposed to come today, and none of us has ever seen him.”",
+        "“And why does he want to kill you?” I ask.",
+        "“For money. Bill wrote to him. He told me so himself. I’m supposed to be afraid and leave! Bill is rich, and that house over there belongs to him. Now he wants to have my house too, because my place is the only one with water. At my place anybody can just come and get it. But Bill wants money for it, a lot of money.”",
+        "Then Mary brings water for my horse and for me. She doesn’t want anything for it."
+      ],
+      "choices": [
+        {
+          "english": "Say you want to tell Bill that you are Jack.",
+          "answers": [
+            "Ich will Bill sagen, dass ich Jack bin.",
+            "Ich will zu Bill gehen und sagen, dass ich Jack bin."
+          ],
+          "to": "bill"
+        },
+        {
+          "english": "Tell her you want to stay here and wait for Jack with her.",
+          "answers": [
+            "Ich will hier mit Ihnen auf Jack warten.",
+            "Ich möchte mit Ihnen hier auf Jack warten."
+          ],
+          "to": "wait"
+        },
+        {
+          "english": "Tell her to come away with you.",
+          "answers": [
+            "Kommen Sie mit mir. Wir gehen weg.",
+            "Wir gehen zusammen weg."
+          ],
+          "to": "away"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "„Das wissen Sie nicht?“, sagt Mary. „Dann sind Sie gar nicht Jack?“",
+        "„Nein. Ich bin nur ein Fremder.“",
+        "„Oh, das tut mir leid! Jack hat schon viele Menschen getötet, immer für Geld. Heute soll er kommen, und keiner von uns hat ihn je gesehen.“",
+        "„Und warum will er Sie töten?“, frage ich.",
+        "„Bill hat ihm geschrieben. Das hat er mir selbst gesagt. Ich soll Angst haben und von hier weg! Bill ist reich, und das Haus dort gehört ihm. Jetzt will er auch mein Haus haben, denn nur bei mir gibt es Wasser. Bei mir kann es sich jeder einfach holen. Aber Bill will Geld dafür haben, viel Geld.“",
+        "Dann bringt Mary Wasser für mein Pferd und für mich. Sie will nichts dafür haben."
+      ],
+      "english": [
+        "“You don’t know?” says Mary. “Then you aren’t Jack at all?”",
+        "“No. I’m just a stranger.”",
+        "“Oh, I’m sorry! Jack has already killed many people, always for money. He’s supposed to come today, and none of us has ever seen him.”",
+        "“And why does he want to kill you?” I ask.",
+        "“Bill wrote to him. He told me so himself. I’m supposed to be afraid and leave! Bill is rich, and that house over there belongs to him. Now he wants to have my house too, because my place is the only one with water. At my place anybody can just come and get it. But Bill wants money for it, a lot of money.”",
+        "Then Mary brings water for my horse and for me. She doesn’t want anything for it."
+      ],
+      "choices": [
+        {
+          "english": "Say you want to tell Bill that you are Jack.",
+          "answers": [
+            "Ich will Bill sagen, dass ich Jack bin.",
+            "Ich will zu Bill gehen und sagen, dass ich Jack bin."
+          ],
+          "to": "bill"
+        },
+        {
+          "english": "Tell her you want to stay here and wait for Jack with her.",
+          "answers": [
+            "Ich will hier mit Ihnen auf Jack warten.",
+            "Ich möchte mit Ihnen hier auf Jack warten."
+          ],
+          "to": "wait"
+        },
+        {
+          "english": "Tell her to come away with you.",
+          "answers": [
+            "Kommen Sie mit mir. Wir gehen weg.",
+            "Wir gehen zusammen weg."
+          ],
+          "to": "away"
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "text": [
+        "„Wasser kann bei mir jeder haben“, sagt Mary. „Sie auch.“",
+        "Sie bringt Wasser für mein Pferd und für mich. Sie hat Angst, aber sie macht es trotzdem, und sie will nichts dafür haben.",
+        "„Danke. Aber ich bin nicht Jack. Ich bin nur ein Fremder. Warum will Jack Sie denn töten?“",
+        "„Oh, das tut mir leid! Jack soll heute kommen, und keiner von uns hat ihn je gesehen. Er macht es für Geld. Bill hat ihm geschrieben. Das hat er mir selbst gesagt. Ich soll Angst haben und von hier weg! Bill ist reich, und das Haus dort gehört ihm. Jetzt will er auch mein Haus haben, denn nur bei mir gibt es Wasser. Bei mir kann es sich jeder einfach holen. Aber Bill will Geld dafür haben, viel Geld.“"
+      ],
+      "english": [
+        "“Anybody can have water at my place,” says Mary. “You too.”",
+        "She brings water for my horse and for me. She’s afraid, but she does it anyway, and she doesn’t want anything for it.",
+        "“Thank you. But I’m not Jack. I’m just a stranger. Why does Jack want to kill you?”",
+        "“Oh, I’m sorry! Jack is supposed to come today, and none of us has ever seen him. He’s doing it for money. Bill wrote to him. He told me so himself. I’m supposed to be afraid and leave! Bill is rich, and that house over there belongs to him. Now he wants to have my house too, because my place is the only one with water. At my place anybody can just come and get it. But Bill wants money for it, a lot of money.”"
+      ],
+      "choices": [
+        {
+          "english": "Say you want to tell Bill that you are Jack.",
+          "answers": [
+            "Ich will Bill sagen, dass ich Jack bin.",
+            "Ich will zu Bill gehen und sagen, dass ich Jack bin."
+          ],
+          "to": "bill"
+        },
+        {
+          "english": "Tell her you want to stay here and wait for Jack with her.",
+          "answers": [
+            "Ich will hier mit Ihnen auf Jack warten.",
+            "Ich möchte mit Ihnen hier auf Jack warten."
+          ],
+          "to": "wait"
+        },
+        {
+          "english": "Tell her to come away with you.",
+          "answers": [
+            "Kommen Sie mit mir. Wir gehen weg.",
+            "Wir gehen zusammen weg."
+          ],
+          "to": "away"
+        }
+      ]
+    },
+    {
+      "id": "away",
+      "text": [
+        "„Nein“, sagt Mary. „Wenn ich gehe, hat Bill das Wasser. Die Leute hier haben nicht viel Geld. Was sollen sie dann machen? Ich muss bleiben. Aber Sie können gehen. Mit Bill und Jack haben Sie doch nichts zu tun.“"
+      ],
+      "english": [
+        "“No,” says Mary. “If I go, Bill has the water. The people here don’t have much money. What are they supposed to do then? I have to stay here. But you can go. You have nothing to do with Bill and Jack.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want to stay too.",
+          "answers": [
+            "Ich will auch bleiben.",
+            "Ich möchte auch bleiben."
+          ],
+          "to": "wait"
+        },
+        {
+          "english": "Tell her that you have to go on.",
+          "answers": [
+            "Ich muss weiter.",
+            "Ich muss gehen."
+          ],
+          "to": "end_leave"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "Ich warte mit Mary im Haus. Jack ist noch nicht da.",
+        "„Haben Sie einen Revolver?“, fragt sie.",
+        "„Ja, aber ich habe noch nie einen Menschen getötet.“",
+        "„Jack schon“, sagt Mary. „Allein können wir nichts machen. Und die Leute wollen uns nicht helfen. Sie mögen mich, aber sie haben Angst.“"
+      ],
+      "english": [
+        "I wait with Mary in the house. Jack isn’t here yet.",
+        "“Do you have a revolver?” she asks.",
+        "“Yes, but I’ve never killed anyone.”",
+        "“Jack has,” says Mary. “Alone we can’t do anything. And the people don’t want to help us. They like me, but they’re afraid.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that the people have to help you both.",
+          "answers": [
+            "Die Leute müssen uns helfen."
+          ],
+          "to": "people"
+        },
+        {
+          "english": "Say that you want to talk to Jack alone.",
+          "answers": [
+            "Ich will allein mit Jack reden.",
+            "Ich möchte allein mit Jack reden."
+          ],
+          "to": "jack"
+        }
+      ]
+    },
+    {
+      "id": "bill",
+      "text": [
+        "Bill hat ein großes Haus. Ich gehe rein, und er kommt sofort zu mir.",
+        "„Sind Sie Jack?“, fragt er. Er hat Jack ja auch noch nie gesehen.",
+        "„Ja, der bin ich.“",
+        "„Endlich! Hier ist das Geld. Es ist alles, was ich habe. Aber wenn Mary tot ist, gehört das Wasser mir, und dann bin ich bald wieder reich. Machen Sie es noch heute!“"
+      ],
+      "english": [
+        "Bill has a big house. I go in, and he comes to me at once.",
+        "“Are you Jack?” he asks. He’s never seen Jack either, after all.",
+        "“Yes, that’s me.”",
+        "“Finally! Here’s the money. It’s everything I have. But when Mary is dead, the water belongs to me, and then I’ll soon be rich again. Do it today!”"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, and tell him to give you the money.",
+          "answers": [
+            "In Ordnung. Geben Sie mir das Geld.",
+            "Gut, geben Sie mir das Geld."
+          ],
+          "to": "money"
+        },
+        {
+          "english": "Tell him the truth: you're not Jack.",
+          "answers": [
+            "Ich bin nicht Jack.",
+            "Die Wahrheit ist: Ich bin nicht Jack."
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "„Was?“, sagt Bill. Jetzt will er mir das Geld nicht mehr geben. „Und was wollen Sie dann hier?“",
+        "„Lassen Sie Mary in Ruhe. Das Wasser ist für alle da.“",
+        "„Raus hier! Jack kommt noch, und dann ist Mary tot!“",
+        "Ich gehe zu Mary zurück, und sie will alles wissen.",
+        "„Dann warten wir jetzt auf Jack“, sagt sie. „Aber allein können wir nichts machen. Und die Leute wollen uns nicht helfen. Sie mögen mich, aber sie haben Angst.“"
+      ],
+      "english": [
+        "“What?” says Bill. Now he doesn’t want to give me the money anymore. “Then what do you want here?”",
+        "“Leave Mary alone. The water is there for everybody.”",
+        "“Get out of here! Jack is still coming, and then Mary is dead!”",
+        "I go back to Mary, and she wants to know everything.",
+        "“Then now we wait for Jack,” she says. “But alone we can’t do anything. And the people don’t want to help us. They like me, but they’re afraid.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that the people have to help you both.",
+          "answers": [
+            "Die Leute müssen uns helfen."
+          ],
+          "to": "people"
+        },
+        {
+          "english": "Say that you want to talk to Jack alone.",
+          "answers": [
+            "Ich will allein mit Jack reden.",
+            "Ich möchte allein mit Jack reden."
+          ],
+          "to": "jack"
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "text": [
+        "Ich gehe mit dem Geld zu Mary zurück.",
+        "„Das ist alles, was Bill noch hatte. Jetzt kann er Jack nichts mehr geben.“",
+        "„Das ist sehr gut!“, sagt Mary. „Jack arbeitet nur für Geld.“",
+        "Und dann kommt ein Mann mit einem Pferd und einem Revolver.",
+        "„Ich bin Jack“, sagt er zu mir. „Bill hat Arbeit für mich. Wo ist er?“"
+      ],
+      "english": [
+        "I go back to Mary with the money.",
+        "“That’s everything Bill had left. Now he can’t give Jack anything.”",
+        "“That’s very good!” says Mary. “Jack only works for money.”",
+        "And then a man comes with a horse and a revolver.",
+        "“I’m Jack,” he says to me. “Bill has work for me. Where is he?”"
+      ],
+      "choices": [
+        {
+          "english": "Give him the money and tell him to go.",
+          "answers": [
+            "Hier ist Ihr Geld. Jetzt gehen Sie!",
+            "Hier ist das Geld. Gehen Sie bitte."
+          ],
+          "to": "end_pay"
+        },
+        {
+          "english": "Tell him that Bill has no more money.",
+          "answers": [
+            "Bill hat kein Geld mehr."
+          ],
+          "to": "end_nomoney"
+        }
+      ]
+    },
+    {
+      "id": "people",
+      "text": [
+        "Ich gehe von Haus zu Haus.",
+        "„Ihr habt von Mary immer Wasser bekommen, und sie wollte nie Geld dafür. Jetzt braucht sie euch. Kommt raus!“",
+        "Zuerst kommt keiner. Dann kommt ein Mann raus, und dann seine Frau. Und dann kommen immer mehr. Bald sind alle draußen bei Mary.",
+        "Und dann kommt Jack. Er hat einen Revolver.",
+        "„Wer von euch ist Mary?“, fragt er.",
+        "„Ich bin Mary“, sagt der Mann. „Nein, ich!“, sagt die Frau. Und dann sagen es alle: „Ich bin Mary!“"
+      ],
+      "english": [
+        "I go from house to house.",
+        "“You’ve always got water from Mary, and she never wanted money for it. Now she needs you. Come out!”",
+        "At first nobody comes. Then a man comes out, and then his wife. And then more and more come. Soon everybody is outside with Mary.",
+        "And then Jack comes. He has a revolver.",
+        "“Which of you is Mary?” he asks.",
+        "“I’m Mary,” says the man. “No, I am!” says the woman. And then they all say it: “I’m Mary!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Jack to go and never come back.",
+          "answers": [
+            "Gehen Sie, und kommen Sie nie wieder!",
+            "Gehen Sie weg und kommen Sie nie wieder!"
+          ],
+          "to": "end_go"
+        },
+        {
+          "english": "Tell Jack that he can have water here too.",
+          "answers": [
+            "Sie können hier auch Wasser haben.",
+            "Sie können auch Wasser haben."
+          ],
+          "to": "end_water"
+        }
+      ]
+    },
+    {
+      "id": "jack",
+      "text": [
+        "Ich warte allein draußen. Mary bleibt im Haus.",
+        "Dann kommt ein Mann mit einem Pferd und einem Revolver. Das muss Jack sein.",
+        "„Bill hat Arbeit für mich“, sagt er. „Aber ich habe ihn noch nie gesehen. Sind Sie Bill?“"
+      ],
+      "english": [
+        "I wait outside alone. Mary stays in the house.",
+        "Then a man comes with a horse and a revolver. That must be Jack.",
+        "“Bill has work for me,” he says. “But I’ve never seen him. Are you Bill?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, you're Bill.",
+          "answers": [
+            "Ja, ich bin Bill.",
+            "Ja, das bin ich."
+          ],
+          "to": "asbill"
+        },
+        {
+          "english": "Say no, and tell him to go away.",
+          "answers": [
+            "Nein, und jetzt gehen Sie weg!",
+            "Nein. Gehen Sie weg!"
+          ],
+          "to": "end_hurt"
+        }
+      ]
+    },
+    {
+      "id": "asbill",
+      "text": [
+        "„Gut“, sagt Jack. „Und wo ist die Frau?“",
+        "„Ich brauche Sie nicht mehr, Jack. Sie können wieder gehen. Lassen Sie die Frau leben.“",
+        "„Na gut“, sagt Jack. „Aber der Weg hierher war sehr lang. Ich gehe nicht ohne mein Geld.“",
+        "Ich habe kein Geld. Aber Bill hat Geld, und sein Haus ist ganz in der Nähe."
+      ],
+      "english": [
+        "“Good,” says Jack. “And where’s the woman?”",
+        "“I don’t need you anymore, Jack. You can go again. Let the woman live.”",
+        "“Well, all right,” says Jack. “But it was a very long way here. I’m not going without my money.”",
+        "I don’t have any money. But Bill has money, and his house is very near."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the money is in that house there.",
+          "answers": [
+            "Das Geld ist in dem Haus dort.",
+            "Das Geld ist dort im Haus.",
+            "Das Geld ist da im Haus."
+          ],
+          "to": "end_house"
+        },
+        {
+          "english": "Tell him you have no money.",
+          "answers": [
+            "Ich habe kein Geld.",
+            "Ich habe aber kein Geld."
+          ],
+          "to": "end_horse"
+        }
+      ]
+    },
+    {
+      "id": "end_pay",
+      "text": [
+        "„Und was soll ich dafür tun?“, fragt Jack.",
+        "„Nichts. Gehen Sie einfach, und kommen Sie nie wieder.“",
+        "„So viel Geld für nichts?“, sagt Jack. „Das ist mir noch nie passiert!“ Und schon ist er weg.",
+        "Eine Stunde später kommt Bill. Er hat kein Geld mehr, und er kann nicht verstehen, warum Mary noch lebt. Aber er braucht Wasser.",
+        "Mary gibt es ihm. „Wasser kann bei mir jeder haben“, sagt sie. „Sie auch.“"
+      ],
+      "english": [
+        "“And what am I supposed to do for it?” asks Jack.",
+        "“Nothing. Just go, and never come back.”",
+        "“So much money for nothing?” says Jack. “That’s never happened to me before!” And just like that, he’s gone.",
+        "An hour later Bill comes. He has no money left, and he can’t understand why Mary is still alive. But he needs water.",
+        "Mary gives it to him. “Anybody can have water at my place,” she says. “You too.”"
+      ]
+    },
+    {
+      "id": "end_nomoney",
+      "text": [
+        "„Kein Geld?“, fragt Jack. „Das soll er mir selbst sagen! Wo wohnt er?“",
+        "„In dem Haus dort.“",
+        "Jack geht zu Bill, und bald können wir alles hören.",
+        "„Aber Jack war doch schon hier!“, sagt Bill. „Ich habe ihm alles gegeben!“",
+        "„Ich bin Jack“, sagt Jack, „und ich habe nichts bekommen. Sie wollen mir nur kein Geld geben!“",
+        "Er ist sehr wütend. Dann ist er weg, und Bills Pferd auch.",
+        "Und das Geld von Bill? Das bekommen die Leute in der Stadt.",
+        "„Und Sie?“, fragt Mary mich. „Wollen Sie nicht bleiben? Bei mir gibt es immer Arbeit.“"
+      ],
+      "english": [
+        "“No money?” asks Jack. “He can tell me that himself! Where does he live?”",
+        "“In that house over there.”",
+        "Jack goes to Bill, and soon we can hear everything.",
+        "“But Jack has already been here!” says Bill. “I gave him everything!”",
+        "“I’m Jack,” says Jack, “and I didn’t get anything. You just don’t want to give me any money!”",
+        "He’s very angry. Then he’s gone, and so is Bill’s horse.",
+        "And Bill’s money? The people in town get it.",
+        "“And you?” Mary asks me. “Don’t you want to stay here? There’s always work at my place.”"
+      ]
+    },
+    {
+      "id": "end_go",
+      "text": [
+        "„Bill hat mir geschrieben, es ist nur eine Frau“, sagt Jack. „Aber ihr seid ja so viele! Das ist mir zu viel Arbeit.“ Und dann ist er weg.",
+        "Jetzt haben die Leute keine Angst mehr. Sie gehen alle zusammen zu Bill. „Sie müssen auch gehen!“, sagen sie. „Sofort!“ Und Bill geht.",
+        "„Und Sie?“, fragt Mary mich. „Müssen Sie auch weiter?“",
+        "„Nein. Hier gibt es Wasser, und die Leute sind sehr nett.“"
+      ],
+      "english": [
+        "“Bill wrote to me that it’s only one woman,” says Jack. “But there are so many of you! That’s too much work for me.” And then he’s gone.",
+        "Now the people aren’t afraid anymore. They all go to Bill together. “You have to go too!” they say. “Right now!” And Bill goes.",
+        "“And you?” Mary asks me. “Do you have to go on too?”",
+        "“No. There’s water here, and the people are very nice.”"
+      ]
+    },
+    {
+      "id": "end_water",
+      "text": [
+        "„Ich auch?“, fragt Jack. „Und was wollt ihr dafür haben?“",
+        "„Nichts“, sagt Mary und bringt ihm Wasser. „Bei mir kann es jeder haben.“",
+        "Jetzt weiß Jack, wer Mary ist.",
+        "„Bill hat mir geschrieben, dass Sie das Wasser nur für sich haben wollen“, sagt er. „Aber das stimmt ja gar nicht. Ich mache viel für Geld. Aber das mache ich nicht.“",
+        "Dann ist er weg. Und jetzt haben die Leute auch keine Angst mehr vor Bill. Keiner spricht mehr mit ihm, und keiner arbeitet mehr für ihn."
+      ],
+      "english": [
+        "“Me too?” asks Jack. “And what do you want for it?”",
+        "“Nothing,” says Mary, and she brings him water. “Anybody can have it at my place.”",
+        "Now Jack knows who Mary is.",
+        "“Bill wrote to me that you want to have the water just for yourself,” he says. “But that’s not true at all. I do a lot of things for money. But I won’t do that.”",
+        "Then he’s gone. And now the people aren’t afraid of Bill anymore either. Nobody talks to him anymore, and nobody works for him anymore."
+      ]
+    },
+    {
+      "id": "end_hurt",
+      "text": [
+        "„Weg? Nein“, sagt Jack. „Ich will mein Geld. Zuerst müssen Sie mit mir kämpfen!“",
+        "Und dann geht es sehr schnell. Ich habe auch einen Revolver, aber ich bin viel zu langsam.",
+        "Viel später bin ich im Haus von Mary, und sie ist bei mir.",
+        "„Sie leben!“, sagt sie. „Alle haben Jacks Revolver gehört, und da sind die Leute endlich gekommen. So viele Leute, und Jack war allein! Jetzt ist er weg, und er kommt nicht wieder.“",
+        "Ich kann noch lange nicht weiter. Aber jeden Tag kommen mich Leute besuchen, und sie bringen mir etwas zu essen."
+      ],
+      "english": [
+        "“Away? No,” says Jack. “I want my money. You’ll have to fight me first!”",
+        "And then it all goes very fast. I have a revolver too, but I’m much too slow.",
+        "Much later I’m in Mary’s house, and she’s with me.",
+        "“You’re alive!” she says. “Everybody heard Jack’s revolver, and then the people finally came. So many people, and Jack was alone! Now he’s gone, and he isn’t coming back.”",
+        "It’ll be a long time before I can go on. But every day people come to visit me, and they bring me something to eat."
+      ]
+    },
+    {
+      "id": "end_house",
+      "text": [
+        "Jack geht rein, und ich kann draußen alles hören.",
+        "„Wo ist mein Geld?“, fragt Jack. „Bill hat gesagt, es ist hier.“",
+        "„Ich bin Bill!“",
+        "„Nein. Mit Bill habe ich gerade gesprochen. Er wartet draußen. Also, wo ist das Geld?“",
+        "Dann kommt Jack mit dem Geld wieder raus. „Bill, da ist ein Mann in Ihrem Haus“, sagt er zu mir, „und der ist völlig verrückt!“",
+        "Und dann ist er weg. Mary lebt, und Bill hat kein Geld mehr."
+      ],
+      "english": [
+        "Jack goes in, and I can hear everything from outside.",
+        "“Where’s my money?” asks Jack. “Bill said it’s here.”",
+        "“I’m Bill!”",
+        "“No. I just talked to Bill. He’s waiting outside. So, where’s the money?”",
+        "Then Jack comes out again with the money. “Bill, there’s a man in your house,” he says to me, “and he’s completely crazy!”",
+        "And then he’s gone. Mary is alive, and Bill has no money left."
+      ]
+    },
+    {
+      "id": "end_horse",
+      "text": [
+        "„Kein Geld?“, sagt Jack. „Dann will ich Ihr Pferd.“",
+        "Und schon ist er weg, mit meinem Pferd.",
+        "Bill wartet den ganzen Tag auf Jack. Aber Jack kommt nicht.",
+        "„Und was machen Sie jetzt, ohne Pferd?“, fragt Mary mich. „Sie können gern bleiben. Ich habe viel Platz, und ich brauche immer Hilfe.“",
+        "„Ja, gern.“ Ohne Pferd kann ich ja nicht weg. Und ich will auch gar nicht mehr weg."
+      ],
+      "english": [
+        "“No money?” says Jack. “Then I want your horse.”",
+        "And just like that, he’s gone, with my horse.",
+        "Bill waits for Jack all day. But Jack doesn’t come.",
+        "“And what will you do now, without a horse?” Mary asks me. “You’re welcome to stay here. I have a lot of room, and I always need help.”",
+        "“Yes, I’d love to.” Without a horse I can’t leave, after all. And I don’t want to leave anymore."
+      ]
+    },
+    {
+      "id": "end_leave",
+      "text": [
+        "„Ich verstehe“, sagt Mary. Sie gibt mir noch mehr Wasser für den Weg.",
+        "Draußen vor der Stadt sehe ich einen Mann. Er hat ein Pferd und einen Revolver.",
+        "„Wo wohnt hier Bill?“, fragt er. „Er hat Arbeit für mich.“",
+        "Ich weiß sofort: Das ist Jack. Aber ich gehe einfach weiter.",
+        "Viel später kommt ein Mann zu mir. Er war früher auch in der Stadt.",
+        "„Mary ist tot“, erzählt er mir. „Das Wasser gehört jetzt Bill, und er will sehr viel Geld dafür. Ich musste weg. Viele Leute sind schon weg.“"
+      ],
+      "english": [
+        "“I understand,” says Mary. She gives me more water for the road.",
+        "Outside the town I see a man. He has a horse and a revolver.",
+        "“Where does Bill live around here?” he asks. “He has work for me.”",
+        "I know at once: that’s Jack. But I just go on.",
+        "Much later a man comes up to me. He used to be in the town too.",
+        "“Mary is dead,” he tells me. “The water belongs to Bill now, and he wants a great deal of money for it. I had to leave. Many people have left already.”"
+      ]
+    }
+  ]
+}

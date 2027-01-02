@@ -1,0 +1,516 @@
+{
+  "language": "ita",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "Oggi sono Ines",
+  "title_english": "Today I'm Ines",
+  "genre": "family drama",
+  "names": [
+    "Ines",
+    "Rosa",
+    "Guido"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "nonna",
+        "mia nonna",
+        "nonno",
+        "mio nonno"
+      ],
+      "english": "grandma, grandpa"
+    },
+    {
+      "forms": [
+        "sorella",
+        "mia sorella",
+        "sua sorella"
+      ],
+      "english": "sister"
+    },
+    {
+      "forms": [
+        "ti perdono",
+        "mi perdoni",
+        "perdona",
+        "mi perdona"
+      ],
+      "english": "I forgive you"
+    },
+    {
+      "forms": [
+        "chiamo",
+        "chiamare"
+      ],
+      "english": "I call"
+    },
+    {
+      "forms": [
+        "ricorda"
+      ],
+      "english": "remembers"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Mia madre è al lavoro, e io sono a casa con nonna Rosa. A volte la nonna non sa chi sono.",
+        "«Nonna, vuoi qualcosa da mangiare?»",
+        "La nonna mi guarda. «Ines! Sei tu! Finalmente!»",
+        "Ma io non sono Ines. Ines è la sorella della nonna. Non è mai qui da noi, e non parla mai con la nonna. Io non so perché."
+      ],
+      "english": [
+        "My mother is at work, and I'm at home with Grandma Rosa. Sometimes Grandma doesn't know who I am.",
+        "“Grandma, do you want something to eat?”",
+        "Grandma looks at me. “Ines! It's you! At last!”",
+        "But I'm not Ines. Ines is Grandma's sister. She's never here at our house, and she never talks to Grandma. I don't know why."
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you're Ines.",
+          "answers": [
+            "Sì, sono Ines.",
+            "Sì, sono io.",
+            "Sì, Rosa, sono Ines."
+          ],
+          "to": "yes"
+        },
+        {
+          "english": "Tell her that you're not Ines.",
+          "answers": [
+            "No, non sono Ines.",
+            "Non sono Ines, nonna.",
+            "Io non sono Ines."
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "yes",
+      "text": [
+        "La nonna è felice, ma sembra avere anche paura.",
+        "«Ines, ti devo dire una cosa. Guido era il tuo ragazzo, ma io lo volevo per me. Così gli ho detto che eri con un altro ragazzo. E non era vero!»",
+        "Guido era mio nonno. Adesso è morto.",
+        "«Mi dispiace tanto» dice la nonna. «Mi perdoni?»"
+      ],
+      "english": [
+        "Grandma is happy, but she seems scared too.",
+        "“Ines, I have to tell you something. Guido was your boyfriend, but I wanted him for myself. So I told him that you were with another boy. And it wasn't true!”",
+        "Guido was my grandfather. He's dead now.",
+        "“I'm so sorry,” says Grandma. “Do you forgive me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you forgive her.",
+          "answers": [
+            "Sì, ti perdono.",
+            "Ti perdono.",
+            "Ti perdono, Rosa."
+          ],
+          "to": "forgive"
+        },
+        {
+          "english": "Tell her the truth: you're not Ines.",
+          "answers": [
+            "Non sono Ines, nonna.",
+            "Nonna, io non sono Ines.",
+            "La verità è che non sono Ines."
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "«Non sei Ines? E allora Ines dov'è?»",
+        "«Ines non è qui, nonna».",
+        "«Voglio parlare con lei. Ma forse lei non vuole parlare con me»."
+      ],
+      "english": [
+        "“You're not Ines? Then where's Ines?”",
+        "“Ines isn't here, Grandma.”",
+        "“I want to talk to her. But maybe she doesn't want to talk to me.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'll call Ines.",
+          "answers": [
+            "Chiamo Ines.",
+            "Adesso chiamo Ines.",
+            "Voglio chiamare Ines."
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Tell her tomorrow, not today.",
+          "answers": [
+            "Domani, nonna.",
+            "Non oggi, nonna.",
+            "Oggi no, domani."
+          ],
+          "to": "later"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "«No? E allora dov'è Ines? Le devo dire una cosa»."
+      ],
+      "english": [
+        "“No? Then where's Ines? I have to tell her something.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her what she has to tell Ines.",
+          "answers": [
+            "Che cosa le devi dire?",
+            "Cosa le devi dire?",
+            "Che cosa devi dire a Ines?"
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Ask her if she wants to call Ines.",
+          "answers": [
+            "Vuoi chiamare Ines?",
+            "La vuoi chiamare?"
+          ],
+          "to": "afraid"
+        }
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "«Guido era il suo ragazzo, ma io lo volevo per me. Così gli ho detto che Ines era con un altro ragazzo. E non era vero!»",
+        "Guido era mio nonno. Adesso è morto.",
+        "«Voglio dire a Ines che mi dispiace. Ma forse lei non mi perdona»."
+      ],
+      "english": [
+        "“Guido was her boyfriend, but I wanted him for myself. So I told him that Ines was with another boy. And it wasn't true!”",
+        "Guido was my grandfather. He's dead now.",
+        "“I want to tell Ines that I'm sorry. But maybe she won't forgive me.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'll call Ines.",
+          "answers": [
+            "Chiamo Ines.",
+            "Adesso chiamo Ines.",
+            "Voglio chiamare Ines."
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Tell her tomorrow, not today.",
+          "answers": [
+            "Domani, nonna.",
+            "Non oggi, nonna.",
+            "Oggi no, domani."
+          ],
+          "to": "later"
+        }
+      ]
+    },
+    {
+      "id": "afraid",
+      "text": [
+        "«Sì. Ma ho paura! Guido era il suo ragazzo, e io lo volevo per me. Così gli ho detto che Ines era con un altro ragazzo. E non era vero!»",
+        "Guido era mio nonno. Adesso è morto.",
+        "«Forse Ines non mi perdona» dice la nonna."
+      ],
+      "english": [
+        "“Yes. But I'm afraid! Guido was her boyfriend, and I wanted him for myself. So I told him that Ines was with another boy. And it wasn't true!”",
+        "Guido was my grandfather. He's dead now.",
+        "“Maybe Ines won't forgive me,” says Grandma."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'll call Ines.",
+          "answers": [
+            "Chiamo Ines.",
+            "Adesso chiamo Ines.",
+            "Voglio chiamare Ines."
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Tell her tomorrow, not today.",
+          "answers": [
+            "Domani, nonna.",
+            "Non oggi, nonna.",
+            "Oggi no, domani."
+          ],
+          "to": "later"
+        }
+      ]
+    },
+    {
+      "id": "later",
+      "text": [
+        "«Domani? E se domani non so più chi è Ines?»"
+      ],
+      "english": [
+        "“Tomorrow? And what if tomorrow I don't know who Ines is any more?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'll call Ines now.",
+          "answers": [
+            "Va bene, chiamo Ines.",
+            "Chiamo Ines adesso.",
+            "Adesso chiamo Ines.",
+            "Chiamo Ines."
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Tell her not today.",
+          "answers": [
+            "Non oggi.",
+            "Non oggi, nonna.",
+            "Oggi no.",
+            "Oggi no, nonna."
+          ],
+          "to": "end_late"
+        }
+      ]
+    },
+    {
+      "id": "forgive",
+      "text": [
+        "La nonna adesso è felice, e vuole mangiare qualcosa.",
+        "Più tardi mia madre è di nuovo a casa. Adesso anche lei sa di Guido e di Ines.",
+        "«La nonna è felice, grazie a te» mi dice. «Ma domani non se lo ricorda più. È con Ines che deve parlare. La vuoi chiamare?»"
+      ],
+      "english": [
+        "Now Grandma is happy, and she wants to eat something.",
+        "Later my mother is home again. Now she knows about Guido and Ines too.",
+        "“Grandma is happy, thanks to you,” she says to me. “But tomorrow she won't remember it any more. It's Ines she has to talk to. Do you want to call her?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you'll call Ines.",
+          "answers": [
+            "Sì, chiamo Ines.",
+            "Sì, la voglio chiamare.",
+            "Chiamo Ines."
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Tell her no: now Grandma is happy.",
+          "answers": [
+            "No, adesso la nonna è felice.",
+            "No. La nonna è felice adesso.",
+            "No, la nonna è felice così."
+          ],
+          "to": "again"
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "text": [
+        "Il giorno dopo, la nonna mi guarda di nuovo.",
+        "«Ines! Sei tu! Ti devo dire una cosa su Guido. Mi dispiace tanto. Mi perdoni?»",
+        "Di ieri non sa più niente."
+      ],
+      "english": [
+        "The next day, Grandma looks at me again.",
+        "“Ines! It's you! I have to tell you something about Guido. I'm so sorry. Do you forgive me?”",
+        "She doesn't know anything about yesterday any more."
+      ],
+      "choices": [
+        {
+          "english": "Tell her again that you forgive her.",
+          "answers": [
+            "Ti perdono.",
+            "Sì, ti perdono.",
+            "Ti perdono, Rosa."
+          ],
+          "to": "end_every"
+        },
+        {
+          "english": "Tell her that you're not Ines, but you'll call her.",
+          "answers": [
+            "Non sono Ines, ma adesso la chiamo.",
+            "Io non sono Ines, ma la chiamo.",
+            "Non sono Ines, ma chiamo Ines."
+          ],
+          "to": "call"
+        }
+      ]
+    },
+    {
+      "id": "call",
+      "text": [
+        "Chiamo Ines.",
+        "«Sì? Chi è?»",
+        "«Ines? Rosa è mia nonna».",
+        "«Rosa? Mia sorella? È successo qualcosa?»",
+        "«No. Ma a volte pensa che io sia lei. E mi ha parlato di Guido»."
+      ],
+      "english": [
+        "I call Ines.",
+        "“Yes? Who is it?”",
+        "“Ines? Rosa is my grandma.”",
+        "“Rosa? My sister? Has something happened?”",
+        "“No. But sometimes she thinks I'm you. And she has talked to me about Guido.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if she forgives Rosa.",
+          "answers": [
+            "Perdona mia nonna?",
+            "Lei perdona Rosa?",
+            "Perdona Rosa?"
+          ],
+          "to": "sorry"
+        },
+        {
+          "english": "Ask her if she wants to talk to Rosa.",
+          "answers": [
+            "Vuole parlare con Rosa?",
+            "Vuole parlare con mia nonna?"
+          ],
+          "to": "talk"
+        }
+      ]
+    },
+    {
+      "id": "sorry",
+      "text": [
+        "«Per Guido? So che cosa ha fatto Rosa: un giorno Guido mi ha detto tutto. Ma adesso lui è morto, e io ho solo Rosa».",
+        "«Allora perché non parla mai con Rosa?»",
+        "«Perché non mi ha chiamato nemmeno per dire “mi dispiace”».",
+        "«Adesso lo vuole dire»."
+      ],
+      "english": [
+        "“About Guido? I know what Rosa did: one day Guido told me everything. But he's dead now, and I only have Rosa.”",
+        "“Then why do you never talk to Rosa?”",
+        "“Because she didn't even call me to say ‘I'm sorry’.”",
+        "“Now she wants to say it.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if she can come here.",
+          "answers": [
+            "Può venire qui?",
+            "Può venire qui da noi?",
+            "Può venire da noi?"
+          ],
+          "to": "end_visit"
+        },
+        {
+          "english": "Tell her that she can talk to Rosa now.",
+          "answers": [
+            "Può parlare con Rosa adesso.",
+            "Può parlare con lei adesso.",
+            "Adesso può parlare con Rosa."
+          ],
+          "to": "end_phone"
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "«Non lo so. So che cosa ha fatto Rosa: un giorno Guido mi ha detto tutto. E non mi ha chiamato nemmeno per dire “mi dispiace”».",
+        "«Adesso lo vuole dire».",
+        "«Davvero? Finalmente! Guido è morto, e io ho bisogno di mia sorella»."
+      ],
+      "english": [
+        "“I don't know. I know what Rosa did: one day Guido told me everything. And she didn't even call me to say ‘I'm sorry’.”",
+        "“Now she wants to say it.”",
+        "“Really? At last! Guido is dead, and I need my sister.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if she can come here.",
+          "answers": [
+            "Può venire qui?",
+            "Può venire qui da noi?",
+            "Può venire da noi?"
+          ],
+          "to": "end_visit"
+        },
+        {
+          "english": "Tell her that she can talk to Rosa now.",
+          "answers": [
+            "Può parlare con Rosa adesso.",
+            "Può parlare con lei adesso.",
+            "Adesso può parlare con Rosa."
+          ],
+          "to": "end_phone"
+        }
+      ]
+    },
+    {
+      "id": "end_visit",
+      "text": [
+        "Il giorno dopo, Ines è qui da noi.",
+        "La nonna guarda me, poi guarda lei. «Due Ines?»",
+        "«No, Rosa. Ines sono io».",
+        "«Mi dispiace per quello che ho detto a Guido» dice la nonna. «Mi perdoni?»",
+        "«Sì, Rosa. Ti perdono».",
+        "E la nonna la guarda, felice. Oggi sa chi è Ines."
+      ],
+      "english": [
+        "The next day, Ines is here at our house.",
+        "Grandma looks at me, then she looks at her. “Two Ineses?”",
+        "“No, Rosa. I'm Ines.”",
+        "“I'm sorry for what I told Guido,” says Grandma. “Do you forgive me?”",
+        "“Yes, Rosa. I forgive you.”",
+        "And Grandma looks at her, happy. Today she knows who Ines is."
+      ]
+    },
+    {
+      "id": "end_phone",
+      "text": [
+        "«Ines? Sono Rosa. Mi dispiace per quello che ho detto a Guido. Mi perdoni?»",
+        "«Sì, Rosa. Ti perdono» dice Ines.",
+        "La nonna è molto felice. Parla e parla, e Ines parla più di lei.",
+        "Domani forse la nonna non se lo ricorda più. Ma Ines ha detto che vuole chiamare ogni giorno."
+      ],
+      "english": [
+        "“Ines? It's Rosa. I'm sorry for what I told Guido. Do you forgive me?”",
+        "“Yes, Rosa. I forgive you,” says Ines.",
+        "Grandma is very happy. She talks and talks, and Ines talks more than she does.",
+        "Tomorrow maybe Grandma won't remember it any more. But Ines said that she wants to call every day."
+      ]
+    },
+    {
+      "id": "end_every",
+      "text": [
+        "Adesso è così ogni giorno. «Ines, mi perdoni?» «Sì, Rosa, ti perdono».",
+        "La nonna è felice, e io le voglio bene.",
+        "Ma Ines, la sorella di Rosa, non è qui. E nessuno le ha detto che Rosa vuole parlare con lei."
+      ],
+      "english": [
+        "It's like this every day now. “Ines, do you forgive me?” “Yes, Rosa, I forgive you.”",
+        "Grandma is happy, and I love her.",
+        "But Ines, Rosa's sister, isn't here. And nobody has told her that Rosa wants to talk to her."
+      ]
+    },
+    {
+      "id": "end_late",
+      "text": [
+        "Il giorno dopo la nonna è a letto, e non parla di Ines.",
+        "«Nonna, vuoi chiamare Ines?»",
+        "«Ines? Chi è Ines?»",
+        "Ieri voleva parlare con sua sorella. Oggi non sa più chi è."
+      ],
+      "english": [
+        "The next day Grandma is in bed, and she doesn't talk about Ines.",
+        "“Grandma, do you want to call Ines?”",
+        "“Ines? Who's Ines?”",
+        "Yesterday she wanted to talk to her sister. Today she no longer knows who she is."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,533 @@
+{
+  "language": "hin",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "खोई हुई चीज़ें",
+  "title_english": "Lost Things",
+  "genre": "fantasy",
+  "names": [
+    "हकीम"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "खो",
+        "खोई"
+      ],
+      "english": "lost"
+    },
+    {
+      "forms": [
+        "डिब्बा",
+        "डिब्बे"
+      ],
+      "english": "small box"
+    },
+    {
+      "forms": [
+        "नियम"
+      ],
+      "english": "rule"
+    },
+    {
+      "forms": [
+        "घड़ी"
+      ],
+      "english": "watch"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "पापा अब नहीं रहे। दीदी ने मुझे उनकी घड़ी दी थी, लेकिन कल वह मुझसे खो गई।",
+        "आज मैंने पूरे शहर में देखा, लेकिन घड़ी कहीं नहीं मिली। फिर अचानक मेरे सामने एक अजीब दुकान थी। उसका नाम था ‘खोई हुई चीज़ें’।",
+        "अंदर किताबें, जूते, कपड़े, गेंद, साइकिल, सब कुछ था। और वहाँ एक आदमी था।",
+        "“आइए,” उन्होंने कहा। “मेरा नाम हकीम है, और यह मेरी दुकान है। आपकी घड़ी यहीं है।”",
+        "और सच में, पापा की घड़ी उनके हाथ में थी!"
+      ],
+      "english": [
+        "Papa is no longer alive. My big sister had given me his watch, but yesterday I lost it.",
+        "Today I looked all over the city, but the watch was nowhere to be found. Then suddenly there was a strange shop in front of me. Its name was “Lost Things.”",
+        "Inside there were books, shoes, clothes, balls, bicycles, everything. And there was a man.",
+        "“Come in,” he said. “My name is Hakim, and this is my shop. Your watch is right here.”",
+        "And really, Papa's watch was in his hand!"
+      ],
+      "choices": [
+        {
+          "english": "Ask how he comes to have it.",
+          "answers": [
+            "घड़ी आपके पास कैसे आई?",
+            "यह घड़ी आपके पास कैसे?"
+          ],
+          "to": "how"
+        },
+        {
+          "english": "Ask how much it costs.",
+          "answers": [
+            "कितने पैसे?",
+            "घड़ी के लिए कितने पैसे चाहिए?"
+          ],
+          "to": "price"
+        }
+      ]
+    },
+    {
+      "id": "how",
+      "text": [
+        "“लोग कुछ खो देते हैं, और फिर वह यहाँ आ जाता है,” हकीम जी ने कहा। “कैसे? यह तो मुझे भी नहीं पता।”",
+        "उनके पीछे बहुत सारे डिब्बे थे। हर डिब्बे पर एक नाम था।",
+        "“हर डिब्बे में कुछ अलग है,” उन्होंने कहा। “एक में किसी की नींद है, एक में किसी की हिम्मत, और एक में किसी का सपना। लोग यह सब भी खो देते हैं।”",
+        "फिर उन्होंने एक डिब्बा मेरे सामने रख दिया। उस पर मेरा नाम था! “इसमें आपके पापा की आवाज़ है,” हकीम जी ने कहा।"
+      ],
+      "english": [
+        "“People lose something, and then it comes here,” said Hakim ji. “How? Even I don't know that.”",
+        "Behind him were a lot of small boxes. There was a name on every box.",
+        "“There's something different in every box,” he said. “In one is somebody's sleep, in one somebody's courage, and in one somebody's dream. People lose all of that too.”",
+        "Then he put one box in front of me. My name was on it! “In this is your papa's voice,” said Hakim ji."
+      ],
+      "choices": [
+        {
+          "english": "Say you want both things.",
+          "answers": [
+            "मुझे दोनों चाहिए।",
+            "मुझे घड़ी और डिब्बा, दोनों चाहिए।"
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Say you don't believe him.",
+          "answers": [
+            "यह सच नहीं है।",
+            "यह झूठ है।"
+          ],
+          "to": "doubt"
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "“नहीं, इस दुकान का एक नियम है,” हकीम जी ने कहा। “एक इंसान यहाँ से सिर्फ़ एक चीज़ ले सकता है। और यहाँ कोई दोबारा नहीं आ सकता।”",
+        "“तो मुझे घड़ी दे दीजिए,” मैंने कहा। “पापा की आवाज़ तो मुझे याद है।”",
+        "“सच में?” उन्होंने पूछा।",
+        "मैंने बहुत कोशिश की। मुझे पापा के हाथ याद थे, उनके कपड़े याद थे। लेकिन उनकी आवाज़ मुझे याद नहीं थी!",
+        "“सब लोग कुछ न कुछ खो देते हैं,” हकीम जी ने कहा। “मैंने भी कुछ खो दिया है।” मेज़ पर एक चिट्ठी थी। उन्होंने उसे देखा।"
+      ],
+      "english": [
+        "“No, this shop has a rule,” said Hakim ji. “One person can take only one thing from here. And nobody can come here a second time.”",
+        "“Then give me the watch,” I said. “I remember Papa's voice.”",
+        "“Really?” he asked.",
+        "I tried very hard. I remembered Papa's hands, I remembered his clothes. But I didn't remember his voice!",
+        "“Everybody loses something or other,” said Hakim ji. “I've lost something too.” There was a letter on the table. He looked at it."
+      ],
+      "choices": [
+        {
+          "english": "Choose the watch.",
+          "answers": [
+            "मुझे घड़ी चाहिए।",
+            "मुझे पापा की घड़ी चाहिए।"
+          ],
+          "to": "watch"
+        },
+        {
+          "english": "Choose the box.",
+          "answers": [
+            "मुझे डिब्बा चाहिए।",
+            "मुझे यह डिब्बा चाहिए।"
+          ],
+          "to": "box"
+        },
+        {
+          "english": "Ask him what he has lost.",
+          "answers": [
+            "आपका क्या खो गया?",
+            "आपने क्या खो दिया है?"
+          ],
+          "to": "hakim"
+        }
+      ]
+    },
+    {
+      "id": "doubt",
+      "text": [
+        "“आपको अपने पापा की आवाज़ याद है?” हकीम जी ने पूछा।",
+        "मैंने बहुत कोशिश की। मुझे पापा के हाथ याद थे, उनके कपड़े याद थे। लेकिन उनकी आवाज़ मुझे याद नहीं थी!",
+        "“उनकी आवाज़ इस डिब्बे में है,” हकीम जी ने कहा। “घड़ी और डिब्बा, दोनों आपके हैं। लेकिन इस दुकान का नियम यह है: एक इंसान यहाँ से सिर्फ़ एक चीज़ ले सकता है। और यहाँ कोई दोबारा नहीं आ सकता।”",
+        "“सब लोग कुछ न कुछ खो देते हैं,” हकीम जी ने कहा। “मैंने भी कुछ खो दिया है।” मेज़ पर एक चिट्ठी थी। उन्होंने उसे देखा।"
+      ],
+      "english": [
+        "“Do you remember your papa's voice?” asked Hakim ji.",
+        "I tried very hard. I remembered Papa's hands, I remembered his clothes. But I didn't remember his voice!",
+        "“His voice is in this box,” said Hakim ji. “The watch and the box are both yours. But this shop's rule is this: one person can take only one thing from here. And nobody can come here a second time.”",
+        "“Everybody loses something or other,” said Hakim ji. “I've lost something too.” There was a letter on the table. He looked at it."
+      ],
+      "choices": [
+        {
+          "english": "Choose the watch.",
+          "answers": [
+            "मुझे घड़ी चाहिए।",
+            "मुझे पापा की घड़ी चाहिए।"
+          ],
+          "to": "watch"
+        },
+        {
+          "english": "Choose the box.",
+          "answers": [
+            "मुझे डिब्बा चाहिए।",
+            "मुझे यह डिब्बा चाहिए।"
+          ],
+          "to": "box"
+        },
+        {
+          "english": "Ask him what he has lost.",
+          "answers": [
+            "आपका क्या खो गया?",
+            "आपने क्या खो दिया है?"
+          ],
+          "to": "hakim"
+        }
+      ]
+    },
+    {
+      "id": "price",
+      "text": [
+        "“मुझे पैसे नहीं चाहिए,” हकीम जी ने कहा। “लेकिन इस दुकान का एक नियम है। एक इंसान यहाँ से सिर्फ़ एक चीज़ ले सकता है। और यहाँ कोई दोबारा नहीं आ सकता।”",
+        "“ठीक है,” मैंने कहा। “मुझे एक ही चीज़ चाहिए।”",
+        "“एक मिनट, आपकी एक और चीज़ यहाँ है,” उन्होंने कहा।",
+        "उनके हाथ में एक डिब्बा था, और उस पर मेरा नाम था!"
+      ],
+      "english": [
+        "“I don't want money,” said Hakim ji. “But this shop has a rule. One person can take only one thing from here. And nobody can come here a second time.”",
+        "“All right,” I said. “I only want one thing.”",
+        "“One minute, there's one more thing of yours here,” he said.",
+        "In his hand was a small box, and my name was on it!"
+      ],
+      "choices": [
+        {
+          "english": "Ask what's in the box.",
+          "answers": [
+            "इसमें क्या है?",
+            "डिब्बे में क्या है?"
+          ],
+          "to": "what"
+        },
+        {
+          "english": "Say that you've lost only the watch.",
+          "answers": [
+            "मेरी सिर्फ़ घड़ी खो गई है।",
+            "नहीं, सिर्फ़ मेरी घड़ी खो गई थी।"
+          ],
+          "to": "only"
+        }
+      ]
+    },
+    {
+      "id": "what",
+      "text": [
+        "“आपके पापा की आवाज़,” हकीम जी ने कहा। “लोग कुछ खो देते हैं, और फिर वह यहाँ आ जाता है। घड़ी या किताबें ही नहीं। किसी की नींद, किसी की हिम्मत, किसी का सपना, सब कुछ।”",
+        "“लेकिन पापा की आवाज़ तो मुझे याद है!” मैंने कहा।",
+        "“सच में?” उन्होंने पूछा।",
+        "मैंने बहुत कोशिश की। मुझे पापा के हाथ याद थे, उनके कपड़े याद थे। लेकिन उनकी आवाज़ मुझे याद नहीं थी!",
+        "“सब लोग कुछ न कुछ खो देते हैं,” हकीम जी ने कहा। “मैंने भी कुछ खो दिया है।” मेज़ पर एक चिट्ठी थी। उन्होंने उसे देखा।"
+      ],
+      "english": [
+        "“Your papa's voice,” said Hakim ji. “People lose something, and then it comes here. Not only watches or books. Somebody's sleep, somebody's courage, somebody's dream, everything.”",
+        "“But I remember Papa's voice!” I said.",
+        "“Really?” he asked.",
+        "I tried very hard. I remembered Papa's hands, I remembered his clothes. But I didn't remember his voice!",
+        "“Everybody loses something or other,” said Hakim ji. “I've lost something too.” There was a letter on the table. He looked at it."
+      ],
+      "choices": [
+        {
+          "english": "Choose the watch.",
+          "answers": [
+            "मुझे घड़ी चाहिए।",
+            "मुझे पापा की घड़ी चाहिए।"
+          ],
+          "to": "watch"
+        },
+        {
+          "english": "Choose the box.",
+          "answers": [
+            "मुझे डिब्बा चाहिए।",
+            "मुझे यह डिब्बा चाहिए।"
+          ],
+          "to": "box"
+        },
+        {
+          "english": "Ask him what he has lost.",
+          "answers": [
+            "आपका क्या खो गया?",
+            "आपने क्या खो दिया है?"
+          ],
+          "to": "hakim"
+        }
+      ]
+    },
+    {
+      "id": "hakim",
+      "text": [
+        "“मेरी बेटी,” हकीम जी ने कहा। “बहुत साल पहले वह मुझसे नाराज़ होकर घर से चली गई। फिर एक दिन उसकी चिट्ठी आई। लेकिन मैं भी नाराज़ था, और मैंने चिट्ठी फेंक दी! अगले दिन वह चिट्ठी यहाँ, मेरी दुकान में थी।”",
+        "“और चिट्ठी में क्या है?” मैंने पूछा।",
+        "“पता नहीं। मैं इस दुकान का मालिक हूँ, और मालिक यहाँ से कुछ नहीं ले सकता। वह यहाँ कुछ खोल भी नहीं सकता। यह भी नियम है।”",
+        "लेकिन मुझे तो एक चीज़ मिल सकती थी। घड़ी, या पापा की आवाज़, या हकीम जी की चिट्ठी।"
+      ],
+      "english": [
+        "“My daughter,” said Hakim ji. “Many years ago she got angry with me and left home. Then one day a letter came from her. But I was angry too, and I threw the letter away! The next day that letter was here, in my shop.”",
+        "“And what's in the letter?” I asked.",
+        "“I don't know. I'm the owner of this shop, and the owner can't take anything from here. He can't even open anything here. That's a rule too.”",
+        "But I could have one thing. The watch, or Papa's voice, or Hakim ji's letter."
+      ],
+      "choices": [
+        {
+          "english": "Choose the letter, for him.",
+          "answers": [
+            "मुझे यह चाहिए, आपके लिए।",
+            "मुझे यह चाहिए, हकीम जी। यह आपके लिए है।"
+          ],
+          "to": "letter"
+        },
+        {
+          "english": "Choose the watch.",
+          "answers": [
+            "मुझे घड़ी चाहिए।",
+            "मुझे पापा की घड़ी चाहिए।"
+          ],
+          "to": "watch"
+        },
+        {
+          "english": "Choose the box.",
+          "answers": [
+            "मुझे डिब्बा चाहिए।",
+            "मुझे यह डिब्बा चाहिए।"
+          ],
+          "to": "box"
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "text": [
+        "“घड़ी? ठीक है,” हकीम जी ने कहा। “लेकिन इस डिब्बे में आपके पापा की आवाज़ है। और यहाँ कोई दोबारा नहीं आ सकता।”",
+        "मैंने घड़ी को देखा। मैंने इसे हमेशा पापा के हाथ में देखा था। फिर मैंने डिब्बे को देखा।",
+        "“तो, क्या चाहिए?” हकीम जी ने पूछा।"
+      ],
+      "english": [
+        "“The watch? All right,” said Hakim ji. “But in this box is your papa's voice. And nobody can come here a second time.”",
+        "I looked at the watch. I had always seen it on Papa's wrist. Then I looked at the box.",
+        "“So, what will it be?” asked Hakim ji."
+      ],
+      "choices": [
+        {
+          "english": "Stay with the watch.",
+          "answers": [
+            "मुझे घड़ी ही चाहिए।",
+            "हाँ, मुझे घड़ी चाहिए।"
+          ],
+          "to": "end_watch"
+        },
+        {
+          "english": "Take the box after all.",
+          "answers": [
+            "नहीं, मुझे डिब्बा चाहिए।",
+            "मुझे डिब्बा चाहिए।"
+          ],
+          "to": "box"
+        }
+      ]
+    },
+    {
+      "id": "box",
+      "text": [
+        "हकीम जी ने मुझे डिब्बा दे दिया। “ध्यान से,” उन्होंने कहा। “आवाज़ सिर्फ़ एक बार के लिए है। फिर डिब्बा खाली हो जाएगा।”",
+        "“शुक्रिया,” मैंने कहा, और बाहर आकर पीछे देखा। वहाँ कोई दुकान नहीं थी।",
+        "रात को घर में मैं और वह डिब्बा, बस हम दोनों थे। मुझे दीदी की याद आई। वे दूसरे शहर में हैं। शायद उन्हें भी पापा की आवाज़ याद नहीं है।"
+      ],
+      "english": [
+        "Hakim ji gave me the box. “Careful,” he said. “The voice is for one time only. Then the box will be empty.”",
+        "“Thank you,” I said, and once outside I looked back. There was no shop there.",
+        "At night at home it was just me and that box. I thought of my big sister. She's in another city. Maybe she doesn't remember Papa's voice either."
+      ],
+      "choices": [
+        {
+          "english": "Don't wait: see what's in it right now.",
+          "answers": [
+            "मुझे इसे अभी देखना है।",
+            "मुझे अभी देखना है।"
+          ],
+          "to": "end_voice"
+        },
+        {
+          "english": "Phone your sister.",
+          "answers": [
+            "मुझे दीदी को फ़ोन करना है।",
+            "हैलो, दीदी?"
+          ],
+          "to": "end_didi"
+        }
+      ]
+    },
+    {
+      "id": "letter",
+      "text": [
+        "मैंने चिट्ठी ली और हकीम जी को दे दी। “अब यह दुकान की नहीं, आपकी है,” मैंने कहा। अब मुझे घड़ी नहीं मिल सकती थी, और डिब्बा भी नहीं।",
+        "“यहाँ लिखा है, ‘पापा, अब मैं नाराज़ नहीं हूँ। मेरे घर आ जाइए,’” उन्होंने कहा। “और उसका पता भी है!”",
+        "अब वे बहुत खुश थे। लेकिन फिर वे परेशान हो गए।",
+        "“मैं अभी अपनी बेटी से मिलना चाहता हूँ,” उन्होंने कहा। “लेकिन इस दुकान का क्या होगा? मालिक के बिना दुकान नहीं चल सकती।”"
+      ],
+      "english": [
+        "I took the letter and gave it to Hakim ji. “Now it isn't the shop's, it's yours,” I said. Now I couldn't have the watch, and not the box either.",
+        "“It says here, ‘Papa, I'm not angry any more. Come to my home,’” he said. “And there's her address too!”",
+        "Now he was very happy. But then he became worried.",
+        "“I want to see my daughter right now,” he said. “But what will happen to this shop? The shop can't run without an owner.”"
+      ],
+      "choices": [
+        {
+          "english": "Offer to stay in the shop yourself.",
+          "answers": [
+            "मैं यहाँ हूँ ना!",
+            "मैं यहाँ हूँ। आपको जाना चाहिए।"
+          ],
+          "to": "end_owner"
+        },
+        {
+          "english": "Tell him he should close it.",
+          "answers": [
+            "आपको इसे बंद कर देना चाहिए।",
+            "इसे बंद कर देना चाहिए।"
+          ],
+          "to": "end_close"
+        }
+      ]
+    },
+    {
+      "id": "end_voice",
+      "text": [
+        "मैंने डिब्बा खोल दिया।",
+        "“बेटा, खाना खा लिया?” पापा ने पूछा।",
+        "बस इतना ही! पापा हर रात फ़ोन पर यही पूछा करते थे। और मेरा जवाब हमेशा एक ही था।",
+        "“हाँ, पापा,” मैंने कहा।",
+        "अब डिब्बा खाली है, और उस दुकान का रास्ता मुझे फिर कभी नहीं मिला। लेकिन वह आवाज़ अब कभी नहीं खो सकती। हर रात खाने के बाद मेरा जवाब वही होता है: “हाँ, पापा।”"
+      ],
+      "english": [
+        "I opened the box.",
+        "“Have you eaten, my child?” asked Papa.",
+        "That was all! Every night on the phone Papa used to ask exactly this. And my answer was always the same.",
+        "“Yes, Papa,” I said.",
+        "Now the box is empty, and I never found the way to that shop again. But that voice can never be lost now. Every night after dinner my answer is the same: “Yes, Papa.”"
+      ]
+    },
+    {
+      "id": "end_didi",
+      "text": [
+        "“दीदी, मेरे पास पापा की आवाज़ है,” मैंने कहा। “लेकिन सिर्फ़ एक बार के लिए। तुम मेरे घर आ जाओ।”",
+        "अगले दिन दीदी मेरे साथ थीं। हमने डिब्बा खोल दिया।",
+        "“बेटा, खाना खा लिया?” पापा ने पूछा।",
+        "“हाँ, पापा!” हम दोनों ने कहा। पापा हर रात फ़ोन पर यही पूछा करते थे, मुझसे भी और दीदी से भी।",
+        "फिर डिब्बा खाली हो गया। लेकिन उस रात हमने बहुत देर तक पापा के बारे में बात की। दीदी को वे बातें याद थीं जो मुझे याद नहीं थीं, और मुझे वे बातें जो दीदी को याद नहीं थीं।",
+        "अब हर रात दीदी का फ़ोन आता है। और उनका पहला सवाल हमेशा वही होता है: “खाना खा लिया?”"
+      ],
+      "english": [
+        "“Didi, I have Papa's voice,” I said. “But only for one time. Come to my home.”",
+        "The next day my sister was with me. We opened the box.",
+        "“Have you eaten, my child?” asked Papa.",
+        "“Yes, Papa!” we both said. Every night on the phone Papa used to ask exactly this, me and my sister too.",
+        "Then the box was empty. But that night we talked about Papa for a very long time. My sister remembered things that I didn't, and I remembered things that she didn't.",
+        "Now my sister phones every night. And her first question is always the same: “Have you eaten?”"
+      ]
+    },
+    {
+      "id": "end_watch",
+      "text": [
+        "बाहर आकर मैंने पीछे देखा। वहाँ कोई दुकान नहीं थी।",
+        "अब पापा की घड़ी हमेशा मेरे हाथ में होती है। लोग कहते हैं, “इतनी पुरानी घड़ी!” और फिर हम पापा के बारे में बात करते हैं।",
+        "लेकिन उनकी आवाज़ मुझे अब भी याद नहीं है। वह कहीं एक डिब्बे में है, और उस दुकान का रास्ता मुझे फिर कभी नहीं मिला।"
+      ],
+      "english": [
+        "Once outside, I looked back. There was no shop there.",
+        "Now Papa's watch is always on my wrist. People say, “Such an old watch!” And then we talk about Papa.",
+        "But I still don't remember his voice. It's in a box somewhere, and I never found the way to that shop again."
+      ]
+    },
+    {
+      "id": "end_owner",
+      "text": [
+        "हकीम जी अपनी बेटी के पास चले गए, और अब यह दुकान मेरी है।",
+        "पापा की घड़ी मेरे सामने मेज़ पर है, और वह डिब्बा भी। लेकिन अब मैं मालिक हूँ, और मालिक यहाँ से कुछ नहीं ले सकता। और डिब्बा भी बंद है।",
+        "कुछ दिन बाद हकीम जी की चिट्ठी आई: “मैं अपनी बेटी के साथ बहुत खुश हूँ। हम हर दिन बहुत बातें करते हैं। शुक्रिया!”",
+        "आज एक बच्ची दुकान में आई। “मेरी गेंद खो गई है,” उसने कहा।",
+        "“तुम्हारी गेंद यहीं है,” मैंने कहा, और वह बहुत खुश हो गई।",
+        "मैंने हकीम जी की मदद की थी। शायद एक दिन कोई मेरी भी मदद करेगा।"
+      ],
+      "english": [
+        "Hakim ji went to his daughter, and now this shop is mine.",
+        "Papa's watch is on the table in front of me, and that box too. But now I'm the owner, and the owner can't take anything from here. And the box stays closed.",
+        "A few days later a letter came from Hakim ji: “I'm very happy with my daughter. We talk a lot every day. Thank you!”",
+        "Today a little girl came into the shop. “My ball is lost,” she said.",
+        "“Your ball is right here,” I said, and she was very happy.",
+        "I helped Hakim ji. Maybe one day somebody will help me too."
+      ]
+    },
+    {
+      "id": "end_close",
+      "text": [
+        "“यह बात सही है,” हकीम जी ने कहा। “मैं इस चिट्ठी की वजह से ही यहाँ रुक गया था। अब मुझे इस दुकान की ज़रूरत नहीं है।”",
+        "हम दोनों बाहर आ गए, और उन्होंने दुकान बंद कर दी। फिर वे अपनी बेटी के पास चले गए। मैंने पीछे देखा, लेकिन वहाँ अब कोई दुकान नहीं थी।",
+        "अगले दिन सुबह पापा की घड़ी मेरी मेज़ पर थी! और घड़ी के साथ वह डिब्बा भी था।",
+        "टीवी पर एक आदमी कह रहा था, “पूरे शहर में लोगों को अपनी खोई हुई चीज़ें वापस मिल रही हैं! एक आदमी को अपनी पुरानी साइकिल मिल गई, और एक बच्चे को अपनी गेंद!”",
+        "मैंने तुरंत दीदी को फ़ोन किया। “जल्दी आओ, दीदी,” मैंने कहा। “मेरे पास पापा की आवाज़ है।”"
+      ],
+      "english": [
+        "“That's true,” said Hakim ji. “It was only because of this letter that I stayed here. Now I don't need this shop.”",
+        "We both came outside, and he closed the shop. Then he went to his daughter. I looked back, but now there was no shop there.",
+        "The next morning Papa's watch was on my table! And with the watch was that box too.",
+        "On TV a man was saying, “All over the city people are getting their lost things back! One man has found his old bicycle, and one child their ball!”",
+        "I phoned my big sister at once. “Come quickly, Didi,” I said. “I have Papa's voice.”"
+      ]
+    },
+    {
+      "id": "only",
+      "text": [
+        "“सिर्फ़ घड़ी? नहीं,” हकीम जी ने कहा। “लोग आवाज़ भी खो देते हैं। इस डिब्बे में आपके पापा की आवाज़ है।”",
+        "“लेकिन पापा की आवाज़ तो मुझे याद है!” मैंने कहा।",
+        "“सच में?” उन्होंने पूछा।",
+        "मैंने बहुत कोशिश की। मुझे पापा के हाथ याद थे, उनके कपड़े याद थे। लेकिन उनकी आवाज़ मुझे याद नहीं थी!",
+        "“सब लोग कुछ न कुछ खो देते हैं,” हकीम जी ने कहा। “मैंने भी कुछ खो दिया है।” मेज़ पर एक चिट्ठी थी। उन्होंने उसे देखा।"
+      ],
+      "english": [
+        "“Only the watch? No,” said Hakim ji. “People lose voices too. In this box is your papa's voice.”",
+        "“But I remember Papa's voice!” I said.",
+        "“Really?” he asked.",
+        "I tried very hard. I remembered Papa's hands, I remembered his clothes. But I didn't remember his voice!",
+        "“Everybody loses something or other,” said Hakim ji. “I've lost something too.” There was a letter on the table. He looked at it."
+      ],
+      "choices": [
+        {
+          "english": "Choose the watch.",
+          "answers": [
+            "मुझे घड़ी चाहिए।",
+            "मुझे पापा की घड़ी चाहिए।"
+          ],
+          "to": "watch"
+        },
+        {
+          "english": "Choose the box.",
+          "answers": [
+            "मुझे डिब्बा चाहिए।",
+            "मुझे यह डिब्बा चाहिए।"
+          ],
+          "to": "box"
+        },
+        {
+          "english": "Ask him what he has lost.",
+          "answers": [
+            "आपका क्या खो गया?",
+            "आपने क्या खो दिया है?"
+          ],
+          "to": "hakim"
+        }
+      ]
+    }
+  ]
+}

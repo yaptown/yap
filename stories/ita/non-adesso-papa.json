@@ -1,0 +1,492 @@
+{
+  "language": "ita",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "Non adesso, papà",
+  "title_english": "Not Now, Dad",
+  "genre": "mystery",
+  "names": [
+    "Bruno",
+    "Lampo"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "lavora"
+      ],
+      "english": "works"
+    },
+    {
+      "forms": [
+        "biglietto"
+      ],
+      "english": "note"
+    },
+    {
+      "forms": [
+        "storia"
+      ],
+      "english": "story"
+    },
+    {
+      "forms": [
+        "chiamo"
+      ],
+      "english": "I call"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "In casa siamo in tre: io, mio padre e Lampo, il cane. Mio fratello Bruno lavora a scuola, con i bambini.",
+        "Ieri papà voleva parlare con me.",
+        "«Ti devo dire una cosa».",
+        "«Non adesso, papà. Devo lavorare».",
+        "Oggi papà non è in casa, e nemmeno Lampo. Ma è molto presto, e a papà piace dormire.",
+        "Dove sono?"
+      ],
+      "english": [
+        "There are three of us at home: me, my father and Lampo, the dog. My brother Bruno works at a school, with the children.",
+        "Yesterday Dad wanted to talk to me.",
+        "“I have to tell you something.”",
+        "“Not now, Dad. I have to work.”",
+        "Today Dad isn't in the house, and neither is Lampo. But it's very early, and Dad likes to sleep.",
+        "Where are they?"
+      ],
+      "choices": [
+        {
+          "english": "Go and see if Dad has left something.",
+          "answers": [
+            "Vado a vedere se ha lasciato qualcosa.",
+            "Voglio vedere se ha lasciato qualcosa."
+          ],
+          "to": "note"
+        },
+        {
+          "english": "Call your brother.",
+          "answers": [
+            "Chiamo mio fratello.",
+            "Chiamo Bruno."
+          ],
+          "to": "bruno"
+        }
+      ]
+    },
+    {
+      "id": "note",
+      "text": [
+        "Papà ha lasciato un biglietto per me:",
+        "«Ho finito la mia storia! È la storia di Lampo. Oggi sono a scuola con Bruno, e la devo leggere a tutti i bambini. Ho paura. Vieni anche tu? Papà».",
+        "Papà ha scritto una storia? Ecco cosa mi voleva dire!",
+        "Tra un'ora devo essere al lavoro."
+      ],
+      "english": [
+        "Dad has left a note for me:",
+        "“I've finished my story! It's the story of Lampo. Today I'm at the school with Bruno, and I have to read it to all the children. I'm scared. Will you come too? Dad.”",
+        "Dad has written a story? So that's what he wanted to tell me!",
+        "In an hour I have to be at work."
+      ],
+      "choices": [
+        {
+          "english": "Go to the school.",
+          "answers": [
+            "Vado a scuola.",
+            "Voglio andare a scuola."
+          ],
+          "to": "school"
+        },
+        {
+          "english": "Go to work.",
+          "answers": [
+            "Vado al lavoro.",
+            "Devo andare al lavoro."
+          ],
+          "to": "work"
+        }
+      ]
+    },
+    {
+      "id": "bruno",
+      "text": [
+        "Chiamo Bruno a scuola.",
+        "«Bruno, papà non è in casa! E nemmeno Lampo!»",
+        "«Va tutto bene. Sono a scuola con me».",
+        "«A scuola? Perché?»",
+        "«Papà ha scritto una storia su Lampo, e oggi la vuole leggere a tutti i bambini. Non lo sai?»",
+        "«No».",
+        "«Ma ieri te lo voleva dire! Ha paura, e vuole che ci sia anche tu».",
+        "Tra un'ora devo essere al lavoro."
+      ],
+      "english": [
+        "I call Bruno at the school.",
+        "“Bruno, Dad isn't in the house! And neither is Lampo!”",
+        "“Everything's fine. They're at the school with me.”",
+        "“At the school? Why?”",
+        "“Dad has written a story about Lampo, and today he wants to read it to all the children. Don't you know?”",
+        "“No.”",
+        "“But he wanted to tell you yesterday! He's scared, and he wants you to be here too.”",
+        "In an hour I have to be at work."
+      ],
+      "choices": [
+        {
+          "english": "Ask him if Dad is already inside with the children.",
+          "answers": [
+            "Papà è già dentro?",
+            "Papà è già dentro con i bambini?",
+            "È già con i bambini?"
+          ],
+          "to": "time"
+        },
+        {
+          "english": "Ask him why Dad is scared.",
+          "answers": [
+            "Perché ha paura?",
+            "Perché papà ha paura?",
+            "Di che cosa ha paura?"
+          ],
+          "to": "scared"
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "text": [
+        "«No, non ancora. È qui fuori con Lampo. Deve leggere tra un'ora. Allora, vieni?»"
+      ],
+      "english": [
+        "“No, not yet. He's out here with Lampo. He has to read in an hour. So, are you coming?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you'll be there.",
+          "answers": [
+            "Sì, ci sarò.",
+            "Sì, sarò lì."
+          ],
+          "to": "school"
+        },
+        {
+          "english": "Tell him that you have to go to work.",
+          "answers": [
+            "Devo andare al lavoro.",
+            "Mi dispiace, devo andare al lavoro."
+          ],
+          "to": "work"
+        }
+      ]
+    },
+    {
+      "id": "scared",
+      "text": [
+        "«Non sa se la storia è bella. E ha bisogno di te. Allora, vieni?»"
+      ],
+      "english": [
+        "“He doesn't know if the story is good. And he needs you. So, are you coming?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you'll be there.",
+          "answers": [
+            "Sì, ci sarò.",
+            "Sì, sarò lì."
+          ],
+          "to": "school"
+        },
+        {
+          "english": "Tell him that you have to go to work.",
+          "answers": [
+            "Devo andare al lavoro.",
+            "Mi dispiace, devo andare al lavoro."
+          ],
+          "to": "work"
+        }
+      ]
+    },
+    {
+      "id": "school",
+      "text": [
+        "A scuola, papà è ancora fuori con Lampo. I bambini sono già dentro, con Bruno.",
+        "«Sei qui!» dice papà. «Ma non devi lavorare?»"
+      ],
+      "english": [
+        "At the school, Dad is still outside with Lampo. The children are already inside, with Bruno.",
+        "“You're here!” says Dad. “But don't you have to work?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that today you're here for him.",
+          "answers": [
+            "Oggi sono qui per te.",
+            "Oggi sono qui per te, papà."
+          ],
+          "to": "foryou"
+        },
+        {
+          "english": "Tell him you're sorry about yesterday.",
+          "answers": [
+            "Mi dispiace per ieri.",
+            "Mi dispiace per ieri, papà."
+          ],
+          "to": "sorry"
+        }
+      ]
+    },
+    {
+      "id": "foryou",
+      "text": [
+        "«Per me?» Papà sembra felice. Poi guarda la porta.",
+        "«Ma non posso farlo. E se la storia non piace a nessuno?»"
+      ],
+      "english": [
+        "“For me?” Dad seems happy. Then he looks at the door.",
+        "“But I can't do it. What if nobody likes the story?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he can do it.",
+          "answers": [
+            "Puoi farlo.",
+            "Puoi farlo, papà.",
+            "Lo puoi fare."
+          ],
+          "to": "end_dad"
+        },
+        {
+          "english": "Tell him that you'll do it together.",
+          "answers": [
+            "Lo facciamo insieme.",
+            "Possiamo farlo insieme."
+          ],
+          "to": "end_together"
+        }
+      ]
+    },
+    {
+      "id": "sorry",
+      "text": [
+        "«Va bene così. Adesso sei qui».",
+        "«E la storia?»",
+        "«È qui con me. Ma non posso farlo. E se non piace a nessuno?»"
+      ],
+      "english": [
+        "“It's all right. You're here now.”",
+        "“And the story?”",
+        "“I have it here. But I can't do it. What if nobody likes it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he can do it.",
+          "answers": [
+            "Puoi farlo.",
+            "Puoi farlo, papà.",
+            "Lo puoi fare."
+          ],
+          "to": "end_dad"
+        },
+        {
+          "english": "Tell him that you'll do it together.",
+          "answers": [
+            "Lo facciamo insieme.",
+            "Possiamo farlo insieme."
+          ],
+          "to": "end_together"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "text": [
+        "Sono al lavoro. C'è molto da fare, ma io penso solo a papà. Forse adesso è lì con tutti i bambini, e ha paura."
+      ],
+      "english": [
+        "I'm at work. There's a lot to do, but I only think of Dad. Maybe he's there now with all the children, and he's scared."
+      ],
+      "choices": [
+        {
+          "english": "Say that you have to leave.",
+          "answers": [
+            "Devo andare via.",
+            "Scusa, devo andare via.",
+            "Mi dispiace, devo andare via."
+          ],
+          "to": "late"
+        },
+        {
+          "english": "Stay at work.",
+          "answers": [
+            "Devo lavorare.",
+            "Non posso andare via."
+          ],
+          "to": "evening"
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "text": [
+        "A scuola, papà è già fuori con Lampo.",
+        "«Sono in ritardo?»",
+        "«Sì, ma va bene. Ho letto la storia a tutti, e adesso Lampo piace a tutti i bambini!»"
+      ],
+      "english": [
+        "At the school, Dad is already outside with Lampo.",
+        "“Am I late?”",
+        "“Yes, but it's all right. I read the story to everyone, and now all the children like Lampo!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he wants to read it to you too.",
+          "answers": [
+            "La vuoi leggere anche a me?",
+            "Mi vuoi leggere la storia?",
+            "Vuoi leggere la storia anche a me?"
+          ],
+          "to": "end_home"
+        },
+        {
+          "english": "Tell him that you still have to work today.",
+          "answers": [
+            "Oggi devo ancora lavorare.",
+            "Devo ancora lavorare.",
+            "Devo ancora lavorare oggi."
+          ],
+          "to": "end_no"
+        }
+      ]
+    },
+    {
+      "id": "evening",
+      "text": [
+        "Più tardi, a casa, papà è a letto con Lampo. Sembra triste.",
+        "«E la storia?»",
+        "«Piace a tutti, e la devo leggere anche domani. Ma tu oggi eri al lavoro»."
+      ],
+      "english": [
+        "Later, at home, Dad is in bed with Lampo. He looks sad.",
+        "“And the story?”",
+        "“Everyone likes it, and I have to read it tomorrow too. But you were at work today.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that tomorrow you want to go with him.",
+          "answers": [
+            "Domani voglio venire con te.",
+            "Domani voglio essere lì con te."
+          ],
+          "to": "end_next"
+        },
+        {
+          "english": "Ask him if he wants to read it to you too.",
+          "answers": [
+            "La vuoi leggere anche a me?",
+            "Mi vuoi leggere la storia?",
+            "Vuoi leggere la storia anche a me?"
+          ],
+          "to": "end_home"
+        },
+        {
+          "english": "Tell him that you still have to work.",
+          "answers": [
+            "Devo ancora lavorare.",
+            "Devo lavorare ancora."
+          ],
+          "to": "end_no"
+        }
+      ]
+    },
+    {
+      "id": "end_dad",
+      "text": [
+        "E papà va dentro.",
+        "Nella sua storia, Lampo vuole uscire con il suo amico. Ma il suo amico deve sempre lavorare, e dice: «Non adesso, Lampo».",
+        "L'amico di Lampo sono io.",
+        "Alla fine vuole uscire anche l'amico, e Lampo è molto felice. La storia piace a tutti i bambini, e a me più di tutti.",
+        "«Papà, andiamo a mangiare?»",
+        "«Adesso?»",
+        "«Sì, adesso»."
+      ],
+      "english": [
+        "And Dad goes inside.",
+        "In his story, Lampo wants to go out with his friend. But his friend always has to work, and says: “Not now, Lampo.”",
+        "I'm Lampo's friend.",
+        "In the end the friend wants to go out too, and Lampo is very happy. All the children like the story, and I like it most of all.",
+        "“Dad, shall we go and eat?”",
+        "“Now?”",
+        "“Yes, now.”"
+      ]
+    },
+    {
+      "id": "end_together",
+      "text": [
+        "Siamo tutti dentro. Nella storia, Lampo parla con il suo amico. Io devo leggere quello che dice Lampo, e papà quello che dice l'amico.",
+        "Papà non ha più paura.",
+        "«Ancora!» dice un bambino alla fine. «Ancora!»",
+        "«Domani?» dice Bruno.",
+        "Papà mi guarda. «E il lavoro?»",
+        "«Il lavoro può aspettare. Senza di me, chi fa Lampo?»"
+      ],
+      "english": [
+        "We're all inside. In the story, Lampo talks with his friend. I have to read what Lampo says, and Dad what the friend says.",
+        "Dad isn't scared any more.",
+        "“Again!” says a child at the end. “Again!”",
+        "“Tomorrow?” says Bruno.",
+        "Dad looks at me. “What about work?”",
+        "“Work can wait. Without me, who'll play Lampo?”"
+      ]
+    },
+    {
+      "id": "end_home",
+      "text": [
+        "Stasera non devo lavorare. Siamo tutti e tre insieme: io, papà e Lampo.",
+        "La storia di papà è molto bella.",
+        "«Ti piace davvero?»",
+        "«Sì, molto. E mi dispiace, papà. Devo sempre lavorare».",
+        "«Lo so. Ma stasera sei qui»."
+      ],
+      "english": [
+        "Tonight I don't have to work. All three of us are together: me, Dad and Lampo.",
+        "Dad's story is very good.",
+        "“Do you really like it?”",
+        "“Yes, a lot. And I'm sorry, Dad. I always have to work.”",
+        "“I know. But tonight you're here.”"
+      ]
+    },
+    {
+      "id": "end_next",
+      "text": [
+        "Oggi non vado al lavoro. Sono a scuola, tra papà e Lampo.",
+        "«Ho ancora paura» mi dice papà.",
+        "«Lo so. Ma non sei da solo».",
+        "Papà guarda i bambini, poi guarda me. Adesso non ha più paura. La sua storia è molto bella, e piace di nuovo a tutti.",
+        "«Grazie» mi dice papà, felice."
+      ],
+      "english": [
+        "Today I'm not going to work. I'm at the school, between Dad and Lampo.",
+        "“I'm still scared,” Dad tells me.",
+        "“I know. But you're not alone.”",
+        "Dad looks at the children, then he looks at me. Now he isn't scared any more. His story is very good, and everyone likes it again.",
+        "“Thank you,” Dad tells me, happy."
+      ]
+    },
+    {
+      "id": "end_no",
+      "text": [
+        "«Va bene» dice papà.",
+        "Il giorno dopo mi vuole parlare di nuovo.",
+        "«Non adesso, papà. Devo lavorare».",
+        "Un giorno Bruno mi dice: «Papà ha scritto di nuovo qualcosa su Lampo. Lo ha detto anche a te?»",
+        "No, a me no.",
+        "Adesso, quando ha qualcosa da dire, papà non lo dice più a me. Lo dice a Lampo."
+      ],
+      "english": [
+        "“All right,” says Dad.",
+        "The next day he wants to talk to me again.",
+        "“Not now, Dad. I have to work.”",
+        "One day Bruno says to me: “Dad has written something about Lampo again. Did he tell you too?”",
+        "No, not me.",
+        "Now, when he has something to say, Dad doesn't tell me any more. He tells Lampo."
+      ]
+    }
+  ]
+}

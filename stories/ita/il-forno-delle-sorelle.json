@@ -1,0 +1,521 @@
+{
+  "language": "ita",
+  "grams": 5000,
+  "choice_grams": 2500,
+  "title": "Il forno delle sorelle",
+  "title_english": "The Sisters' Bakery",
+  "genre": "two-hander",
+  "names": [
+    "Agnese",
+    "Teresa"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "forno"
+      ],
+      "english": "bakery"
+    },
+    {
+      "forms": [
+        "Pasqua"
+      ],
+      "english": "Easter"
+    },
+    {
+      "forms": [
+        "colombe"
+      ],
+      "english": "doves (Easter cakes in the shape of a bird)"
+    },
+    {
+      "forms": [
+        "bruciata"
+      ],
+      "english": "burnt"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Mia sorella Teresa e io abbiamo un forno. Era di nostro padre. Io faccio il pane di notte, e lei lo vende di giorno.",
+        "Tre anni fa, dopo la morte di papà, Teresa voleva vendere il forno. Io le ho detto: «Tu non sei più mia sorella». Da quel giorno non ci parliamo più. Se serve qualcosa, sul tavolo c'è un messaggio: «Più pane». «Non c'è più latte».",
+        "Domani è Pasqua. Alle sette tutto il paese verrà a prendere le nostre colombe. È la notte più importante dell'anno.",
+        "Ma all'una mi sono bruciata la mano. Mi fa molto male, e con una mano sola non riesco a lavorare. L'unica persona che mi può aiutare è Teresa."
+      ],
+      "english": [
+        "My sister Teresa and I have a bakery. It was our father's. I make the bread at night, and she sells it during the day.",
+        "Three years ago, after Dad's death, Teresa wanted to sell the bakery. I told her, “You're not my sister any more.” We haven't talked to each other since that day. If something's needed, there's a message on the table: “More bread.” “There's no milk left.”",
+        "Tomorrow is Easter. At seven the whole village will come to get our doves. It's the most important night of the year.",
+        "But at one o'clock I burnt my hand. It hurts a lot, and I can't work with just one hand. The only person who can help me is Teresa."
+      ],
+      "choices": [
+        {
+          "english": "Call Teresa.",
+          "answers": [
+            "Devo chiamare Teresa.",
+            "Voglio chiamare Teresa."
+          ],
+          "to": "telefono"
+        },
+        {
+          "english": "Say that you'll do it all by yourself.",
+          "answers": [
+            "Faccio tutto da sola.",
+            "Posso fare tutto da sola.",
+            "Faccio da sola."
+          ],
+          "to": "sola"
+        }
+      ]
+    },
+    {
+      "id": "telefono",
+      "text": [
+        "«Pronto?» dice Teresa. È la prima cosa che mi dice da tre anni.",
+        "«Sono Agnese».",
+        "«Agnese? È l'una di notte! Chi è morto?»",
+        "«Nessuno» dico."
+      ],
+      "english": [
+        "“Hello?” says Teresa. It's the first thing she's said to me in three years.",
+        "“It's Agnese.”",
+        "“Agnese? It's one in the morning! Who's died?”",
+        "“Nobody,” I say."
+      ],
+      "choices": [
+        {
+          "english": "Tell her about your hand.",
+          "answers": [
+            "Mi fa male la mano.",
+            "Mi sono bruciata la mano.",
+            "Mi fa molto male la mano."
+          ],
+          "to": "mano"
+        },
+        {
+          "english": "Tell her that you need her.",
+          "answers": [
+            "Ho bisogno di te.",
+            "Teresa, ho bisogno di te.",
+            "Ho bisogno di te, Teresa."
+          ],
+          "to": "bisogno"
+        }
+      ]
+    },
+    {
+      "id": "mano",
+      "text": [
+        "«È una cosa seria?»",
+        "«Sì. Non riesco a lavorare. E non ho ancora fatto le colombe».",
+        "«Arrivo» dice Teresa.",
+        "Dopo dieci minuti è qui. Ha le scarpe di suo marito, perché al buio non ha trovato le sue. Guarda la mano, poi guarda il tavolo.",
+        "«Ma io non so fare le colombe» dice. «Papà l'ha insegnato solo a te»."
+      ],
+      "english": [
+        "“Is it serious?”",
+        "“Yes. I can't work. And I haven't made the doves yet.”",
+        "“I'm coming,” says Teresa.",
+        "Ten minutes later she's here. She's wearing her husband's shoes, because in the dark she couldn't find her own. She looks at my hand, then she looks at the table.",
+        "“But I don't know how to make doves,” she says. “Dad only taught you.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'll tell her what to do.",
+          "answers": [
+            "Ti dico io che cosa fare.",
+            "Ti dico io cosa fare."
+          ],
+          "to": "lavoro"
+        },
+        {
+          "english": "Thank her.",
+          "answers": [
+            "Grazie, Teresa.",
+            "Grazie."
+          ],
+          "to": "venuta"
+        }
+      ]
+    },
+    {
+      "id": "bisogno",
+      "text": [
+        "Per un momento non la sento più.",
+        "«Di me?» dice alla fine. «Arrivo».",
+        "Dopo dieci minuti è qui. Ha le scarpe di suo marito, perché al buio non ha trovato le sue. Poi vede la mano.",
+        "«Ti sei bruciata! Perché non me l'hai detto al telefono?» Guarda il tavolo. «E le colombe? Io non le so fare. Papà l'ha insegnato solo a te»."
+      ],
+      "english": [
+        "For a moment I can't hear her any more.",
+        "“Me?” she says in the end. “I'm coming.”",
+        "Ten minutes later she's here. She's wearing her husband's shoes, because in the dark she couldn't find her own. Then she sees my hand.",
+        "“You've burnt yourself! Why didn't you tell me on the phone?” She looks at the table. “And the doves? I don't know how to make them. Dad only taught you.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'll tell her what to do.",
+          "answers": [
+            "Ti dico io che cosa fare.",
+            "Ti dico io cosa fare."
+          ],
+          "to": "lavoro"
+        },
+        {
+          "english": "Thank her.",
+          "answers": [
+            "Grazie, Teresa.",
+            "Grazie."
+          ],
+          "to": "venuta"
+        }
+      ]
+    },
+    {
+      "id": "sola",
+      "text": [
+        "Lavoro con una mano sola. Alle tre ho fatto solo dieci colombe, e non sono belle. Una sembra un pesce.",
+        "Me ne servono molte di più, e la mano mi fa sempre più male."
+      ],
+      "english": [
+        "I work with just one hand. By three I've made only ten doves, and they aren't pretty. One looks like a fish.",
+        "I need many more, and my hand hurts more and more."
+      ],
+      "choices": [
+        {
+          "english": "Call Teresa now.",
+          "answers": [
+            "Adesso devo chiamare Teresa.",
+            "Devo chiamare Teresa.",
+            "Voglio chiamare Teresa."
+          ],
+          "to": "tardi"
+        },
+        {
+          "english": "Give up and go to sleep.",
+          "answers": [
+            "Basta, vado a dormire.",
+            "Vado a dormire.",
+            "Voglio andare a dormire."
+          ],
+          "to": "chiuso"
+        }
+      ]
+    },
+    {
+      "id": "tardi",
+      "text": [
+        "«Mi sono bruciata la mano» dico a Teresa al telefono. «È successo all'una, e ho fatto solo dieci colombe».",
+        "«All'una? Ma sono le tre! Perché non mi hai chiamato prima?»",
+        "«Perché non ci parliamo».",
+        "«Arrivo» dice Teresa.",
+        "Dopo dieci minuti è qui. Guarda la mano, poi guarda le colombe. «Questa sembra un pesce» dice. «Ma io le colombe non le so fare. Papà l'ha insegnato solo a te»."
+      ],
+      "english": [
+        "“I've burnt my hand,” I tell Teresa on the phone. “It happened at one, and I've made only ten doves.”",
+        "“At one? But it's three! Why didn't you call me before?”",
+        "“Because we don't talk to each other.”",
+        "“I'm coming,” says Teresa.",
+        "Ten minutes later she's here. She looks at my hand, then she looks at the doves. “This one looks like a fish,” she says. “But I don't know how to make doves. Dad only taught you.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'll tell her what to do.",
+          "answers": [
+            "Ti dico io che cosa fare.",
+            "Ti dico io cosa fare."
+          ],
+          "to": "lavoro"
+        },
+        {
+          "english": "Thank her.",
+          "answers": [
+            "Grazie, Teresa.",
+            "Grazie."
+          ],
+          "to": "venuta"
+        }
+      ]
+    },
+    {
+      "id": "venuta",
+      "text": [
+        "«Tu non chiedi mai aiuto a nessuno» dice Teresa. «Ho capito che era una cosa seria. Forza, che cosa devo fare?»",
+        "Io parlo, e lei lavora. All'inizio è difficile, ma Teresa ascolta e fa tutto quello che dico.",
+        "Alle cinque il tavolo è pieno di colombe, e sono più belle di quelle che faccio io. Ma non abbiamo ancora finito."
+      ],
+      "english": [
+        "“You never ask anyone for help,” says Teresa. “I could tell it was something serious. Come on, what do I have to do?”",
+        "I talk, and she works. At first it's hard, but Teresa listens and does everything I say.",
+        "By five the table is full of doves, and they're prettier than the ones I make. But we haven't finished yet."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she's very good at it.",
+          "answers": [
+            "Sei molto brava.",
+            "Sei brava.",
+            "Teresa, sei molto brava."
+          ],
+          "to": "brava"
+        },
+        {
+          "english": "Ask her why she wanted to sell the bakery.",
+          "answers": [
+            "Perché volevi vendere il forno?",
+            "Teresa, perché volevi vendere il forno?"
+          ],
+          "to": "perche"
+        }
+      ]
+    },
+    {
+      "id": "lavoro",
+      "text": [
+        "«Va bene» dice Teresa. «Io sono pronta».",
+        "Io parlo, e lei lavora. «Più piano» le dico. «Adesso più forte. No, non così!»",
+        "«Vuoi farlo tu?» mi chiede lei. Allora non dico più niente.",
+        "Alle cinque il tavolo è pieno di colombe, e sono più belle di quelle che faccio io. Ma non abbiamo ancora finito."
+      ],
+      "english": [
+        "“All right,” says Teresa. “I'm ready.”",
+        "I talk, and she works. “More gently,” I tell her. “Harder now. No, not like that!”",
+        "“Do you want to do it?” she asks me. So I don't say anything else.",
+        "By five the table is full of doves, and they're prettier than the ones I make. But we haven't finished yet."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she's very good at it.",
+          "answers": [
+            "Sei molto brava.",
+            "Sei brava.",
+            "Teresa, sei molto brava."
+          ],
+          "to": "brava"
+        },
+        {
+          "english": "Ask her why she wanted to sell the bakery.",
+          "answers": [
+            "Perché volevi vendere il forno?",
+            "Teresa, perché volevi vendere il forno?"
+          ],
+          "to": "perche"
+        }
+      ]
+    },
+    {
+      "id": "brava",
+      "text": [
+        "«Papà diceva di no» dice Teresa. «Diceva che io ero brava con la gente, e che il pane non era per me. Io volevo imparare, ma lui ha insegnato tutto a te. Dopo la sua morte il forno mi sembrava solo tuo, e io volevo andare via. Per questo lo volevo vendere».",
+        "«Perché non me l'hai detto?»",
+        "«Perché tu mi hai detto che non ero più tua sorella»."
+      ],
+      "english": [
+        "“Dad said I wasn't,” says Teresa. “He said that I was good with people, and that bread wasn't for me. I wanted to learn, but he taught it all to you. After his death the bakery felt like only yours to me, and I wanted to leave. That's why I wanted to sell it.”",
+        "“Why didn't you tell me?”",
+        "“Because you told me I wasn't your sister any more.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you're sorry: you were wrong.",
+          "answers": [
+            "Mi dispiace, ho sbagliato.",
+            "Ho sbagliato, mi dispiace.",
+            "Scusa, ho sbagliato."
+          ],
+          "to": "pace"
+        },
+        {
+          "english": "Tell her that it's late and you have to work.",
+          "answers": [
+            "È tardi, dobbiamo lavorare.",
+            "Dobbiamo lavorare, è tardi.",
+            "È tardi. Dobbiamo lavorare."
+          ],
+          "to": "silenzio"
+        }
+      ]
+    },
+    {
+      "id": "perche",
+      "text": [
+        "«Perché mi sembrava solo tuo» dice Teresa. «Io volevo imparare a fare il pane, ma papà ha insegnato tutto a te. Diceva che io ero brava con la gente, e basta. E dopo la sua morte ho pensato: “Qui non c'è niente di mio”».",
+        "«Perché non me l'hai detto?»",
+        "«Perché tu mi hai detto che non ero più tua sorella»."
+      ],
+      "english": [
+        "“Because it felt like only yours to me,” says Teresa. “I wanted to learn to make bread, but Dad taught it all to you. He said that I was good with people, and that was it. And after his death I thought, ‘There's nothing of mine here.’”",
+        "“Why didn't you tell me?”",
+        "“Because you told me I wasn't your sister any more.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you're sorry: you were wrong.",
+          "answers": [
+            "Mi dispiace, ho sbagliato.",
+            "Ho sbagliato, mi dispiace.",
+            "Scusa, ho sbagliato."
+          ],
+          "to": "pace"
+        },
+        {
+          "english": "Tell her that it's late and you have to work.",
+          "answers": [
+            "È tardi, dobbiamo lavorare.",
+            "Dobbiamo lavorare, è tardi.",
+            "È tardi. Dobbiamo lavorare."
+          ],
+          "to": "silenzio"
+        }
+      ]
+    },
+    {
+      "id": "pace",
+      "text": [
+        "«Ho sbagliato» dico. «Tu sei mia sorella, e questo forno è anche tuo».",
+        "«Tre anni per dire due parole!» dice Teresa. Ma è contenta.",
+        "Alle sette tutto è pronto. Il paese è già alla porta, e Teresa vende le colombe che ha fatto lei. Alla fine ce ne sono ancora due, una per lei e una per me. Le mangiamo con il caffè.",
+        "«E adesso che cosa facciamo?» mi chiede."
+      ],
+      "english": [
+        "“I was wrong,” I say. “You're my sister, and this bakery is yours too.”",
+        "“Three years to say two words!” says Teresa. But she's happy.",
+        "At seven everything is ready. The village is already at the door, and Teresa sells the doves that she made herself. In the end there are two left, one for her and one for me. We eat them with our coffee.",
+        "“And what do we do now?” she asks me."
+      ],
+      "choices": [
+        {
+          "english": "Ask her if she wants to learn to make bread.",
+          "answers": [
+            "Vuoi imparare a fare il pane?",
+            "Ti va di imparare a fare il pane?",
+            "Teresa, vuoi imparare a fare il pane?"
+          ],
+          "to": "insegno"
+        },
+        {
+          "english": "Say that the two of you can sell the bakery, if she wants.",
+          "answers": [
+            "Se vuoi, possiamo vendere il forno.",
+            "Possiamo vendere il forno, se vuoi."
+          ],
+          "to": "vendere"
+        }
+      ]
+    },
+    {
+      "id": "silenzio",
+      "text": [
+        "«Va bene» dice Teresa. Non dice altro.",
+        "Alle sette tutto è pronto. Il paese è già alla porta. Teresa vende le colombe, e io vado a casa a dormire.",
+        "Due giorni dopo, al forno, c'è un messaggio sul tavolo: «Come va la mano?»",
+        "Anch'io ho un messaggio per Teresa: «Meglio, grazie».",
+        "Così non ci parliamo, come prima. Ma è la prima volta che un messaggio non parla di pane o di latte."
+      ],
+      "english": [
+        "“All right,” says Teresa. She doesn't say anything else.",
+        "At seven everything is ready. The village is already at the door. Teresa sells the doves, and I go home to sleep.",
+        "Two days later, at the bakery, there's a message on the table: “How's your hand?”",
+        "I have a message for Teresa too: “Better, thanks.”",
+        "So we don't talk to each other, just like before. But it's the first time that a message isn't about bread or milk."
+      ]
+    },
+    {
+      "id": "insegno",
+      "text": [
+        "«Certo!» dice Teresa. «Ma allora tu devi imparare a vendere».",
+        "Adesso una notte lavora lei, e una notte lavoro io. E un giorno vende lei e un giorno io.",
+        "Con la gente non sono brava. Ieri ho detto a una signora: «O compra qualcosa, o va a casa». Teresa non riusciva a smettere di ridere.",
+        "Il suo pane invece è molto buono. È più buono di quello di papà, e adesso Teresa lo sa."
+      ],
+      "english": [
+        "“Of course!” says Teresa. “But then you have to learn to sell.”",
+        "Now one night she works, and one night I work. And one day she sells, and one day I do.",
+        "I'm not good with people. Yesterday I said to a lady, “Either buy something or go home.” Teresa couldn't stop laughing.",
+        "Her bread, though, is very good. It's better than Dad's, and now Teresa knows it."
+      ]
+    },
+    {
+      "id": "vendere",
+      "text": [
+        "«Adesso?» dice Teresa. «Adesso che so fare le colombe? No, io voglio restare. E tu che cosa vuoi fare?»",
+        "Papà non me l'ha mai chiesto. Io lavoro di notte da quando ero una ragazza.",
+        "«Voglio dormire di notte» dico. «E voglio vedere il sole».",
+        "Per sei mesi abbiamo fatto il pane insieme, e Teresa ha imparato tutto. Adesso il forno è di Teresa, e io lavoro in biblioteca. Ogni mattina vado a comprare il pane da lei, e parliamo a lungo. La gente deve aspettare."
+      ],
+      "english": [
+        "“Now?” says Teresa. “Now that I can make doves? No, I want to stay. And what do you want to do?”",
+        "Dad never asked me that. I've been working at night since I was a girl.",
+        "“I want to sleep at night,” I say. “And I want to see the sun.”",
+        "For six months we made the bread together, and Teresa learned everything. Now the bakery is Teresa's, and I work at the library. Every morning I go and buy bread from her, and we talk for a long time. People have to wait."
+      ]
+    },
+    {
+      "id": "chiuso",
+      "text": [
+        "Sono troppo stanca per andare a casa. Vado a dormire qui al forno, con la testa sul tavolo.",
+        "Alle sei arriva Teresa. Vede la mano, e vede che ci sono solo dieci colombe.",
+        "«Agnese! Ti sei bruciata!» È la prima cosa che mi dice da tre anni. «Perché non mi hai chiamato?»"
+      ],
+      "english": [
+        "I'm too tired to go home. I go to sleep here at the bakery, with my head on the table.",
+        "At six Teresa arrives. She sees my hand, and she sees that there are only ten doves.",
+        "“Agnese! You've burnt yourself!” It's the first thing she's said to me in three years. “Why didn't you call me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you were afraid.",
+          "answers": [
+            "Avevo paura.",
+            "Perché avevo paura.",
+            "Ho avuto paura."
+          ],
+          "to": "pezzi"
+        },
+        {
+          "english": "Tell her that you didn't need her.",
+          "answers": [
+            "Non avevo bisogno di te.",
+            "Perché non avevo bisogno di te.",
+            "Io non avevo bisogno di te."
+          ],
+          "to": "muro"
+        }
+      ]
+    },
+    {
+      "id": "pezzi",
+      "text": [
+        "«Paura di me?» dice Teresa.",
+        "«Paura di un no».",
+        "«Per una cosa così non ti direi mai di no» dice lei. «Nemmeno se non ci parliamo».",
+        "Alle sette arriva tutto il paese. Le colombe sono solo dieci, ma c'è un pezzo piccolo per tutti, e nessuno deve pagare. «Io ho la testa del pesce!» dice un bambino, molto felice.",
+        "Poi Teresa mi porta in ospedale. Ci vuole un'ora, e parliamo tutto il tempo. Tre anni sono tanti."
+      ],
+      "english": [
+        "“Afraid of me?” says Teresa.",
+        "“Afraid of a no.”",
+        "“I'd never say no to you over something like this,” she says. “Not even if we aren't talking.”",
+        "At seven the whole village arrives. There are only ten doves, but there's a small piece for everyone, and nobody has to pay. “I've got the fish's head!” says a little boy, very happy.",
+        "Then Teresa takes me to the hospital. It takes an hour, and we talk the whole time. Three years is a long time."
+      ]
+    },
+    {
+      "id": "muro",
+      "text": [
+        "«Lo vedo» dice Teresa.",
+        "Alle sette arriva tutto il paese, ma ci sono solo dieci colombe. La gente è arrabbiata. Teresa parla con tutti e chiede scusa. Io sono lì, ma non dico niente.",
+        "Due giorni dopo, al forno, c'è un messaggio sul tavolo: «Voglio vendere la mia parte del forno. Non sono più tua sorella, l'hai detto tu».",
+        "Ho sbagliato, e adesso lo so. Vorrei parlare con Teresa, ma lei non risponde al telefono."
+      ],
+      "english": [
+        "“So I see,” says Teresa.",
+        "At seven the whole village arrives, but there are only ten doves. People are angry. Teresa talks to everyone and apologises. I'm there, but I don't say anything.",
+        "Two days later, at the bakery, there's a message on the table: “I want to sell my part of the bakery. I'm not your sister any more, you said so yourself.”",
+        "I was wrong, and now I know it. I'd like to talk to Teresa, but she doesn't answer the phone."
+      ]
+    }
+  ]
+}

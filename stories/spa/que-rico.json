@@ -1,0 +1,356 @@
+{
+  "language": "spa",
+  "grams": 400,
+  "choice_grams": 400,
+  "title": "¡Qué rico!",
+  "title_english": "How Tasty!",
+  "genre": "comedy",
+  "names": [
+    "Gloria"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "amiga"
+      ],
+      "english": "friend (a woman)"
+    },
+    {
+      "forms": [
+        "arroz"
+      ],
+      "english": "rice"
+    },
+    {
+      "forms": [
+        "comer",
+        "come",
+        "comes"
+      ],
+      "english": "to eat"
+    },
+    {
+      "forms": [
+        "rico"
+      ],
+      "english": "tasty"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Gloria es mi amiga. Hoy estoy en casa de Gloria, y hay arroz.",
+        "—¡Mira! Es como el arroz de mi mamá. ¡Y es para ti!",
+        "—¿Qué tiene el arroz?",
+        "—Un poco de todo. ¡Todo lo que había en casa!",
+        "—Gracias, Gloria. Voy a comer un poco.",
+        "Pero… ¿qué es esto? ¡No está nada rico! ¡No puedo comer esto!",
+        "—¿Te gusta?"
+      ],
+      "english": [
+        "Gloria is my friend. Today I'm at Gloria's house, and there's rice.",
+        "“Look! It's like my mother's rice. And it's for you!”",
+        "“What's in the rice?”",
+        "“A little of everything. Everything there was in the house!”",
+        "“Thank you, Gloria. I'm going to eat a little.”",
+        "But… what is this? It isn't tasty at all! I can't eat this!",
+        "“Do you like it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, it's very tasty.",
+          "answers": [
+            "Sí, está muy rico.",
+            "Sí, muy rico."
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell her no, you don't like it.",
+          "answers": [
+            "No, no me gusta."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Ask her what her mother's rice is like.",
+          "answers": [
+            "¿Cómo es el arroz de tu mamá?",
+            "¿Y cómo es el arroz de tu mamá?"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "—¡Muy rico! A todo el mundo le gusta.",
+        "—¿Y también tiene un poco de todo?",
+        "—Creo que sí… Pero no lo sé. ¿Y este arroz? ¿Te gusta o no?"
+      ],
+      "english": [
+        "“Very tasty! Everybody likes it.”",
+        "“And is there a little of everything in it too?”",
+        "“I think so… But I don't know. And this rice? Do you like it or not?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, it's very tasty.",
+          "answers": [
+            "Sí, está muy rico.",
+            "Sí, muy rico."
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Suggest that she eat a little.",
+          "answers": [
+            "¿Por qué no comes un poco?",
+            "¿Por qué no comes tú un poco?"
+          ],
+          "to": "taste"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "—¡Qué bien! ¡Pues hay más para ti!",
+        "Ahora tengo más arroz que antes. ¡Mucho más!",
+        "—¿Y ahora por qué no comes?"
+      ],
+      "english": [
+        "“Great! Well, there's more for you!”",
+        "Now I have more rice than before. Much more!",
+        "“So why aren't you eating now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want to eat at home, not here.",
+          "answers": [
+            "Quiero comer en casa, no aquí."
+          ],
+          "to": "away"
+        },
+        {
+          "english": "Tell her that the truth is that you don't like it.",
+          "answers": [
+            "La verdad es que no me gusta.",
+            "La verdad, no me gusta."
+          ],
+          "to": "late"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "—¿No? ¿No está rico?",
+        "—No. Lo siento mucho.",
+        "—¡Pero es como el arroz de mi mamá!"
+      ],
+      "english": [
+        "“No? Isn't it tasty?”",
+        "“No. I'm very sorry.”",
+        "“But it's like my mother's rice!”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest that she eat a little.",
+          "answers": [
+            "¿Por qué no comes un poco?",
+            "¿Por qué no comes tú un poco?"
+          ],
+          "to": "taste"
+        },
+        {
+          "english": "Ask her what her mother's rice is like.",
+          "answers": [
+            "¿Cómo es el arroz de tu mamá?",
+            "¿Y cómo es el arroz de tu mamá?"
+          ],
+          "to": "recipe"
+        }
+      ]
+    },
+    {
+      "id": "recipe",
+      "text": [
+        "—¡Muy rico! A todo el mundo le gusta.",
+        "—¿Y también tiene un poco de todo?",
+        "—Creo que sí… Pero no lo sé."
+      ],
+      "english": [
+        "“Very tasty! Everybody likes it.”",
+        "“And is there a little of everything in it too?”",
+        "“I think so… But I don't know.”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest that she eat a little.",
+          "answers": [
+            "¿Por qué no comes un poco?",
+            "¿Por qué no comes tú un poco?"
+          ],
+          "to": "taste"
+        },
+        {
+          "english": "Suggest going to her mother's house.",
+          "answers": [
+            "Vamos a casa de tu mamá.",
+            "Vamos a la casa de tu mamá."
+          ],
+          "to": "mother"
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "text": [
+        "—¿No? Entonces, ¿lo de antes no era verdad?",
+        "—No. Lo siento. Es que eres mi amiga.",
+        "—Pues, si soy tu amiga, siempre quiero la verdad.",
+        "—De acuerdo.",
+        "—Pero no sé qué pasa. ¡Es como el arroz de mi mamá!"
+      ],
+      "english": [
+        "“No? So what you said before wasn't true?”",
+        "“No. I'm sorry. It's just that you're my friend.”",
+        "“Well, if I'm your friend, I always want the truth.”",
+        "“All right.”",
+        "“But I don't know what's wrong. It's like my mother's rice!”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest that she eat a little.",
+          "answers": [
+            "¿Por qué no comes un poco?",
+            "¿Por qué no comes tú un poco?"
+          ],
+          "to": "taste"
+        },
+        {
+          "english": "Suggest going to her mother's house.",
+          "answers": [
+            "Vamos a casa de tu mamá.",
+            "Vamos a la casa de tu mamá."
+          ],
+          "to": "mother"
+        }
+      ]
+    },
+    {
+      "id": "taste",
+      "text": [
+        "—¿Yo? Está bien.",
+        "Gloria come un poco de arroz.",
+        "—¡No, no, no! ¿Qué es esto? ¡El arroz de mi mamá no es así!",
+        "—¿No?",
+        "—No. El de ella sí está rico. ¿Y ahora qué? Ya solo tengo arroz."
+      ],
+      "english": [
+        "“Me? All right.”",
+        "Gloria eats a little rice.",
+        "“No, no, no! What is this? My mother's rice isn't like this!”",
+        "“No?”",
+        "“No. Hers is tasty. And now what? Now rice is all I have.”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest making more rice.",
+          "answers": [
+            "Vamos a hacer más arroz."
+          ],
+          "to": "cook"
+        },
+        {
+          "english": "Suggest going to her mother's house.",
+          "answers": [
+            "Vamos a casa de tu mamá.",
+            "Vamos a la casa de tu mamá."
+          ],
+          "to": "mother"
+        }
+      ]
+    },
+    {
+      "id": "away",
+      "text": [
+        "—¿En casa? ¿Por qué no aquí?",
+        "—Porque es mucho arroz.",
+        "—Pero ¿te gusta o no te gusta? Quiero la verdad."
+      ],
+      "english": [
+        "“At home? Why not here?”",
+        "“Because it's a lot of rice.”",
+        "“But do you like it or don't you like it? I want the truth.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you like it a lot.",
+          "answers": [
+            "Sí, me gusta mucho."
+          ],
+          "to": "always"
+        },
+        {
+          "english": "Tell her that the truth is that you don't like it.",
+          "answers": [
+            "La verdad es que no me gusta.",
+            "La verdad, no me gusta."
+          ],
+          "to": "late"
+        }
+      ]
+    },
+    {
+      "id": "mother",
+      "text": [
+        "Aquí estamos, en casa de su mamá. Aquí también hay arroz.",
+        "—¡Qué rico! Este arroz sí me gusta.",
+        "—A mí también. Mamá, ¿qué tiene el arroz?",
+        "—¿El arroz? Arroz. Nada más."
+      ],
+      "english": [
+        "Here we are, at her mother's house. There's rice here too.",
+        "“How tasty! I do like this rice.”",
+        "“Me too. Mom, what's in the rice?”",
+        "“The rice? Rice. Nothing else.”"
+      ]
+    },
+    {
+      "id": "cook",
+      "text": [
+        "—De acuerdo. ¿Y un poco de todo otra vez?",
+        "—¡No! Solo arroz, Gloria. Nada más.",
+        "Ahora hay más arroz. Voy a comer un poco. Y Gloria también.",
+        "—¡Qué rico! ¿A ti también te gusta?",
+        "—Sí, Gloria. ¡Este arroz sí me gusta!"
+      ],
+      "english": [
+        "“All right. And a little of everything again?”",
+        "“No! Only rice, Gloria. Nothing else.”",
+        "Now there's more rice. I'm going to eat a little. And so is Gloria.",
+        "“How tasty! Do you like it too?”",
+        "“Yes, Gloria. I do like this rice!”"
+      ]
+    },
+    {
+      "id": "always",
+      "text": [
+        "—¡Qué bien! ¡Entonces mañana hay más arroz para ti!",
+        "Y así es. Ahora siempre tengo arroz de Gloria en casa.",
+        "Nunca está rico, y nadie lo quiere comer.",
+        "Pero todavía no le dije la verdad a Gloria."
+      ],
+      "english": [
+        "“Great! Then there'll be more rice for you tomorrow!”",
+        "And so it is. Now I always have Gloria's rice at home.",
+        "It's never tasty, and nobody wants to eat it.",
+        "But I still haven't told Gloria the truth."
+      ]
+    }
+  ]
+}

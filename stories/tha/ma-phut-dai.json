@@ -1,0 +1,448 @@
+{
+  "language": "tha",
+  "grams": 750,
+  "choice_grams": 750,
+  "title": "หมาพูดได้",
+  "title_english": "My Dog Can Talk",
+  "genre": "absurd comedy",
+  "names": [
+    "ถุงทอง"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "หมา"
+      ],
+      "english": "dog"
+    },
+    {
+      "forms": [
+        "ป่วย"
+      ],
+      "english": "sick, ill"
+    },
+    {
+      "forms": [
+        "เดินเล่น"
+      ],
+      "english": "to go for a walk"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "วันนี้ฉันไม่อยากไปทำงาน ก็เลยโทรหาหัวหน้า บอกว่าฉันป่วย จริงๆ แล้วฉันไม่ได้ป่วย ฉันแค่นอนอยู่บ้านทั้งวัน",
+        "ตอนที่ฉันนอนอยู่ ก็ได้ยินเสียงคนพูดว่า “พี่ไม่ได้ป่วยนี่ครับ”",
+        "ในห้องไม่มีใคร มีแค่ถุงทอง หมาของฉัน “ผมพูดเองครับ” ถุงทองบอก",
+        "หมาของฉันพูดได้!"
+      ],
+      "english": [
+        "Today I didn't want to go to work, so I phoned my boss and said I was sick. Actually, I'm not sick. I've just been in bed at home all day.",
+        "While I'm lying there, I hear somebody say, “But you're not sick.”",
+        "There's nobody in the room. There's only Thungthong, my dog. “That was me,” says Thungthong.",
+        "My dog can talk!"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he's never talked before.",
+          "answers": [
+            "ทำไมไม่เคยพูดเลย",
+            "ทำไมถุงทองไม่เคยพูดเลย",
+            "ทำไมไม่เคยพูดกับฉัน"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him that you want to sleep.",
+          "answers": [
+            "ฉันอยากนอน",
+            "อยากนอนแล้ว",
+            "ฉันจะนอนแล้ว"
+          ],
+          "to": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“ก็พี่ไม่เคยถามผมเลยนี่ครับ” ถุงทองตอบ “แต่วันนี้ผมต้องพูด เพราะพี่โกหกหัวหน้า”",
+        "“พี่โกหกทำไมครับ”"
+      ],
+      "english": [
+        "“Well, you never asked me anything,” Thungthong answers. “But today I have to talk, because you lied to your boss.”",
+        "“Why did you lie?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him it's because you don't like your job.",
+          "answers": [
+            "เพราะฉันไม่ชอบงานนี้",
+            "ฉันไม่ชอบงานนี้เลย",
+            "เพราะไม่ชอบงาน"
+          ],
+          "to": "job"
+        },
+        {
+          "english": "Tell him it's because you want to be with him.",
+          "answers": [
+            "เพราะฉันอยากอยู่กับถุงทอง",
+            "ฉันอยากอยู่กับถุงทอง",
+            "เพราะอยากอยู่กับถุงทอง"
+          ],
+          "to": "withyou"
+        }
+      ]
+    },
+    {
+      "id": "sleep",
+      "text": [
+        "“นอนอีกแล้วเหรอครับ ถ้าไม่ไปทำงาน พี่ก็นอน ไม่เคยพาผมไปไหนเลย” ถุงทองบอก “แล้ววันนี้พี่ก็โกหกหัวหน้าด้วย”",
+        "“พี่โกหกทำไมครับ”"
+      ],
+      "english": [
+        "“Sleeping again? When you don't go to work, you sleep. You never take me anywhere,” says Thungthong. “And today you lied to your boss, too.”",
+        "“Why did you lie?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him it's because you don't like your job.",
+          "answers": [
+            "เพราะฉันไม่ชอบงานนี้",
+            "ฉันไม่ชอบงานนี้เลย",
+            "เพราะไม่ชอบงาน"
+          ],
+          "to": "job"
+        },
+        {
+          "english": "Tell him it's because you want to be with him.",
+          "answers": [
+            "เพราะฉันอยากอยู่กับถุงทอง",
+            "ฉันอยากอยู่กับถุงทอง",
+            "เพราะอยากอยู่กับถุงทอง"
+          ],
+          "to": "withyou"
+        }
+      ]
+    },
+    {
+      "id": "job",
+      "text": [
+        "“ไม่ชอบ แล้วทำทำไมครับ”",
+        "“ก็ต้องใช้เงินซื้ออาหารให้ถุงทองไง” ฉันตอบ",
+        "“อาหารนั่นผมก็ไม่ชอบครับ”",
+        "แล้วหัวหน้าก็โทรมา “เป็นยังไงบ้าง ฉันซื้ออาหารมาให้ ตอนนี้อยู่หน้าบ้านแล้วนะ”"
+      ],
+      "english": [
+        "“If you don't like it, why do you do it?”",
+        "“Because I need money to buy your food,” I answer.",
+        "“I don't like that food either.”",
+        "Then my boss phones. “How are you? I've bought you some food. I'm in front of your house now.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Thungthong not to say anything.",
+          "answers": [
+            "อย่าพูดอะไรนะ",
+            "ถุงทองอย่าพูดอะไรนะ",
+            "ห้ามพูดนะ"
+          ],
+          "to": "quiet"
+        },
+        {
+          "english": "Ask Thungthong to tell your boss that you're sick.",
+          "answers": [
+            "บอกหัวหน้าว่าฉันป่วยนะ",
+            "ถุงทองช่วยบอกหัวหน้าว่าฉันป่วยหน่อยนะ",
+            "ช่วยบอกหัวหน้าว่าพี่ป่วยนะ"
+          ],
+          "to": "cant"
+        }
+      ]
+    },
+    {
+      "id": "withyou",
+      "text": [
+        "“จริงเหรอครับ! งั้นไปเดินเล่นกัน!”",
+        "“ไม่ได้ ถ้าหัวหน้าเห็น ก็จะรู้ว่าฉันไม่ได้ป่วย” ฉันบอก",
+        "“งั้นพี่ก็ไม่ได้อยู่กับผม พี่นอนอย่างเดียว” ถุงทองบอก",
+        "แล้วหัวหน้าก็โทรมา “เป็นยังไงบ้าง ฉันซื้ออาหารมาให้ ตอนนี้อยู่หน้าบ้านแล้วนะ”"
+      ],
+      "english": [
+        "“Really? Then let's go for a walk!”",
+        "“We can't. If my boss sees us, she'll know I'm not sick,” I say.",
+        "“Then you're not really with me. All you do is sleep,” says Thungthong.",
+        "Then my boss phones. “How are you? I've bought you some food. I'm in front of your house now.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Thungthong not to say anything.",
+          "answers": [
+            "อย่าพูดอะไรนะ",
+            "ถุงทองอย่าพูดอะไรนะ",
+            "ห้ามพูดนะ"
+          ],
+          "to": "quiet"
+        },
+        {
+          "english": "Ask Thungthong to tell your boss that you're sick.",
+          "answers": [
+            "บอกหัวหน้าว่าฉันป่วยนะ",
+            "ถุงทองช่วยบอกหัวหน้าว่าฉันป่วยหน่อยนะ",
+            "ช่วยบอกหัวหน้าว่าพี่ป่วยนะ"
+          ],
+          "to": "cant"
+        }
+      ]
+    },
+    {
+      "id": "cant",
+      "text": [
+        "“ไม่ได้ครับ หมาโกหกไม่เป็น มีแต่คนที่โกหก” ถุงทองบอก “ถ้าหัวหน้าถามผม ผมก็ต้องบอกว่าพี่ไม่ได้ป่วย”"
+      ],
+      "english": [
+        "“I can't. Dogs don't know how to lie. Only people lie,” says Thungthong. “If your boss asks me, I'll have to say you're not sick.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him not to say anything.",
+          "answers": [
+            "งั้นอย่าพูดอะไรนะ",
+            "อย่าพูดอะไรเลยนะ",
+            "ห้ามพูดอะไรนะ"
+          ],
+          "to": "quiet"
+        },
+        {
+          "english": "Tell him that you'll tell your boss the truth.",
+          "answers": [
+            "งั้นฉันจะบอกเองว่าฉันไม่ได้ป่วย",
+            "ฉันจะบอกหัวหน้าว่าฉันโกหก",
+            "ฉันจะบอกหัวหน้าว่าฉันไม่ได้ป่วย"
+          ],
+          "to": "door"
+        }
+      ]
+    },
+    {
+      "id": "quiet",
+      "text": [
+        "“ก็ได้ครับ ผมจะไม่พูดกับหัวหน้า” ถุงทองบอก “แต่พี่ต้องพาผมไปเดินเล่นทุกวันนะครับ”"
+      ],
+      "english": [
+        "“All right. I won't talk to your boss,” says Thungthong. “But you have to take me for a walk every day.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him all right, every day.",
+          "answers": [
+            "ได้ ไปทุกวันเลย",
+            "ก็ได้ ทุกวันเลย",
+            "ได้ ฉันจะพาไปทุกวัน"
+          ],
+          "to": "deal"
+        },
+        {
+          "english": "Tell him no, not every day.",
+          "answers": [
+            "ไม่ได้ ทุกวันไม่ได้หรอก",
+            "ไม่ได้ ไปทุกวันไม่ได้",
+            "ทุกวันไม่ได้หรอก"
+          ],
+          "to": "nodeal"
+        }
+      ]
+    },
+    {
+      "id": "deal",
+      "text": [
+        "หัวหน้าเข้ามาในบ้าน เอาอาหารมาให้เยอะเลย “เป็นยังไงบ้าง ยังป่วยอยู่ไหม”",
+        "ถุงทองมองฉัน มันอยากพูดจริงๆ แต่มันก็ไม่พูด"
+      ],
+      "english": [
+        "My boss comes in. She's brought me a lot of food. “How are you? Are you still sick?”",
+        "Thungthong looks at me. He really wants to talk, but he doesn't."
+      ],
+      "choices": [
+        {
+          "english": "Tell your boss that you're still sick.",
+          "answers": [
+            "ยังป่วยอยู่ครับ",
+            "ยังป่วยอยู่ค่ะ",
+            "ผมยังป่วยอยู่ครับ",
+            "ฉันยังป่วยอยู่ค่ะ"
+          ],
+          "to": "end_shop"
+        },
+        {
+          "english": "Tell your boss the truth: you're not sick.",
+          "answers": [
+            "จริงๆ แล้วไม่ได้ป่วยครับ",
+            "จริงๆ แล้วไม่ได้ป่วยค่ะ",
+            "ผมไม่ได้ป่วยครับ",
+            "ฉันไม่ได้ป่วยค่ะ"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "nodeal",
+      "text": [
+        "หัวหน้าเข้ามาในบ้าน เอาอาหารมาให้เยอะเลย “เป็นยังไงบ้าง ยังป่วยอยู่ไหม”",
+        "“พี่เขาไม่ได้ป่วยครับ” ถุงทองบอก",
+        "หัวหน้ามองไปมองมา “ใครพูดน่ะ”"
+      ],
+      "english": [
+        "My boss comes in. She's brought me a lot of food. “How are you? Are you still sick?”",
+        "“My owner isn't sick,” says Thungthong.",
+        "My boss looks around. “Who said that?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her it was your dog.",
+          "answers": [
+            "หมาพูดครับ",
+            "หมาพูดค่ะ",
+            "ถุงทองพูดครับ",
+            "ถุงทองพูดค่ะ"
+          ],
+          "to": "end_ill"
+        },
+        {
+          "english": "Tell her it was you, and that you're not sick.",
+          "answers": [
+            "ผมพูดเองครับ ผมไม่ได้ป่วย",
+            "ฉันพูดเองค่ะ ฉันไม่ได้ป่วย"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "door",
+      "text": [
+        "หัวหน้าเข้ามาในบ้าน แล้วฉันก็บอกเลยว่าฉันไม่ได้ป่วย",
+        "“ไม่ได้ป่วยเหรอ ฉันซื้ออาหารมาให้เยอะเลยนะ” หัวหน้าบอก “แล้วทำไมไม่ไปทำงานล่ะ”"
+      ],
+      "english": [
+        "As soon as my boss comes in, I tell her that I'm not sick.",
+        "“You're not? And I bought you all this food,” she says. “So why didn't you go to work?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you don't like this job.",
+          "answers": [
+            "ไม่ชอบงานนี้ครับ",
+            "ไม่ชอบงานนี้ค่ะ",
+            "ผมไม่ชอบงานนี้ครับ",
+            "ฉันไม่ชอบงานนี้ค่ะ"
+          ],
+          "to": "end_walk"
+        },
+        {
+          "english": "Tell her that you wanted to be at home with your dog.",
+          "answers": [
+            "อยากอยู่บ้านกับหมาครับ",
+            "อยากอยู่บ้านกับหมาค่ะ",
+            "อยากอยู่กับหมาครับ",
+            "อยากอยู่กับหมาค่ะ"
+          ],
+          "to": "end_day"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "“ไม่ได้ป่วยเหรอ ฉันซื้ออาหารมาให้เยอะเลยนะ” หัวหน้าบอก “แล้วทำไมไม่ไปทำงานล่ะ”"
+      ],
+      "english": [
+        "“You're not? And I bought you all this food,” she says. “So why didn't you go to work?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you don't like this job.",
+          "answers": [
+            "ไม่ชอบงานนี้ครับ",
+            "ไม่ชอบงานนี้ค่ะ",
+            "ผมไม่ชอบงานนี้ครับ",
+            "ฉันไม่ชอบงานนี้ค่ะ"
+          ],
+          "to": "end_walk"
+        },
+        {
+          "english": "Tell her that you wanted to be at home with your dog.",
+          "answers": [
+            "อยากอยู่บ้านกับหมาครับ",
+            "อยากอยู่บ้านกับหมาค่ะ",
+            "อยากอยู่กับหมาครับ",
+            "อยากอยู่กับหมาค่ะ"
+          ],
+          "to": "end_day"
+        }
+      ]
+    },
+    {
+      "id": "end_shop",
+      "text": [
+        "“งั้นพักสามวันนะ ไม่ต้องคิดเรื่องงาน” หัวหน้าบอก แล้วก็กลับไป",
+        "“สามวัน! ไปเดินเล่นกันครับพี่!” ฉันบอกไว้แล้วว่าจะพาไปทุกวัน ก็เลยต้องไป",
+        "แต่เราเพิ่งเริ่มเดิน ก็เจอหัวหน้าที่หน้าร้านอาหาร “อ้าว ป่วยอยู่ไม่ใช่เหรอ”",
+        "ฉันไม่รู้จะตอบยังไง “พรุ่งนี้ไปทำงานนะ” หัวหน้าบอก แล้วก็เดินเข้าร้านไป",
+        "“ผมไม่ได้พูดอะไรเลยนะครับ” ถุงทองบอก"
+      ],
+      "english": [
+        "“Then rest for three days. Don't think about work,” says my boss, and she leaves.",
+        "“Three days! Let's go for a walk!” I said I'd take him every day, so I have to go.",
+        "But we've only just started walking when we meet my boss in front of a restaurant. “Oh! Aren't you sick?”",
+        "I don't know what to answer. “You're coming to work tomorrow,” says my boss, and she walks into the restaurant.",
+        "“I didn't say a thing,” says Thungthong."
+      ]
+    },
+    {
+      "id": "end_ill",
+      "text": [
+        "“หมาพูดเหรอ” หัวหน้ามองถุงทอง แต่ถุงทองไม่พูดอะไรเลย",
+        "“หมาพูดไม่ได้นะ พูดเองแล้วไม่รู้ตัวเหรอ ป่วยจริงๆ ด้วย” หัวหน้าบอก “พักสามวันเลยนะ ไม่ต้องไปทำงาน” แล้วก็รีบกลับไป",
+        "“ทำไมไม่พูดอีกล่ะ” ฉันถามถุงทอง",
+        "“ถ้าผมพูดอีก พี่ก็ต้องไปทำงานสิครับ” ถุงทองตอบ “แต่ตอนนี้พี่อยู่บ้านได้สามวัน ไปเดินเล่นกันเถอะครับ”"
+      ],
+      "english": [
+        "“Your dog?” My boss looks at Thungthong. But Thungthong doesn't say a thing.",
+        "“Dogs can't talk. You said it yourself and didn't even notice? You really are sick,” she says. “Rest for three days. You don't have to come to work.” And she hurries away.",
+        "“Why didn't you talk again?” I ask Thungthong.",
+        "“If I'd talked again, you'd have to go to work,” he answers. “But now you can stay home for three days. Let's go for a walk!”"
+      ]
+    },
+    {
+      "id": "end_day",
+      "text": [
+        "หัวหน้ามองถุงทอง “ถ้าอยากพัก ก็บอกฉันดีๆ สิ ไม่ต้องโกหก วันนี้อยู่กับหมาไป แต่พรุ่งนี้ต้องไปทำงานนะ”",
+        "หัวหน้ากลับไปแล้ว ถุงทองก็บอกว่า “หัวหน้าพี่เป็นคนดีนะครับ อาหารที่เขาซื้อมา ผมกินหมดแล้ว”",
+        "“งั้นไปเดินเล่นกัน” ฉันบอก ถุงทองวิ่งไปรอที่ประตูเลย"
+      ],
+      "english": [
+        "My boss looks at Thungthong. “If you want a day off, just tell me. You don't have to lie. Stay with your dog today, but tomorrow you have to go to work.”",
+        "When she's gone, Thungthong says, “Your boss is a good person. The food she bought? I've eaten it all.”",
+        "“Then let's go for a walk,” I say. Thungthong runs straight to the door to wait."
+      ]
+    },
+    {
+      "id": "end_walk",
+      "text": [
+        "“แล้วอยากทำงานอะไรล่ะ” หัวหน้าถาม",
+        "ฉันมองถุงทอง แล้วก็รู้ว่าจะตอบยังไง ฉันชอบอยู่กับหมา",
+        "ตอนนี้ฉันไม่ได้ทำงานกับหัวหน้าแล้ว ฉันพาหมาของคนอื่นไปเดินเล่นทุกวัน แล้วก็ได้เงินด้วย",
+        "ถุงทองก็ไปด้วย มันบอกฉันกับหมาทุกตัวว่า “เดินเร็วๆ หน่อย!” ตอนนี้ถุงทองเป็นหัวหน้าฉัน"
+      ],
+      "english": [
+        "“Then what job do you want to do?” my boss asks.",
+        "I look at Thungthong, and I know what to answer. I like being with dogs.",
+        "Now I don't work for my boss anymore. I take other people's dogs for walks every day, and I get paid for it.",
+        "Thungthong comes along. He tells me and all the dogs, “Walk a bit faster!” Now Thungthong is my boss."
+      ]
+    }
+  ]
+}

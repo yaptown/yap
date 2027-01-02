@@ -1,0 +1,402 @@
+{
+  "language": "jpn",
+  "grams": 750,
+  "choice_grams": 750,
+  "title": "うちのお風呂",
+  "title_english": "My Bath",
+  "genre": "absurd comedy",
+  "names": [
+    "真由"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "お風呂",
+        "お風呂が沸きました"
+      ],
+      "english": "bath (お風呂が沸きました: the bath is ready)"
+    },
+    {
+      "forms": [
+        "お湯"
+      ],
+      "english": "hot water"
+    },
+    {
+      "forms": [
+        "パーティー",
+        "パーティーの日",
+        "パーティーの準備"
+      ],
+      "english": "party (パーティーの日: the day of the party; パーティーの準備: getting things ready for the party)"
+    },
+    {
+      "forms": [
+        "止めるよ",
+        "止めた"
+      ],
+      "english": "to turn off, to stop"
+    },
+    {
+      "forms": [
+        "しゃべる"
+      ],
+      "english": "to talk"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "仕事の後で、家に帰る。すぐにお風呂に入るつもりだ。",
+        "「お風呂が沸きました」とお風呂が言う。うちのお風呂が言うのは、いつもこれだけだ。",
+        "でも、今日は変だ。「明日は、真由さんのパーティーですね」",
+        "「何？」と私は言う。",
+        "真由は私の友達だ。昨日、私は真由に「パーティーの日は仕事があるから、ちょっと……」と言った。でも、仕事なんてない。"
+      ],
+      "english": [
+        "After work, I go home. I'm going to have a bath right away.",
+        "“The bath is ready,” says the bath. That's all my bath ever says.",
+        "But today it's being strange. “Tomorrow is Mayu's party, isn't it?”",
+        "“What?” I say.",
+        "Mayu is my friend. Yesterday I told Mayu, “I have work on the day of the party, so I'm afraid…” But I don't have any work."
+      ],
+      "choices": [
+        {
+          "english": "Tell the bath, too, that you have work tomorrow.",
+          "answers": [
+            "明日は仕事があるの。",
+            "明日は仕事があるから。"
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Ask the bath how it knows about Mayu.",
+          "answers": [
+            "なんで真由を知ってるの？",
+            "どうして真由のことを知ってるの？"
+          ],
+          "to": "how"
+        }
+      ]
+    },
+    {
+      "id": "how",
+      "text": [
+        "「いつも、お風呂の中で真由さんに電話していますよね。だから、何でも知っているんですよ」",
+        "「昨日は、真由さんに『パーティーの日は仕事がある』と言ったんですよね。そして、電話の後で、一人で『仕事なんてない！』と言ったんですよ」",
+        "そうだ。本当に、全部知っている。"
+      ],
+      "english": [
+        "“You're always phoning Mayu in the bath, aren't you? So I know everything.”",
+        "“Yesterday you told Mayu, ‘I have work on the day of the party,’ didn't you? And after the call, when you were alone, you said, ‘I don't have any work!’”",
+        "It's right. It really does know everything."
+      ],
+      "choices": [
+        {
+          "english": "Tell the bath that there'll be a lot of people you don't know at the party.",
+          "answers": [
+            "パーティーには、知らない人が多いから。",
+            "知らない人が多いから。"
+          ],
+          "to": "reason"
+        },
+        {
+          "english": "Tell the bath that this isn't a bath's job.",
+          "answers": [
+            "それはお風呂の仕事じゃないよ！",
+            "お風呂の仕事じゃない！"
+          ],
+          "to": "rude"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "「そうですか。でも、昨日は、電話の後で、一人で『仕事なんてない！』と言ったんですよね」",
+        "そうだ。私はいつも、お風呂の中で真由に電話する。お風呂は、全部知っているんだ。"
+      ],
+      "english": [
+        "“Is that so? But yesterday, after your phone call, when you were alone, you said, ‘I don't have any work!’, didn't you?”",
+        "That's right. I always phone Mayu in the bath. The bath knows everything."
+      ],
+      "choices": [
+        {
+          "english": "Tell the bath that there'll be a lot of people you don't know at the party.",
+          "answers": [
+            "パーティーには、知らない人が多いから。",
+            "知らない人が多いから。"
+          ],
+          "to": "reason"
+        },
+        {
+          "english": "Tell the bath that this isn't a bath's job.",
+          "answers": [
+            "それはお風呂の仕事じゃないよ！",
+            "お風呂の仕事じゃない！"
+          ],
+          "to": "rude"
+        }
+      ]
+    },
+    {
+      "id": "reason",
+      "text": [
+        "「でも、真由さんは友達ですよね」とお風呂が言う。",
+        "「毎日、仕事とお風呂だけ。友達とは、電話だけ。それでいいんですか？」",
+        "「お風呂はいいものです。でも、毎日がお風呂だけなのは、ちょっと……。真由さんに電話してください。『パーティーに行く』と」"
+      ],
+      "english": [
+        "“But Mayu is your friend, isn't she?” says the bath.",
+        "“Every day, it's just work and a bath. With your friends, it's just the phone. Is that all right with you?”",
+        "“A bath is a good thing. But nothing but baths every day is a bit… Please phone Mayu and tell her, ‘I'm going to the party.’”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the bath that you'll phone Mayu, then.",
+          "answers": [
+            "じゃあ、真由に電話するよ。",
+            "じゃあ、電話するよ。"
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Tell the bath that this isn't a bath's job.",
+          "answers": [
+            "それはお風呂の仕事じゃないよ！",
+            "お風呂の仕事じゃない！"
+          ],
+          "to": "rude"
+        }
+      ]
+    },
+    {
+      "id": "rude",
+      "text": [
+        "「お風呂の仕事？　お湯を出すことですね」とお風呂が言う。「では、その仕事は、もうしないことにします」",
+        "「真由さんに『仕事はない』と電話してください。それまで、お湯はありません」",
+        "お風呂の中を見ると、本当にお湯がない！"
+      ],
+      "english": [
+        "“A bath's job? That would be giving you hot water,” says the bath. “Then I've decided not to do that job any more.”",
+        "“Please phone Mayu and tell her, ‘I don't have work.’ Until then, there's no hot water.”",
+        "When I look in the bath, there really is no hot water!"
+      ],
+      "choices": [
+        {
+          "english": "Tell the bath that you've already phoned her.",
+          "answers": [
+            "もう電話したよ。",
+            "真由にはもう電話したよ。"
+          ],
+          "to": "bathcall"
+        },
+        {
+          "english": "Tell the bath that you'll phone Mayu, then.",
+          "answers": [
+            "じゃあ、真由に電話するよ。",
+            "じゃあ、電話するよ。"
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Tell the bath that you're turning it off, then.",
+          "answers": [
+            "じゃあ、お風呂を止めるよ。",
+            "お風呂を止めるよ。"
+          ],
+          "to": "off"
+        }
+      ]
+    },
+    {
+      "id": "bathcall",
+      "text": [
+        "「まだですよね。私は全部知っているんですよ」とお風呂が言う。「では、私が電話します」",
+        "お風呂は、本当に真由に電話をした。",
+        "「真由さん、お風呂です」",
+        "「何？　またお風呂の中なの？」と真由が言う。",
+        "お風呂が私に言う。「さあ、どうぞ。話をしてください」"
+      ],
+      "english": [
+        "“Not yet, you haven't. I know everything, you see,” says the bath. “Then I'll phone her.”",
+        "The bath really did phone Mayu.",
+        "“Mayu, this is the bath.”",
+        "“What? Are you in the bath again?” says Mayu.",
+        "The bath says to me, “Go on, please. Talk to her.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Mayu that you don't have work tomorrow.",
+          "answers": [
+            "明日、仕事はないの。",
+            "明日は仕事がないんだ。"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell Mayu that you'll go to the party.",
+          "answers": [
+            "明日、パーティーに行くよ。",
+            "パーティーに行くよ。"
+          ],
+          "to": "party"
+        },
+        {
+          "english": "Tell Mayu it's nothing.",
+          "answers": [
+            "何でもないよ。",
+            "何でもない。"
+          ],
+          "to": "nothing"
+        }
+      ]
+    },
+    {
+      "id": "call",
+      "text": [
+        "私は真由に電話する。",
+        "「どうしたの？　またお風呂の中？」と真由が言う。"
+      ],
+      "english": [
+        "I phone Mayu.",
+        "“What's up? Are you in the bath again?” says Mayu."
+      ],
+      "choices": [
+        {
+          "english": "Tell Mayu that you don't have work tomorrow.",
+          "answers": [
+            "明日、仕事はないの。",
+            "明日は仕事がないんだ。"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell Mayu that you'll go to the party.",
+          "answers": [
+            "明日、パーティーに行くよ。",
+            "パーティーに行くよ。"
+          ],
+          "to": "party"
+        },
+        {
+          "english": "Tell Mayu it's nothing.",
+          "answers": [
+            "何でもないよ。",
+            "何でもない。"
+          ],
+          "to": "nothing"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "「そうなの？　じゃあ、なんで『仕事がある』って言ったの？」と真由が言う。"
+      ],
+      "english": [
+        "“Really? Then why did you say, ‘I have work’?” says Mayu."
+      ],
+      "choices": [
+        {
+          "english": "Tell Mayu that there'll be a lot of people you don't know.",
+          "answers": [
+            "知らない人が多いから。",
+            "パーティーには、知らない人が多いから。"
+          ],
+          "to": "early"
+        },
+        {
+          "english": "Tell Mayu that being at home is better.",
+          "answers": [
+            "家にいる方がいいから。",
+            "私は家にいる方がいい。"
+          ],
+          "to": "visit"
+        }
+      ]
+    },
+    {
+      "id": "early",
+      "text": [
+        "「じゃあ、明日は早く来て！　みんなが来る前に、一緒にパーティーの準備をしよう！」と真由が言う。",
+        "パーティーの日、私は早く真由の家に行く。そして、一緒にパーティーの準備をする。",
+        "後で、知らない人がたくさん来た。「あの、お湯はどこですか？」と、みんなが私に言う。パーティーの準備をしたから、私は全部知っている。「ここです！」　そして、みんなと話をした。",
+        "家に帰ると、お風呂が言う。「お風呂が沸きました。それで、パーティーはどうでしたか？」"
+      ],
+      "english": [
+        "“Then come early tomorrow! Let's get things ready for the party together before everyone comes!” says Mayu.",
+        "On the day of the party, I go to Mayu's house early. And we get things ready for the party together.",
+        "Later, lots of people I don't know came. “Excuse me, where's the hot water?” they all ask me. I helped get things ready for the party, so I know where everything is. “It's here!” And I talked with everyone.",
+        "When I get home, the bath says, “The bath is ready. So, how was the party?”"
+      ]
+    },
+    {
+      "id": "visit",
+      "text": [
+        "「じゃあ、パーティーの後で、私が行くよ！　いい？」と真由が言う。",
+        "「もちろん！」と私は言う。",
+        "パーティーの後で、真由が来た。私たちは、ずっと話をした。家にいるのは好きだ。真由が家にいるのも好きだ。",
+        "その時、お風呂が言う。「真由さん、お風呂が沸きました」"
+      ],
+      "english": [
+        "“Then I'll come to you after the party! Is that OK?” says Mayu.",
+        "“Of course!” I say.",
+        "After the party, Mayu came. We talked and talked. I like being at home. I like having Mayu at home, too.",
+        "Just then, the bath says, “Mayu, the bath is ready.”"
+      ]
+    },
+    {
+      "id": "party",
+      "text": [
+        "「本当に？　仕事はもういいの？　やった！　じゃあ、明日ね！」と真由が言う。",
+        "パーティーの日、真由の家には、知らない人がたくさんいる。",
+        "その時、知らない人が私に言う。「うちのお風呂は、よくしゃべるんですよ。最近は、ひどいことも言うんです」",
+        "「うちのお風呂も！」と私は言う。",
+        "私たちは、ずっとお風呂の話をした。"
+      ],
+      "english": [
+        "“Really? So you don't have to work after all? Yay! See you tomorrow, then!” says Mayu.",
+        "On the day of the party, there are lots of people I don't know at Mayu's house.",
+        "Just then, someone I don't know says to me, “My bath talks a lot, you know. Lately it says terrible things, too.”",
+        "“My bath too!” I say.",
+        "We talked about baths the whole time."
+      ]
+    },
+    {
+      "id": "nothing",
+      "text": [
+        "「そう？　じゃあ、またね」と真由が言う。",
+        "「そうですか。お湯は、どうぞ。でも、私も、もう何も言うことはありません」とお風呂が言う。",
+        "パーティーの日、私は一人で家にいる。お湯はたくさんある。でも、話をする人がいない。",
+        "「ねえ、何か話をしようよ」と私はお風呂に言う。",
+        "「お風呂が沸きました」"
+      ],
+      "english": [
+        "“Really? Well, see you,” says Mayu.",
+        "“I see. You can have the hot water. But I have nothing more to say either,” says the bath.",
+        "On the day of the party, I'm at home alone. There's plenty of hot water. But I have nobody to talk with.",
+        "“Hey, let's talk about something,” I say to the bath.",
+        "“The bath is ready.”"
+      ]
+    },
+    {
+      "id": "off",
+      "text": [
+        "「もう止めるよ」と私は言う。",
+        "「でも、真由さんに電話……」とお風呂が言う。私は、お風呂を止めた。",
+        "お湯がないから、今日はもうお風呂はダメだ。まあ、いい。",
+        "その時、私の電話が言う。「お風呂は私の友達なんですよ。さあ、真由さんに電話してください」",
+        "電話もしゃべるのか！"
+      ],
+      "english": [
+        "“I'm turning you off now,” I say.",
+        "“But your call to Mayu…” says the bath. I turned the bath off.",
+        "There's no hot water, so there'll be no bath today. Oh well.",
+        "Just then, my phone says, “The bath is my friend, you know. Go on, please phone Mayu.”",
+        "So the phone talks too!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,395 @@
+{
+  "language": "rus",
+  "grams": 200,
+  "choice_grams": 200,
+  "title": "Последний кусок",
+  "title_english": "The Last Piece",
+  "genre": "everyday",
+  "names": [
+    "Миша",
+    "Миши",
+    "Мише",
+    "Катя",
+    "Кати",
+    "Кате"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "торт",
+        "торта"
+      ],
+      "english": "cake"
+    },
+    {
+      "forms": [
+        "кусок"
+      ],
+      "english": "piece"
+    },
+    {
+      "forms": [
+        "последний"
+      ],
+      "english": "last"
+    },
+    {
+      "forms": [
+        "вкусно"
+      ],
+      "english": "tasty"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Мы дома: Миша, Катя и я. А мама сейчас не дома.",
+        "Вчера у нас был торт. А сегодня у нас только кусок торта. Последний!",
+        "Я хочу этот кусок! Но вот и Миша.",
+        "— Торт! Можно мне?"
+      ],
+      "english": [
+        "We're at home: Misha, Katya and me. Mum isn't home right now.",
+        "Yesterday we had a cake. But today we only have a piece of cake. The last one!",
+        "I want this piece! But here comes Misha.",
+        "“Cake! Can I have some?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want cake too.",
+          "answers": [
+            "И я хочу торт.",
+            "И я хочу.",
+            "Мне тоже!"
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell him yes, he can.",
+          "answers": [
+            "Да, можно.",
+            "Можно.",
+            "Да, тебе можно."
+          ],
+          "to": "misha"
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "— И тебе, и мне? Но это последний кусок!"
+      ],
+      "english": [
+        "“For you and for me? But it's the last piece!”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest a little for him and a little for you.",
+          "answers": [
+            "Немного тебе и немного мне.",
+            "Немного тебе, немного мне."
+          ],
+          "to": "kin"
+        },
+        {
+          "english": "Tell him that this piece is for you.",
+          "answers": [
+            "Этот кусок мне.",
+            "Этот кусок для меня."
+          ],
+          "to": "kin2"
+        }
+      ]
+    },
+    {
+      "id": "misha",
+      "text": [
+        "— Всё мне? А тебе?"
+      ],
+      "english": [
+        "“All for me? What about you?”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest a little for him and a little for you.",
+          "answers": [
+            "Немного тебе и немного мне.",
+            "Немного тебе, немного мне."
+          ],
+          "to": "kin"
+        },
+        {
+          "english": "Tell him no, it's all for him.",
+          "answers": [
+            "Нет, это всё тебе.",
+            "Нет, всё тебе.",
+            "Не надо, это всё тебе."
+          ],
+          "to": "mhas"
+        }
+      ]
+    },
+    {
+      "id": "kin",
+      "text": [
+        "— Можно и так.",
+        "А вот и Катя.",
+        "— Торт! А мне? Вчера вы были дома, а я нет. У вас торт был, а у меня нет!"
+      ],
+      "english": [
+        "“That works too.”",
+        "And here comes Katya.",
+        "“Cake! What about me? Yesterday you were at home, but I wasn't. You had cake, and I didn't!”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest a little for her, a little for Misha and a little for you.",
+          "answers": [
+            "Немного тебе, немного Мише и немного мне.",
+            "Немного тебе, немного Мише, немного мне."
+          ],
+          "to": "share"
+        },
+        {
+          "english": "Tell Katya that this piece is for her.",
+          "answers": [
+            "Катя, этот кусок тебе.",
+            "Этот кусок тебе.",
+            "Катя, этот кусок для тебя."
+          ],
+          "to": "katya"
+        },
+        {
+          "english": "Tell them no, this piece is for you.",
+          "answers": [
+            "Нет, этот кусок мне.",
+            "Нет, этот кусок для меня."
+          ],
+          "to": "me"
+        }
+      ]
+    },
+    {
+      "id": "kin2",
+      "text": [
+        "— Тебе? А почему не мне?",
+        "А вот и Катя.",
+        "— Торт! А мне? Вчера вы были дома, а я нет. У вас торт был, а у меня нет!"
+      ],
+      "english": [
+        "“For you? And why not for me?”",
+        "And here comes Katya.",
+        "“Cake! What about me? Yesterday you were at home, but I wasn't. You had cake, and I didn't!”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest a little for her, a little for Misha and a little for you.",
+          "answers": [
+            "Немного тебе, немного Мише и немного мне.",
+            "Немного тебе, немного Мише, немного мне."
+          ],
+          "to": "share"
+        },
+        {
+          "english": "Tell Katya that this piece is for her.",
+          "answers": [
+            "Катя, этот кусок тебе.",
+            "Этот кусок тебе.",
+            "Катя, этот кусок для тебя."
+          ],
+          "to": "katya"
+        },
+        {
+          "english": "Tell them no, this piece is for you.",
+          "answers": [
+            "Нет, этот кусок мне.",
+            "Нет, этот кусок для меня."
+          ],
+          "to": "me"
+        }
+      ]
+    },
+    {
+      "id": "mhas",
+      "text": [
+        "Теперь кусок у Миши.",
+        "— Вкусно?",
+        "— Очень!",
+        "А вот и Катя.",
+        "— Торт! А мне? Вчера вы были дома, а я нет. У вас торт был, а у меня нет!"
+      ],
+      "english": [
+        "Now Misha has the piece.",
+        "“Is it tasty?”",
+        "“Very!”",
+        "And here comes Katya.",
+        "“Cake! What about me? Yesterday you were at home, but I wasn't. You had cake, and I didn't!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Misha for a little for Katya and a little for you.",
+          "answers": [
+            "Миша, немного Кате и немного мне, пожалуйста.",
+            "Миша, можно немного Кате и немного мне?"
+          ],
+          "to": "share"
+        },
+        {
+          "english": "Tell Katya that this piece is for Misha.",
+          "answers": [
+            "Катя, этот кусок Мише.",
+            "Этот кусок Мише.",
+            "Этот кусок для Миши."
+          ],
+          "to": "mk"
+        }
+      ]
+    },
+    {
+      "id": "mk",
+      "text": [
+        "— Мише? А мне?",
+        "— Катя, это мне. Но вот: немного тебе и немного мне.",
+        "— Очень вкусно, Миша!",
+        "Теперь торт есть у Миши и у Кати. И я хочу торт! Но это был последний кусок."
+      ],
+      "english": [
+        "“For Misha? And me?”",
+        "“Katya, it's for me. But here: a little for you and a little for me.”",
+        "“Very tasty, Misha!”",
+        "Now Misha and Katya have cake. I want cake too! But that was the last piece."
+      ]
+    },
+    {
+      "id": "share",
+      "text": [
+        "Теперь у Кати немного торта, у Миши немного и у меня тоже.",
+        "— Катя, вкусно?",
+        "— Очень! А ещё есть?",
+        "— Нет. Это был последний кусок."
+      ],
+      "english": [
+        "Now Katya has a little cake, Misha has a little, and so do I.",
+        "“Katya, is it tasty?”",
+        "“Very! Is there any more?”",
+        "“No. That was the last piece.”"
+      ]
+    },
+    {
+      "id": "katya",
+      "text": [
+        "— Это всё мне? А тебе?"
+      ],
+      "english": [
+        "“Is it all for me? What about you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it's all for her.",
+          "answers": [
+            "Это всё тебе.",
+            "Всё тебе."
+          ],
+          "to": "kall"
+        },
+        {
+          "english": "Ask for a little for you and a little for Misha.",
+          "answers": [
+            "Немного мне и немного Мише, пожалуйста.",
+            "Можно немного мне и немного Мише?"
+          ],
+          "to": "share"
+        }
+      ]
+    },
+    {
+      "id": "kall",
+      "text": [
+        "— А мне?",
+        "— Миша, вчера у нас торт был. А у Кати нет.",
+        "— Да, я знаю… Катя, вкусно?",
+        "— Очень!",
+        "У меня торта нет. Но так даже лучше: это был кусок для Кати."
+      ],
+      "english": [
+        "“And me?”",
+        "“Misha, yesterday we had cake. But Katya didn't.”",
+        "“Yes, I know… Katya, is it tasty?”",
+        "“Very!”",
+        "I have no cake. But it's even better this way: that piece was for Katya."
+      ]
+    },
+    {
+      "id": "me",
+      "text": [
+        "— А нам?",
+        "— А вам нет.",
+        "Теперь последний кусок у меня. Очень вкусно!",
+        "Вот и всё. А вот и мама.",
+        "— Торта больше нет? Миша, это ты?"
+      ],
+      "english": [
+        "“And us?”",
+        "“None for you two.”",
+        "Now I have the last piece. Very tasty!",
+        "And that's it, all gone. And here comes Mum.",
+        "“There's no more cake? Misha, was it you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her no, it was you.",
+          "answers": [
+            "Нет, это я.",
+            "Мама, это я.",
+            "Это я."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell her yes, it was Misha.",
+          "answers": [
+            "Да, это Миша.",
+            "Это Миша."
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "— Ты? А Мише? А Кате?",
+        "— Нет, только мне… Это было очень вкусно.",
+        "— У меня есть ещё торт. Вот он! Это тебе, Миша. А это тебе, Катя.",
+        "— А мне?",
+        "— И тебе. Но только немного!"
+      ],
+      "english": [
+        "“You? And what about Misha? And Katya?”",
+        "“No, only me… It was very tasty.”",
+        "“I have another cake. Here it is! This is for you, Misha. And this is for you, Katya.”",
+        "“And me?”",
+        "“You too. But only a little!”"
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "— Нет, мама, это не я!",
+        "— Мама, это не Миша! И я знаю, кто!",
+        "— Теперь и я знаю. У меня есть ещё торт. Это тебе, Миша. А это тебе, Катя.",
+        "— А мне?",
+        "— А тебе нет. И ты знаешь почему."
+      ],
+      "english": [
+        "“No, Mum, it wasn't me!”",
+        "“Mum, it wasn't Misha! And I know who it was!”",
+        "“Now I know too. I have another cake. This is for you, Misha. And this is for you, Katya.”",
+        "“And me?”",
+        "“None for you. And you know why.”"
+      ]
+    }
+  ]
+}

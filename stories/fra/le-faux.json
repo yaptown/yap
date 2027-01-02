@@ -1,0 +1,451 @@
+{
+  "language": "fra",
+  "grams": 5000,
+  "choice_grams": 2500,
+  "title": "Le faux",
+  "title_english": "The Fake",
+  "genre": "con story",
+  "names": [
+    "Delacourt",
+    "Vernet"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "tableau",
+        "tableaux"
+      ],
+      "english": "painting"
+    },
+    {
+      "forms": [
+        "musée"
+      ],
+      "english": "museum"
+    },
+    {
+      "forms": [
+        "peint"
+      ],
+      "english": "painted"
+    },
+    {
+      "forms": [
+        "copie"
+      ],
+      "english": "copy"
+    },
+    {
+      "forms": [
+        "lendemain matin"
+      ],
+      "english": "next morning"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Le plus beau tableau du musée s'appelle « La Femme en rouge ». Ce matin, je suis devant elle avec monsieur Delacourt, le directeur.",
+        "— Tous les jours, je bois un café devant elle, me dit-il. Et je lui dis bonjour. C'est bête, hein ?",
+        "Puis il me dit pourquoi je suis là. C'est toujours moi qu'on appelle pour réparer les vieux tableaux.",
+        "— Un homme très riche veut l'acheter. Avec l'argent, tous les enfants vont pouvoir entrer au musée sans payer. Mais il veut d'abord savoir si c'est le vrai. C'est le vrai, n'est-ce pas ?",
+        "Non. Ce tableau, je l'ai peint moi-même.",
+        "Il y a dix ans, je n'avais pas d'argent. Le vrai était à madame Vernet, et elle m'a payé pour faire une copie. Puis elle a vendu ma copie au musée, et le vrai est resté chez elle. Quand j'ai compris ça, j'ai eu peur, et je n'ai rien dit."
+      ],
+      "english": [
+        "The most beautiful painting in the museum is called “The Woman in Red”. This morning, I'm standing in front of her with Mr Delacourt, the director.",
+        "“Every day, I drink a coffee in front of her,” he tells me. “And I say hello to her. It's silly, isn't it?”",
+        "Then he tells me why I'm here. I'm the one they always call to repair old paintings.",
+        "“A very rich man wants to buy it. With the money, all the children will be able to come into the museum without paying. But first he wants to know if it's the real one. It's the real one, isn't it?”",
+        "No. I painted this painting myself.",
+        "Ten years ago, I had no money. The real one belonged to Madame Vernet, and she paid me to make a copy. Then she sold my copy to the museum, and the real one stayed at her house. When I realised that, I was afraid, and I said nothing."
+      ],
+      "choices": [
+        {
+          "english": "Say that it's the real one.",
+          "answers": [
+            "Oui, c'est le vrai.",
+            "C'est le vrai."
+          ],
+          "to": "sign"
+        },
+        {
+          "english": "Tell him that you painted it yourself.",
+          "answers": [
+            "Ce tableau, je l'ai peint moi-même.",
+            "Non. J'ai peint ce tableau moi-même."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Ask to be alone with the painting.",
+          "answers": [
+            "Je veux être seul avec le tableau.",
+            "Laissez-moi seul avec le tableau."
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "— Bien sûr, dit le directeur. Prenez votre temps.",
+        "Quand il est parti, je regarde derrière le tableau. En bas, il y a mon nom. Je l'ai écrit il y a dix ans, parce que j'étais très fier de mon travail.",
+        "Personne ne l'a encore vu. Mais l'homme riche va peut-être regarder derrière, lui aussi.",
+        "Madame Vernet vit toujours en ville. Elle a sûrement encore le vrai tableau."
+      ],
+      "english": [
+        "“Of course,” says the director. “Take your time.”",
+        "When he's gone, I look behind the painting. At the bottom, there's my name. I wrote it ten years ago, because I was very proud of my work.",
+        "Nobody has seen it yet. But maybe the rich man will look behind it too.",
+        "Madame Vernet still lives in the city. She surely still has the real painting."
+      ],
+      "choices": [
+        {
+          "english": "Decide that nobody must see your name.",
+          "answers": [
+            "Personne ne doit voir mon nom.",
+            "Personne ne doit le voir."
+          ],
+          "to": "clean"
+        },
+        {
+          "english": "Decide to go and see Madame Vernet.",
+          "answers": [
+            "Je vais voir madame Vernet.",
+            "Je vais chez madame Vernet."
+          ],
+          "to": "vernet"
+        }
+      ]
+    },
+    {
+      "id": "vernet",
+      "text": [
+        "Madame Vernet est très vieille, et elle est très contente de me voir.",
+        "— Mais entrez donc ! dit-elle. Vous voulez du thé ?",
+        "Elle m'emmène dans sa chambre. Le vrai tableau est là, sur le mur.",
+        "— Vous m'avez menti, dis-je. Vous m'avez dit que ma copie était pour votre chambre.",
+        "— Je voulais vendre le vrai, dit-elle, et puis j'ai changé d'avis. J'avais besoin d'argent, mais je voulais garder ma Femme en rouge.",
+        "— Quelqu'un veut acheter celle du musée. Et derrière, il y a mon nom !",
+        "— Alors, faites disparaître votre nom, dit-elle, et dites que c'est le vrai. Tout le monde sera content. Mais si vous dites la vérité, on va tous les deux en prison."
+      ],
+      "english": [
+        "Madame Vernet is very old, and she's very happy to see me.",
+        "“Do come in!” she says. “Would you like some tea?”",
+        "She takes me into her bedroom. The real painting is there, on the wall.",
+        "“You lied to me,” I say. “You told me that my copy was for your bedroom.”",
+        "“I wanted to sell the real one,” she says, “and then I changed my mind. I needed money, but I wanted to keep my Woman in Red.”",
+        "“Somebody wants to buy the one in the museum. And my name is on the back!”",
+        "“Then make your name disappear,” she says, “and say that it's the real one. Everybody will be happy. But if you tell the truth, we both go to prison.”"
+      ],
+      "choices": [
+        {
+          "english": "Agree to say that it's the real one.",
+          "answers": [
+            "D'accord, je vais dire que c'est le vrai.",
+            "D'accord, je vais le dire."
+          ],
+          "to": "clean"
+        },
+        {
+          "english": "Tell her that the real one is going to the museum, and the copy to her house.",
+          "answers": [
+            "Le vrai va au musée, et la copie va chez vous.",
+            "La copie va chez vous, et le vrai va au musée."
+          ],
+          "to": "swap"
+        }
+      ]
+    },
+    {
+      "id": "clean",
+      "text": [
+        "Je suis seul devant ma copie, au musée. Je fais disparaître mon nom. Maintenant, derrière le tableau, il n'y a plus rien à voir.",
+        "Le directeur entre, et il m'apporte un café.",
+        "— Alors ? demande-t-il.",
+        "— C'est le vrai, dis-je.",
+        "— Quelle bonne nouvelle ! L'homme qui veut l'acheter a confiance en vous, et moi aussi. Mais je dois vous le demander encore une fois. Vous êtes sûr ?"
+      ],
+      "english": [
+        "I'm alone in front of my copy, at the museum. I make my name disappear. Now, behind the painting, there's nothing left to see.",
+        "The director comes in, and he brings me a coffee.",
+        "“So?” he asks.",
+        "“It's the real one,” I say.",
+        "“What good news! The man who wants to buy it trusts you, and so do I. But I have to ask you one more time. Are you sure?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, you're sure.",
+          "answers": [
+            "Oui, je suis sûr.",
+            "Oui, j'en suis sûr."
+          ],
+          "to": "end_wall"
+        },
+        {
+          "english": "Say no, it's a copy.",
+          "answers": [
+            "Non, c'est une copie.",
+            "Non, ce n'est pas le vrai."
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "sign",
+      "text": [
+        "— Quelle bonne nouvelle ! dit le directeur. L'homme qui veut l'acheter a confiance en vous, et moi aussi.",
+        "Il est si content qu'il veut l'appeler tout de suite.",
+        "Mais derrière le tableau, en bas, il y a mon nom. Je l'ai écrit il y a dix ans, parce que j'étais très fier de mon travail. Personne ne l'a encore vu.",
+        "Le directeur a déjà le téléphone à la main.",
+        "— Je dois vous le demander encore une fois, dit-il. Vous êtes sûr ?"
+      ],
+      "english": [
+        "“What good news!” says the director. “The man who wants to buy it trusts you, and so do I.”",
+        "He's so happy that he wants to call him right away.",
+        "But behind the painting, at the bottom, there's my name. I wrote it ten years ago, because I was very proud of my work. Nobody has seen it yet.",
+        "The director already has the phone in his hand.",
+        "“I have to ask you one more time,” he says. “Are you sure?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, you're sure.",
+          "answers": [
+            "Oui, je suis sûr.",
+            "Oui, j'en suis sûr."
+          ],
+          "to": "end_name"
+        },
+        {
+          "english": "Say no, it's a copy.",
+          "answers": [
+            "Non, c'est une copie.",
+            "Non, ce n'est pas le vrai."
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "Le directeur doit s'asseoir. Je lui raconte tout : l'argent, la copie, madame Vernet.",
+        "— Alors, tous les jours, je dis bonjour à une copie ?",
+        "— Oui. Je suis désolé.",
+        "— Et le vrai, où est-il ?",
+        "— Chez madame Vernet.",
+        "Maintenant, il est en colère.",
+        "— Elle a volé l'argent du musée ! Et vous, vous n'avez rien dit pendant dix ans ! Alors, qu'est-ce qu'on fait ?"
+      ],
+      "english": [
+        "The director has to sit down. I tell him everything: the money, the copy, Madame Vernet.",
+        "“So every day, I say hello to a copy?”",
+        "“Yes. I'm sorry.”",
+        "“And the real one, where is it?”",
+        "“At Madame Vernet's.”",
+        "Now he's angry.",
+        "“She stole the museum's money! And you said nothing for ten years! So what do we do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to call the police.",
+          "answers": [
+            "Il faut appeler la police.",
+            "Vous devez appeler la police."
+          ],
+          "to": "end_police"
+        },
+        {
+          "english": "Suggest going to Madame Vernet's together.",
+          "answers": [
+            "On va chez madame Vernet ensemble.",
+            "On peut aller ensemble chez madame Vernet."
+          ],
+          "to": "end_two"
+        }
+      ]
+    },
+    {
+      "id": "swap",
+      "text": [
+        "— Et si je ne veux pas ? demande-t-elle.",
+        "— Alors, je raconte tout, et on va tous les deux en prison.",
+        "Elle regarde longtemps le tableau. Puis elle m'aide à le mettre dans ma voiture.",
+        "Le soir, au musée, je dis que je dois nettoyer « La Femme en rouge », et on me laisse seul. Une heure plus tard, le vrai est sur le mur, et j'apporte ma copie à madame Vernet.",
+        "Le lendemain matin, le directeur est en train de boire un café devant le tableau.",
+        "— C'est le vrai, dis-je. J'en suis sûr.",
+        "Mais il a l'air inquiet.",
+        "— C'est bizarre, dit-il. Hier, elle avait l'air heureuse. Aujourd'hui, elle a l'air triste. Qu'est-ce que vous avez fait ?"
+      ],
+      "english": [
+        "“And if I don't want to?” she asks.",
+        "“Then I tell everything, and we both go to prison.”",
+        "She looks at the painting for a long time. Then she helps me put it in my car.",
+        "In the evening, at the museum, I say that I have to clean “The Woman in Red”, and they leave me alone. An hour later, the real one is on the wall, and I take my copy to Madame Vernet.",
+        "The next morning, the director is drinking a coffee in front of the painting.",
+        "“It's the real one,” I say. “I'm sure of it.”",
+        "But he looks worried.",
+        "“It's strange,” he says. “Yesterday, she looked happy. Today, she looks sad. What have you done?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you did nothing.",
+          "answers": [
+            "Je n'ai rien fait.",
+            "Rien.",
+            "Rien du tout."
+          ],
+          "to": "end_swap"
+        },
+        {
+          "english": "Tell him that yesterday, it was a copy.",
+          "answers": [
+            "Hier, c'était une copie.",
+            "Hier, c'était ma copie."
+          ],
+          "to": "swap_truth"
+        }
+      ]
+    },
+    {
+      "id": "swap_truth",
+      "text": [
+        "Je lui raconte tout : l'argent, la copie, madame Vernet.",
+        "— Alors, pendant dix ans, j'ai dit bonjour à une copie ?",
+        "— Oui. Je suis désolé. Mais maintenant, vous avez le vrai.",
+        "Il regarde encore la femme triste, sur le mur.",
+        "— Et l'autre, où est-elle ?",
+        "— Chez madame Vernet, dans sa chambre.",
+        "— Elle me manque déjà, dit-il. Et cette dame a volé l'argent du musée ! Qu'est-ce qu'on fait ?"
+      ],
+      "english": [
+        "I tell him everything: the money, the copy, Madame Vernet.",
+        "“So for ten years, I've been saying hello to a copy?”",
+        "“Yes. I'm sorry. But now you have the real one.”",
+        "He looks again at the sad woman on the wall.",
+        "“And the other one, where is she?”",
+        "“At Madame Vernet's, in her bedroom.”",
+        "“I miss her already,” he says. “And that lady stole the museum's money! What do we do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to call the police.",
+          "answers": [
+            "Il faut appeler la police.",
+            "Vous devez appeler la police."
+          ],
+          "to": "end_police"
+        },
+        {
+          "english": "Suggest going to Madame Vernet's together.",
+          "answers": [
+            "On va chez madame Vernet ensemble.",
+            "On peut aller ensemble chez madame Vernet."
+          ],
+          "to": "end_two"
+        }
+      ]
+    },
+    {
+      "id": "end_wall",
+      "text": [
+        "L'homme riche me croit, et il achète ma copie.",
+        "Trois mois plus tard, je retourne au musée. Il y a des enfants partout, et ils n'ont rien payé pour entrer. Le directeur est content, mais il m'emmène dans la salle où était « La Femme en rouge ». Il n'y a plus que le mur.",
+        "— Je viens toujours boire un café ici, dit-il. Elle me manque.",
+        "Je ne peux pas lui dire la vérité. Mais je peux faire autre chose.",
+        "— Si vous voulez, dis-je, je peux vous faire une copie.",
+        "— C'est vrai ? demande-t-il. Vous savez faire ça ?"
+      ],
+      "english": [
+        "The rich man believes me, and he buys my copy.",
+        "Three months later, I go back to the museum. There are children everywhere, and they haven't paid anything to come in. The director is happy, but he takes me to the room where “The Woman in Red” was. There's only the wall left.",
+        "“I still come and drink a coffee here,” he says. “I miss her.”",
+        "I can't tell him the truth. But I can do something else.",
+        "“If you like,” I say, “I can make you a copy.”",
+        "“Really?” he asks. “You know how to do that?”"
+      ]
+    },
+    {
+      "id": "end_name",
+      "text": [
+        "L'homme riche emmène le tableau chez lui. Pendant une semaine, je dors très mal.",
+        "Puis le directeur m'appelle.",
+        "— Il a regardé derrière le tableau, dit-il. Il a trouvé votre nom. Il ne veut plus du tableau.",
+        "— Je suis désolé, dis-je.",
+        "— Alors, les enfants vont continuer à payer pour entrer. Mais ce n'est pas le pire. Je vous ai demandé si vous étiez sûr, et je vous ai cru.",
+        "Le soir, la police est devant chez moi. Je donne l'adresse de madame Vernet à la police, et je monte dans la voiture."
+      ],
+      "english": [
+        "The rich man takes the painting home. For a week, I sleep very badly.",
+        "Then the director calls me.",
+        "“He looked behind the painting,” he says. “He found your name. He doesn't want the painting anymore.”",
+        "“I'm sorry,” I say.",
+        "“So the children are going to keep paying to come in. But that isn't the worst thing. I asked you if you were sure, and I believed you.”",
+        "In the evening, the police are outside my house. I give the police Madame Vernet's address, and I get into the car."
+      ]
+    },
+    {
+      "id": "end_police",
+      "text": [
+        "La police va chez madame Vernet.",
+        "— C'est lui qui a tout fait ! dit-elle.",
+        "Mais elle va en prison, et moi non, parce que j'ai dit la vérité. Après ça, on parle de moi dans le journal, et plus personne ne me donne de travail. Au musée, le vrai tableau est à sa place, et l'homme riche va l'acheter.",
+        "Puis, un jour, un homme m'appelle.",
+        "— J'ai vu votre Femme en rouge dans le journal, dit-il. Elle est magnifique. Vous pouvez me faire la même ?",
+        "— Oui, dis-je. Mais cette fois, je vais écrire mon nom devant, et en très gros."
+      ],
+      "english": [
+        "The police go to Madame Vernet's.",
+        "“He's the one who did it all!” she says.",
+        "But she goes to prison, and I don't, because I told the truth. After that, they talk about me in the newspaper, and nobody gives me any work anymore. At the museum, the real painting is in its place, and the rich man is going to buy it.",
+        "Then, one day, a man calls me.",
+        "“I saw your Woman in Red in the newspaper,” he says. “She's magnificent. Can you make me one like her?”",
+        "“Yes,” I say. “But this time, I'm going to write my name on the front, and very big.”"
+      ]
+    },
+    {
+      "id": "end_two",
+      "text": [
+        "Quand madame Vernet ouvre la porte, elle voit le directeur, et elle comprend tout de suite.",
+        "— Vous avez volé l'argent du musée, dit-il. Donnez-moi la femme en rouge qui est chez vous, ou j'appelle la police.",
+        "Une heure plus tard, au musée, le vrai est à côté de ma copie. Le directeur les regarde longtemps tous les deux.",
+        "— Celui-ci, je vais le vendre, dit-il, et il me montre le vrai. L'autre reste ici, avec moi.",
+        "— Mais c'est un faux !",
+        "— Je sais. Mais c'est à elle que je dis bonjour.",
+        "Puis il me montre tous les autres tableaux du musée. Je dois les réparer, et il ne va pas me payer."
+      ],
+      "english": [
+        "When Madame Vernet opens the door, she sees the director, and she understands right away.",
+        "“You stole the museum's money,” he says. “Give me the woman in red that's in your house, or I'll call the police.”",
+        "An hour later, at the museum, the real one is next to my copy. The director looks at them both for a long time.",
+        "“This one, I'm going to sell,” he says, and he points to the real one. “The other one stays here, with me.”",
+        "“But it's a fake!”",
+        "“I know. But she's the one I say hello to.”",
+        "Then he shows me all the other paintings in the museum. I have to repair them, and he isn't going to pay me."
+      ]
+    },
+    {
+      "id": "end_swap",
+      "text": [
+        "— Alors, c'est moi, dit le directeur. Je suis triste parce qu'elle va partir.",
+        "L'homme riche achète le vrai tableau, et maintenant, le musée est plein d'enfants. Je n'ai presque pas menti.",
+        "Un mois plus tard, madame Vernet m'appelle.",
+        "— Votre copie est très belle dans ma chambre, dit-elle. Mais j'ai encore besoin d'argent, et j'ai trouvé quelqu'un qui veut l'acheter.",
+        "— Il sait que c'est un faux ?",
+        "— Pas encore, dit-elle."
+      ],
+      "english": [
+        "“Then it's me,” says the director. “I'm sad because she's going to leave.”",
+        "The rich man buys the real painting, and now the museum is full of children. I've hardly lied at all.",
+        "A month later, Madame Vernet calls me.",
+        "“Your copy is very beautiful in my bedroom,” she says. “But I need money again, and I've found somebody who wants to buy it.”",
+        "“Does he know that it's a fake?”",
+        "“Not yet,” she says."
+      ]
+    }
+  ]
+}

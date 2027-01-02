@@ -1,0 +1,569 @@
+{
+  "language": "fra",
+  "grams": 750,
+  "choice_grams": 750,
+  "title": "Le plombier",
+  "title_english": "The Plumber",
+  "genre": "crime comedy",
+  "names": [
+    "Ginette"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "plombier",
+        "plombiers"
+      ],
+      "english": "plumber"
+    },
+    {
+      "forms": [
+        "voleur"
+      ],
+      "english": "thief"
+    },
+    {
+      "forms": [
+        "semaine"
+      ],
+      "english": "week"
+    },
+    {
+      "forms": [
+        "madame",
+        "dame"
+      ],
+      "english": "ma'am, lady"
+    },
+    {
+      "forms": [
+        "policier"
+      ],
+      "english": "policeman"
+    },
+    {
+      "forms": [
+        "commissariat"
+      ],
+      "english": "police station"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Je suis un voleur. Je vais chez les gens quand ils ne sont pas là. Après, ils n'ont plus d'argent.",
+        "Aujourd'hui, je suis dans la maison d'une dame. On dirait qu'il n'y a personne. Mais il y a de l'eau. Il y en a même beaucoup trop !",
+        "— Ah, vous êtes là !",
+        "La dame est à la maison ! Mais elle n'a pas l'air d'avoir peur.",
+        "— Moi, c'est Ginette. Et vous, vous êtes le plombier, n'est-ce pas ? Ça fait une semaine que je vous attends !"
+      ],
+      "english": [
+        "I'm a thief. I go to people's homes when they aren't there. Afterwards, they don't have any money left.",
+        "Today, I'm in a lady's house. It looks like there's nobody. But there's water. There's even far too much of it!",
+        "“Ah, you're here!”",
+        "The lady is at home! But she doesn't seem to be afraid.",
+        "“I'm Ginette. And you're the plumber, aren't you? I've been waiting for you for a week!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you're the plumber.",
+          "answers": [
+            "Oui, je suis le plombier.",
+            "Oui, c'est moi, le plombier."
+          ],
+          "to": "yes"
+        },
+        {
+          "english": "Tell her that you have to leave.",
+          "answers": [
+            "Je dois partir.",
+            "Je dois partir, madame."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "yes",
+      "text": [
+        "— C'est très bien ! Alors, l'eau, c'est par ici. Et l'argent pour vous, c'est par là.",
+        "Je suis un voleur, et elle me dit où est l'argent !",
+        "Mais je sais aussi quoi faire avec l'eau. Mon père était plombier."
+      ],
+      "english": [
+        "“Very good! So, the water is this way. And the money for you is that way.”",
+        "I'm a thief, and she's telling me where the money is!",
+        "But I also know what to do about the water. My father was a plumber."
+      ],
+      "choices": [
+        {
+          "english": "Go see the water.",
+          "answers": [
+            "Je vais voir l'eau.",
+            "Moi, je vais voir l'eau."
+          ],
+          "to": "water"
+        },
+        {
+          "english": "Go see the money.",
+          "answers": [
+            "Je vais voir l'argent.",
+            "Moi, je vais voir l'argent."
+          ],
+          "to": "money"
+        }
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "— Partir ? Ah non ! Pas déjà ! Il y a de l'eau dans la maison, et je n'ai personne d'autre ! Et l'argent est là, pour vous !",
+        "Elle est à la porte, et je ne peux pas partir.",
+        "Je sais quoi faire avec l'eau, parce que mon père était plombier. Mais moi, je suis un voleur."
+      ],
+      "english": [
+        "“Leave? Oh no! Not already! There's water in the house, and I don't have anybody else! And the money is there, for you!”",
+        "She's at the door, and I can't leave.",
+        "I know what to do about the water, because my father was a plumber. But me, I'm a thief."
+      ],
+      "choices": [
+        {
+          "english": "Go see the water.",
+          "answers": [
+            "Je vais voir l'eau.",
+            "D'accord, je vais voir l'eau."
+          ],
+          "to": "water"
+        },
+        {
+          "english": "Tell her that you're a thief.",
+          "answers": [
+            "Je suis un voleur.",
+            "Madame, je suis un voleur."
+          ],
+          "to": "confess"
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "text": [
+        "L'argent est là. Il y en a vraiment beaucoup ! Et je suis tout seul. Ginette, elle, regarde l'eau.",
+        "— L'argent est pour vous ! me dit-elle de là-bas. C'est tout ce que j'ai. Mais je ne peux plus vivre comme ça !",
+        "Je peux partir avec l'argent. Ou je peux être plombier, comme mon père."
+      ],
+      "english": [
+        "The money is here. There's really a lot of it! And I'm all alone. Ginette is watching the water.",
+        "“The money is for you!” she says to me from over there. “It's all I have. But I can't live like this anymore!”",
+        "I can leave with the money. Or I can be a plumber, like my father."
+      ],
+      "choices": [
+        {
+          "english": "Leave with the money.",
+          "answers": [
+            "Je vais partir avec l'argent.",
+            "Moi, je vais partir avec l'argent."
+          ],
+          "to": "steal"
+        },
+        {
+          "english": "Go see the water.",
+          "answers": [
+            "Je vais voir l'eau.",
+            "Moi, je vais voir l'eau."
+          ],
+          "to": "water"
+        }
+      ]
+    },
+    {
+      "id": "steal",
+      "text": [
+        "Je suis dehors, avec l'argent. Mais Ginette est à la porte.",
+        "— Monsieur ! Où allez-vous ? L'eau est toujours là !",
+        "Elle ne sait pas que je suis un voleur."
+      ],
+      "english": [
+        "I'm outside, with the money. But Ginette is at the door.",
+        "“Sir! Where are you going? The water is still there!”",
+        "She doesn't know that I'm a thief."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're going to do it tomorrow.",
+          "answers": [
+            "Je vais le faire demain.",
+            "Je vais faire ça demain."
+          ],
+          "to": "end_lie"
+        },
+        {
+          "english": "Tell her that you're a thief, and the money is hers.",
+          "answers": [
+            "Je suis un voleur. L'argent est à vous.",
+            "L'argent est à vous. Je suis un voleur."
+          ],
+          "to": "confess2"
+        }
+      ]
+    },
+    {
+      "id": "confess",
+      "text": [
+        "— Un voleur ? Vous ?",
+        "Elle me regarde.",
+        "— Mais qu'est-ce que je vais faire d'un voleur, moi ? J'ai besoin d'un plombier !",
+        "— Mon père était plombier, madame.",
+        "— Ah ! Alors, vous savez quoi faire avec l'eau ?"
+      ],
+      "english": [
+        "“A thief? You?”",
+        "She looks at me.",
+        "“But what am I going to do with a thief? I need a plumber!”",
+        "“My father was a plumber, ma'am.”",
+        "“Ah! So you know what to do about the water?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you're going to do it.",
+          "answers": [
+            "Oui, je vais le faire.",
+            "Oui. Je vais le faire."
+          ],
+          "to": "fix"
+        },
+        {
+          "english": "Tell her no, you have to leave.",
+          "answers": [
+            "Non, je dois partir.",
+            "Non. Je dois partir, madame."
+          ],
+          "to": "end_leave"
+        }
+      ]
+    },
+    {
+      "id": "confess2",
+      "text": [
+        "— Un voleur ? Alors, ce n'est pas vous, le plombier ?",
+        "Elle a pris l'argent, et elle me regarde.",
+        "— Mais j'ai encore de l'eau dans la maison ! Qu'est-ce que je vais faire, moi ? J'ai besoin d'un plombier !",
+        "— Mon père était plombier, madame.",
+        "— Ah ! Alors, vous savez quoi faire avec l'eau ?"
+      ],
+      "english": [
+        "“A thief? So you're not the plumber?”",
+        "She has taken the money, and she looks at me.",
+        "“But I still have water in the house! What am I going to do? I need a plumber!”",
+        "“My father was a plumber, ma'am.”",
+        "“Ah! So you know what to do about the water?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you're going to do it.",
+          "answers": [
+            "Oui, je vais le faire.",
+            "Oui. Je vais le faire."
+          ],
+          "to": "fix"
+        },
+        {
+          "english": "Tell her no, you have to leave.",
+          "answers": [
+            "Non, je dois partir.",
+            "Non. Je dois partir, madame."
+          ],
+          "to": "end_leave"
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "text": [
+        "Je fais comme mon père, et ça va très vite. Un peu plus tard, l'eau n'est plus là.",
+        "— C'est fait, madame !",
+        "— Déjà ? Oh, merci ! Vous êtes le meilleur !",
+        "Mais il y a un homme à la porte.",
+        "— Bonjour, madame. Je suis le plombier.",
+        "— Deux plombiers ? dit Ginette. Mais moi, j'ai besoin d'un plombier, pas de deux !"
+      ],
+      "english": [
+        "I do as my father did, and it goes very quickly. A little later, the water is gone.",
+        "“It's done, ma'am!”",
+        "“Already? Oh, thank you! You're the best!”",
+        "But there's a man at the door.",
+        "“Hello, ma'am. I'm the plumber.”",
+        "“Two plumbers?” says Ginette. “But I need one plumber, not two!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he's late, and it's already done.",
+          "answers": [
+            "Vous êtes en retard. C'est déjà fait.",
+            "Vous êtes en retard, c'est déjà fait !"
+          ],
+          "to": "late"
+        },
+        {
+          "english": "Tell her the truth: he's the plumber, and you're a thief.",
+          "answers": [
+            "C'est lui, le plombier. Moi, je suis un voleur.",
+            "Le plombier, c'est lui. Je suis un voleur."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Say that he's a thief.",
+          "answers": [
+            "C'est un voleur !",
+            "Lui, c'est un voleur !"
+          ],
+          "to": "accuse"
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "text": [
+        "— Déjà fait ? Alors, je n'ai rien à faire ici, dit le plombier. Mais je veux quand même de l'argent.",
+        "— De l'argent pour quoi ? dit Ginette. Pour être en retard d'une semaine ?",
+        "Le plombier s'en va. Ginette me regarde.",
+        "— Mais vous, vous avez tout fait. Vous voulez l'argent, ou vous voulez manger avec moi ?"
+      ],
+      "english": [
+        "“Already done? Then there's nothing for me to do here,” says the plumber. “But I still want some money.”",
+        "“Money for what?” says Ginette. “For being a week late?”",
+        "The plumber goes away. Ginette looks at me.",
+        "“But you, you did everything. Do you want the money, or do you want to eat with me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you want the money.",
+          "answers": [
+            "Je veux l'argent.",
+            "Moi, je veux l'argent."
+          ],
+          "to": "end_job"
+        },
+        {
+          "english": "Tell her you want to eat with her.",
+          "answers": [
+            "Je veux manger avec vous.",
+            "Je veux bien manger avec vous."
+          ],
+          "to": "end_eat"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "— Un voleur ? dit le plombier. Il faut aller à la police, madame !",
+        "— Pourquoi ? L'argent est toujours là, et l'eau n'est plus là ! dit Ginette. Lui, il a tout fait. Et vous, vous êtes en retard d'une semaine !",
+        "Le plombier s'en va. Ginette me regarde.",
+        "— Alors, monsieur le voleur, vous voulez l'argent, ou vous voulez manger avec moi ?"
+      ],
+      "english": [
+        "“A thief?” says the plumber. “You have to go to the police, ma'am!”",
+        "“Why? The money is still here, and the water isn't here anymore!” says Ginette. “He did everything. And you, you're a week late!”",
+        "The plumber goes away. Ginette looks at me.",
+        "“So, Mr. Thief, do you want the money, or do you want to eat with me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you want the money.",
+          "answers": [
+            "Je veux l'argent.",
+            "Moi, je veux l'argent."
+          ],
+          "to": "end_job"
+        },
+        {
+          "english": "Tell her you want to eat with her.",
+          "answers": [
+            "Je veux manger avec vous.",
+            "Je veux bien manger avec vous."
+          ],
+          "to": "end_eat"
+        }
+      ]
+    },
+    {
+      "id": "fix",
+      "text": [
+        "Je fais comme mon père, et ça va très vite. Un peu plus tard, l'eau n'est plus là.",
+        "— C'est fait, madame !",
+        "— Déjà ? Mais vous êtes le meilleur des plombiers !",
+        "— Non, madame. Je suis un voleur.",
+        "— Oui, oui, je sais. Alors, vous voulez l'argent, ou vous voulez manger avec moi ?"
+      ],
+      "english": [
+        "I do as my father did, and it goes very quickly. A little later, the water is gone.",
+        "“It's done, ma'am!”",
+        "“Already? But you're the best of plumbers!”",
+        "“No, ma'am. I'm a thief.”",
+        "“Yes, yes, I know. So, do you want the money, or do you want to eat with me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you want the money.",
+          "answers": [
+            "Je veux l'argent.",
+            "Moi, je veux l'argent."
+          ],
+          "to": "end_job"
+        },
+        {
+          "english": "Tell her you want to eat with her.",
+          "answers": [
+            "Je veux manger avec vous.",
+            "Je veux bien manger avec vous."
+          ],
+          "to": "end_eat"
+        }
+      ]
+    },
+    {
+      "id": "accuse",
+      "text": [
+        "— Moi ? dit le plombier. Le voleur, c'est lui ! Et le plombier, c'est moi ! On va voir ça avec la police !",
+        "Un peu plus tard, la police est là. Et la police ne regarde pas le plombier. Elle me regarde, moi.",
+        "— Lui, c'est mon plombier, dit Ginette.",
+        "— Encore vous ! me dit un policier. Alors, aujourd'hui, vous êtes plombier ?"
+      ],
+      "english": [
+        "“Me?” says the plumber. “He's the thief! And I'm the plumber! We'll see about this with the police!”",
+        "A little later, the police are here. And the police don't look at the plumber. They look at me.",
+        "“He's my plumber,” says Ginette.",
+        "“You again!” a policeman says to me. “So, today you're a plumber?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, today you're a plumber.",
+          "answers": [
+            "Oui, aujourd'hui, je suis plombier.",
+            "Oui, je suis plombier."
+          ],
+          "to": "end_free"
+        },
+        {
+          "english": "Say no, you're a thief.",
+          "answers": [
+            "Non, je suis un voleur.",
+            "Non. Je suis un voleur."
+          ],
+          "to": "end_police"
+        }
+      ]
+    },
+    {
+      "id": "end_lie",
+      "text": [
+        "— Demain ? Pas aujourd'hui ? me dit-elle. D'accord… Vous avez déjà l'argent, alors à demain !",
+        "Un peu plus tard, je suis chez moi. J'ai tout l'argent de Ginette.",
+        "Mais je ne peux pas dormir. Demain, elle va attendre le plombier. Elle va l'attendre avec de l'eau dans la maison, et elle n'a plus d'argent.",
+        "Mon père était plombier, et moi, je suis un voleur."
+      ],
+      "english": [
+        "“Tomorrow? Not today?” she says to me. “All right... You already have the money, so see you tomorrow!”",
+        "A little later, I'm at my place. I have all of Ginette's money.",
+        "But I can't sleep. Tomorrow, she's going to wait for the plumber. She's going to wait for him with water in the house, and she doesn't have any money left.",
+        "My father was a plumber, and I'm a thief."
+      ]
+    },
+    {
+      "id": "end_leave",
+      "text": [
+        "— Alors, vous pouvez partir, me dit Ginette. Moi, je vais encore attendre le plombier.",
+        "Je suis dehors, et je n'ai pas d'argent. Et là, il y a un homme.",
+        "— Bonjour, monsieur. Je suis le plombier. Où est la maison de Ginette, s'il vous plaît ?",
+        "— C'est là. Allez-y vite ! Vous êtes en retard d'une semaine !"
+      ],
+      "english": [
+        "“Then you can leave,” Ginette says to me. “I'm going to wait for the plumber some more.”",
+        "I'm outside, and I don't have any money. And just then, there's a man.",
+        "“Hello, sir. I'm the plumber. Where is Ginette's house, please?”",
+        "“It's there. Go quickly! You're a week late!”"
+      ]
+    },
+    {
+      "id": "end_job",
+      "text": [
+        "— Voilà, me dit Ginette. C'est pour vous.",
+        "C'est de l'argent, et c'est vraiment à moi. On me l'a donné !",
+        "— Et vous savez, me dit-elle, il y a aussi de l'eau chez mon fils. Vous pouvez y aller demain ?",
+        "Maintenant, je vais chez les gens quand ils sont à la maison. Et après, ils ont encore de l'argent.",
+        "Je ne suis plus un voleur. Je suis plombier, comme mon père."
+      ],
+      "english": [
+        "“Here,” Ginette says to me. “It's for you.”",
+        "It's money, and it's really mine. Somebody gave it to me!",
+        "“And you know,” she says to me, “there's water at my son's place too. Can you go there tomorrow?”",
+        "Now I go to people's homes when they're there. And afterwards, they still have money.",
+        "I'm not a thief anymore. I'm a plumber, like my father."
+      ]
+    },
+    {
+      "id": "end_eat",
+      "text": [
+        "— Très bien ! me dit Ginette. J'ai fait à manger pour deux.",
+        "On est bien, tous les deux. Ginette a toujours quelque chose à dire, et moi, j'aime bien ça.",
+        "— Et demain, vous pouvez venir ? me dit-elle.",
+        "— Demain ? Mais l'eau n'est plus là.",
+        "— Je sais. Mais on peut manger ensemble.",
+        "— D'accord, Ginette. À demain !"
+      ],
+      "english": [
+        "“Very good!” Ginette says to me. “I've made food for two.”",
+        "We have a nice time, the two of us. Ginette always has something to say, and I like that.",
+        "“And tomorrow, can you come?” she says to me.",
+        "“Tomorrow? But the water is gone.”",
+        "“I know. But we can eat together.”",
+        "“All right, Ginette. See you tomorrow!”"
+      ]
+    },
+    {
+      "id": "end_free",
+      "text": [
+        "— Et c'est le meilleur ! dit Ginette. Il a tout fait, et très vite !",
+        "— Et l'argent, madame ? Il est encore là ?",
+        "— L'argent ? Oui, tout est là.",
+        "— C'est bien, me dit le policier. Il faut être plombier plus souvent.",
+        "La police s'en va, et l'autre plombier aussi. Ginette me regarde.",
+        "— Aujourd'hui plombier, me dit-elle. Et hier ?",
+        "— Hier, j'étais un voleur, madame.",
+        "— Alors, demain, il faut encore être plombier !"
+      ],
+      "english": [
+        "“And he's the best!” says Ginette. “He did everything, and very quickly!”",
+        "“And the money, ma'am? Is it still here?”",
+        "“The money? Yes, it's all here.”",
+        "“That's good,” the policeman says to me. “You should be a plumber more often.”",
+        "The police go away, and so does the other plumber. Ginette looks at me.",
+        "“Today a plumber,” she says to me. “And yesterday?”",
+        "“Yesterday I was a thief, ma'am.”",
+        "“Then tomorrow, you have to be a plumber again!”"
+      ]
+    },
+    {
+      "id": "end_police",
+      "text": [
+        "— Alors, vous allez venir avec nous.",
+        "— Mais il n'a rien fait de mal ici ! dit Ginette.",
+        "— Pas ici, madame. Mais là où il va, les gens n'ont plus d'argent.",
+        "Une semaine après, je suis encore au commissariat. Mais aujourd'hui, il y a quelqu'un pour moi. C'est Ginette !",
+        "— Encore une fois, il y a de l'eau dans la maison ! me dit-elle. Vous pouvez venir ?",
+        "— Pas cette semaine, madame."
+      ],
+      "english": [
+        "“Then you're going to come with us.”",
+        "“But he hasn't done anything wrong here!” says Ginette.",
+        "“Not here, ma'am. But wherever he goes, people don't have any money left.”",
+        "A week later, I'm still at the police station. But today, there's somebody here for me. It's Ginette!",
+        "“Once again, there's water in the house!” she says to me. “Can you come?”",
+        "“Not this week, ma'am.”"
+      ]
+    }
+  ]
+}

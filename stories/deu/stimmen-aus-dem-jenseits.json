@@ -1,0 +1,493 @@
+{
+  "language": "deu",
+  "grams": 5000,
+  "choice_grams": 2500,
+  "title": "Das Medium",
+  "title_english": "The Medium",
+  "genre": "con story",
+  "names": [
+    "Leopold",
+    "Leopolds",
+    "Adele"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Klavier"
+      ],
+      "english": "piano"
+    },
+    {
+      "forms": [
+        "Medium"
+      ],
+      "english": "medium, somebody who talks to the dead"
+    },
+    {
+      "forms": [
+        "gespart"
+      ],
+      "english": "saved (money)"
+    },
+    {
+      "forms": [
+        "Toten",
+        "Toter"
+      ],
+      "english": "the dead"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Ich bin ein Medium. Die Leute bezahlen mich, damit ich für sie mit den Toten rede.",
+        "Das ist natürlich gelogen. Mir hat noch nie ein Toter etwas gesagt. Aber vorher rede ich immer mit den Nachbarn, und die erzählen mir alles, was ich wissen muss.",
+        "Heute Abend bin ich bei Adele. Ihr Mann Leopold ist im Winter gestorben. Von den Nachbarn weiß ich, dass die beiden oft zusammen Klavier gespielt haben und dass er sie immer „Liebling“ genannt hat.",
+        "Viel Geld bekomme ich heute nicht. Aber ich habe einen Plan: Leopold soll ihr sagen, dass sie mir mehr geben muss.",
+        "Wir sitzen neben Leopolds Klavier am Tisch. Hier ist das Licht aus, nur in der Küche ist es noch an.",
+        "„Leopold“, rufe ich, „bist du da?“",
+        "„Ja“, sagt ein Mann hinter mir. „Und wer sind Sie?“",
+        "Ich sehe mich um. Da ist niemand!",
+        "„Und? Ist er da?“, fragt Adele. Sie hat die Stimme nicht gehört."
+      ],
+      "english": [
+        "I'm a medium. People pay me to talk to the dead for them.",
+        "That's a lie, of course. No dead person has ever said anything to me. But I always talk to the neighbours first, and they tell me everything I need to know.",
+        "This evening I'm at Adele's. Her husband Leopold died in the winter. From the neighbours I know that the two of them often played the piano together and that he always called her “darling”.",
+        "I'm not getting much money today. But I have a plan: Leopold is going to tell her that she has to give me more.",
+        "We're sitting at the table next to Leopold's piano. The light is off in here, it's only still on in the kitchen.",
+        "“Leopold,” I call, “are you there?”",
+        "“Yes,” says a man behind me. “And who are you?”",
+        "I look round. There's nobody there!",
+        "“Well? Is he there?” asks Adele. She didn't hear the voice."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that her husband is here.",
+          "answers": [
+            "Ihr Mann ist hier.",
+            "Ja, Ihr Mann ist hier.",
+            "Ihr Mann ist da."
+          ],
+          "to": "hier"
+        },
+        {
+          "english": "Ask the voice who's speaking.",
+          "answers": [
+            "Wer spricht da?",
+            "Wer sind Sie?",
+            "Wer ist da?"
+          ],
+          "to": "wer"
+        }
+      ]
+    },
+    {
+      "id": "hier",
+      "text": [
+        "Adele nimmt meine Hand. „Was sagt er?“",
+        "„Er sagt: Guten Abend, mein Liebling.“",
+        "„Das habe ich nicht gesagt!“, ruft die Stimme. „Liebling habe ich sie nur vor den Nachbarn genannt. Wenn wir allein waren, war sie mein kleiner Fisch. Weil sie so gern schwimmt.“",
+        "Davon haben mir die Nachbarn nichts erzählt! Mir wird ganz kalt. Das ist wirklich Leopold!",
+        "Adele nimmt ihre Hand wieder weg. „Liebling?“, sagt sie. „Sind Sie sicher, dass das Leopold ist?“"
+      ],
+      "english": [
+        "Adele takes my hand. “What does he say?”",
+        "“He says: Good evening, my darling.”",
+        "“I didn't say that!” calls the voice. “I only called her darling in front of the neighbours. When we were alone, she was my little fish. Because she likes swimming so much.”",
+        "The neighbours didn't tell me anything about that! I go quite cold. That really is Leopold!",
+        "Adele takes her hand away again. “Darling?” she says. “Are you sure that's Leopold?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that he called her his fish.",
+          "answers": [
+            "Er hat Sie seinen Fisch genannt.",
+            "Sie sind sein Fisch."
+          ],
+          "to": "glaubt"
+        },
+        {
+          "english": "Tell her that Leopold wants her to give you money.",
+          "answers": [
+            "Leopold will, dass Sie mir Geld geben.",
+            "Er will, dass Sie mir Geld geben.",
+            "Sie sollen mir Geld geben."
+          ],
+          "to": "plan"
+        }
+      ]
+    },
+    {
+      "id": "wer",
+      "text": [
+        "„Leopold natürlich“, sagt die Stimme. „Sie haben mich doch gerufen. Kann Adele mich nicht hören?“",
+        "„Nein“, sage ich.",
+        "„Dann sagen Sie ihr bitte, dass mein kleiner Fisch nicht traurig sein soll. So habe ich sie immer genannt, wenn wir allein waren. Weil sie so gern schwimmt.“",
+        "Davon haben mir die Nachbarn nichts erzählt! Mir wird ganz kalt. Das ist wirklich Leopold!",
+        "„Mit wem reden Sie denn?“, fragt Adele. „Mit Leopold? Was sagt er?“"
+      ],
+      "english": [
+        "“Leopold, of course,” says the voice. “You called me, after all. Can't Adele hear me?”",
+        "“No,” I say.",
+        "“Then please tell her that my little fish shouldn't be sad. That's what I always called her when we were alone. Because she likes swimming so much.”",
+        "The neighbours didn't tell me anything about that! I go quite cold. That really is Leopold!",
+        "“Who are you talking to?” asks Adele. “To Leopold? What does he say?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that he called her his fish.",
+          "answers": [
+            "Er hat Sie seinen Fisch genannt.",
+            "Sie sind sein Fisch."
+          ],
+          "to": "glaubt"
+        },
+        {
+          "english": "Tell her that Leopold wants her to give you money.",
+          "answers": [
+            "Leopold will, dass Sie mir Geld geben.",
+            "Er will, dass Sie mir Geld geben.",
+            "Sie sollen mir Geld geben."
+          ],
+          "to": "plan"
+        }
+      ]
+    },
+    {
+      "id": "glaubt",
+      "text": [
+        "Adele wird ganz weiß im Gesicht. „Das weiß sonst niemand“, sagt sie. „Er ist wirklich hier!“",
+        "Dann wird sie traurig. „An seinem letzten Tag haben wir uns gestritten. Ich wollte immer das Meer sehen, und er hat immer gesagt, dass wir kein Geld dafür haben. Da habe ich zu ihm gesagt, dass er keine Freude am Leben hat. Bitte fragen Sie ihn, ob er mir böse ist!“"
+      ],
+      "english": [
+        "Adele turns quite white in the face. “Nobody else knows that,” she says. “He's really here!”",
+        "Then she becomes sad. “On his last day we had an argument. I always wanted to see the sea, and he always said we didn't have the money for it. So I told him that he takes no joy in life. Please ask him if he's angry with me!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Leopold if he's angry with her.",
+          "answers": [
+            "Sind Sie ihr böse?",
+            "Leopold, sind Sie ihr böse?",
+            "Sind Sie böse auf sie?"
+          ],
+          "to": "boese"
+        },
+        {
+          "english": "Tell her that Leopold wants her to give you money.",
+          "answers": [
+            "Leopold will, dass Sie mir Geld geben.",
+            "Er will, dass Sie mir Geld geben.",
+            "Sie sollen mir Geld geben."
+          ],
+          "to": "plan"
+        }
+      ]
+    },
+    {
+      "id": "boese",
+      "text": [
+        "„Böse? Nein!“, sagt Leopold. „Sie hatte ja recht. Aber ich hatte einen Plan! Ich habe zehn Jahre lang Geld gespart, damit wir das Meer sehen können. Es liegt im Klavier. Sie weiß nichts davon. Zum Geburtstag wollte ich es ihr geben, und dann bin ich gestorben.“",
+        "„Er ist Ihnen nicht böse“, sage ich zu Adele.",
+        "„Da bin ich aber froh“, sagt sie. „Morgen muss ich nämlich sein Klavier verkaufen, weil ich das Geld für die Wohnung brauche. Ich hatte Angst, dass er deshalb auch noch böse wird.“",
+        "„Was?“, ruft Leopold. „Das darf sie nicht! Sagen Sie ihr das mit dem Geld!“",
+        "Zehn Jahre lang gespart! Das muss sehr viel Geld sein. Und nur ich weiß davon."
+      ],
+      "english": [
+        "“Angry? No!” says Leopold. “She was right. But I had a plan! For ten years I saved money so that we could see the sea. It's in the piano. She doesn't know about it. I wanted to give it to her for her birthday, and then I died.”",
+        "“He isn't angry with you,” I say to Adele.",
+        "“I'm so glad,” she says. “You see, tomorrow I have to sell his piano, because I need the money for the flat. I was afraid that he'd get angry about that too.”",
+        "“What?” calls Leopold. “She mustn't! Tell her about the money!”",
+        "Saved for ten years! That must be a lot of money. And I'm the only one who knows about it."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that there's money in the piano.",
+          "answers": [
+            "Im Klavier ist Geld.",
+            "In dem Klavier ist Geld.",
+            "Im Klavier liegt Geld."
+          ],
+          "to": "wahrheit"
+        },
+        {
+          "english": "Tell her that Leopold wants to give you the piano.",
+          "answers": [
+            "Leopold will mir das Klavier geben.",
+            "Er will mir das Klavier geben.",
+            "Leopold will, dass ich das Klavier habe.",
+            "Ich soll das Klavier bekommen."
+          ],
+          "to": "klavier"
+        },
+        {
+          "english": "Tell her that you aren't a medium.",
+          "answers": [
+            "Ich bin kein Medium.",
+            "Ich bin eigentlich kein Medium."
+          ],
+          "to": "ehrlich"
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "text": [
+        "„Geld?“, sagt Adele. „Mehr sagt er nicht? Wie viel will er denn?“",
+        "„Viel. Alles, was Sie haben.“",
+        "„Aber ich habe doch kein Geld“, sagt sie. „Ich kann nicht einmal die Wohnung bezahlen. Darum wird morgen sein Klavier verkauft.“",
+        "„Mein Klavier?“, ruft Leopold, und plötzlich beginnt das Klavier zu spielen, ganz allein.",
+        "„Das ist unser Lied!“, sagt Adele. „Leopold spielt unser Lied!“",
+        "„Lassen Sie meine Frau in Ruhe, Sie Lügner“, sagt Leopold zu mir. „Sagen Sie ihr lieber die Wahrheit: Im Klavier liegt Geld. Ich habe es zehn Jahre lang gespart, damit wir das Meer sehen können. Sie weiß nichts davon.“",
+        "Zehn Jahre lang gespart! Das muss sehr viel Geld sein. Und nur ich weiß davon."
+      ],
+      "english": [
+        "“Money?” says Adele. “Is that all he says? How much does he want, then?”",
+        "“A lot. Everything you have.”",
+        "“But I don't have any money,” she says. “I can't even pay for the flat. That's why his piano is being sold tomorrow.”",
+        "“My piano?” calls Leopold, and suddenly the piano starts to play, all by itself.",
+        "“That's our song!” says Adele. “Leopold is playing our song!”",
+        "“Leave my wife alone, you liar,” Leopold says to me. “Tell her the truth instead: there's money in the piano. I saved it for ten years so that we could see the sea. She doesn't know about it.”",
+        "Saved for ten years! That must be a lot of money. And I'm the only one who knows about it."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that there's money in the piano.",
+          "answers": [
+            "Im Klavier ist Geld.",
+            "In dem Klavier ist Geld.",
+            "Im Klavier liegt Geld."
+          ],
+          "to": "wahrheit"
+        },
+        {
+          "english": "Tell her that Leopold wants to give you the piano.",
+          "answers": [
+            "Leopold will mir das Klavier geben.",
+            "Er will mir das Klavier geben.",
+            "Leopold will, dass ich das Klavier habe.",
+            "Ich soll das Klavier bekommen."
+          ],
+          "to": "klavier"
+        },
+        {
+          "english": "Tell her that you aren't a medium.",
+          "answers": [
+            "Ich bin kein Medium.",
+            "Ich bin eigentlich kein Medium."
+          ],
+          "to": "ehrlich"
+        }
+      ]
+    },
+    {
+      "id": "wahrheit",
+      "text": [
+        "Adele macht das Licht an und macht das Klavier auf. Sie muss nicht lange suchen.",
+        "„So viel Geld!“, sagt sie. „Und hier steht etwas: ‚Damit du das Meer sehen kannst. Dein Leopold.‘“ Sie lacht, und dabei weint sie auch ein bisschen.",
+        "Dann hält sie mir einen Teil von dem Geld hin. „Hier, das ist für Sie. Ohne Sie hätte ich das Klavier morgen verkauft, und das Geld wäre weg.“",
+        "So viel Geld hatte ich noch nie in der Hand. Leopold sagt nichts."
+      ],
+      "english": [
+        "Adele turns on the light and opens the piano. She doesn't have to search for long.",
+        "“So much money!” she says. “And there's something written here: ‘So that you can see the sea. Your Leopold.’” She laughs, and she cries a little too.",
+        "Then she holds out part of the money to me. “Here, this is for you. Without you I would have sold the piano tomorrow, and the money would be gone.”",
+        "I've never had so much money in my hand. Leopold says nothing."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it's too much.",
+          "answers": [
+            "Das ist zu viel.",
+            "Nein, das ist zu viel.",
+            "Das ist zu viel Geld.",
+            "Das ist viel zu viel."
+          ],
+          "to": "end_hundert"
+        },
+        {
+          "english": "Take the money and thank her.",
+          "answers": [
+            "Vielen Dank!",
+            "Danke!",
+            "Danke, das ist sehr nett.",
+            "Vielen Dank, das ist sehr nett von Ihnen."
+          ],
+          "to": "end_nehmen"
+        }
+      ]
+    },
+    {
+      "id": "klavier",
+      "text": [
+        "„Lügner!“, ruft Leopold, und das Klavier spielt sehr laut, ganz allein.",
+        "Aber Adele hört nur die Musik. „Wie schön!“, sagt sie. „Er ist glücklich! Dann sollen Sie das Klavier haben, wenn er das so will. Dann muss ich eben mein Auto verkaufen.“",
+        "Am nächsten Tag steht das Klavier bei mir zu Hause. Und das Geld ist wirklich drin. Ich bin reich!",
+        "Aber in der Nacht beginnt das Klavier zu spielen. In der nächsten Nacht auch, und in der Nacht danach. Immer dasselbe Lied! Seit einer Woche habe ich nicht mehr geschlafen.",
+        "„Bringen Sie alles zu Adele zurück“, sagt Leopold. „Dann höre ich auf.“"
+      ],
+      "english": [
+        "“Liar!” calls Leopold, and the piano plays very loudly, all by itself.",
+        "But Adele only hears the music. “How beautiful!” she says. “He's happy! Then you shall have the piano, if that's what he wants. Then I'll just have to sell my car.”",
+        "The next day the piano is at my home. And the money really is in it. I'm rich!",
+        "But in the night the piano starts to play. The next night too, and the night after that. Always the same song! I haven't slept for a week.",
+        "“Take everything back to Adele,” says Leopold. “Then I'll stop.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you'll bring everything back to her.",
+          "answers": [
+            "Ich bringe ihr alles zurück.",
+            "Ich bringe alles zurück.",
+            "Gut, ich bringe alles zurück."
+          ],
+          "to": "end_zurueck"
+        },
+        {
+          "english": "Tell him that you're going to sell the piano.",
+          "answers": [
+            "Ich werde das Klavier verkaufen.",
+            "Dann werde ich das Klavier verkaufen.",
+            "Ich will das Klavier verkaufen."
+          ],
+          "to": "end_verkauft"
+        }
+      ]
+    },
+    {
+      "id": "ehrlich",
+      "text": [
+        "„Ich kann gar nicht mit den Toten reden“, sage ich. „Ich habe immer gelogen, mein Leben lang. Aber heute höre ich zum ersten Mal wirklich eine Stimme. Ihr Mann ist hier, Adele.“",
+        "Adele steht auf und macht das Licht an.",
+        "„Dass Leopold hier ist, weiß ich“, sagt sie. „Aber Sie haben mich angelogen. Warum soll ich Ihnen jetzt noch irgendetwas glauben?“",
+        "„Das haben Sie ja toll gemacht“, sagt Leopold."
+      ],
+      "english": [
+        "“I can't talk to the dead at all,” I say. “I've always lied, my whole life. But today, for the first time, I really hear a voice. Your husband is here, Adele.”",
+        "Adele gets up and turns on the light.",
+        "“I know that Leopold is here,” she says. “But you lied to me. Why should I believe anything you say now?”",
+        "“Well, you did that brilliantly,” says Leopold."
+      ],
+      "choices": [
+        {
+          "english": "Tell her to look inside the piano.",
+          "answers": [
+            "Sehen Sie im Klavier nach!",
+            "Sehen Sie mal ins Klavier!",
+            "Sehen Sie in das Klavier!",
+            "Machen Sie das Klavier auf!"
+          ],
+          "to": "end_ehrlich"
+        },
+        {
+          "english": "Tell her that you'd better go.",
+          "answers": [
+            "Ich gehe jetzt besser.",
+            "Ich gehe lieber.",
+            "Dann gehe ich jetzt.",
+            "Ich sollte jetzt gehen."
+          ],
+          "to": "end_gehen"
+        }
+      ]
+    },
+    {
+      "id": "end_hundert",
+      "text": [
+        "„Sie sind ein guter Mensch“, sagt Adele. Ich nehme nur das, was sie mir vorher versprochen hat.",
+        "„Na ja“, sagt Leopold hinter mir. „Heute vielleicht.“",
+        "Im Sommer schickt mir Adele ein Foto. Darauf ist das Meer. „Das Wasser ist wunderbar“, schreibt sie. „Ich gehe jeden Tag schwimmen. Und das Klavier habe ich behalten.“",
+        "Ich habe nie wieder eine Stimme gehört. Aber als Medium wollte ich danach auch nicht mehr arbeiten. Ich habe mir eine andere Arbeit gesucht."
+      ],
+      "english": [
+        "“You're a good person,” says Adele. I only take what she promised me before.",
+        "“Well,” says Leopold behind me. “Today, maybe.”",
+        "In the summer Adele sends me a photo. It shows the sea. “The water is wonderful,” she writes. “I swim every day. And I've kept the piano.”",
+        "I never heard a voice again. But after that I didn't want to work as a medium any more either. I've found myself a different job."
+      ]
+    },
+    {
+      "id": "end_nehmen",
+      "text": [
+        "Ich nehme das Geld und gehe schnell nach Hause. So gut hat noch nie jemand bezahlt.",
+        "Adele kann jetzt das Meer sehen. Aber vorher erzählt sie allen von mir, die sie kennt, und nun wollen viele mit ihren Toten reden.",
+        "Am nächsten Abend bin ich schon bei einer Frau, die mit ihrer Mutter reden will. Das Licht ist aus. „Ist sie da?“, fragt die Frau.",
+        "Ich warte lange, aber ich höre nichts. „Ja“, sage ich dann, „sie ist da.“",
+        "Es ist wieder alles gelogen, so wie früher."
+      ],
+      "english": [
+        "I take the money and quickly go home. Nobody has ever paid so well.",
+        "Adele can see the sea now. But first she tells everybody she knows about me, and now a lot of people want to talk to their dead.",
+        "The next evening I'm already with a woman who wants to talk to her mother. The light is off. “Is she there?” asks the woman.",
+        "I wait for a long time, but I hear nothing. “Yes,” I say then, “she's here.”",
+        "It's all lies again, just like before."
+      ]
+    },
+    {
+      "id": "end_zurueck",
+      "text": [
+        "Ich bringe Adele das Klavier und das Geld zurück. „Das hat Leopold gespart, damit Sie das Meer sehen können“, sage ich. „Ich habe Sie angelogen.“",
+        "Adele sieht erst das Geld an und dann mich. „Raus hier!“, sagt sie.",
+        "Ich gehe. Draußen auf der Straße höre ich dann das Klavier. Es ist wieder das Lied. Aber Leopold ist das nicht, er hat nie so langsam gespielt. Das ist Adele.",
+        "Am Abend bin ich ganz allein. Ich gehe ins Bett und kann endlich wieder schlafen."
+      ],
+      "english": [
+        "I bring Adele the piano and the money back. “Leopold saved this so that you could see the sea,” I say. “I lied to you.”",
+        "Adele looks first at the money and then at me. “Get out!” she says.",
+        "I go. Then, outside in the street, I hear the piano. It's the song again. But that isn't Leopold, he never played so slowly. That's Adele.",
+        "In the evening I'm all alone. I go to bed and can finally sleep again."
+      ]
+    },
+    {
+      "id": "end_verkauft",
+      "text": [
+        "Zwei Männer holen das Klavier ab. Das Geld gebe ich natürlich nicht her.",
+        "Am Abend ist es wunderbar still. Ich gehe ins Bett und mache das Licht aus.",
+        "„Das Klavier ist weg“, sagt Leopold direkt neben meinem Kopf. „Aber ich kann auch singen.“",
+        "Und dann singt er, die ganze Nacht. Er singt wirklich sehr schlecht.",
+        "Das ist jetzt drei Monate her. Ich bin reich, und ich habe keine Nacht mehr geschlafen."
+      ],
+      "english": [
+        "Two men pick up the piano. I don't give up the money, of course.",
+        "In the evening it's wonderfully quiet. I go to bed and turn off the light.",
+        "“The piano is gone,” says Leopold right next to my head. “But I can also sing.”",
+        "And then he sings, all night long. He really sings very badly.",
+        "That was three months ago now. I'm rich, and I haven't slept a single night since."
+      ]
+    },
+    {
+      "id": "end_ehrlich",
+      "text": [
+        "Adele macht das Klavier auf, und dann sagt sie lange nichts. Da liegt sehr viel Geld, und ein Brief ist auch dabei: „Damit du das Meer sehen kannst. Dein Leopold.“",
+        "„Das hat er mir gerade erzählt“, sage ich. „Er hat zehn Jahre lang gespart.“",
+        "„Ich glaube Ihnen“, sagt Adele. „Aber Sie haben viele Menschen angelogen. Das muss aufhören.“",
+        "„Hören Sie auf meine Frau“, sagt Leopold.",
+        "Ich will kein Geld von ihr. Und mit dem Lügen habe ich an diesem Abend aufgehört."
+      ],
+      "english": [
+        "Adele opens the piano, and then she says nothing for a long time. There's a great deal of money, and a letter too: “So that you can see the sea. Your Leopold.”",
+        "“He told me about it just now,” I say. “He saved for ten years.”",
+        "“I believe you,” says Adele. “But you've lied to a lot of people. That has to stop.”",
+        "“Listen to my wife,” says Leopold.",
+        "I don't want any money from her. And that evening I stopped lying."
+      ]
+    },
+    {
+      "id": "end_gehen",
+      "text": [
+        "Adele hält mich nicht auf. Am nächsten Tag will ich ihr doch noch von dem Geld erzählen, aber sie macht mir die Tür nicht mehr auf.",
+        "Dann verkauft sie das Klavier. Der Mann, der es gekauft hat, findet das Geld und sagt es niemandem. Adele hat nie davon erfahren.",
+        "Das weiß ich von Leopold. Der wohnt jetzt nämlich bei mir. „Sie hätten nur einen Satz sagen müssen“, sagt er jeden Morgen beim Frühstück. „Nur einen!“",
+        "Er hat ja recht. Und er redet sehr viel."
+      ],
+      "english": [
+        "Adele doesn't stop me. The next day I want to tell her about the money after all, but she won't open the door to me any more.",
+        "Then she sells the piano. The man who bought it finds the money and doesn't tell anybody. Adele never found out about it.",
+        "I know that from Leopold. You see, he lives with me now. “You only had to say one sentence,” he says every morning at breakfast. “Just one!”",
+        "He's right. And he talks a lot."
+      ]
+    }
+  ]
+}

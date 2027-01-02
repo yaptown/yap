@@ -1,0 +1,437 @@
+{
+  "language": "rus",
+  "grams": 2500,
+  "choice_grams": 1500,
+  "title": "Магазин потерянного",
+  "title_english": "The Shop of Lost Things",
+  "genre": "fantasy",
+  "names": [
+    "Ефим",
+    "Ефима"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "магазин",
+        "магазина"
+      ],
+      "english": "shop"
+    },
+    {
+      "forms": [
+        "потеряла",
+        "потерянного",
+        "потеряли"
+      ],
+      "english": "lost"
+    },
+    {
+      "forms": [
+        "подруга",
+        "подруги"
+      ],
+      "english": "friend (a woman)"
+    },
+    {
+      "forms": [
+        "ждала"
+      ],
+      "english": "waited"
+    },
+    {
+      "forms": [
+        "приехала"
+      ],
+      "english": "came, arrived"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Идёт дождь, а свой зонтик я вчера где-то потеряла. Рядом какой-то магазин, и я иду туда.",
+        "Чего здесь только нет! Очки, ключи, книги, часы, даже велосипед.",
+        "— Добрый вечер, — говорит старик. — Меня зовут Ефим, и это магазин потерянного. Здесь есть всё, что люди потеряли. Вот ваш зонтик.",
+        "И это правда мой зонтик!",
+        "— А вот ваше письмо, — говорит он."
+      ],
+      "english": [
+        "It's raining, and I lost my umbrella somewhere yesterday. There's some shop nearby, and I go in there.",
+        "What don't they have here! Glasses, keys, books, watches, even a bicycle.",
+        "“Good evening,” says an old man. “My name is Yefim, and this is the shop of lost things. Everything that people have lost is here. Here's your umbrella.”",
+        "And it really is my umbrella!",
+        "“And here's your letter,” he says."
+      ],
+      "choices": [
+        {
+          "english": "Say that this letter isn't for you.",
+          "answers": [
+            "Это письмо не для меня.",
+            "Это не для меня.",
+            "Это письмо не мне.",
+            "Нет, это письмо не мне."
+          ],
+          "to": "notmine"
+        },
+        {
+          "english": "Ask what letter this is.",
+          "answers": [
+            "Что это за письмо?",
+            "Какое письмо?",
+            "А что это за письмо?"
+          ],
+          "to": "letter"
+        }
+      ]
+    },
+    {
+      "id": "notmine",
+      "text": [
+        "— Для вас, для вас, — говорит Ефим. — Вот ваше имя. Пять лет назад кто-то потерял это письмо, и вы его никогда не видели.",
+        "Да, это моё имя. А вот имя моей подруги. Это письмо от неё!",
+        "Пять лет назад у нас был план: уехать и вместе жить за границей. Но я всего боюсь, и в тот день я не приехала в аэропорт. Ей пришлось ехать без меня. Больше я ничего о ней не знаю."
+      ],
+      "english": [
+        "“It is for you, it is,” says Yefim. “Here's your name. Five years ago somebody lost this letter, and you never saw it.”",
+        "Yes, that's my name. And here's my friend's name. This letter is from her!",
+        "Five years ago we had a plan: to go away and live abroad together. But I'm afraid of everything, and that day I didn't come to the airport. She had to go without me. I don't know anything more about her."
+      ],
+      "choices": [
+        {
+          "english": "Ask how much the letter costs.",
+          "answers": [
+            "Сколько стоит письмо?",
+            "А сколько стоит письмо?",
+            "Сколько стоит это письмо?"
+          ],
+          "to": "price"
+        },
+        {
+          "english": "Say you don't need this letter.",
+          "answers": [
+            "Мне не нужно это письмо.",
+            "Письмо мне не нужно.",
+            "Это письмо мне не нужно."
+          ],
+          "to": "end_umbrella"
+        }
+      ]
+    },
+    {
+      "id": "letter",
+      "text": [
+        "— Пять лет назад кто-то его потерял, — говорит Ефим, — и вы его никогда не видели. Но это письмо для вас. Вот ваше имя.",
+        "Да, это моё имя. А вот имя моей подруги. Это письмо от неё!",
+        "Пять лет назад у нас был план: уехать и вместе жить за границей. Но я всего боюсь, и в тот день я не приехала в аэропорт. Ей пришлось ехать без меня. Больше я ничего о ней не знаю."
+      ],
+      "english": [
+        "“Somebody lost it five years ago,” says Yefim, “and you never saw it. But this letter is for you. Here's your name.”",
+        "Yes, that's my name. And here's my friend's name. This letter is from her!",
+        "Five years ago we had a plan: to go away and live abroad together. But I'm afraid of everything, and that day I didn't come to the airport. She had to go without me. I don't know anything more about her."
+      ],
+      "choices": [
+        {
+          "english": "Ask how much the letter costs.",
+          "answers": [
+            "Сколько стоит письмо?",
+            "А сколько стоит письмо?",
+            "Сколько стоит это письмо?"
+          ],
+          "to": "price"
+        },
+        {
+          "english": "Say you don't need this letter.",
+          "answers": [
+            "Мне не нужно это письмо.",
+            "Письмо мне не нужно.",
+            "Это письмо мне не нужно."
+          ],
+          "to": "end_umbrella"
+        }
+      ]
+    },
+    {
+      "id": "price",
+      "text": [
+        "— Деньги мне не нужны, — говорит Ефим. — За письмо я возьму ваши часы.",
+        "Эти часы — подарок от неё. Они всегда со мной.",
+        "— А ещё у меня есть тот день, — говорит он. — Тот день, когда она ждала вас. Возьмите его, и она опять будет ждать вас там. Но этот день стоит больше. За него я возьму вашу собаку. Она сразу будет у меня.",
+        "В тот день тоже был дождь, и на улице я нашла собаку. С тех пор она всегда ждёт меня дома."
+      ],
+      "english": [
+        "“I don't need money,” says Yefim. “For the letter I'll take your watch.”",
+        "This watch is a present from her. I always have it with me.",
+        "“And I also have that day,” he says. “The day when she was waiting for you. Take it, and she'll be waiting for you there again. But that day costs more. For that I'll take your dog. She'll be with me at once.”",
+        "It was raining that day too, and I found my dog in the street. Ever since, she's always there waiting for me at home."
+      ],
+      "choices": [
+        {
+          "english": "Say you'll take the letter.",
+          "answers": [
+            "Я возьму письмо.",
+            "Хорошо, я возьму письмо.",
+            "Я хочу письмо."
+          ],
+          "to": "read"
+        },
+        {
+          "english": "Say you'll take that day.",
+          "answers": [
+            "Я возьму этот день.",
+            "Я возьму тот день.",
+            "Я хочу тот день.",
+            "Мне нужен тот день."
+          ],
+          "to": "day"
+        },
+        {
+          "english": "Say you don't need anything.",
+          "answers": [
+            "Мне ничего не нужно.",
+            "Мне ничего не надо.",
+            "Спасибо, мне ничего не нужно."
+          ],
+          "to": "end_umbrella"
+        }
+      ]
+    },
+    {
+      "id": "read",
+      "text": [
+        "Теперь часы у Ефима, а письмо у меня.",
+        "«Я ждала тебя весь день. Почему ты не пришла? Я ничего не понимаю, но ты всё ещё моя подруга. Здесь интересно, но без тебя мне плохо. Вот мой адрес и номер телефона. Я буду ждать!»",
+        "Прошло пять лет! Она, наверное, думает, что я не хочу с ней разговаривать."
+      ],
+      "english": [
+        "Now Yefim has the watch, and I have the letter.",
+        "“I waited for you all day. Why didn't you come? I don't understand anything, but you're still my friend. It's interesting here, but I'm miserable without you. Here's my address and phone number. I'll be waiting!”",
+        "Five years have gone by! She probably thinks I don't want to talk to her."
+      ],
+      "choices": [
+        {
+          "english": "Decide to phone her.",
+          "answers": [
+            "Надо ей позвонить.",
+            "Нужно ей позвонить.",
+            "Мне надо ей позвонить.",
+            "Я позвоню ей."
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Decide to go to her.",
+          "answers": [
+            "Надо поехать к ней.",
+            "Я хочу поехать к ней.",
+            "Нужно поехать к ней.",
+            "Мне надо поехать к ней."
+          ],
+          "to": "end_trip"
+        },
+        {
+          "english": "Say you'll take that day too.",
+          "answers": [
+            "Я возьму и тот день.",
+            "Я возьму тот день.",
+            "Я хочу и тот день."
+          ],
+          "to": "day"
+        }
+      ]
+    },
+    {
+      "id": "call",
+      "text": [
+        "— Да? — говорит она. Это её голос!",
+        "— Это я, — говорю я. — Кто-то потерял письмо от тебя. Я только сегодня его нашла.",
+        "— Сегодня?! Так вот почему ты ничего мне не сказала! А почему ты тогда не приехала в аэропорт?",
+        "— Потому что я всего боюсь. Другой город, другой язык...",
+        "— Я тоже всего боюсь! — говорит она. — Поэтому ты и была мне нужна. Без тебя мне было там плохо, и я уже два года дома. Я часто хотела тебе позвонить, но я же всего боюсь!"
+      ],
+      "english": [
+        "“Yes?” she says. It's her voice!",
+        "“It's me,” I say. “Somebody lost the letter from you. I only found it today.”",
+        "“Today?! So that's why you never said anything to me! And why didn't you come to the airport that day?”",
+        "“Because I'm afraid of everything. A different city, a different language...”",
+        "“I'm afraid of everything too!” she says. “That's why I needed you. I was miserable there without you, and I've been back home for two years now. I often wanted to phone you, but I'm afraid of everything, you see!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you want to see her.",
+          "answers": [
+            "Я хочу тебя увидеть.",
+            "Я очень хочу тебя увидеть.",
+            "Я хочу увидеть тебя."
+          ],
+          "to": "end_home"
+        },
+        {
+          "english": "Tell her you want to go there with her.",
+          "answers": [
+            "Я хочу поехать туда с тобой.",
+            "Я хочу поехать туда вместе с тобой."
+          ],
+          "to": "end_airport"
+        }
+      ]
+    },
+    {
+      "id": "day",
+      "text": [
+        "— Вам туда, — говорит Ефим.",
+        "Там ещё одна дверь. Я иду туда, и вдруг магазина больше нет. Здесь много людей, а рядом стоит моя подруга, и в руках у неё мой билет. Это тот самый день!",
+        "— Наконец-то! — говорит она. — Я так долго тебя ждала! Быстрее, нам пора!",
+        "Моя собака теперь у Ефима, а я наконец здесь. Но я опять боюсь."
+      ],
+      "english": [
+        "“That way,” says Yefim.",
+        "There's another door there. I go through, and suddenly there's no shop anymore. There are a lot of people here, and next to me stands my friend, with my ticket in her hand. It's that very day!",
+        "“At last!” she says. “I've waited so long for you! Quick, it's time for us to go!”",
+        "My dog is with Yefim now, and I'm here at last. But I'm scared again."
+      ],
+      "choices": [
+        {
+          "english": "Tell her “let's go”.",
+          "answers": [
+            "Да, пойдём!",
+            "Пойдём!",
+            "Пойдём быстрее!",
+            "Да, пошли!"
+          ],
+          "to": "end_dog"
+        },
+        {
+          "english": "Tell her you can't leave.",
+          "answers": [
+            "Я не могу уехать.",
+            "Прости, я не могу уехать.",
+            "Прости, но я не могу уехать."
+          ],
+          "to": "end_stay"
+        }
+      ]
+    },
+    {
+      "id": "end_umbrella",
+      "text": [
+        "— Как хотите, — говорит Ефим и даёт мне зонтик. — А это подарок.",
+        "Дома всё хорошо, и собака ждёт меня у двери. Но ночью я не могу спать. А если моя подруга всё ещё меня ждёт?",
+        "Утром я иду туда опять. Но магазина нет. Там старый дом, и в нём давно никто не живёт.",
+        "Зонтик у меня есть. А что моя подруга хотела мне сказать, я так и не знаю."
+      ],
+      "english": [
+        "“As you wish,” says Yefim, and gives me the umbrella. “And this is a present.”",
+        "At home everything is fine, and my dog is waiting for me at the door. But at night I can't sleep. What if my friend is still waiting for me?",
+        "In the morning I go there again. But there's no shop. There's an old house, and nobody has lived in it for a long time.",
+        "I have my umbrella. But what my friend wanted to tell me, I still don't know."
+      ]
+    },
+    {
+      "id": "end_home",
+      "text": [
+        "И вот она уже у меня на кухне. Моя собака сидит рядом с ней и хочет мясо.",
+        "— А где мои часы? — говорит вдруг моя подруга. — Мой подарок?",
+        "— Письмо нашёл один старик, — говорю я. — За него он взял часы.",
+        "— Ну и хорошо, — говорит она. — Письмо лучше, чем часы.",
+        "Мы говорили всю ночь. А утром она говорит:",
+        "— Я вернусь сегодня вечером. Мне очень нравится твоя собака!"
+      ],
+      "english": [
+        "And now she's in my kitchen. My dog is sitting next to her and wants some meat.",
+        "“And where's my watch?” my friend says suddenly. “My present?”",
+        "“An old man found the letter,” I say. “He took the watch for it.”",
+        "“Well, good,” she says. “A letter is better than a watch.”",
+        "We talked all night. And in the morning she says:",
+        "“I'll be back this evening. I really like your dog!”"
+      ]
+    },
+    {
+      "id": "end_airport",
+      "text": [
+        "— Вместе с тобой? С тобой хочу! — говорит она. — Но на этот раз ты точно будешь там?",
+        "— Точно.",
+        "Мама пока живёт у меня: она очень любит мою собаку. А я приехала в аэропорт на три часа раньше. Я жду, жду, а её всё нет. А если она не придёт?",
+        "И вдруг — её голос:",
+        "— Ты давно здесь?",
+        "— Очень давно.",
+        "— Вот теперь ты знаешь, как это — ждать, — говорит она. — Ну что, пошли?",
+        "— Да. Но я всё ещё боюсь.",
+        "— Я тоже, — говорит она. — Но теперь нас двое."
+      ],
+      "english": [
+        "“Together with you? With you, I want to!” she says. “But this time you'll definitely be there?”",
+        "“Definitely.”",
+        "My mum is staying at my place for now: she loves my dog very much. And I came to the airport three hours early. I wait and wait, and she still isn't here. And what if she doesn't come?",
+        "And suddenly, her voice:",
+        "“Have you been here long?”",
+        "“Very long.”",
+        "“Now you know what it's like to wait,” she says. “Well, shall we go?”",
+        "“Yes. But I'm still scared.”",
+        "“Me too,” she says. “But now there are two of us.”"
+      ]
+    },
+    {
+      "id": "end_trip",
+      "text": [
+        "На следующей неделе я уже за границей. Вот её дом. Но там живёт какой-то мужчина.",
+        "— Её здесь нет, — говорит он. — Уже два года. Ей здесь было плохо, и ей пришлось ехать домой.",
+        "Домой? Я звоню ей.",
+        "— Это я! — говорю я. — Кто-то потерял письмо от тебя, и я только недавно его нашла. Я сейчас у твоего дома, но тебя здесь нет. А ты где?",
+        "— А я уже давно дома! — говорит она. — Скорее в аэропорт!",
+        "Вот и мой дом. На улице, у двери, стоит моя подруга.",
+        "— Я опять так долго тебя ждала! — говорит она. — Но на этот раз ты пришла."
+      ],
+      "english": [
+        "The next week I'm already abroad. Here's her house. But some man lives there.",
+        "“She's not here,” he says. “She hasn't been for two years. She was miserable here, and she had to go home.”",
+        "Home? I phone her.",
+        "“It's me!” I say. “Somebody lost the letter from you, and I only found it recently. I'm at your house now, but you're not here. And where are you?”",
+        "“And I've been home for ages!” she says. “Quick, to the airport!”",
+        "And here's my house. Outside, at the door, my friend is standing.",
+        "“I waited so long for you again!” she says. “But this time you came.”"
+      ]
+    },
+    {
+      "id": "end_dog",
+      "text": [
+        "Уже пять лет мы вместе за границей. У нас есть работа и дом, и я больше ничего не боюсь. Но моей собаки здесь нет, и я часто думаю о ней.",
+        "Однажды идёт дождь, и вдруг рядом тот же магазин. Там Ефим, и с ним моя собака!",
+        "— Я хочу купить эту собаку, — говорю я. — Сколько она стоит?",
+        "— Мне ничего не надо, — говорит он. — Она не ест и не спит. Она только сидит и ждёт вас.",
+        "И мы с ней идём домой.",
+        "— А это кто? — говорит моя подруга.",
+        "— Это наша собака, — говорю я."
+      ],
+      "english": [
+        "We've been abroad together for five years now. We have work and a house, and I'm not scared of anything anymore. But my dog isn't here, and I often think about her.",
+        "One day it's raining, and suddenly there's the same shop nearby. Yefim is there, and my dog is with him!",
+        "“I want to buy this dog,” I say. “How much is she?”",
+        "“I don't need anything,” he says. “She doesn't eat and she doesn't sleep. She just sits and waits for you.”",
+        "And she and I go home.",
+        "“And who's this?” says my friend.",
+        "“This is our dog,” I say."
+      ]
+    },
+    {
+      "id": "end_stay",
+      "text": [
+        "— Почему? — говорит она.",
+        "— Потому что я боюсь. Я хочу жить здесь, дома. Прости меня.",
+        "Я знаю, что ей больно.",
+        "— Хорошо, что ты пришла и сказала это сама, — говорит она наконец. — Но ты должна мне писать. Каждый день!",
+        "Ей пришлось ехать без меня, но она всё ещё моя подруга.",
+        "Я иду домой. Идёт дождь, и на улице сидит маленькая собака. Это ведь тот самый день, когда я её нашла!",
+        "— Привет, — говорю я ей. — Пойдём домой."
+      ],
+      "english": [
+        "“Why not?” she says.",
+        "“Because I'm scared. I want to live here, at home. Forgive me.”",
+        "I know that it hurts her.",
+        "“It's good that you came and told me yourself,” she says at last. “But you have to write to me. Every day!”",
+        "She had to go without me, but she's still my friend.",
+        "I walk home. It's raining, and a little dog is sitting in the street. This is the very day I found her, after all!",
+        "“Hello,” I say to her. “Let's go home.”"
+      ]
+    }
+  ]
+}

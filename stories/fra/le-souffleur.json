@@ -1,0 +1,521 @@
+{
+  "language": "fra",
+  "grams": 1500,
+  "choice_grams": 1000,
+  "title": "Le souffleur",
+  "title_english": "The Prompter",
+  "genre": "workplace comedy",
+  "names": [
+    "Delmas",
+    "Agnès"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "théâtre"
+      ],
+      "english": "theatre"
+    },
+    {
+      "forms": [
+        "souffleur"
+      ],
+      "english": "prompter (tells the actors their lines when they forget them)"
+    },
+    {
+      "forms": [
+        "scène"
+      ],
+      "english": "stage"
+    },
+    {
+      "forms": [
+        "bas"
+      ],
+      "english": "quietly (tout bas: very quietly)"
+    },
+    {
+      "forms": [
+        "directeur"
+      ],
+      "english": "director, manager"
+    },
+    {
+      "forms": [
+        "monte",
+        "monter"
+      ],
+      "english": "goes up"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Je travaille au théâtre. Je suis le souffleur : je suis toujours sous la scène, et quand quelqu'un a oublié ce qu'il doit dire, je le lui dis tout bas. Personne ne peut me voir, et j'aime bien ça.",
+        "Ce soir, tout le monde est déjà là pour voir Delmas. Mais Delmas est chez lui, en train de manger. Il a oublié que c'était ce soir ! Il va venir, mais pas avant une heure.",
+        "— On ne peut pas attendre une heure ! dit le directeur du théâtre.",
+        "Agnès me regarde.",
+        "— Toi, tu sais tout ce que Delmas doit dire. Tu peux le faire !",
+        "C'est vrai, je connais toute l'histoire. Elle est très triste : après la guerre, un homme peut enfin rentrer à la maison. Mais la femme qu'il aime ne sait pas que c'est lui. L'homme, c'est Delmas. La femme, c'est Agnès."
+      ],
+      "english": [
+        "I work at the theatre. I'm the prompter: I'm always under the stage, and when somebody has forgotten what they have to say, I tell them very quietly. Nobody can see me, and I like that.",
+        "This evening, everyone is already here to see Delmas. But Delmas is at home, eating. He forgot that it was this evening! He's going to come, but not for an hour.",
+        "“We can't wait an hour!” says the manager of the theatre.",
+        "Agnès looks at me.",
+        "“You know everything that Delmas has to say. You can do it!”",
+        "It's true, I know the whole story. It's very sad: after the war, a man can finally go home. But the woman he loves doesn't know that it's him. The man is Delmas. The woman is Agnès."
+      ],
+      "choices": [
+        {
+          "english": "Say all right, you're going to do it.",
+          "answers": [
+            "D'accord, je vais le faire.",
+            "Je vais le faire."
+          ],
+          "to": "stage"
+        },
+        {
+          "english": "Say no, you want to stay under the stage.",
+          "answers": [
+            "Non, je veux rester sous la scène.",
+            "Je préfère rester sous la scène."
+          ],
+          "to": "boss"
+        },
+        {
+          "english": "Say you're going to tell everyone to wait.",
+          "answers": [
+            "Je vais dire à tout le monde d'attendre."
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "Je monte sur scène, et tout le monde me regarde. J'ai très peur.",
+        "— Excusez-moi. Delmas va venir, mais il sera en retard. Il faut attendre un peu.",
+        "— Combien de temps ? dit un homme.",
+        "— Une heure.",
+        "— Une heure ? Ah non ! Dans une heure, moi, je suis au lit !",
+        "— On ne va pas attendre Delmas ! dit une femme. Il n'y a pas quelqu'un d'autre ?"
+      ],
+      "english": [
+        "I go on stage, and everyone looks at me. I'm very scared.",
+        "“Excuse me. Delmas is going to come, but he'll be late. We have to wait a little.”",
+        "“How long?” says a man.",
+        "“An hour.”",
+        "“An hour? Oh no! In an hour, I'm in bed!”",
+        "“We're not going to wait for Delmas!” says a woman. “Isn't there anybody else?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you can do it.",
+          "answers": [
+            "Je peux le faire.",
+            "Moi, je peux le faire."
+          ],
+          "to": "stage"
+        },
+        {
+          "english": "Say that you prefer to be under the stage.",
+          "answers": [
+            "Je préfère être sous la scène.",
+            "Moi, je préfère être sous la scène."
+          ],
+          "to": "boss"
+        }
+      ]
+    },
+    {
+      "id": "stage",
+      "text": [
+        "C'est à moi de parler. Je dois dire : « C'est moi ! Je suis là ! » Et je le dis, mais tout bas, comme toujours.",
+        "— Quoi ? dit un homme. On n'a rien entendu !",
+        "Après, c'est à Agnès de parler. Mais ce qu'elle doit dire, je le dis aussi, tout bas ! Je fais ça tous les jours, sous la scène.",
+        "— Arrête ! me dit-elle. Ça, c'est à moi de le dire !"
+      ],
+      "english": [
+        "It's my turn to speak. I have to say, “It's me! I'm here!” And I say it, but very quietly, as always.",
+        "“What?” says a man. “We didn't hear anything!”",
+        "After that, it's Agnès's turn to speak. But what she has to say, I say too, very quietly! I do that every day, under the stage.",
+        "“Stop it!” she says to me. “That's for me to say!”"
+      ],
+      "choices": [
+        {
+          "english": "Say it again: it's you, and you're here.",
+          "answers": [
+            "C'est moi ! Je suis là !"
+          ],
+          "to": "play"
+        },
+        {
+          "english": "Tell everyone that you're only the prompter.",
+          "answers": [
+            "Je suis juste le souffleur.",
+            "Moi, je suis juste le souffleur."
+          ],
+          "to": "confess"
+        }
+      ]
+    },
+    {
+      "id": "confess",
+      "text": [
+        "— Le souffleur ? dit un homme. C'est quoi, ça ?",
+        "— Quand quelqu'un a oublié ce qu'il doit dire, c'est moi qui le lui dis. Et ce soir, Delmas est encore chez lui, en train de manger.",
+        "— En train de manger ! dit une femme. Et vous, vous savez tout ce qu'il doit dire ?",
+        "— Oui, madame. Je sais tout.",
+        "— Alors, on n'a pas besoin de Delmas ! Mais il ne faut pas parler tout bas, monsieur !"
+      ],
+      "english": [
+        "“The prompter?” says a man. “What's that?”",
+        "“When somebody has forgotten what they have to say, I'm the one who tells them. And this evening, Delmas is still at home, eating.”",
+        "“Eating!” says a woman. “And you, do you know everything he has to say?”",
+        "“Yes, madam. I know everything.”",
+        "“Then we don't need Delmas! But you mustn't speak so quietly, sir!”"
+      ],
+      "choices": [
+        {
+          "english": "Say it again: it's you, and you're here.",
+          "answers": [
+            "C'est moi ! Je suis là !"
+          ],
+          "to": "play"
+        },
+        {
+          "english": "Say that you prefer to be under the stage.",
+          "answers": [
+            "Je préfère être sous la scène.",
+            "Moi, je préfère être sous la scène."
+          ],
+          "to": "boss"
+        }
+      ]
+    },
+    {
+      "id": "play",
+      "text": [
+        "Cette fois, tout le monde m'a entendu.",
+        "Agnès parle, puis moi, puis Agnès. Je n'ai même pas peur. Tout va bien !",
+        "Mais d'un coup, Agnès ne dit plus rien. Elle a oublié ce qu'elle doit dire. Et il n'y a plus de souffleur sous la scène, parce que le souffleur, c'est moi.",
+        "Je sais ce qu'elle doit dire : « Je ne sais pas qui vous êtes. »"
+      ],
+      "english": [
+        "This time, everyone heard me.",
+        "Agnès speaks, then I do, then Agnès. I'm not even scared. Everything's going well!",
+        "But all of a sudden, Agnès stops talking. She's forgotten what she has to say. And there's no prompter under the stage any more, because the prompter is me.",
+        "I know what she has to say: “I don't know who you are.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Agnès what she has to say: I don't know who you are.",
+          "answers": [
+            "Je ne sais pas qui vous êtes.",
+            "Tu dois dire : « Je ne sais pas qui vous êtes. »"
+          ],
+          "to": "line"
+        },
+        {
+          "english": "Ask her if she knows who you are.",
+          "answers": [
+            "Tu sais qui je suis ?",
+            "Est-ce que tu sais qui je suis ?"
+          ],
+          "to": "yes"
+        }
+      ]
+    },
+    {
+      "id": "line",
+      "text": [
+        "Je le lui dis tout bas. Ça, je sais le faire.",
+        "— Je ne sais pas qui vous êtes, monsieur ! dit Agnès.",
+        "Et tout va bien. Une heure plus tard, Delmas est enfin là, à côté de la scène.",
+        "— Merci pour tout ! me dit-il. Mais maintenant, c'est à moi !",
+        "Il ne parle pas tout bas, et tout le monde l'a entendu.",
+        "Dans un moment, la femme va enfin savoir qui est cet homme, et tout le monde veut voir ça."
+      ],
+      "english": [
+        "I tell her very quietly. That, I know how to do.",
+        "“I don't know who you are, sir!” says Agnès.",
+        "And everything goes well. An hour later, Delmas is finally here, beside the stage.",
+        "“Thanks for everything!” he says to me. “But now it's my turn!”",
+        "He doesn't speak quietly, and everyone heard him.",
+        "In a moment, the woman is finally going to know who this man is, and everyone wants to see that."
+      ],
+      "choices": [
+        {
+          "english": "Say all right, it's his turn.",
+          "answers": [
+            "D'accord, c'est à toi.",
+            "D'accord, à toi."
+          ],
+          "to": "end_swap"
+        },
+        {
+          "english": "Say no, you want to stay on stage.",
+          "answers": [
+            "Non, je veux rester sur scène.",
+            "Je préfère rester sur scène."
+          ],
+          "to": "end_actor"
+        }
+      ]
+    },
+    {
+      "id": "yes",
+      "text": [
+        "— Oui, je sais qui tu es ! dit Agnès. C'est toi ! Je t'aime !",
+        "Oh non ! « Tu sais qui je suis ? », c'est ce que je dois dire dans une heure, pas maintenant !",
+        "Et maintenant, je n'ai plus rien à dire.",
+        "— C'est tout ? dit un homme."
+      ],
+      "english": [
+        "“Yes, I know who you are!” says Agnès. “It's you! I love you!”",
+        "Oh no! “Do you know who I am?” is what I have to say in an hour, not now!",
+        "And now I've got nothing left to say.",
+        "“Is that all?” says a man."
+      ],
+      "choices": [
+        {
+          "english": "Say yes, that's all.",
+          "answers": [
+            "Oui, c'est tout.",
+            "C'est tout, merci."
+          ],
+          "to": "end_short"
+        },
+        {
+          "english": "Tell Agnès that it isn't you, it's your brother.",
+          "answers": [
+            "Ce n'est pas moi, c'est mon frère.",
+            "C'est mon frère, ce n'est pas moi."
+          ],
+          "to": "end_brother"
+        }
+      ]
+    },
+    {
+      "id": "boss",
+      "text": [
+        "Il n'y a personne d'autre, alors le directeur monte sur scène. Mais il ne sait pas ce qu'il doit dire. Moi, je suis sous la scène, et je lui dis tout.",
+        "Je dis tout bas : « C'est moi ! »",
+        "— C'est moi ! dit le directeur.",
+        "Je dis tout bas : « Je suis là ! »",
+        "— Je suis là ! dit le directeur.",
+        "Il dit tout ce que je dis. C'est bien. Mais il a peur, et il ne regarde pas Agnès. Derrière Agnès, il y a la porte de la maison, et il parle à la porte."
+      ],
+      "english": [
+        "There's nobody else, so the manager goes on stage. But he doesn't know what he has to say. I'm under the stage, and I tell him everything.",
+        "I say very quietly, “It's me!”",
+        "“It's me!” says the manager.",
+        "I say very quietly, “I'm here!”",
+        "“I'm here!” says the manager.",
+        "He says everything I say. That's good. But he's scared, and he isn't looking at Agnès. Behind Agnès, there's the door of the house, and he's talking to the door."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he has to talk to Agnès.",
+          "answers": [
+            "Vous devez parler à Agnès.",
+            "Il faut parler à Agnès."
+          ],
+          "to": "boss_look"
+        },
+        {
+          "english": "Tell him what he has to say next: I want to live with you.",
+          "answers": [
+            "Je veux vivre avec toi."
+          ],
+          "to": "boss_door"
+        }
+      ]
+    },
+    {
+      "id": "boss_look",
+      "text": [
+        "— Vous devez parler à Agnès ! dit le directeur à tout le monde.",
+        "Oh non ! Il a dit ça aussi !",
+        "— D'accord, dit une femme. Alors, Agnès, ça va ?",
+        "L'histoire est très triste. Mais ce soir, personne n'est triste.",
+        "Et le directeur m'écoute. Il va dire tout ce que je lui dis."
+      ],
+      "english": [
+        "“You have to talk to Agnès!” the manager tells everyone.",
+        "Oh no! He said that too!",
+        "“All right,” says a woman. “So, Agnès, how are you?”",
+        "The story is very sad. But this evening, nobody is sad.",
+        "And the manager is listening to me. He's going to say whatever I tell him."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that everything is fine like this.",
+          "answers": [
+            "Tout va bien. C'est très bien comme ça.",
+            "C'est très bien comme ça."
+          ],
+          "to": "end_boss"
+        },
+        {
+          "english": "Tell him that the prompter needs money.",
+          "answers": [
+            "Le souffleur a besoin d'argent."
+          ],
+          "to": "end_money"
+        }
+      ]
+    },
+    {
+      "id": "boss_door",
+      "text": [
+        "— Je veux vivre avec toi ! dit le directeur à la porte.",
+        "— Il veut vivre avec la porte ! dit une femme. Il est trop bon, ce type !",
+        "L'histoire est très triste. Mais ce soir, personne n'est triste.",
+        "Et le directeur m'écoute. Il va dire tout ce que je lui dis."
+      ],
+      "english": [
+        "“I want to live with you!” the manager says to the door.",
+        "“He wants to live with the door!” says a woman. “He's great, this guy!”",
+        "The story is very sad. But this evening, nobody is sad.",
+        "And the manager is listening to me. He's going to say whatever I tell him."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that everything is fine like this.",
+          "answers": [
+            "Tout va bien. C'est très bien comme ça.",
+            "C'est très bien comme ça."
+          ],
+          "to": "end_boss"
+        },
+        {
+          "english": "Tell him that the prompter needs money.",
+          "answers": [
+            "Le souffleur a besoin d'argent."
+          ],
+          "to": "end_money"
+        }
+      ]
+    },
+    {
+      "id": "end_swap",
+      "text": [
+        "Delmas monte sur scène, et moi, je vais sous la scène.",
+        "— Tu sais qui je suis ? dit Delmas à Agnès.",
+        "— Mais ce n'est pas le même ! dit un homme. C'est quelqu'un d'autre !",
+        "Agnès a peur. Elle ne sait pas quoi dire. Alors je lui dis tout bas : « C'est à cause de la guerre. »",
+        "— C'est à cause de la guerre ! dit Agnès. Mais c'est toi, et je t'aime !",
+        "C'est si beau que tout le monde m'a oublié. Je suis sous la scène, personne ne peut me voir, et c'est très bien comme ça."
+      ],
+      "english": [
+        "Delmas goes on stage, and I go under the stage.",
+        "“Do you know who I am?” Delmas says to Agnès.",
+        "“But he isn't the same one!” says a man. “It's somebody else!”",
+        "Agnès is scared. She doesn't know what to say. So I tell her very quietly, “It's because of the war.”",
+        "“It's because of the war!” says Agnès. “But it's you, and I love you!”",
+        "It's so beautiful that everyone has forgotten me. I'm under the stage, nobody can see me, and it's just fine like that."
+      ]
+    },
+    {
+      "id": "end_actor",
+      "text": [
+        "— Non, dit le directeur à Delmas. Ce soir, c'est lui. Et toi, tu es le souffleur !",
+        "Delmas est en colère, mais il va sous la scène.",
+        "— Tu sais qui je suis ? dis-je à Agnès.",
+        "— C'est toi, et je t'aime ! dit Delmas.",
+        "Mais il ne parle toujours pas tout bas, et tout le monde l'a entendu !",
+        "— C'est toi, et je t'aime, dit Agnès.",
+        "Tout le monde est très content, et le directeur aussi. Maintenant, je suis sur scène tous les jours. Et Delmas veut rester sous la scène. Personne ne peut le voir, alors il peut manger."
+      ],
+      "english": [
+        "“No,” the manager says to Delmas. “This evening, it's him. And you're the prompter!”",
+        "Delmas is angry, but he goes under the stage.",
+        "“Do you know who I am?” I say to Agnès.",
+        "“It's you, and I love you!” says Delmas.",
+        "But he still doesn't speak quietly, and everyone heard him!",
+        "“It's you, and I love you,” says Agnès.",
+        "Everyone is very happy, and so is the manager. Now I'm on stage every day. And Delmas wants to stay under the stage. Nobody can see him, so he can eat."
+      ]
+    },
+    {
+      "id": "end_short",
+      "text": [
+        "Et voilà, c'est l'heure de rentrer à la maison.",
+        "— C'était très bien, me dit un homme. J'aime bien quand on peut aller au lit tôt.",
+        "Une heure plus tard, Delmas est enfin là. Il monte vite sur scène.",
+        "— C'est moi ! Je suis là ! dit-il.",
+        "Mais il n'y a plus personne. Il y a juste le directeur, et il est très en colère."
+      ],
+      "english": [
+        "And that's it, it's time to go home.",
+        "“That was very good,” a man says to me. “I like it when you can go to bed early.”",
+        "An hour later, Delmas is finally here. He quickly goes on stage.",
+        "“It's me! I'm here!” he says.",
+        "But there's nobody left. There's just the manager, and he's very angry."
+      ]
+    },
+    {
+      "id": "end_brother",
+      "text": [
+        "— Ah bon ? dit Agnès. Et lui, il est où ?",
+        "— Il va bientôt être là. Il était en train de manger.",
+        "Alors, pour attendre mon frère, on parle. Moi, je parle de la guerre, et Agnès parle de l'amour. Une heure plus tard, Delmas est enfin là, et il monte sur scène.",
+        "— C'est moi ! Je suis là ! dit-il.",
+        "— C'est lui ! dis-je à Agnès. C'est mon frère !",
+        "— Ton quoi ? me dit Delmas.",
+        "Tout le monde est très content, même le directeur.",
+        "— C'est beaucoup mieux avec toi, me dit-il. Demain, c'est encore toi !"
+      ],
+      "english": [
+        "“Oh really?” says Agnès. “And where is he?”",
+        "“He'll be here soon. He was eating.”",
+        "So, to wait for my brother, we talk. I talk about the war, and Agnès talks about love. An hour later, Delmas is finally here, and he goes on stage.",
+        "“It's me! I'm here!” he says.",
+        "“It's him!” I say to Agnès. “It's my brother!”",
+        "“Your what?” Delmas says to me.",
+        "Everyone is very happy, even the manager.",
+        "“It's much better with you,” he says to me. “Tomorrow, it's you again!”"
+      ]
+    },
+    {
+      "id": "end_boss",
+      "text": [
+        "— Tout va bien ! C'est très bien comme ça ! dit le directeur à tout le monde.",
+        "Une heure plus tard, Delmas est enfin là.",
+        "— Je suis là ! dit-il. Maintenant, c'est à moi !",
+        "— Ah non ! dit une femme. On veut voir l'autre !",
+        "Maintenant, c'est le directeur qui est sur scène tous les jours. Il dit toujours tout ce que je lui dis. Tout le monde veut voir ça. Et Delmas peut manger chez lui."
+      ],
+      "english": [
+        "“Everything's fine! It's very good like this!” the manager tells everyone.",
+        "An hour later, Delmas is finally here.",
+        "“I'm here!” he says. “Now it's my turn!”",
+        "“Oh no!” says a woman. “We want to see the other one!”",
+        "Now it's the manager who's on stage every day. He still says everything I tell him. Everyone wants to see it. And Delmas can eat at home."
+      ]
+    },
+    {
+      "id": "end_money",
+      "text": [
+        "— Le souffleur a besoin d'argent ! dit le directeur à tout le monde.",
+        "— C'est vrai, ça ! dit une femme. C'est difficile, ce qu'il fait !",
+        "— Demain, il va avoir beaucoup d'argent, dis-je tout bas.",
+        "— Demain, il va avoir beaucoup d'argent ! dit le directeur. Quoi ? Ah non !",
+        "Mais tout le monde l'a entendu.",
+        "Le jour d'après, le directeur doit me donner l'argent. Il ne veut plus jamais monter sur scène. Et moi, j'aime encore plus être sous la scène."
+      ],
+      "english": [
+        "“The prompter needs money!” the manager tells everyone.",
+        "“That's true!” says a woman. “It's hard, what he does!”",
+        "“Tomorrow, he's going to have a lot of money,” I say very quietly.",
+        "“Tomorrow, he's going to have a lot of money!” says the manager. “What? Oh no!”",
+        "But everyone heard him.",
+        "The next day, the manager has to give me the money. He never wants to go on stage again. And I like being under the stage even more."
+      ]
+    }
+  ]
+}

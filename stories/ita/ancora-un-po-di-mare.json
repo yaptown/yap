@@ -1,0 +1,312 @@
+{
+  "language": "ita",
+  "grams": 200,
+  "choice_grams": 200,
+  "title": "Ancora un po' di mare",
+  "title_english": "A Little More Sea",
+  "genre": "family",
+  "names": [
+    "Tea"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "mare"
+      ],
+      "english": "sea"
+    },
+    {
+      "forms": [
+        "po'"
+      ],
+      "english": "little, bit"
+    },
+    {
+      "forms": [
+        "mamma"
+      ],
+      "english": "mum"
+    },
+    {
+      "forms": [
+        "pesce"
+      ],
+      "english": "fish"
+    },
+    {
+      "forms": [
+        "acqua"
+      ],
+      "english": "water"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Oggi sono al mare con Tea. Io sono la mamma.",
+        "Ora sono tutti a casa. Qui ci siamo solo noi, e Tea è ancora in acqua.",
+        "«Tea! Ora a casa!»",
+        "«No, mamma! Ancora un po' di mare!»"
+      ],
+      "english": [
+        "Today I'm at the seaside with Tea. I'm her mum.",
+        "Now everyone is at home. It's just us here, and Tea is still in the water.",
+        "“Tea! Home now!”",
+        "“No, Mum! A little more sea!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, but only a little.",
+          "answers": [
+            "Sì, ma solo un po'.",
+            "Sì, solo un po'."
+          ],
+          "to": "little"
+        },
+        {
+          "english": "Tell her no, home now.",
+          "answers": [
+            "No, ora a casa.",
+            "No, adesso a casa.",
+            "No, a casa!"
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "little",
+      "text": [
+        "«Sì! Solo un po'!»",
+        "Ma è sempre «ancora un po'», e Tea è ancora in acqua.",
+        "«Tea, ora a casa!»",
+        "«Io non sono Tea, mamma! Sono un pesce!»"
+      ],
+      "english": [
+        "“Yes! Only a little!”",
+        "But it's always “a little more”, and Tea is still in the water.",
+        "“Tea, home now!”",
+        "“I'm not Tea, Mum! I'm a fish!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the fish that you want to talk to Tea.",
+          "answers": [
+            "Voglio parlare con Tea.",
+            "Io voglio parlare con Tea."
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Tell her that you're a fish too.",
+          "answers": [
+            "Sono un pesce anche io.",
+            "Anche io sono un pesce."
+          ],
+          "to": "both"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "«Ma non posso, mamma!»",
+        "«E perché no?»",
+        "«Perché non sono Tea. Sono un pesce!»"
+      ],
+      "english": [
+        "“But I can't, Mum!”",
+        "“And why not?”",
+        "“Because I'm not Tea. I'm a fish!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the fish that you want to talk to Tea.",
+          "answers": [
+            "Voglio parlare con Tea.",
+            "Io voglio parlare con Tea."
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Tell her that you're a fish too.",
+          "answers": [
+            "Sono un pesce anche io.",
+            "Anche io sono un pesce."
+          ],
+          "to": "both"
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "«Con Tea? Tea non c'è. Qui c'è solo un pesce»."
+      ],
+      "english": [
+        "“To Tea? Tea isn't here. There's only a fish here.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the fish that you love Tea.",
+          "answers": [
+            "Voglio bene a Tea.",
+            "Io voglio bene a Tea."
+          ],
+          "to": "love"
+        },
+        {
+          "english": "Tell the fish that you'll both be at the seaside tomorrow too.",
+          "answers": [
+            "Anche domani siamo al mare.",
+            "Siamo al mare anche domani.",
+            "Domani siamo ancora al mare."
+          ],
+          "to": "tomorrow"
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "Ora sono in acqua anche io.",
+        "«No, mamma! Tu non sei un pesce!»",
+        "«E perché no?»",
+        "«Perché sei la mamma!»"
+      ],
+      "english": [
+        "Now I'm in the water too.",
+        "“No, Mum! You're not a fish!”",
+        "“And why not?”",
+        "“Because you're the mum!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're the fish's mum.",
+          "answers": [
+            "Sono la mamma del pesce.",
+            "Io sono la mamma del pesce."
+          ],
+          "to": "fishmum"
+        },
+        {
+          "english": "Tell her: a little more sea, but with you.",
+          "answers": [
+            "Ancora un po' di mare, ma con me.",
+            "Ancora un po', ma con me."
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "tomorrow",
+      "text": [
+        "«Domani? Davvero?»",
+        "Ora il pesce non è più un pesce. È Tea.",
+        "«Ma mamma, e se domani il mare non c'è più?»"
+      ],
+      "english": [
+        "“Tomorrow? Really?”",
+        "Now the fish isn't a fish anymore. It's Tea.",
+        "“But Mum, what if the sea isn't there anymore tomorrow?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that the sea is always here.",
+          "answers": [
+            "Il mare è sempre qui.",
+            "Il mare c'è sempre."
+          ],
+          "to": "always"
+        },
+        {
+          "english": "Tell her to tell the sea to be here tomorrow.",
+          "answers": [
+            "Digli di essere qui domani.",
+            "Digli di essere qui anche domani."
+          ],
+          "to": "tellsea"
+        }
+      ]
+    },
+    {
+      "id": "love",
+      "text": [
+        "«E al pesce?»",
+        "«Anche al pesce».",
+        "«Mamma, sono io! Il pesce sono io!»",
+        "«Tea! Sei tu!»",
+        "E ora Tea non è più in acqua. È qui con me."
+      ],
+      "english": [
+        "“And the fish?”",
+        "“The fish too.”",
+        "“Mum, it's me! The fish is me!”",
+        "“Tea! It's you!”",
+        "And now Tea isn't in the water anymore. She's here with me."
+      ]
+    },
+    {
+      "id": "always",
+      "text": [
+        "«Sempre sempre?»",
+        "«Sempre».",
+        "Così ora siamo a casa, io e Tea.",
+        "«Mamma, è domani adesso?»",
+        "«No, Tea. Non ancora»."
+      ],
+      "english": [
+        "“Always always?”",
+        "“Always.”",
+        "So now we're home, Tea and I.",
+        "“Mum, is it tomorrow now?”",
+        "“No, Tea. Not yet.”"
+      ]
+    },
+    {
+      "id": "tellsea",
+      "text": [
+        "«Mare! Noi siamo qui anche domani! E anche tu, per favore!»",
+        "«Bene. E ora?»",
+        "«Ora a casa, mamma. Il mare ha detto che domani c'è»."
+      ],
+      "english": [
+        "“Sea! We'll be here tomorrow too! And you too, please!”",
+        "“Good. And now?”",
+        "“Home now, Mum. The sea said it'll be there tomorrow.”"
+      ]
+    },
+    {
+      "id": "fishmum",
+      "text": [
+        "«Sì! Io sono il pesce, e tu sei la mamma del pesce!»",
+        "«E il pesce è sempre con la mamma, vero?»",
+        "«Sì, sempre!»",
+        "«Bene. Ora a casa, pesce!»",
+        "Così ora siamo a casa: un pesce e la mamma del pesce."
+      ],
+      "english": [
+        "“Yes! I'm the fish, and you're the fish's mum!”",
+        "“And the fish is always with its mum, right?”",
+        "“Yes, always!”",
+        "“Good. Home now, fish!”",
+        "So now we're home: a fish and the fish's mum."
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "«Con la mamma? Sì! Ora non sono più un pesce. Sono Tea!»",
+        "Così siamo ancora in acqua, io e Tea.",
+        "«Mamma, in acqua mi piaci di più!»"
+      ],
+      "english": [
+        "“With Mum? Yes! Now I'm not a fish anymore. I'm Tea!”",
+        "So we're still in the water, Tea and I.",
+        "“Mum, I like you more in the water!”"
+      ]
+    }
+  ]
+}

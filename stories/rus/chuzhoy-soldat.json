@@ -1,0 +1,678 @@
+{
+  "language": "rus",
+  "grams": 4000,
+  "choice_grams": 2000,
+  "title": "Француз в сарае",
+  "title_english": "The Frenchman in the Barn",
+  "genre": "historical",
+  "names": [
+    "Анри",
+    "Прохор",
+    "Прохора",
+    "Прохору",
+    "Прохором",
+    "Наполеон",
+    "Наполеону",
+    "Москва",
+    "Москвы",
+    "Москве"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "француз",
+        "француза",
+        "французы",
+        "французов"
+      ],
+      "english": "Frenchman"
+    },
+    {
+      "forms": [
+        "сарай",
+        "сарае"
+      ],
+      "english": "barn"
+    },
+    {
+      "forms": [
+        "курица",
+        "курицу",
+        "курицы"
+      ],
+      "english": "chicken"
+    },
+    {
+      "forms": [
+        "лошадь",
+        "лошади"
+      ],
+      "english": "horse"
+    },
+    {
+      "forms": [
+        "тише"
+      ],
+      "english": "quiet, quieter"
+    },
+    {
+      "forms": [
+        "отдал"
+      ],
+      "english": "gave, handed over"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Идёт война. Наполеон ушёл из Москвы, и теперь все французы хотят домой. А на улице снег и очень холодно.",
+        "Мой муж на войне, и я давно ничего о нём не слышала. Я живу одна. У меня есть только лошадь и курица.",
+        "Сегодня утром я пошла в сарай, а там лежит француз! Он совсем молодой. Рядом с ним пистолет, и везде кровь.",
+        "— Пожалуйста, тише, — говорит он. — Я вам ничего не сделаю. Меня зовут Анри. У вас есть вода?"
+      ],
+      "english": [
+        "There's a war on. Napoleon has left Moscow, and now all the French want to go home. And outside there's snow, and it's very cold.",
+        "My husband is away at the war, and I haven't heard anything about him for a long time. I live alone. All I have is a horse and a chicken.",
+        "This morning I went to the barn, and there was a Frenchman lying there! He's very young. There's a pistol next to him, and there's blood everywhere.",
+        "“Please, be quiet,” he says. “I won't do anything to you. My name is Henri. Do you have any water?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to give you the weapon first.",
+          "answers": [
+            "Сначала дай мне оружие.",
+            "Сначала дай мне своё оружие.",
+            "Сначала дай оружие."
+          ],
+          "to": "gun"
+        },
+        {
+          "english": "Say that you'll bring some water.",
+          "answers": [
+            "Я принесу воды.",
+            "Да, я принесу воды.",
+            "Хорошо, я принесу воды."
+          ],
+          "to": "water"
+        }
+      ]
+    },
+    {
+      "id": "gun",
+      "text": [
+        "Анри сразу отдал мне пистолет.",
+        "— Возьмите, — говорит он. — Он мне больше не нужен.",
+        "Теперь у него есть вода и хлеб. Он ест очень быстро.",
+        "— Откуда ты знаешь наш язык? — говорю я.",
+        "— До войны я жил в Москве, — говорит Анри. — Мой дядя купил там магазин. А на войне Наполеону нужны были люди, которые знают ваш язык. Вчера меня чуть не убили, и все ушли без меня. Сначала я ещё мог идти, а теперь не могу. Я больше не хочу никого убивать. Я хочу домой, к маме."
+      ],
+      "english": [
+        "Henri gave me the pistol at once.",
+        "“Take it,” he says. “I don't need it any more.”",
+        "Now he has water and bread. He eats very fast.",
+        "“How do you know our language?” I say.",
+        "“Before the war I lived in Moscow,” says Henri. “My uncle bought a shop there. And in the war Napoleon needed people who know your language. Yesterday I was almost killed, and everybody left without me. At first I could still walk, but now I can't. I don't want to kill anyone any more. I want to go home to my mother.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he can't stay here.",
+          "answers": [
+            "Ты не можешь здесь остаться.",
+            "Ты не можешь остаться здесь.",
+            "Тебе нельзя быть здесь."
+          ],
+          "to": "away"
+        },
+        {
+          "english": "Tell him that he needs a doctor.",
+          "answers": [
+            "Тебе нужен врач.",
+            "Тебе нужен доктор."
+          ],
+          "to": "doc"
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "text": [
+        "Теперь у него есть вода и хлеб. Он ест очень быстро. А потом он сам отдал мне пистолет.",
+        "— Возьмите, — говорит он. — Он мне больше не нужен.",
+        "— Откуда ты знаешь наш язык? — говорю я.",
+        "— До войны я жил в Москве, — говорит Анри. — Мой дядя купил там магазин. А на войне Наполеону нужны были люди, которые знают ваш язык. Вчера меня чуть не убили, и все ушли без меня. Сначала я ещё мог идти, а теперь не могу. Я больше не хочу никого убивать. Я хочу домой, к маме."
+      ],
+      "english": [
+        "Now he has water and bread. He eats very fast. And then he gave me the pistol himself.",
+        "“Take it,” he says. “I don't need it any more.”",
+        "“How do you know our language?” I say.",
+        "“Before the war I lived in Moscow,” says Henri. “My uncle bought a shop there. And in the war Napoleon needed people who know your language. Yesterday I was almost killed, and everybody left without me. At first I could still walk, but now I can't. I don't want to kill anyone any more. I want to go home to my mother.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he can't stay here.",
+          "answers": [
+            "Ты не можешь здесь остаться.",
+            "Ты не можешь остаться здесь.",
+            "Тебе нельзя быть здесь."
+          ],
+          "to": "away"
+        },
+        {
+          "english": "Tell him that he needs a doctor.",
+          "answers": [
+            "Тебе нужен врач.",
+            "Тебе нужен доктор."
+          ],
+          "to": "doc"
+        }
+      ]
+    },
+    {
+      "id": "away",
+      "text": [
+        "— Я понимаю, — говорит Анри. — Из-за меня у вас будут проблемы.",
+        "Он встал и сразу упал. Нет, идти он не может.",
+        "Вечером я слышу голос на улице. Это Прохор, друг моего мужа. Французы убили его брата, и теперь он каждый день ищет их в лесу. С ним ещё пять человек, и у всех есть оружие.",
+        "Полковник сказал, что убивать их нельзя: они должны ехать в город, в тюрьму. Но Прохор его не слушает.",
+        "Я вышла на улицу.",
+        "— Здесь где-то француз, — говорит Прохор. — У твоего дома кровь. Откуда она?"
+      ],
+      "english": [
+        "“I understand,” says Henri. “You'll have problems because of me.”",
+        "He stood up and fell down at once. No, he can't walk.",
+        "In the evening I hear a voice outside. It's Prokhor, a friend of my husband's. The French killed his brother, and now he looks for them in the forest every day. There are five more men with him, and they all have weapons.",
+        "The colonel said that they mustn't be killed: they have to go to the town, to prison. But Prokhor doesn't listen to him.",
+        "I went outside.",
+        "“There's a Frenchman here somewhere,” says Prokhor. “There's blood by your house. Where's it from?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that it's from a chicken.",
+          "answers": [
+            "Это кровь курицы.",
+            "Это от курицы.",
+            "Кровь от курицы."
+          ],
+          "to": "chicken"
+        },
+        {
+          "english": "Say that there's a Frenchman in the barn.",
+          "answers": [
+            "У меня в сарае француз.",
+            "В сарае француз.",
+            "Француз в сарае.",
+            "Француз у меня в сарае."
+          ],
+          "to": "told"
+        }
+      ]
+    },
+    {
+      "id": "doc",
+      "text": [
+        "— А здесь есть врач? — говорит Анри.",
+        "— Только в городе, — говорю я. — Ехать туда три часа. Но сейчас ехать опасно: тебя могут убить. Надо подождать, ночью будет лучше.",
+        "Он встал и сразу упал. Нет, идти он не может.",
+        "Вечером я слышу голос на улице. Это Прохор, друг моего мужа. Французы убили его брата, и теперь он каждый день ищет их в лесу. С ним ещё пять человек, и у всех есть оружие.",
+        "Полковник сказал, что убивать их нельзя: они должны ехать в город, в тюрьму. Но Прохор его не слушает.",
+        "Я вышла на улицу.",
+        "— Здесь где-то француз, — говорит Прохор. — У твоего дома кровь. Откуда она?"
+      ],
+      "english": [
+        "“Is there a doctor here?” says Henri.",
+        "“Only in the town,” I say. “It's a three-hour ride. But it's dangerous to go now: they could kill you. We have to wait, it'll be better at night.”",
+        "He stood up and fell down at once. No, he can't walk.",
+        "In the evening I hear a voice outside. It's Prokhor, a friend of my husband's. The French killed his brother, and now he looks for them in the forest every day. There are five more men with him, and they all have weapons.",
+        "The colonel said that they mustn't be killed: they have to go to the town, to prison. But Prokhor doesn't listen to him.",
+        "I went outside.",
+        "“There's a Frenchman here somewhere,” says Prokhor. “There's blood by your house. Where's it from?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that it's from a chicken.",
+          "answers": [
+            "Это кровь курицы.",
+            "Это от курицы.",
+            "Кровь от курицы."
+          ],
+          "to": "chicken"
+        },
+        {
+          "english": "Say that there's a Frenchman in the barn.",
+          "answers": [
+            "У меня в сарае француз.",
+            "В сарае француз.",
+            "Француз в сарае.",
+            "Француз у меня в сарае."
+          ],
+          "to": "told"
+        }
+      ]
+    },
+    {
+      "id": "chicken",
+      "text": [
+        "— Курица? — говорит Прохор. — Значит, у тебя есть суп? Отлично! Мы хотим есть.",
+        "Но на самом деле моя курица сейчас дома, и с ней всё в порядке. Она у меня одна, и она даёт мне яйца."
+      ],
+      "english": [
+        "“A chicken?” says Prokhor. “So you have soup? Excellent! We're hungry.”",
+        "But actually my chicken is in the house right now, and she's fine. I only have the one, and she gives me eggs."
+      ],
+      "choices": [
+        {
+          "english": "Say all right, you'll all eat the chicken.",
+          "answers": [
+            "Хорошо, будем есть курицу.",
+            "Будем есть курицу.",
+            "Да, будем есть курицу."
+          ],
+          "to": "soup"
+        },
+        {
+          "english": "Say that you have nothing for them.",
+          "answers": [
+            "У меня для вас ничего нет.",
+            "Для вас у меня ничего нет.",
+            "У меня ничего нет для вас."
+          ],
+          "to": "nosoup"
+        }
+      ]
+    },
+    {
+      "id": "nosoup",
+      "text": [
+        "— Как это ничего? — говорит Прохор. — А курица?",
+        "И тут курица сама выходит из дома. Выглядит она отлично.",
+        "Прохор долго ничего не говорит. Потом он идёт в сарай, и я за ним. Там лежит Анри.",
+        "— Значит, это не курица, — говорит Прохор, и в руках у него уже пистолет. — Такие, как он, убили моего брата. Уходи отсюда!"
+      ],
+      "english": [
+        "“What do you mean, nothing?” says Prokhor. “What about the chicken?”",
+        "And just then the chicken comes out of the house herself. She looks great.",
+        "Prokhor says nothing for a long time. Then he goes to the barn, and I follow him. Henri is lying there.",
+        "“So it isn't from a chicken,” says Prokhor, and there's already a pistol in his hands. “Men like him killed my brother. Get out of here!”"
+      ],
+      "choices": [
+        {
+          "english": "Say no, you can't leave.",
+          "answers": [
+            "Нет, я не могу уйти.",
+            "Я не могу уйти.",
+            "Нет, уйти я не могу."
+          ],
+          "to": "stand"
+        },
+        {
+          "english": "Say all right, you'll go.",
+          "answers": [
+            "Хорошо, я уйду.",
+            "Ладно, я уйду.",
+            "Хорошо, я пойду."
+          ],
+          "to": "end_shot"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "Прохор сразу идёт в сарай, и я за ним. Там лежит Анри. И вот у Прохора в руках уже пистолет.",
+        "— Он совсем молодой! — говорю я.",
+        "— Мой брат тоже был молодой. Такие, как он, убили его. Уходи отсюда!"
+      ],
+      "english": [
+        "Prokhor goes straight to the barn, and I follow him. Henri is lying there. And now there's already a pistol in Prokhor's hands.",
+        "“He's so young!” I say.",
+        "“My brother was young too. Men like him killed my brother. Get out of here!”"
+      ],
+      "choices": [
+        {
+          "english": "Say no, you can't leave.",
+          "answers": [
+            "Нет, я не могу уйти.",
+            "Я не могу уйти.",
+            "Нет, уйти я не могу."
+          ],
+          "to": "stand"
+        },
+        {
+          "english": "Say all right, you'll go.",
+          "answers": [
+            "Хорошо, я уйду.",
+            "Ладно, я уйду.",
+            "Хорошо, я пойду."
+          ],
+          "to": "end_shot"
+        }
+      ]
+    },
+    {
+      "id": "soup",
+      "text": [
+        "Я тихо иду в дом, и вот курицы у меня больше нет. А через час Прохор и его люди уже едят суп.",
+        "— Спасибо! — говорит Прохор. — Отличный суп. Можно нам остаться здесь на ночь? До дома нам далеко. Мы можем спать в сарае.",
+        "Но в сарае Анри!"
+      ],
+      "english": [
+        "I go quietly into the house, and so I don't have a chicken any more. And an hour later Prokhor and his men are eating soup.",
+        "“Thank you!” says Prokhor. “Great soup. Can we stay here for the night? It's a long way home for us. We can sleep in the barn.”",
+        "But Henri is in the barn!"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that they can sleep in the house.",
+          "answers": [
+            "Вы можете спать в доме.",
+            "Вы можете спать здесь, в доме.",
+            "Лучше спать в доме.",
+            "Вам лучше спать в доме."
+          ],
+          "to": "night"
+        },
+        {
+          "english": "Say that there's a Frenchman in the barn.",
+          "answers": [
+            "У меня в сарае француз.",
+            "В сарае француз.",
+            "Француз в сарае.",
+            "Но в сарае француз."
+          ],
+          "to": "told_soup"
+        }
+      ]
+    },
+    {
+      "id": "told_soup",
+      "text": [
+        "— Француз? — говорит Прохор. — Значит, ты сделала нам суп, чтобы мы его не нашли?",
+        "— Да. Он совсем молодой, и он хочет домой, к маме.",
+        "— Мой брат тоже хотел домой, — говорит Прохор.",
+        "Он взял свой пистолет, и мы пошли в сарай.",
+        "Теперь между Прохором и Анри только я.",
+        "— Ты же не знаешь, кто убил твоего брата, — говорю я. — А Анри больше не хочет никого убивать. Его пистолет теперь у меня.",
+        "— Мне очень жаль вашего брата, — тихо говорит Анри.",
+        "— Он знает наш язык? — говорит Прохор. Но пистолет всё ещё у него в руках."
+      ],
+      "english": [
+        "“A Frenchman?” says Prokhor. “So you made us soup so that we wouldn't find him?”",
+        "“Yes. He's very young, and he wants to go home to his mother.”",
+        "“My brother wanted to go home too,” says Prokhor.",
+        "He took his pistol, and we went to the barn.",
+        "Now there's only me between Prokhor and Henri.",
+        "“You don't know who killed your brother,” I say. “And Henri doesn't want to kill anyone any more. I have his pistol now.”",
+        "“I'm very sorry about your brother,” Henri says quietly.",
+        "“He knows our language?” says Prokhor. But the pistol is still in his hands."
+      ],
+      "choices": [
+        {
+          "english": "Tell Prokhor that Henri has to go to the town.",
+          "answers": [
+            "Он должен ехать в город.",
+            "Анри должен ехать в город.",
+            "Ему надо в город.",
+            "Ему нужно ехать в город."
+          ],
+          "to": "end_town"
+        },
+        {
+          "english": "Ask Prokhor what if this were your husband.",
+          "answers": [
+            "А если бы это был мой муж?",
+            "Если бы это был мой муж?",
+            "А если это был бы мой муж?"
+          ],
+          "to": "husband"
+        }
+      ]
+    },
+    {
+      "id": "stand",
+      "text": [
+        "Теперь между Прохором и Анри только я.",
+        "— Ты же не знаешь, кто убил твоего брата, — говорю я. — А Анри больше не хочет никого убивать. Его пистолет теперь у меня.",
+        "— Мне очень жаль вашего брата, — тихо говорит Анри.",
+        "— Он знает наш язык? — говорит Прохор. Но пистолет всё ещё у него в руках."
+      ],
+      "english": [
+        "Now there's only me between Prokhor and Henri.",
+        "“You don't know who killed your brother,” I say. “And Henri doesn't want to kill anyone any more. I have his pistol now.”",
+        "“I'm very sorry about your brother,” Henri says quietly.",
+        "“He knows our language?” says Prokhor. But the pistol is still in his hands."
+      ],
+      "choices": [
+        {
+          "english": "Tell Prokhor that Henri has to go to the town.",
+          "answers": [
+            "Он должен ехать в город.",
+            "Анри должен ехать в город.",
+            "Ему надо в город.",
+            "Ему нужно ехать в город."
+          ],
+          "to": "end_town"
+        },
+        {
+          "english": "Ask Prokhor what if this were your husband.",
+          "answers": [
+            "А если бы это был мой муж?",
+            "Если бы это был мой муж?",
+            "А если это был бы мой муж?"
+          ],
+          "to": "husband"
+        }
+      ]
+    },
+    {
+      "id": "husband",
+      "text": [
+        "— Твой муж — мой друг, — говорит Прохор.",
+        "— И он тоже на войне, — говорю я. — Может быть, он сейчас лежит где-то один и не может идти. Ты хочешь, чтобы его там убили?",
+        "Прохор долго ничего не говорит.",
+        "— Я здесь никого не видел, — говорит он наконец. И они ушли.",
+        "Анри очень больно. Врач есть только в городе, и ехать туда три часа."
+      ],
+      "english": [
+        "“Your husband is my friend,” says Prokhor.",
+        "“And he's at the war too,” I say. “Maybe he's lying somewhere alone right now, and he can't walk. Do you want them to kill him there?”",
+        "Prokhor says nothing for a long time.",
+        "“I didn't see anybody here,” he says finally. And they left.",
+        "Henri is in a lot of pain. The only doctor is in the town, and it's a three-hour ride."
+      ],
+      "choices": [
+        {
+          "english": "Tell Henri that you two have to go to the town.",
+          "answers": [
+            "Нам надо ехать в город.",
+            "Нам нужно ехать в город.",
+            "Мы должны ехать в город.",
+            "Поехали в город."
+          ],
+          "to": "end_doctor"
+        },
+        {
+          "english": "Tell Henri that he can stay with you.",
+          "answers": [
+            "Ты можешь остаться у меня.",
+            "Ты можешь остаться здесь.",
+            "Можешь остаться у меня."
+          ],
+          "to": "end_stay"
+        }
+      ]
+    },
+    {
+      "id": "night",
+      "text": [
+        "Ночью я тихо иду в сарай. Прохор спит, и его люди тоже. А Анри не спит. Ему холодно и очень больно.",
+        "— Прохор ещё не знает, что ты здесь, — говорю я. — Но утром он может зайти в сарай, и это будет конец.",
+        "Что делать? У меня есть лошадь. Врач в городе, и мы можем поехать к нему вместе. А другие французы, наверное, ещё в лесу. Если у Анри будет лошадь, он сможет их найти. Но тогда лошади у меня больше не будет."
+      ],
+      "english": [
+        "At night I go quietly to the barn. Prokhor is asleep, and so are his men. But Henri isn't asleep. He's cold and in a lot of pain.",
+        "“Prokhor doesn't know yet that you're here,” I say. “But in the morning he may come into the barn, and that will be the end.”",
+        "What should I do? I have a horse. The doctor is in the town, and we can go to him together. And the other Frenchmen are probably still in the forest. If Henri has the horse, he'll be able to find them. But then I won't have a horse any more."
+      ],
+      "choices": [
+        {
+          "english": "Tell Henri that you two have to go to the town.",
+          "answers": [
+            "Нам надо ехать в город.",
+            "Нам нужно ехать в город.",
+            "Мы должны ехать в город.",
+            "Поехали в город."
+          ],
+          "to": "end_doctor2"
+        },
+        {
+          "english": "Tell Henri that he can take your horse.",
+          "answers": [
+            "Возьми мою лошадь.",
+            "Ты можешь взять мою лошадь.",
+            "Можешь взять мою лошадь."
+          ],
+          "to": "end_horse"
+        }
+      ]
+    },
+    {
+      "id": "end_doctor",
+      "text": [
+        "Мы едем три часа. Идёт снег. Я всё время говорю с Анри, потому что спать ему нельзя.",
+        "Наконец врач открыл нам дверь.",
+        "— Ещё один француз! — говорит он.",
+        "— Да, — говорю я. — И ему очень больно.",
+        "— Ладно, идите сюда. Быстрее!",
+        "Утром врач сказал мне:",
+        "— Он будет жить. И он знает наш язык! Мне он очень нужен: у меня в больнице много французов, а я не говорю по-французски.",
+        "Летом вернулся мой муж. Живой! А Анри после войны уехал домой, к маме, и часто пишет нам письма. Он знает не все слова, и ошибки там везде, но это очень хорошие письма."
+      ],
+      "english": [
+        "We ride for three hours. It's snowing. I talk to Henri all the time, because he mustn't fall asleep.",
+        "Finally the doctor opened the door to us.",
+        "“Another Frenchman!” he says.",
+        "“Yes,” I say. “And he's in a lot of pain.”",
+        "“All right, come here. Quickly!”",
+        "In the morning the doctor told me:",
+        "“He'll live. And he knows our language! I really need him: I have a lot of Frenchmen in my hospital, and I don't speak French.”",
+        "In the summer my husband came back. Alive! And after the war Henri went home to his mother, and he often writes us letters. He doesn't know all the words, and there are mistakes everywhere, but they're very good letters."
+      ]
+    },
+    {
+      "id": "end_doctor2",
+      "text": [
+        "Мы едем три часа. Идёт снег. Я всё время говорю с Анри, потому что спать ему нельзя.",
+        "Наконец врач открыл нам дверь.",
+        "— Ещё один француз! — говорит он.",
+        "— Да, — говорю я. — И ему очень больно.",
+        "— Ладно, идите сюда. Быстрее!",
+        "Утром врач сказал мне:",
+        "— Он будет жить. И он знает наш язык! Мне он очень нужен: у меня в больнице много французов, а я не говорю по-французски.",
+        "А дома меня ждал Прохор. Он уже был в сарае и всё понял.",
+        "— Значит, я ел твой суп, а в сарае был француз? — спросил он.",
+        "— Да, — говорю я. — Он совсем молодой, и он хочет домой, к маме.",
+        "Прохор ничего не сказал и ушёл. Он ещё долго не хотел со мной разговаривать.",
+        "Летом вернулся мой муж. Живой! А Анри после войны уехал домой, к маме, и часто пишет нам письма. Он знает не все слова, и ошибки там везде, но это очень хорошие письма."
+      ],
+      "english": [
+        "We ride for three hours. It's snowing. I talk to Henri all the time, because he mustn't fall asleep.",
+        "Finally the doctor opened the door to us.",
+        "“Another Frenchman!” he says.",
+        "“Yes,” I say. “And he's in a lot of pain.”",
+        "“All right, come here. Quickly!”",
+        "In the morning the doctor told me:",
+        "“He'll live. And he knows our language! I really need him: I have a lot of Frenchmen in my hospital, and I don't speak French.”",
+        "And at home Prokhor was waiting for me. He'd already been in the barn and understood everything.",
+        "“So I was eating your soup, and there was a Frenchman in the barn?” he asked.",
+        "“Yes,” I say. “He's very young, and he wants to go home to his mother.”",
+        "Prokhor said nothing and left. For a long time after that he didn't want to talk to me.",
+        "In the summer my husband came back. Alive! And after the war Henri went home to his mother, and he often writes us letters. He doesn't know all the words, and there are mistakes everywhere, but they're very good letters."
+      ]
+    },
+    {
+      "id": "end_stay",
+      "text": [
+        "Сейчас уже лето, и Анри всё ещё живёт у меня. Сначала ему было очень плохо, но Прохор сам нашёл нам врача. А теперь Анри уже ходит и помогает мне на кухне. Он француз, но готовить совсем не умеет!",
+        "Прохор иногда приходит ко мне. С Анри он не разговаривает, но вчера он дал нам рыбу.",
+        "А сегодня утром вернулся мой муж. Живой!",
+        "— Кто это? — спросил он, когда увидел Анри.",
+        "— Это Анри. Он не мог идти, и ему нужен был дом. А скоро ему пора домой, к маме. Садись! У нас сегодня рыба."
+      ],
+      "english": [
+        "It's summer now, and Henri is still living with me. At first he was very ill, but Prokhor found us a doctor himself. And now Henri can walk, and he helps me in the kitchen. He's French, but he can't cook at all!",
+        "Prokhor sometimes comes to see me. He doesn't talk to Henri, but yesterday he gave us some fish.",
+        "And this morning my husband came back. Alive!",
+        "“Who's this?” he asked when he saw Henri.",
+        "“This is Henri. He couldn't walk, and he needed a home. And soon it'll be time for him to go home to his mother. Sit down! We're having fish today.”"
+      ]
+    },
+    {
+      "id": "end_horse",
+      "text": [
+        "— Но как вы будете жить без лошади? — говорит Анри.",
+        "— Как-нибудь. Быстрее, пока Прохор спит!",
+        "Ему очень больно, но сидеть на лошади он может. И он уехал.",
+        "— А где твоя лошадь? — спросил утром Прохор.",
+        "— Её украл француз, — говорю я. И это почти правда.",
+        "Все сразу пошли его искать. Но Анри был уже далеко.",
+        "Без лошади мне было очень трудно. А летом вернулся мой муж. Живой!",
+        "— А где наша лошадь? — спросил он.",
+        "— Она у одного француза.",
+        "— А курица?",
+        "— Курицу съел Прохор. Садись, я всё тебе расскажу.",
+        "А после войны Анри написал нам: «Я дома, с мамой. Спасибо за лошадь!»"
+      ],
+      "english": [
+        "“But how will you live without a horse?” says Henri.",
+        "“Somehow. Hurry, while Prokhor is asleep!”",
+        "He's in a lot of pain, but he can sit on a horse. And he rode away.",
+        "“Where's your horse?” Prokhor asked in the morning.",
+        "“A Frenchman stole it,” I say. And that's almost the truth.",
+        "They all went to look for him at once. But Henri was already far away.",
+        "Without a horse it was very hard for me. And in the summer my husband came back. Alive!",
+        "“Where's our horse?” he asked.",
+        "“A Frenchman has it.”",
+        "“And the chicken?”",
+        "“Prokhor ate the chicken. Sit down, I'll tell you everything.”",
+        "And after the war Henri wrote to us: “I'm at home with my mother. Thank you for the horse!”"
+      ]
+    },
+    {
+      "id": "end_town",
+      "text": [
+        "— Полковник сказал, что убивать нельзя, — говорю я. — В тюрьме много французов, и они говорят только по-французски. А Анри знает и наш язык. Он там очень нужен.",
+        "Прохор долго думал. А потом он сказал:",
+        "— Ладно. У него, наверное, тоже есть семья. Пусть едет в город.",
+        "Анри не может идти, и Прохор взял мою лошадь. На следующий день он пришёл ко мне, и лошадь была с ним.",
+        "— Твой Анри в больнице. Он будет жить, — говорит Прохор. — По дороге мы с ним много говорили. Знаешь, у него есть брат.",
+        "Летом вернулся мой муж. Живой! А после войны Анри написал нам письмо. Он был дома, с мамой, но потом вернулся. Теперь он живёт в Москве. Он учитель: там многие хотят говорить по-французски."
+      ],
+      "english": [
+        "“The colonel said you mustn't kill them,” I say. “There are a lot of Frenchmen in the prison, and they only speak French. But Henri knows our language too. They really need him there.”",
+        "Prokhor thought for a long time. And then he said:",
+        "“All right. He probably has a family too. Let him go to the town.”",
+        "Henri can't walk, and Prokhor took my horse. The next day he came to me, and the horse was with him.",
+        "“Your Henri is in the hospital. He'll live,” says Prokhor. “We talked a lot on the way. You know, he has a brother.”",
+        "In the summer my husband came back. Alive! And after the war Henri wrote us a letter. He was at home with his mother, but then he came back. Now he lives in Moscow. He's a teacher: a lot of people there want to speak French."
+      ]
+    },
+    {
+      "id": "end_shot",
+      "text": [
+        "Я ушла домой. А когда я вернулась в сарай, Анри был уже мёртв.",
+        "Прохор ушёл. Он ничего мне не сказал, и я ему тоже.",
+        "Летом вернулся мой муж. Живой! Вечером он мне всё рассказал:",
+        "— Меня чуть не убили. Я был один в лесу и не мог идти. И вдруг вижу: рядом стоит француз, и в руках у него оружие. Я думал, что это конец. Но он дал мне воды и хлеба и ушёл... Что с тобой?",
+        "— Здесь тоже был француз, — говорю я. — Его звали Анри."
+      ],
+      "english": [
+        "I went home. And when I came back to the barn, Henri was already dead.",
+        "Prokhor left. He said nothing to me, and I said nothing to him.",
+        "In the summer my husband came back. Alive! In the evening he told me everything:",
+        "“I was almost killed. I was alone in the forest and couldn't walk. And suddenly I see a Frenchman standing next to me, with a weapon in his hands. I thought it was the end. But he gave me water and bread and left... What's the matter?”",
+        "“There was a Frenchman here too,” I say. “His name was Henri.”"
+      ]
+    }
+  ]
+}

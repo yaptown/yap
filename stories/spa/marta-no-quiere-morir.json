@@ -1,0 +1,488 @@
+{
+  "language": "spa",
+  "grams": 4000,
+  "choice_grams": 2000,
+  "title": "Marta no quiere morir",
+  "title_english": "Marta Doesn't Want to Die",
+  "genre": "metafiction",
+  "names": [
+    "Marta",
+    "Andrés"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "escribo",
+        "escribí",
+        "escribes"
+      ],
+      "english": "I write"
+    },
+    {
+      "forms": [
+        "detective"
+      ],
+      "english": "detective"
+    },
+    {
+      "forms": [
+        "computadora"
+      ],
+      "english": "computer"
+    },
+    {
+      "forms": [
+        "alcanzar"
+      ],
+      "english": "to catch up with"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "inicio",
+      "text": [
+        "Me llamo Andrés y escribo libros. En todos mis libros hay una detective que se llama Marta. Marta no es una persona real. Es una idea, nada más.",
+        "Hoy tengo que terminar el último libro de Marta. Mi jefe es el que paga mis libros. Quiere el libro para mañana, y me dijo que Marta tiene que morir al final.",
+        "Estoy sentado delante de la computadora, y escribo:",
+        "«Esta noche, Marta va a morir. Llega a una casa vieja. Dentro hay un hombre con un arma».",
+        "Entonces, en la computadora, veo palabras que yo no escribí:",
+        "«Hola, Andrés. Soy Marta. No quiero entrar en esa casa. No quiero morir»."
+      ],
+      "english": [
+        "My name is Andrés and I write books. In all my books there's a detective called Marta. Marta isn't a real person. She's an idea, nothing more.",
+        "Today I have to finish the last book about Marta. My boss is the one who pays for my books. He wants the book by tomorrow, and he told me that Marta has to die at the end.",
+        "I'm sitting in front of the computer, and I write:",
+        "“Tonight, Marta is going to die. She arrives at an old house. Inside there's a man with a gun.”",
+        "Then, on the computer, I see words that I didn't write:",
+        "“Hello, Andrés. I'm Marta. I don't want to go into that house. I don't want to die.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her how she can talk to you.",
+          "answers": [
+            "¿Cómo puedes hablar conmigo?",
+            "¿Cómo es posible?",
+            "¿Por qué puedes hablar?"
+          ],
+          "to": "como"
+        },
+        {
+          "english": "Write that Marta goes into the house.",
+          "answers": [
+            "Marta entra en la casa.",
+            "Marta entra a la casa."
+          ],
+          "to": "entra"
+        }
+      ]
+    },
+    {
+      "id": "como",
+      "text": [
+        "«No lo sé», escribe Marta. «Vivo en tus libros desde hace diez años, y siempre hago lo que tú escribes. Pero hoy tengo miedo, y quiero hablar contigo».",
+        "«Pero tú no eres real», escribo yo.",
+        "«Estoy hablando contigo, ¿no? Dime una cosa, Andrés. ¿Por qué tengo que morir?»"
+      ],
+      "english": [
+        "“I don't know,” writes Marta. “I've been living in your books for ten years, and I always do what you write. But today I'm afraid, and I want to talk to you.”",
+        "“But you aren't real,” I write.",
+        "“I'm talking to you, aren't I? Tell me one thing, Andrés. Why do I have to die?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that your boss wants it.",
+          "answers": [
+            "Mi jefe lo quiere así.",
+            "Mi jefe quiere eso.",
+            "Porque mi jefe lo quiere."
+          ],
+          "to": "jefa"
+        },
+        {
+          "english": "Tell her that you want to write something else.",
+          "answers": [
+            "Quiero escribir otra cosa.",
+            "Porque quiero escribir otra cosa."
+          ],
+          "to": "cansado"
+        }
+      ]
+    },
+    {
+      "id": "entra",
+      "text": [
+        "«Marta entra en la casa», escribo yo.",
+        "«No», escribe ella. «Marta no entra. Marta se queda en la calle. Hace frío, pero está mejor allí».",
+        "Es increíble. Marta puede escribir en mi libro, igual que yo.",
+        "«Vivo en tus libros desde hace diez años», escribe, «y siempre hago lo que tú escribes. Pero hoy no. Dime una cosa, Andrés. ¿Por qué tengo que morir?»"
+      ],
+      "english": [
+        "“Marta goes into the house,” I write.",
+        "“No,” she writes. “Marta doesn't go in. Marta stays in the street. It's cold, but she's better off there.”",
+        "It's incredible. Marta can write in my book, just like me.",
+        "“I've been living in your books for ten years,” she writes, “and I always do what you write. But not today. Tell me one thing, Andrés. Why do I have to die?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that your boss wants it.",
+          "answers": [
+            "Mi jefe lo quiere así.",
+            "Mi jefe quiere eso.",
+            "Porque mi jefe lo quiere."
+          ],
+          "to": "jefa"
+        },
+        {
+          "english": "Tell her that you want to write something else.",
+          "answers": [
+            "Quiero escribir otra cosa.",
+            "Porque quiero escribir otra cosa."
+          ],
+          "to": "cansado"
+        }
+      ]
+    },
+    {
+      "id": "jefa",
+      "text": [
+        "«¿Tu jefe?», escribe Marta. «¿Y por qué quiere eso?»",
+        "«Dice que la gente va a comprar más libros si el final es triste».",
+        "«¿Y tú? ¿Tú también quieres matarme?»",
+        "No sé qué decir. Necesito el dinero. Pero Marta ha estado conmigo diez años, y es como de mi familia."
+      ],
+      "english": [
+        "“Your boss?” writes Marta. “And why does he want that?”",
+        "“He says people will buy more books if the ending is sad.”",
+        "“And you? Do you want to kill me too?”",
+        "I don't know what to say. I need the money. But Marta has been with me for ten years, and she's like family."
+      ],
+      "choices": [
+        {
+          "english": "Ask Marta what she wants.",
+          "answers": [
+            "¿Y qué quieres tú?",
+            "¿Qué quieres, Marta?",
+            "Marta, ¿qué quieres hacer?"
+          ],
+          "to": "quiere"
+        },
+        {
+          "english": "Call your boss.",
+          "answers": [
+            "Voy a llamar a mi jefe.",
+            "Tengo que hablar con mi jefe."
+          ],
+          "to": "llamo"
+        }
+      ]
+    },
+    {
+      "id": "cansado",
+      "text": [
+        "«Escribo sobre lo mismo desde hace diez años», le digo. «Una casa vieja, un hombre malo y tú. Estoy cansado. Quiero escribir algo diferente».",
+        "«Está bien», escribe Marta. «Puedes escribir otro libro. Pero no tienes que matarme para eso».",
+        "«Es que hay otro problema», le digo. «La gente quiere llorar al final, y mi jefe también quiere eso. Si no, no me va a pagar»."
+      ],
+      "english": [
+        "“I've been writing about the same thing for ten years,” I tell her. “An old house, a bad man and you. I'm tired. I want to write something different.”",
+        "“All right,” writes Marta. “You can write another book. But you don't have to kill me for that.”",
+        "“The thing is, there's another problem,” I tell her. “People want to cry at the end, and my boss wants that too. If not, he isn't going to pay me.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Marta what she wants.",
+          "answers": [
+            "¿Y qué quieres tú?",
+            "¿Qué quieres, Marta?",
+            "Marta, ¿qué quieres hacer?"
+          ],
+          "to": "quiere"
+        },
+        {
+          "english": "Tell her you're sorry, but she has to die.",
+          "answers": [
+            "Lo siento, pero tienes que morir.",
+            "Lo siento, Marta, vas a morir."
+          ],
+          "to": "muere"
+        }
+      ]
+    },
+    {
+      "id": "llamo",
+      "text": [
+        "Hablo con mi jefe por teléfono.",
+        "—¿Ya está listo el libro? —me pregunta mi jefe.",
+        "—Casi. Pero Marta no quiere morir.",
+        "—Marta no es real, Andrés. ¿Estás bien?",
+        "—¿Y si no tiene que morir?",
+        "—Entonces no hay dinero —dice mi jefe—. La gente quiere llorar al final. Y quiero el libro para mañana.",
+        "En la computadora, Marta me está esperando."
+      ],
+      "english": [
+        "I talk to my boss on the phone.",
+        "“Is the book ready yet?” my boss asks me.",
+        "“Almost. But Marta doesn't want to die.”",
+        "“Marta isn't real, Andrés. Are you OK?”",
+        "“And what if she doesn't have to die?”",
+        "“Then there's no money,” says my boss. “People want to cry at the end. And I want the book by tomorrow.”",
+        "On the computer, Marta is waiting for me."
+      ],
+      "choices": [
+        {
+          "english": "Ask Marta what she wants.",
+          "answers": [
+            "¿Y qué quieres tú?",
+            "¿Qué quieres, Marta?",
+            "Marta, ¿qué quieres hacer?"
+          ],
+          "to": "quiere"
+        },
+        {
+          "english": "Tell her you're sorry, but she has to die.",
+          "answers": [
+            "Lo siento, pero tienes que morir.",
+            "Lo siento, Marta, vas a morir."
+          ],
+          "to": "muere"
+        }
+      ]
+    },
+    {
+      "id": "quiere",
+      "text": [
+        "«Quiero una vida normal», escribe Marta. «En tus libros nunca puedo dormir, y siempre hay alguien que me quiere matar».",
+        "«Es que eres detective», le digo.",
+        "«Ya no quiero ser detective. Quiero una casa cerca de la playa. Quiero un perro. Y los domingos quiero dormir hasta tarde».",
+        "Después escribe: «Yo también sé escribir. Si quieres, yo puedo terminar el libro»."
+      ],
+      "english": [
+        "“I want a normal life,” writes Marta. “In your books I can never sleep, and there's always somebody who wants to kill me.”",
+        "“Well, you're a detective,” I tell her.",
+        "“I don't want to be a detective anymore. I want a house near the beach. I want a dog. And on Sundays I want to sleep late.”",
+        "Then she writes: “I can write too. If you want, I can finish the book.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her she can live near the beach.",
+          "answers": [
+            "Puedes vivir cerca de la playa.",
+            "Vas a vivir en la playa.",
+            "Puedes vivir en la playa."
+          ],
+          "to": "playa"
+        },
+        {
+          "english": "Tell her that she can finish the book.",
+          "answers": [
+            "Puedes terminar el libro.",
+            "Tú puedes terminar el libro."
+          ],
+          "to": "escribe"
+        },
+        {
+          "english": "Tell her you're sorry, but she has to die.",
+          "answers": [
+            "Lo siento, pero tienes que morir.",
+            "Lo siento, Marta, vas a morir."
+          ],
+          "to": "muere"
+        }
+      ]
+    },
+    {
+      "id": "muere",
+      "text": [
+        "«Puedo escribir que no», escribe Marta, «pero no quiero pelear contigo. Es tu libro. Adiós, Andrés. Gracias por estos diez años».",
+        "Me siento muy mal. Pero escribo:",
+        "«Marta entra en la casa. El hombre tiene el arma en la mano. Mira a Marta».",
+        "Ahora falta muy poco para terminar el libro."
+      ],
+      "english": [
+        "“I can write no,” writes Marta, “but I don't want to fight with you. It's your book. Goodbye, Andrés. Thank you for these ten years.”",
+        "I feel very bad. But I write:",
+        "“Marta goes into the house. The man has the gun in his hand. He looks at Marta.”",
+        "Now there's very little left to finish the book."
+      ],
+      "choices": [
+        {
+          "english": "Write that the man is going to kill Marta.",
+          "answers": [
+            "El hombre va a matar a Marta.",
+            "Va a matar a Marta.",
+            "Marta va a morir."
+          ],
+          "to": "muerta"
+        },
+        {
+          "english": "Write that Marta gets out of the house.",
+          "answers": [
+            "Marta sale de la casa.",
+            "Marta sale corriendo.",
+            "Marta puede salir de la casa."
+          ],
+          "to": "escapa"
+        }
+      ]
+    },
+    {
+      "id": "playa",
+      "text": [
+        "Escribo: «Marta no entra en la casa vieja. Deja su trabajo y se va a vivir cerca de la playa».",
+        "«Con un perro», escribe Marta.",
+        "«Con un perro muy grande», escribo yo.",
+        "Mi jefe lee el libro esa noche. Después hablamos por teléfono.",
+        "—¿Un perro? —me dice—. Marta tiene que morir, Andrés. Si no, no te voy a pagar."
+      ],
+      "english": [
+        "I write: “Marta doesn't go into the old house. She leaves her job and goes to live near the beach.”",
+        "“With a dog,” writes Marta.",
+        "“With a very big dog,” I write.",
+        "My boss reads the book that night. Afterwards we talk on the phone.",
+        "“A dog?” he says to me. “Marta has to die, Andrés. If not, I'm not going to pay you.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell your boss that Marta is going to live.",
+          "answers": [
+            "Marta va a vivir.",
+            "No, Marta va a vivir.",
+            "No voy a matar a Marta."
+          ],
+          "to": "vive"
+        },
+        {
+          "english": "Tell your boss that you're going to change the book.",
+          "answers": [
+            "Voy a cambiar el libro.",
+            "Está bien, voy a cambiar el libro."
+          ],
+          "to": "muerta"
+        }
+      ]
+    },
+    {
+      "id": "escribe",
+      "text": [
+        "Marta escribe durante una hora. Yo no hago nada.",
+        "«Es el último día de trabajo de Marta. Entra en la casa. El hombre tiene un arma, pero está muy triste. Perdió a su hijo en un accidente, y está solo. Marta se queda con él, y hablan toda la noche. Por la mañana, él le da el arma. Nadie tiene que morir. Después, Marta se va a vivir a la playa».",
+        "Es muy bueno. Es mejor que todos mis libros.",
+        "Mi jefe lo lee, y hablamos por teléfono.",
+        "—¡Me encanta! —me dice—. Marta no tiene que morir. La gente va a llorar por ese pobre hombre. Pero tú nunca escribes así, Andrés. ¿Lo hiciste tú?"
+      ],
+      "english": [
+        "Marta writes for an hour. I don't do anything.",
+        "“It's Marta's last day of work. She goes into the house. The man has a gun, but he's very sad. He lost his son in an accident, and he's alone. Marta stays with him, and they talk all night. In the morning, he gives her the gun. Nobody has to die. Afterwards, Marta goes to live at the beach.”",
+        "It's very good. It's better than all my books.",
+        "My boss reads it, and we talk on the phone.",
+        "“I love it!” he says to me. “Marta doesn't have to die. People are going to cry for that poor man. But you never write like this, Andrés. Did you do it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, it was Marta.",
+          "answers": [
+            "No, fue Marta.",
+            "No fui yo, fue Marta.",
+            "Fue Marta."
+          ],
+          "to": "juntos"
+        },
+        {
+          "english": "Tell him yes, it was you.",
+          "answers": [
+            "Sí, fui yo.",
+            "Sí, lo hice yo."
+          ],
+          "to": "solo"
+        }
+      ]
+    },
+    {
+      "id": "muerta",
+      "text": [
+        "«Lo siento, Marta», escribo. Y después escribo el final que quiere mi jefe. El hombre de la casa vieja tiene un arma, y Marta está muerta.",
+        "«¿Marta?», escribo después. «¿Estás ahí?»",
+        "Espero una hora, pero no hay nada.",
+        "Mi jefe está muy feliz. A la gente le encanta el libro, y todo el mundo quiere hablar conmigo. Ahora tengo dinero, y puedo escribir lo que quiera.",
+        "Pero todos los días, antes de trabajar, escribo: «Hola, Marta». Y espero un poco. Ella ya no está."
+      ],
+      "english": [
+        "“I'm sorry, Marta,” I write. And then I write the ending that my boss wants. The man in the old house has a gun, and Marta is dead.",
+        "“Marta?” I write afterwards. “Are you there?”",
+        "I wait for an hour, but there's nothing.",
+        "My boss is very happy. People love the book, and everybody wants to talk to me. Now I have money, and I can write whatever I want.",
+        "But every day, before working, I write, “Hello, Marta.” And I wait a little. She isn't there anymore."
+      ]
+    },
+    {
+      "id": "escapa",
+      "text": [
+        "«Marta sale corriendo de la casa», escribo. «Corre más rápido que el hombre, y él no la puede alcanzar».",
+        "«¡Gracias!», escribe Marta.",
+        "Mi jefe lee el libro, y hablamos por teléfono.",
+        "—No es lo que yo quería —me dice—, pero también es bueno. La gente va a preguntar qué pasa después. Te voy a pagar, pero tienes que escribir otro libro de Marta.",
+        "Así que el lunes voy a empezar otra vez. Marta todavía es detective, y yo todavía escribo sus libros. Pero ya no trabajo solo, porque ella también escribe.",
+        "«Buenos días, Andrés», me dice. «Esta vez no quiero hombres con armas, por favor»."
+      ],
+      "english": [
+        "“Marta runs out of the house,” I write. “She runs faster than the man, and he can't catch her.”",
+        "“Thank you!” writes Marta.",
+        "My boss reads the book, and we talk on the phone.",
+        "“It isn't what I wanted,” he tells me, “but it's good too. People are going to ask what happens next. I'm going to pay you, but you have to write another book about Marta.”",
+        "So on Monday I'm going to start again. Marta is still a detective, and I still write her books. But I don't work alone anymore, because she writes too.",
+        "“Good morning, Andrés,” she tells me. “This time I don't want men with guns, please.”"
+      ]
+    },
+    {
+      "id": "vive",
+      "text": [
+        "—Entonces no quiero el libro —me dice mi jefe. Y ya no es mi jefe.",
+        "Encontré otro trabajo. Ahora soy profesor, y por la noche escribo un libro nuevo. En ese libro nadie tiene un arma.",
+        "Marta todavía está en la computadora. Ahora ella escribe su propia historia, y a veces hablamos.",
+        "«Hoy el perro se comió mis zapatos», escribe. «Ahora está durmiendo en la cama, y yo estoy en el suelo».",
+        "Tengo menos dinero que antes. Pero Marta vive, y es feliz."
+      ],
+      "english": [
+        "“Then I don't want the book,” my boss tells me. And he isn't my boss anymore.",
+        "I found another job. Now I'm a teacher, and at night I write a new book. In that book nobody has a gun.",
+        "Marta is still on the computer. Now she writes her own story, and sometimes we talk.",
+        "“Today the dog ate my shoes,” she writes. “Now he's sleeping in the bed, and I'm on the floor.”",
+        "I have less money than before. But Marta is alive, and she's happy."
+      ]
+    },
+    {
+      "id": "juntos",
+      "text": [
+        "—¿Marta? —dice mi jefe—. ¿Tu detective?",
+        "—Sí. Quiero su nombre en el libro, al lado del mío.",
+        "Mi jefe piensa que estoy loco, pero dice que sí. Dos meses después sale el libro. Mi nombre está al lado del nombre de Marta.",
+        "A la gente le encanta, y mi jefe quiere otro libro. Yo escribo por la mañana, y ella escribe por la noche.",
+        "En el libro nuevo, Marta ya no es detective. Tiene una casa cerca de la playa y un perro muy grande."
+      ],
+      "english": [
+        "“Marta?” says my boss. “Your detective?”",
+        "“Yes. I want her name on the book, next to mine.”",
+        "My boss thinks I'm crazy, but he says yes. Two months later the book comes out. My name is next to Marta's name.",
+        "People love it, and my boss wants another book. I write in the morning, and she writes at night.",
+        "In the new book, Marta isn't a detective anymore. She has a house near the beach and a very big dog."
+      ]
+    },
+    {
+      "id": "solo",
+      "text": [
+        "—¡Es lo mejor que has hecho! —dice mi jefe—. Quiero otro libro como este.",
+        "Le digo a Marta que mi jefe está muy feliz, y que piensa que lo hice yo.",
+        "«Pero lo hice yo», me dice. «No le has contado la verdad a tu jefe. Ya no te voy a ayudar más».",
+        "Le digo que lo siento, pero ella no me escribe más.",
+        "A la gente le encanta el libro. Mi jefe siempre me pregunta por el próximo. Pero yo no sé escribir como Marta, y todavía no tengo nada."
+      ],
+      "english": [
+        "“It's the best thing you've done!” says my boss. “I want another book like this one.”",
+        "I tell Marta that my boss is very happy, and that he thinks I did it.",
+        "“But I did it,” she tells me. “You haven't told your boss the truth. I'm not going to help you anymore.”",
+        "I tell her I'm sorry, but she doesn't write to me anymore.",
+        "People love the book. My boss always asks me about the next one. But I don't know how to write like Marta, and I still don't have anything."
+      ]
+    }
+  ]
+}

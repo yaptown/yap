@@ -1,0 +1,473 @@
+{
+  "language": "zho-hans",
+  "grams": 150,
+  "choice_grams": 150,
+  "title": "最后一个",
+  "title_english": "The Last One",
+  "genre": "everyday",
+  "names": [
+    "小娟"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "饺子",
+        "包",
+        "包饺子"
+      ],
+      "english": "dumpling (包饺子: to make dumplings)"
+    },
+    {
+      "forms": [
+        "最后"
+      ],
+      "english": "last"
+    },
+    {
+      "forms": [
+        "好吃"
+      ],
+      "english": "tasty"
+    },
+    {
+      "forms": [
+        "客气"
+      ],
+      "english": "to be polite (别客气: go ahead, don’t be shy)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "今天小娟来了，我们在吃饺子。饺子是我妈妈做的，真的好吃！",
+        "现在，这是最后一个饺子了。",
+        "我想吃。我知道小娟也想吃，但是她不说。",
+        "小娟说：“最后一个了，你吃吧。”"
+      ],
+      "english": [
+        "Xiaojuan is here today, and we're eating dumplings. My mom made them, and they're really tasty!",
+        "Now this is the last dumpling.",
+        "I want it. I know Xiaojuan wants it too, but she doesn't say so.",
+        "Xiaojuan says, “It's the last one. You have it.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she should have it.",
+          "answers": [
+            "你吃吧。",
+            "不，你吃吧。",
+            "你吃。"
+          ],
+          "to": "you"
+        },
+        {
+          "english": "Tell her that you'll have it, then.",
+          "answers": [
+            "那我吃了。",
+            "好的，我吃。",
+            "那我就吃了。"
+          ],
+          "to": "mine"
+        },
+        {
+          "english": "Ask her if she wants it.",
+          "answers": [
+            "你想吃吗？",
+            "你要吃吗？",
+            "你想不想吃？"
+          ],
+          "to": "want"
+        }
+      ]
+    },
+    {
+      "id": "you",
+      "text": [
+        "“不不不，我不吃了，你吃吧。”",
+        "小娟说不吃，但是她在看那个饺子。"
+      ],
+      "english": [
+        "“No, no, no, I'm done eating. You have it.”",
+        "Xiaojuan says she's done, but she's looking at that dumpling."
+      ],
+      "choices": [
+        {
+          "english": "Tell her not to be polite.",
+          "answers": [
+            "别客气！",
+            "你别客气。",
+            "别客气，吃吧。"
+          ],
+          "to": "polite"
+        },
+        {
+          "english": "Tell her that you know she wants it.",
+          "answers": [
+            "我知道你想吃。",
+            "我知道你也想吃。"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell her that you'll have it, then.",
+          "answers": [
+            "那我吃了。",
+            "好的，我吃。",
+            "那我就吃了。"
+          ],
+          "to": "mine"
+        }
+      ]
+    },
+    {
+      "id": "want",
+      "text": [
+        "“我？不想，不想。你吃吧。”",
+        "小娟说不想吃，但是她在看那个饺子。"
+      ],
+      "english": [
+        "“Me? No, no. You have it.”",
+        "Xiaojuan says she doesn't want it, but she's looking at that dumpling."
+      ],
+      "choices": [
+        {
+          "english": "Tell her not to be polite.",
+          "answers": [
+            "别客气！",
+            "你别客气。",
+            "别客气，吃吧。"
+          ],
+          "to": "polite"
+        },
+        {
+          "english": "Tell her that you know she wants it.",
+          "answers": [
+            "我知道你想吃。",
+            "我知道你也想吃。"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "polite",
+      "text": [
+        "“我没跟你客气！你吃吧，你别客气！”",
+        "“我也没跟你客气！你吃！”",
+        "她不吃，我也不吃。妈妈过来了。",
+        "“这个饺子，你们不吃了吗？”"
+      ],
+      "english": [
+        "“I'm not being polite! You have it, don't you be polite!”",
+        "“I'm not being polite either! You have it!”",
+        "She doesn't eat it, and I don't eat it either. Mom comes over.",
+        "“This dumpling, aren't you going to eat it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that neither of you wants it.",
+          "answers": [
+            "我们都不想吃。",
+            "我们不想吃。",
+            "我们都不想吃了。"
+          ],
+          "to": "momeats"
+        },
+        {
+          "english": "Tell her that you both want it.",
+          "answers": [
+            "我们都想吃。",
+            "我们都想吃这个饺子。"
+          ],
+          "to": "more"
+        },
+        {
+          "english": "Tell her that Xiaojuan wants it.",
+          "answers": [
+            "小娟想吃。",
+            "小娟想吃这个饺子。"
+          ],
+          "to": "gives"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "“是啊，我想吃。但是你也想吃，是不是？”"
+      ],
+      "english": [
+        "“Yes, I want it. But you want it too, don't you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you want it too.",
+          "answers": [
+            "是啊，我也想吃。",
+            "我也想吃。",
+            "是的，我也想吃。"
+          ],
+          "to": "share"
+        },
+        {
+          "english": "Tell her no, she should have it.",
+          "answers": [
+            "不，你吃吧。",
+            "我不想吃，你吃吧。",
+            "不想，你吃吧。"
+          ],
+          "to": "hers"
+        }
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "我把最后一个饺子吃了。",
+        "小娟看了看我。",
+        "“好吃吗？”"
+      ],
+      "english": [
+        "I eat the last dumpling.",
+        "Xiaojuan looks at me.",
+        "“Was it tasty?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it was really tasty.",
+          "answers": [
+            "真的好吃！",
+            "好吃！",
+            "真的好吃。"
+          ],
+          "to": "tasty"
+        },
+        {
+          "english": "Tell her that it wasn't tasty.",
+          "answers": [
+            "不好吃。",
+            "这个不好吃。"
+          ],
+          "to": "bad"
+        }
+      ]
+    },
+    {
+      "id": "momeats",
+      "text": [
+        "“不吃了？那我吃。”",
+        "妈妈把最后一个饺子吃了。",
+        "“好吃！”",
+        "现在没有饺子了。小娟看了看我。",
+        "“我想吃……”",
+        "“我也想吃……”"
+      ],
+      "english": [
+        "“You're not? Then I'll eat it.”",
+        "Mom eats the last dumpling.",
+        "“Tasty!”",
+        "Now there are no dumplings. Xiaojuan looks at me.",
+        "“I wanted it…”",
+        "“I wanted it too…”"
+      ]
+    },
+    {
+      "id": "more",
+      "text": [
+        "“都想吃？你们为什么不说呢？我去包！”",
+        "妈妈包饺子，我和小娟也包。",
+        "现在我们有饺子吃了！",
+        "“吃吧，你们都别客气！”",
+        "“那我们就不客气了！”"
+      ],
+      "english": [
+        "“You both want it? Why didn't you say so? I'll go make some!”",
+        "Mom makes dumplings, and Xiaojuan and I make some too.",
+        "Now we have dumplings to eat!",
+        "“Eat, both of you, don't be shy!”",
+        "“Then we'll dig in!”"
+      ]
+    },
+    {
+      "id": "gives",
+      "text": [
+        "妈妈说：“小娟，想吃就吃，别客气！”",
+        "小娟把最后一个饺子吃了。",
+        "“好吃！那你呢？你不想吃吗？”",
+        "“想吃，但是我妈妈会包饺子。我想吃的时候，她就给我包。”"
+      ],
+      "english": [
+        "Mom says, “Xiaojuan, if you want it, eat it. Don't be shy!”",
+        "Xiaojuan eats the last dumpling.",
+        "“Tasty! But what about you? Don't you want it?”",
+        "“I do, but my mom can make dumplings. When I want some, she makes them for me.”"
+      ]
+    },
+    {
+      "id": "share",
+      "text": [
+        "“但是现在就这一个饺子……”",
+        "“我妈妈会包。妈妈，我们都想吃饺子！”",
+        "“好的，我去包！”",
+        "现在，这个不是最后一个饺子了。",
+        "“小娟，你吃吧！”",
+        "“那我就不客气了！”"
+      ],
+      "english": [
+        "“But right now there's just this one dumpling…”",
+        "“My mom can make some. Mom, we both want dumplings!”",
+        "“OK, I'll go make some!”",
+        "Now this one isn't the last dumpling anymore.",
+        "“Xiaojuan, you have it!”",
+        "“Then I'll go ahead!”"
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "“那我们去跟你妈妈说吧！”",
+        "“妈妈，我们想吃饺子！”",
+        "“好的，我去包！”",
+        "现在我们有饺子吃了！",
+        "我们吃啊吃，现在这个是最后一个了。",
+        "“我吃！”",
+        "“不，我吃！”",
+        "我们都不客气。"
+      ],
+      "english": [
+        "“Then let's go tell your mom!”",
+        "“Mom, we want dumplings!”",
+        "“OK, I'll go make some!”",
+        "Now we have dumplings to eat!",
+        "We eat and eat, and now this one is the last one.",
+        "“I'll have it!”",
+        "“No, I'll have it!”",
+        "Neither of us is being polite."
+      ]
+    },
+    {
+      "id": "hers",
+      "text": [
+        "“真的吗？那我不客气了！”",
+        "小娟把最后一个饺子吃了。",
+        "“好吃！”",
+        "我没吃，但是这样也很好。"
+      ],
+      "english": [
+        "“Really? Then I'll go ahead!”",
+        "Xiaojuan eats the last dumpling.",
+        "“Tasty!”",
+        "I didn't eat it, but that's fine too."
+      ]
+    },
+    {
+      "id": "tasty",
+      "text": [
+        "“我知道。我也想吃……”"
+      ],
+      "english": [
+        "“I know. I wanted it too…”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why she didn't say so.",
+          "answers": [
+            "那你为什么不说？",
+            "你为什么不说呢？",
+            "为什么不说？"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell her that your mom can make dumplings.",
+          "answers": [
+            "我妈妈会包饺子。",
+            "我妈妈会包。",
+            "我妈妈会做饺子。"
+          ],
+          "to": "both"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“我是跟你客气啊！”",
+        "“你想吃，就别客气！”",
+        "“好的。那我现在说：我想吃饺子！”",
+        "“但是现在没有了……”"
+      ],
+      "english": [
+        "“I was being polite with you!”",
+        "“If you want it, don't be polite!”",
+        "“OK. Then I'll say it now: I want dumplings!”",
+        "“But now there aren't any…”"
+      ]
+    },
+    {
+      "id": "bad",
+      "text": [
+        "“不好吃？但是我吃的都好吃啊！”",
+        "妈妈过来了。",
+        "“什么？我做的饺子不好吃？”"
+      ],
+      "english": [
+        "“It wasn't? But all the ones I ate were tasty!”",
+        "Mom comes over.",
+        "“What? The dumplings I made aren't tasty?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that they're tasty.",
+          "answers": [
+            "好吃，妈妈！",
+            "好吃！",
+            "妈妈，你做的饺子好吃！"
+          ],
+          "to": "sorry"
+        },
+        {
+          "english": "Tell her that they aren't tasty.",
+          "answers": [
+            "不好吃。",
+            "妈妈，不好吃。"
+          ],
+          "to": "angry"
+        }
+      ]
+    },
+    {
+      "id": "sorry",
+      "text": [
+        "“那你为什么说不好吃？”",
+        "“因为小娟也想吃，但是已经没有了。”",
+        "“小娟想吃？那我去包！”",
+        "小娟不客气了：“我想吃！”"
+      ],
+      "english": [
+        "“Then why did you say it wasn't tasty?”",
+        "“Because Xiaojuan wanted it too, but there aren't any left.”",
+        "“Xiaojuan wants some? Then I'll go make some!”",
+        "Xiaojuan isn't being polite anymore: “I do!”"
+      ]
+    },
+    {
+      "id": "angry",
+      "text": [
+        "“不好吃？那你别吃我做的饺子了！小娟，你想吃吗？”",
+        "“想吃！”",
+        "妈妈去包饺子了。现在，小娟有饺子吃，我没有。",
+        "我说：“小娟，好吃吗？”",
+        "“真的好吃！”"
+      ],
+      "english": [
+        "“Not tasty? Then don't eat my dumplings anymore! Xiaojuan, do you want some?”",
+        "“I do!”",
+        "Mom goes to make dumplings. Now Xiaojuan has dumplings to eat, and I don't.",
+        "I say, “Xiaojuan, are they tasty?”",
+        "“Really tasty!”"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,480 @@
+{
+  "language": "hin",
+  "grams": 200,
+  "choice_grams": 200,
+  "title": "बारिश में कुत्ता",
+  "title_english": "A Dog in the Rain",
+  "genre": "everyday",
+  "names": [
+    "मोती",
+    "अनु"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "कुत्ता"
+      ],
+      "english": "dog"
+    },
+    {
+      "forms": [
+        "बारिश",
+        "हो रही"
+      ],
+      "english": "rain (बारिश हो रही है: it's raining)"
+    },
+    {
+      "forms": [
+        "छाता"
+      ],
+      "english": "umbrella"
+    },
+    {
+      "forms": [
+        "सूसू"
+      ],
+      "english": "pee"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "मोती मेरा और अनु का कुत्ता है। उसे बाहर जाना है।",
+        "लेकिन बाहर बहुत बारिश हो रही है।",
+        "“अनु, मोती को बाहर जाना है।”",
+        "“मुझे पता है। लेकिन मुझे बारिश में बाहर नहीं जाना है।”"
+      ],
+      "english": [
+        "Moti is my dog and Anu's. He needs to go out.",
+        "But it's raining a lot outside.",
+        "“Anu, Moti needs to go out.”",
+        "“I know. But I don't want to go out in the rain.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Anu that you don't want to go out either.",
+          "answers": [
+            "मुझे भी बाहर नहीं जाना है।",
+            "मुझे भी नहीं जाना है।",
+            "मुझे भी बारिश में बाहर नहीं जाना है।"
+          ],
+          "to": "nobody"
+        },
+        {
+          "english": "Tell Anu that Moti is Anu's dog too.",
+          "answers": [
+            "मोती तुम्हारा भी कुत्ता है।",
+            "मोती तुम्हारा कुत्ता भी है।",
+            "वह तुम्हारा भी कुत्ता है।"
+          ],
+          "to": "yours"
+        },
+        {
+          "english": "Tell Moti OK, you and me.",
+          "answers": [
+            "ठीक है मोती, तू और मैं!",
+            "ठीक है, तू और मैं!"
+          ],
+          "to": "me"
+        }
+      ]
+    },
+    {
+      "id": "nobody",
+      "text": [
+        "“लेकिन मोती को सूसू करना है!”",
+        "“तो तुम जाओ।”",
+        "“मैं? नहीं, तुम जाओ!”"
+      ],
+      "english": [
+        "“But Moti needs to pee!”",
+        "“Then you go.”",
+        "“Me? No, you go!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Anu to go first, and then it's you.",
+          "answers": [
+            "पहले तुम जाओ, फिर मैं।",
+            "पहले तुम, फिर मैं।"
+          ],
+          "to": "deal"
+        },
+        {
+          "english": "Say let's go, and tell Anu to come too.",
+          "answers": [
+            "चलो, तुम भी चलो।",
+            "चलो अनु, तुम भी चलो।"
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell Moti not now.",
+          "answers": [
+            "अभी नहीं, मोती।",
+            "मोती, अभी नहीं।",
+            "अभी नहीं।"
+          ],
+          "to": "pee"
+        }
+      ]
+    },
+    {
+      "id": "yours",
+      "text": [
+        "“हाँ, मोती मेरा भी कुत्ता है। लेकिन बारिश में मैं ही क्यों?”"
+      ],
+      "english": [
+        "“Yes, Moti is my dog too. But why does it have to be me, in the rain?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Anu to go first, and then it's you.",
+          "answers": [
+            "पहले तुम जाओ, फिर मैं।",
+            "पहले तुम, फिर मैं।"
+          ],
+          "to": "deal"
+        },
+        {
+          "english": "Say let's go, and tell Anu to come too.",
+          "answers": [
+            "चलो, तुम भी चलो।",
+            "चलो अनु, तुम भी चलो।"
+          ],
+          "to": "both"
+        }
+      ]
+    },
+    {
+      "id": "deal",
+      "text": [
+        "“पहले मैं? ठीक है।”",
+        "अब अनु और मोती बाहर हैं, बारिश में। और मैं अंदर हूँ।",
+        "लेकिन अब वे वापस अंदर हैं!",
+        "“मोती ने कुछ नहीं किया। उसे बारिश में सूसू नहीं करना है।”",
+        "“तो अब?”",
+        "“अब तुम जाओ!”"
+      ],
+      "english": [
+        "“Me first? OK.”",
+        "Now Anu and Moti are outside, in the rain. And I'm inside.",
+        "But now they're back inside!",
+        "“Moti didn't do anything. He doesn't want to pee in the rain.”",
+        "“So now what?”",
+        "“Now you go!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Moti OK, you and me.",
+          "answers": [
+            "ठीक है मोती, तू और मैं!",
+            "ठीक है, तू और मैं!"
+          ],
+          "to": "me"
+        },
+        {
+          "english": "Tell Anu not now.",
+          "answers": [
+            "अभी नहीं।",
+            "नहीं, अभी नहीं।",
+            "अभी नहीं, अनु।"
+          ],
+          "to": "peedeal"
+        }
+      ]
+    },
+    {
+      "id": "me",
+      "text": [
+        "“छाता ले जाना!”",
+        "अब मोती और मैं बाहर हैं। छाता मेरे पास है, और मोती बारिश में है।",
+        "वह सूसू नहीं कर रहा है। उसे बारिश में सूसू नहीं करना है!"
+      ],
+      "english": [
+        "“Take the umbrella!”",
+        "Now Moti and I are outside. I have the umbrella, and Moti is in the rain.",
+        "He isn't peeing. He doesn't want to pee in the rain!"
+      ],
+      "choices": [
+        {
+          "english": "Say that Moti needs the umbrella.",
+          "answers": [
+            "मोती को छाता चाहिए।",
+            "मोती को यह छाता चाहिए।"
+          ],
+          "to": "dry"
+        },
+        {
+          "english": "Tell Moti to go inside.",
+          "answers": [
+            "अंदर, मोती!",
+            "मोती, अंदर!",
+            "वापस अंदर, मोती!"
+          ],
+          "to": "back"
+        }
+      ]
+    },
+    {
+      "id": "dry",
+      "text": [
+        "अब छाता मोती पर है। वह बारिश में नहीं है।",
+        "और मोती सूसू कर रहा है!",
+        "अब मोती ठीक है। लेकिन अब मैं बारिश में हूँ!"
+      ],
+      "english": [
+        "Now the umbrella is over Moti. He isn't in the rain.",
+        "And Moti is peeing!",
+        "Now Moti is fine. But now I'm in the rain!"
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "“ठीक है, चलो। लेकिन छाता एक ही है।”",
+        "अब हम बाहर हैं: अनु, मोती और मैं।",
+        "लेकिन मोती को बारिश में सूसू नहीं करना है।"
+      ],
+      "english": [
+        "“OK, let's go. But there's only one umbrella.”",
+        "Now we're outside: Anu, Moti and me.",
+        "But Moti doesn't want to pee in the rain."
+      ],
+      "choices": [
+        {
+          "english": "Say that this umbrella is for Moti.",
+          "answers": [
+            "यह छाता मोती के लिए है।",
+            "ये छाता मोती के लिए है।",
+            "छाता मोती के लिए है।"
+          ],
+          "to": "dryboth"
+        },
+        {
+          "english": "Tell Anu that this umbrella is yours and Anu's, not Moti's.",
+          "answers": [
+            "यह छाता हमारा है, मोती का नहीं।",
+            "ये छाता हमारा है, मोती का नहीं।",
+            "छाता हमारा है, मोती का नहीं।"
+          ],
+          "to": "ours"
+        }
+      ]
+    },
+    {
+      "id": "ours",
+      "text": [
+        "तो छाता हमारा है, और मोती बारिश में है।",
+        "“अनु, मोती सूसू नहीं कर रहा है।”",
+        "“हाँ। उसे भी छाता चाहिए!”"
+      ],
+      "english": [
+        "So the umbrella is ours, and Moti is in the rain.",
+        "“Anu, Moti isn't peeing.”",
+        "“Right. He needs an umbrella too!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that this umbrella is for Moti.",
+          "answers": [
+            "यह छाता मोती के लिए है।",
+            "ये छाता मोती के लिए है।",
+            "छाता मोती के लिए है।"
+          ],
+          "to": "dryboth"
+        },
+        {
+          "english": "Say let's go inside.",
+          "answers": [
+            "चलो, अंदर चलो।",
+            "अंदर चलो।"
+          ],
+          "to": "backboth"
+        }
+      ]
+    },
+    {
+      "id": "dryboth",
+      "text": [
+        "अब छाता मोती पर है, और हम बारिश में हैं।",
+        "“अनु, मोती सूसू कर रहा है!”",
+        "“हाँ! यह अब मोती का छाता है। हमें एक और छाता चाहिए!”"
+      ],
+      "english": [
+        "Now the umbrella is over Moti, and we're in the rain.",
+        "“Anu, Moti is peeing!”",
+        "“Yes! This is Moti's umbrella now. We need another umbrella!”"
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "अब मोती और मैं वापस अंदर हैं। और… अरे! मोती यहाँ सूसू कर रहा है!",
+        "“अनु! मोती ने अंदर सूसू किया है!”",
+        "“अरे नहीं! अब क्या करना है?”"
+      ],
+      "english": [
+        "Now Moti and I are back inside. And… Hey! Moti is peeing here!",
+        "“Anu! Moti has peed inside!”",
+        "“Oh no! What do we do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Anu that this is Anu's job.",
+          "answers": [
+            "यह काम तुम्हारा है।",
+            "ये काम तुम्हारा है।",
+            "यह तुम्हारा काम है।"
+          ],
+          "to": "anu_job"
+        },
+        {
+          "english": "Tell Anu that this is a job for both of you.",
+          "answers": [
+            "यह काम हमारा है।",
+            "ये काम हमारा है।",
+            "यह हमारा काम है।"
+          ],
+          "to": "ourjob"
+        }
+      ]
+    },
+    {
+      "id": "backboth",
+      "text": [
+        "अब हम सब वापस अंदर हैं। और… अरे! मोती यहाँ सूसू कर रहा है!",
+        "“अनु! वह अंदर सूसू कर रहा है!”",
+        "“अरे नहीं! अब क्या करना है?”"
+      ],
+      "english": [
+        "Now we're all back inside. And… Hey! Moti is peeing here!",
+        "“Anu! He's peeing inside!”",
+        "“Oh no! What do we do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Anu that this is Anu's job.",
+          "answers": [
+            "यह काम तुम्हारा है।",
+            "ये काम तुम्हारा है।",
+            "यह तुम्हारा काम है।"
+          ],
+          "to": "anu_job"
+        },
+        {
+          "english": "Tell Anu that this is a job for both of you.",
+          "answers": [
+            "यह काम हमारा है।",
+            "ये काम हमारा है।",
+            "यह हमारा काम है।"
+          ],
+          "to": "ourjob"
+        }
+      ]
+    },
+    {
+      "id": "pee",
+      "text": [
+        "अब मोती को बाहर नहीं जाना है। क्यों नहीं?",
+        "अरे! यहाँ सूसू है! और वहाँ भी सूसू है!",
+        "“अनु! मोती ने अंदर सूसू किया है!”",
+        "“अरे नहीं! अब क्या करना है?”"
+      ],
+      "english": [
+        "Now Moti doesn't need to go out. Why not?",
+        "Hey! There's pee here! And there's pee over there too!",
+        "“Anu! Moti has peed inside!”",
+        "“Oh no! What do we do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Anu that this is Anu's job.",
+          "answers": [
+            "यह काम तुम्हारा है।",
+            "ये काम तुम्हारा है।",
+            "यह तुम्हारा काम है।"
+          ],
+          "to": "anu_job"
+        },
+        {
+          "english": "Tell Anu that this is a job for both of you.",
+          "answers": [
+            "यह काम हमारा है।",
+            "ये काम हमारा है।",
+            "यह हमारा काम है।"
+          ],
+          "to": "ourjob"
+        }
+      ]
+    },
+    {
+      "id": "peedeal",
+      "text": [
+        "“लेकिन पहले मैं, और फिर तुम!”",
+        "“हाँ, लेकिन अभी बहुत बारिश हो रही है।”",
+        "अरे! अब यहाँ सूसू है! और वहाँ भी सूसू है!",
+        "“अनु! मोती ने अंदर सूसू किया है!”",
+        "“अरे नहीं! अब क्या करना है?”"
+      ],
+      "english": [
+        "“But it was me first, and then you!”",
+        "“Yes, but it's raining a lot right now.”",
+        "Hey! Now there's pee here! And there's pee over there too!",
+        "“Anu! Moti has peed inside!”",
+        "“Oh no! What do we do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Anu that this is Anu's job.",
+          "answers": [
+            "यह काम तुम्हारा है।",
+            "ये काम तुम्हारा है।",
+            "यह तुम्हारा काम है।"
+          ],
+          "to": "anu_job"
+        },
+        {
+          "english": "Tell Anu that this is a job for both of you.",
+          "answers": [
+            "यह काम हमारा है।",
+            "ये काम हमारा है।",
+            "यह हमारा काम है।"
+          ],
+          "to": "ourjob"
+        }
+      ]
+    },
+    {
+      "id": "anu_job",
+      "text": [
+        "“मेरा काम? नहीं, नहीं! मुझे मोती के साथ बाहर जाना है!”",
+        "“अब? बारिश में?”",
+        "“हाँ, बारिश में! मुझे यह काम नहीं करना है!”",
+        "अब अनु और मोती बाहर हैं। और मैं यहाँ हूँ, सूसू के साथ।"
+      ],
+      "english": [
+        "“My job? No, no! I want to go out with Moti!”",
+        "“Now? In the rain?”",
+        "“Yes, in the rain! I don't want to do this job!”",
+        "Now Anu and Moti are outside. And I'm here, with the pee."
+      ]
+    },
+    {
+      "id": "ourjob",
+      "text": [
+        "“ठीक है। चलो, जल्दी करो!”",
+        "अब यहाँ सूसू नहीं है। सब ठीक है।",
+        "“अनु, अब बारिश नहीं हो रही है!”",
+        "“तो चलो! अब मुझे बाहर जाना है, और मोती को भी ले जाना है!”"
+      ],
+      "english": [
+        "“OK. Come on, hurry up!”",
+        "Now there's no pee here. Everything's fine.",
+        "“Anu, it isn't raining now!”",
+        "“Then let's go! Now I want to go out, and we have to take Moti too!”"
+      ]
+    }
+  ]
+}

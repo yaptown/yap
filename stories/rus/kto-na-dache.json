@@ -1,0 +1,417 @@
+{
+  "language": "rus",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "Кто на даче?",
+  "title_english": "Who's at the Dacha?",
+  "genre": "horror, light",
+  "names": [
+    "Паша",
+    "Паши"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "дача",
+        "даче"
+      ],
+      "english": "dacha (a small country house)"
+    },
+    {
+      "forms": [
+        "ночь"
+      ],
+      "english": "night"
+    },
+    {
+      "forms": [
+        "кухня",
+        "кухне",
+        "кухню"
+      ],
+      "english": "kitchen"
+    },
+    {
+      "forms": [
+        "ёж",
+        "ежа",
+        "ежу"
+      ],
+      "english": "hedgehog"
+    },
+    {
+      "forms": [
+        "учились"
+      ],
+      "english": "studied"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Ночь. Это дача Паши. Мы с ним вместе учились в школе.",
+        "Его сегодня нет, но мне можно здесь спать.",
+        "Вчера Паша сказал: «На даче будет ещё кто-то. Он всегда хочет есть». А кто «он», Паша не сказал. Но здесь только я.",
+        "Я уже хочу спать. Но я слышал что-то на кухне. Там кто-то есть! Это он? Пойти на кухню или нет?"
+      ],
+      "english": [
+        "Night. This is Pasha's dacha. He and I were at school together.",
+        "He isn't here today, but I'm allowed to sleep here.",
+        "Yesterday Pasha said, “There'll be somebody else at the dacha. He's always hungry.” And Pasha didn't say who “he” is. But I'm the only one here.",
+        "I already want to sleep. But I heard something in the kitchen. There's somebody there! Is it him? Should I go to the kitchen or not?"
+      ],
+      "choices": [
+        {
+          "english": "Ask who's there.",
+          "answers": [
+            "Кто там?",
+            "Эй, кто там?",
+            "Кто здесь?",
+            "Кто на кухне?"
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Decide that you should go to the kitchen.",
+          "answers": [
+            "Я пойду на кухню.",
+            "Мне надо на кухню.",
+            "Надо пойти на кухню.",
+            "Мне надо пойти на кухню."
+          ],
+          "to": "kitchen"
+        },
+        {
+          "english": "Decide that you need to sleep.",
+          "answers": [
+            "Надо спать.",
+            "Мне надо спать.",
+            "Мне нужно спать.",
+            "Нужно спать."
+          ],
+          "to": "bed"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "Сначала — ничего. А потом опять что-то на кухне! Он всё ещё там."
+      ],
+      "english": [
+        "At first, nothing. And then something in the kitchen again! He's still there."
+      ],
+      "choices": [
+        {
+          "english": "Decide that you should go to the kitchen.",
+          "answers": [
+            "Я пойду на кухню.",
+            "Мне надо на кухню.",
+            "Надо пойти на кухню.",
+            "Мне надо пойти на кухню."
+          ],
+          "to": "kitchen"
+        },
+        {
+          "english": "Say that you want to go home.",
+          "answers": [
+            "Я хочу домой!",
+            "Я хочу домой.",
+            "Мне надо домой!"
+          ],
+          "to": "outside"
+        }
+      ]
+    },
+    {
+      "id": "kitchen",
+      "text": [
+        "Вот и кухня. Но здесь только я. А где же он?",
+        "И тут — кто-то за мной!"
+      ],
+      "english": [
+        "Here's the kitchen. But I'm the only one here. So where is he?",
+        "And just then, somebody behind me!"
+      ],
+      "choices": [
+        {
+          "english": "Ask who's there.",
+          "answers": [
+            "Кто здесь?",
+            "Эй, кто здесь?",
+            "Кто это?"
+          ],
+          "to": "hog"
+        },
+        {
+          "english": "Say that you want to go home.",
+          "answers": [
+            "Я хочу домой!",
+            "Я хочу домой.",
+            "Мне надо домой!"
+          ],
+          "to": "outside"
+        }
+      ]
+    },
+    {
+      "id": "bed",
+      "text": [
+        "Но как тут спать? Вот, опять! И это уже не на кухне. Это здесь, в комнате!"
+      ],
+      "english": [
+        "But how can I sleep here? There it is, again! And it isn't in the kitchen any more. It's here, in the room!"
+      ],
+      "choices": [
+        {
+          "english": "Ask who's there.",
+          "answers": [
+            "Кто здесь?",
+            "Эй, кто здесь?",
+            "Кто это?"
+          ],
+          "to": "hog"
+        },
+        {
+          "english": "Say that you want to go home.",
+          "answers": [
+            "Я хочу домой!",
+            "Я хочу домой.",
+            "Мне надо домой!"
+          ],
+          "to": "outside"
+        }
+      ]
+    },
+    {
+      "id": "hog",
+      "text": [
+        "Это не человек. Это ёж!",
+        "Так вот кто «он»! Это ёж, и он всегда хочет есть."
+      ],
+      "english": [
+        "It isn't a person. It's a hedgehog!",
+        "So that's who “he” is! It's a hedgehog, and he's always hungry."
+      ],
+      "choices": [
+        {
+          "english": "Ask the hedgehog if he wants to eat.",
+          "answers": [
+            "Ты хочешь есть?",
+            "Хочешь есть?",
+            "Ну что, хочешь есть?",
+            "Есть хочешь?"
+          ],
+          "to": "feed"
+        },
+        {
+          "english": "Tell the hedgehog to go home.",
+          "answers": [
+            "Иди домой!",
+            "Иди домой.",
+            "Ёж, иди домой!",
+            "Тебе надо домой."
+          ],
+          "to": "gone"
+        }
+      ]
+    },
+    {
+      "id": "feed",
+      "text": [
+        "Конечно, он хочет есть! А на кухне много чего есть. И ежу всё это очень нравится.",
+        "Теперь ёж больше не хочет есть. А я хочу спать."
+      ],
+      "english": [
+        "Of course he wants to eat! And there are plenty of things in the kitchen. And the hedgehog likes it all very much.",
+        "Now the hedgehog isn't hungry any more. And I want to sleep."
+      ],
+      "choices": [
+        {
+          "english": "Ask the hedgehog if he wants to sleep.",
+          "answers": [
+            "Ты хочешь спать?",
+            "Хочешь спать?",
+            "Спать хочешь?",
+            "А спать ты хочешь?"
+          ],
+          "to": "full"
+        },
+        {
+          "english": "Tell the hedgehog to go home now.",
+          "answers": [
+            "Теперь иди домой.",
+            "А теперь иди домой.",
+            "Иди домой.",
+            "Теперь иди домой!"
+          ],
+          "to": "gone"
+        }
+      ]
+    },
+    {
+      "id": "gone",
+      "text": [
+        "И вот ежа уже нет. Теперь можно спать!",
+        "Но потом на кухне опять кто-то есть. Это опять ёж. И с ним дети! Так это не «он». Это мама!"
+      ],
+      "english": [
+        "And now the hedgehog is gone. Now I can sleep!",
+        "But later there's somebody in the kitchen again. It's the hedgehog again. And there are children with him! So he isn't a “he”. He's a mum!"
+      ],
+      "choices": [
+        {
+          "english": "Ask them if they want to eat.",
+          "answers": [
+            "Вы хотите есть?",
+            "А вы хотите есть?",
+            "Дети, вы хотите есть?"
+          ],
+          "to": "family"
+        },
+        {
+          "english": "Ask them how many of them there are.",
+          "answers": [
+            "Сколько вас?",
+            "А сколько вас?",
+            "Сколько вас там?",
+            "Сколько вас тут?"
+          ],
+          "to": "family"
+        }
+      ]
+    },
+    {
+      "id": "family",
+      "text": [
+        "Их очень много. И всем надо есть! И вот на кухне уже ничего нет.",
+        "Уже не ночь, и Паша тоже на даче.",
+        "— А где всё, что было на кухне? — говорит он.",
+        "— Теперь это всё у ежа и у детей. «Он» — это мама!",
+        "— Мама? — говорит Паша. — Так это не «он»?!"
+      ],
+      "english": [
+        "There are a lot of them. And they all need to eat! And now there's nothing left in the kitchen.",
+        "It isn't night any more, and Pasha is at the dacha too.",
+        "“Where's everything that was in the kitchen?” he says.",
+        "“The hedgehog and the children have it all now. ‘He’ is a mum!”",
+        "“A mum?” says Pasha. “So he isn't a ‘he’?!”"
+      ]
+    },
+    {
+      "id": "full",
+      "text": [
+        "Да, он хочет спать. И я тоже!",
+        "Уже не ночь, и Паша тоже на даче.",
+        "— Ну как? Ты его видел? — говорит он.",
+        "— Видел. А почему ты не сказал, что это ёж?",
+        "— Я не сказал? — говорит Паша. — Ну, теперь ты знаешь!"
+      ],
+      "english": [
+        "Yes, he wants to sleep. And so do I!",
+        "It isn't night any more, and Pasha is at the dacha too.",
+        "“So how was it? Did you see him?” he says.",
+        "“I did. And why didn't you say it was a hedgehog?”",
+        "“I didn't?” says Pasha. “Well, now you know!”"
+      ]
+    },
+    {
+      "id": "outside",
+      "text": [
+        "Теперь я на улице. Идти домой сейчас нельзя: ночь. И спать нельзя: он всё ещё там!",
+        "А потом уже не ночь, и Паша тоже здесь.",
+        "— Почему ты на улице? — говорит он."
+      ],
+      "english": [
+        "Now I'm outside. I can't walk home now: it's night. And I can't sleep: he's still in there!",
+        "And later it isn't night any more, and Pasha is here too.",
+        "“Why are you outside?” he says."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that there's somebody in the house.",
+          "answers": [
+            "Там кто-то есть!",
+            "Там кто-то есть.",
+            "Паша, там кто-то есть!",
+            "На даче кто-то есть!"
+          ],
+          "to": "pasha"
+        },
+        {
+          "english": "Ask him who “he” is.",
+          "answers": [
+            "Кто «он»?",
+            "А кто это — «он»?",
+            "Паша, кто «он»?",
+            "А кто «он»?"
+          ],
+          "to": "pasha"
+        }
+      ]
+    },
+    {
+      "id": "pasha",
+      "text": [
+        "— Это же ёж! — говорит Паша. — Я тебе вчера говорил.",
+        "— Ты говорил «он», а не «ёж»!",
+        "— Ну да. «Он» — это ёж. Хочешь посмотреть на ежа?"
+      ],
+      "english": [
+        "“It's a hedgehog!” says Pasha. “I told you yesterday.”",
+        "“You said ‘he’, not ‘a hedgehog’!”",
+        "“Well, yes. ‘He’ is a hedgehog. Do you want to have a look at the hedgehog?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes.",
+          "answers": [
+            "Да, хочу.",
+            "Да, конечно.",
+            "Хочу.",
+            "Да, давай."
+          ],
+          "to": "look"
+        },
+        {
+          "english": "Tell him no, you want to sleep.",
+          "answers": [
+            "Нет, я хочу спать.",
+            "Нет, хочу спать.",
+            "Нет, мне надо спать."
+          ],
+          "to": "tired"
+        }
+      ]
+    },
+    {
+      "id": "look",
+      "text": [
+        "Вот он, на кухне.",
+        "— Привет, — говорит ему Паша. — Ну что, есть хочешь?",
+        "Конечно, он хочет!",
+        "— Он любит, когда здесь кто-то есть, — говорит мне Паша. — Тогда он не один."
+      ],
+      "english": [
+        "There he is, in the kitchen.",
+        "“Hi,” Pasha says to him. “So, are you hungry?”",
+        "Of course he is!",
+        "“He likes it when there's somebody here,” Pasha tells me. “Then he isn't alone.”"
+      ]
+    },
+    {
+      "id": "tired",
+      "text": [
+        "— Тогда иди спать, — говорит Паша. — А я пойду к ежу.",
+        "Я в комнате, и теперь можно спать. А на кухне Паша говорит:",
+        "— Привет! Ну что, есть хочешь?"
+      ],
+      "english": [
+        "“Then go to sleep,” says Pasha. “And I'll go and see the hedgehog.”",
+        "I'm in the room, and now I can sleep. And in the kitchen Pasha is saying:",
+        "“Hi! So, are you hungry?”"
+      ]
+    }
+  ]
+}

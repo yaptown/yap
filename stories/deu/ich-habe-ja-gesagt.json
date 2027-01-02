@@ -1,0 +1,524 @@
+{
+  "language": "deu",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "Ich habe ja gesagt",
+  "title_english": "I Said Yes",
+  "genre": "comedy",
+  "names": [
+    "Alois",
+    "Resi"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Dorf"
+      ],
+      "english": "village"
+    },
+    {
+      "forms": [
+        "Bürgermeister",
+        "Bürgermeisterin"
+      ],
+      "english": "mayor"
+    },
+    {
+      "forms": [
+        "Dialekt"
+      ],
+      "english": "dialect"
+    },
+    {
+      "forms": [
+        "Kuh"
+      ],
+      "english": "cow"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Letzte Woche bin ich in dieses kleine Dorf gekommen, und ich möchte hier leben. Die Leute sind nett, aber sie sprechen Dialekt, und ich kann sie kaum verstehen.",
+        "Gestern Abend waren alle zusammen essen. Alois, ein alter Mann, wollte etwas von mir wissen. Ich habe nichts verstanden, aber plötzlich waren alle ganz ruhig. Also habe ich ja gesagt.",
+        "Heute ist alles anders. Ich will Milch und Brot kaufen, aber ich muss nichts bezahlen. „Danke!“, sagt ein Mann zu mir. „Vielen Dank!“",
+        "Aber was habe ich denn getan?"
+      ],
+      "english": [
+        "Last week I came to this little village, and I'd like to live here. The people are nice, but they speak dialect, and I can hardly understand them.",
+        "Yesterday evening everyone went out to eat together. Alois, an old man, asked me something. I didn't understand anything, but suddenly everyone was very quiet. So I said yes.",
+        "Today everything is different. I want to buy milk and bread, but I don't have to pay anything. “Thank you!” a man says to me. “Thank you very much!”",
+        "But what have I done?"
+      ],
+      "choices": [
+        {
+          "english": "Ask him what Alois wanted from you yesterday.",
+          "answers": [
+            "Was wollte Alois gestern von mir?",
+            "Was wollte Alois denn gestern von mir?"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Tell him that you're going home now.",
+          "answers": [
+            "Ich gehe jetzt nach Hause.",
+            "Ich muss jetzt nach Hause."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "Der Mann erzählt mir alles, aber im Dialekt. Ich habe nur „Alois“ und „Dorf“ verstanden.",
+        "Zum Glück kommt Resi. Sie arbeitet hier in der Schule, und mit mir spricht sie nie Dialekt.",
+        "„Du hast gestern gar nichts verstanden, oder?“, sagt sie.",
+        "„Nein. Was wollte Alois denn von mir?“",
+        "„Er hat gesagt: ‚Willst du der neue Bürgermeister werden?‘ Und du hast ja gesagt.“"
+      ],
+      "english": [
+        "The man tells me everything, but in dialect. I only understood “Alois” and “village”.",
+        "Luckily, Resi comes along. She works at the school here, and she never speaks dialect with me.",
+        "“You didn't understand anything at all yesterday, did you?” she says.",
+        "“No. What did Alois want from me?”",
+        "“He said, ‘Do you want to be the new mayor?’ And you said yes.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Resi why it has to be you.",
+          "answers": [
+            "Warum denn ich?",
+            "Wieso ich?",
+            "Warum ich?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell Resi that you can't do that.",
+          "answers": [
+            "Das kann ich nicht.",
+            "Ich kann das nicht.",
+            "Das kann ich nicht machen."
+          ],
+          "to": "cant"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "Zu Hause wartet schon eine Frau auf mich. Sie hat mir Blumen mitgebracht und erzählt mir etwas im Dialekt. Ich habe nur „Alois“ und „Dorf“ verstanden.",
+        "Zum Glück kommt Resi. Sie arbeitet hier in der Schule, und mit mir spricht sie nie Dialekt.",
+        "„Die Blumen sind für den neuen Bürgermeister“, sagt sie.",
+        "„Und wer ist das?“",
+        "„Du! Alois hat gestern gesagt: ‚Willst du der neue Bürgermeister werden?‘ Und du hast ja gesagt.“"
+      ],
+      "english": [
+        "At home, a woman is already waiting for me. She's brought me flowers and tells me something in dialect. I only understood “Alois” and “village”.",
+        "Luckily, Resi comes along. She works at the school here, and she never speaks dialect with me.",
+        "“The flowers are for the new mayor,” she says.",
+        "“And who's that?”",
+        "“You! Yesterday Alois said, ‘Do you want to be the new mayor?’ And you said yes.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Resi why it has to be you.",
+          "answers": [
+            "Warum denn ich?",
+            "Wieso ich?",
+            "Warum ich?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell Resi that you can't do that.",
+          "answers": [
+            "Das kann ich nicht.",
+            "Ich kann das nicht.",
+            "Das kann ich nicht machen."
+          ],
+          "to": "cant"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "„Weil Alois schon viele Leute gefragt hat“, sagt Resi. „Alle haben nein gesagt. Nur mich hat er nie gefragt. Es gibt kaum Geld dafür, und wenn jemand ein Problem hat, kommt er zu dir. Auch nachts.“",
+        "„Und Alois?“",
+        "„Alois ist schon sehr lange Bürgermeister. Jetzt ist er müde und will aufhören. Aber ohne Bürgermeister gehört das Dorf bald zur Stadt. Und die Stadt will kein Geld für die Schule geben.“",
+        "Darum sind heute alle so nett zu mir!",
+        "„Heute Abend sind alle wieder da“, sagt Resi. „Und du sollst etwas sagen.“"
+      ],
+      "english": [
+        "“Because Alois has already asked a lot of people,” says Resi. “They all said no. I'm the only one he never asked. There's hardly any money in it, and when somebody has a problem, they come to you. Even at night.”",
+        "“And Alois?”",
+        "“Alois has been mayor for a very long time. Now he's tired and wants to stop. But without a mayor, the village will soon belong to the city. And the city doesn't want to give any money for the school.”",
+        "So that's why everyone is so nice to me today!",
+        "“This evening everyone will be there again,” says Resi. “And you're supposed to say something.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you have to tell Alois the truth.",
+          "answers": [
+            "Ich muss Alois die Wahrheit sagen.",
+            "Ich muss mit Alois reden und ihm die Wahrheit sagen."
+          ],
+          "to": "alois"
+        },
+        {
+          "english": "Ask her to help you.",
+          "answers": [
+            "Kannst du mir helfen?",
+            "Kannst du mir dabei helfen?"
+          ],
+          "to": "help"
+        },
+        {
+          "english": "Ask her why she doesn't do it herself.",
+          "answers": [
+            "Warum machst du es nicht selbst?",
+            "Warum machst du das nicht selbst?"
+          ],
+          "to": "herself"
+        }
+      ]
+    },
+    {
+      "id": "cant",
+      "text": [
+        "„Ich kann die Leute hier ja nicht mal verstehen!“",
+        "„Ich weiß“, sagt Resi. „Aber Alois hat schon viele Leute gefragt, und alle haben nein gesagt. Nur mich hat er nie gefragt. Es gibt kaum Geld dafür, und wenn jemand ein Problem hat, kommt er zu dir. Auch nachts.“",
+        "„Und warum macht Alois es nicht selbst?“",
+        "„Alois ist schon sehr lange Bürgermeister. Jetzt ist er müde und will aufhören. Aber ohne Bürgermeister gehört das Dorf bald zur Stadt. Und die Stadt will kein Geld für die Schule geben.“",
+        "Darum sind heute alle so nett zu mir!",
+        "„Heute Abend sind alle wieder da“, sagt Resi. „Und du sollst etwas sagen.“"
+      ],
+      "english": [
+        "“I can't even understand the people here!”",
+        "“I know,” says Resi. “But Alois has already asked a lot of people, and they all said no. I'm the only one he never asked. There's hardly any money in it, and when somebody has a problem, they come to you. Even at night.”",
+        "“And why doesn't Alois do it himself?”",
+        "“Alois has been mayor for a very long time. Now he's tired and wants to stop. But without a mayor, the village will soon belong to the city. And the city doesn't want to give any money for the school.”",
+        "So that's why everyone is so nice to me today!",
+        "“This evening everyone will be there again,” says Resi. “And you're supposed to say something.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you have to tell Alois the truth.",
+          "answers": [
+            "Ich muss Alois die Wahrheit sagen.",
+            "Ich muss mit Alois reden und ihm die Wahrheit sagen."
+          ],
+          "to": "alois"
+        },
+        {
+          "english": "Ask her to help you.",
+          "answers": [
+            "Kannst du mir helfen?",
+            "Kannst du mir dabei helfen?"
+          ],
+          "to": "help"
+        },
+        {
+          "english": "Ask her why she doesn't do it herself.",
+          "answers": [
+            "Warum machst du es nicht selbst?",
+            "Warum machst du das nicht selbst?"
+          ],
+          "to": "herself"
+        }
+      ]
+    },
+    {
+      "id": "herself",
+      "text": [
+        "„Ich?“, sagt Resi. „Alois will mich ja nicht.“",
+        "„Aber willst du es denn machen?“",
+        "„Ja, schon lange! Ich kenne hier alle, und die Schule ist mir sehr wichtig. Aber Alois ist mein Onkel. Für ihn bin ich immer noch ein Kind.“",
+        "„Weiß er, dass du es machen willst?“",
+        "„Nein“, sagt Resi. „Ich habe ihm nie etwas davon gesagt.“"
+      ],
+      "english": [
+        "“Me?” says Resi. “Well, Alois doesn't want me.”",
+        "“But do you want to do it?”",
+        "“Yes, I have for a long time! I know everyone here, and the school is very important to me. But Alois is my uncle. To him I'm still a child.”",
+        "“Does he know that you want to do it?”",
+        "“No,” says Resi. “I've never told him anything about it.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she has to tell Alois that.",
+          "answers": [
+            "Du musst es Alois sagen.",
+            "Das musst du Alois sagen."
+          ],
+          "to": "end_uncle"
+        },
+        {
+          "english": "Tell her that you're going to say it this evening.",
+          "answers": [
+            "Ich werde es heute Abend sagen.",
+            "Dann werde ich es heute Abend sagen."
+          ],
+          "to": "end_vote"
+        }
+      ]
+    },
+    {
+      "id": "alois",
+      "text": [
+        "Wir gehen zusammen zu Alois. Er sitzt draußen und trinkt Kaffee.",
+        "„Alois, es tut mir leid. Ich habe gestern nichts verstanden. Ich habe nur ja gesagt, weil ich nett sein wollte.“",
+        "Jetzt spricht Alois ganz langsam und ohne Dialekt:",
+        "„Oh, das ist schlecht. Meine Tochter lebt sehr weit weg von hier, und sie hat ein Baby bekommen. Ich habe das Baby noch nie gesehen. Als Bürgermeister kann ich hier nicht einfach weg.“"
+      ],
+      "english": [
+        "We go to Alois's together. He's sitting outside, drinking coffee.",
+        "“Alois, I'm sorry. I didn't understand anything yesterday. I only said yes because I wanted to be nice.”",
+        "Now Alois speaks very slowly and without dialect:",
+        "“Oh, that's bad. My daughter lives very far away from here, and she's had a baby. I've never seen the baby. As mayor, I can't just leave this place.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you'll do it until he's back.",
+          "answers": [
+            "Ich mache es, bis du wieder da bist.",
+            "Ich mache das, bis du zurück bist."
+          ],
+          "to": "end_week"
+        },
+        {
+          "english": "Tell him that he should ask Resi.",
+          "answers": [
+            "Du solltest Resi fragen.",
+            "Du solltest mal Resi fragen."
+          ],
+          "to": "end_ask"
+        },
+        {
+          "english": "Tell him that you don't want to be mayor.",
+          "answers": [
+            "Ich will nicht Bürgermeister sein.",
+            "Ich will nicht Bürgermeister werden."
+          ],
+          "to": "end_no"
+        }
+      ]
+    },
+    {
+      "id": "help",
+      "text": [
+        "„Natürlich“, sagt Resi. „Von mir hörst du, was die Leute wollen. Und dann sagst du, was wir machen.“",
+        "Da kommen schon zwei Männer, und beide sind sehr wütend. Der eine ist wirklich groß. Resi hört ihnen zu.",
+        "„Es geht um eine Kuh“, sagt Resi. „Sie gehört dem Großen. Heute war sie bei dem anderen, und jetzt sind alle seine Blumen weg. Er braucht neue Blumen, und das ist viel Arbeit. Du sollst sagen, was der Große tun muss.“",
+        "Ich? Ja, natürlich. Ich bin ja der Bürgermeister."
+      ],
+      "english": [
+        "“Of course,” says Resi. “You'll hear from me what the people want. And then you say what we do.”",
+        "Two men are already coming, and both are very angry. One of them is really tall. Resi listens to them.",
+        "“It's about a cow,” says Resi. “It belongs to the tall one. Today it was at the other one's place, and now all his flowers are gone. He needs new flowers, and that's a lot of work. You're supposed to say what the tall one has to do.”",
+        "Me? Yes, of course. I'm the mayor, after all."
+      ],
+      "choices": [
+        {
+          "english": "Say that he has to give him money.",
+          "answers": [
+            "Er muss ihm Geld geben.",
+            "Er soll ihm Geld geben."
+          ],
+          "to": "pay"
+        },
+        {
+          "english": "Say that he has to help him with the work.",
+          "answers": [
+            "Er muss ihm bei der Arbeit helfen.",
+            "Er soll ihm bei der Arbeit helfen."
+          ],
+          "to": "work"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "text": [
+        "Resi spricht mit ihnen. Der Große gibt dem anderen das Geld, aber er ist immer noch wütend. Er sagt etwas zu mir, und dann geht er.",
+        "„Was hat er gesagt?“",
+        "„Er will einen anderen Bürgermeister“, sagt Resi. „Aber es war richtig so. Die Kuh gehört ja ihm.“",
+        "Als Bürgermeister hat man nicht nur Freunde.",
+        "Heute Abend sind alle wieder da, auch der große Mann. Ich soll jetzt etwas sagen, und alle warten."
+      ],
+      "english": [
+        "Resi talks to them. The tall one gives the other one the money, but he's still angry. He says something to me, and then he leaves.",
+        "“What did he say?”",
+        "“He wants a different mayor,” says Resi. “But it was right. The cow does belong to him, after all.”",
+        "As mayor, you don't only have friends.",
+        "This evening everyone is there again, the tall man too. I'm supposed to say something now, and everyone is waiting."
+      ],
+      "choices": [
+        {
+          "english": "Tell them that you'll do it, but only with Resi.",
+          "answers": [
+            "Ich mache es, aber nur mit Resi.",
+            "Ich mache es nur zusammen mit Resi."
+          ],
+          "to": "end_two"
+        },
+        {
+          "english": "Tell them that Resi can do it better than you.",
+          "answers": [
+            "Resi kann das besser als ich.",
+            "Resi kann es besser als ich."
+          ],
+          "to": "end_better"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "text": [
+        "Resi spricht mit ihnen. Der Große soll dem anderen bei den neuen Blumen helfen. Zuerst sind beide noch wütend. Aber dann lachen sie und gehen zusammen etwas trinken.",
+        "„Nicht schlecht!“, sagt Resi.",
+        "Aber ohne sie hätte ich gar nichts verstanden.",
+        "Heute Abend sind alle wieder da. Ich soll jetzt etwas sagen, und alle warten."
+      ],
+      "english": [
+        "Resi talks to them. The tall one is to help the other one with the new flowers. At first both are still angry. But then they laugh and go for a drink together.",
+        "“Not bad!” says Resi.",
+        "But without her, I wouldn't have understood anything.",
+        "This evening everyone is there again. I'm supposed to say something now, and everyone is waiting."
+      ],
+      "choices": [
+        {
+          "english": "Tell them that you'll do it, but only with Resi.",
+          "answers": [
+            "Ich mache es, aber nur mit Resi.",
+            "Ich mache es nur zusammen mit Resi."
+          ],
+          "to": "end_two"
+        },
+        {
+          "english": "Tell them that Resi can do it better than you.",
+          "answers": [
+            "Resi kann das besser als ich.",
+            "Resi kann es besser als ich."
+          ],
+          "to": "end_better"
+        }
+      ]
+    },
+    {
+      "id": "end_two",
+      "text": [
+        "„Ja, gerne!“, sagt Resi, und dann sagt sie es noch einmal im Dialekt. Alle sind glücklich, auch Alois. Jetzt kann er endlich aufhören.",
+        "Jetzt hat das Dorf zwei Bürgermeister. Resi ist für die Leute hier da, und ich spreche mit der Stadt. Zum Glück spricht da niemand Dialekt.",
+        "Die Schule bleibt. Und wenn wir beide Zeit haben, bringt Resi mir Dialekt bei."
+      ],
+      "english": [
+        "“Yes, gladly!” says Resi, and then she says it again in dialect. Everyone is happy, Alois too. Now he can finally stop.",
+        "Now the village has two mayors. Resi is there for the people here, and I talk to the city. Luckily, nobody speaks dialect there.",
+        "The school is staying. And when we both have time, Resi teaches me dialect."
+      ]
+    },
+    {
+      "id": "end_better",
+      "text": [
+        "„Ich habe gestern nichts verstanden. Ich habe nur ja gesagt, weil ich nett sein wollte. Aber Resi versteht euch alle, und sie hat mir heute sehr geholfen.“",
+        "Alois sieht Resi an. „Willst du das denn machen?“",
+        "„Ja, schon lange“, sagt Resi. „Aber mich hat nie jemand gefragt.“",
+        "Jetzt ist Resi Bürgermeisterin, und die Schule bleibt. Ich muss für Milch und Brot wieder bezahlen. Aber dafür kann ich nachts schlafen!"
+      ],
+      "english": [
+        "“I didn't understand anything yesterday. I only said yes because I wanted to be nice. But Resi understands all of you, and she helped me a lot today.”",
+        "Alois looks at Resi. “Do you want to do it, then?”",
+        "“Yes, I have for a long time,” says Resi. “But nobody ever asked me.”",
+        "Now Resi is mayor, and the school is staying. I have to pay for milk and bread again. But in return I can sleep at night!"
+      ]
+    },
+    {
+      "id": "end_uncle",
+      "text": [
+        "Wir gehen zusammen zu Alois, und Resi erzählt ihm alles. Sie sprechen lange, und natürlich im Dialekt.",
+        "„Und? Was sagt er?“",
+        "„Er sagt: ‚Endlich!‘“, sagt Resi. „Er wollte mich schon lange fragen. Aber er war sicher, dass ich nicht will.“",
+        "Heute Abend sind alle wieder da, und Alois erzählt es ihnen: Resi ist die neue Bürgermeisterin!",
+        "Dann will er wieder etwas von mir wissen. Aber diesmal sagt Resi mir zuerst, was es ist. Er will wissen, ob ich noch Wein möchte. Ja, gerne!"
+      ],
+      "english": [
+        "We go to Alois's together, and Resi tells him everything. They talk for a long time, and in dialect, of course.",
+        "“And? What does he say?”",
+        "“He says, ‘At last!’” says Resi. “He's been wanting to ask me for a long time. But he was sure that I didn't want to.”",
+        "This evening everyone is there again, and Alois tells them: Resi is the new mayor!",
+        "Then he asks me something again. But this time Resi tells me first what it is. He wants to know if I'd like some more wine. Yes, please!"
+      ]
+    },
+    {
+      "id": "end_vote",
+      "text": [
+        "Heute Abend sind alle wieder da, und alle sehen mich an.",
+        "„Es tut mir leid. Ich habe gestern nichts verstanden, und ich kann nicht Bürgermeister werden. Aber Resi will es machen!“",
+        "„Resi?“, sagt Alois. „Aber du bist doch noch ein Kind!“",
+        "„Nein, Onkel Alois“, sagt Resi. „Ich bin verheiratet, und ich habe selbst zwei Kinder.“",
+        "Alle lachen, auch Alois.",
+        "Dann wird es ruhig. „Wer ist für Resi?“, sagt Alois. Und alle sind für Resi!"
+      ],
+      "english": [
+        "This evening everyone is there again, and everyone is looking at me.",
+        "“I'm sorry. I didn't understand anything yesterday, and I can't be mayor. But Resi wants to do it!”",
+        "“Resi?” says Alois. “But you're still a child!”",
+        "“No, Uncle Alois,” says Resi. “I'm married, and I have two children of my own.”",
+        "Everyone laughs, Alois too.",
+        "Then it goes quiet. “Who is for Resi?” says Alois. And everyone is for Resi!"
+      ]
+    },
+    {
+      "id": "end_ask",
+      "text": [
+        "„Resi?“, sagt Alois. „Aber die will das doch gar nicht!“",
+        "„Doch!“, sagt Resi. „Ich will es schon lange. Aber du hast mich nie gefragt.“",
+        "Alois denkt nach. „Also gut. Willst du Bürgermeisterin werden?“",
+        "„Ja!“, sagt Resi. Und sie weiß genau, was sie da sagt.",
+        "Dann geht alles sehr schnell. Resi wird Bürgermeisterin, und Alois fährt zum Baby. Endlich kann er es sehen."
+      ],
+      "english": [
+        "“Resi?” says Alois. “But she doesn't want to do it!”",
+        "“Yes, I do!” says Resi. “I've wanted to for a long time. But you never asked me.”",
+        "Alois thinks about it. “All right, then. Do you want to be mayor?”",
+        "“Yes!” says Resi. And she knows exactly what she's saying.",
+        "Then everything happens very fast. Resi becomes mayor, and Alois goes to see the baby. At last he can see it."
+      ]
+    },
+    {
+      "id": "end_week",
+      "text": [
+        "„Wirklich?“, sagt Alois. „Eine Woche ist genug für mich!“ Und dann fährt er zum Baby.",
+        "Ich habe viel zu tun. Fast immer ist jemand da, der ein Problem hat, auch nachts. Zum Glück hilft mir Resi.",
+        "Dann ist Alois wieder da. „Das Baby ist so süß!“, sagt er. „Jetzt geht es mir wieder gut. Ich bleibe Bürgermeister. Aber manchmal möchte ich das Baby besuchen. Machst du es dann wieder?“",
+        "Er hat Dialekt gesprochen, und ich habe alles verstanden! „Ja, gerne!“"
+      ],
+      "english": [
+        "“Really?” says Alois. “One week is enough for me!” And then he goes to see the baby.",
+        "I have a lot to do. Somebody with a problem is almost always there, even at night. Luckily, Resi helps me.",
+        "Then Alois is back. “The baby is so sweet!” he says. “I'm fine again now. I'll stay mayor. But sometimes I'd like to visit the baby. Will you do it again then?”",
+        "He spoke dialect, and I understood everything! “Yes, gladly!”"
+      ]
+    },
+    {
+      "id": "end_no",
+      "text": [
+        "„Schon gut“, sagt Alois. „Du musst es nicht machen.“",
+        "Heute Abend sagt er es allen. Niemand ist böse auf mich, aber alle sind traurig.",
+        "Bald gehört das Dorf zur Stadt. Alois kann endlich das Baby sehen. Aber die Schule gibt es nicht mehr, und die Kinder müssen jetzt jeden Tag eine Stunde fahren.",
+        "Resi arbeitet jetzt in der Stadt. „Ich wäre gerne Bürgermeisterin geworden“, sagt sie einmal zu mir. „Aber ich hatte Angst, es zu sagen.“"
+      ],
+      "english": [
+        "“It's all right,” says Alois. “You don't have to do it.”",
+        "This evening he tells everyone. Nobody is angry with me, but everyone is sad.",
+        "Soon the village belongs to the city. Alois can finally see the baby. But the school no longer exists, and now the children have to travel for an hour every day.",
+        "Resi works in the city now. “I would have liked to be mayor,” she says to me once. “But I was scared to say it.”"
+      ]
+    }
+  ]
+}

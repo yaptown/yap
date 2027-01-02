@@ -1,0 +1,527 @@
+{
+  "language": "hin",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "हमारी गेंद",
+  "title_english": "Our Ball",
+  "genre": "childhood",
+  "names": [
+    "बबलू",
+    "वाडिया"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "गेंद",
+        "गेंदें"
+      ],
+      "english": "ball"
+    },
+    {
+      "forms": [
+        "अंकल"
+      ],
+      "english": "uncle (a polite word for any older man)"
+    },
+    {
+      "forms": [
+        "डर",
+        "लगता"
+      ],
+      "english": "fear (मुझे डर लगता है: I'm scared)"
+    },
+    {
+      "forms": [
+        "खेलना",
+        "खेलिए",
+        "खेले",
+        "खेला",
+        "खेल"
+      ],
+      "english": "to play (खेलिए: please play; खेले, खेला: played; खेल: game)"
+    },
+    {
+      "forms": [
+        "सबको"
+      ],
+      "english": "everybody (सबको डर लगता है: everybody is scared)"
+    },
+    {
+      "forms": [
+        "पूछा"
+      ],
+      "english": "asked"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "पहले हमारी गेंद मेरे हाथ में थी। अब वह वाडिया अंकल के घर के अंदर थी!",
+        "वाडिया अंकल कभी घर के बाहर नहीं आए थे, और हम सबको उनसे बहुत डर लगता था।",
+        "“अब हमारे पास एक ही गेंद है,” बबलू ने कहा। “यह तूने किया, तो अब तू ही जा!”"
+      ],
+      "english": [
+        "First our ball was in my hand. Now it was inside Wadia Uncle's house!",
+        "Wadia Uncle had never come out of his house, and we were all very scared of him.",
+        "“We only have one ball now,” said Bablu. “You did it, so now you go!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK.",
+          "answers": [
+            "ठीक है।"
+          ],
+          "to": "gate"
+        },
+        {
+          "english": "Tell him to come with you.",
+          "answers": [
+            "तू भी मेरे साथ चल।",
+            "मेरे साथ चल।"
+          ],
+          "to": "bablu"
+        },
+        {
+          "english": "Tell him that you're scared.",
+          "answers": [
+            "मुझे डर लगता है।",
+            "मुझे डर लग रहा है।"
+          ],
+          "to": "afraid"
+        }
+      ]
+    },
+    {
+      "id": "bablu",
+      "text": [
+        "“मैं? नहीं, नहीं,” बबलू ने कहा। “मुझे… मुझे अभी घर जाना है! माँ का फ़ोन आया है!”",
+        "लेकिन बबलू के पास फ़ोन नहीं था।"
+      ],
+      "english": [
+        "“Me? No, no,” said Bablu. “I… I have to go home right now! My mum phoned!”",
+        "But Bablu didn't have a phone."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he's scared too.",
+          "answers": [
+            "तुझे भी डर लगता है।",
+            "तुझे भी डर लग रहा है।"
+          ],
+          "to": "scared_too"
+        },
+        {
+          "english": "Tell him it's no problem.",
+          "answers": [
+            "कोई बात नहीं।",
+            "ठीक है, कोई बात नहीं।"
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "लेकिन बबलू घर नहीं गया। “मैं यहीं हूँ, बाहर,” उसने कहा। “तू जा, और जल्दी वापस आ जा!”",
+        "मैंने वाडिया अंकल के घर के अंदर देखा। वहाँ हमारी गेंद थी! लेकिन अंकल कहाँ थे?"
+      ],
+      "english": [
+        "But Bablu didn't go home. “I'm right here, outside,” he said. “You go, and come back quickly!”",
+        "I looked inside Wadia Uncle's house. There was our ball! But where was Uncle?"
+      ],
+      "choices": [
+        {
+          "english": "Ask Uncle if he's at home.",
+          "answers": [
+            "अंकल, आप घर में हैं?",
+            "अंकल, क्या आप घर में हैं?"
+          ],
+          "to": "polite"
+        },
+        {
+          "english": "Decide that you have to go in quickly.",
+          "answers": [
+            "मुझे जल्दी अंदर जाना है।"
+          ],
+          "to": "sneak"
+        }
+      ]
+    },
+    {
+      "id": "scared_too",
+      "text": [
+        "“मुझे? नहीं!” बबलू ने कहा। फिर उसने कहा, “हाँ… थोड़ा। लेकिन मैं यहीं हूँ, बाहर। तू जा, और जल्दी वापस आ जा!”",
+        "मैंने अंदर देखा। वहाँ हमारी गेंद थी! लेकिन वाडिया अंकल कहाँ थे?"
+      ],
+      "english": [
+        "“Me? No!” said Bablu. Then he said, “Yes… a little. But I'm right here, outside. You go, and come back quickly!”",
+        "I looked inside. There was our ball! But where was Wadia Uncle?"
+      ],
+      "choices": [
+        {
+          "english": "Ask Uncle if he's at home.",
+          "answers": [
+            "अंकल, आप घर में हैं?",
+            "अंकल, क्या आप घर में हैं?"
+          ],
+          "to": "polite"
+        },
+        {
+          "english": "Decide that you have to go in quickly.",
+          "answers": [
+            "मुझे जल्दी अंदर जाना है।"
+          ],
+          "to": "sneak"
+        }
+      ]
+    },
+    {
+      "id": "afraid",
+      "text": [
+        "“सबको डर लगता है,” बबलू ने कहा। “लेकिन गेंद नहीं, तो खेल नहीं!”"
+      ],
+      "english": [
+        "“Everyone's scared,” said Bablu. “But no ball, no game!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK.",
+          "answers": [
+            "ठीक है।"
+          ],
+          "to": "gate"
+        },
+        {
+          "english": "Tell him to come with you.",
+          "answers": [
+            "तू भी मेरे साथ चल।",
+            "मेरे साथ चल।"
+          ],
+          "to": "bablu"
+        }
+      ]
+    },
+    {
+      "id": "gate",
+      "text": [
+        "बबलू भी मेरे साथ आया। लेकिन उसने कहा, “मैं यहीं हूँ, बाहर। तू अंदर जा!”",
+        "मैंने वाडिया अंकल के घर के अंदर देखा। वहाँ हमारी गेंद थी! लेकिन अंकल कहाँ थे?"
+      ],
+      "english": [
+        "Bablu came with me too. But he said, “I'm staying right here, outside. You go in!”",
+        "I looked inside Wadia Uncle's house. There was our ball! But where was Uncle?"
+      ],
+      "choices": [
+        {
+          "english": "Ask Uncle if he's at home.",
+          "answers": [
+            "अंकल, आप घर में हैं?",
+            "अंकल, क्या आप घर में हैं?"
+          ],
+          "to": "polite"
+        },
+        {
+          "english": "Decide that you have to go in quickly.",
+          "answers": [
+            "मुझे जल्दी अंदर जाना है।"
+          ],
+          "to": "sneak"
+        }
+      ]
+    },
+    {
+      "id": "polite",
+      "text": [
+        "“कौन है?” किसी ने पूछा। यह वाडिया अंकल थे! “तुम्हें क्या चाहिए?”"
+      ],
+      "english": [
+        "“Who is it?” asked someone. It was Wadia Uncle! “What do you want?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want your ball.",
+          "answers": [
+            "मुझे अपनी गेंद चाहिए।",
+            "मुझे मेरी गेंद चाहिए।",
+            "हमें हमारी गेंद चाहिए।"
+          ],
+          "to": "ball"
+        },
+        {
+          "english": "Tell him that you don't want anything.",
+          "answers": [
+            "मुझे कुछ नहीं चाहिए।",
+            "कुछ नहीं।"
+          ],
+          "to": "run"
+        }
+      ]
+    },
+    {
+      "id": "ball",
+      "text": [
+        "“तुम्हारी गेंद?” अंकल ने कहा। “अंदर आओ, और देखो।”",
+        "मैं अंदर गया। वहाँ एक गेंद नहीं, बहुत गेंदें थीं! और सब हमारी थीं!",
+        "“देखो, ये गेंदें मेरी नहीं हैं,” अंकल ने कहा। “लेकिन गेंद के लिए यहाँ कभी कोई नहीं आया। क्यों?”"
+      ],
+      "english": [
+        "“Your ball?” said Uncle. “Come in and look.”",
+        "I went in. There wasn't just one ball, there were lots of balls! And they were all ours!",
+        "“Look, these balls aren't mine,” said Uncle. “But nobody ever came here for a ball. Why?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that everyone's scared.",
+          "answers": [
+            "सबको डर लगता है।",
+            "हम सबको डर लगता है।"
+          ],
+          "to": "honest"
+        },
+        {
+          "english": "Tell him that you don't know.",
+          "answers": [
+            "मुझे नहीं पता।",
+            "पता नहीं।"
+          ],
+          "to": "dontknow"
+        }
+      ]
+    },
+    {
+      "id": "sneak",
+      "text": [
+        "मैं जल्दी से अंदर गया। वहाँ एक गेंद नहीं, बहुत गेंदें थीं! और सब हमारी थीं!",
+        "“तुम कौन हो?” वाडिया अंकल ने पूछा। “मेरे घर में क्या कर रहे हो?”"
+      ],
+      "english": [
+        "I went in quickly. There wasn't just one ball, there were lots of balls! And they were all ours!",
+        "“Who are you?” asked Wadia Uncle. “What are you doing in my house?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're sorry.",
+          "answers": [
+            "मुझे माफ़ करना, अंकल।",
+            "मुझे माफ़ करना।",
+            "माफ़ करना, अंकल।"
+          ],
+          "to": "scold"
+        },
+        {
+          "english": "Tell him that you want your ball.",
+          "answers": [
+            "मुझे अपनी गेंद चाहिए।",
+            "मुझे मेरी गेंद चाहिए।",
+            "हमें हमारी गेंद चाहिए।"
+          ],
+          "to": "scold"
+        },
+        {
+          "english": "Tell him that you have to go home.",
+          "answers": [
+            "मुझे घर जाना है।",
+            "मुझे घर जाना है, अंकल।"
+          ],
+          "to": "run"
+        }
+      ]
+    },
+    {
+      "id": "scold",
+      "text": [
+        "“यह मेरा घर है,” अंकल ने कहा। “पहले बाहर से बोलो, फिर अंदर आओ। ठीक है?”",
+        "“ठीक है, अंकल,” मैंने कहा।",
+        "“देखो, ये गेंदें मेरी नहीं हैं,” अंकल ने कहा। “लेकिन गेंद के लिए यहाँ कभी कोई नहीं आया। क्यों?”"
+      ],
+      "english": [
+        "“This is my house,” said Uncle. “First call from outside, then come in. OK?”",
+        "“OK, Uncle,” I said.",
+        "“Look, these balls aren't mine,” said Uncle. “But nobody ever came here for a ball. Why?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that everyone's scared.",
+          "answers": [
+            "सबको डर लगता है।",
+            "हम सबको डर लगता है।"
+          ],
+          "to": "honest"
+        },
+        {
+          "english": "Tell him that you don't know.",
+          "answers": [
+            "मुझे नहीं पता।",
+            "पता नहीं।"
+          ],
+          "to": "dontknow"
+        }
+      ]
+    },
+    {
+      "id": "dontknow",
+      "text": [
+        "“नहीं पता?” अंकल ने कहा। “क्या मैं इतना बुरा आदमी हूँ?”",
+        "अंकल खुश नहीं थे।"
+      ],
+      "english": [
+        "“You don't know?” said Uncle. “Am I such a bad man?”",
+        "Uncle wasn't happy."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that everyone's scared.",
+          "answers": [
+            "सबको डर लगता है।",
+            "हम सबको डर लगता है।"
+          ],
+          "to": "honest"
+        },
+        {
+          "english": "Tell him that you just want your ball.",
+          "answers": [
+            "मुझे बस अपनी गेंद चाहिए।",
+            "मुझे बस मेरी गेंद चाहिए।"
+          ],
+          "to": "end_ball"
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "text": [
+        "“डर? मुझसे?” अंकल ने कहा। “क्यों?”",
+        "“आप कभी बाहर नहीं आए,” मैंने कहा। “और आपने कभी किसी से बात नहीं की।”",
+        "“बाहर मेरा कोई दोस्त नहीं है, बेटा,” अंकल ने कहा। “तो बाहर मैं क्या करूँ?”",
+        "अब मुझे डर नहीं था।"
+      ],
+      "english": [
+        "“Scared? Of me?” said Uncle. “Why?”",
+        "“You never came out,” I said. “And you never talked to anyone.”",
+        "“I don't have any friends out there, son,” said Uncle. “So what would I do outside?”",
+        "Now I wasn't scared."
+      ],
+      "choices": [
+        {
+          "english": "Ask him to play too.",
+          "answers": [
+            "आप भी खेलिए।",
+            "अंकल, आप भी खेलिए।"
+          ],
+          "to": "end_play"
+        },
+        {
+          "english": "Tell him that you're his friend.",
+          "answers": [
+            "मैं आपका दोस्त हूँ।",
+            "अब मैं आपका दोस्त हूँ।"
+          ],
+          "to": "end_friend"
+        },
+        {
+          "english": "Tell him that you just want your ball.",
+          "answers": [
+            "मुझे बस अपनी गेंद चाहिए।",
+            "मुझे बस मेरी गेंद चाहिए।"
+          ],
+          "to": "end_ball"
+        }
+      ]
+    },
+    {
+      "id": "run",
+      "text": [
+        "मैं जल्दी से बबलू के पास गया।",
+        "“गेंद कहाँ है?” बबलू ने पूछा।",
+        "“अंदर है,” मैंने कहा। “मुझे डर लग रहा है!”",
+        "तब वाडिया अंकल घर के बाहर आए! यह पहले कभी नहीं हुआ था। उनके हाथ में हमारी गेंद थी। “तुम्हें यह चाहिए, है ना?” उन्होंने पूछा।"
+      ],
+      "english": [
+        "I went back to Bablu quickly.",
+        "“Where's the ball?” asked Bablu.",
+        "“It's inside,” I said. “I'm scared!”",
+        "Then Wadia Uncle came out of his house! That had never happened before. He had our ball in his hand. “This is what you want, isn't it?” he asked."
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, it's your ball.",
+          "answers": [
+            "हाँ, यह हमारी गेंद है।",
+            "हाँ, यह हमारी है।"
+          ],
+          "to": "end_return"
+        },
+        {
+          "english": "Ask him to play too.",
+          "answers": [
+            "आप भी खेलिए।",
+            "अंकल, आप भी खेलिए।"
+          ],
+          "to": "end_play"
+        }
+      ]
+    },
+    {
+      "id": "end_play",
+      "text": [
+        "“मैं? सच में?” अंकल ने कहा। “हाँ, मुझे भी खेलना है!”",
+        "अंकल बहुत अच्छा खेले। बबलू बहुत बुरा खेला!",
+        "“अंकल, कल भी खेलिए!” बबलू ने कहा। अब उसे डर नहीं था।",
+        "मुझे लगता है कि अब वाडिया अंकल हमारे दोस्त हैं।"
+      ],
+      "english": [
+        "“Me? Really?” said Uncle. “Yes, I want to play too!”",
+        "Uncle played very well. Bablu played very badly!",
+        "“Uncle, play tomorrow too!” said Bablu. Now he wasn't scared.",
+        "I think Wadia Uncle is our friend now."
+      ]
+    },
+    {
+      "id": "end_friend",
+      "text": [
+        "“मेरा दोस्त?” अंकल ने कहा। वे बहुत खुश थे। “तो दोस्त के लिए चाय!”",
+        "हमने चाय के साथ स्कूल और खेल के बारे में बहुत बात की। फिर मैं गेंद लेकर बाहर गया।",
+        "“तू वापस आ गया!” बबलू ने कहा। “अंदर क्या हुआ?”",
+        "“कल तू भी मेरे साथ चल,” मैंने कहा। “वाडिया अंकल मेरे दोस्त हैं।”"
+      ],
+      "english": [
+        "“My friend?” said Uncle. He was very happy. “Then tea for a friend!”",
+        "Over tea we talked a lot about school and games. Then I went out with the ball.",
+        "“You're back!” said Bablu. “What happened in there?”",
+        "“Come with me tomorrow,” I said. “Wadia Uncle is my friend.”"
+      ]
+    },
+    {
+      "id": "end_ball",
+      "text": [
+        "“ठीक है, ले जाओ,” अंकल ने कहा। फिर उन्होंने कुछ नहीं कहा।",
+        "मैं गेंद लेकर बाहर गया। “तू वापस आ गया!” बबलू ने कहा। “अंकल कैसे हैं?”",
+        "“मुझे लगता है कि वे खुश नहीं हैं,” मैंने कहा।",
+        "अब हमारे पास गेंद थी। लेकिन वाडिया अंकल अब भी घर में ही थे।"
+      ],
+      "english": [
+        "“All right, take it,” said Uncle. Then he didn't say anything.",
+        "I went out with the ball. “You're back!” said Bablu. “What's Uncle like?”",
+        "“I don't think he's happy,” I said.",
+        "Now we had the ball. But Wadia Uncle was still in his house."
+      ]
+    },
+    {
+      "id": "end_return",
+      "text": [
+        "“तो ले जाओ,” अंकल ने कहा। फिर उन्होंने कुछ नहीं कहा।",
+        "“बस?” बबलू ने मुझसे कहा। “मुझे लगा कि बहुत बुरा होगा!”",
+        "“मुझे भी,” मैंने कहा।",
+        "अब हमारे पास गेंद थी, और हमें वाडिया अंकल से इतना डर नहीं लगता था।"
+      ],
+      "english": [
+        "“Then take it,” said Uncle. Then he didn't say anything.",
+        "“That's all?” Bablu said to me. “I thought it would be really bad!”",
+        "“Me too,” I said.",
+        "Now we had the ball, and we weren't so scared of Wadia Uncle."
+      ]
+    }
+  ]
+}

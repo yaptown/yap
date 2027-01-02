@@ -1,0 +1,536 @@
+{
+  "language": "jpn",
+  "grams": 4000,
+  "choice_grams": 2000,
+  "title": "雪の旅館",
+  "title_english": "The Inn in the Snow",
+  "genre": "whodunit",
+  "names": [
+    "白鳥",
+    "大河内",
+    "梅乃"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "旅館"
+      ],
+      "english": "traditional Japanese inn"
+    },
+    {
+      "forms": [
+        "掛け軸"
+      ],
+      "english": "hanging scroll (a picture)"
+    },
+    {
+      "forms": [
+        "足跡"
+      ],
+      "english": "footprints"
+    },
+    {
+      "forms": [
+        "犯人"
+      ],
+      "english": "culprit, the one who did it"
+    },
+    {
+      "forms": [
+        "返す"
+      ],
+      "english": "to pay back, to give back"
+    },
+    {
+      "forms": [
+        "渡す"
+      ],
+      "english": "to hand over"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "私は警官だ。でも、今日は休みで、山の古い旅館に来ている。昨日の夜は、遅くまでひどい雪が降っていた。だから、今は、旅館に来るのも、旅館を出るのも無理だ。",
+        "朝、梅乃さんが、急いで私の部屋に来た。ここは、梅乃さんの旅館だ。",
+        "「休みなのに、すみません。父の掛け軸が盗まれたんです！」",
+        "梅乃さんのお父さんは、とても有名な人だった。掛け軸は、そのお父さんの最後の絵だ。",
+        "今、この旅館にいるのは、梅乃さんと私、金持ちの大河内さん、そして博物館で働いている白鳥さんだけだ。大河内さんも白鳥さんも、男の人だ。町の警官が来るのは、午後になるそうだ。"
+      ],
+      "english": [
+        "I'm a police officer. But today I'm off work, and I've come to an old inn in the mountains. Last night there was terrible snow until late. So right now it's impossible to get to the inn, or to leave it.",
+        "In the morning, Umeno hurried to my room. This is her inn.",
+        "“I'm sorry to bother you on your day off. My father's scroll has been stolen!”",
+        "Umeno's father was a very famous man. The scroll is his last picture.",
+        "The only people in the inn now are Umeno, me, a rich man called Okochi, and Shiratori, who works at a museum. Okochi and Shiratori are both men. The police from the town won't be here until the afternoon, I'm told."
+      ],
+      "choices": [
+        {
+          "english": "Go outside and look for footprints.",
+          "answers": [
+            "外で足跡を探す。",
+            "外に行って、足跡を探す。"
+          ],
+          "to": "garden"
+        },
+        {
+          "english": "Talk to Okochi and Shiratori.",
+          "answers": [
+            "二人と話す。",
+            "大河内さんと白鳥さんと話す。"
+          ],
+          "to": "talk"
+        }
+      ]
+    },
+    {
+      "id": "garden",
+      "text": [
+        "私は梅乃さんと一緒に外に行く。庭には小さな家がある。その家と旅館の間に、足跡がある。誰かが、雪の中を歩いたのだ。",
+        "とても小さい足跡だ。だから、男の人の足跡ではない。"
+      ],
+      "english": [
+        "I go outside with Umeno. There's a little house in the garden. Between that house and the inn, there are footprints. Somebody walked through the snow.",
+        "They're very small footprints. So they aren't a man's."
+      ],
+      "choices": [
+        {
+          "english": "Go into the little house.",
+          "answers": [
+            "その小さな家に入る。",
+            "小さな家に入る。"
+          ],
+          "to": "hut"
+        },
+        {
+          "english": "Ask Umeno if she went to that house.",
+          "answers": [
+            "梅乃さんは、あの家に行ったんですか？",
+            "あの家に行ったのは、梅乃さんですか？"
+          ],
+          "to": "admit"
+        }
+      ]
+    },
+    {
+      "id": "garden2",
+      "text": [
+        "私は梅乃さんと一緒に外に行く。庭には小さな家がある。その家と旅館の間に、足跡がある。誰かが、雪の中を歩いたのだ。",
+        "とても小さい足跡だ。だから、男の人の足跡ではない。",
+        "私は、その小さな家に入る。机の下に、長い物がある。あの掛け軸だ！",
+        "「見つけたんですね」と、後ろに立っていた梅乃さんが言った。「……犯人は、私です」",
+        "「今日、大河内さんにお金を返すのは無理です。でも、父が死ぬ前に、私は約束したんです。この掛け軸を守ると。だから、盗まれたと言いました。でも、大河内さんは、犯人は白鳥さんだと言っています。白鳥さんは何もしていないのに……。私は、どうすればいいですか？」"
+      ],
+      "english": [
+        "I go outside with Umeno. There's a little house in the garden. Between that house and the inn, there are footprints. Somebody walked through the snow.",
+        "They're very small footprints. So they aren't a man's.",
+        "I go into the little house. There's something long under the desk. It's the scroll!",
+        "“You've found it,” said Umeno, who was standing behind me. “…It was me.”",
+        "“I can't pay Okochi today. But before my father died, I made him a promise. I promised to protect this scroll. So I said it had been stolen. But Okochi says that Shiratori did it. And he hasn't done anything… What should I do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her she should tell Okochi the truth.",
+          "answers": [
+            "大河内さんに本当のことを話した方がいいです。",
+            "大河内さんに全部話した方がいいです。"
+          ],
+          "to": "honest"
+        },
+        {
+          "english": "Tell her it's better to talk to Shiratori.",
+          "answers": [
+            "白鳥さんと話した方がいいです。",
+            "白鳥さんに話した方がいいです。"
+          ],
+          "to": "shiratori"
+        },
+        {
+          "english": "Tell her you won't tell anybody.",
+          "answers": [
+            "誰にも言わないと約束します。",
+            "私は、誰にも言わないと約束します。"
+          ],
+          "to": "secret"
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "二人は、大きな部屋でお茶を飲んでいた。",
+        "「犯人は白鳥さんですよ」と大河内さんが言った。「昨日の夜、掛け軸の前にいました」",
+        "「私は見ていただけです。いい絵が好きですから」と白鳥さん。",
+        "「大河内さんは、どうしてこの旅館に来たんですか？」と私は聞いた。",
+        "「お金のためですよ。梅乃さんは、去年、私にお金を借りたんです。今日までに返す約束です。でも、お金はないそうです。それなら、掛け軸は私の物になります」",
+        "掛け軸は、もうすぐ大河内さんの物になる。だから、犯人は大河内さんではないだろう。でも、掛け軸がどこにもないなら、梅乃さんは大河内さんにそれを渡す必要もない。"
+      ],
+      "english": [
+        "The two of them were drinking tea in the big room.",
+        "“Shiratori did it,” said Okochi. “He was in front of the scroll last night.”",
+        "“I was only looking. I like good pictures,” said Shiratori.",
+        "“Okochi, why did you come to this inn?” I asked.",
+        "“For my money. Last year, Umeno borrowed money from me. She promised to pay by today. But she says she doesn't have the money. In that case, the scroll becomes mine.”",
+        "The scroll is about to be Okochi's anyway. So it probably wasn't Okochi. But if the scroll is nowhere to be found, Umeno doesn't have to give it to Okochi."
+      ],
+      "choices": [
+        {
+          "english": "Go outside and look for footprints.",
+          "answers": [
+            "外で足跡を探す。",
+            "外に行って、足跡を探す。"
+          ],
+          "to": "garden2"
+        },
+        {
+          "english": "Ask Umeno where the scroll is.",
+          "answers": [
+            "掛け軸はどこですか？",
+            "梅乃さん、掛け軸はどこですか？"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "hut",
+      "text": [
+        "机の下に、長い物がある。あの掛け軸だ！",
+        "「見つけたんですね」と、後ろに立っていた梅乃さんが言った。「……犯人は、私です」",
+        "「去年、大河内さんにお金を借りたんです。今日までに返す約束です。それができないなら、掛け軸は大河内さんの物になります。でも、父が死ぬ前に、私は約束したんです。この掛け軸を守ると」",
+        "「だから、盗まれたと言ったんですか？」",
+        "「はい。でも、大河内さんは、昨日の夜、掛け軸の前で白鳥さんを見たんです。だから、犯人は白鳥さんだと言っています。白鳥さんは何もしていないのに……。私は、どうすればいいですか？」"
+      ],
+      "english": [
+        "There's something long under the desk. It's the scroll!",
+        "“You've found it,” said Umeno, who was standing behind me. “…It was me.”",
+        "“Last year, I borrowed money from Okochi. I promised to pay by today. If I can't, the scroll becomes his. But before my father died, I made him a promise. I promised to protect this scroll.”",
+        "“So that's why you said it had been stolen?”",
+        "“Yes. But last night, Okochi saw Shiratori in front of the scroll. So he says Shiratori did it. And Shiratori hasn't done anything… What should I do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her she should tell Okochi the truth.",
+          "answers": [
+            "大河内さんに本当のことを話した方がいいです。",
+            "大河内さんに全部話した方がいいです。"
+          ],
+          "to": "honest"
+        },
+        {
+          "english": "Tell her it's better to talk to Shiratori.",
+          "answers": [
+            "白鳥さんと話した方がいいです。",
+            "白鳥さんに話した方がいいです。"
+          ],
+          "to": "shiratori"
+        },
+        {
+          "english": "Tell her you won't tell anybody.",
+          "answers": [
+            "誰にも言わないと約束します。",
+            "私は、誰にも言わないと約束します。"
+          ],
+          "to": "secret"
+        }
+      ]
+    },
+    {
+      "id": "admit",
+      "text": [
+        "「この足跡は、男の人のではないですよね。梅乃さん、あの家に行ったんですか？」",
+        "「……ごめんなさい。犯人は、私です。掛け軸は、あの家にあります」と梅乃さんは言った。",
+        "「去年、大河内さんにお金を借りたんです。今日までに返す約束です。それができないなら、掛け軸は大河内さんの物になります。でも、父が死ぬ前に、私は約束したんです。この掛け軸を守ると」",
+        "「だから、盗まれたと言ったんですか？」",
+        "「はい。でも、大河内さんは、昨日の夜、掛け軸の前で白鳥さんを見たんです。だから、犯人は白鳥さんだと言っています。白鳥さんは何もしていないのに……。私は、どうすればいいですか？」"
+      ],
+      "english": [
+        "“These footprints aren't a man's, are they? Umeno, did you go to that house?”",
+        "“…I'm sorry. It was me. The scroll is in that house,” said Umeno.",
+        "“Last year, I borrowed money from Okochi. I promised to pay by today. If I can't, the scroll becomes his. But before my father died, I made him a promise. I promised to protect this scroll.”",
+        "“So that's why you said it had been stolen?”",
+        "“Yes. But last night, Okochi saw Shiratori in front of the scroll. So he says Shiratori did it. And Shiratori hasn't done anything… What should I do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her she should tell Okochi the truth.",
+          "answers": [
+            "大河内さんに本当のことを話した方がいいです。",
+            "大河内さんに全部話した方がいいです。"
+          ],
+          "to": "honest"
+        },
+        {
+          "english": "Tell her it's better to talk to Shiratori.",
+          "answers": [
+            "白鳥さんと話した方がいいです。",
+            "白鳥さんに話した方がいいです。"
+          ],
+          "to": "shiratori"
+        },
+        {
+          "english": "Tell her you won't tell anybody.",
+          "answers": [
+            "誰にも言わないと約束します。",
+            "私は、誰にも言わないと約束します。"
+          ],
+          "to": "secret"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "私は、梅乃さんの部屋に行った。",
+        "「掛け軸がどこにもないなら、大河内さんにそれを渡す必要もないですよね。梅乃さん、掛け軸はどこですか？」",
+        "「……ごめんなさい。犯人は、私です。掛け軸は、庭の小さな家にあります」と梅乃さんは言った。",
+        "「今日、大河内さんにお金を返すのは無理です。でも、父が死ぬ前に、私は約束したんです。この掛け軸を守ると。だから、盗まれたと言いました。でも、大河内さんは、犯人は白鳥さんだと言っています。白鳥さんは何もしていないのに……。私は、どうすればいいですか？」"
+      ],
+      "english": [
+        "I went to Umeno's room.",
+        "“If the scroll is nowhere to be found, you don't have to give it to Okochi, do you? Umeno, where is the scroll?”",
+        "“…I'm sorry. It was me. The scroll is in the little house in the garden,” said Umeno.",
+        "“I can't pay Okochi today. But before my father died, I made him a promise. I promised to protect this scroll. So I said it had been stolen. But Okochi says that Shiratori did it. And he hasn't done anything… What should I do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her she should tell Okochi the truth.",
+          "answers": [
+            "大河内さんに本当のことを話した方がいいです。",
+            "大河内さんに全部話した方がいいです。"
+          ],
+          "to": "honest"
+        },
+        {
+          "english": "Tell her it's better to talk to Shiratori.",
+          "answers": [
+            "白鳥さんと話した方がいいです。",
+            "白鳥さんに話した方がいいです。"
+          ],
+          "to": "shiratori"
+        },
+        {
+          "english": "Tell her you won't tell anybody.",
+          "answers": [
+            "誰にも言わないと約束します。",
+            "私は、誰にも言わないと約束します。"
+          ],
+          "to": "secret"
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "text": [
+        "梅乃さんは、大河内さんに全部話した。大河内さんは怒っている。",
+        "「私に嘘をついたんですね。今日までにお金を返す約束でしょう。それができないなら、今すぐ掛け軸をください」",
+        "梅乃さんは、小さな声で私に言った。",
+        "「掛け軸を守るなら、この旅館を売るしかないんです。でも、ここは、父と一緒に働いた場所です。どっちを守る方がいいと思いますか？」"
+      ],
+      "english": [
+        "Umeno told Okochi everything. Okochi is angry.",
+        "“So you lied to me. You promised to pay me by today. If you can't, give me the scroll, right now.”",
+        "Umeno said to me in a small voice:",
+        "“If I'm going to protect the scroll, the only way is to sell this inn. But this is where I worked with my father. Which one do you think I should protect?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to protect the inn.",
+          "answers": [
+            "旅館を守る方がいいです。",
+            "旅館を守る方がいいと思います。"
+          ],
+          "to": "end_inn"
+        },
+        {
+          "english": "Tell her to protect the scroll.",
+          "answers": [
+            "掛け軸を守る方がいいです。",
+            "掛け軸を守る方がいいと思います。"
+          ],
+          "to": "end_scroll"
+        }
+      ]
+    },
+    {
+      "id": "shiratori",
+      "text": [
+        "梅乃さんは、白鳥さんに全部話して、「本当にごめんなさい」と言った。",
+        "「もういいですよ。私は、お父さんの絵が大好きです。だから、博物館に掛け軸を貸してくれませんか。博物館からもらったお金を、大河内さんに返すんです。でも、何年も、掛け軸はこの旅館に戻って来ないでしょう」と白鳥さんは言った。",
+        "「ほかの方法はありませんか？」と梅乃さんが聞く。",
+        "「嘘をつくことですね。私が大河内さんに、『これは本物ではない』と言うんです。本物ではない絵は、誰もいらないでしょう。でも、お金はまだ必要ですよ」"
+      ],
+      "english": [
+        "Umeno told Shiratori everything, and said, “I'm so sorry.”",
+        "“It's all right. I love your father's pictures. So won't you lend the scroll to the museum? You pay Okochi with the money you get from the museum. But the scroll won't come back to this inn for years,” said Shiratori.",
+        "“Isn't there any other way?” asks Umeno.",
+        "“Well, we could lie. I'd tell Okochi, ‘This isn't genuine.’ Nobody wants a picture that isn't genuine. But you'd still need the money.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Umeno to lend the scroll to Shiratori.",
+          "answers": [
+            "白鳥さんに掛け軸を貸してください。"
+          ],
+          "to": "end_museum"
+        },
+        {
+          "english": "Tell them it's better to lie.",
+          "answers": [
+            "嘘をつく方がいいです。",
+            "嘘をつくのがいいです。"
+          ],
+          "to": "end_fake"
+        }
+      ]
+    },
+    {
+      "id": "secret",
+      "text": [
+        "「ありがとうございます」と梅乃さんは言った。私は警官なのに、犯人と約束をしてしまった。",
+        "午後、町の警官が、雪の中を歩いてやっと来た。",
+        "「この人が犯人です。昨日の夜、掛け軸の前にいたんです」と、大河内さんが白鳥さんを見て言う。",
+        "「私ではありません！　何もしていません！」",
+        "「じゃあ、話は町でしましょう。一緒に来てください」と町の警官は白鳥さんに言った。梅乃さんは、何も言わない。"
+      ],
+      "english": [
+        "“Thank you,” said Umeno. I'm a police officer, and I've made a promise to the culprit.",
+        "In the afternoon, an officer from the town finally came, on foot through the snow.",
+        "“This is the man who did it. He was in front of the scroll last night,” says Okochi, looking at Shiratori.",
+        "“It wasn't me! I haven't done anything!”",
+        "“Then let's talk about it in town. Please come with me,” the officer from the town said to Shiratori. Umeno says nothing."
+      ],
+      "choices": [
+        {
+          "english": "Say that it wasn't Shiratori who did it.",
+          "answers": [
+            "犯人は白鳥さんではないです。",
+            "白鳥さんは犯人ではないです。"
+          ],
+          "to": "honest2"
+        },
+        {
+          "english": "Say nothing.",
+          "answers": [
+            "何も言わない。",
+            "私は何も言わない。"
+          ],
+          "to": "end_silent"
+        }
+      ]
+    },
+    {
+      "id": "honest2",
+      "text": [
+        "「じゃあ、誰がやったんですか？」と町の警官が私に聞く。",
+        "「私です」と、梅乃さんがやっと言った。そして、全部話した。",
+        "「梅乃さんの掛け軸ですから、犯罪ではないですね」と言って、町の警官は一人で帰って行った。でも、大河内さんは怒っている。",
+        "「今日までにお金を返す約束でしょう。それができないなら、今すぐ掛け軸をください」",
+        "梅乃さんは、小さな声で私に言った。",
+        "「掛け軸を守るなら、この旅館を売るしかないんです。でも、ここは、父と一緒に働いた場所です。どっちを守る方がいいと思いますか？」"
+      ],
+      "english": [
+        "“Then who did it?” the officer from the town asks me.",
+        "“I did,” Umeno finally said. And she told them everything.",
+        "“It's your own scroll, so it isn't a crime,” said the officer from the town, and went home alone. But Okochi is angry.",
+        "“You promised to pay me by today. If you can't, give me the scroll, right now.”",
+        "Umeno said to me in a small voice:",
+        "“If I'm going to protect the scroll, the only way is to sell this inn. But this is where I worked with my father. Which one do you think I should protect?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to protect the inn.",
+          "answers": [
+            "旅館を守る方がいいです。",
+            "旅館を守る方がいいと思います。"
+          ],
+          "to": "end_inn"
+        },
+        {
+          "english": "Tell her to protect the scroll.",
+          "answers": [
+            "掛け軸を守る方がいいです。",
+            "掛け軸を守る方がいいと思います。"
+          ],
+          "to": "end_scroll"
+        }
+      ]
+    },
+    {
+      "id": "end_inn",
+      "text": [
+        "「そうですね。父も、この旅館が大好きでした」と梅乃さんは言った。",
+        "掛け軸は、大河内さんの物になった。",
+        "夏休みに、私はまた旅館に行った。掛け軸があった場所に、別の絵がある。雪の庭の絵だ。",
+        "「私の絵です。まだ下手だけど、この絵を失うことは絶対にありません」と言って、梅乃さんは笑った。"
+      ],
+      "english": [
+        "“You're right. My father loved this inn too,” said Umeno.",
+        "The scroll became Okochi's.",
+        "In the summer holidays, I went to the inn again. In the place where the scroll used to be, there's a different picture. It's a picture of the garden in the snow.",
+        "“I painted it. I'm not very good yet, but this is one picture I'll never lose,” said Umeno, and she laughed."
+      ]
+    },
+    {
+      "id": "end_scroll",
+      "text": [
+        "梅乃さんは、旅館を売ることに決めた。大河内さんも、それなら少し待つと言った。",
+        "何年も後で、梅乃さんから手紙が来た。",
+        "『あの古い旅館は、もうありません。今、そこには大きなホテルがあります。私は、町の小さなアパートに住んでいます。毎朝、部屋で父の掛け軸を見て、仕事に行きます。悲しい時もあるけど、父との約束を守ることができたので、これでよかったと思います』"
+      ],
+      "english": [
+        "Umeno decided to sell the inn. Okochi said that in that case he'd wait a little for his money.",
+        "Years later, a letter came from Umeno.",
+        "“That old inn isn't there anymore. There's a big hotel there now. I live in a small apartment in town. Every morning I look at my father's scroll in my room, and then I go to work. I'm sad sometimes, but I was able to keep my promise to my father, so I think this was for the best.”"
+      ]
+    },
+    {
+      "id": "end_museum",
+      "text": [
+        "大河内さんは、本当のことを聞いて怒った。でも、博物館がすぐにお金を払うと知って、「それなら、いいでしょう」と言った。",
+        "夏休みに、私は博物館に行った。あの掛け軸の前に、たくさんの人がいる。梅乃さんもいた。",
+        "「父の絵を、こんなにたくさんの人が見てくれるんですね」　梅乃さんは、とても幸せそうだった。"
+      ],
+      "english": [
+        "Okochi got angry when he heard the truth. But when he learned that the museum would pay right away, he said, “In that case, fine.”",
+        "In the summer holidays, I went to the museum. There are lots of people in front of the scroll. Umeno was there too.",
+        "“So many people are looking at my father's picture.” Umeno looked very happy."
+      ]
+    },
+    {
+      "id": "end_fake",
+      "text": [
+        "「掛け軸は、庭の小さな家にあったんです。梅乃さんが自分であそこに入れて、忘れたんです」と、私は大河内さんに言った。警官の私が、嘘をついた。でも、大河内さんは私を信じている。",
+        "白鳥さんは、大河内さんの前で掛け軸をよく見て、「申し訳ありませんが、これは本物ではありません」と言った。",
+        "「えっ？　それなら、私はいらないですよ」と大河内さんは言った。「でも、お金は必要です。梅乃さん、今日お金がないなら、この旅館を私にください」",
+        "旅館は、大河内さんの物になった。梅乃さんは、掛け軸だけを持って、旅館を出て行った。",
+        "夏休みに、私は町で梅乃さんに会った。",
+        "「掛け軸は、私の部屋にあります。でも、誰も見に来ないんです。大河内さんが、みんなに『本物ではない』と言いましたから」",
+        "本当のことは、今も誰にも言えない。"
+      ],
+      "english": [
+        "“The scroll was in the little house in the garden. Umeno put it there herself, and forgot,” I told Okochi. I'm a police officer, and I lied. But Okochi believes me.",
+        "Shiratori took a good look at the scroll in front of Okochi, and said, “I'm very sorry, but this isn't genuine.”",
+        "“What? Then I don't want it,” said Okochi. “But I need my money. Umeno, if you don't have it today, give me this inn.”",
+        "The inn became Okochi's. Umeno left it with nothing but the scroll.",
+        "In the summer holidays, I met Umeno in town.",
+        "“The scroll is in my room. But nobody comes to see it. After all, Okochi told everybody that it isn't genuine.”",
+        "Even now, we can't tell anybody the truth."
+      ]
+    },
+    {
+      "id": "end_silent",
+      "text": [
+        "町の警官は、白鳥さんを連れて行った。証拠がないから、白鳥さんはすぐに家に帰った。でも、その話がニュースになって、白鳥さんは博物館の仕事を失うことになった。",
+        "私は、警官の仕事をやめた。犯人を知っていたのに、何も言わなかったからだ。",
+        "掛け軸がないから、大河内さんはお金を待つことにした。掛け軸は、今も庭の小さな家にある。盗まれたことになっているから、誰も見に来ない。"
+      ],
+      "english": [
+        "The officer from the town took Shiratori away. There was no evidence, so he soon went home. But the story was in the news, and he lost his job at the museum.",
+        "I left the police. I knew who had done it, and I said nothing.",
+        "Without the scroll, Okochi decided to wait for his money. The scroll is still in the little house in the garden. It's supposed to have been stolen, so nobody comes to see it."
+      ]
+    }
+  ]
+}

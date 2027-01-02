@@ -1,0 +1,299 @@
+{
+  "language": "rus",
+  "grams": 100,
+  "choice_grams": 100,
+  "title": "Где я?",
+  "title_english": "Where Am I?",
+  "genre": "family comedy",
+  "names": [
+    "Соня",
+    "Соней"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "играем"
+      ],
+      "english": "we're playing"
+    },
+    {
+      "forms": [
+        "прятки"
+      ],
+      "english": "hide-and-seek"
+    },
+    {
+      "forms": [
+        "штора",
+        "шторой",
+        "штору"
+      ],
+      "english": "curtain"
+    },
+    {
+      "forms": [
+        "ноги"
+      ],
+      "english": "feet"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Мы с Соней играем в прятки.",
+        "— Где я? Где я?",
+        "Я знаю, где она. Там штора. Соня за шторой: там её ноги."
+      ],
+      "english": [
+        "Sonya and I are playing hide-and-seek.",
+        "“Where am I? Where am I?”",
+        "I know where she is. There's a curtain over there. Sonya is behind the curtain: her feet are there."
+      ],
+      "choices": [
+        {
+          "english": "Ask her where she is.",
+          "answers": [
+            "Где ты?",
+            "Соня, ты где?",
+            "Соня, где ты?"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Tell her that she's behind the curtain.",
+          "answers": [
+            "Ты за шторой.",
+            "Соня, ты за шторой!",
+            "Ты там, за шторой."
+          ],
+          "to": "found"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "— Меня здесь нет!"
+      ],
+      "english": [
+        "“I'm not here!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she's behind the curtain.",
+          "answers": [
+            "Ты за шторой.",
+            "Соня, ты за шторой!",
+            "Ты там, за шторой."
+          ],
+          "to": "found"
+        },
+        {
+          "english": "Tell her that you don't know where she is.",
+          "answers": [
+            "Я не знаю, где ты.",
+            "Не знаю, где ты."
+          ],
+          "to": "pretend"
+        }
+      ]
+    },
+    {
+      "id": "found",
+      "text": [
+        "— Нет! За шторой меня нет!",
+        "— А это что? Там ноги!",
+        "— Это не ноги!"
+      ],
+      "english": [
+        "“No! I'm not behind the curtain!”",
+        "“And what's this? There are feet there!”",
+        "“Those aren't feet!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you know it's her.",
+          "answers": [
+            "Я знаю, что это ты.",
+            "Я знаю, это ты."
+          ],
+          "to": "caught"
+        },
+        {
+          "english": "Tell her that then you don't know where she is.",
+          "answers": [
+            "Тогда я не знаю, где ты.",
+            "Тогда не знаю, где ты."
+          ],
+          "to": "pretend"
+        }
+      ]
+    },
+    {
+      "id": "pretend",
+      "text": [
+        "— Здесь её нет. И там её нет. Где Соня?",
+        "И тут Соня:",
+        "— А за шторой? Кто там, за шторой?"
+      ],
+      "english": [
+        "“She isn't here. And she isn't there. Where's Sonya?”",
+        "And then Sonya says:",
+        "“And behind the curtain? Who's there, behind the curtain?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it's her.",
+          "answers": [
+            "Это ты!",
+            "Это ты, Соня!",
+            "За шторой ты!"
+          ],
+          "to": "caught"
+        },
+        {
+          "english": "Tell her that she isn't behind the curtain.",
+          "answers": [
+            "За шторой тебя нет.",
+            "Тебя нет за шторой."
+          ],
+          "to": "nobody"
+        }
+      ]
+    },
+    {
+      "id": "caught",
+      "text": [
+        "— Да! Это я!",
+        "Соня уже не за шторой.",
+        "— А теперь ты за штору!"
+      ],
+      "english": [
+        "“Yes! It's me!”",
+        "Sonya isn't behind the curtain anymore.",
+        "“And now you go behind the curtain!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, now it's you.",
+          "answers": [
+            "Да, теперь я."
+          ],
+          "to": "myturn"
+        },
+        {
+          "english": "Tell her no: not you, but her.",
+          "answers": [
+            "Нет, не я, а ты.",
+            "Нет, не я. Ты!"
+          ],
+          "to": "again"
+        }
+      ]
+    },
+    {
+      "id": "nobody",
+      "text": [
+        "— Нет, я здесь! Это я!",
+        "Соня уже не за шторой.",
+        "— А теперь ты за штору!"
+      ],
+      "english": [
+        "“No, I'm here! It's me!”",
+        "Sonya isn't behind the curtain anymore.",
+        "“And now you go behind the curtain!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, now it's you.",
+          "answers": [
+            "Да, теперь я."
+          ],
+          "to": "myturn"
+        },
+        {
+          "english": "Tell her no: not you, but her.",
+          "answers": [
+            "Нет, не я, а ты.",
+            "Нет, не я. Ты!"
+          ],
+          "to": "again"
+        }
+      ]
+    },
+    {
+      "id": "myturn",
+      "text": [
+        "Теперь за шторой я.",
+        "— Где ты? Здесь тебя нет. И там тебя нет. Где ты?"
+      ],
+      "english": [
+        "Now I'm the one behind the curtain.",
+        "“Where are you? You're not here. And you're not there. Where are you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're here.",
+          "answers": [
+            "Я здесь!",
+            "Я тут!",
+            "Соня, я здесь!"
+          ],
+          "to": "here"
+        },
+        {
+          "english": "Tell her that you're not here.",
+          "answers": [
+            "Меня здесь нет!",
+            "Меня тут нет!"
+          ],
+          "to": "nothere"
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "text": [
+        "— Я? Да! Да!",
+        "И где теперь Соня? Она за шторой. Я знаю: там её ноги.",
+        "— Соня, ты где?",
+        "— Я за шторой!"
+      ],
+      "english": [
+        "“Me? Yes! Yes!”",
+        "And where is Sonya now? She's behind the curtain. I know: her feet are there.",
+        "“Sonya, where are you?”",
+        "“I'm behind the curtain!”"
+      ]
+    },
+    {
+      "id": "here",
+      "text": [
+        "— Ты за шторой! Я знаю! Там ноги!",
+        "— Да, Соня. Это я.",
+        "— А теперь я! Я за штору!"
+      ],
+      "english": [
+        "“You're behind the curtain! I know! There are feet there!”",
+        "“Yes, Sonya. It's me.”",
+        "“And now me! I'm going behind the curtain!”"
+      ]
+    },
+    {
+      "id": "nothere",
+      "text": [
+        "— Здесь тебя нет? Тогда где ты? Там?",
+        "И Соня уже не здесь. Она там, где меня нет.",
+        "А я здесь, за шторой.",
+        "Прятки с Соней — это очень просто!"
+      ],
+      "english": [
+        "“You're not here? Then where are you? Over there?”",
+        "And Sonya isn't here anymore. She's over there, where I'm not.",
+        "And I'm here, behind the curtain.",
+        "Hide-and-seek with Sonya is very easy!"
+      ]
+    }
+  ]
+}

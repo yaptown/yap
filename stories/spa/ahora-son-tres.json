@@ -1,0 +1,527 @@
+{
+  "language": "spa",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "¿Quién se comió el pastel?",
+  "title_english": "Who Ate the Cake?",
+  "genre": "family comedy",
+  "names": [],
+  "extra_words": [
+    {
+      "forms": [
+        "pastel"
+      ],
+      "english": "cake"
+    },
+    {
+      "forms": [
+        "abuela"
+      ],
+      "english": "grandma"
+    },
+    {
+      "forms": [
+        "comió",
+        "comí",
+        "comiste"
+      ],
+      "english": "ate"
+    },
+    {
+      "forms": [
+        "dice",
+        "digo"
+      ],
+      "english": "says"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Soy el niño de la casa. Hoy es el día de la abuela, y siempre hay un pastel para ella.",
+        "Ayer el pastel estaba aquí. Pero ahora ya no está.",
+        "—¿Quién se comió el pastel? —me dice mamá.",
+        "Yo lo sé. Fue papá. Lo vi ayer por la noche.",
+        "Papá también está aquí, pero no quiere hablar."
+      ],
+      "english": [
+        "I'm the little boy of the house. Today is Grandma's day, and there's always a cake for her.",
+        "Yesterday the cake was here. But now it's gone.",
+        "“Who ate the cake?” Mom says to me.",
+        "I know. It was Dad. I saw him last night.",
+        "Dad is here too, but he doesn't want to talk."
+      ],
+      "choices": [
+        {
+          "english": "Tell Mom that Dad ate the cake.",
+          "answers": [
+            "Papá se comió el pastel.",
+            "Fue papá."
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Tell Mom that you don't know who it was.",
+          "answers": [
+            "No sé quién fue.",
+            "No lo sé."
+          ],
+          "to": "alone"
+        },
+        {
+          "english": "Tell Mom that you ate the cake.",
+          "answers": [
+            "Yo me comí el pastel.",
+            "Me comí el pastel."
+          ],
+          "to": "me"
+        }
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "—¡No! —me dice papá—. ¡Eso no es verdad!",
+        "Mamá me mira.",
+        "—Papá dice que no —me dice—. ¿Fue él o no?"
+      ],
+      "english": [
+        "“No!” Dad says to me. “That's not true!”",
+        "Mom looks at me.",
+        "“Dad says it wasn't him,” she tells me. “Was it him or not?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Mom yes, you saw him.",
+          "answers": [
+            "Sí, lo vi.",
+            "Sí, yo lo vi."
+          ],
+          "to": "confess"
+        },
+        {
+          "english": "Tell Mom no, you ate the cake.",
+          "answers": [
+            "No, yo me comí el pastel.",
+            "No, me comí el pastel yo."
+          ],
+          "to": "me"
+        }
+      ]
+    },
+    {
+      "id": "me",
+      "text": [
+        "—¿Tú? —me dice mamá—. ¿Todo el pastel?",
+        "No es verdad. Fue papá."
+      ],
+      "english": [
+        "“You?” Mom says to me. “The whole cake?”",
+        "It isn't true. It was Dad."
+      ],
+      "choices": [
+        {
+          "english": "Tell Mom yes, the whole cake.",
+          "answers": [
+            "Sí, todo el pastel.",
+            "Sí, me comí todo el pastel."
+          ],
+          "to": "liar"
+        },
+        {
+          "english": "Tell Mom no, it was Dad.",
+          "answers": [
+            "No, fue papá.",
+            "No, papá se comió el pastel."
+          ],
+          "to": "confess"
+        }
+      ]
+    },
+    {
+      "id": "liar",
+      "text": [
+        "—Eso no está bien —me dice mamá—. El pastel era para la abuela. Tienes que hablar con ella."
+      ],
+      "english": [
+        "“That's not OK,” Mom tells me. “The cake was for Grandma. You have to talk to her.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Mom that it isn't true, it was Dad.",
+          "answers": [
+            "No es verdad. Fue papá.",
+            "No es verdad, fue papá."
+          ],
+          "to": "confess"
+        },
+        {
+          "english": "Tell Mom that you're going to talk to Grandma.",
+          "answers": [
+            "Voy a hablar con la abuela.",
+            "Voy a hablar con ella."
+          ],
+          "to": "grandma"
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "—Está bien —me dice mamá—. Voy a llamar a la abuela.",
+        "Mamá ya no está aquí. Ahora solo estamos papá y yo.",
+        "—Yo me comí el pastel —me dice papá—. Pero no quiero hablar de eso con mamá. Te daré dinero por no hablar. ¿Lo quieres?"
+      ],
+      "english": [
+        "“All right,” Mom tells me. “I'm going to call Grandma.”",
+        "Mom isn't here anymore. Now it's just Dad and me.",
+        "“I ate the cake,” Dad tells me. “But I don't want to talk about that with Mom. I'll give you money for not talking. Do you want it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Dad yes, you want the money.",
+          "answers": [
+            "Sí, quiero el dinero.",
+            "Sí, lo quiero."
+          ],
+          "to": "money"
+        },
+        {
+          "english": "Tell Dad that he has to talk to Mom.",
+          "answers": [
+            "Tienes que hablar con mamá.",
+            "Papá, tienes que hablar con mamá."
+          ],
+          "to": "talk"
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "text": [
+        "Ahora tengo el dinero de papá. ¡Es mucho!",
+        "Pero ahora mamá está aquí otra vez.",
+        "—¿De quién es ese dinero? —me dice."
+      ],
+      "english": [
+        "Now I have Dad's money. It's a lot!",
+        "But now Mom is here again.",
+        "“Whose money is that?” she says to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell Mom that it's Dad's money.",
+          "answers": [
+            "Es el dinero de papá.",
+            "Es de papá."
+          ],
+          "to": "caught"
+        },
+        {
+          "english": "Tell Mom that it's your money.",
+          "answers": [
+            "Es mi dinero."
+          ],
+          "to": "paid"
+        }
+      ]
+    },
+    {
+      "id": "paid",
+      "text": [
+        "—¿De verdad? —me dice mamá.",
+        "Pero ahora no puede hablar de eso, porque la abuela ya está en la puerta.",
+        "—¡Hola a todos! —dice la abuela—. ¿Dónde está mi pastel?"
+      ],
+      "english": [
+        "“Really?” Mom says to me.",
+        "But she can't talk about that now, because Grandma is already at the door.",
+        "“Hello, everyone!” says Grandma. “Where's my cake?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Grandma that Dad ate the cake.",
+          "answers": [
+            "Papá se comió el pastel.",
+            "Fue papá."
+          ],
+          "to": "endpaid"
+        },
+        {
+          "english": "Tell Grandma that the money is for her.",
+          "answers": [
+            "El dinero es para ti.",
+            "Este dinero es para ti."
+          ],
+          "to": "endgive"
+        }
+      ]
+    },
+    {
+      "id": "confess",
+      "text": [
+        "Mamá mira a papá, y papá ya no puede más.",
+        "—Está bien, es verdad: yo me comí el pastel. Lo siento mucho.",
+        "—¡El pastel era para la abuela! —dice mamá—. ¿Y qué vamos a hacer ahora?"
+      ],
+      "english": [
+        "Mom looks at Dad, and Dad can't take it anymore.",
+        "“All right, it's true: I ate the cake. I'm very sorry.”",
+        "“The cake was for Grandma!” says Mom. “And what are we going to do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to make a cake.",
+          "answers": [
+            "Quiero hacer un pastel.",
+            "Vamos a hacer un pastel."
+          ],
+          "to": "bake"
+        },
+        {
+          "english": "Say that you're going to talk to Grandma.",
+          "answers": [
+            "Voy a hablar con la abuela.",
+            "Vamos a hablar con la abuela."
+          ],
+          "to": "grandma"
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "—Sí —me dice papá—. Es lo mejor.",
+        "Mamá ya está aquí otra vez, y papá quiere hablar con ella.",
+        "—Yo me comí el pastel. Lo siento mucho.",
+        "—¡El pastel era para la abuela! —dice mamá—. ¿Y qué vamos a hacer ahora?"
+      ],
+      "english": [
+        "“Yes,” Dad tells me. “It's for the best.”",
+        "Now Mom is here again, and Dad wants to talk to her.",
+        "“I ate the cake. I'm very sorry.”",
+        "“The cake was for Grandma!” says Mom. “And what are we going to do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to make a cake.",
+          "answers": [
+            "Quiero hacer un pastel.",
+            "Vamos a hacer un pastel."
+          ],
+          "to": "bake"
+        },
+        {
+          "english": "Say that you're going to talk to Grandma.",
+          "answers": [
+            "Voy a hablar con la abuela.",
+            "Vamos a hablar con la abuela."
+          ],
+          "to": "grandma"
+        }
+      ]
+    },
+    {
+      "id": "caught",
+      "text": [
+        "—¿De papá? —me dice mamá—. ¿Y por qué lo tienes tú?",
+        "Papá ya no puede más.",
+        "—El dinero era por no hablar. Yo me comí el pastel. Lo siento mucho.",
+        "Ahora mamá tiene el dinero.",
+        "—El pastel era para la abuela —me dice—. ¿Y qué vamos a hacer ahora?"
+      ],
+      "english": [
+        "“Dad's?” Mom says to me. “And why do you have it?”",
+        "Dad can't take it anymore.",
+        "“The money was for not talking. I ate the cake. I'm very sorry.”",
+        "Now Mom has the money.",
+        "“The cake was for Grandma,” she tells me. “And what are we going to do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to make a cake.",
+          "answers": [
+            "Quiero hacer un pastel.",
+            "Vamos a hacer un pastel."
+          ],
+          "to": "bake"
+        },
+        {
+          "english": "Say that you're going to talk to Grandma.",
+          "answers": [
+            "Voy a hablar con la abuela.",
+            "Vamos a hablar con la abuela."
+          ],
+          "to": "grandma"
+        }
+      ]
+    },
+    {
+      "id": "bake",
+      "text": [
+        "—¡Muy bien! —me dice mamá—. Lo vamos a hacer juntos.",
+        "Y así es. Mamá, papá y yo estamos juntos todo el día, ¡y ya tenemos un pastel para la abuela!",
+        "—Quiero un poco de pastel —me dice papá—. Solo un poco, por favor."
+      ],
+      "english": [
+        "“Very good!” Mom says to me. “We're going to make it together.”",
+        "And so we do. Mom, Dad and I are together all day, and now we have a cake for Grandma!",
+        "“I want a little cake,” Dad tells me. “Just a little, please.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Dad yes, but only a little.",
+          "answers": [
+            "Sí, pero solo un poco.",
+            "Sí, un poco."
+          ],
+          "to": "again"
+        },
+        {
+          "english": "Tell Dad no, it's for Grandma.",
+          "answers": [
+            "No, es para la abuela.",
+            "No, el pastel es para la abuela."
+          ],
+          "to": "endcake"
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "text": [
+        "Un poco, y un poco más, y un poco más… ¡Papá se comió todo el pastel otra vez!",
+        "—¡No puede ser! —me dice mamá—. ¡Y la abuela ya está en la puerta!"
+      ],
+      "english": [
+        "A little, and a little more, and a little more… Dad ate the whole cake again!",
+        "“This can't be happening!” Mom says to me. “And Grandma is already at the door!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Dad that he has to talk to Grandma.",
+          "answers": [
+            "Papá, tienes que hablar con la abuela.",
+            "Tienes que hablar con ella."
+          ],
+          "to": "endhonest"
+        },
+        {
+          "english": "Say that you're going to talk to Grandma.",
+          "answers": [
+            "Voy a hablar con la abuela.",
+            "Yo voy a hablar con ella."
+          ],
+          "to": "grandma"
+        }
+      ]
+    },
+    {
+      "id": "grandma",
+      "text": [
+        "Ahora la abuela está en casa, con nosotros.",
+        "—¡Hola a todos! —dice la abuela—. ¿Dónde está mi pastel?",
+        "Papá me mira."
+      ],
+      "english": [
+        "Now Grandma is at home, with us.",
+        "“Hello, everyone!” says Grandma. “Where's my cake?”",
+        "Dad looks at me."
+      ],
+      "choices": [
+        {
+          "english": "Tell Grandma that Dad ate the cake.",
+          "answers": [
+            "Papá se comió el pastel.",
+            "Fue papá."
+          ],
+          "to": "endhonest"
+        },
+        {
+          "english": "Tell Grandma that you ate the cake.",
+          "answers": [
+            "Yo me comí el pastel.",
+            "Me comí el pastel."
+          ],
+          "to": "endlie"
+        }
+      ]
+    },
+    {
+      "id": "endcake",
+      "text": [
+        "Por la noche, la abuela está en casa, con nosotros.",
+        "—¿Este pastel es para mí? —me dice—. ¡Gracias! ¡Me gusta mucho!",
+        "Hay pastel para la abuela, para mamá y para mí. Papá también quiere un poco.",
+        "—No, papá —le digo—. Tú ya te comiste uno."
+      ],
+      "english": [
+        "That night, Grandma is at home, with us.",
+        "“Is this cake for me?” she says to me. “Thank you! I like it a lot!”",
+        "There's cake for Grandma, for Mom and for me. Dad wants a little too.",
+        "“No, Dad,” I tell him. “You already ate one.”"
+      ]
+    },
+    {
+      "id": "endhonest",
+      "text": [
+        "Papá mira a la abuela.",
+        "—Yo me comí el pastel. Lo siento mucho.",
+        "La abuela mira a papá.",
+        "—Está bien. Me gusta el pastel, pero me gusta más estar aquí, con todos."
+      ],
+      "english": [
+        "Dad looks at Grandma.",
+        "“I ate the cake. I'm very sorry.”",
+        "Grandma looks at Dad.",
+        "“It's OK. I like cake, but I like being here with everyone more.”"
+      ]
+    },
+    {
+      "id": "endlie",
+      "text": [
+        "Pero papá ya no puede más.",
+        "—¡No! No fue el niño. Yo me comí el pastel.",
+        "La abuela me mira.",
+        "—Eres muy bueno con tu papá —me dice—. Pero mañana quiero un pastel, y lo tiene que hacer él."
+      ],
+      "english": [
+        "But Dad can't take it anymore.",
+        "“No! It wasn't the boy. I ate the cake.”",
+        "Grandma looks at me.",
+        "“You're very good to your dad,” she tells me. “But tomorrow I want a cake, and he has to make it.”"
+      ]
+    },
+    {
+      "id": "endpaid",
+      "text": [
+        "Papá me mira.",
+        "—¿Y mi dinero? —me dice—. ¡Era por no hablar!",
+        "—¿Por no hablar? —dice mamá. Eso no le gusta nada.",
+        "Ahora mamá tiene el dinero. Y mañana papá tiene que hacer un pastel para la abuela."
+      ],
+      "english": [
+        "Dad looks at me.",
+        "“What about my money?” he says to me. “It was for not talking!”",
+        "“For not talking?” says Mom. She doesn't like that at all.",
+        "Now Mom has the money. And tomorrow Dad has to make a cake for Grandma."
+      ]
+    },
+    {
+      "id": "endgive",
+      "text": [
+        "—¿Para mí? —me dice la abuela—. ¿Por qué?",
+        "—Porque papá se comió el pastel —le digo—. Este es el dinero de papá, y ahora es para un pastel.",
+        "—¡Muy bien! Mañana tú y yo vamos a la ciudad por un pastel.",
+        "A papá no le gusta nada. Ya no tiene pastel, y ya no tiene dinero."
+      ],
+      "english": [
+        "“For me?” Grandma says to me. “Why?”",
+        "“Because Dad ate the cake,” I tell her. “This is Dad's money, and now it's for a cake.”",
+        "“Very good! Tomorrow you and I are going into town for a cake.”",
+        "Dad doesn't like it at all. He has no cake anymore, and he has no money anymore."
+      ]
+    }
+  ]
+}

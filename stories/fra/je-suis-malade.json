@@ -1,0 +1,321 @@
+{
+  "language": "fra",
+  "grams": 250,
+  "choice_grams": 250,
+  "title": "Je suis malade",
+  "title_english": "I'm Ill",
+  "genre": "family comedy",
+  "names": [
+    "Basile"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "malade"
+      ],
+      "english": "ill"
+    },
+    {
+      "forms": [
+        "école"
+      ],
+      "english": "school"
+    },
+    {
+      "forms": [
+        "maths"
+      ],
+      "english": "math"
+    },
+    {
+      "forms": [
+        "médecin"
+      ],
+      "english": "doctor"
+    },
+    {
+      "forms": [
+        "encore"
+      ],
+      "english": "more, again"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Aujourd'hui, il y a école. Mais Basile ne veut pas y aller.",
+        "— Je peux pas y aller. Je suis malade !",
+        "Moi, je suis sa mère. Et il n'a pas l'air malade du tout."
+      ],
+      "english": [
+        "There's school today. But Basile doesn't want to go.",
+        "“I can't go. I'm ill!”",
+        "I'm his mother. And he doesn't look ill at all."
+      ],
+      "choices": [
+        {
+          "english": "Ask him what's wrong.",
+          "answers": [
+            "Qu'est-ce que tu as ?"
+          ],
+          "to": "what"
+        },
+        {
+          "english": "Ask him if he's really ill.",
+          "answers": [
+            "Tu es vraiment malade ?",
+            "Est-ce que tu es vraiment malade ?"
+          ],
+          "to": "really"
+        }
+      ]
+    },
+    {
+      "id": "what",
+      "text": [
+        "— J'ai quelque chose là. Et là. Et là aussi ! Je suis très, très malade !"
+      ],
+      "english": [
+        "“There's something wrong here. And here. And here too! I'm very, very ill!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he needs a doctor.",
+          "answers": [
+            "Il faut un médecin ?",
+            "Il faut un médecin, Basile ?"
+          ],
+          "to": "doctor"
+        },
+        {
+          "english": "Ask him if he's ill tomorrow too.",
+          "answers": [
+            "Et demain, tu es malade aussi ?",
+            "Demain aussi, tu es malade ?",
+            "Tu es malade demain aussi ?"
+          ],
+          "to": "tomorrow"
+        }
+      ]
+    },
+    {
+      "id": "really",
+      "text": [
+        "— Oui, vraiment ! Je suis très, très malade ! Je peux rien faire aujourd'hui !"
+      ],
+      "english": [
+        "“Yes, really! I'm very, very ill! I can't do anything today!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he needs a doctor.",
+          "answers": [
+            "Il faut un médecin ?",
+            "Il faut un médecin, Basile ?"
+          ],
+          "to": "doctor"
+        },
+        {
+          "english": "Ask him if he's ill tomorrow too.",
+          "answers": [
+            "Et demain, tu es malade aussi ?",
+            "Demain aussi, tu es malade ?",
+            "Tu es malade demain aussi ?"
+          ],
+          "to": "tomorrow"
+        }
+      ]
+    },
+    {
+      "id": "doctor",
+      "text": [
+        "— Un médecin ? Non, non ! Je suis pas très malade. Je suis un peu malade, c'est tout."
+      ],
+      "english": [
+        "“A doctor? No, no! I'm not very ill. I'm a little ill, that's all.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he has to go to school.",
+          "answers": [
+            "Tu dois y aller.",
+            "Tu vas à l'école."
+          ],
+          "to": "mustgo"
+        },
+        {
+          "english": "Ask him if he's ill tomorrow too.",
+          "answers": [
+            "Et demain, tu es malade aussi ?",
+            "Demain aussi, tu es malade ?",
+            "Tu es malade demain aussi ?"
+          ],
+          "to": "tomorrow"
+        }
+      ]
+    },
+    {
+      "id": "mustgo",
+      "text": [
+        "— Non ! Pas aujourd'hui ! Aujourd'hui, il y a maths. Et moi, je sais pas faire !",
+        "Maintenant, je sais pourquoi il est « malade »."
+      ],
+      "english": [
+        "“No! Not today! There's math today. And I don't know how to do it!”",
+        "Now I know why he's “ill.”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest doing some math with him now.",
+          "answers": [
+            "On va faire des maths maintenant, toi et moi.",
+            "Tu veux faire des maths avec moi maintenant ?",
+            "Je vais faire des maths avec toi maintenant."
+          ],
+          "to": "end_maths"
+        },
+        {
+          "english": "Tell him: no school today.",
+          "answers": [
+            "Pas d'école aujourd'hui.",
+            "Pas d'école pour toi aujourd'hui."
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "tomorrow",
+      "text": [
+        "— Demain ? Non ! Demain, je vais très bien.",
+        "— Et pourquoi pas aujourd'hui ?",
+        "— Aujourd'hui, il y a maths. Et moi, je sais pas faire !"
+      ],
+      "english": [
+        "“Tomorrow? No! Tomorrow I'm fine.”",
+        "“And why not today?”",
+        "“There's math today. And I don't know how to do it!”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest doing some math with him now.",
+          "answers": [
+            "On va faire des maths maintenant, toi et moi.",
+            "Tu veux faire des maths avec moi maintenant ?",
+            "Je vais faire des maths avec toi maintenant."
+          ],
+          "to": "end_maths"
+        },
+        {
+          "english": "Tell him that he has to go to school.",
+          "answers": [
+            "Tu dois y aller.",
+            "Tu vas à l'école."
+          ],
+          "to": "end_go"
+        },
+        {
+          "english": "Tell him: no school today.",
+          "answers": [
+            "Pas d'école aujourd'hui.",
+            "Pas d'école pour toi aujourd'hui."
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "— Pas d'école ? Très bien ! Et qu'est-ce que je peux faire ?",
+        "— Rien. Tu es malade, non ?",
+        "— Rien du tout ? Non, non ! Je vais bien, maintenant ! Je veux y aller !"
+      ],
+      "english": [
+        "“No school? Great! And what can I do?”",
+        "“Nothing. You're ill, aren't you?”",
+        "“Nothing at all? No, no! I'm fine now! I want to go!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, he's going to school.",
+          "answers": [
+            "Oui, tu vas à l'école.",
+            "Oui, tu vas à l'école maintenant."
+          ],
+          "to": "end_late"
+        },
+        {
+          "english": "Tell him no, he's ill.",
+          "answers": [
+            "Non, tu es malade."
+          ],
+          "to": "end_home"
+        }
+      ]
+    },
+    {
+      "id": "end_maths",
+      "text": [
+        "— Maintenant ? Oui, je veux bien.",
+        "Un peu de maths, et encore un peu de maths…",
+        "— Ça, je sais le faire ! Et ça aussi !",
+        "— Et tu es vraiment malade ?",
+        "— Non, je vais très bien ! Je veux y aller, maintenant !"
+      ],
+      "english": [
+        "“Now? Yes, OK.”",
+        "A little math, and a little more math…",
+        "“I know how to do this one! And this one too!”",
+        "“And are you really ill?”",
+        "“No, I'm fine! I want to go now!”"
+      ]
+    },
+    {
+      "id": "end_go",
+      "text": [
+        "— Mais je sais pas faire !",
+        "— Je sais. C'est pour ça que tu dois y aller.",
+        "Basile était à l'école. Et maintenant, il est ici, avec moi.",
+        "— C'était bien, les maths ?",
+        "— Oui ! Maintenant, je sais en faire un peu. Et je suis plus malade du tout !"
+      ],
+      "english": [
+        "“But I don't know how to do it!”",
+        "“I know. That's why you have to go.”",
+        "Basile was at school. And now he's here with me.",
+        "“Was math good?”",
+        "“Yes! Now I can do a little. And I'm not ill at all any more!”"
+      ]
+    },
+    {
+      "id": "end_late",
+      "text": [
+        "— Et les maths, Basile ?",
+        "— Je sais, il y a maths. Mais ici, il n'y a rien à faire !",
+        "Et maintenant, Basile est à l'école."
+      ],
+      "english": [
+        "“And the math, Basile?”",
+        "“I know, there's math. But here there's nothing to do!”",
+        "And now Basile is at school."
+      ]
+    },
+    {
+      "id": "end_home",
+      "text": [
+        "Aujourd'hui, Basile est ici. Et il n'a rien à faire. Rien, rien, rien !",
+        "— Demain, je veux y aller !",
+        "— À l'école ? Et les maths ?",
+        "— C'est bien, les maths ! Ici, il n'y a rien à faire !"
+      ],
+      "english": [
+        "Today Basile is here. And he has nothing to do. Nothing, nothing, nothing!",
+        "“Tomorrow, I want to go!”",
+        "“To school? What about math?”",
+        "“Math is good! Here there's nothing to do!”"
+      ]
+    }
+  ]
+}

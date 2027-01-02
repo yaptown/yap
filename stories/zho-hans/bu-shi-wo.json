@@ -1,0 +1,318 @@
+{
+  "language": "zho-hans",
+  "grams": 150,
+  "choice_grams": 150,
+  "title": "不是我！",
+  "title_english": "It Wasn't Me!",
+  "genre": "family comedy",
+  "names": [
+    "浩浩",
+    "婷婷"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "床",
+        "一张床"
+      ],
+      "english": "bed (一张床: a bed)"
+    },
+    {
+      "forms": [
+        "坏了",
+        "坏"
+      ],
+      "english": "broken"
+    },
+    {
+      "forms": [
+        "跳"
+      ],
+      "english": "to jump"
+    },
+    {
+      "forms": [
+        "睡"
+      ],
+      "english": "to sleep"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "浩浩和婷婷是我的孩子。今天他们在我的床上跳了。现在，我的床坏了！",
+        "“妈妈，不是我！是婷婷！”",
+        "“不是我！是浩浩！”"
+      ],
+      "english": [
+        "Haohao and Tingting are my kids. Today they jumped on my bed. Now my bed is broken!",
+        "“Mom, it wasn't me! It was Tingting!”",
+        "“It wasn't me! It was Haohao!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask them who jumped.",
+          "answers": [
+            "是谁跳的？",
+            "谁跳了？",
+            "谁在床上跳了？"
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Tell them that you know everything.",
+          "answers": [
+            "我都知道。",
+            "我什么都知道。",
+            "我都知道了。"
+          ],
+          "to": "know"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "“是婷婷跳的！我没跳！”",
+        "“你也跳了！妈妈，浩浩也跳了！”"
+      ],
+      "english": [
+        "“It was Tingting who jumped! I didn't jump!”",
+        "“You jumped too! Mom, Haohao jumped too!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that they both jumped.",
+          "answers": [
+            "你们都跳了。",
+            "你们都跳了！"
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell them that you'll sleep in their bed today.",
+          "answers": [
+            "今天我在你们的床上睡。",
+            "我今天在你们的床上睡。"
+          ],
+          "to": "hers"
+        }
+      ]
+    },
+    {
+      "id": "know",
+      "text": [
+        "“妈妈，我们没跳！床是自己坏的！”",
+        "“是啊，是它自己坏的！”"
+      ],
+      "english": [
+        "“Mom, we didn't jump! The bed broke by itself!”",
+        "“Yeah, it broke by itself!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that a bed doesn't break by itself.",
+          "answers": [
+            "床不会自己坏。",
+            "床不会自己坏的。"
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell them to jump on the bed, and you'll watch.",
+          "answers": [
+            "你们在床上跳吧，我看看。",
+            "你们在床上跳，我看看。",
+            "你们跳吧，我看看。"
+          ],
+          "to": "demo"
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "“我们都跳了，妈妈。”",
+        "“妈妈，那你今天不睡了吗？”"
+      ],
+      "english": [
+        "“We both jumped, Mom.”",
+        "“Mom, so aren't you going to sleep today?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that you'll sleep in their bed.",
+          "answers": [
+            "我在你们的床上睡。",
+            "今天我在你们的床上睡。",
+            "我要在你们的床上睡。"
+          ],
+          "to": "ours"
+        },
+        {
+          "english": "Tell them to build you a bed.",
+          "answers": [
+            "你们给我做一张床吧。",
+            "你们给我做一张床。",
+            "给我做一张床吧。"
+          ],
+          "to": "made"
+        }
+      ]
+    },
+    {
+      "id": "demo",
+      "text": [
+        "“真的吗？快来，婷婷！”",
+        "浩浩在坏了的床上跳，婷婷也跳。",
+        "“妈妈，快看！我们今天就是这样跳的！”",
+        "“所以你们都跳了。”",
+        "“是的，妈妈……那你今天不睡了吗？”"
+      ],
+      "english": [
+        "“Really? Come on, Tingting!”",
+        "Haohao jumps on the broken bed, and Tingting jumps too.",
+        "“Mom, look! This is how we jumped today!”",
+        "“So you both jumped.”",
+        "“Yes, Mom… So aren't you going to sleep today?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that you'll sleep in their bed.",
+          "answers": [
+            "我在你们的床上睡。",
+            "今天我在你们的床上睡。",
+            "我要在你们的床上睡。"
+          ],
+          "to": "ours"
+        },
+        {
+          "english": "Tell them to build you a bed.",
+          "answers": [
+            "你们给我做一张床吧。",
+            "你们给我做一张床。",
+            "给我做一张床吧。"
+          ],
+          "to": "made"
+        }
+      ]
+    },
+    {
+      "id": "hers",
+      "text": [
+        "“我们的床？但是我没跳啊！”",
+        "婷婷说：“浩浩，你跳了！”",
+        "“是的，妈妈，我也跳了……那我们呢？”"
+      ],
+      "english": [
+        "“Our bed? But I didn't jump!”",
+        "Tingting says, “Haohao, you did!”",
+        "“Yes, Mom, I jumped too… Then what about us?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that you'll all sleep in their bed.",
+          "answers": [
+            "我们都在你们的床上睡。",
+            "我们都在你们的床上睡吧。"
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Tell them to sleep in your bed.",
+          "answers": [
+            "你们在我的床上睡。",
+            "你们去我的床上睡。",
+            "你们在我的床上睡吧。"
+          ],
+          "to": "broken"
+        }
+      ]
+    },
+    {
+      "id": "ours",
+      "text": [
+        "现在我在他们的床上。",
+        "“妈妈，这是我们的床！那我们呢？”"
+      ],
+      "english": [
+        "Now I'm in their bed.",
+        "“Mom, this is our bed! What about us?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them to come and sleep here too.",
+          "answers": [
+            "你们也来这里睡吧。",
+            "你们也来这里睡。",
+            "你们都来这里睡吧。"
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Tell them to sleep in your bed.",
+          "answers": [
+            "你们在我的床上睡。",
+            "你们去我的床上睡。",
+            "你们在我的床上睡吧。"
+          ],
+          "to": "broken"
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "现在婷婷在床上，浩浩在床上，我也在床上。",
+        "“妈妈，这样很好！”",
+        "“是啊，很好。睡吧。”",
+        "“妈妈，我们能在床上跳吗？”",
+        "“不能！别跳！”"
+      ],
+      "english": [
+        "Now Tingting is in the bed, Haohao is in the bed, and I'm in the bed too.",
+        "“Mom, this is nice!”",
+        "“Yes, it is. Go to sleep.”",
+        "“Mom, can we jump on the bed?”",
+        "“No! Don't jump!”"
+      ]
+    },
+    {
+      "id": "broken",
+      "text": [
+        "“在你的床上睡？但是你的床坏了！”",
+        "“是啊。它为什么坏了呢？”",
+        "“因为我们跳了……”",
+        "今天，我在他们的床上睡，他们在我的床上睡。",
+        "现在，他们不跳了。"
+      ],
+      "english": [
+        "“Sleep in your bed? But your bed is broken!”",
+        "“Yes. And why is it broken?”",
+        "“Because we jumped…”",
+        "Today I sleep in their bed, and they sleep in mine.",
+        "Now they aren't jumping anymore."
+      ]
+    },
+    {
+      "id": "made",
+      "text": [
+        "“好的，妈妈！”",
+        "浩浩和婷婷去给我做了一张床。",
+        "“妈妈，快来看！这是我们自己做的！”",
+        "我在他们做的床上睡。我睡的时候，床坏了！",
+        "“妈妈，你跳了吗？”",
+        "“没有！我没跳！”"
+      ],
+      "english": [
+        "“OK, Mom!”",
+        "Haohao and Tingting go and build me a bed.",
+        "“Mom, come and look! We made this ourselves!”",
+        "I sleep in the bed they made. While I'm sleeping, it breaks!",
+        "“Mom, did you jump?”",
+        "“No! I didn't jump!”"
+      ]
+    }
+  ]
+}

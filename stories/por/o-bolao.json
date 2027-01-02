@@ -1,0 +1,602 @@
+{
+  "language": "por",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "O bolão",
+  "title_english": "The Lottery Pool",
+  "genre": "workplace comedy",
+  "names": [
+    "Cíntia",
+    "Moacir"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "bolão"
+      ],
+      "english": "lottery pool"
+    },
+    {
+      "forms": [
+        "bilhete"
+      ],
+      "english": "ticket"
+    },
+    {
+      "forms": [
+        "números"
+      ],
+      "english": "numbers"
+    },
+    {
+      "forms": [
+        "chefe"
+      ],
+      "english": "boss"
+    },
+    {
+      "forms": [
+        "dá"
+      ],
+      "english": "is enough (só dá para um café: it's only enough for a coffee)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "No meu trabalho tem um bolão. Todo mundo está no bolão, até o chefe, e quem tem que comprar o bilhete sou eu. Os números são sempre os da Cíntia.",
+        "Mas ontem eu tinha muito trabalho, e esqueci de comprar o bilhete. O dinheiro de todo mundo ainda está comigo.",
+        "E hoje a Cíntia vem falar comigo, muito feliz.",
+        "— Olha os números de ontem! São os números do bolão! É tudo nosso! Onde está o bilhete?",
+        "Todo mundo olha para mim."
+      ],
+      "english": [
+        "At my work there's a lottery pool. Everybody is in the pool, even the boss, and the one who has to buy the ticket is me. The numbers are always Cíntia's.",
+        "But yesterday I had a lot of work, and I forgot to buy the ticket. I still have everybody's money.",
+        "And today Cíntia comes to talk to me, very happy.",
+        "“Look at yesterday's numbers! They're the pool's numbers! It's all ours! Where's the ticket?”",
+        "Everybody looks at me."
+      ],
+      "choices": [
+        {
+          "english": "Tell them that you forgot to buy the ticket.",
+          "answers": [
+            "Eu esqueci de comprar o bilhete.",
+            "Esqueci de comprar o bilhete."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell them that the ticket is at home.",
+          "answers": [
+            "O bilhete está em casa.",
+            "Está em casa.",
+            "Está na minha casa."
+          ],
+          "to": "home"
+        },
+        {
+          "english": "Ask if it's a lot of money.",
+          "answers": [
+            "É muito dinheiro?"
+          ],
+          "to": "much"
+        }
+      ]
+    },
+    {
+      "id": "much",
+      "text": [
+        "— Ainda não sei — diz Cíntia —, mas deve ser muito! Finalmente eu vou ter a minha casa!",
+        "— E eu não vou mais trabalhar aqui! — diz Moacir. — O chefe está lá em cima, não está? Vou dizer a ele tudo o que eu acho dele!"
+      ],
+      "english": [
+        "“I don't know yet,” says Cíntia, “but it must be a lot! I'm finally going to have my own house!”",
+        "“And I'm not going to work here anymore!” says Moacir. “The boss is upstairs, isn't he? I'm going to tell him everything I think of him!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Moacir not to go: you forgot to buy the ticket.",
+          "answers": [
+            "Moacir, não vai! Eu esqueci de comprar o bilhete.",
+            "Não vai, Moacir! Eu esqueci de comprar o bilhete."
+          ],
+          "to": "early"
+        },
+        {
+          "english": "Tell them that you're going to come back with the ticket.",
+          "answers": [
+            "Eu vou voltar com o bilhete.",
+            "Vou voltar com o bilhete."
+          ],
+          "to": "street"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "— Em casa? — diz Cíntia. — Então vai lá! Finalmente eu vou ter a minha casa!",
+        "— E eu não vou mais trabalhar aqui! — diz Moacir. — O chefe está lá em cima, não está? Vou dizer a ele tudo o que eu acho dele!"
+      ],
+      "english": [
+        "“At home?” says Cíntia. “Then go there! I'm finally going to have my own house!”",
+        "“And I'm not going to work here anymore!” says Moacir. “The boss is upstairs, isn't he? I'm going to tell him everything I think of him!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Moacir not to go: you forgot to buy the ticket.",
+          "answers": [
+            "Moacir, não vai! Eu esqueci de comprar o bilhete.",
+            "Não vai, Moacir! Eu esqueci de comprar o bilhete."
+          ],
+          "to": "early2"
+        },
+        {
+          "english": "Tell them that you're going to come back with the ticket.",
+          "answers": [
+            "Eu vou voltar com o bilhete.",
+            "Vou voltar com o bilhete."
+          ],
+          "to": "street"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "— Você não comprou? — diz Cíntia. — Mas e a minha casa? Eu queria comprar a minha casa!",
+        "— Sinto muito! Ontem eu tinha muito trabalho.",
+        "— E o Moacir? — diz ela. — Ele viu os números e disse que não vai mais trabalhar aqui! Agora ele está lá em cima, e vai dizer ao chefe que ele não sabe fazer nada!"
+      ],
+      "english": [
+        "“You didn't buy it?” says Cíntia. “But what about my house? I wanted to buy my own house!”",
+        "“I'm so sorry! Yesterday I had a lot of work.”",
+        "“And Moacir?” she says. “He saw the numbers and said he isn't going to work here anymore! Now he's upstairs, and he's going to tell the boss that he doesn't know how to do anything!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to talk to Moacir.",
+          "answers": [
+            "Eu vou falar com o Moacir.",
+            "Vou falar com o Moacir."
+          ],
+          "to": "up"
+        },
+        {
+          "english": "Say that you don't want to work here anymore.",
+          "answers": [
+            "Eu não quero mais trabalhar aqui.",
+            "Não quero mais trabalhar aqui.",
+            "Eu não vou mais trabalhar aqui."
+          ],
+          "to": "end_run"
+        }
+      ]
+    },
+    {
+      "id": "early",
+      "text": [
+        "— Não comprou? — diz Moacir. — Nossa! E eu já queria dizer tudo ao chefe!",
+        "— E a minha casa? — diz Cíntia.",
+        "Ninguém está feliz agora, e eu só quero sair daqui."
+      ],
+      "english": [
+        "“You didn't?” says Moacir. “Oh, no! And I was all ready to tell the boss everything!”",
+        "“And my house?” says Cíntia.",
+        "Nobody is happy now, and I just want to get out of here."
+      ],
+      "choices": [
+        {
+          "english": "Tell them that you're going to pay it all.",
+          "answers": [
+            "Eu vou pagar tudo.",
+            "Vou pagar tudo.",
+            "Eu vou pagar tudo para vocês."
+          ],
+          "to": "pay"
+        },
+        {
+          "english": "Tell them you're sorry and that their money is here.",
+          "answers": [
+            "Sinto muito. O dinheiro de vocês está aqui.",
+            "Desculpe. O dinheiro está aqui.",
+            "Sinto muito. O dinheiro está aqui."
+          ],
+          "to": "back"
+        }
+      ]
+    },
+    {
+      "id": "early2",
+      "text": [
+        "— Não comprou? — diz Moacir. — Mas você disse que o bilhete estava em casa! E eu já queria dizer tudo ao chefe!",
+        "— E a minha casa? — diz Cíntia.",
+        "Ninguém está feliz agora, e eu só quero sair daqui."
+      ],
+      "english": [
+        "“You didn't?” says Moacir. “But you said the ticket was at home! And I was all ready to tell the boss everything!”",
+        "“And my house?” says Cíntia.",
+        "Nobody is happy now, and I just want to get out of here."
+      ],
+      "choices": [
+        {
+          "english": "Tell them that you're going to pay it all.",
+          "answers": [
+            "Eu vou pagar tudo.",
+            "Vou pagar tudo.",
+            "Eu vou pagar tudo para vocês."
+          ],
+          "to": "pay"
+        },
+        {
+          "english": "Tell them you're sorry and that their money is here.",
+          "answers": [
+            "Sinto muito. O dinheiro de vocês está aqui.",
+            "Desculpe. O dinheiro está aqui.",
+            "Sinto muito. O dinheiro está aqui."
+          ],
+          "to": "back"
+        }
+      ]
+    },
+    {
+      "id": "pay",
+      "text": [
+        "— Você? — diz Moacir. — Mas deve ser muito dinheiro, e você não tem nada!",
+        "— Não, não! — diz Cíntia. Ela olha para os números de novo. — São só três números! Não são todos!",
+        "— E três números é muito dinheiro? — diz Moacir.",
+        "— Não. Só dá para um café."
+      ],
+      "english": [
+        "“You?” says Moacir. “But it must be a lot of money, and you have nothing!”",
+        "“No, no!” says Cíntia. She looks at the numbers again. “It's only three numbers! It isn't all of them!”",
+        "“And is three numbers a lot of money?” says Moacir.",
+        "“No. It's only enough for a coffee.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that you're going to pay for the coffee.",
+          "answers": [
+            "Eu vou pagar o café.",
+            "Vou pagar o café.",
+            "Então eu vou pagar o café."
+          ],
+          "to": "end_coffee"
+        },
+        {
+          "english": "Tell Cíntia that now she's the one who has to buy the ticket.",
+          "answers": [
+            "Agora quem tem que comprar o bilhete é você.",
+            "Cíntia, agora quem tem que comprar o bilhete é você.",
+            "Agora você tem que comprar o bilhete."
+          ],
+          "to": "end_cintia"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "O dinheiro não está mais comigo, e ninguém quer falar comigo.",
+        "— Não, não! — diz Cíntia. Ela olha para os números de novo. — São só três números! Não são todos!",
+        "— E três números é muito dinheiro? — diz Moacir.",
+        "— Não. Só dá para um café."
+      ],
+      "english": [
+        "I don't have the money anymore, and nobody wants to talk to me.",
+        "“No, no!” says Cíntia. She looks at the numbers again. “It's only three numbers! It isn't all of them!”",
+        "“And is three numbers a lot of money?” says Moacir.",
+        "“No. It's only enough for a coffee.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that you're going to pay for the coffee.",
+          "answers": [
+            "Eu vou pagar o café.",
+            "Vou pagar o café.",
+            "Então eu vou pagar o café."
+          ],
+          "to": "end_coffee"
+        },
+        {
+          "english": "Tell Cíntia that now she's the one who has to buy the ticket.",
+          "answers": [
+            "Agora quem tem que comprar o bilhete é você.",
+            "Cíntia, agora quem tem que comprar o bilhete é você.",
+            "Agora você tem que comprar o bilhete."
+          ],
+          "to": "end_cintia"
+        }
+      ]
+    },
+    {
+      "id": "street",
+      "text": [
+        "Estou aqui fora. Eu disse que ia voltar com o bilhete, mas não tem bilhete nenhum! E o Moacir já está lá em cima.",
+        "O que eu vou fazer?"
+      ],
+      "english": [
+        "I'm out here. I said I'd come back with the ticket, but there isn't any ticket! And Moacir is already upstairs.",
+        "What am I going to do?"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to buy a ticket now.",
+          "answers": [
+            "Eu vou comprar um bilhete agora.",
+            "Vou comprar um bilhete agora."
+          ],
+          "to": "buy"
+        },
+        {
+          "english": "Say that you're going to go back and tell the truth.",
+          "answers": [
+            "Eu vou voltar e dizer a verdade.",
+            "Vou voltar e dizer a verdade."
+          ],
+          "to": "return"
+        },
+        {
+          "english": "Say that you're never going to go back there.",
+          "answers": [
+            "Eu nunca mais vou voltar lá.",
+            "Nunca mais vou voltar lá.",
+            "Eu não vou mais voltar."
+          ],
+          "to": "end_run"
+        }
+      ]
+    },
+    {
+      "id": "buy",
+      "text": [
+        "— Eu quero um bilhete, por favor. Com os números de ontem.",
+        "— De ontem? — diz uma mulher. — Mas o bilhete é para amanhã.",
+        "— Não tem de ontem?",
+        "— Não — diz ela. — Ninguém tem."
+      ],
+      "english": [
+        "“I'd like a ticket, please. With yesterday's numbers.”",
+        "“Yesterday's?” says a woman. “But the ticket is for tomorrow.”",
+        "“Don't you have one from yesterday?”",
+        "“No,” she says. “Nobody does.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to go back and tell the truth.",
+          "answers": [
+            "Eu vou voltar e dizer a verdade.",
+            "Vou voltar e dizer a verdade."
+          ],
+          "to": "return"
+        },
+        {
+          "english": "Say that you're never going to go back to work.",
+          "answers": [
+            "Eu nunca mais vou voltar ao trabalho.",
+            "Nunca mais vou voltar ao trabalho.",
+            "Eu nunca mais vou voltar lá."
+          ],
+          "to": "end_run"
+        }
+      ]
+    },
+    {
+      "id": "return",
+      "text": [
+        "— Finalmente! — diz Cíntia. — Onde está o bilhete?",
+        "— Não tem bilhete. Eu esqueci de comprar. Sinto muito!",
+        "— Não comprou? E a minha casa? — diz ela. — E o Moacir? Ele ainda está lá em cima, e quer falar com o chefe!"
+      ],
+      "english": [
+        "“Finally!” says Cíntia. “Where's the ticket?”",
+        "“There's no ticket. I forgot to buy it. I'm so sorry!”",
+        "“You didn't? And my house?” she says. “And Moacir? He's still upstairs, and he wants to talk to the boss!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to talk to Moacir.",
+          "answers": [
+            "Eu vou falar com o Moacir.",
+            "Vou falar com o Moacir."
+          ],
+          "to": "up"
+        },
+        {
+          "english": "Say that you don't want to work here anymore.",
+          "answers": [
+            "Eu não quero mais trabalhar aqui.",
+            "Não quero mais trabalhar aqui.",
+            "Eu não vou mais trabalhar aqui."
+          ],
+          "to": "end_run"
+        }
+      ]
+    },
+    {
+      "id": "up",
+      "text": [
+        "O Moacir está lá em cima. Só agora o chefe tem tempo para ele.",
+        "— Eu não vou mais trabalhar para o senhor! — diz Moacir. — O senhor não sabe fazer nada, e todo mundo aqui sabe disso!",
+        "— E por que você só me diz isso hoje? — diz o chefe.",
+        "— Porque o dinheiro do bolão é nosso! Agora eu não preciso mais trabalhar!",
+        "— Do bolão? Mas eu também estou no bolão! — diz o chefe. — Então eu também não vou mais trabalhar! Nunca mais quero ver vocês!",
+        "O Moacir está feliz. O chefe também está muito feliz."
+      ],
+      "english": [
+        "Moacir is upstairs. Only now does the boss have time for him.",
+        "“I'm not going to work for you anymore!” says Moacir. “You don't know how to do anything, and everybody here knows it!”",
+        "“And why are you only telling me this today?” says the boss.",
+        "“Because the pool money is ours! Now I don't need to work anymore!”",
+        "“The pool? But I'm in the pool too!” says the boss. “Then I'm not going to work anymore either! I never want to see you people again!”",
+        "Moacir is happy. The boss is very happy too."
+      ],
+      "choices": [
+        {
+          "english": "Tell them that you forgot to buy the ticket.",
+          "answers": [
+            "Eu esqueci de comprar o bilhete.",
+            "Esqueci de comprar o bilhete."
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell them only that you're going home.",
+          "answers": [
+            "Eu vou para casa.",
+            "Vou para casa.",
+            "Eu tenho que ir para casa."
+          ],
+          "to": "end_both"
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "Então a Cíntia também vem aqui. Ela olha para os números de novo.",
+        "— Não, não! São só três números! Não são todos! Só dá para um café!",
+        "Ninguém diz nada. O Moacir olha para o chefe, e o chefe olha para o Moacir.",
+        "— Então... eu ainda trabalho aqui? — diz Moacir.",
+        "— Eu não sei — diz o chefe. — Eu ainda sou o chefe?",
+        "E agora os dois querem me ouvir."
+      ],
+      "english": [
+        "Then Cíntia comes here too. She looks at the numbers again.",
+        "“No, no! It's only three numbers! It isn't all of them! It's only enough for a coffee!”",
+        "Nobody says anything. Moacir looks at the boss, and the boss looks at Moacir.",
+        "“So... do I still work here?” says Moacir.",
+        "“I don't know,” says the boss. “Am I still the boss?”",
+        "And now they both want to hear from me."
+      ],
+      "choices": [
+        {
+          "english": "Tell them that nobody needs to know what happened here.",
+          "answers": [
+            "Ninguém precisa saber o que aconteceu aqui.",
+            "Ninguém precisa saber disso."
+          ],
+          "to": "end_quiet"
+        },
+        {
+          "english": "Tell the boss that Moacir told the truth about him.",
+          "answers": [
+            "O Moacir disse a verdade sobre o senhor.",
+            "Chefe, o Moacir disse a verdade sobre o senhor."
+          ],
+          "to": "end_talk"
+        }
+      ]
+    },
+    {
+      "id": "end_coffee",
+      "text": [
+        "É muito café! Agora eu não tenho mais dinheiro.",
+        "— É um bom café — diz Cíntia. — Mas não é a minha casa.",
+        "Então o chefe vem ver o que aconteceu.",
+        "— O que é isso? Ninguém vai trabalhar hoje?",
+        "— Chefe, eu queria dizer uma coisa ao senhor — diz Moacir.",
+        "— O quê? — diz o chefe.",
+        "Mas agora o Moacir ainda precisa do trabalho.",
+        "— Não é nada — diz Moacir. — O senhor quer um café?"
+      ],
+      "english": [
+        "It's a lot of coffee! Now I don't have any more money.",
+        "“It's good coffee,” says Cíntia. “But it isn't my house.”",
+        "Then the boss comes to see what happened.",
+        "“What's this? Isn't anybody going to work today?”",
+        "“Boss, I wanted to tell you something,” says Moacir.",
+        "“What?” says the boss.",
+        "But now Moacir still needs the job.",
+        "“It's nothing,” says Moacir. “Do you want a coffee?”"
+      ]
+    },
+    {
+      "id": "end_cintia",
+      "text": [
+        "— Eu? Claro! — diz Cíntia. — Você não vai comprar nunca mais!",
+        "Agora é assim: a Cíntia tem que comprar o bilhete, e eu só tenho que pagar, como todo mundo.",
+        "E ela sempre vem me dizer:",
+        "— O bilhete está aqui comigo, viu? Não precisa se preocupar!"
+      ],
+      "english": [
+        "“Me? Of course!” says Cíntia. “You're never buying it again!”",
+        "Now it's like this: Cíntia has to buy the ticket, and I only have to pay, like everybody else.",
+        "And she always comes to tell me:",
+        "“I have the ticket here with me, OK? No need to worry!”"
+      ]
+    },
+    {
+      "id": "end_run",
+      "text": [
+        "Agora eu estou em casa, e não vou voltar para o trabalho.",
+        "A Cíntia quer falar comigo. O Moacir quer falar comigo. Até o chefe quer falar comigo. Mas eu não quero falar com ninguém.",
+        "E o dinheiro do bolão ainda está comigo. Todo mundo deve achar que eu só queria o dinheiro!",
+        "Agora eu vou ter que encontrar outro trabalho."
+      ],
+      "english": [
+        "Now I'm at home, and I'm not going back to work.",
+        "Cíntia wants to talk to me. Moacir wants to talk to me. Even the boss wants to talk to me. But I don't want to talk to anybody.",
+        "And I still have the pool money. Everybody must think that I only wanted the money!",
+        "Now I'm going to have to find another job."
+      ]
+    },
+    {
+      "id": "end_both",
+      "text": [
+        "Lá em cima, o Moacir ainda está muito feliz, e o chefe também. Mas a Cíntia vai dizer a verdade a eles: não tem bilhete.",
+        "E eu? Eu não quero ver isso. Não vou mais voltar para o trabalho.",
+        "O Moacir não quer mais ver o chefe, o chefe não quer mais ver o Moacir, e eu não quero mais ver ninguém. E tudo isso por causa de um bilhete!"
+      ],
+      "english": [
+        "Upstairs, Moacir is still very happy, and so is the boss. But Cíntia is going to tell them the truth: there's no ticket.",
+        "And me? I don't want to see that. I'm not going back to work anymore.",
+        "Moacir doesn't want to see the boss anymore, the boss doesn't want to see Moacir anymore, and I don't want to see anybody anymore. And all of this because of a ticket!"
+      ]
+    },
+    {
+      "id": "end_quiet",
+      "text": [
+        "— Saber o quê? — diz Moacir.",
+        "— Nada — diz o chefe. — Vamos trabalhar.",
+        "E é só isso. O chefe ainda é o chefe, e o Moacir ainda está aqui.",
+        "Mas agora os dois sempre têm algo bom para dizer.",
+        "— Tudo bem, Moacir?",
+        "— Tudo bem, chefe! E o senhor?",
+        "E eu não vou dizer a ninguém o que aconteceu."
+      ],
+      "english": [
+        "“Know what?” says Moacir.",
+        "“Nothing,” says the boss. “Let's get to work.”",
+        "And that's all. The boss is still the boss, and Moacir is still here.",
+        "But now the two of them always have something nice to say.",
+        "“How's it going, Moacir?”",
+        "“Good, boss! And you?”",
+        "And I'm not going to tell anyone what happened."
+      ]
+    },
+    {
+      "id": "end_talk",
+      "text": [
+        "— Então eu não sei fazer nada? — diz o chefe.",
+        "— Quase nada — diz Moacir.",
+        "O chefe quer saber mais.",
+        "— O que eu não sei fazer?",
+        "Os dois querem falar sobre isso. À noite, eles ainda estão lá em cima.",
+        "Agora ele é um chefe um pouco melhor, e o Moacir ainda está aqui com a gente.",
+        "E o bilhete? Agora quem tem que comprar é a Cíntia."
+      ],
+      "english": [
+        "“So I don't know how to do anything?” says the boss.",
+        "“Almost nothing,” says Moacir.",
+        "The boss wants to know more.",
+        "“What don't I know how to do?”",
+        "The two of them want to talk about this. That night, they're still upstairs.",
+        "Now he's a slightly better boss, and Moacir is still here with us.",
+        "And the ticket? Now the one who has to buy it is Cíntia."
+      ]
+    }
+  ]
+}

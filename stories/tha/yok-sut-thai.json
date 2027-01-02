@@ -1,0 +1,521 @@
+{
+  "language": "tha",
+  "grams": 1250,
+  "choice_grams": 1000,
+  "title": "ยกสุดท้าย",
+  "title_english": "The Last Round",
+  "genre": "sport",
+  "names": [
+    "เพชรดำ",
+    "สิงห์"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "มวย",
+        "นักมวย",
+        "ค่ายมวย",
+        "ค่าย"
+      ],
+      "english": "Thai boxing (นักมวย: boxer; ค่ายมวย or ค่าย: boxing gym)"
+    },
+    {
+      "forms": [
+        "ต่อย"
+      ],
+      "english": "to punch, to box"
+    },
+    {
+      "forms": [
+        "ยกสุดท้าย",
+        "ยกแรก",
+        "ยกที่สอง"
+      ],
+      "english": "the last round (ยก: a round of a boxing match)"
+    },
+    {
+      "forms": [
+        "งานวัด"
+      ],
+      "english": "temple fair"
+    },
+    {
+      "forms": [
+        "แทง"
+      ],
+      "english": "to bet on (also “to stab”)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "คืนนี้ที่งานวัดมีมวย ผมชื่อเพชรดำ เป็นนักมวยมาตั้งแต่เด็ก คืนนี้ผมจะต่อยเป็นคืนสุดท้าย แล้วก็จะเลิก",
+        "ผมต้องสู้กับสิงห์ เขาเด็กกว่าผม แล้วก็เก่งมาก",
+        "ครูเลี้ยงผมมาในค่ายมวยของครู แล้วครูก็สอนเด็กๆ แถวนี้ด้วย แต่ตอนนี้ครูไม่มีเงินแล้ว คงต้องขายค่าย",
+        "ก่อนผมจะขึ้นไปต่อย ผู้ชายคนหนึ่งเข้ามาหาผม เขาเปิดกระเป๋า ในนั้นมีเงินเยอะมาก “ถ้าคุณยอมแพ้สิงห์ในยกสุดท้าย เงินนี้เป็นของคุณ”"
+      ],
+      "english": [
+        "There's Thai boxing at the temple fair tonight. My name is Phetdam, and I've been a boxer since I was a child. Tonight I'm going to box for the last time, and then I'm quitting.",
+        "I have to fight Sing. He's younger than me, and he's very good.",
+        "My trainer brought me up in his gym, and he teaches the kids around here too. But he has no money now. He'll probably have to sell the gym.",
+        "Before I go up to fight, a man comes in to see me. He opens a bag. There's a lot of money in it. “If you let Sing beat you in the last round, this money is yours.”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes: you'll take the money.",
+          "answers": [
+            "ตกลงครับ ผมเอา",
+            "ได้ครับ ผมเอาเงิน",
+            "ตกลงครับ ผมรับเงิน"
+          ],
+          "to": "took"
+        },
+        {
+          "english": "Say no: you don't want the money.",
+          "answers": [
+            "ผมไม่เอาครับ",
+            "ไม่เอาครับ",
+            "ผมไม่เอาเงินครับ"
+          ],
+          "to": "refuse"
+        },
+        {
+          "english": "Ask him why he wants you to lose.",
+          "answers": [
+            "ทำไมอยากให้ผมแพ้ครับ",
+            "ทำไมคุณอยากให้ผมแพ้ครับ",
+            "ทำไมถึงอยากให้ผมแพ้ครับ"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“ใครๆ ก็คิดว่าคุณจะชนะ แต่ผมแทงสิงห์ไว้ ถ้าสิงห์ชนะจริงๆ ผมจะได้เงินมากกว่านี้อีก”",
+        "“แล้วสิงห์รู้ไหมครับ”",
+        "“ไม่รู้ แล้วก็อย่าไปบอกเขานะ ผมได้ยินว่าครูของคุณไม่มีเงิน คุณเอาเงินนี้ไปช่วยครูสิ ครูจะได้ไม่ต้องขายค่าย”"
+      ],
+      "english": [
+        "“Everyone thinks you're going to win. But I've bet my money on Sing. If Sing really does win, I'll get even more than this.”",
+        "“Does Sing know?”",
+        "“No, and don't go and tell him. I hear your trainer has no money. Use this to help him. Then he won't have to sell the gym.”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes: you'll take the money.",
+          "answers": [
+            "ตกลงครับ ผมเอา",
+            "ได้ครับ ผมเอาเงิน",
+            "ตกลงครับ ผมรับเงิน"
+          ],
+          "to": "took"
+        },
+        {
+          "english": "Say no: you don't want the money.",
+          "answers": [
+            "ผมไม่เอาครับ",
+            "ไม่เอาครับ",
+            "ผมไม่เอาเงินครับ"
+          ],
+          "to": "refuse"
+        }
+      ]
+    },
+    {
+      "id": "refuse",
+      "text": [
+        "“คืนนี้คุณอาจจะแพ้เองก็ได้นะ” เขาเก็บเงิน “แล้วคุณก็จะไม่ได้อะไรเลย”",
+        "เขาออกไปแล้ว ครูก็เข้ามา “ผู้ชายคนนั้นมาทำไม”"
+      ],
+      "english": [
+        "“You might lose tonight anyway, you know.” He puts the money away. “And then you'll get nothing at all.”",
+        "He goes out, and my trainer comes in. “What was that man here for?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: he wanted to pay you to lose.",
+          "answers": [
+            "เขาจะให้เงินผม ถ้าผมแพ้ครับ",
+            "ถ้าผมแพ้ เขาจะให้เงินผมครับ",
+            "เขาเอาเงินมาให้ผม อยากให้ผมแพ้ครับ"
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Tell him it was nothing.",
+          "answers": [
+            "ไม่มีอะไรครับ",
+            "ไม่มีอะไรครับครู",
+            "ไม่มีอะไรหรอกครับ"
+          ],
+          "to": "ring"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "“แล้วเพชรดำไม่เอาเหรอ”",
+        "“ไม่เอาครับ แต่ครูต้องขายค่าย ผมขอโทษครับ”",
+        "“ขอโทษทำไม ถ้าเพชรดำแพ้เพราะเงิน ครูจะเสียใจมากกว่าขายค่ายอีก”"
+      ],
+      "english": [
+        "“And you didn't take it?”",
+        "“No. But you have to sell the gym. I'm sorry.”",
+        "“What are you sorry for? If you lost for money, I'd be sadder than I am about selling the gym.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you're going to win tonight.",
+          "answers": [
+            "คืนนี้ผมจะชนะครับ",
+            "ผมจะชนะครับครู",
+            "ผมจะชนะให้ครูดูครับ"
+          ],
+          "to": "ring"
+        },
+        {
+          "english": "Ask him what he'll do without the gym.",
+          "answers": [
+            "ถ้าไม่มีค่าย ครูจะทำอะไรครับ",
+            "ไม่มีค่ายแล้ว ครูจะทำอะไรครับ",
+            "ขายค่ายแล้ว ครูจะทำอะไรครับ"
+          ],
+          "to": "gym"
+        }
+      ]
+    },
+    {
+      "id": "gym",
+      "text": [
+        "“ก็คงนอน” ครูหัวเราะ “แต่ครูคงคิดถึงเด็กๆ เด็กๆ ไม่มีเงิน ครูก็เลยไม่เคยเอาเงินเด็กเลย ถ้าไม่มีค่าย ใครจะสอน”"
+      ],
+      "english": [
+        "“Sleep, I suppose,” he laughs. “But I'll miss the kids. They have no money. So I've never taken any money from them. Without the gym, who'll teach them?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you two will teach them together.",
+          "answers": [
+            "เราสอนด้วยกันนะครับ",
+            "ผมกับครูจะสอนด้วยกันครับ",
+            "เราจะสอนเด็กๆ ด้วยกันครับ"
+          ],
+          "to": "ring"
+        },
+        {
+          "english": "Tell him you're going to win tonight.",
+          "answers": [
+            "คืนนี้ผมจะชนะครับ",
+            "ผมจะชนะครับครู",
+            "ผมจะชนะให้ครูดูครับ"
+          ],
+          "to": "ring"
+        }
+      ]
+    },
+    {
+      "id": "took",
+      "text": [
+        "ผู้ชายคนนั้นเอากระเป๋าให้ผม แล้วก็ออกไป ถ้าผมเอาเงินนี้ให้ครู ครูก็จะไม่ต้องขายค่าย",
+        "ครูเข้ามา “พร้อมหรือยังเพชรดำ” แล้วครูก็เห็นกระเป๋า “นั่นกระเป๋าใคร”"
+      ],
+      "english": [
+        "The man gives me the bag and goes out. If I give this money to my trainer, he won't have to sell the gym.",
+        "My trainer comes in. “Are you ready, Phetdam?” Then he sees the bag. “Whose bag is that?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: someone is paying you to lose.",
+          "answers": [
+            "มีคนให้เงินผม เขาจะให้ผมแพ้ครับ",
+            "มีคนให้เงินผม เขาอยากให้ผมแพ้ครับ",
+            "ถ้าผมแพ้ ผมจะได้เงินนี้ครับ"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Lie: say it's your bag.",
+          "answers": [
+            "กระเป๋าผมครับ",
+            "กระเป๋าของผมครับ",
+            "ของผมเองครับ"
+          ],
+          "to": "ring_b"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "“แล้วเพชรดำรับมาทำไม”",
+        "“ผมอยากช่วยครูครับ ครูจะได้ไม่ต้องขายค่าย”",
+        "“ค่ายน่ะ ขายก็ได้” ครูบอก “แต่ถ้าเพชรดำแพ้เพราะเงิน ครูจะเสียใจมาก ครูไม่เอาเงินนี้หรอก”"
+      ],
+      "english": [
+        "“And why did you take it?”",
+        "“I want to help you. Then you won't have to sell the gym.”",
+        "“The gym? I don't mind selling it,” he says. “But if you lose for money, I'll be very sad. I won't take this money.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you'll give the money back.",
+          "answers": [
+            "ผมจะคืนเงินครับ",
+            "ผมจะเอาเงินไปคืนครับ",
+            "งั้นผมจะคืนเงินเขาครับ"
+          ],
+          "to": "returned"
+        },
+        {
+          "english": "Tell him you're still going to lose.",
+          "answers": [
+            "แต่ผมก็จะแพ้ครับ",
+            "ผมจะแพ้ครับครู",
+            "ขอโทษครับ ผมจะแพ้"
+          ],
+          "to": "ring_c"
+        }
+      ]
+    },
+    {
+      "id": "returned",
+      "text": [
+        "ผมเอากระเป๋าไปคืนผู้ชายคนนั้น เขาโกรธมาก “คืนนี้คุณอาจจะแพ้เองก็ได้นะ แล้วคุณก็จะไม่ได้อะไรเลย”",
+        "ผมเดินกลับมาหาครู ครูยิ้มใหญ่เลย “แบบนี้สิ นักมวยของครู”"
+      ],
+      "english": [
+        "I take the bag back to the man. He's very angry. “You might lose tonight anyway, you know. And then you'll get nothing at all.”",
+        "I walk back to my trainer. He has a big smile on his face. “Now that's my boxer.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you're going to win tonight.",
+          "answers": [
+            "คืนนี้ผมจะชนะครับ",
+            "ผมจะชนะครับครู",
+            "ผมจะชนะให้ครูดูครับ"
+          ],
+          "to": "ring"
+        },
+        {
+          "english": "Ask him what he'll do without the gym.",
+          "answers": [
+            "ถ้าไม่มีค่าย ครูจะทำอะไรครับ",
+            "ไม่มีค่ายแล้ว ครูจะทำอะไรครับ",
+            "ขายค่ายแล้ว ครูจะทำอะไรครับ"
+          ],
+          "to": "gym"
+        }
+      ]
+    },
+    {
+      "id": "ring",
+      "text": [
+        "ได้เวลาแล้ว ผมขึ้นไปต่อยกับสิงห์ ยกแรกสิงห์เร็วกว่าผมมาก ยกที่สองผมเริ่มสู้ได้ แต่ผมโดนต่อยที่ตา",
+        "ก่อนยกสุดท้าย ครูดูตาผม “ตาแย่แล้วนะ มองเห็นไหม”",
+        "“เห็นนิดหน่อยครับ”",
+        "“สิงห์เหนื่อยมากแล้ว เพชรดำอาจจะชนะก็ได้ แต่ถ้าโดนที่ตาอีก ตาอาจจะเสียไปเลยนะ จะหยุดก็ได้ ครูไม่โกรธ”"
+      ],
+      "english": [
+        "It's time. I go up to fight Sing. In the first round Sing is much faster than me. In the second round I start to do better, but I get punched in the eye.",
+        "Before the last round, my trainer looks at my eye. “That eye looks bad. Can you see?”",
+        "“A little.”",
+        "“Sing's very tired now. You might win. But if you get hit in that eye again, you could lose it. You can stop if you want. I won't be angry.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you'll keep fighting.",
+          "answers": [
+            "ผมจะสู้ต่อครับ",
+            "ผมสู้ต่อครับ",
+            "ผมไม่หยุดครับ"
+          ],
+          "to": "end_win"
+        },
+        {
+          "english": "Tell him you'll stop.",
+          "answers": [
+            "ผมหยุดครับ",
+            "ผมจะหยุดครับ",
+            "พอแล้วครับ ผมหยุดดีกว่า"
+          ],
+          "to": "end_stop"
+        }
+      ]
+    },
+    {
+      "id": "ring_b",
+      "text": [
+        "ได้เวลาแล้ว ผมขึ้นไปต่อยกับสิงห์ ยกแรกสิงห์เร็วกว่าผมมาก แต่ยกที่สองเขาเริ่มเหนื่อย",
+        "ตอนนี้ยกสุดท้ายแล้ว สิงห์เหนื่อยจนจะยืนไม่ได้อยู่แล้ว ผมรู้ว่าผมชนะได้",
+        "“ใกล้แล้วเพชรดำ! ใกล้ชนะแล้ว!” ครูบอก ครูไม่รู้เรื่องเงิน ส่วนผู้ชายคนนั้นก็กำลังมองผมอยู่"
+      ],
+      "english": [
+        "It's time. I go up to fight Sing. In the first round Sing is much faster than me. But in the second round he starts to get tired.",
+        "Now it's the last round. Sing is so tired that he can hardly stand. I know I can win.",
+        "“Nearly there, Phetdam! You've nearly won!” my trainer tells me. He doesn't know about the money. And that man is watching me too."
+      ],
+      "choices": [
+        {
+          "english": "Let Sing win.",
+          "answers": [
+            "ให้สิงห์ชนะ",
+            "ผมจะให้สิงห์ชนะ",
+            "ผมจะแพ้ให้สิงห์"
+          ],
+          "to": "lost"
+        },
+        {
+          "english": "Win the fight.",
+          "answers": [
+            "ผมจะชนะ",
+            "ผมจะเอาชนะสิงห์",
+            "สู้ต่อให้ชนะ"
+          ],
+          "to": "end_back"
+        }
+      ]
+    },
+    {
+      "id": "ring_c",
+      "text": [
+        "“งั้นครูไม่ดูนะ” ครูบอก แล้วครูก็ไปนั่งรอในรถ แต่ผมคิดว่าถ้าครูเห็นเงินทั้งหมด ครูก็คงจะรับ",
+        "ผมขึ้นไปต่อยกับสิงห์โดยไม่มีครู ยกแรกสิงห์เร็วกว่าผมมาก แต่ยกที่สองเขาเริ่มเหนื่อย",
+        "ตอนนี้ยกสุดท้ายแล้ว สิงห์เหนื่อยจนจะยืนไม่ได้อยู่แล้ว ผมรู้ว่าผมชนะได้ แต่ผู้ชายคนนั้นกำลังมองผมอยู่"
+      ],
+      "english": [
+        "“Then I'm not watching,” says my trainer, and he goes to sit and wait in the car. But I think that when he sees all the money, he'll take it.",
+        "I go up to fight Sing without my trainer. In the first round Sing is much faster than me. But in the second round he starts to get tired.",
+        "Now it's the last round. Sing is so tired that he can hardly stand. I know I can win. But that man is watching me."
+      ],
+      "choices": [
+        {
+          "english": "Let Sing win.",
+          "answers": [
+            "ให้สิงห์ชนะ",
+            "ผมจะให้สิงห์ชนะ",
+            "ผมจะแพ้ให้สิงห์"
+          ],
+          "to": "end_truth"
+        },
+        {
+          "english": "Win the fight.",
+          "answers": [
+            "ผมจะชนะ",
+            "ผมจะเอาชนะสิงห์",
+            "สู้ต่อให้ชนะ"
+          ],
+          "to": "end_back"
+        }
+      ]
+    },
+    {
+      "id": "lost",
+      "text": [
+        "สิงห์ต่อยผม ผมก็ลงไปนอน ผมยังสู้ได้ แต่ผมไม่สู้ สิงห์ชนะแล้ว",
+        "ครูรีบวิ่งมาหาผม “เจ็บไหม ไม่เป็นไรนะ เพชรดำสู้ได้ดีมากแล้ว”",
+        "ตอนนี้เงินในกระเป๋าเป็นของผมแล้ว ผมอยากเอาให้ครู แต่ครูต้องถามแน่ๆ ว่าเงินมาจากไหน"
+      ],
+      "english": [
+        "Sing punches me, and I lie down. I could still fight, but I don't. Sing has won.",
+        "My trainer comes running to me. “Are you hurt? It's all right. You fought very well.”",
+        "Now the money in the bag is mine. I want to give it to my trainer. But he's sure to ask where it came from."
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: you lost for this money.",
+          "answers": [
+            "ผมแพ้เพราะเงินนี้ครับ",
+            "ผมแพ้เพราะอยากได้เงินนี้ครับ",
+            "มีคนให้เงินผม ผมก็เลยแพ้ครับ"
+          ],
+          "to": "end_truth"
+        },
+        {
+          "english": "Lie: say you saved this money for him.",
+          "answers": [
+            "ผมเก็บเงินนี้ไว้ให้ครูครับ",
+            "เงินนี้ผมเก็บไว้ให้ครูครับ",
+            "ผมเก็บเงินไว้ให้ครูครับ"
+          ],
+          "to": "end_lie"
+        }
+      ]
+    },
+    {
+      "id": "end_win",
+      "text": [
+        "ยกสุดท้ายผมโดนที่ตาอีก แต่ผมไม่หยุด ตอนที่สิงห์เข้ามา ผมก็ต่อยก่อน เขาลงไปนอน แล้วก็สู้ต่อไม่ได้ ผมชนะ!",
+        "ครูต้องขายค่าย แต่เด็กๆ ยังมาหาครูที่บ้านทุกวัน เพราะเด็กๆ อยากเก่งเหมือนผม",
+        "ตาที่โดนต่อยมองไม่ค่อยเห็นแล้ว แต่ผมยังช่วยครูสอนเด็กได้ แล้วผมก็ไม่เคยเสียใจเลยที่สู้ต่อ"
+      ],
+      "english": [
+        "In the last round I get hit in the eye again, but I don't stop. When Sing comes in, I punch first. He goes down, and can't go on. I've won!",
+        "My trainer has to sell the gym. But the kids still come to him at home every day, because they want to be as good as me.",
+        "The eye that got hit doesn't see very well any more. But I can still help him teach the kids. And I've never been sorry that I kept fighting."
+      ]
+    },
+    {
+      "id": "end_stop",
+      "text": [
+        "ครูไปบอกว่าผมไม่สู้ต่อแล้ว สิงห์ก็เลยชนะ เขาเดินมาหาผม “พี่ครับ ถ้าพี่สู้ต่อ ผมคงแพ้”",
+        "ครูพาผมไปหาหมอ หมอบอกว่า “ดีนะที่หยุด” ไม่นานตาผมก็หาย",
+        "ครูขายค่ายไปแล้ว แต่เรายังสอนเด็กๆ อยู่ที่บ้านครู เวลามีงานวัด เราก็พาเด็กๆ ไปดูสิงห์ต่อย ผมมองเห็นทุกอย่างเลย"
+      ],
+      "english": [
+        "My trainer goes and tells them I'm not going on, so Sing wins. He walks over to me. “If you'd kept fighting, I think I'd have lost.”",
+        "My trainer takes me to a doctor. “It's a good thing you stopped,” the doctor says. Before long my eye is better.",
+        "My trainer has sold the gym, but we still teach the kids at his house. When there's a temple fair, we take them to watch Sing box. I can see everything."
+      ]
+    },
+    {
+      "id": "end_lie",
+      "text": [
+        "“เพชรดำเก็บเงินไว้ให้ครูเยอะขนาดนี้เลยเหรอ” ครูจับมือผมไว้นานมาก",
+        "ครูไม่ต้องขายค่ายแล้ว ทุกวันครูเล่าเรื่องผมให้เด็กๆ ฟัง “เพชรดำสู้จนถึงยกสุดท้าย เขาไม่เคยโกหกครูเลยนะ”",
+        "ผมไม่ค่อยไปที่ค่ายแล้ว ผมไม่อยากได้ยินเรื่องนั้น"
+      ],
+      "english": [
+        "“You saved up this much for me?” My trainer holds my hand for a very long time.",
+        "He doesn't have to sell the gym now. Every day he tells the kids about me. “Phetdam fought to the last round. And he's never lied to me.”",
+        "I don't go to the gym much any more. I don't want to hear that story."
+      ]
+    },
+    {
+      "id": "end_truth",
+      "text": [
+        "ผมเอากระเป๋าให้ครู “ผมแพ้แล้ว เงินนี้เป็นของเราแล้วครับ ครูไม่ต้องขายค่ายแล้วนะครับ”",
+        "ครูเสียใจมาก “เพชรดำแพ้เพราะเงิน ครูไม่เอาหรอก เอาไปคืนเขาเถอะ” แล้วครูก็ขับรถกลับไปคนเดียว",
+        "ผมคืนเงินให้ผู้ชายคนนั้น แล้วครูก็ขายค่าย ครูไม่คุยกับผมอยู่นานมาก",
+        "แล้ววันหนึ่งครูก็โทรมา “พรุ่งนี้ครูย้ายบ้าน มาช่วยหน่อย” ผมไปถึงก่อนครูตื่นอีก"
+      ],
+      "english": [
+        "I give my trainer the bag. “I've lost, so this money is ours now. You don't have to sell the gym.”",
+        "He's very sad. “You lost for money. I won't take it. Give it back to him.” And he drives home alone.",
+        "I give the money back to the man, and my trainer sells the gym. For a very long time he doesn't speak to me.",
+        "Then one day he calls. “I'm moving house tomorrow. Come and help me.” I get there before he's even awake."
+      ]
+    },
+    {
+      "id": "end_back",
+      "text": [
+        "ผมต่อยสิงห์ เขาลงไปนอน แล้วก็สู้ต่อไม่ได้ ผมชนะ!",
+        "คนเรียกชื่อผมกันใหญ่ ครูรีบวิ่งมาหาผม ผู้ชายคนนั้นก็มาด้วย เขาโกรธมาก “คุณรับเงินผมไปแล้ว คุณต้องแพ้สิ!”",
+        "ผมคืนกระเป๋าให้ผู้ชายคนนั้น แล้วก็บอกครูว่า “ขอโทษที่ผมรับเงินเขามาครับ ผมอยากช่วยครู แต่ผมก็อยากชนะ”",
+        "“อย่ารับเงินแบบนี้อีกนะ”",
+        "“ไม่มีอีกแล้วครับ ผมเลิกต่อยแล้ว” ครูหัวเราะ แล้วเราก็กลับไปเก็บของที่ค่ายด้วยกัน"
+      ],
+      "english": [
+        "I punch Sing. He goes down, and can't go on. I've won!",
+        "Everyone is calling out my name. My trainer comes running to me. That man comes too. He's very angry. “You took my money! You were supposed to lose!”",
+        "I give the man back his bag, and I tell my trainer, “I'm sorry I took his money. I wanted to help you. But I wanted to win too.”",
+        "“Don't you ever take money like that again.”",
+        "“There won't be any more. I've quit boxing.” He laughs, and we go back to the gym together to pack up."
+      ]
+    }
+  ]
+}

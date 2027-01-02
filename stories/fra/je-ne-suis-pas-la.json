@@ -1,0 +1,335 @@
+{
+  "language": "fra",
+  "grams": 100,
+  "choice_grams": 100,
+  "title": "Je suis pas là !",
+  "title_english": "I'm Not Here!",
+  "genre": "everyday",
+  "names": [
+    "Manon",
+    "Léo",
+    "Félix"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "joue",
+        "jouer"
+      ],
+      "english": "plays (jouer: to play)"
+    },
+    {
+      "forms": [
+        "cache"
+      ],
+      "english": "hides (cache-cache: hide-and-seek)"
+    },
+    {
+      "forms": [
+        "lit"
+      ],
+      "english": "bed"
+    },
+    {
+      "forms": [
+        "chat"
+      ],
+      "english": "cat"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Avec Manon, on joue à cache-cache.",
+        "Léo est là aussi, mais il ne joue pas.",
+        "Il y a quelque chose dans le lit. C'est Manon !"
+      ],
+      "english": [
+        "Manon and I are playing hide-and-seek.",
+        "Léo is here too, but he isn't playing.",
+        "There's something in the bed. It's Manon!"
+      ],
+      "choices": [
+        {
+          "english": "Ask who is in the bed.",
+          "answers": [
+            "Qui est dans le lit ?"
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Say that Manon isn't here.",
+          "answers": [
+            "Manon est pas là.",
+            "Manon est pas ici."
+          ],
+          "to": "nothere"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "— C'est pas Manon ! C'est Félix !",
+        "Félix, c'est le chat."
+      ],
+      "english": [
+        "“It isn't Manon! It's Félix!”",
+        "Félix is the cat."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she isn't a cat.",
+          "answers": [
+            "Tu es pas un chat.",
+            "Mais tu es pas un chat !"
+          ],
+          "to": "cat"
+        },
+        {
+          "english": "Ask Félix if Manon is there.",
+          "answers": [
+            "Félix, est-ce que Manon est là ?",
+            "Est-ce que Manon est là, Félix ?",
+            "Félix, Manon est là ?"
+          ],
+          "to": "askcat"
+        }
+      ]
+    },
+    {
+      "id": "nothere",
+      "text": [
+        "— C'est ça ! Je suis pas là !"
+      ],
+      "english": [
+        "“That's right! I'm not here!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask who said that.",
+          "answers": [
+            "Qui a dit ça ?",
+            "Mais qui a dit ça ?"
+          ],
+          "to": "catsaid"
+        },
+        {
+          "english": "Tell her that now you're going to hide.",
+          "answers": [
+            "Maintenant, je me cache.",
+            "Je me cache maintenant."
+          ],
+          "to": "swap"
+        }
+      ]
+    },
+    {
+      "id": "catsaid",
+      "text": [
+        "— C'est Félix, le chat !"
+      ],
+      "english": [
+        "“It's Félix, the cat!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Félix if Manon is there.",
+          "answers": [
+            "Félix, est-ce que Manon est là ?",
+            "Est-ce que Manon est là, Félix ?",
+            "Félix, Manon est là ?"
+          ],
+          "to": "askcat"
+        },
+        {
+          "english": "Tell her that the cat is here.",
+          "answers": [
+            "Le chat est ici.",
+            "Mais le chat est ici !",
+            "Félix est ici."
+          ],
+          "to": "realcat"
+        }
+      ]
+    },
+    {
+      "id": "cat",
+      "text": [
+        "— Si ! Je suis un chat ! Je suis Félix !"
+      ],
+      "english": [
+        "“Yes I am! I'm a cat! I'm Félix!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask the cat what it wants.",
+          "answers": [
+            "Qu'est-ce que tu veux ?",
+            "Qu'est-ce que tu veux, Félix ?"
+          ],
+          "to": "want"
+        },
+        {
+          "english": "Tell her that the cat is here.",
+          "answers": [
+            "Le chat est ici.",
+            "Mais le chat est ici !",
+            "Félix est ici."
+          ],
+          "to": "realcat"
+        }
+      ]
+    },
+    {
+      "id": "askcat",
+      "text": [
+        "— Manon est pas là ! Elle est avec Léo !"
+      ],
+      "english": [
+        "“Manon isn't here! She's with Léo!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Léo if Manon is there.",
+          "answers": [
+            "Léo, est-ce que Manon est là ?",
+            "Est-ce que Manon est là, Léo ?",
+            "Léo, Manon est là ?"
+          ],
+          "to": "jules"
+        },
+        {
+          "english": "Say that you're going into the bed too.",
+          "answers": [
+            "Je vais dans le lit aussi.",
+            "Je vais aussi dans le lit."
+          ],
+          "to": "together"
+        }
+      ]
+    },
+    {
+      "id": "want",
+      "text": [
+        "— Je veux jouer ! Je veux jouer à cache-cache !"
+      ],
+      "english": [
+        "“I want to play! I want to play hide-and-seek!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that now you're going to hide.",
+          "answers": [
+            "Maintenant, je me cache.",
+            "Je me cache maintenant."
+          ],
+          "to": "swap"
+        },
+        {
+          "english": "Say that you're going into the bed too.",
+          "answers": [
+            "Je vais dans le lit aussi.",
+            "Je vais aussi dans le lit."
+          ],
+          "to": "together"
+        }
+      ]
+    },
+    {
+      "id": "swap",
+      "text": [
+        "Maintenant, je suis dans le lit. Manon est là, mais pas dans le lit.",
+        "— Qui est dans le lit ?"
+      ],
+      "english": [
+        "Now I'm in the bed. Manon is here, but not in the bed.",
+        "“Who's in the bed?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're here.",
+          "answers": [
+            "Je suis là !",
+            "Je suis ici !"
+          ],
+          "to": "found"
+        },
+        {
+          "english": "Tell her that you're not here.",
+          "answers": [
+            "Je suis pas là !",
+            "Je suis pas ici !"
+          ],
+          "to": "denied"
+        }
+      ]
+    },
+    {
+      "id": "found",
+      "text": [
+        "— Tu es là ! Et maintenant, je me cache !",
+        "— Pas dans le lit, Manon !"
+      ],
+      "english": [
+        "“There you are! And now I'm hiding!”",
+        "“Not in the bed, Manon!”"
+      ]
+    },
+    {
+      "id": "denied",
+      "text": [
+        "— Tu es pas là ? Mais qui a dit ça ?",
+        "— C'est Léo.",
+        "— Mais Léo est ici ! Et tu es dans le lit !"
+      ],
+      "english": [
+        "“You're not here? But who said that?”",
+        "“It's Léo.”",
+        "“But Léo is over here! And you're in the bed!”"
+      ]
+    },
+    {
+      "id": "realcat",
+      "text": [
+        "Félix est avec Léo.",
+        "— Si le chat est ici, qui est dans le lit ?",
+        "— C'est Manon ! Je suis là !"
+      ],
+      "english": [
+        "Félix is with Léo.",
+        "“If the cat is here, who's in the bed?”",
+        "“It's Manon! I'm here!”"
+      ]
+    },
+    {
+      "id": "jules",
+      "text": [
+        "— Pas ici. Manon ! Tu es là ?",
+        "— Je suis là ! Je suis dans le lit !",
+        "C'est Manon."
+      ],
+      "english": [
+        "“Not here. Manon! Are you there?”",
+        "“I'm here! I'm in the bed!”",
+        "It's Manon."
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "Maintenant, je suis dans le lit avec Manon.",
+        "Et là, sur le lit, il y a un chat. C'est Félix !",
+        "— Si c'est Félix, tu es qui ?",
+        "— Je suis Manon !"
+      ],
+      "english": [
+        "Now I'm in the bed with Manon.",
+        "And there, on the bed, there's a cat. It's Félix!",
+        "“If that's Félix, who are you?”",
+        "“I'm Manon!”"
+      ]
+    }
+  ]
+}

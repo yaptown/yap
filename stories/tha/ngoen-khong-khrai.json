@@ -1,0 +1,509 @@
+{
+  "language": "tha",
+  "grams": 400,
+  "choice_grams": 400,
+  "title": "เงินของใคร",
+  "title_english": "Whose Money Is It?",
+  "genre": "everyday",
+  "names": [
+    "วิทย์"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "มอเตอร์ไซค์",
+        "ขี่มอเตอร์ไซค์รับจ้าง"
+      ],
+      "english": "motorbike (ขี่มอเตอร์ไซค์รับจ้าง: to be a motorbike-taxi driver)"
+    },
+    {
+      "forms": [
+        "กระเป๋า"
+      ],
+      "english": "bag"
+    },
+    {
+      "forms": [
+        "เสีย"
+      ],
+      "english": "broken down, to break down"
+    },
+    {
+      "forms": [
+        "ขอบคุณ"
+      ],
+      "english": "thank you"
+    },
+    {
+      "forms": [
+        "เยอะ",
+        "เยอะขนาดนี้"
+      ],
+      "english": "a lot (เยอะขนาดนี้: this much)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "ผมขี่มอเตอร์ไซค์รับจ้าง วันนี้ผมไปส่งผู้หญิงคนหนึ่งที่บ้านคนขายเรือ",
+        "“ฉันจะซื้อเรือใหม่ให้พ่อค่ะ พ่อต้องใช้เรือทำงาน” เขาบอกผม",
+        "ผมกลับมาแล้ว แต่นี่อะไร กระเป๋าของเขายังอยู่ที่รถผม!",
+        "ในกระเป๋ามีแต่เงิน ผมไม่เคยเห็นเงินเยอะขนาดนี้",
+        "วิทย์ เพื่อนที่ทำงาน เดินมาดู “เงินเยอะจริงๆ! ของใครน่ะ”"
+      ],
+      "english": [
+        "I'm a motorbike-taxi driver. Today I took a woman to the house of a man who sells boats.",
+        "“I'm going to buy my father a new boat. He needs a boat for his work,” she told me.",
+        "Now I'm back. But what's this? Her bag is still on my bike!",
+        "There's nothing but money in the bag. I've never seen so much money.",
+        "Wit, a friend from work, comes over to look. “That's a lot of money! Whose is it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him it belongs to a woman.",
+          "answers": [
+            "ของผู้หญิงคนหนึ่ง",
+            "เป็นของผู้หญิงคนหนึ่ง",
+            "เงินของผู้หญิงคนหนึ่ง"
+          ],
+          "to": "wit"
+        },
+        {
+          "english": "Tell him it's yours.",
+          "answers": [
+            "ของฉัน",
+            "ของฉันเอง",
+            "เงินฉันเอง",
+            "ของผมเอง"
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "wit",
+      "text": [
+        "“แล้วเขารู้ไหมว่ากระเป๋าอยู่กับแก”",
+        "“คงยังไม่รู้”",
+        "“งั้นก็เอาเงินไปซื้อรถใหม่สิ รถแกเดี๋ยวก็เสีย เดี๋ยวก็เสีย”",
+        "จริงของวิทย์ รถผมไม่ดีแล้ว ผมอยากได้รถใหม่ แต่เงินนี้ไม่ใช่ของผม"
+      ],
+      "english": [
+        "“Does she know you have it?”",
+        "“Probably not yet.”",
+        "“Then buy a new bike with the money! Yours keeps breaking down.”",
+        "Wit is right. My bike isn't any good anymore, and I want a new one. But this money isn't mine."
+      ],
+      "choices": [
+        {
+          "english": "Tell him you'll take it to her.",
+          "answers": [
+            "ฉันจะเอาไปให้เขา",
+            "จะเอาไปให้เขา",
+            "เอาไปให้เขาดีกว่า",
+            "ผมจะเอาไปให้เขา"
+          ],
+          "to": "bring"
+        },
+        {
+          "english": "Tell him you'll take it to the police.",
+          "answers": [
+            "ฉันจะเอาไปให้ตำรวจ",
+            "จะเอาไปให้ตำรวจ",
+            "เอาไปให้ตำรวจดีกว่า",
+            "ผมจะเอาไปให้ตำรวจ"
+          ],
+          "to": "police"
+        },
+        {
+          "english": "Tell him you're going to buy a new bike.",
+          "answers": [
+            "ฉันจะซื้อรถใหม่",
+            "จะไปซื้อรถใหม่",
+            "ฉันจะไปซื้อรถใหม่",
+            "ผมจะซื้อมอเตอร์ไซค์ใหม่"
+          ],
+          "to": "keep"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "“ของแกเหรอ! งั้นก็ซื้อรถใหม่ได้แล้วสิ รถแกเดี๋ยวก็เสีย เดี๋ยวก็เสีย”",
+        "จริงของวิทย์ รถผมไม่ดีแล้ว ผมอยากได้รถใหม่ แต่เงินนี้ไม่ใช่ของผม"
+      ],
+      "english": [
+        "“Yours? Then you can buy a new bike at last! Yours keeps breaking down.”",
+        "Wit is right. My bike isn't any good anymore, and I want a new one. But this money isn't mine."
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: it belongs to a woman.",
+          "answers": [
+            "จริงๆ แล้วเป็นของผู้หญิงคนหนึ่ง",
+            "จริงๆ แล้วเป็นเงินของผู้หญิงคนหนึ่ง",
+            "จริงๆ แล้วไม่ใช่ของฉัน เป็นของผู้หญิงคนหนึ่ง"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell him you're going to buy a new bike.",
+          "answers": [
+            "ฉันจะซื้อรถใหม่",
+            "จะไปซื้อรถใหม่",
+            "ฉันจะไปซื้อรถใหม่",
+            "ผมจะซื้อมอเตอร์ไซค์ใหม่"
+          ],
+          "to": "keep"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "“แล้วทำไมบอกว่าเป็นของแกล่ะ”",
+        "“ก็ฉันอยากได้รถใหม่น่ะสิ”",
+        "“งั้นก็ซื้อสิ เขายังไม่รู้หรอกว่ากระเป๋าอยู่กับแก”"
+      ],
+      "english": [
+        "“Then why did you say it was yours?”",
+        "“Because I want a new bike.”",
+        "“Then buy one! She doesn't know yet that you have her bag.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you'll take it to her.",
+          "answers": [
+            "ฉันจะเอาไปให้เขา",
+            "จะเอาไปให้เขา",
+            "เอาไปให้เขาดีกว่า",
+            "ผมจะเอาไปให้เขา"
+          ],
+          "to": "bring"
+        },
+        {
+          "english": "Tell him you're going to buy a new bike.",
+          "answers": [
+            "ฉันจะซื้อรถใหม่",
+            "จะไปซื้อรถใหม่",
+            "ฉันจะไปซื้อรถใหม่",
+            "ผมจะซื้อมอเตอร์ไซค์ใหม่"
+          ],
+          "to": "keep"
+        }
+      ]
+    },
+    {
+      "id": "bring",
+      "text": [
+        "ผมกลับไปหาเขาที่บ้านคนขายเรือ แต่รถผมเสียอีกแล้ว ผมก็เลยต้องเดินไป",
+        "ผู้หญิงคนนั้นยังไม่ไปไหน เขากำลังหากระเป๋าอยู่",
+        "“นี่กระเป๋าคุณครับ ผมเจอที่รถผม”",
+        "“กระเป๋าฉัน! เงินก็ยังอยู่! ขอบคุณมากนะคะ”",
+        "แล้วเขาก็เอาเงินออกมา “นี่ค่ะ ฉันให้พี่ ไม่มากหรอกนะคะ”"
+      ],
+      "english": [
+        "I go back to the boat seller's house to find her. But my bike breaks down again, so I have to walk.",
+        "The woman is still there. She's looking for her bag.",
+        "“Here's your bag. I found it on my bike.”",
+        "“My bag! And the money is still here! Thank you so much.”",
+        "Then she takes out some money. “Here, this is for you. It isn't much.”"
+      ],
+      "choices": [
+        {
+          "english": "Thank her and take the money.",
+          "answers": [
+            "ขอบคุณครับ",
+            "ขอบคุณมากครับ",
+            "ขอบคุณนะครับ"
+          ],
+          "to": "accept"
+        },
+        {
+          "english": "Tell her you don't want the money.",
+          "answers": [
+            "ไม่เอาครับ",
+            "ผมไม่เอาครับ",
+            "ผมไม่เอาเงินครับ",
+            "ไม่ต้องให้ผมหรอกครับ"
+          ],
+          "to": "decline"
+        }
+      ]
+    },
+    {
+      "id": "police",
+      "text": [
+        "ผมเอากระเป๋าไปให้ตำรวจดู",
+        "“ของผู้หญิงคนหนึ่งครับ เขานั่งรถผม แล้วกระเป๋าก็ยังอยู่ที่รถ”",
+        "“แล้วตอนนี้เขาอยู่ไหน” ตำรวจถาม",
+        "“คงยังอยู่ที่บ้านคนขายเรือครับ”",
+        "“งั้นก็เอาไปให้เขาสิ”"
+      ],
+      "english": [
+        "I show the bag to a police officer.",
+        "“It belongs to a woman. She rode with me, and her bag is still on my bike.”",
+        "“And where is she now?” he asks.",
+        "“She's probably still at the boat seller's house.”",
+        "“Then take it to her.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him to go with you.",
+          "answers": [
+            "ไปกับผมได้ไหมครับ",
+            "ไปด้วยกันได้ไหมครับ",
+            "คุณไปกับผมได้ไหมครับ",
+            "ไปกับผมหน่อยได้ไหมครับ"
+          ],
+          "to": "ride"
+        },
+        {
+          "english": "Tell him you have to work.",
+          "answers": [
+            "ผมต้องทำงานครับ",
+            "ผมต้องไปทำงานครับ",
+            "ผมต้องกลับไปทำงานครับ"
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "ride",
+      "text": [
+        "ตำรวจนั่งรถผมไป แต่รถผมเสียอีกแล้ว เราก็เลยต้องเดินไป",
+        "ผู้หญิงคนนั้นยังอยู่ที่บ้านคนขายเรือ เขากำลังหากระเป๋าอยู่",
+        "“นี่กระเป๋าคุณครับ ผมเจอที่รถผม”",
+        "“กระเป๋าฉัน! เงินก็ยังอยู่! ขอบคุณมากนะคะ”",
+        "แล้วเขาก็เอาเงินออกมา “นี่ค่ะ ฉันให้พี่ ไม่มากหรอกนะคะ”"
+      ],
+      "english": [
+        "The police officer rides with me. But my bike breaks down again, so we have to walk.",
+        "The woman is still at the boat seller's house. She's looking for her bag.",
+        "“Here's your bag. I found it on my bike.”",
+        "“My bag! And the money is still here! Thank you so much.”",
+        "Then she takes out some money. “Here, this is for you. It isn't much.”"
+      ],
+      "choices": [
+        {
+          "english": "Thank her and take the money.",
+          "answers": [
+            "ขอบคุณครับ",
+            "ขอบคุณมากครับ",
+            "ขอบคุณนะครับ"
+          ],
+          "to": "accept"
+        },
+        {
+          "english": "Tell her you don't want the money.",
+          "answers": [
+            "ไม่เอาครับ",
+            "ผมไม่เอาครับ",
+            "ผมไม่เอาเงินครับ",
+            "ไม่ต้องให้ผมหรอกครับ"
+          ],
+          "to": "decline"
+        }
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "“ได้ งั้นผมจะเอาไปให้เขาเอง” ตำรวจบอก ผมก็เลยกลับไปทำงาน",
+        "แล้วผู้หญิงคนนั้นก็กลับมาหาผม",
+        "“ตำรวจเอากระเป๋ามาให้ฉันแล้วค่ะ เขาบอกว่าพี่ช่วยฉันไว้ ขอบคุณมากนะคะ”",
+        "แล้วเขาก็เอาเงินออกมา “นี่ค่ะ ฉันให้พี่ ไม่มากหรอกนะคะ”"
+      ],
+      "english": [
+        "“All right. Then I'll take it to her myself,” he says. So I go back to work.",
+        "Then the woman comes back to find me.",
+        "“The police officer brought me my bag. He told me that you helped me. Thank you so much.”",
+        "Then she takes out some money. “Here, this is for you. It isn't much.”"
+      ],
+      "choices": [
+        {
+          "english": "Thank her and take the money.",
+          "answers": [
+            "ขอบคุณครับ",
+            "ขอบคุณมากครับ",
+            "ขอบคุณนะครับ"
+          ],
+          "to": "accept"
+        },
+        {
+          "english": "Tell her you don't want the money.",
+          "answers": [
+            "ไม่เอาครับ",
+            "ผมไม่เอาครับ",
+            "ผมไม่เอาเงินครับ",
+            "ไม่ต้องให้ผมหรอกครับ"
+          ],
+          "to": "decline"
+        }
+      ]
+    },
+    {
+      "id": "keep",
+      "text": [
+        "“ดีเลย ไปซื้อกัน!” วิทย์บอก ผมเอากระเป๋าใส่ไว้ในรถ",
+        "แต่ผู้หญิงคนนั้นกลับมาหาผม",
+        "“พี่คะ พี่เห็นกระเป๋าฉันไหมคะ เงินที่จะซื้อเรือให้พ่ออยู่ในนั้น”"
+      ],
+      "english": [
+        "“Great, let's go and buy one!” says Wit. I put the bag away inside my bike.",
+        "But the woman comes back to find me.",
+        "“Excuse me, have you seen my bag? The money to buy my father a boat is in it.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that her bag is here.",
+          "answers": [
+            "กระเป๋าอยู่นี่ครับ",
+            "กระเป๋าคุณอยู่นี่ครับ",
+            "นี่กระเป๋าคุณครับ",
+            "อยู่นี่ครับ"
+          ],
+          "to": "given"
+        },
+        {
+          "english": "Tell her you haven't seen it.",
+          "answers": [
+            "ไม่เห็นครับ",
+            "ผมไม่เห็นครับ",
+            "ผมไม่เห็นกระเป๋าคุณครับ"
+          ],
+          "to": "deny"
+        }
+      ]
+    },
+    {
+      "id": "given",
+      "text": [
+        "“กระเป๋าฉัน! เงินก็ยังอยู่! ขอบคุณมากนะคะ”",
+        "วิทย์มองผม แต่ไม่พูดอะไร",
+        "แล้วเขาก็เอาเงินออกมา “นี่ค่ะ ฉันให้พี่ ไม่มากหรอกนะคะ”"
+      ],
+      "english": [
+        "“My bag! And the money is still here! Thank you so much.”",
+        "Wit looks at me, but he doesn't say anything.",
+        "Then she takes out some money. “Here, this is for you. It isn't much.”"
+      ],
+      "choices": [
+        {
+          "english": "Thank her and take the money.",
+          "answers": [
+            "ขอบคุณครับ",
+            "ขอบคุณมากครับ",
+            "ขอบคุณนะครับ"
+          ],
+          "to": "accept"
+        },
+        {
+          "english": "Tell her you don't want the money.",
+          "answers": [
+            "ไม่เอาครับ",
+            "ผมไม่เอาครับ",
+            "ผมไม่เอาเงินครับ",
+            "ไม่ต้องให้ผมหรอกครับ"
+          ],
+          "to": "decline"
+        }
+      ]
+    },
+    {
+      "id": "deny",
+      "text": [
+        "“ไม่เห็นเหรอคะ…”",
+        "“ฉันขายทุกอย่างเพื่อซื้อเรือให้พ่อ ตอนนี้ฉันไม่มีเงินเลย ทำยังไงดีคะ”"
+      ],
+      "english": [
+        "“You haven't…?”",
+        "“I sold everything to buy my father a boat. Now I have no money at all. What should I do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: you have her bag.",
+          "answers": [
+            "กระเป๋าอยู่กับผมครับ",
+            "กระเป๋าคุณอยู่กับผมครับ",
+            "จริงๆ แล้วกระเป๋าอยู่กับผมครับ"
+          ],
+          "to": "late"
+        },
+        {
+          "english": "Tell her you don't know.",
+          "answers": [
+            "ผมไม่รู้ครับ",
+            "ไม่รู้ครับ",
+            "ผมไม่รู้เหมือนกันครับ",
+            "ไม่รู้เหมือนกันครับ"
+          ],
+          "to": "kept"
+        }
+      ]
+    },
+    {
+      "id": "late",
+      "text": [
+        "ผมเอากระเป๋าให้เขา เงินยังอยู่",
+        "“แล้วทำไมพี่บอกว่าไม่เห็นล่ะคะ”",
+        "“ผมอยากได้รถใหม่ครับ แต่ทำแบบนี้ไม่ดีเลย คุณจะไปซื้อเรือใช่ไหมครับ เดี๋ยวผมไปส่ง”",
+        "“ไม่ค่ะ ฉันไปกับคนอื่นดีกว่า”",
+        "วิทย์ก็เลยไปส่งเขา"
+      ],
+      "english": [
+        "I give her the bag. The money is still there.",
+        "“Then why did you say you hadn't seen it?”",
+        "“I wanted a new bike. But that was a bad thing to do. You're going to buy the boat, aren't you? I'll take you there.”",
+        "“No. I'd rather go with someone else.”",
+        "So Wit takes her."
+      ]
+    },
+    {
+      "id": "kept",
+      "text": [
+        "ผมมีรถใหม่แล้ว รถสวยมาก แล้วก็ไม่เสียเลย",
+        "แต่ผู้หญิงคนนั้นมานั่งรถผมอีก “ไปไหนครับ” ผมถาม",
+        "“ไปทำงานค่ะ ฉันต้องหาเงินใหม่ ฉันยังอยากซื้อเรือให้พ่ออยู่”",
+        "ผมซื้อรถนี้ด้วยเงินของเขา แต่ผมไม่บอกเขา"
+      ],
+      "english": [
+        "I have my new bike. It's beautiful, and it never breaks down.",
+        "But the woman gets on my bike again. “Where to?” I ask.",
+        "“To work. I have to earn the money again. I still want to buy my father a boat.”",
+        "I bought this bike with her money. But I don't tell her."
+      ]
+    },
+    {
+      "id": "accept",
+      "text": [
+        "ผมเอาเงินนั้นไปทำรถ ตอนนี้รถผมไม่เสียแล้ว",
+        "แล้วผู้หญิงคนนั้นก็มานั่งรถผมอีก “พ่อได้เรือใหม่แล้วค่ะ พ่อชอบมากเลย”",
+        "“ผมก็ชอบรถผมครับ ตอนนี้เหมือนรถใหม่เลย”"
+      ],
+      "english": [
+        "I use the money to get my bike fixed. Now it doesn't break down anymore.",
+        "Then the woman rides with me again. “My father has his new boat. He loves it.”",
+        "“And I love my bike. It's like new now.”"
+      ]
+    },
+    {
+      "id": "decline",
+      "text": [
+        "“งั้นมานั่งเรือของพ่อฉันนะคะ”",
+        "เขาซื้อเรือให้พ่อ แล้วพ่อเขาก็พาผมไปนั่งเรือ",
+        "“เรือใหม่ของผมเป็นไง” พ่อเขาถาม",
+        "“ดีมากครับ ไม่เหมือนรถผมเลย รถผมเดี๋ยวก็เสีย เดี๋ยวก็เสีย!”"
+      ],
+      "english": [
+        "“Then come for a ride in my father's boat.”",
+        "She buys her father the boat, and he takes me out in it.",
+        "“What do you think of my new boat?” her father asks.",
+        "“It's very good. It's nothing like my bike. My bike keeps breaking down!”"
+      ]
+    }
+  ]
+}

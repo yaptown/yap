@@ -1,0 +1,523 @@
+{
+  "language": "por",
+  "grams": 1250,
+  "choice_grams": 1000,
+  "title": "Sou eu, amanhã",
+  "title_english": "It's Me, Tomorrow",
+  "genre": "science fiction",
+  "names": [
+    "Lívia",
+    "Recife"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "voz"
+      ],
+      "english": "voice"
+    },
+    {
+      "forms": [
+        "telefone"
+      ],
+      "english": "telephone"
+    },
+    {
+      "forms": [
+        "amiga"
+      ],
+      "english": "friend (a woman)"
+    },
+    {
+      "forms": [
+        "amo"
+      ],
+      "english": "love (eu te amo: I love you)"
+    },
+    {
+      "forms": [
+        "toca"
+      ],
+      "english": "rings"
+    },
+    {
+      "forms": [
+        "alô"
+      ],
+      "english": "hello (on the phone)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Hoje eu não vou trabalhar. Estou em casa, com um café.",
+        "Então o telefone toca.",
+        "— Alô? Quem é?",
+        "— Sou eu. Quer dizer, sou você. Para você é hoje, mas para mim já é amanhã.",
+        "É a minha voz. É exatamente a minha voz.",
+        "— Não temos muito tempo — diz a voz. — Hoje à noite, a Lívia vai aí te ver. Ela vai trabalhar e morar em Recife, e tem que ir amanhã.",
+        "A Lívia é a minha melhor amiga. Ela nunca me disse nada sobre Recife."
+      ],
+      "english": [
+        "I'm not going to work today. I'm at home, with a coffee.",
+        "Then the telephone rings.",
+        "“Hello? Who is it?”",
+        "“It's me. I mean, I'm you. For you it's today, but for me it's already tomorrow.”",
+        "It's my voice. It's exactly my voice.",
+        "“We don't have much time,” says the voice. “Tonight, Lívia is coming over to see you. She's going to work and live in Recife, and she has to go tomorrow.”",
+        "Lívia is my best friend. She never told me anything about Recife."
+      ],
+      "choices": [
+        {
+          "english": "Ask how you can know that it's really you.",
+          "answers": [
+            "Como eu sei que você sou eu?",
+            "Como eu posso saber que você sou eu?"
+          ],
+          "to": "proof"
+        },
+        {
+          "english": "Ask what you should do.",
+          "answers": [
+            "O que eu devo fazer?",
+            "O que eu tenho que fazer?"
+          ],
+          "to": "todo"
+        }
+      ]
+    },
+    {
+      "id": "proof",
+      "text": [
+        "— Eu sei uma coisa que ninguém mais sabe — diz a voz. — Para todo mundo, você e a Lívia são só amigos. Mas ela é o amor da sua vida, e você nunca disse isso a ninguém. Eu também nunca disse, e agora ela está em Recife.",
+        "É verdade. Nem a Lívia sabe disso."
+      ],
+      "english": [
+        "“I know something that nobody else knows,” says the voice. “For everybody, you and Lívia are just friends. But she's the love of your life, and you've never told that to anyone. I never did either, and now she's in Recife.”",
+        "It's true. Not even Lívia knows that."
+      ],
+      "choices": [
+        {
+          "english": "Ask what you should do.",
+          "answers": [
+            "O que eu devo fazer?",
+            "Então o que eu devo fazer?",
+            "O que eu tenho que fazer?"
+          ],
+          "to": "todo"
+        },
+        {
+          "english": "Say you don't want to talk to it anymore.",
+          "answers": [
+            "Não quero mais falar com você.",
+            "Eu não quero mais falar com você."
+          ],
+          "to": "night"
+        }
+      ]
+    },
+    {
+      "id": "todo",
+      "text": [
+        "— Você tem que dizer “eu te amo” para a Lívia hoje. Eu não disse nada, e agora ela não está mais aqui.",
+        "Eu quero dizer isso para ela há muito tempo. Mas ela é a minha melhor amiga. Será que ela ainda vai falar comigo depois disso?"
+      ],
+      "english": [
+        "“You have to say ‘I love you’ to Lívia today. I didn't say anything, and now she isn't here anymore.”",
+        "I've wanted to tell her that for a long time. But she's my best friend. Will she still talk to me after that?"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to talk to her.",
+          "answers": [
+            "Eu vou falar com ela.",
+            "Vou falar com ela hoje.",
+            "Está bem, eu vou falar com ela."
+          ],
+          "to": "night"
+        },
+        {
+          "english": "Say that you can't tell her that.",
+          "answers": [
+            "Eu não posso dizer isso para ela.",
+            "Não posso dizer isso a ela.",
+            "Não consigo dizer isso para ela."
+          ],
+          "to": "night"
+        }
+      ]
+    },
+    {
+      "id": "night",
+      "text": [
+        "A voz não diz mais nada. Não tem mais ninguém no telefone.",
+        "À noite, a Lívia vem com comida para nós dois.",
+        "— Tenho uma coisa para te dizer — diz ela. — Tem um trabalho para mim em Recife! É tudo o que eu queria! O chefe de lá só me disse hoje, e eu tenho que ir amanhã.",
+        "Então é verdade. Era eu no telefone.",
+        "— E aí? — diz Lívia. — O que você acha?"
+      ],
+      "english": [
+        "The voice doesn't say anything else. There's nobody on the telephone anymore.",
+        "In the evening, Lívia comes with food for the two of us.",
+        "“I have something to tell you,” she says. “There's a job for me in Recife! It's everything I wanted! The boss there only told me today, and I have to go tomorrow.”",
+        "So it's true. It was me on the telephone.",
+        "“So?” says Lívia. “What do you think?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you're very happy for her.",
+          "answers": [
+            "Estou muito feliz por você.",
+            "Que bom! Estou feliz por você.",
+            "Eu estou muito feliz por você."
+          ],
+          "to": "happy"
+        },
+        {
+          "english": "Ask her not to go.",
+          "answers": [
+            "Não vai, por favor.",
+            "Por favor, não vai.",
+            "Não vai para Recife."
+          ],
+          "to": "stay"
+        },
+        {
+          "english": "Tell her that you love her.",
+          "answers": [
+            "Eu te amo.",
+            "Lívia, eu te amo."
+          ],
+          "to": "love"
+        }
+      ]
+    },
+    {
+      "id": "happy",
+      "text": [
+        "— Que bom — diz ela. — Mas você não parece muito feliz.",
+        "— Não é nada. Vamos comer?",
+        "A Lívia vai pegar água. O telefone toca de novo.",
+        "— Você não disse a verdade para a Lívia — diz a minha voz. — Eu também não disse. Aqui ela já foi para Recife. Mas aí ela ainda está com você. Você tem tempo.",
+        "A Lívia já está de volta com a água."
+      ],
+      "english": [
+        "“Good,” she says. “But you don't seem very happy.”",
+        "“It's nothing. Shall we eat?”",
+        "Lívia goes to get water. The telephone rings again.",
+        "“You didn't tell Lívia the truth,” says my voice. “I didn't either. Here, she's already gone to Recife. But there, she's still with you. You have time.”",
+        "Lívia is back now with the water."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you love her.",
+          "answers": [
+            "Eu te amo.",
+            "Lívia, eu te amo."
+          ],
+          "to": "love"
+        },
+        {
+          "english": "Don't tell her. Ask her what the job is like.",
+          "answers": [
+            "Como é o trabalho?",
+            "Como é o seu trabalho?",
+            "E como é esse trabalho?"
+          ],
+          "to": "end_silent"
+        }
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "— Mas é tudo o que eu queria! Por que você não quer que eu vá?",
+        "— Porque eu preciso de você aqui.",
+        "— Tudo bem — diz ela, depois de um tempo. — Se você precisa de mim, eu não vou.",
+        "Ela vai pegar água. O telefone toca de novo.",
+        "— Sou eu, de amanhã — diz a minha voz. — A Lívia não foi para Recife. Mas ela queria muito aquele trabalho, e agora não está feliz. Ela nem sabe por que você precisa dela.",
+        "A Lívia já está de volta com a água."
+      ],
+      "english": [
+        "“But it's everything I wanted! Why don't you want me to go?”",
+        "“Because I need you here.”",
+        "“All right,” she says, after a while. “If you need me, I won't go.”",
+        "She goes to get water. The telephone rings again.",
+        "“It's me, from tomorrow,” says my voice. “Lívia didn't go to Recife. But she wanted that job very much, and now she isn't happy. She doesn't even know why you need her.”",
+        "Lívia is back now with the water."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you love her.",
+          "answers": [
+            "Eu te amo.",
+            "Lívia, eu te amo.",
+            "Porque eu te amo."
+          ],
+          "to": "stay_love"
+        },
+        {
+          "english": "Tell her that she should go to Recife.",
+          "answers": [
+            "Você deve ir para Recife.",
+            "É melhor você ir para Recife.",
+            "Você tem que ir para Recife."
+          ],
+          "to": "go"
+        },
+        {
+          "english": "Don't tell her anything. Say: let's eat.",
+          "answers": [
+            "Vamos comer.",
+            "Vamos comer?"
+          ],
+          "to": "end_stay"
+        }
+      ]
+    },
+    {
+      "id": "go",
+      "text": [
+        "— Mas você precisa de mim aqui! — diz Lívia.",
+        "— Preciso. Mas você quer muito esse trabalho, e eu quero te ver feliz.",
+        "— Eu não entendo. Por que você disse aquilo, então?"
+      ],
+      "english": [
+        "“But you need me here!” says Lívia.",
+        "“I do. But you want that job very much, and I want to see you happy.”",
+        "“I don't understand. Why did you say that, then?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you love her.",
+          "answers": [
+            "Eu te amo.",
+            "Porque eu te amo.",
+            "Lívia, eu te amo."
+          ],
+          "to": "love"
+        },
+        {
+          "english": "Tell her that she's your best friend.",
+          "answers": [
+            "Você é a minha melhor amiga.",
+            "Porque você é a minha melhor amiga."
+          ],
+          "to": "end_silent"
+        }
+      ]
+    },
+    {
+      "id": "stay_love",
+      "text": [
+        "— Então é por isso que você precisa de mim? — diz Lívia.",
+        "— É.",
+        "— Eu também te amo — diz ela. — Então eu também vou te dizer a verdade: eu quero muito esse trabalho."
+      ],
+      "english": [
+        "“So that's why you need me?” says Lívia.",
+        "“Yes.”",
+        "“I love you too,” she says. “So I'm going to tell you the truth too: I want that job very much.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're going with her.",
+          "answers": [
+            "Eu vou com você.",
+            "Vou com você para Recife.",
+            "Então eu vou com você."
+          ],
+          "to": "end_together"
+        },
+        {
+          "english": "Tell her to go, and that you're going to wait for her.",
+          "answers": [
+            "Você deve ir. Eu vou te esperar.",
+            "Pode ir. Eu vou esperar por você.",
+            "Vai. Eu vou te esperar aqui."
+          ],
+          "to": "end_far"
+        }
+      ]
+    },
+    {
+      "id": "love",
+      "text": [
+        "A Lívia olha para mim.",
+        "— Eu sou a sua melhor amiga — diz ela. — Por que você só me diz isso hoje?"
+      ],
+      "english": [
+        "Lívia looks at me.",
+        "“I'm your best friend,” she says. “Why are you only telling me this today?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that it's hard to tell her.",
+          "answers": [
+            "É difícil dizer isso para você.",
+            "É difícil te dizer isso.",
+            "É difícil dizer isso."
+          ],
+          "to": "fear"
+        },
+        {
+          "english": "Say it was because of a voice on the telephone.",
+          "answers": [
+            "Foi por causa de uma voz no telefone.",
+            "Por causa de uma voz no telefone."
+          ],
+          "to": "odd"
+        }
+      ]
+    },
+    {
+      "id": "fear",
+      "text": [
+        "— Não é tão difícil — diz ela. — Eu também te amo.",
+        "— E agora? O trabalho é em Recife.",
+        "— É — diz Lívia. — E eu quero muito esse trabalho."
+      ],
+      "english": [
+        "“It isn't so hard,” she says. “I love you too.”",
+        "“And now? The job is in Recife.”",
+        "“Yes,” says Lívia. “And I want that job very much.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're going with her.",
+          "answers": [
+            "Eu vou com você.",
+            "Vou com você para Recife.",
+            "Então eu vou com você."
+          ],
+          "to": "end_together"
+        },
+        {
+          "english": "Tell her to go, and that you're going to wait for her.",
+          "answers": [
+            "Você deve ir. Eu vou te esperar.",
+            "Pode ir. Eu vou esperar por você.",
+            "Vai. Eu vou te esperar aqui."
+          ],
+          "to": "end_far"
+        }
+      ]
+    },
+    {
+      "id": "odd",
+      "text": [
+        "— Que voz? — diz ela.",
+        "— A minha. Era eu, de amanhã. E lá, eu nunca te disse a verdade.",
+        "— Isso é muito estranho — diz Lívia. — Mas eu também te amo. E eu quero muito esse trabalho."
+      ],
+      "english": [
+        "“What voice?” she says.",
+        "“Mine. It was me, from tomorrow. And there, I never told you the truth.”",
+        "“That's very strange,” says Lívia. “But I love you too. And I want that job very much.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're going with her.",
+          "answers": [
+            "Eu vou com você.",
+            "Vou com você para Recife.",
+            "Então eu vou com você."
+          ],
+          "to": "end_together"
+        },
+        {
+          "english": "Tell her to go, and that you're going to wait for her.",
+          "answers": [
+            "Você deve ir. Eu vou te esperar.",
+            "Pode ir. Eu vou esperar por você.",
+            "Vai. Eu vou te esperar aqui."
+          ],
+          "to": "end_far"
+        }
+      ]
+    },
+    {
+      "id": "end_together",
+      "text": [
+        "Agora nós dois estamos em Recife. A Lívia tem um trabalho, e eu estou procurando outro para mim.",
+        "À noite, o telefone toca.",
+        "— E aí? — diz a minha voz. — Onde você está?",
+        "— Em Recife, com a Lívia.",
+        "— Eu também — diz a voz.",
+        "— E como é amanhã?",
+        "— Isso eu não vou te dizer — diz a voz. — Mas eu estou muito feliz."
+      ],
+      "english": [
+        "Now the two of us are in Recife. Lívia has a job, and I'm looking for another one for myself.",
+        "In the evening, the telephone rings.",
+        "“So?” says my voice. “Where are you?”",
+        "“In Recife, with Lívia.”",
+        "“Me too,” says the voice.",
+        "“And what's tomorrow like?”",
+        "“That I'm not going to tell you,” says the voice. “But I'm very happy.”"
+      ]
+    },
+    {
+      "id": "end_far",
+      "text": [
+        "A Lívia vai para Recife, e eu não vou com ela.",
+        "À noite, o telefone toca. Mas não é a minha voz. É a voz dela.",
+        "— Já estou em Recife! Aqui é muito legal! Quando você vem me ver?",
+        "— Logo.",
+        "— “Logo” não é um dia.",
+        "— Então, depois de amanhã.",
+        "— Depois de amanhã? — diz Lívia. — E por que não amanhã?"
+      ],
+      "english": [
+        "Lívia goes to Recife, and I don't go with her.",
+        "In the evening, the telephone rings. But it isn't my voice. It's her voice.",
+        "“I'm in Recife now! It's really nice here! When are you coming to see me?”",
+        "“Soon.”",
+        "“‘Soon’ isn't a day.”",
+        "“The day after tomorrow, then.”",
+        "“The day after tomorrow?” says Lívia. “And why not tomorrow?”"
+      ]
+    },
+    {
+      "id": "end_silent",
+      "text": [
+        "— É um trabalho muito bom — diz Lívia. — Então está bem. Eu vou para Recife amanhã.",
+        "Ela não para de falar de Recife. Mais tarde, ela vai para casa.",
+        "Agora já é amanhã. A Lívia está em Recife, e ela ainda não sabe a verdade.",
+        "Eu estou com o telefone. Será que eu posso ligar para ontem e falar comigo de novo?",
+        "Mas ontem a minha voz já me disse tudo, e eu não disse a verdade para a Lívia. É melhor ligar para Recife.",
+        "— Oi! — diz Lívia. — Já estou em Recife!",
+        "— Lívia, tem uma coisa que eu não te disse ontem."
+      ],
+      "english": [
+        "“It's a very good job,” says Lívia. “All right, then. I'm going to Recife tomorrow.”",
+        "She doesn't stop talking about Recife. Later, she goes home.",
+        "Now it's already tomorrow. Lívia is in Recife, and she still doesn't know the truth.",
+        "I have the telephone. Could I call yesterday and talk to myself again?",
+        "But yesterday my voice already told me everything, and I didn't tell Lívia the truth. It's better to call Recife.",
+        "“Hi!” says Lívia. “I'm in Recife now!”",
+        "“Lívia, there's something I didn't tell you yesterday.”"
+      ]
+    },
+    {
+      "id": "end_stay",
+      "text": [
+        "A Lívia não vai para Recife. Agora outra mulher tem aquele trabalho.",
+        "Ela ainda vem comer comigo, como antes. Mas agora ela não diz quase nada.",
+        "— Você está bem?",
+        "— Estou — diz ela.",
+        "Eu sei que não é verdade. Eu também não disse a verdade para ela.",
+        "Ela queria tanto aquele trabalho, e ainda não sabe por que eu preciso dela aqui."
+      ],
+      "english": [
+        "Lívia doesn't go to Recife. Now another woman has that job.",
+        "She still comes to eat with me, like before. But now she says almost nothing.",
+        "“Are you OK?”",
+        "“Yes,” she says.",
+        "I know that it isn't true. I didn't tell her the truth either.",
+        "She wanted that job so much, and she still doesn't know why I need her here."
+      ]
+    }
+  ]
+}

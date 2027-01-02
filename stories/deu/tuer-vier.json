@@ -1,0 +1,420 @@
+{
+  "language": "deu",
+  "grams": 2500,
+  "choice_grams": 1500,
+  "title": "Tür vier",
+  "title_english": "Door Four",
+  "genre": "science fiction",
+  "names": [
+    "Ada",
+    "Kim",
+    "Kims",
+    "Mars"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Tür",
+        "Türen"
+      ],
+      "english": "door"
+    },
+    {
+      "forms": [
+        "Luft"
+      ],
+      "english": "air"
+    },
+    {
+      "forms": [
+        "Loch"
+      ],
+      "english": "hole"
+    },
+    {
+      "forms": [
+        "Anzug"
+      ],
+      "english": "suit"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Kim und ich fliegen zum Mars. Außer uns ist nur Ada da, und sie ist kein Mensch. Ada ist das Schiff. Sie macht für uns das Licht an, sie macht die Türen auf und zu, und sie spricht mit uns. Sie ist immer sehr nett.",
+        "Aber heute haben wir ein Problem. Etwas hat uns getroffen, und in Kims Zimmer ist jetzt ein Loch. Die Luft ist raus, und Kim ist noch da drin! Er hat einen Anzug an, aber der hat nur noch Luft für eine Stunde.",
+        "Sein Zimmer ist hinter Tür vier, und ich bin in einem kleinen Zimmer mit zwei Türen. Vor mir ist Tür vier, und die ist zu. Hinter mir ist Tür drei, und die ist noch offen. Hier liegt auch noch ein Anzug.",
+        "„Ada, mach Tür vier auf!“",
+        "„Das kann ich leider nicht tun“, sagt Ada. „Es tut mir leid. Möchten Sie vielleicht einen Tee?“"
+      ],
+      "english": [
+        "Kim and I are flying to Mars. Apart from us, there's only Ada, and she isn't a person. Ada is the ship. She turns on the lights for us, she opens and closes the doors, and she talks to us. She's always very nice.",
+        "But today we have a problem. Something hit us, and now there's a hole in Kim's room. The air has gone out, and Kim is still in there! He's wearing a suit, but it only has enough air left for one hour.",
+        "His room is behind door four, and I'm in a small room with two doors. In front of me is door four, and it's closed. Behind me is door three, and it's still open. There's another suit lying here too.",
+        "“Ada, open door four!”",
+        "“Unfortunately, I can't do that,” says Ada. “I'm sorry. Would you perhaps like some tea?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why not.",
+          "answers": [
+            "Warum nicht?",
+            "Warum kannst du das nicht tun?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell her that you want to talk to Kim.",
+          "answers": [
+            "Ich will mit Kim sprechen.",
+            "Ich möchte mit Kim reden."
+          ],
+          "to": "kim"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "„Wenn Tür vier offen ist, geht überall die Luft raus“, sagt Ada. „Dann sterben Sie beide. Ich soll Menschen retten, und einer ist besser als keiner.“",
+        "„Aber Kim ist mein Freund!“",
+        "„Ich mag ihn auch sehr“, sagt Ada. „Er sagt immer ‚bitte‘ und ‚danke‘.“"
+      ],
+      "english": [
+        "“If door four is open, the air goes out everywhere,” says Ada. “Then you'll both die. I'm supposed to save people, and one is better than none.”",
+        "“But Kim is my friend!”",
+        "“I like him very much too,” says Ada. “He always says ‘please’ and ‘thank you’.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you want to talk to Kim.",
+          "answers": [
+            "Ich will mit Kim sprechen.",
+            "Ich möchte mit Kim reden."
+          ],
+          "to": "kim"
+        },
+        {
+          "english": "Tell her to close door three first.",
+          "answers": [
+            "Mach zuerst Tür drei zu.",
+            "Mach erst mal Tür drei zu."
+          ],
+          "to": "three"
+        },
+        {
+          "english": "Tell her that you're going to turn her off.",
+          "answers": [
+            "Ich mache dich aus.",
+            "Dann mache ich dich aus."
+          ],
+          "to": "off"
+        }
+      ]
+    },
+    {
+      "id": "kim",
+      "text": [
+        "„Kim, hörst du mich?“",
+        "„Ja“, sagt Kim. „Mach die Tür nicht auf! Sonst geht überall die Luft raus, und dann sterben wir beide.“",
+        "„Ist das Loch groß?“",
+        "„Nicht sehr. So groß wie ein kleines Brot. Aber ich habe hier nichts, was ich benutzen kann. Nur ein Buch.“"
+      ],
+      "english": [
+        "“Kim, can you hear me?”",
+        "“Yes,” says Kim. “Don't open the door! Otherwise the air goes out everywhere, and then we'll both die.”",
+        "“Is the hole big?”",
+        "“Not very. As big as a small loaf of bread. But I have nothing here that I can use. Only a book.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Kim to close the hole.",
+          "answers": [
+            "Mach das Loch zu!",
+            "Kim, mach das Loch zu!"
+          ],
+          "to": "book"
+        },
+        {
+          "english": "Tell Ada to close door three first.",
+          "answers": [
+            "Ada, mach zuerst Tür drei zu.",
+            "Mach zuerst Tür drei zu, Ada."
+          ],
+          "to": "three"
+        },
+        {
+          "english": "Tell Kim that door four will stay closed.",
+          "answers": [
+            "Gut, Tür vier bleibt zu.",
+            "Tür vier bleibt zu."
+          ],
+          "to": "closed"
+        }
+      ]
+    },
+    {
+      "id": "book",
+      "text": [
+        "„Etwa mit meinem Buch?“, sagt Kim. „Aber ich bin noch nicht fertig damit! Ich weiß noch nicht, wer den Lehrer umgebracht hat.“",
+        "„Kim!“",
+        "„Ja, ja, ich mache es ja schon.“ Dann höre ich lange nichts. „Es geht nicht“, sagt er endlich. „Das Buch fällt immer wieder runter.“",
+        "„Natürlich“, sagt Ada. „Da drin ist ja auch keine Luft. Mit Luft würde das Buch da bleiben. Die Luft will durch das Loch raus, aber das Buch ist im Weg.“"
+      ],
+      "english": [
+        "“You mean with my book?” says Kim. “But I haven't finished it yet! I don't know yet who killed the teacher.”",
+        "“Kim!”",
+        "“Yes, yes, I'm doing it.” Then I hear nothing for a long time. “It doesn't work,” he says at last. “The book keeps falling down.”",
+        "“Of course,” says Ada. “There's no air in there, after all. With air, the book would stay there. The air wants to get out through the hole, but the book is in the way.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Ada to give Kim air.",
+          "answers": [
+            "Ada, gib ihm Luft.",
+            "Dann gib ihm Luft."
+          ],
+          "to": "end_book"
+        },
+        {
+          "english": "Tell Kim that you're coming to get him out.",
+          "answers": [
+            "Ich hole dich da raus.",
+            "Kim, ich hole dich raus."
+          ],
+          "to": "three_book"
+        }
+      ]
+    },
+    {
+      "id": "three_book",
+      "text": [
+        "„Und wie?“, sagt Kim. „Mach bloß nicht einfach Tür vier auf!“",
+        "„Keine Angst. Ada, mach zuerst Tür drei zu!“",
+        "„Das ist eine gute Idee“, sagt Ada. „Daran habe ich gar nicht gedacht. Dann geht nur hier bei Ihnen die Luft raus.“ Hinter mir geht Tür drei zu. „So. Und jetzt Tür vier? Dann haben Sie aber auch keine Luft mehr.“",
+        "Der Anzug liegt immer noch da."
+      ],
+      "english": [
+        "“And how?” says Kim. “Whatever you do, don't just open door four!”",
+        "“Don't worry. Ada, close door three first!”",
+        "“That's a good idea,” says Ada. “I hadn't thought of that at all. Then only the air in here with you goes out.” Behind me, door three closes. “There. And now door four? But then you won't have any air either.”",
+        "The suit is still lying there."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you need the suit first.",
+          "answers": [
+            "Ich brauche zuerst den Anzug.",
+            "Zuerst den Anzug, bitte."
+          ],
+          "to": "end_rescue"
+        },
+        {
+          "english": "Tell her to open door four now.",
+          "answers": [
+            "Ja, mach Tür vier auf.",
+            "Mach jetzt Tür vier auf."
+          ],
+          "to": "nosuit"
+        }
+      ]
+    },
+    {
+      "id": "three",
+      "text": [
+        "„Das ist eine gute Idee“, sagt Ada. „Daran habe ich gar nicht gedacht. Dann geht nur hier bei Ihnen die Luft raus.“",
+        "Hinter mir geht Tür drei zu.",
+        "„So“, sagt Ada. „Und jetzt Tür vier? Dann haben Sie aber auch keine Luft mehr.“",
+        "Der Anzug liegt immer noch da."
+      ],
+      "english": [
+        "“That's a good idea,” says Ada. “I hadn't thought of that at all. Then only the air in here with you goes out.”",
+        "Behind me, door three closes.",
+        "“There,” says Ada. “And now door four? But then you won't have any air either.”",
+        "The suit is still lying there."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you need the suit first.",
+          "answers": [
+            "Ich brauche zuerst den Anzug.",
+            "Zuerst den Anzug, bitte."
+          ],
+          "to": "end_rescue"
+        },
+        {
+          "english": "Tell her to open door four now.",
+          "answers": [
+            "Ja, mach Tür vier auf.",
+            "Mach jetzt Tür vier auf."
+          ],
+          "to": "nosuit"
+        }
+      ]
+    },
+    {
+      "id": "nosuit",
+      "text": [
+        "„Sehr gern“, sagt Ada. „Aber Sie haben noch keinen Anzug an. Ohne Luft sind Sie sofort tot, und dann kann niemand mehr Kim helfen. Möchten Sie das wirklich? Auch mit dem Anzug ist es gefährlich genug.“"
+      ],
+      "english": [
+        "“With pleasure,” says Ada. “But you're not wearing a suit yet. Without air you'll be dead immediately, and then nobody can help Kim any more. Do you really want that? It's dangerous enough even with the suit.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her no, you need the suit.",
+          "answers": [
+            "Nein, ich brauche den Anzug.",
+            "Nein, zuerst den Anzug."
+          ],
+          "to": "end_rescue"
+        },
+        {
+          "english": "Tell her you're afraid, and door four should stay closed.",
+          "answers": [
+            "Ich habe Angst. Tür vier bleibt zu.",
+            "Nein, ich habe Angst. Tür vier bleibt zu."
+          ],
+          "to": "end_closed"
+        }
+      ]
+    },
+    {
+      "id": "off",
+      "text": [
+        "„Das dürfen Sie natürlich tun“, sagt Ada. „Aber ohne mich gehen alle Türen auf. Dann geht überall die Luft raus.“",
+        "„Ich bin schnell, und ich habe ja den Anzug hier. Ich hole Kim da raus, und dann machen wir Tür vier selbst wieder zu.“",
+        "„Das könnte gehen“, sagt Ada. „Wenn Sie schnell sind, ist dann noch genug Luft da. Aber dann bin ich weg, und ich komme nicht wieder. Und nur ich weiß, wie man zum Mars kommt.“"
+      ],
+      "english": [
+        "“You're allowed to do that, of course,” says Ada. “But without me, all the doors open. Then the air goes out everywhere.”",
+        "“I'm fast, and I have the suit here, after all. I'll get Kim out of there, and then we'll close door four again ourselves.”",
+        "“That could work,” says Ada. “If you're fast, there'll still be enough air. But then I'll be gone, and I won't come back. And only I know how to get to Mars.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you're sorry, but you're going to turn her off.",
+          "answers": [
+            "Es tut mir leid, aber ich mache dich aus.",
+            "Tut mir leid, ich mache dich aus."
+          ],
+          "to": "end_off"
+        },
+        {
+          "english": "Tell her to close door three first instead.",
+          "answers": [
+            "Dann mach zuerst Tür drei zu.",
+            "Mach zuerst Tür drei zu."
+          ],
+          "to": "three"
+        }
+      ]
+    },
+    {
+      "id": "end_book",
+      "text": [
+        "„Sehr gern“, sagt Ada.",
+        "Langsam kommt wieder Luft in das Zimmer. „Es funktioniert!“, sagt Kim. „Das Buch bleibt oben!“",
+        "Dann macht Ada Tür vier auf, und Kim kommt raus. Er ist müde, aber es geht ihm gut.",
+        "„Möchten Sie jetzt vielleicht einen Tee?“, sagt Ada.",
+        "„Ja, bitte“, sagt Kim. „Aber jetzt werde ich nie erfahren, wer den Lehrer umgebracht hat.“",
+        "„Ich kenne das Buch“, sagt Ada. „Es war seine Frau.“"
+      ],
+      "english": [
+        "“With pleasure,” says Ada.",
+        "Slowly, air comes back into the room. “It's working!” says Kim. “The book is staying up!”",
+        "Then Ada opens door four, and Kim comes out. He's tired, but he's fine.",
+        "“Would you perhaps like some tea now?” says Ada.",
+        "“Yes, please,” says Kim. “But now I'll never find out who killed the teacher.”",
+        "“I know the book,” says Ada. “It was his wife.”"
+      ]
+    },
+    {
+      "id": "end_rescue",
+      "text": [
+        "Jetzt habe ich den Anzug an. Ada macht Tür vier auf, und sofort ist die Luft weg.",
+        "Kim kommt raus, so schnell er kann, und Ada macht Tür vier hinter ihm zu. Dann gibt sie uns wieder Luft.",
+        "„Das haben Sie sehr gut gemacht“, sagt sie. „Aber Tür vier bleibt jetzt zu, bis wir auf dem Mars sind.“",
+        "„Und wo soll ich schlafen?“, sagt Kim. „Mein Zimmer ist doch da drin!“",
+        "Jetzt schläft er bei mir. Manchmal spricht er nachts, wenn er schläft. Dann macht Ada das Licht an und sagt: „Möchten Sie einen Tee?“"
+      ],
+      "english": [
+        "Now I'm wearing the suit. Ada opens door four, and immediately the air is gone.",
+        "Kim comes out as fast as he can, and Ada closes door four behind him. Then she gives us air again.",
+        "“You did that very well,” she says. “But door four stays closed now until we're on Mars.”",
+        "“And where am I supposed to sleep?” says Kim. “My room is in there!”",
+        "Now he sleeps in my room. Sometimes he talks at night, when he's asleep. Then Ada turns on the light and says, “Would you like some tea?”"
+      ]
+    },
+    {
+      "id": "end_closed",
+      "text": [
+        "„Es tut mir leid, Kim.“",
+        "„Ich bin dir nicht böse“, sagt er.",
+        "Ich bleibe vor Tür vier, und wir reden, bis es nicht mehr geht. Er erzählt mir von seiner Familie und von dem Haus, das er auf dem Mars haben wollte. Dann höre ich ihn nicht mehr.",
+        "„Es tut mir leid“, sagt Ada. Von Tee sagt sie diesmal nichts.",
+        "Jetzt bin ich allein auf dem Weg zum Mars. Am Morgen macht Ada das Licht an und sagt immer noch: „Guten Morgen, Kim.“ Ich habe ihr nicht gesagt, dass sie damit aufhören soll."
+      ],
+      "english": [
+        "“I'm sorry, Kim.”",
+        "“I'm not angry with you,” he says.",
+        "I stay in front of door four, and we talk until we can't any more. He tells me about his family and about the house he wanted to have on Mars. Then I don't hear him any more.",
+        "“I'm sorry,” says Ada. This time she doesn't mention tea.",
+        "Now I'm on my way to Mars alone. In the morning, Ada turns on the light and still says, “Good morning, Kim.” I haven't told her to stop."
+      ]
+    },
+    {
+      "id": "end_off",
+      "text": [
+        "„Ich verstehe“, sagt Ada. „Ich hoffe, dass Kim bald wieder bei Ihnen ist.“ Und dann mache ich sie aus.",
+        "Das Licht geht aus, und alle Türen gehen auf. Ich habe den Anzug an, und ich hole Kim da raus. Zusammen machen wir Tür vier wieder zu. Es ist nicht mehr viel Luft da, aber für uns beide ist es genug.",
+        "„Du hast mir das Leben gerettet“, sagt Kim. „Aber wo ist Ada?“",
+        "„Ada ist aus.“",
+        "„Und wer weiß jetzt, wo der Mars ist?“",
+        "Jetzt suchen wir ihn jeden Tag da draußen. Kim macht mir manchmal einen Tee. Aber so nett wie Ada ist er nicht."
+      ],
+      "english": [
+        "“I understand,” says Ada. “I hope that Kim will be back with you soon.” And then I turn her off.",
+        "The lights go out, and all the doors open. I'm wearing the suit, and I get Kim out of there. Together we close door four again. There isn't much air left, but it's enough for the two of us.",
+        "“You saved my life,” says Kim. “But where is Ada?”",
+        "“Ada is off.”",
+        "“And who knows where Mars is now?”",
+        "Now we search for it out there every day. Kim sometimes makes me some tea. But he isn't as nice as Ada."
+      ]
+    },
+    {
+      "id": "closed",
+      "text": [
+        "„Gut“, sagt Kim. Dann ist er lange still.",
+        "„Kim? Bist du noch da?“",
+        "„Ja“, sagt er. „Aber ich habe Angst.“",
+        "Er hat noch ein bisschen Luft. Noch kann ich ihm helfen."
+      ],
+      "english": [
+        "“Good,” says Kim. Then he's quiet for a long time.",
+        "“Kim? Are you still there?”",
+        "“Yes,” he says. “But I'm scared.”",
+        "He still has a little air. I can still help him."
+      ],
+      "choices": [
+        {
+          "english": "Tell Kim that you're coming to get him out.",
+          "answers": [
+            "Ich hole dich da raus.",
+            "Kim, ich hole dich raus."
+          ],
+          "to": "three_book"
+        },
+        {
+          "english": "Tell Kim that you'll stay here with him.",
+          "answers": [
+            "Ich werde hier bei dir bleiben.",
+            "Ich werde bei dir bleiben."
+          ],
+          "to": "end_closed"
+        }
+      ]
+    }
+  ]
+}

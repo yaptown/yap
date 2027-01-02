@@ -1,0 +1,582 @@
+{
+  "language": "zho-hans",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "爸爸的饭店",
+  "title_english": "Dad's Restaurant",
+  "genre": "family drama",
+  "names": [
+    "梁",
+    "老梁",
+    "思雨"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "饭店",
+        "一家饭店"
+      ],
+      "english": "restaurant (一家饭店: a restaurant)"
+    },
+    {
+      "forms": [
+        "生日"
+      ],
+      "english": "birthday"
+    },
+    {
+      "forms": [
+        "妹妹"
+      ],
+      "english": "younger sister"
+    },
+    {
+      "forms": [
+        "菜"
+      ],
+      "english": "dish, food"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "今天是我爸的生日，他请了很多朋友来他的饭店吃饭。",
+        "今天的菜都是我妹妹思雨做的。她每天都在这里工作，她非常喜欢这个饭店。",
+        "“大家听我说！”爸拿着酒，看着我，“我工作了很久，现在不想工作了。一个月后，这个饭店就是你的了！”",
+        "大家都很高兴。可是我已经在一个学校找到了工作，坐车去要一天，一个月后我就要走了。这件事，我只告诉了思雨。",
+        "思雨没有笑。其实，她很想要这个饭店。可是爸说过，开饭店很难，他不想让她做。"
+      ],
+      "english": [
+        "Today is my dad's birthday, and he's invited a lot of friends to eat at his restaurant.",
+        "All of today's dishes were made by my younger sister Siyu. She works here every day, and she loves this restaurant.",
+        "“Listen, everybody!” Dad is holding a glass and looking at me. “I've worked for a long time, and now I want to stop. A month from now, this restaurant will be yours!”",
+        "Everybody is happy. But I've already found a job at a school a day's journey away, and I'm leaving in a month. The only person I've told is Siyu.",
+        "Siyu isn't smiling. In fact, she'd love to have this restaurant. But Dad once said that running a restaurant is hard, and he doesn't want her to do it."
+      ],
+      "choices": [
+        {
+          "english": "Tell Dad you've found a new job.",
+          "answers": [
+            "爸，我找到新工作了。",
+            "我找到工作了。",
+            "我有新工作了。"
+          ],
+          "to": "now"
+        },
+        {
+          "english": "Tell Dad thank you.",
+          "answers": [
+            "谢谢爸。",
+            "谢谢你，爸。",
+            "爸，谢谢你。"
+          ],
+          "to": "thanks"
+        },
+        {
+          "english": "Tell Dad you want to talk to him outside.",
+          "answers": [
+            "爸，我想跟你出去谈谈。",
+            "我们去外面谈谈吧。",
+            "爸，我们出去说吧。"
+          ],
+          "to": "outside"
+        }
+      ]
+    },
+    {
+      "id": "now",
+      "text": [
+        "大家都不说话了。",
+        "“什么工作？在哪儿？”爸问。",
+        "“在一个学校，坐车去要一天，”我说，“一个月后开始。”",
+        "“今天是我的生日，大家都在，你现在才告诉我？”爸拿着酒，一个人出去了。",
+        "思雨过来了。“你为什么现在才告诉他？”她问。"
+      ],
+      "english": [
+        "Everybody stops talking.",
+        "“What job? Where?” asks Dad.",
+        "“At a school. It takes a day to get there,” I say. “It starts in a month.”",
+        "“It's my birthday, everybody is here, and you only tell me now?” Dad takes his drink and goes out by himself.",
+        "Siyu comes over. “Why did you only tell him now?” she asks."
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll go and talk to Dad.",
+          "answers": [
+            "我去跟爸谈谈。",
+            "我去跟他谈谈。",
+            "我去找爸。"
+          ],
+          "to": "sad"
+        },
+        {
+          "english": "Tell her she should tell Dad she wants the restaurant.",
+          "answers": [
+            "你应该告诉爸，你想要饭店。",
+            "你去告诉爸，你想要饭店。",
+            "你应该跟爸说，你想要饭店。"
+          ],
+          "to": "siyun"
+        }
+      ]
+    },
+    {
+      "id": "siyun",
+      "text": [
+        "“我不敢，”思雨说，“他不想让我做。”",
+        "“可是你每天都在做！”",
+        "“我知道，”她说，“可是他觉得我只是在帮忙。”"
+      ],
+      "english": [
+        "“I don't dare,” says Siyu. “He doesn't want me to do it.”",
+        "“But you already do it every day!”",
+        "“I know,” she says. “But he thinks I'm only helping out.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll both go and tell him.",
+          "answers": [
+            "我们一起去告诉他。",
+            "我们一起去跟他说吧。",
+            "我们一起去吧。"
+          ],
+          "to": "bothn"
+        },
+        {
+          "english": "Tell her you'll tell him.",
+          "answers": [
+            "我去告诉他。",
+            "我去跟他说。",
+            "我去告诉爸。"
+          ],
+          "to": "suggestn"
+        }
+      ]
+    },
+    {
+      "id": "bothn",
+      "text": [
+        "爸坐在外面。",
+        "“爸，对不起，”我说，“我应该先跟你说。”",
+        "“爸，”思雨说，“把饭店给我吧。”",
+        "“给你？”爸说，“开饭店很难，每天都要工作，没有时间玩。我不想让你这样。”",
+        "“可是我喜欢！”思雨说，“我每天都在这里做菜，今天的菜也都是我做的。”",
+        "“那我呢？”我问爸，“你就想让我每天工作，不能玩？”",
+        "“我以为你想要。”爸说。他想了很久，然后问我：“你觉得她可以吗？”"
+      ],
+      "english": [
+        "Dad is sitting outside.",
+        "“I'm sorry, Dad,” I say. “I should have told you first.”",
+        "“Dad,” says Siyu, “give the restaurant to me.”",
+        "“To you?” says Dad. “Running a restaurant is hard. You have to work every day, and there's no time for fun. I don't want that for you.”",
+        "“But I like it!” says Siyu. “I cook here every day. I made all of today's dishes, too.”",
+        "“What about me?” I ask Dad. “You want me to work every day and have no fun?”",
+        "“I thought you wanted it,” says Dad. He thinks for a long time, and then he asks me, “Do you think she can do it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him she does it better than you.",
+          "answers": [
+            "她做得比我好。",
+            "她比我做得好。",
+            "她做得比我更好。"
+          ],
+          "to": "give"
+        },
+        {
+          "english": "Tell him the two of them should do it together.",
+          "answers": [
+            "你们一起做吧。",
+            "你跟她一起做吧。",
+            "你们可以一起做。"
+          ],
+          "to": "together"
+        }
+      ]
+    },
+    {
+      "id": "thanks",
+      "text": [
+        "“来，喝酒！”爸说。他高兴得一直在笑。",
+        "“老梁，你的孩子真好！”他的朋友都这么说。",
+        "思雨过来问我：“你一个月后就要走了，为什么不告诉他？”",
+        "“他这么高兴，我不敢说。你呢？你想要饭店，为什么不告诉他？”",
+        "“我也不敢，”思雨说，“我知道他不想让我做。”"
+      ],
+      "english": [
+        "“Come on, drink!” says Dad. He's so happy that he can't stop smiling.",
+        "“Old Liang, what a good child you have!” say his friends.",
+        "Siyu comes over and asks me, “You're leaving in a month. Why don't you tell him?”",
+        "“He's so happy that I don't dare. What about you? You want the restaurant. Why don't you tell him?”",
+        "“I don't dare, either,” says Siyu. “I know he doesn't want me to do it.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll both go and tell him.",
+          "answers": [
+            "我们一起去告诉他。",
+            "我们一起去告诉他吧。",
+            "我们一起去跟他说。"
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell her not to say anything today.",
+          "answers": [
+            "今天别说了。",
+            "今天先别说。",
+            "今天你先别说。"
+          ],
+          "to": "later"
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "我们一起去找爸。",
+        "“爸，我找到新工作了，”我说，“一个月后就走，这个饭店我不能要。”",
+        "爸不笑了。“你要走？那饭店怎么办？”",
+        "“给我！”思雨马上说。",
+        "爸看看我，又看看她。“你？开饭店很难，每天都要工作，没有时间玩。我不想让你这样。”",
+        "“可是我喜欢！”思雨说，“我每天都在这里做菜，今天的菜也都是我做的。”",
+        "爸想了很久。然后他问我：“你觉得她可以吗？”"
+      ],
+      "english": [
+        "We go to Dad together.",
+        "“Dad, I've found a new job,” I say. “I'm leaving in a month. I can't take the restaurant.”",
+        "Dad stops smiling. “You're leaving? Then what about the restaurant?”",
+        "“Give it to me!” Siyu says at once.",
+        "Dad looks at me, then at her. “You? Running a restaurant is hard. You have to work every day, and there's no time for fun. I don't want that for you.”",
+        "“But I like it!” says Siyu. “I cook here every day. I made all of today's dishes, too.”",
+        "Dad thinks for a long time. Then he asks me, “Do you think she can do it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him she does it better than you.",
+          "answers": [
+            "她做得比我好。",
+            "她比我做得好。",
+            "她做得比我更好。"
+          ],
+          "to": "give"
+        },
+        {
+          "english": "Tell him the two of them should do it together.",
+          "answers": [
+            "你们一起做吧。",
+            "你跟她一起做吧。",
+            "你们可以一起做。"
+          ],
+          "to": "together"
+        }
+      ]
+    },
+    {
+      "id": "outside",
+      "text": [
+        "外面没有人。",
+        "“怎么了？”爸问，“你不高兴吗？”"
+      ],
+      "english": [
+        "There's nobody outside.",
+        "“What's wrong?” asks Dad. “Aren't you happy?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you've found a new job.",
+          "answers": [
+            "我找到新工作了。",
+            "爸，我找到工作了。",
+            "我有新工作了。"
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Tell him it's nothing, you're very happy.",
+          "answers": [
+            "没什么，我很高兴。",
+            "没有，我很高兴。",
+            "没什么，我非常高兴。"
+          ],
+          "to": "later"
+        }
+      ]
+    },
+    {
+      "id": "later",
+      "text": [
+        "晚上，大家都回家了，饭店里只有我和爸。",
+        "爸给了我一本书。里面都是他自己写的：每个菜怎么做，要注意什么，他都写了。",
+        "“这是给你的，”他说，“我写了很久。你好好学吧。”"
+      ],
+      "english": [
+        "At night, everybody has gone home. Only Dad and I are left in the restaurant.",
+        "Dad gives me a book. He wrote it all himself: how to make every dish, and what to watch out for.",
+        "“This is for you,” he says. “It took me a long time to write. Study it well.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you can't take it, you've found a new job.",
+          "answers": [
+            "我不能要，我找到新工作了。",
+            "爸，我不能要，我有新工作了。",
+            "我找到新工作了，不能要。"
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Tell him OK, you'll take the restaurant.",
+          "answers": [
+            "好，那我要这个饭店。",
+            "好，我要饭店。",
+            "好，我要这个饭店。"
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "“新工作？”爸问，“在哪儿？”",
+        "“在一个学校，坐车去要一天。一个月后开始。”",
+        "爸坐下了。“我以为你想要这个饭店。”他说。",
+        "“我知道，”我说，“可是我更想去学校工作。”",
+        "“那饭店怎么办？”他问，“我不想把它卖给别人。”"
+      ],
+      "english": [
+        "“A new job?” asks Dad. “Where?”",
+        "“At a school. It takes a day to get there. It starts in a month.”",
+        "Dad sits down. “I thought you wanted this restaurant,” he says.",
+        "“I know,” I say. “But I'd rather work at the school.”",
+        "“So what about the restaurant?” he asks. “I don't want to sell it to somebody else.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him Siyu wants the restaurant.",
+          "answers": [
+            "思雨想要饭店。",
+            "思雨想要这个饭店。",
+            "思雨很想要饭店。"
+          ],
+          "to": "suggest"
+        },
+        {
+          "english": "Tell him you won't leave, then.",
+          "answers": [
+            "那我不走了。",
+            "我不走了。",
+            "那我不去了。"
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "sad",
+      "text": [
+        "爸坐在外面。",
+        "“对不起，”我说，“我应该先跟你说。”",
+        "“我以为你想要这个饭店。”爸说。",
+        "“你没有问过我。”我说。",
+        "“那饭店怎么办？”他问，“我不想把它卖给别人。”"
+      ],
+      "english": [
+        "Dad is sitting outside.",
+        "“I'm sorry,” I say. “I should have told you first.”",
+        "“I thought you wanted this restaurant,” says Dad.",
+        "“You never asked me,” I say.",
+        "“So what about the restaurant?” he asks. “I don't want to sell it to somebody else.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him Siyu wants the restaurant.",
+          "answers": [
+            "思雨想要饭店。",
+            "思雨想要这个饭店。",
+            "思雨很想要饭店。"
+          ],
+          "to": "suggest"
+        },
+        {
+          "english": "Tell him you won't leave, then.",
+          "answers": [
+            "那我不走了。",
+            "我不走了。",
+            "那我不去了。"
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "suggest",
+      "text": [
+        "“思雨想要饭店？”爸说，“她没告诉过我。”",
+        "“因为她不敢。你说过，你不想让她做。”",
+        "“开饭店很难，”爸说，“每天都要工作，没有时间玩。我不想让她这样。”",
+        "“可是她每天都在这里工作，”我说，“今天的菜也都是她做的。她喜欢这个工作。”"
+      ],
+      "english": [
+        "“Siyu wants the restaurant?” says Dad. “She's never told me.”",
+        "“Because she doesn't dare. You once said you didn't want her to do it.”",
+        "“Running a restaurant is hard,” says Dad. “You have to work every day, and there's no time for fun. I don't want that for her.”",
+        "“But she works here every day,” I say. “She made all of today's dishes, too. She likes this work.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to go and ask her.",
+          "answers": [
+            "你去问问她吧。",
+            "你去问她吧。",
+            "你应该去问她。"
+          ],
+          "to": "asks"
+        },
+        {
+          "english": "Tell him to think about it some more.",
+          "answers": [
+            "你再想想吧。",
+            "你再想一想。",
+            "那你再想想。"
+          ],
+          "to": "think"
+        }
+      ]
+    },
+    {
+      "id": "suggestn",
+      "text": [
+        "爸坐在外面。",
+        "“爸，对不起，”我说，“我应该先跟你说。可是有人想要这个饭店：思雨。”",
+        "“思雨？”爸说，“她没告诉过我。”",
+        "“因为她不敢。你说过，你不想让她做。”",
+        "“开饭店很难，”爸说，“每天都要工作，没有时间玩。我不想让她这样。”",
+        "“可是她每天都在这里工作，”我说，“今天的菜也都是她做的。她喜欢这个工作。”"
+      ],
+      "english": [
+        "Dad is sitting outside.",
+        "“I'm sorry, Dad,” I say. “I should have told you first. But there is somebody who wants this restaurant: Siyu.”",
+        "“Siyu?” says Dad. “She's never told me.”",
+        "“Because she doesn't dare. You once said you didn't want her to do it.”",
+        "“Running a restaurant is hard,” says Dad. “You have to work every day, and there's no time for fun. I don't want that for her.”",
+        "“But she works here every day,” I say. “She made all of today's dishes, too. She likes this work.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to go and ask her.",
+          "answers": [
+            "你去问问她吧。",
+            "你去问她吧。",
+            "你应该去问她。"
+          ],
+          "to": "asks"
+        },
+        {
+          "english": "Tell him to think about it some more.",
+          "answers": [
+            "你再想想吧。",
+            "你再想一想。",
+            "那你再想想。"
+          ],
+          "to": "think"
+        }
+      ]
+    },
+    {
+      "id": "asks",
+      "text": [
+        "爸就去找思雨了。",
+        "“你真的想要这个饭店吗？”他问。",
+        "“当然想！”思雨说，“你终于问我了！”",
+        "一个月后，饭店是思雨的了，我也去学校工作了。",
+        "现在爸每天都去饭店吃饭。他打电话告诉我：“思雨做的菜，比我做的更好！”",
+        "“你告诉她了吗？”我问。",
+        "“没有，”爸说，“你也别告诉她。”"
+      ],
+      "english": [
+        "So Dad goes to find Siyu.",
+        "“Do you really want this restaurant?” he asks.",
+        "“Of course I do!” says Siyu. “You finally asked me!”",
+        "A month later, the restaurant is Siyu's, and I've started work at the school.",
+        "Now Dad goes to eat at the restaurant every day. He calls and tells me, “Siyu's cooking is even better than mine!”",
+        "“Have you told her?” I ask.",
+        "“No,” says Dad. “And don't you tell her, either.”"
+      ]
+    },
+    {
+      "id": "think",
+      "text": [
+        "“好，我再想想。”爸说。",
+        "一个月后，我走了。爸还在想，他什么都没跟思雨说。",
+        "又过了一个月，思雨给我打电话：“我自己开了一家饭店！不大，可是每天都有很多人来吃饭。”",
+        "“那爸怎么说？”",
+        "“他很不高兴。没有人帮他做菜，他就把他的饭店卖了，”思雨说，“可是昨天他来我这里吃饭了。他吃了很多，然后问我：‘你这里需要人帮忙吗？’”"
+      ],
+      "english": [
+        "“OK, I'll think about it some more,” says Dad.",
+        "A month later, I leave. Dad is still thinking. He hasn't said anything to Siyu.",
+        "Another month goes by, and Siyu calls me. “I've opened my own restaurant! It isn't big, but a lot of people come to eat every day.”",
+        "“What does Dad say?”",
+        "“He's very upset. He had nobody to help him cook, so he sold his restaurant,” says Siyu. “But yesterday he came to eat at mine. He ate a lot, and then he asked me, 'Do you need any help here?'”"
+      ]
+    },
+    {
+      "id": "give",
+      "text": [
+        "爸马上去告诉大家：“我刚才说得不对。这个饭店，我要给思雨！”",
+        "“太好了，老梁！”一个朋友说，“我们来这里，就是因为喜欢吃她做的菜！”",
+        "爸看着思雨。“他们都知道你做得好，”他说，“我怎么不知道？”",
+        "一个月后，我要走了。思雨给我做了很多菜，让我在车上吃。",
+        "“学校里的菜一定没有我做的好，”她说，“你一定要回来吃饭。”"
+      ],
+      "english": [
+        "Dad goes straight over and tells everybody, “What I said before was wrong. I'm giving this restaurant to Siyu!”",
+        "“Great, Old Liang!” says a friend. “We come here because we like her cooking!”",
+        "Dad looks at Siyu. “They all know how good you are,” he says. “How come I didn't?”",
+        "A month later, it's time for me to leave. Siyu has made me a lot of food to eat on the way.",
+        "“The food at the school can't be as good as mine,” she says. “You have to come back and eat here.”"
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "“一起做？”爸说，“可是我不想工作了。”",
+        "“开饭店很难，可是有你帮我，我就不怕，”思雨说，“你在家看电影，我需要你的时候，再给你打电话。”",
+        "“好，”爸说，“那饭店就给你了。”",
+        "一个月后，我去学校工作了。我打电话问思雨：“爸在家看电影吗？”",
+        "“看电影？”思雨说，“他每天都来饭店！他坐在那里，告诉大家怎么做菜！”",
+        "“我是来吃饭的！”我听到爸说。"
+      ],
+      "english": [
+        "“Together?” says Dad. “But I don't want to work anymore.”",
+        "“Running a restaurant is hard, but with you to help me, I'm not afraid,” says Siyu. “You watch movies at home, and I'll call you when I need you.”",
+        "“OK,” says Dad. “Then the restaurant is yours.”",
+        "A month later, I've started work at the school. I call Siyu and ask, “Is Dad at home watching movies?”",
+        "“Movies?” says Siyu. “He comes to the restaurant every day! He sits there and tells everybody how to cook!”",
+        "“I'm here to eat!” I hear Dad say."
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "“太好了！”爸说。",
+        "我给学校打电话，说我不去了。一个月后，饭店就是我的了。",
+        "我学做菜，可是做得很不好，菜还是思雨做的。有一天，她对我说：“我要走了。我在其他饭店找到了工作。”",
+        "“你走了，我怎么办？”我问。",
+        "“我不知道，”她说，“这是你的饭店，不是我的。”",
+        "现在是我做菜，来吃饭的人不多。我一直在想，我为什么没有告诉爸，思雨想要这个饭店呢？"
+      ],
+      "english": [
+        "“Wonderful!” says Dad.",
+        "I call the school and tell them I'm not coming. A month later, the restaurant is mine.",
+        "I'm learning to cook, but I'm very bad at it, so Siyu still does the cooking. One day she tells me, “I'm leaving. I've found a job at another restaurant.”",
+        "“If you leave, what will I do?” I ask.",
+        "“I don't know,” she says. “It's your restaurant, not mine.”",
+        "Now I do the cooking, and not many people come to eat. I keep wondering why I didn't tell Dad that Siyu wanted this restaurant."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,393 @@
+{
+  "language": "deu",
+  "grams": 1500,
+  "choice_grams": 1000,
+  "title": "Das Kind auf dem Schiff",
+  "title_english": "The Child on the Ship",
+  "genre": "adventure",
+  "names": [
+    "Finn",
+    "Finns",
+    "Hansen"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Schiff"
+      ],
+      "english": "ship"
+    },
+    {
+      "forms": [
+        "Kapitän"
+      ],
+      "english": "captain"
+    },
+    {
+      "forms": [
+        "Insel"
+      ],
+      "english": "island"
+    },
+    {
+      "forms": [
+        "Boot"
+      ],
+      "english": "boat"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Ich arbeite auf dem Schiff von Kapitän Hansen. Wir sind auf dem Wasser, und das Land kann man schon nicht mehr sehen.",
+        "Aber jeden Tag ist etwas vom Essen weg. Wer macht das? Heute sehe ich mal unten im Schiff nach.",
+        "Und da ist ein Junge! Er ist noch ein Kind, und er ist ganz allein.",
+        "„Du darfst dem Kapitän nichts sagen! Bitte!“, sagt er."
+      ],
+      "english": [
+        "I work on Captain Hansen’s ship. We’re out on the water, and you can’t see the land anymore.",
+        "But every day some of the food is gone. Who’s doing that? Today I have a look down below in the ship.",
+        "And there’s a boy! He’s still a child, and he’s all alone.",
+        "“You mustn’t tell the captain anything! Please!” he says."
+      ],
+      "choices": [
+        {
+          "english": "Ask him what he's doing here.",
+          "answers": [
+            "Was machst du denn hier?",
+            "Was machst du hier?"
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Ask him if he'd like something to eat.",
+          "answers": [
+            "Möchtest du etwas essen?",
+            "Willst du etwas essen?"
+          ],
+          "to": "food"
+        },
+        {
+          "english": "Tell him that the captain has to know.",
+          "answers": [
+            "Der Kapitän muss das wissen.",
+            "Das muss der Kapitän wissen."
+          ],
+          "to": "must"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "„Ich suche meinen Papa“, sagt der Junge. „Ich bin Finn. Papa wollte nur einen Tag mit dem Boot raus. Aber er ist nicht nach Hause gekommen.“",
+        "„Und warum bist du dann hier bei uns?“",
+        "„Papa ist auf der Insel! Da ist er immer, wenn er allein sein will. Ich war auch mal mit ihm da, und da haben wir euer Schiff gesehen. Jetzt will ich mit dem Schiff zur Insel. Keiner weiß, dass ich hier bin. Die Polizei war schon auf der Insel, aber nur ganz kurz. Die sagen, da ist keiner.“",
+        "„Weiß deine Mutter auch nichts davon?“",
+        "„Nein“, sagt Finn. „Aber Papa braucht Hilfe! Und ihr habt doch auch ein Boot!“"
+      ],
+      "english": [
+        "“I’m looking for my dad,” says the boy. “I’m Finn. Dad only wanted to go out in his boat for one day. But he didn’t come home.”",
+        "“And why are you here with us, then?”",
+        "“Dad is on the island! That’s where he always is when he wants to be alone. I was there with him once too, and we saw your ship then. Now I want to get to the island on the ship. Nobody knows that I’m here. The police have already been to the island, but only very briefly. They say there’s nobody there.”",
+        "“Doesn’t your mother know about it either?”",
+        "“No,” says Finn. “But Dad needs help! And you have a boat here too!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you both have to talk to the captain.",
+          "answers": [
+            "Wir müssen mit dem Kapitän reden.",
+            "Wir müssen zum Kapitän."
+          ],
+          "to": "cap"
+        },
+        {
+          "english": "Tell him the two of you will take the boat to the island.",
+          "answers": [
+            "Wir fahren mit dem Boot zur Insel.",
+            "Wir zwei fahren mit dem Boot."
+          ],
+          "to": "boat"
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "text": [
+        "„Ja, bitte!“, sagt er. Ich bringe ihm etwas zu essen, und bald ist nichts mehr davon da.",
+        "„Danke“, sagt er dann. „Ich bin Finn. Ich suche meinen Papa. Er wollte nur einen Tag mit dem Boot raus. Aber er ist nicht nach Hause gekommen.“",
+        "„Und warum bist du dann hier bei uns?“",
+        "„Papa ist auf der Insel! Da ist er immer, wenn er allein sein will. Ich war auch mal mit ihm da, und da haben wir euer Schiff gesehen. Jetzt will ich mit dem Schiff zur Insel. Keiner weiß, dass ich hier bin. Die Polizei war schon auf der Insel, aber nur ganz kurz. Die sagen, da ist keiner. Aber er ist bestimmt da! Und ihr habt doch auch ein Boot!“"
+      ],
+      "english": [
+        "“Yes, please!” he says. I bring him something to eat, and soon there’s none of it left.",
+        "“Thank you,” he says then. “I’m Finn. I’m looking for my dad. He only wanted to go out in his boat for one day. But he didn’t come home.”",
+        "“And why are you here with us, then?”",
+        "“Dad is on the island! That’s where he always is when he wants to be alone. I was there with him once too, and we saw your ship then. Now I want to get to the island on the ship. Nobody knows that I’m here. The police have already been to the island, but only very briefly. They say there’s nobody there. But he’s definitely there! And you have a boat here too!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you both have to talk to the captain.",
+          "answers": [
+            "Wir müssen mit dem Kapitän reden.",
+            "Wir müssen zum Kapitän."
+          ],
+          "to": "cap"
+        },
+        {
+          "english": "Tell him the two of you will take the boat to the island.",
+          "answers": [
+            "Wir fahren mit dem Boot zur Insel.",
+            "Wir zwei fahren mit dem Boot."
+          ],
+          "to": "boat"
+        }
+      ]
+    },
+    {
+      "id": "must",
+      "text": [
+        "„Nein, bitte nicht!“, sagt der Junge. „Dann muss ich nach Hause, und keiner will Papa helfen!“",
+        "„Wo ist denn dein Papa?“",
+        "„Auf der Insel! Da ist er immer, wenn er allein sein will. Ich war auch mal mit ihm da, und da haben wir euer Schiff gesehen. Jetzt will ich mit dem Schiff zur Insel. Papa wollte nur einen Tag mit dem Boot raus. Aber er ist nicht nach Hause gekommen.“",
+        "„Hast du das der Polizei gesagt?“",
+        "„Ja, und sie waren auch da, aber nur ganz kurz. Sie sagen, da ist keiner. Aber ich weiß es besser! Und ihr habt doch auch ein Boot. Bitte! Ich bin Finn, und mein Papa ist ganz allein.“"
+      ],
+      "english": [
+        "“No, please don’t!” says the boy. “Then I have to go home, and nobody wants to help Dad!”",
+        "“Where is your dad, then?”",
+        "“On the island! That’s where he always is when he wants to be alone. I was there with him once too, and we saw your ship then. Now I want to get to the island on the ship. Dad only wanted to go out in his boat for one day. But he didn’t come home.”",
+        "“Did you tell the police that?”",
+        "“Yes, and they went there too, but only very briefly. They say there’s nobody there. But I know better! And you have a boat here too. Please! I’m Finn, and my dad is all alone.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you both have to talk to the captain.",
+          "answers": [
+            "Wir müssen mit dem Kapitän reden.",
+            "Wir müssen zum Kapitän."
+          ],
+          "to": "cap"
+        },
+        {
+          "english": "Tell him the two of you will take the boat to the island.",
+          "answers": [
+            "Wir fahren mit dem Boot zur Insel.",
+            "Wir zwei fahren mit dem Boot."
+          ],
+          "to": "boat"
+        }
+      ]
+    },
+    {
+      "id": "boat",
+      "text": [
+        "Ich weiß, wo die Insel ist. Aber Hansen soll nichts davon wissen. Er und die Männer sind gerade beim Essen, und wir fahren schnell mit dem Boot los.",
+        "Eine Stunde später sehen wir die Insel. Aber hier ist das Wasser gar nicht mehr ruhig, und immer mehr davon kommt ins Boot.",
+        "„Kannst du schwimmen, Finn?“",
+        "„Ein bisschen“, sagt er. Er hat Angst.",
+        "Die Insel ist schon ganz in der Nähe. Aber auf dem Weg zurück zum Schiff ist das Wasser ruhig."
+      ],
+      "english": [
+        "I know where the island is. But Hansen isn’t supposed to know anything about it. He and the men are just having their meal, and we quickly set off in the boat.",
+        "An hour later we see the island. But here the water isn’t calm at all anymore, and more and more of it is coming into the boat.",
+        "“Can you swim, Finn?”",
+        "“A little,” he says. He’s afraid.",
+        "The island is already very near. But on the way back to the ship the water is calm."
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going on.",
+          "answers": [
+            "Wir fahren weiter.",
+            "Wir müssen weiter."
+          ],
+          "to": "end_night"
+        },
+        {
+          "english": "Say that you're going back.",
+          "answers": [
+            "Wir fahren zurück.",
+            "Wir müssen zurück."
+          ],
+          "to": "back"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "Wir kommen gut zurück, aber auf dem Schiff wartet Hansen schon. Er ist sehr wütend.",
+        "„Seid ihr verrückt? Und was macht das Kind hier?“",
+        "Finn erzählt ihm von der Insel. Dann spricht Hansen mit Finns Mutter. „Bitte bringen Sie Finn nach Hause!“, sagt sie.",
+        "„Seine Mutter wartet“, sagt Hansen zu mir. „Die Insel ist nur eine Stunde von hier. Aber die Polizei sagt, da ist keiner. Was denkst du? Fahren wir zuerst zur Insel, oder fahren wir sofort zurück?“"
+      ],
+      "english": [
+        "We get back all right, but Hansen is already waiting on the ship. He’s very angry.",
+        "“Are you crazy? And what’s the child doing here?”",
+        "Finn tells him about the island. Then Hansen talks to Finn’s mother. “Please bring Finn home!” she says.",
+        "“His mother is waiting,” Hansen says to me. “The island is only an hour from here. But the police say there’s nobody there. What do you think? Do we go to the island first, or do we go back right away?”"
+      ],
+      "choices": [
+        {
+          "english": "Say you have to go to the island first.",
+          "answers": [
+            "Wir müssen zuerst zur Insel.",
+            "Wir fahren zuerst zur Insel."
+          ],
+          "to": "island"
+        },
+        {
+          "english": "Say you have to take Finn home right away.",
+          "answers": [
+            "Wir müssen Finn sofort nach Hause bringen.",
+            "Finn muss sofort nach Hause."
+          ],
+          "to": "end_home"
+        }
+      ]
+    },
+    {
+      "id": "cap",
+      "text": [
+        "„Was macht denn ein Kind auf dem Schiff?“, sagt Hansen.",
+        "Finn erzählt ihm von der Insel. Dann spricht Hansen mit Finns Mutter. „Oh Gott, er lebt!“, sagt sie. „Bitte bringen Sie Finn nach Hause!“",
+        "„Seine Mutter wartet“, sagt Hansen zu mir. „Die Insel ist nur eine Stunde von hier. Aber die Polizei sagt, da ist keiner. Was denkst du? Fahren wir zuerst zur Insel, oder fahren wir sofort zurück?“"
+      ],
+      "english": [
+        "“What’s a child doing on the ship?” says Hansen.",
+        "Finn tells him about the island. Then Hansen talks to Finn’s mother. “Oh God, he’s alive!” she says. “Please bring Finn home!”",
+        "“His mother is waiting,” Hansen says to me. “The island is only an hour from here. But the police say there’s nobody there. What do you think? Do we go to the island first, or do we go back right away?”"
+      ],
+      "choices": [
+        {
+          "english": "Say you have to go to the island first.",
+          "answers": [
+            "Wir müssen zuerst zur Insel.",
+            "Wir fahren zuerst zur Insel."
+          ],
+          "to": "island"
+        },
+        {
+          "english": "Say you have to take Finn home right away.",
+          "answers": [
+            "Wir müssen Finn sofort nach Hause bringen.",
+            "Finn muss sofort nach Hause."
+          ],
+          "to": "end_home"
+        }
+      ]
+    },
+    {
+      "id": "island",
+      "text": [
+        "Hansen wartet mit dem Schiff. Zum Glück ist das Wasser ganz ruhig. Finn und ich fahren mit dem Boot zur Insel.",
+        "„Papa! Wo bist du?“",
+        "Wir hören nichts. Aber da ist ein kleines Haus, und Finn geht sofort rein.",
+        "„Das Buch hier gehört Papa!“, sagt er. „Das hat er gerade erst gekauft. Er war hier!“",
+        "Aber wo ist er jetzt? Wir sehen keinen. Und dann hören wir Hansen: „Kommt zurück! Bald kann man nichts mehr sehen!“"
+      ],
+      "english": [
+        "Hansen waits with the ship. Luckily the water is quite calm. Finn and I go to the island in the boat.",
+        "“Dad! Where are you?”",
+        "We hear nothing. But there’s a little house, and Finn goes straight in.",
+        "“This book here belongs to Dad!” he says. “He only just bought it. He was here!”",
+        "But where is he now? We don’t see anybody. And then we hear Hansen: “Come back! Soon you won’t be able to see anything!”"
+      ],
+      "choices": [
+        {
+          "english": "Say you're not going yet: his father must be here.",
+          "answers": [
+            "Wir gehen noch nicht. Dein Vater muss hier sein.",
+            "Nein, er muss hier sein. Wir gehen weiter."
+          ],
+          "to": "end_found"
+        },
+        {
+          "english": "Say that you have to go back to the ship now.",
+          "answers": [
+            "Wir müssen jetzt zurück.",
+            "Wir müssen zurück zum Schiff."
+          ],
+          "to": "end_police"
+        }
+      ]
+    },
+    {
+      "id": "end_found",
+      "text": [
+        "Wir gehen immer weiter. Und dann sehen wir einen Mann. Er liegt unten am Wasser.",
+        "„Papa!“, sagt Finn.",
+        "„Finn? Bist du das wirklich?“ Der Mann ist krank und sehr müde, aber er lebt. „Das Boot ist weg, und ich konnte nicht nach Hause. Wie kommst du denn hierher?“",
+        "„Mit dem Schiff da, Papa! Das haben wir doch mal zusammen gesehen.“",
+        "Hansen bringt uns alle zurück. „Du hast die Wahrheit gesagt, Finn“, sagt er. „Gut gemacht!“",
+        "Und Finn kann endlich seine Mutter anrufen. „Ich habe Papa gefunden!“, sagt er. „Wir kommen nach Hause!“"
+      ],
+      "english": [
+        "We go on and on. And then we see a man. He’s lying down by the water.",
+        "“Dad!” says Finn.",
+        "“Finn? Is that really you?” The man is ill and very tired, but he’s alive. “The boat is gone, and I couldn’t get home. How did you get here?”",
+        "“On that ship there, Dad! We saw it together once, remember?”",
+        "Hansen takes us all back. “You were telling the truth, Finn,” he says. “Well done!”",
+        "And Finn can finally call his mother. “I’ve found Dad!” he says. “We’re coming home!”"
+      ]
+    },
+    {
+      "id": "end_police",
+      "text": [
+        "„Nein!“, sagt Finn. Aber dann kommt er doch mit, und das Buch hat er dabei.",
+        "„Das gehört Papa“, sagt er zu Hansen. „Das hat er gerade erst gekauft, und es war in dem Haus auf der Insel.“",
+        "„Dann ist da ja doch jemand!“, sagt Hansen. „Aber jetzt kann man nichts mehr sehen.“ Er spricht sofort mit der Polizei.",
+        "Am Morgen kommen sie und finden Finns Vater. Er ist krank und sehr müde, aber er lebt.",
+        "„Papa, ich war da!“, sagt Finn zu ihm. „Ich war sogar im Haus!“",
+        "„Und ich war unten am Wasser und habe geschlafen“, sagt sein Vater. „Danke, Finn. Ohne dich und das Buch wäre ich jetzt noch da.“"
+      ],
+      "english": [
+        "“No!” says Finn. But then he does come along, and he has the book with him.",
+        "“This belongs to Dad,” he says to Hansen. “He only just bought it, and it was in the house on the island.”",
+        "“Then there is somebody there after all!” says Hansen. “But now you can’t see anything anymore.” He talks to the police at once.",
+        "In the morning they come and find Finn’s father. He’s ill and very tired, but he’s alive.",
+        "“Dad, I was there!” Finn tells him. “I was even in the house!”",
+        "“And I was down by the water, asleep,” says his father. “Thank you, Finn. Without you and the book I’d still be there now.”"
+      ]
+    },
+    {
+      "id": "end_night",
+      "text": [
+        "Dann ist zu viel Wasser im Boot, und wir müssen schwimmen. Aber Finn bleibt immer bei mir.",
+        "Endlich sind wir auf der Insel. Unser Boot ist weg, und uns ist sehr kalt. Aber da ist ein kleines Haus, und ein Mann kommt raus.",
+        "„Finn?“, sagt er. „Bist du das wirklich?“",
+        "„Papa!“",
+        "Am Morgen kommt Hansen, und die Polizei ist dabei. Sie wissen von Finns Mutter, dass Finn weg ist, und von Finn wissen sie, wo die Insel ist. Sie bringen uns alle nach Hause. Aber Hansen ist sehr wütend auf mich. „Das war mein Boot!“, sagt er. „Für dich habe ich keine Arbeit mehr!“",
+        "„Ich schon“, sagt Finns Vater zu mir. „Mein Boot ist auch weg, und ich muss ein neues kaufen. Und ich möchte nie wieder allein raus. Willst du mit mir arbeiten?“"
+      ],
+      "english": [
+        "Then there’s too much water in the boat, and we have to swim. But Finn stays with me the whole time.",
+        "At last we’re on the island. Our boat is gone, and we’re very cold. But there’s a little house, and a man comes out.",
+        "“Finn?” he says. “Is that really you?”",
+        "“Dad!”",
+        "In the morning Hansen comes, and the police are with him. They know from Finn’s mother that Finn is gone, and they know from Finn where the island is. They take us all home. But Hansen is very angry with me. “That was my boat!” he says. “I have no more work for you!”",
+        "“I do,” Finn’s father says to me. “My boat is gone too, and I have to buy a new one. And I never want to go out alone again. Do you want to work with me?”"
+      ]
+    },
+    {
+      "id": "end_home",
+      "text": [
+        "Wir fahren zurück, und Finn will nicht mehr mit mir reden.",
+        "Seine Mutter wartet schon auf ihn. „Mama, Papa ist auf der Insel!“, sagt Finn. „Die Polizei war nur ganz kurz da!“",
+        "Also fährt seine Mutter mit der Polizei noch einmal hin, und jetzt sehen sie überall nach. Sie finden seinen Vater. Er lebt, aber er ist sehr krank.",
+        "Später gehe ich ihn besuchen. „Ich konnte euer Schiff von der Insel aus sehen“, sagt er. „Ich dachte, ihr kommt mich holen. Aber dann war es wieder weg.“",
+        "„Das war mein Fehler. Tut mir leid.“"
+      ],
+      "english": [
+        "We go back, and Finn doesn’t want to talk to me anymore.",
+        "His mother is already waiting for him. “Mom, Dad is on the island!” says Finn. “The police were only there very briefly!”",
+        "So his mother goes there again with the police, and this time they look everywhere. They find his father. He’s alive, but he’s very ill.",
+        "Later I go to visit him. “I could see your ship from the island,” he says. “I thought you were coming to get me. But then it was gone again.”",
+        "“That was my mistake. I’m sorry.”"
+      ]
+    }
+  ]
+}

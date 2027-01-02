@@ -1,0 +1,533 @@
+{
+  "language": "deu",
+  "grams": 750,
+  "choice_grams": 750,
+  "title": "Wer bist du?",
+  "title_english": "Who Are You?",
+  "genre": "psychological",
+  "names": [
+    "Simon"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Arzt"
+      ],
+      "english": "doctor"
+    },
+    {
+      "forms": [
+        "Brief"
+      ],
+      "english": "letter"
+    },
+    {
+      "forms": [
+        "Frau"
+      ],
+      "english": "woman"
+    },
+    {
+      "forms": [
+        "wolltest"
+      ],
+      "english": "you wanted"
+    },
+    {
+      "forms": [
+        "neben"
+      ],
+      "english": "next to"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Ich bin zu Hause und will noch schlafen. Aber ich bin nicht allein: Neben mir liegt ein Mann. Ich habe ihn noch nie gesehen.",
+        "„Hallo“, sagt er. „Willst du Kaffee? Ohne Kaffee willst du ja nie reden.“",
+        "Ja, so bin ich. Aber wie kann er das wissen? Ich habe Angst."
+      ],
+      "english": [
+        "I'm at home and want to go on sleeping. But I'm not alone: there's a man lying next to me. I've never seen him before.",
+        "“Hello,” he says. “Do you want coffee? You never want to talk without coffee, after all.”",
+        "Yes, that's what I'm like. But how can he know that? I'm afraid."
+      ],
+      "choices": [
+        {
+          "english": "Ask him who he is.",
+          "answers": [
+            "Wer bist du?",
+            "Wer sind Sie?"
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Ask him what he's doing here.",
+          "answers": [
+            "Was machst du hier?",
+            "Was machen Sie hier?"
+          ],
+          "to": "here"
+        },
+        {
+          "english": "Tell him to get out.",
+          "answers": [
+            "Raus hier!",
+            "Raus!",
+            "Geh raus!",
+            "Geh weg!"
+          ],
+          "to": "out"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "„Ich bin Simon“, sagt er. „Wir waren zusammen, du und ich.“",
+        "„Nein. Ich kenne dich nicht!“",
+        "„Nicht mehr. Du hast mich gestern vergessen. Es gibt einen Arzt, der so etwas machen kann. Du wolltest das so. Und dann wolltest du nur noch schlafen.“",
+        "„Und wenn das so ist, warum bist du dann noch hier?“",
+        "„Ich weiß, ich sollte schon weg sein. Aber ich wollte noch einmal bei dir sein. Und dann konnte ich nicht gehen.“"
+      ],
+      "english": [
+        "“I'm Simon,” he says. “We were together, you and I.”",
+        "“No. I don't know you!”",
+        "“Not any more. You forgot me yesterday. There's a doctor who can do something like that. You wanted it that way. And then you just wanted to sleep.”",
+        "“And if that's so, then why are you still here?”",
+        "“I know, I should be gone already. But I wanted to be with you one more time. And then I couldn't go.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why you wanted to forget him.",
+          "answers": [
+            "Warum wollte ich dich vergessen?",
+            "Und warum wollte ich dich vergessen?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him that none of this is true.",
+          "answers": [
+            "Das ist alles nicht wahr.",
+            "Das ist nicht wahr.",
+            "Das ist nicht die Wahrheit."
+          ],
+          "to": "proof"
+        },
+        {
+          "english": "Tell him to go now.",
+          "answers": [
+            "Du musst jetzt gehen.",
+            "Geh jetzt, bitte.",
+            "Bitte geh jetzt."
+          ],
+          "to": "end_blind"
+        }
+      ]
+    },
+    {
+      "id": "here",
+      "text": [
+        "„Ich war hier zu Hause, mit dir“, sagt er. „Ich bin Simon. Wir waren zusammen, du und ich.“",
+        "„Nein. Ich kenne dich nicht!“",
+        "„Nicht mehr. Du hast mich gestern vergessen. Es gibt einen Arzt, der so etwas machen kann. Du wolltest das so. Und dann wolltest du nur noch schlafen.“",
+        "„Und wenn das so ist, warum bist du dann noch hier?“",
+        "„Ich weiß, ich sollte schon weg sein. Aber ich wollte noch einmal bei dir sein. Und dann konnte ich nicht gehen.“"
+      ],
+      "english": [
+        "“This was my home, with you,” he says. “I'm Simon. We were together, you and I.”",
+        "“No. I don't know you!”",
+        "“Not any more. You forgot me yesterday. There's a doctor who can do something like that. You wanted it that way. And then you just wanted to sleep.”",
+        "“And if that's so, then why are you still here?”",
+        "“I know, I should be gone already. But I wanted to be with you one more time. And then I couldn't go.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why you wanted to forget him.",
+          "answers": [
+            "Warum wollte ich dich vergessen?",
+            "Und warum wollte ich dich vergessen?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him that none of this is true.",
+          "answers": [
+            "Das ist alles nicht wahr.",
+            "Das ist nicht wahr.",
+            "Das ist nicht die Wahrheit."
+          ],
+          "to": "proof"
+        },
+        {
+          "english": "Tell him to go now.",
+          "answers": [
+            "Du musst jetzt gehen.",
+            "Geh jetzt, bitte.",
+            "Bitte geh jetzt."
+          ],
+          "to": "end_blind"
+        }
+      ]
+    },
+    {
+      "id": "out",
+      "text": [
+        "„Ja, ich gehe gleich“, sagt er. „Aber zuerst musst du etwas wissen. Ich bin Simon. Wir waren zusammen, du und ich.“",
+        "„Nein. Ich kenne dich nicht!“",
+        "„Nicht mehr. Du hast mich gestern vergessen. Es gibt einen Arzt, der so etwas machen kann. Du wolltest das so. Und dann wolltest du nur noch schlafen.“",
+        "„Und wenn das so ist, warum bist du dann noch hier?“",
+        "„Ich weiß, ich sollte schon weg sein. Aber ich wollte noch einmal bei dir sein. Und dann konnte ich nicht gehen.“"
+      ],
+      "english": [
+        "“Yes, I'll go in a moment,” he says. “But first you have to know something. I'm Simon. We were together, you and I.”",
+        "“No. I don't know you!”",
+        "“Not any more. You forgot me yesterday. There's a doctor who can do something like that. You wanted it that way. And then you just wanted to sleep.”",
+        "“And if that's so, then why are you still here?”",
+        "“I know, I should be gone already. But I wanted to be with you one more time. And then I couldn't go.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why you wanted to forget him.",
+          "answers": [
+            "Warum wollte ich dich vergessen?",
+            "Und warum wollte ich dich vergessen?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him that none of this is true.",
+          "answers": [
+            "Das ist alles nicht wahr.",
+            "Das ist nicht wahr.",
+            "Das ist nicht die Wahrheit."
+          ],
+          "to": "proof"
+        },
+        {
+          "english": "Tell him to go now.",
+          "answers": [
+            "Du musst jetzt gehen.",
+            "Geh jetzt, bitte.",
+            "Bitte geh jetzt."
+          ],
+          "to": "end_blind"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "„Da war eine Frau“, sagt Simon. „Ich war oft bei ihr, und ich habe dir nichts davon gesagt. Dann hast du uns zusammen gesehen.“",
+        "„Und wo ist sie jetzt?“",
+        "„Weg. Ich will sie nie wieder sehen.“",
+        "Ich glaube, das ist die Wahrheit. Aber für mich ist das alles nie passiert."
+      ],
+      "english": [
+        "“There was a woman,” says Simon. “I was with her often, and I didn't tell you anything about it. Then you saw us together.”",
+        "“And where is she now?”",
+        "“Gone. I never want to see her again.”",
+        "I think that's the truth. But for me none of it ever happened."
+      ],
+      "choices": [
+        {
+          "english": "Ask him what was good between you two.",
+          "answers": [
+            "Was war gut bei uns?",
+            "Was war denn gut bei uns?"
+          ],
+          "to": "good"
+        },
+        {
+          "english": "Ask him what he wants now.",
+          "answers": [
+            "Was willst du jetzt?",
+            "Und was willst du jetzt?"
+          ],
+          "to": "want"
+        },
+        {
+          "english": "Tell him to go now.",
+          "answers": [
+            "Du musst jetzt gehen.",
+            "Geh jetzt, bitte.",
+            "Bitte geh jetzt."
+          ],
+          "to": "end_know"
+        }
+      ]
+    },
+    {
+      "id": "proof",
+      "text": [
+        "„Doch“, sagt Simon. „Ich weiß alles über dich. Du hast Angst, wenn du allein bist. Und du willst Kinder haben, aber das hast du nur mir gesagt.“",
+        "Das ist alles richtig. Aber das kann doch niemand wissen!",
+        "„Hier ist auch ein Brief“, sagt er. „Den hast du gestern geschrieben, für dich selbst.“"
+      ],
+      "english": [
+        "“Yes, it is,” says Simon. “I know everything about you. You're afraid when you're alone. And you want to have children, but you've told only me that.”",
+        "That's all correct. But nobody can know that!",
+        "“There's also a letter here,” he says. “You wrote it yesterday, for yourself.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to see the letter.",
+          "answers": [
+            "Ich will den Brief sehen.",
+            "Ich möchte den Brief sehen.",
+            "Gib mir den Brief."
+          ],
+          "to": "letter"
+        },
+        {
+          "english": "Tell him that you don't want to see the letter.",
+          "answers": [
+            "Ich will den Brief nicht sehen.",
+            "Nein, ich will den Brief nicht sehen."
+          ],
+          "to": "tell"
+        }
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "„Gut“, sagt Simon. „Aber du solltest die Wahrheit wissen. Da war eine Frau. Ich war oft bei ihr, und ich habe dir nichts davon gesagt. Dann hast du uns zusammen gesehen.“",
+        "„Und wo ist sie jetzt?“",
+        "„Weg. Ich will sie nie wieder sehen.“",
+        "Ich glaube, das ist die Wahrheit. Aber für mich ist das alles nie passiert."
+      ],
+      "english": [
+        "“All right,” says Simon. “But you should know the truth. There was a woman. I was with her often, and I didn't tell you anything about it. Then you saw us together.”",
+        "“And where is she now?”",
+        "“Gone. I never want to see her again.”",
+        "I think that's the truth. But for me none of it ever happened."
+      ],
+      "choices": [
+        {
+          "english": "Ask him what was good between you two.",
+          "answers": [
+            "Was war gut bei uns?",
+            "Was war denn gut bei uns?"
+          ],
+          "to": "good"
+        },
+        {
+          "english": "Ask him what he wants now.",
+          "answers": [
+            "Was willst du jetzt?",
+            "Und was willst du jetzt?"
+          ],
+          "to": "want"
+        },
+        {
+          "english": "Tell him to go now.",
+          "answers": [
+            "Du musst jetzt gehen.",
+            "Geh jetzt, bitte.",
+            "Bitte geh jetzt."
+          ],
+          "to": "end_know"
+        }
+      ]
+    },
+    {
+      "id": "letter",
+      "text": [
+        "Ja, das habe ich selbst geschrieben:",
+        "„Du hast einen Mann vergessen. Du wolltest es so, und es ist besser so. Geh nicht zu ihm zurück!“",
+        "„Warum ist es besser so?“",
+        "„Da war eine Frau“, sagt Simon. „Ich war oft bei ihr, und ich habe dir nichts davon gesagt. Dann hast du uns zusammen gesehen. Die Frau ist jetzt weg, und ich will sie nie wieder sehen.“",
+        "Ich glaube ihm. Aber für mich ist das nie passiert. Muss ich heute noch tun, was ich gestern wollte?"
+      ],
+      "english": [
+        "Yes, I wrote this myself:",
+        "“You have forgotten a man. You wanted it that way, and it's better that way. Don't go back to him!”",
+        "“Why is it better that way?”",
+        "“There was a woman,” says Simon. “I was with her often, and I didn't tell you anything about it. Then you saw us together. The woman is gone now, and I never want to see her again.”",
+        "I believe him. But for me it never happened. Do I still have to do today what I wanted yesterday?"
+      ],
+      "choices": [
+        {
+          "english": "Ask him what was good between you two.",
+          "answers": [
+            "Was war gut bei uns?",
+            "Was war denn gut bei uns?"
+          ],
+          "to": "good"
+        },
+        {
+          "english": "Ask him what he wants now.",
+          "answers": [
+            "Was willst du jetzt?",
+            "Und was willst du jetzt?"
+          ],
+          "to": "want"
+        },
+        {
+          "english": "Tell him to go now.",
+          "answers": [
+            "Du musst jetzt gehen.",
+            "Geh jetzt, bitte.",
+            "Bitte geh jetzt."
+          ],
+          "to": "end_know"
+        }
+      ]
+    },
+    {
+      "id": "good",
+      "text": [
+        "„Oh, viel!“, sagt Simon. „Mein Vater war krank, und du hast jeden Tag Essen für ihn gemacht. Und du wolltest mit mir Französisch lernen. Aber ich kann immer noch kein Französisch.“",
+        "Das ist schön. Aber ich weiß nichts mehr davon.",
+        "„Und jetzt?“, sagt er."
+      ],
+      "english": [
+        "“Oh, a lot!” says Simon. “My father was ill, and you made food for him every day. And you wanted to learn French with me. But I still can't speak any French.”",
+        "That's lovely. But I don't remember any of it.",
+        "“And now?” he says."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he can stay for a coffee.",
+          "answers": [
+            "Du kannst auf einen Kaffee bleiben.",
+            "Du kannst noch auf einen Kaffee bleiben."
+          ],
+          "to": "end_coffee"
+        },
+        {
+          "english": "Tell him that you need time.",
+          "answers": [
+            "Ich brauche Zeit.",
+            "Ich brauche noch Zeit."
+          ],
+          "to": "end_time"
+        },
+        {
+          "english": "Tell him to go now.",
+          "answers": [
+            "Du musst jetzt gehen.",
+            "Geh jetzt, bitte.",
+            "Bitte geh jetzt."
+          ],
+          "to": "end_know"
+        }
+      ]
+    },
+    {
+      "id": "want",
+      "text": [
+        "„Ich möchte bleiben“, sagt Simon. „Und ich will dir immer die Wahrheit sagen. Das hätte ich schon früher tun sollen.“",
+        "Er hat Angst, das kann ich sehen. Aber ich kenne ihn doch gar nicht!",
+        "„Und du?“, sagt er. „Was willst du?“"
+      ],
+      "english": [
+        "“I'd like to stay,” says Simon. “And I want to always tell you the truth. I should have done that before.”",
+        "He's afraid, I can see that. But I don't know him at all!",
+        "“And you?” he says. “What do you want?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he can stay for a coffee.",
+          "answers": [
+            "Du kannst auf einen Kaffee bleiben.",
+            "Du kannst noch auf einen Kaffee bleiben."
+          ],
+          "to": "end_coffee"
+        },
+        {
+          "english": "Tell him that you need time.",
+          "answers": [
+            "Ich brauche Zeit.",
+            "Ich brauche noch Zeit."
+          ],
+          "to": "end_time"
+        },
+        {
+          "english": "Tell him to go now.",
+          "answers": [
+            "Du musst jetzt gehen.",
+            "Geh jetzt, bitte.",
+            "Bitte geh jetzt."
+          ],
+          "to": "end_know"
+        }
+      ]
+    },
+    {
+      "id": "end_blind",
+      "text": [
+        "„In Ordnung“, sagt Simon. Er will noch etwas sagen. Aber dann geht er.",
+        "Jetzt bin ich allein. Und hier liegt ein Brief. Den habe ich selbst geschrieben:",
+        "„Du hast einen Mann vergessen. Du wolltest es so, und es ist besser so. Geh nicht zu ihm zurück!“",
+        "Warum? Das weiß ich nicht mehr. Aber ich habe es selbst geschrieben, also wird es wohl richtig sein.",
+        "Ich mache mir einen Kaffee. Und es geht mir gut."
+      ],
+      "english": [
+        "“All right,” says Simon. He wants to say something else. But then he goes.",
+        "Now I'm alone. And there's a letter lying here. I wrote it myself:",
+        "“You have forgotten a man. You wanted it that way, and it's better that way. Don't go back to him!”",
+        "Why? I don't know any more. But I wrote it myself, so it's probably right.",
+        "I make myself a coffee. And I'm fine."
+      ]
+    },
+    {
+      "id": "end_know",
+      "text": [
+        "„Ja“, sagt Simon. „Ich verstehe.“",
+        "Dann sagt er noch: „Es tut mir leid. Alles.“",
+        "„Danke, dass du mir die Wahrheit gesagt hast.“",
+        "Dann ist er weg.",
+        "Gestern wollte ich das alles nur vergessen. Heute weiß ich, was passiert ist, und ich kann ohne ihn leben. Ich brauche den Arzt nicht mehr."
+      ],
+      "english": [
+        "“Yes,” says Simon. “I understand.”",
+        "Then he adds, “I'm sorry. For everything.”",
+        "“Thank you for telling me the truth.”",
+        "Then he's gone.",
+        "Yesterday I just wanted to forget all this. Today I know what happened, and I can live without him. I don't need the doctor any more."
+      ]
+    },
+    {
+      "id": "end_coffee",
+      "text": [
+        "„Wirklich? Sehr gern!“, sagt Simon.",
+        "Er weiß genau, wie ich meinen Kaffee haben will.",
+        "„Du weißt alles über mich. Aber ich weiß nichts über dich.“",
+        "„Was willst du denn wissen?“",
+        "„Alles. Aber dieses Mal will ich nur die Wahrheit hören.“",
+        "Dann reden wir. Vielleicht wird es wieder gut mit uns, und vielleicht nicht. Aber heute kann er bleiben."
+      ],
+      "english": [
+        "“Really? I'd love to!” says Simon.",
+        "He knows exactly how I want my coffee.",
+        "“You know everything about me. But I know nothing about you.”",
+        "“What do you want to know?”",
+        "“Everything. But this time I only want to hear the truth.”",
+        "Then we talk. Maybe things will be good between us again, and maybe not. But today he can stay."
+      ]
+    },
+    {
+      "id": "end_time",
+      "text": [
+        "„Wie viel Zeit?“",
+        "„Das weiß ich noch nicht.“",
+        "„Gut“, sagt Simon. „Ich kann warten.“ Dann geht er.",
+        "Jeden Tag kommt ein Brief von ihm. Er erzählt mir von uns, von früher. Er erzählt auch, was nicht schön war.",
+        "Und so langsam weiß ich, wer Simon ist.",
+        "Heute habe ich ihm auch einen Brief geschrieben: „Komm zum Kaffee. Aber nur zum Kaffee.“"
+      ],
+      "english": [
+        "“How much time?”",
+        "“I don't know yet.”",
+        "“All right,” says Simon. “I can wait.” Then he goes.",
+        "Every day a letter comes from him. He tells me about us, about before. He also tells me the things that weren't nice.",
+        "And little by little I know who Simon is.",
+        "Today I wrote him a letter too: “Come for coffee. But only for coffee.”"
+      ]
+    }
+  ]
+}

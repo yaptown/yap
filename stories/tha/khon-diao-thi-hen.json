@@ -1,0 +1,530 @@
+{
+  "language": "tha",
+  "grams": 2500,
+  "choice_grams": 1500,
+  "title": "คนเดียวที่เห็น",
+  "title_english": "The Only One Who Saw",
+  "genre": "courtroom drama",
+  "names": [
+    "ศักดิ์",
+    "นิดา"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "พยาน"
+      ],
+      "english": "witness"
+    },
+    {
+      "forms": [
+        "ผู้พิพากษา"
+      ],
+      "english": "judge"
+    },
+    {
+      "forms": [
+        "ผลัก"
+      ],
+      "english": "to push"
+    },
+    {
+      "forms": [
+        "ติดคุก",
+        "คุก"
+      ],
+      "english": "to be in prison (คุก: prison)"
+    },
+    {
+      "forms": [
+        "ค้างไว้"
+      ],
+      "english": "to owe, to leave unpaid"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "ฉันทำงานที่ร้านของคุณนิดา ร้านอยู่ตรงท่าเรือ คืนหนึ่งคุณนิดาตกลงไปในน้ำ แล้วก็บอกตำรวจว่าคุณศักดิ์ผลัก",
+        "คุณศักดิ์เคยทำงานที่ร้านเหมือนกัน คืนนั้นเขามาขอเงินที่คุณนิดาค้างไว้ แล้วเขาก็โกรธมาก วันนี้เขาต้องมาที่ศาล ถ้าศาลเชื่อคุณนิดา เขาจะติดคุก",
+        "ฉันเป็นพยานคนเดียว ฉันบอกตำรวจว่าเห็นคุณศักดิ์จับแขนคุณนิดา ทุกคนก็เลยคิดว่าฉันเห็นเขาผลัก",
+        "แต่ที่ฉันเห็นไม่ใช่แบบนั้น คุณนิดาเมาแล้วก็ตกลงไปเอง คุณศักดิ์โดดลงไปช่วย เขาจับแขนคุณนิดา แล้วดึงขึ้นมาจากน้ำ แต่คุณนิดาเมามากจนจำเรื่องนี้ไม่ได้",
+        "หลังจากคืนนั้นสองวัน ตำรวจมาถามฉันที่ร้าน คุณนิดายืนอยู่ด้วย ฉันไม่กล้าพูดว่าเจ้าของร้านเมา ฉันก็เลยเล่าไม่หมด",
+        "ก่อนเข้าไปในศาล คุณนิดาเดินมาหาฉัน “พูดเหมือนที่บอกตำรวจนะ ศาลต้องรู้ว่าศักดิ์ทำอะไรกับฉัน”"
+      ],
+      "english": [
+        "I work at Khun Nida's shop. The shop is at the pier. One night, Khun Nida fell into the water, and she told the police that Khun Sak had pushed her.",
+        "Khun Sak used to work at the shop too. That night he came to ask for the money that Khun Nida owed him, and he got very angry. Today he has to come to court. If the court believes Khun Nida, he'll go to prison.",
+        "I'm the only witness. I told the police that I saw Khun Sak holding Khun Nida's arm, so everyone thinks I saw him push her.",
+        "But that isn't what I saw. Khun Nida was drunk and fell in by herself. Khun Sak jumped in to help. He took hold of her arm and pulled her up out of the water. But Khun Nida was so drunk that she doesn't remember this.",
+        "Two days after that night, the police came to the shop to ask me about it. Khun Nida was standing there too. I didn't dare to say that the owner of the shop was drunk, so I didn't tell them everything.",
+        "Before we go into the court, Khun Nida comes over to me. “Say the same as you told the police. The court has to know what Sak did to me.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her what she remembers about that night.",
+          "answers": [
+            "คุณจำอะไรได้บ้างคะ",
+            "คืนนั้นคุณจำอะไรได้บ้างคะ",
+            "คุณนิดาจำอะไรได้บ้างคะ"
+          ],
+          "to": "remember"
+        },
+        {
+          "english": "Tell her that Sak didn't push her.",
+          "answers": [
+            "คุณศักดิ์ไม่ได้ผลักคุณค่ะ",
+            "คุณศักดิ์ไม่ได้ผลักคุณนะคะ",
+            "เขาไม่ได้ผลักคุณค่ะ"
+          ],
+          "to": "tell"
+        }
+      ]
+    },
+    {
+      "id": "remember",
+      "text": [
+        "“ฉันดื่มไปเยอะ จำได้แค่ว่ามีมือมาจับแขนฉัน” คุณนิดาตอบ “ตอนฉันมองหน้าเขา ก็เห็นว่าเป็นศักดิ์ เขาโกรธฉันเรื่องเงิน เขาต้องเป็นคนผลักฉันแน่ๆ”",
+        "คุณนิดาไม่ได้โกหก คุณนิดาเชื่อแบบนั้นจริงๆ แต่มือนั้นไม่ได้ผลัก มือนั้นดึงคุณนิดาขึ้นมาจากน้ำ"
+      ],
+      "english": [
+        "“I'd drunk a lot. All I remember is a hand taking hold of my arm,” answers Khun Nida. “When I looked at his face, I saw it was Sak. He was angry with me about the money. It must have been him who pushed me.”",
+        "Khun Nida isn't lying. She really believes it. But that hand didn't push her. That hand pulled her up out of the water."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that Sak helped her.",
+          "answers": [
+            "คุณศักดิ์ช่วยคุณค่ะ",
+            "คุณศักดิ์ช่วยคุณไว้ค่ะ",
+            "เขาช่วยคุณนะคะ"
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Tell her you'll say the same as before.",
+          "answers": [
+            "ฉันจะพูดเหมือนที่บอกตำรวจค่ะ",
+            "ค่ะ ฉันจะพูดเหมือนที่บอกตำรวจ"
+          ],
+          "to": "court_a"
+        }
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "ฉันเล่าให้คุณนิดาฟังว่าคืนนั้นคุณนิดาตกลงไปเอง แล้วคุณศักดิ์ก็โดดลงไปช่วย คุณนิดาตกใจมาก",
+        "“แน่ใจเหรอ แล้วทำไมเพิ่งมาบอกฉันวันนี้”",
+        "“แน่ใจค่ะ ฉันเห็นกับตา แต่ฉันกลัวคุณโกรธ”",
+        "“ถ้าคนรู้ว่าฉันเมา แล้วยังทำให้คนที่ช่วยฉันต้องมาศาล ใครจะมาที่ร้านอีก” คุณนิดาบอก “อย่าพูดเรื่องนี้ในศาลนะ ถ้าพูด พรุ่งนี้ก็ไม่ต้องมาทำงาน”"
+      ],
+      "english": [
+        "I tell Khun Nida that she fell in by herself that night, and that Khun Sak jumped in to help her. Khun Nida is shocked.",
+        "“Are you sure? And why are you only telling me this today?”",
+        "“I'm sure. I saw it with my own eyes. But I was afraid you'd be angry.”",
+        "“If people find out that I was drunk, and that I got the man who helped me taken to court, who'll ever come to the shop again?” says Khun Nida. “Don't talk about this in court. If you do, don't come to work tomorrow.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you have to tell the truth.",
+          "answers": [
+            "ฉันต้องพูดความจริงค่ะ",
+            "ฉันต้องบอกความจริงค่ะ"
+          ],
+          "to": "court_b"
+        },
+        {
+          "english": "Ask her to tell the truth herself.",
+          "answers": [
+            "คุณพูดความจริงเองได้ไหมคะ",
+            "คุณบอกความจริงเองได้ไหมคะ"
+          ],
+          "to": "court_c"
+        },
+        {
+          "english": "Tell her that you won't say anything.",
+          "answers": [
+            "ฉันจะไม่พูดค่ะ",
+            "ฉันจะไม่พูดเรื่องนี้ค่ะ",
+            "ค่ะ ฉันจะไม่บอกใคร"
+          ],
+          "to": "court_b2"
+        }
+      ]
+    },
+    {
+      "id": "court_a",
+      "text": [
+        "ในศาลมีคนเยอะมาก คุณศักดิ์นั่งอยู่กับทนายของเขา คุณนิดานั่งอยู่อีกฝั่ง ผู้พิพากษาเรียกฉันขึ้นไปพูด",
+        "ทนายของคุณนิดาถามก่อน “คืนนั้น คุณเห็นคุณศักดิ์จับแขนคุณนิดาใช่ไหมครับ”"
+      ],
+      "english": [
+        "There are a lot of people in the court. Khun Sak is sitting with his lawyer. Khun Nida is sitting on the other side. The judge calls me up to speak.",
+        "Khun Nida's lawyer asks first. “That night, you saw Khun Sak holding Khun Nida's arm, is that right?”"
+      ],
+      "choices": [
+        {
+          "english": "Just say yes.",
+          "answers": [
+            "ใช่ค่ะ",
+            "ใช่ค่ะ ฉันเห็น",
+            "ค่ะ ฉันเห็น"
+          ],
+          "to": "yes_a"
+        },
+        {
+          "english": "Say yes, but he was helping her.",
+          "answers": [
+            "ใช่ค่ะ แต่เขากำลังช่วยคุณนิดา",
+            "ใช่ค่ะ แต่เขาช่วยคุณนิดา",
+            "ใช่ค่ะ แต่คุณศักดิ์กำลังช่วยคุณนิดา"
+          ],
+          "to": "truth_a"
+        }
+      ]
+    },
+    {
+      "id": "court_b",
+      "text": [
+        "“งั้นก็อย่ามาขอโทษฉันทีหลังนะ” คุณนิดาบอก แล้วก็เดินเข้าไปในศาล",
+        "ข้างในมีคนเยอะมาก คุณศักดิ์นั่งอยู่กับทนายของเขา ผู้พิพากษาเรียกฉันขึ้นไปพูด",
+        "ทนายของคุณนิดาถามก่อน “คืนนั้น คุณเห็นคุณศักดิ์จับแขนคุณนิดาใช่ไหมครับ”"
+      ],
+      "english": [
+        "“Then don't come and say sorry to me later,” says Khun Nida, and she walks into the court.",
+        "There are a lot of people inside. Khun Sak is sitting with his lawyer. The judge calls me up to speak.",
+        "Khun Nida's lawyer asks first. “That night, you saw Khun Sak holding Khun Nida's arm, is that right?”"
+      ],
+      "choices": [
+        {
+          "english": "Just say yes.",
+          "answers": [
+            "ใช่ค่ะ",
+            "ใช่ค่ะ ฉันเห็น",
+            "ค่ะ ฉันเห็น"
+          ],
+          "to": "yes_b"
+        },
+        {
+          "english": "Say yes, but he was helping her.",
+          "answers": [
+            "ใช่ค่ะ แต่เขากำลังช่วยคุณนิดา",
+            "ใช่ค่ะ แต่เขาช่วยคุณนิดา",
+            "ใช่ค่ะ แต่คุณศักดิ์กำลังช่วยคุณนิดา"
+          ],
+          "to": "truth_b"
+        }
+      ]
+    },
+    {
+      "id": "court_b2",
+      "text": [
+        "“ขอบคุณมาก ฉันจะไม่ลืมเลย” คุณนิดาบอก แล้วเราก็เข้าไปในศาล",
+        "ข้างในมีคนเยอะมาก คุณศักดิ์นั่งอยู่กับทนายของเขา ผู้พิพากษาเรียกฉันขึ้นไปพูด",
+        "ทนายของคุณนิดาถามก่อน “คืนนั้น คุณเห็นคุณศักดิ์จับแขนคุณนิดาใช่ไหมครับ”"
+      ],
+      "english": [
+        "“Thank you so much. I won't forget this,” says Khun Nida, and we go into the court.",
+        "There are a lot of people inside. Khun Sak is sitting with his lawyer. The judge calls me up to speak.",
+        "Khun Nida's lawyer asks first. “That night, you saw Khun Sak holding Khun Nida's arm, is that right?”"
+      ],
+      "choices": [
+        {
+          "english": "Just say yes.",
+          "answers": [
+            "ใช่ค่ะ",
+            "ใช่ค่ะ ฉันเห็น",
+            "ค่ะ ฉันเห็น"
+          ],
+          "to": "yes_b"
+        },
+        {
+          "english": "Say yes, but he was helping her.",
+          "answers": [
+            "ใช่ค่ะ แต่เขากำลังช่วยคุณนิดา",
+            "ใช่ค่ะ แต่เขาช่วยคุณนิดา",
+            "ใช่ค่ะ แต่คุณศักดิ์กำลังช่วยคุณนิดา"
+          ],
+          "to": "truth_b"
+        }
+      ]
+    },
+    {
+      "id": "court_c",
+      "text": [
+        "“ให้ฉันบอกทุกคนว่าฉันเมาเหรอ”",
+        "“ค่ะ ถ้าไม่มีคุณศักดิ์ คุณอาจจะตายไปแล้วนะคะ”",
+        "คุณนิดาบอกว่าขอคิดดูก่อน แล้วเราก็เข้าไปในศาล ผู้พิพากษาเรียกฉันขึ้นไปพูด",
+        "ทนายของคุณนิดาถามฉัน “คืนนั้น คุณเห็นคุณศักดิ์จับแขนคุณนิดาใช่ไหมครับ”"
+      ],
+      "english": [
+        "“You want me to tell everyone that I was drunk?”",
+        "“Yes. Without Khun Sak, you might be dead now.”",
+        "Khun Nida says she needs to think about it, and we go into the court. The judge calls me up to speak.",
+        "Khun Nida's lawyer asks me, “That night, you saw Khun Sak holding Khun Nida's arm, is that right?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, but he was helping her.",
+          "answers": [
+            "ใช่ค่ะ แต่เขากำลังช่วยคุณนิดา",
+            "ใช่ค่ะ แต่เขาช่วยคุณนิดา",
+            "ใช่ค่ะ แต่คุณศักดิ์กำลังช่วยคุณนิดา"
+          ],
+          "to": "truth_b"
+        },
+        {
+          "english": "Ask Nida to tell the court what happened.",
+          "answers": [
+            "คุณนิดาคะ ช่วยเล่าให้ทุกคนฟังหน่อยค่ะ",
+            "คุณนิดาเล่าให้ทุกคนฟังเองได้ไหมคะ",
+            "คุณนิดาช่วยเล่าเองได้ไหมคะ"
+          ],
+          "to": "end_self"
+        }
+      ]
+    },
+    {
+      "id": "yes_a",
+      "text": [
+        "“ขอบคุณครับ แค่นี้ครับ” ทนายนั่งลง",
+        "คุณศักดิ์ลุกขึ้น “ผมไม่ได้ผลักครับท่าน คุณนิดาตกลงไปเอง ผมลงไปช่วย” เขามองฉัน “คุณก็อยู่ที่นั่น คุณเห็นทุกอย่าง”",
+        "ผู้พิพากษาถามฉันว่า “คุณมีอะไรจะบอกศาลอีกไหม”"
+      ],
+      "english": [
+        "“Thank you. That's all.” The lawyer sits down.",
+        "Khun Sak stands up. “I didn't push her, sir. She fell in by herself, and I went in to help her.” He looks at me. “You were there too. You saw everything.”",
+        "The judge asks me, “Do you have anything else to tell the court?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that Sak is telling the truth.",
+          "answers": [
+            "คุณศักดิ์พูดความจริงค่ะ",
+            "มีค่ะ คุณศักดิ์พูดความจริง",
+            "เขาพูดความจริงค่ะ"
+          ],
+          "to": "truth_a"
+        },
+        {
+          "english": "Say that you have nothing else to say.",
+          "answers": [
+            "ไม่มีค่ะ",
+            "ไม่มีแล้วค่ะ",
+            "ไม่มีอะไรแล้วค่ะ"
+          ],
+          "to": "end_silent"
+        }
+      ]
+    },
+    {
+      "id": "yes_b",
+      "text": [
+        "“ขอบคุณครับ แค่นี้ครับ” ทนายนั่งลง คุณนิดายิ้มให้ฉัน",
+        "คุณศักดิ์ลุกขึ้น “ผมไม่ได้ผลักครับท่าน คุณนิดาตกลงไปเอง ผมลงไปช่วย” เขามองฉัน “คุณก็อยู่ที่นั่น คุณเห็นทุกอย่าง”",
+        "ผู้พิพากษาถามฉันว่า “คุณมีอะไรจะบอกศาลอีกไหม”"
+      ],
+      "english": [
+        "“Thank you. That's all.” The lawyer sits down. Khun Nida smiles at me.",
+        "Khun Sak stands up. “I didn't push her, sir. She fell in by herself, and I went in to help her.” He looks at me. “You were there too. You saw everything.”",
+        "The judge asks me, “Do you have anything else to tell the court?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that Sak is telling the truth.",
+          "answers": [
+            "คุณศักดิ์พูดความจริงค่ะ",
+            "มีค่ะ คุณศักดิ์พูดความจริง",
+            "เขาพูดความจริงค่ะ"
+          ],
+          "to": "truth_b"
+        },
+        {
+          "english": "Say that you have nothing else to say.",
+          "answers": [
+            "ไม่มีค่ะ",
+            "ไม่มีแล้วค่ะ",
+            "ไม่มีอะไรแล้วค่ะ"
+          ],
+          "to": "end_silent"
+        }
+      ]
+    },
+    {
+      "id": "truth_a",
+      "text": [
+        "ฉันเล่าให้ศาลฟังทุกอย่าง คุณนิดาเมา ตกลงไปเอง แล้วคุณศักดิ์ก็โดดลงไปดึงขึ้นมา แล้วฉันก็บอกว่า ตอนนั้นฉันไม่กล้าเล่าให้ตำรวจฟัง เพราะคุณนิดาเป็นเจ้าของร้าน",
+        "“แต่ฉันจำได้ว่ามีมือมาจับแขนฉันนะ” คุณนิดาบอก “มือของศักดิ์”",
+        "คุณศักดิ์มองฉัน เขารอให้ฉันพูดเรื่องนี้มานานแล้ว"
+      ],
+      "english": [
+        "I tell the court everything. Khun Nida was drunk, she fell in by herself, and Khun Sak jumped in and pulled her up. And I say that I didn't dare to tell the police at the time, because Khun Nida is the owner of the shop.",
+        "“But I remember a hand taking hold of my arm,” says Khun Nida. “Sak's hand.”",
+        "Khun Sak looks at me. He has waited a long time for me to say this."
+      ],
+      "choices": [
+        {
+          "english": "Tell Nida that the hand was helping her.",
+          "answers": [
+            "มือนั้นช่วยคุณค่ะ",
+            "มือนั้นกำลังช่วยคุณค่ะ",
+            "มือของเขาช่วยคุณค่ะ"
+          ],
+          "to": "end_hand"
+        },
+        {
+          "english": "Tell Sak that you're sorry.",
+          "answers": [
+            "ขอโทษค่ะคุณศักดิ์",
+            "คุณศักดิ์คะ ฉันขอโทษ",
+            "ฉันขอโทษนะคะคุณศักดิ์"
+          ],
+          "to": "end_sorry"
+        }
+      ]
+    },
+    {
+      "id": "truth_b",
+      "text": [
+        "ฉันเล่าให้ศาลฟังทุกอย่าง คุณนิดาเมา ตกลงไปเอง แล้วคุณศักดิ์ก็โดดลงไปดึงขึ้นมา",
+        "คุณนิดาลุกขึ้นทันที “ไม่จริงค่ะ! พยานโกหก ศักดิ์ผลักฉัน!”",
+        "คุณนิดารู้ความจริงแล้ว แต่ก็กลัวว่าจะไม่มีใครมาที่ร้านอีก",
+        "ผู้พิพากษามองฉัน “ศาลจะรู้ได้ยังไงว่าคุณพูดความจริง”"
+      ],
+      "english": [
+        "I tell the court everything. Khun Nida was drunk, she fell in by herself, and Khun Sak jumped in and pulled her up.",
+        "Khun Nida gets up at once. “That's not true! The witness is lying! Sak pushed me!”",
+        "She knows the truth now, but she's afraid that nobody will come to the shop anymore.",
+        "The judge looks at me. “How can the court know that you're telling the truth?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that Sak was in the water too.",
+          "answers": [
+            "คุณศักดิ์ก็อยู่ในน้ำเหมือนกันค่ะ",
+            "คุณศักดิ์ก็อยู่ในน้ำด้วยค่ะ",
+            "เขาก็ลงไปในน้ำเหมือนกันค่ะ"
+          ],
+          "to": "end_water"
+        },
+        {
+          "english": "Say that Nida told you not to tell.",
+          "answers": [
+            "คุณนิดาบอกฉันว่าอย่าพูดค่ะ",
+            "คุณนิดาไม่ให้ฉันพูดค่ะ",
+            "คุณนิดาบอกไม่ให้ฉันพูดค่ะ"
+          ],
+          "to": "press"
+        }
+      ]
+    },
+    {
+      "id": "press",
+      "text": [
+        "“จริงไหม คุณนิดา” ผู้พิพากษาถาม “คุณบอกพยานว่าอย่าพูดเรื่องนี้เหรอ”",
+        "“ฉัน… ฉันแค่…” คุณนิดาพูดต่อไม่ได้ ทุกคนในศาลกำลังรอฟัง"
+      ],
+      "english": [
+        "“Is that true, Khun Nida?” asks the judge. “Did you tell the witness not to talk about this?”",
+        "“I… I just…” Khun Nida can't go on. Everyone in the court is waiting to hear."
+      ],
+      "choices": [
+        {
+          "english": "Tell Nida that Sak saved her life.",
+          "answers": [
+            "คุณศักดิ์ช่วยชีวิตคุณนะคะ",
+            "คุณนิดาคะ คุณศักดิ์ช่วยชีวิตคุณ",
+            "เขาช่วยชีวิตคุณนะคะ"
+          ],
+          "to": "end_self"
+        },
+        {
+          "english": "Tell the judge that Sak was in the water too.",
+          "answers": [
+            "คุณศักดิ์ก็อยู่ในน้ำเหมือนกันค่ะ",
+            "คุณศักดิ์ก็อยู่ในน้ำด้วยค่ะ",
+            "เขาก็ลงไปในน้ำเหมือนกันค่ะ"
+          ],
+          "to": "end_water"
+        }
+      ]
+    },
+    {
+      "id": "end_silent",
+      "text": [
+        "ผู้พิพากษาเชื่อคุณนิดา คุณศักดิ์ต้องติดคุกสองปี",
+        "ตอนที่ตำรวจพาเขาออกไป เขาถามฉันแค่คำเดียวว่า “ทำไม”",
+        "หลังจากนั้น คุณนิดาให้เงินฉันเพิ่ม แล้วก็บอกว่าฉันเป็นคนดี",
+        "ฉันยังทำงานที่ร้านเหมือนเดิม แต่ฉันไม่อยากมองน้ำที่ท่าเรืออีกเลย ทุกครั้งที่เห็นน้ำ ฉันก็นึกถึงคนที่โดดลงไปช่วยคนอื่น แล้วต้องติดคุกเพราะฉันไม่พูด"
+      ],
+      "english": [
+        "The judge believes Khun Nida. Khun Sak has to go to prison for two years.",
+        "When the police take him out, he asks me just one word: “Why?”",
+        "After that, Khun Nida pays me more, and she says I'm a good person.",
+        "I still work at the shop, just as before, but I never want to look at the water by the pier anymore. Every time I see the water, I think of the man who jumped in to help somebody, and who is in prison because I didn't speak."
+      ]
+    },
+    {
+      "id": "end_self",
+      "text": [
+        "ทุกคนมองคุณนิดา คุณนิดานั่งมองมือตัวเองอยู่นาน แล้วก็ลุกขึ้น",
+        "“ฉันเมาค่ะ ฉันตกลงไปเอง คุณศักดิ์ช่วยชีวิตฉัน ฉันกลัวคนรู้ ฉันก็เลยไม่อยากให้พยานพูด”",
+        "คุณศักดิ์ได้กลับบ้าน คุณนิดาจ่ายเงินที่ค้างไว้ให้เขาทั้งหมด แล้วก็ขอโทษเขาต่อหน้าทุกคน",
+        "ฉันนึกว่าจะไม่มีใครมาที่ร้านแล้ว แต่คนก็ยังมาเหมือนเดิม ฉันก็ยังทำงานที่ร้าน ส่วนคุณนิดาไม่ดื่มเหล้าอีกแล้ว"
+      ],
+      "english": [
+        "Everyone looks at Khun Nida. She sits looking at her own hands for a long time, and then she gets up.",
+        "“I was drunk. I fell in by myself. Khun Sak saved my life. I was afraid people would find out, so I didn't want the witness to talk.”",
+        "Khun Sak gets to go home. Khun Nida pays him all the money she owed him, and she apologizes to him in front of everyone.",
+        "I thought nobody would come to the shop anymore, but people still come, just as before. I still work at the shop too, and Khun Nida doesn't drink anymore."
+      ]
+    },
+    {
+      "id": "end_water",
+      "text": [
+        "“คืนนั้นคุณศักดิ์ก็อยู่ในน้ำค่ะ” ฉันบอก “ถ้าเขาผลักคุณนิดา เขาจะลงไปในน้ำด้วยทำไมคะ”",
+        "ผู้พิพากษาถามตำรวจ ตำรวจตอบว่า “จริงครับ ตอนที่เราไปถึง เขาเพิ่งขึ้นมาจากน้ำ เขาบอกว่าเขาลงไปช่วย แต่คุณนิดาบอกว่าเขาผลัก เราก็เลยไม่เชื่อเขา”",
+        "แต่ตอนนี้มีพยานแล้ว ศาลก็เลยเชื่อคุณศักดิ์ เขาไม่ต้องติดคุก ส่วนฉันไม่มีงานแล้ว คุณนิดาไม่ให้ฉันกลับไปที่ร้านอีก",
+        "เย็นวันนั้น ฉันกับคุณศักดิ์นั่งดื่มกาแฟกันที่ท่าเรือ เขาบอกว่าจะช่วยฉันหางานใหม่"
+      ],
+      "english": [
+        "“Khun Sak was in the water that night too,” I say. “If he pushed Khun Nida, why would he go into the water as well?”",
+        "The judge asks the policeman. The policeman answers, “It's true. When we got there, he had just come up out of the water. He said he'd gone in to help, but Khun Nida said he'd pushed her, so we didn't believe him.”",
+        "But now there's a witness, so the court believes Khun Sak. He doesn't have to go to prison. As for me, I don't have a job anymore. Khun Nida won't let me go back to the shop.",
+        "That evening, Khun Sak and I sit drinking coffee at the pier. He says he'll help me find a new job."
+      ]
+    },
+    {
+      "id": "end_hand",
+      "text": [
+        "“ตอนนั้นคุณอยู่ในน้ำแล้วค่ะ” ฉันบอก “เขาจับแขนคุณ แล้วก็ดึงขึ้นมา”",
+        "คุณนิดานั่งลง แล้วก็เริ่มร้องไห้ “จริงด้วย… ฉันหนาวมาก แล้วก็มีคนดึงฉันขึ้นมา ฉันจำผิดมาตลอดเลย”",
+        "คุณนิดาเดินไปหาคุณศักดิ์ “ขอโทษนะ ฉันเกือบทำให้คนที่ช่วยชีวิตฉันติดคุก”",
+        "คุณศักดิ์ได้กลับบ้าน แล้วก็ได้เงินที่คุณนิดาค้างไว้ ฉันยังได้ทำงานที่ร้านต่อ แต่คุณนิดาบอกว่า ถ้ามีเรื่องแบบนี้อีก ต้องบอกตั้งแต่วันแรก"
+      ],
+      "english": [
+        "“You were already in the water by then,” I say. “He took hold of your arm and pulled you up.”",
+        "Khun Nida sits down, and she starts to cry. “That's right… I was so cold, and somebody pulled me up. I've been remembering it wrong all this time.”",
+        "Khun Nida walks over to Khun Sak. “I'm sorry. I almost sent the man who saved my life to prison.”",
+        "Khun Sak gets to go home, and he gets the money that Khun Nida owed him. I get to keep working at the shop, but Khun Nida says that if anything like this happens again, I have to tell her on the very first day."
+      ]
+    },
+    {
+      "id": "end_sorry",
+      "text": [
+        "“ฉันน่าจะพูดตั้งแต่วันแรกค่ะ” ฉันบอกเขา “ฉันกลัวไม่มีงานทำ”",
+        "“ผมโกรธคุณมากนะ” คุณศักดิ์ตอบ “ผมนอนไม่หลับทุกคืน เพราะคิดว่าต้องติดคุก แต่วันนี้คุณพูดแล้ว ขอบคุณครับ”",
+        "คุณนิดาฟังเราสองคนพูด แล้วก็บอกศาลว่า “คืนนั้นฉันเมาจริงๆ ค่ะ ฉันจำได้แค่มือ แต่จำไม่ได้ว่าเขาผลัก” ผู้พิพากษาก็เลยให้คุณศักดิ์กลับบ้านได้",
+        "ตอนเย็น ฉันบอกคุณนิดาว่าฉันจะไม่ทำงานที่ร้านแล้ว ฉันไม่อยากทำงานกับคนที่ฉันไม่กล้าพูดความจริงด้วย"
+      ],
+      "english": [
+        "“I should have spoken on the very first day,” I tell him. “I was afraid of losing my job.”",
+        "“I've been very angry with you,” answers Khun Sak. “I haven't slept at night, because I thought I'd have to go to prison. But today you spoke. Thank you.”",
+        "Khun Nida listens to the two of us, and then she tells the court, “I really was drunk that night. I only remember the hand. I don't remember him pushing me.” So the judge lets Khun Sak go home.",
+        "In the evening, I tell Khun Nida that I won't be working at the shop anymore. I don't want to work with somebody I don't dare to tell the truth to."
+      ]
+    }
+  ]
+}

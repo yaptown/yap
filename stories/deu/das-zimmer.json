@@ -1,0 +1,569 @@
+{
+  "language": "deu",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "Das Zimmer",
+  "title_english": "The Room",
+  "genre": "satire",
+  "names": [
+    "Pia",
+    "Olli",
+    "Jule"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Zimmer"
+      ],
+      "english": "room"
+    },
+    {
+      "forms": [
+        "Regel",
+        "Regeln"
+      ],
+      "english": "rule"
+    },
+    {
+      "forms": [
+        "wohnen",
+        "wohne"
+      ],
+      "english": "to live (in a place)"
+    },
+    {
+      "forms": [
+        "ehrlich"
+      ],
+      "english": "honest"
+    },
+    {
+      "forms": [
+        "suchen"
+      ],
+      "english": "to look for"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Ich wohne noch bei Mama. Aber morgen kommt mein Bruder zurück, und er braucht mein Zimmer. Jetzt muss ich selbst ein Zimmer suchen.",
+        "Pia, Olli und Jule wohnen zusammen, und sie haben ein Zimmer frei. Viele Leute wollen es haben. Heute haben sie Zeit für mich.",
+        "„Hallo!“, sagt Pia. „Du willst also bei uns wohnen. Warum?“"
+      ],
+      "english": [
+        "I still live with Mum. But tomorrow my brother is coming back, and he needs my room. Now I have to look for a room myself.",
+        "Pia, Olli and Jule live together, and they have a room free. Lots of people want it. Today they have time for me.",
+        "“Hello!” says Pia. “So you want to live with us. Why?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them you need a room by tomorrow.",
+          "answers": [
+            "Ich brauche bis morgen ein Zimmer.",
+            "Ich brauche morgen ein Zimmer."
+          ],
+          "to": "need"
+        },
+        {
+          "english": "Tell them you don't like living alone.",
+          "answers": [
+            "Ich wohne nicht gern allein.",
+            "Ich will nicht allein wohnen."
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "need",
+      "text": [
+        "„Dann willst du also nur ein Zimmer“, sagt Pia. „Uns willst du nicht.“",
+        "„Aber es ist ehrlich“, sagt Jule. „Das mag ich.“",
+        "„Na gut“, sagt Pia. „Hier gibt es drei Regeln. Also: Alles ist für alle.“",
+        "Ich habe mir für den Weg einen Kaffee gekauft. Jetzt hat ihn Olli.",
+        "„Der ist gut“, sagt Olli. „Danke!“"
+      ],
+      "english": [
+        "“So you only want a room,” says Pia. “You don't want us.”",
+        "“But it's honest,” says Jule. “I like that.”",
+        "“All right then,” says Pia. “There are three rules here. So: everything is for everybody.”",
+        "I bought myself a coffee for the way. Now Olli has it.",
+        "“This is good,” says Olli. “Thanks!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Olli that it's your coffee.",
+          "answers": [
+            "Das ist mein Kaffee!",
+            "Hey, das ist mein Kaffee!"
+          ],
+          "to": "mine"
+        },
+        {
+          "english": "Tell Olli that he can have it.",
+          "answers": [
+            "Du kannst ihn haben.",
+            "Du kannst den Kaffee haben."
+          ],
+          "to": "give"
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "„Sehr gut“, sagt Pia. „Bei uns bist du nie allein. Nie.“",
+        "„Ja, wirklich nie“, sagt Jule. Sie sieht müde aus.",
+        "„Hier gibt es drei Regeln“, sagt Pia. „Also: Alles ist für alle.“",
+        "Ich habe mir für den Weg einen Kaffee gekauft. Jetzt hat ihn Olli.",
+        "„Der ist gut“, sagt Olli. „Danke!“"
+      ],
+      "english": [
+        "“Very good,” says Pia. “With us you're never alone. Never.”",
+        "“Yes, really never,” says Jule. She looks tired.",
+        "“There are three rules here,” says Pia. “So: everything is for everybody.”",
+        "I bought myself a coffee for the way. Now Olli has it.",
+        "“This is good,” says Olli. “Thanks!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Olli that it's your coffee.",
+          "answers": [
+            "Das ist mein Kaffee!",
+            "Hey, das ist mein Kaffee!"
+          ],
+          "to": "mine"
+        },
+        {
+          "english": "Tell Olli that he can have it.",
+          "answers": [
+            "Du kannst ihn haben.",
+            "Du kannst den Kaffee haben."
+          ],
+          "to": "give"
+        }
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "„Nein“, sagt Pia. „Hier gibt es kein ‚mein‘ und kein ‚dein‘.“",
+        "„Und das Geld für das Zimmer? Ist das auch für alle?“",
+        "„Nein“, sagt Pia. „Das ist mein Geld.“",
+        "Dann kommt Regel zwei: „Allein essen ist nicht in Ordnung. Wir essen zusammen, jeden Tag um vier.“"
+      ],
+      "english": [
+        "“No,” says Pia. “There's no ‘mine’ and no ‘yours’ here.”",
+        "“And the money for the room? Is that for everybody too?”",
+        "“No,” says Pia. “That's my money.”",
+        "Then comes rule two: “Eating alone isn't OK. We eat together, every day at four.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that you have to work at four.",
+          "answers": [
+            "Um vier muss ich arbeiten.",
+            "Ich muss um vier arbeiten."
+          ],
+          "to": "work"
+        },
+        {
+          "english": "Tell them that's fine with you.",
+          "answers": [
+            "Das ist in Ordnung für mich.",
+            "Das ist gut."
+          ],
+          "to": "fine"
+        }
+      ]
+    },
+    {
+      "id": "give",
+      "text": [
+        "„Das hat heute noch niemand gesagt!“ Olli ist glücklich.",
+        "„Sehr schön“, sagt Pia. „So muss man sein.“",
+        "Dann kommt Regel zwei: „Allein essen ist nicht in Ordnung. Wir essen zusammen, jeden Tag um vier.“"
+      ],
+      "english": [
+        "“Nobody else has said that today!” Olli is happy.",
+        "“Very nice,” says Pia. “That's how people should be.”",
+        "Then comes rule two: “Eating alone isn't OK. We eat together, every day at four.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that you have to work at four.",
+          "answers": [
+            "Um vier muss ich arbeiten.",
+            "Ich muss um vier arbeiten."
+          ],
+          "to": "work"
+        },
+        {
+          "english": "Tell them that's fine with you.",
+          "answers": [
+            "Das ist in Ordnung für mich.",
+            "Das ist gut."
+          ],
+          "to": "fine"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "text": [
+        "„Dann kannst du nichts essen“, sagt Pia. „Regel ist Regel.“",
+        "„Ich muss um vier auch arbeiten“, sagt Jule zu mir. „Ich kann hier nie etwas essen.“",
+        "„Und Regel drei“, sagt Pia. „Olli macht jeden Tag Musik für uns. Dann müssen alle da sein.“",
+        "Dann spielt Olli etwas. So etwas habe ich noch nie gehört. Und ich will es auch nie wieder hören.",
+        "Endlich ist er fertig. „Und? Wie war das?“"
+      ],
+      "english": [
+        "“Then you can't eat anything,” says Pia. “A rule is a rule.”",
+        "“I have to work at four too,” Jule says to me. “I can never eat anything here.”",
+        "“And rule three,” says Pia. “Olli makes music for us every day. Then everybody has to be there.”",
+        "Then Olli plays something. I've never heard anything like it. And I never want to hear it again either.",
+        "At last he's finished. “Well? How was that?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it was very beautiful.",
+          "answers": [
+            "Das war sehr schön.",
+            "Das war sehr gut."
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell him that it wasn't good.",
+          "answers": [
+            "Das war nicht gut.",
+            "Das war nicht schön."
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "fine",
+      "text": [
+        "„Schön!“, sagt Pia. „Ich mache immer das Essen.“",
+        "„Und was gibt es so?“",
+        "„Das weiß man nie“, sagt Jule.",
+        "„Und Regel drei“, sagt Pia. „Olli macht jeden Tag Musik für uns. Dann müssen alle da sein.“",
+        "Dann spielt Olli etwas. So etwas habe ich noch nie gehört. Und ich will es auch nie wieder hören.",
+        "Endlich ist er fertig. „Und? Wie war das?“"
+      ],
+      "english": [
+        "“Lovely!” says Pia. “I always make the food.”",
+        "“And what kind of food is there?”",
+        "“You never know,” says Jule.",
+        "“And rule three,” says Pia. “Olli makes music for us every day. Then everybody has to be there.”",
+        "Then Olli plays something. I've never heard anything like it. And I never want to hear it again either.",
+        "At last he's finished. “Well? How was that?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it was very beautiful.",
+          "answers": [
+            "Das war sehr schön.",
+            "Das war sehr gut."
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell him that it wasn't good.",
+          "answers": [
+            "Das war nicht gut.",
+            "Das war nicht schön."
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "„Ja, nicht wahr?“ Olli ist sehr glücklich.",
+        "„Du kannst das Zimmer haben!“, sagt Pia.",
+        "Ich gehe mit Jule in mein Zimmer. Da sind wir allein.",
+        "„Das war nicht ehrlich“, sagt sie. „Olli spielt nicht gut. Pia weiß es, und ich weiß es auch. Aber keiner sagt es ihm. Er ist doch so glücklich, wenn er spielt! Aber er spielt immer, wenn ich schlafen will. Ich will hier nur noch weg.“"
+      ],
+      "english": [
+        "“Yes, wasn't it?” Olli is very happy.",
+        "“You can have the room!” says Pia.",
+        "I go with Jule to my room. We're alone there.",
+        "“That wasn't honest,” she says. “Olli doesn't play well. Pia knows it, and I know it too. But nobody tells him. He's so happy when he plays, after all! But he always plays when I want to sleep. I just want to get out of here.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to tell Olli the truth.",
+          "answers": [
+            "Ich will Olli die Wahrheit sagen.",
+            "Wir müssen Olli die Wahrheit sagen."
+          ],
+          "to": "confess"
+        },
+        {
+          "english": "Say that you want the room anyway.",
+          "answers": [
+            "Ich will das Zimmer trotzdem haben.",
+            "Ich möchte das Zimmer trotzdem."
+          ],
+          "to": "end_in"
+        },
+        {
+          "english": "Suggest to Jule that you two look for a different house together.",
+          "answers": [
+            "Wollen wir zusammen ein anderes Haus suchen?",
+            "Wir können zusammen ein anderes Haus suchen."
+          ],
+          "to": "end_jule"
+        }
+      ]
+    },
+    {
+      "id": "confess",
+      "text": [
+        "Wir gehen zu Olli und Pia zurück.",
+        "„Olli, ich war nicht ehrlich. Deine Musik war nicht schön. Ich wollte nur das Zimmer haben.“",
+        "„Dann ist das Zimmer jetzt wieder frei“, sagt Pia.",
+        "„Olli, das ist die Wahrheit“, sagt Jule. „Und immer, wenn ich schlafen will, machst du Musik.“",
+        "„Und warum hast du mir das nie gesagt?“",
+        "„Du warst immer so glücklich“, sagt sie.",
+        "Olli sieht mich an. „Und was soll ich jetzt tun?“"
+      ],
+      "english": [
+        "We go back to Olli and Pia.",
+        "“Olli, I wasn't honest. Your music wasn't beautiful. I only wanted to have the room.”",
+        "“Then the room is free again now,” says Pia.",
+        "“Olli, that's the truth,” says Jule. “And whenever I want to sleep, you make music.”",
+        "“And why did you never tell me that?”",
+        "“You were always so happy,” she says.",
+        "Olli looks at me. “And what should I do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he needs a teacher.",
+          "answers": [
+            "Du brauchst einen Lehrer.",
+            "Ich glaube, du brauchst einen Lehrer."
+          ],
+          "to": "teacher"
+        },
+        {
+          "english": "Tell him to stop playing.",
+          "answers": [
+            "Hör auf mit der Musik.",
+            "Hör auf zu spielen."
+          ],
+          "to": "stop"
+        },
+        {
+          "english": "Tell him to play when nobody is at home.",
+          "answers": [
+            "Du kannst spielen, wenn niemand zu Hause ist.",
+            "Du kannst spielen, wenn wir nicht da sind."
+          ],
+          "to": "end_empty"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "„Das kann nicht sein!“, sagt Pia. „Heute waren schon so viele Leute hier, und alle haben gesagt, dass es schön war!“",
+        "„Natürlich, sie wollen ja auch das Zimmer haben“, sagt Jule. „Aber schön war es nicht, Olli. Und immer, wenn ich schlafen will, machst du Musik.“",
+        "„Und warum hast du mir das nie gesagt?“",
+        "„Du warst immer so glücklich“, sagt sie.",
+        "Olli sieht mich an. „Und was soll ich jetzt tun?“"
+      ],
+      "english": [
+        "“That can't be!” says Pia. “So many people have been here today, and they all said that it was beautiful!”",
+        "“Of course, they want to have the room, after all,” says Jule. “But it wasn't beautiful, Olli. And whenever I want to sleep, you make music.”",
+        "“And why did you never tell me that?”",
+        "“You were always so happy,” she says.",
+        "Olli looks at me. “And what should I do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he needs a teacher.",
+          "answers": [
+            "Du brauchst einen Lehrer.",
+            "Ich glaube, du brauchst einen Lehrer."
+          ],
+          "to": "teacher"
+        },
+        {
+          "english": "Tell him to stop playing.",
+          "answers": [
+            "Hör auf mit der Musik.",
+            "Hör auf zu spielen."
+          ],
+          "to": "stop"
+        },
+        {
+          "english": "Tell him to play when nobody is at home.",
+          "answers": [
+            "Du kannst spielen, wenn niemand zu Hause ist.",
+            "Du kannst spielen, wenn wir nicht da sind."
+          ],
+          "to": "end_empty"
+        }
+      ]
+    },
+    {
+      "id": "stop",
+      "text": [
+        "„Aber ohne Musik kann ich nicht leben!“, sagt Olli.",
+        "„Er macht das doch so gern“, sagt Pia zu mir. „Wie kannst du so etwas sagen? Das Zimmer kannst du nicht haben.“"
+      ],
+      "english": [
+        "“But I can't live without music!” says Olli.",
+        "“He loves doing it so much,” Pia says to me. “How can you say a thing like that? You can't have the room.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Olli you're sorry, and that he needs a teacher.",
+          "answers": [
+            "Tut mir leid, Olli. Du brauchst einen Lehrer.",
+            "Es tut mir leid. Du brauchst einen Lehrer."
+          ],
+          "to": "teacher"
+        },
+        {
+          "english": "Say that you're leaving, then.",
+          "answers": [
+            "Dann gehe ich jetzt.",
+            "Ich gehe jetzt."
+          ],
+          "to": "end_out"
+        }
+      ]
+    },
+    {
+      "id": "teacher",
+      "text": [
+        "„Einen Lehrer? Ja, vielleicht“, sagt Olli. „Ich möchte ja wirklich gut sein.“",
+        "„Und das Zimmer?“, sagt Jule.",
+        "„Pia, ich finde, wir brauchen hier jemanden, der die Wahrheit sagt“, sagt Olli. Dann sieht er mich an. „Du kannst das Zimmer haben.“",
+        "Pia sagt nicht nein."
+      ],
+      "english": [
+        "“A teacher? Yes, maybe,” says Olli. “I do really want to be good.”",
+        "“And the room?” says Jule.",
+        "“Pia, I think we need somebody here who tells the truth,” says Olli. Then he looks at me. “You can have the room.”",
+        "Pia doesn't say no."
+      ],
+      "choices": [
+        {
+          "english": "Say yes, but not everything is for everybody.",
+          "answers": [
+            "Ja, aber nicht alles ist für alle.",
+            "Gern, aber nicht alles ist für alle."
+          ],
+          "to": "end_coffee"
+        },
+        {
+          "english": "Say that you don't want to live here.",
+          "answers": [
+            "Ich will hier nicht wohnen.",
+            "Ich möchte nicht bei euch wohnen."
+          ],
+          "to": "end_no"
+        }
+      ]
+    },
+    {
+      "id": "end_in",
+      "text": [
+        "Jetzt wohne ich also hier. Jeden Tag spielt Olli für mich, und jeden Tag muss ich sagen: „Sehr schön!“ Darum spielt er jetzt noch viel mehr.",
+        "Ich kann nicht mehr schlafen. Ich gehe zu Mama.",
+        "„Mama, kann ich wieder bei dir wohnen?“",
+        "„Das geht nicht, dein Bruder hat jetzt dein Zimmer“, sagt sie. „Aber ich komme gern mal zu dir. Bei euch gibt es doch immer Musik!“"
+      ],
+      "english": [
+        "So now I live here. Every day Olli plays for me, and every day I have to say, “Very beautiful!” That's why he plays much more now.",
+        "I can't sleep any more. I go to Mum.",
+        "“Mum, can I live with you again?”",
+        "“That's not possible, your brother has your room now,” she says. “But I'd love to come and see you some time. There's always music at your place, isn't there?”"
+      ]
+    },
+    {
+      "id": "end_jule",
+      "text": [
+        "„Ja!“, sagt Jule sofort. „Und ganz ohne Regeln!“",
+        "Zuerst schlafen wir bei Mama, zusammen mit meinem Bruder in einem Zimmer. Aber bald finden wir ein kleines Haus für uns zwei.",
+        "Mein Kaffee ist mein Kaffee, und Jule kann endlich schlafen. Manchmal kommt Olli zum Essen. Dann ist alles für alle.",
+        "Und eine Regel haben wir jetzt doch: Hier macht niemand Musik."
+      ],
+      "english": [
+        "“Yes!” says Jule at once. “And with no rules at all!”",
+        "At first we sleep at Mum's, in one room together with my brother. But soon we find a little house for the two of us.",
+        "My coffee is my coffee, and Jule can sleep at last. Sometimes Olli comes for a meal. Then everything is for everybody.",
+        "And we do have one rule now after all: nobody makes music here."
+      ]
+    },
+    {
+      "id": "end_empty",
+      "text": [
+        "„Das geht“, sagt Olli.",
+        "„Das geht sogar sehr gut!“, sagt Jule.",
+        "Pia sagt, dass ich das Zimmer haben kann. Olli spielt jetzt nur noch, wenn wir alle arbeiten.",
+        "Eines Tages bin ich früher zu Hause. Schon draußen kann ich ihn hören. Er spielt noch immer nicht gut. Aber ich kann hören, wie glücklich er ist.",
+        "Also gehe ich noch einmal weg, Kaffee holen: einen für mich und einen für Olli."
+      ],
+      "english": [
+        "“That works,” says Olli.",
+        "“That actually works very well!” says Jule.",
+        "Pia says that I can have the room. Olli now plays only when we're all at work.",
+        "One day I'm home early. I can hear him even from outside. He still doesn't play well. But I can hear how happy he is.",
+        "So I go out again to get coffee: one for me and one for Olli."
+      ]
+    },
+    {
+      "id": "end_out",
+      "text": [
+        "Draußen kommt Jule zu mir. „Warte!“, sagt sie. „Es war richtig, dass du ehrlich warst. Aber er kann nicht ohne Musik leben. ‚Hör auf‘, das war zu viel.“",
+        "Am Tag danach kommt mein Bruder nach Hause. Jetzt schlafen wir beide in meinem Zimmer. Er will immer reden, und ich will schlafen. Ich brauche noch immer ein Zimmer."
+      ],
+      "english": [
+        "Outside, Jule comes up to me. “Wait!” she says. “It was right that you were honest. But he can't live without music. ‘Stop’ was too much.”",
+        "The day after, my brother comes home. Now we both sleep in my room. He always wants to talk, and I want to sleep. I still need a room."
+      ]
+    },
+    {
+      "id": "end_coffee",
+      "text": [
+        "Pia ist nicht glücklich. „Und was ist dann nur für dich?“",
+        "„Mein Kaffee.“",
+        "„Das ist in Ordnung“, sagt Olli.",
+        "Jetzt wohne ich hier. Olli hat einen Lehrer, und langsam wird es besser. Und Regel vier ist: Hier sind alle ehrlich.",
+        "„Gut“, sagt Pia heute zu mir. „Dann möchte ich jetzt auch die Wahrheit hören. Sind meine Regeln gut?“"
+      ],
+      "english": [
+        "Pia isn't happy. “And what is only for you, then?”",
+        "“My coffee.”",
+        "“That's OK,” says Olli.",
+        "Now I live here. Olli has a teacher, and slowly it's getting better. And rule four is: here everybody is honest.",
+        "“Good,” Pia says to me today. “Then I'd like to hear the truth now too. Are my rules good?”"
+      ]
+    },
+    {
+      "id": "end_no",
+      "text": [
+        "„Na gut“, sagt Olli. „Aber danke, dass du mir die Wahrheit gesagt hast.“",
+        "Am Tag danach kommt mein Bruder nach Hause, und wir müssen beide in meinem Zimmer schlafen. Aber bald habe ich etwas gefunden: ein Zimmer ganz ohne Regeln. Und mein Kaffee ist mein Kaffee.",
+        "Eines Tages kommt Olli zu mir. „Ich habe jetzt einen Lehrer“, sagt er. „Willst du mich noch einmal hören?“",
+        "Er spielt etwas. Und es ist wirklich schon besser."
+      ],
+      "english": [
+        "“All right,” says Olli. “But thank you for telling me the truth.”",
+        "The day after, my brother comes home, and we both have to sleep in my room. But soon I've found something: a room with no rules at all. And my coffee is my coffee.",
+        "One day Olli comes to see me. “I have a teacher now,” he says. “Do you want to hear me again?”",
+        "He plays something. And it really is better already."
+      ]
+    }
+  ]
+}

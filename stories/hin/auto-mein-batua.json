@@ -1,0 +1,515 @@
+{
+  "language": "hin",
+  "grams": 400,
+  "choice_grams": 400,
+  "title": "ऑटो में बटुआ",
+  "title_english": "The Wallet in the Auto",
+  "genre": "moral tale",
+  "names": [
+    "इक़बाल"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "ऑटो"
+      ],
+      "english": "auto-rickshaw, a small three-wheeled taxi"
+    },
+    {
+      "forms": [
+        "बटुआ",
+        "बटुए"
+      ],
+      "english": "wallet"
+    },
+    {
+      "forms": [
+        "बेटी"
+      ],
+      "english": "daughter"
+    },
+    {
+      "forms": [
+        "शुक्रिया"
+      ],
+      "english": "thank you"
+    },
+    {
+      "forms": [
+        "सारे"
+      ],
+      "english": "all"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "“भैया, बस यहीं। यह मेरा घर है।”",
+        "साहब अपने घर के अंदर जा रहे हैं। अब ऑटो में बस मैं हूँ।",
+        "फिर… अरे, ऑटो में यह क्या है? एक बटुआ! बटुए में बहुत पैसे हैं, और एक नाम भी है: इक़बाल।",
+        "मुझे भी पैसे चाहिए। कल मेरी बेटी के स्कूल के लिए पैसे चाहिए, और मेरे पास नहीं हैं।"
+      ],
+      "english": [
+        "“Just here, bhaiya. This is my house.”",
+        "The gentleman is going into his house. Now there's only me in the auto.",
+        "And then… hey, what's this in the auto? A wallet! There's a lot of money in the wallet, and a name too: Iqbal.",
+        "I need money too. Tomorrow I need money for my daughter's school, and I don't have it."
+      ],
+      "choices": [
+        {
+          "english": "Say that you have to go to the gentleman's house.",
+          "answers": [
+            "मुझे साहब के घर जाना है।",
+            "मुझे उस आदमी के घर जाना है।"
+          ],
+          "to": "house"
+        },
+        {
+          "english": "Say that you have to go to the police.",
+          "answers": [
+            "मुझे पुलिस के पास जाना है।"
+          ],
+          "to": "police"
+        },
+        {
+          "english": "Say that this money is yours now.",
+          "answers": [
+            "ये पैसे अब मेरे हैं।",
+            "अब ये पैसे मेरे हैं।"
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "house",
+      "text": [
+        "अब मैं फिर से साहब के घर के बाहर हूँ। साहब बाहर आ रहे हैं।",
+        "“अरे भैया, आप फिर से यहाँ? क्या हुआ?”"
+      ],
+      "english": [
+        "Now I'm outside the gentleman's house again. The gentleman is coming out.",
+        "“Oh, bhaiya, you're here again? What happened?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if this wallet is his.",
+          "answers": [
+            "क्या यह बटुआ आपका है?",
+            "यह बटुआ आपका है?"
+          ],
+          "to": "given"
+        },
+        {
+          "english": "Ask him what his name is.",
+          "answers": [
+            "आपका नाम क्या है?"
+          ],
+          "to": "named"
+        }
+      ]
+    },
+    {
+      "id": "named",
+      "text": [
+        "“मेरा नाम? इक़बाल। क्यों?”",
+        "हाँ, यही नाम बटुए में भी है।"
+      ],
+      "english": [
+        "“My name? Iqbal. Why?”",
+        "Yes, that's the name in the wallet too."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that his wallet was in your auto.",
+          "answers": [
+            "आपका बटुआ मेरे ऑटो में था।"
+          ],
+          "to": "given"
+        },
+        {
+          "english": "Ask him where his wallet is.",
+          "answers": [
+            "आपका बटुआ कहाँ है?"
+          ],
+          "to": "lost"
+        }
+      ]
+    },
+    {
+      "id": "lost",
+      "text": [
+        "“मेरा बटुआ? मेरे पास है… अरे, नहीं है! भैया, बटुए में मेरी बेटी की शादी के पैसे हैं!”",
+        "“साहब, आपका बटुआ मेरे पास है। यह ऑटो में था।”",
+        "“ओह! और सारे पैसे भी यहीं हैं! भैया, आपने मेरी बहुत मदद की। आपको कुछ पैसे चाहिए?”"
+      ],
+      "english": [
+        "“My wallet? I have it… Oh, I don't! Bhaiya, the money for my daughter's wedding is in the wallet!”",
+        "“Sir, I have your wallet. It was in the auto.”",
+        "“Oh! And all the money is here too! Bhaiya, you've helped me a lot. Do you want some money?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you need money for your daughter's school.",
+          "answers": [
+            "हाँ, मेरी बेटी के स्कूल के लिए पैसे चाहिए।",
+            "हाँ, मुझे बेटी के स्कूल के लिए पैसे चाहिए।"
+          ],
+          "to": "loan"
+        },
+        {
+          "english": "Tell him no, you don't want money.",
+          "answers": [
+            "नहीं साहब, मुझे पैसे नहीं चाहिए।",
+            "नहीं, मुझे पैसे नहीं चाहिए।"
+          ],
+          "to": "wedding"
+        }
+      ]
+    },
+    {
+      "id": "given",
+      "text": [
+        "“मेरा बटुआ! और सारे पैसे भी यहीं हैं! ये मेरी बेटी की शादी के पैसे हैं। भैया, आपने मेरी बहुत मदद की। आपको कुछ पैसे चाहिए?”"
+      ],
+      "english": [
+        "“My wallet! And all the money is here too! This is the money for my daughter's wedding. Bhaiya, you've helped me a lot. Do you want some money?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you need money for your daughter's school.",
+          "answers": [
+            "हाँ, मेरी बेटी के स्कूल के लिए पैसे चाहिए।",
+            "हाँ, मुझे बेटी के स्कूल के लिए पैसे चाहिए।"
+          ],
+          "to": "loan"
+        },
+        {
+          "english": "Tell him no, you don't want money.",
+          "answers": [
+            "नहीं साहब, मुझे पैसे नहीं चाहिए।",
+            "नहीं, मुझे पैसे नहीं चाहिए।"
+          ],
+          "to": "wedding"
+        }
+      ]
+    },
+    {
+      "id": "police",
+      "text": [
+        "अब मैं पुलिस के पास हूँ। अरे, वह साहब भी यहाँ हैं!",
+        "“मेरा नाम इक़बाल है। मेरा बटुआ मेरे पास नहीं है! मैं एक ऑटो में था, और बटुए में मेरी बेटी की शादी के पैसे हैं!”",
+        "अब इक़बाल साहब मुझे देख रहे हैं। “यही है वह आदमी!”",
+        "अब एक पुलिस वाले मेरे पास आ रहे हैं। “भैया, इक़बाल साहब का बटुआ कहाँ है?”"
+      ],
+      "english": [
+        "Now I'm at the police station. Hey, that gentleman is here too!",
+        "“My name is Iqbal. I don't have my wallet! I was in an auto, and the money for my daughter's wedding is in the wallet!”",
+        "Now Iqbal sahab is looking at me. “This is the man!”",
+        "Now a policeman is coming up to me. “Bhaiya, where is Iqbal sahab's wallet?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you have the wallet.",
+          "answers": [
+            "बटुआ मेरे पास है।",
+            "साहब, बटुआ मेरे पास है।"
+          ],
+          "to": "cleared"
+        },
+        {
+          "english": "Tell him that you don't know.",
+          "answers": [
+            "मुझे नहीं पता।",
+            "मुझे नहीं पता, साहब।"
+          ],
+          "to": "search"
+        }
+      ]
+    },
+    {
+      "id": "cleared",
+      "text": [
+        "अब बटुआ इक़बाल साहब के हाथ में है।",
+        "“सारे पैसे यहीं हैं! भैया, मुझे लगा कि आपको मेरे पैसे चाहिए!”",
+        "“कोई बात नहीं, साहब।”",
+        "“नहीं, आपने मेरी बहुत मदद की। आपको कुछ पैसे चाहिए?”"
+      ],
+      "english": [
+        "Now the wallet is in Iqbal sahab's hand.",
+        "“All the money is here! Bhaiya, I thought you wanted my money!”",
+        "“It's all right, sir.”",
+        "“No, you've helped me a lot. Do you want some money?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you need money for your daughter's school.",
+          "answers": [
+            "हाँ, मेरी बेटी के स्कूल के लिए पैसे चाहिए।",
+            "हाँ, मुझे बेटी के स्कूल के लिए पैसे चाहिए।"
+          ],
+          "to": "loan"
+        },
+        {
+          "english": "Tell him no, you don't want money.",
+          "answers": [
+            "नहीं साहब, मुझे पैसे नहीं चाहिए।",
+            "नहीं, मुझे पैसे नहीं चाहिए।"
+          ],
+          "to": "wedding"
+        }
+      ]
+    },
+    {
+      "id": "search",
+      "text": [
+        "“नहीं पता? ठीक है। मुझे आपका ऑटो देखना है।”",
+        "बटुआ तो ऑटो में ही है!",
+        "“यह क्या है?”",
+        "अब इक़बाल साहब के पास बटुआ है, और सारे पैसे भी। वह घर जा रहे हैं।",
+        "मेरी बेटी भी घर पर है। लेकिन मुझे यहीं रहना है, पुलिस के पास।"
+      ],
+      "english": [
+        "“You don't know? All right. I have to look at your auto.”",
+        "But the wallet is right there in the auto!",
+        "“What's this?”",
+        "Now Iqbal sahab has his wallet, and all the money too. He's going home.",
+        "My daughter is at home too. But I have to stay right here, with the police."
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "अब मैं घर पर हूँ, अपनी बेटी के साथ। बटुआ मेरे हाथ में है।",
+        "“पापा, यह बटुआ आपका है?”"
+      ],
+      "english": [
+        "Now I'm at home, with my daughter. The wallet is in my hand.",
+        "“Papa, is this wallet yours?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, it's yours.",
+          "answers": [
+            "हाँ, मेरा है।",
+            "हाँ, यह मेरा है।"
+          ],
+          "to": "lied"
+        },
+        {
+          "english": "Tell her no, it's a gentleman's.",
+          "answers": [
+            "नहीं, यह एक साहब का है।",
+            "नहीं, यह एक आदमी का है।"
+          ],
+          "to": "told"
+        }
+      ]
+    },
+    {
+      "id": "lied",
+      "text": [
+        "“लेकिन पापा, यहाँ तो नाम इक़बाल है! इक़बाल कौन है?”"
+      ],
+      "english": [
+        "“But Papa, the name here is Iqbal! Who's Iqbal?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that he was in your auto today.",
+          "answers": [
+            "वह आज मेरे ऑटो में थे।"
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Tell her nobody, this money is yours (the two of you).",
+          "answers": [
+            "कोई नहीं। ये पैसे हमारे हैं।",
+            "कोई नहीं, ये पैसे हमारे हैं।"
+          ],
+          "to": "next"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "“तो यह बटुआ आपका नहीं है! पापा, इसे वापस करना है!”"
+      ],
+      "english": [
+        "“Then this wallet isn't yours! Papa, we have to give it back!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, the two of you have to go to the gentleman's house.",
+          "answers": [
+            "हाँ, हमें साहब के घर जाना है।",
+            "हाँ, हमें उस आदमी के घर जाना है।"
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell her that you need money for her school.",
+          "answers": [
+            "तुम्हारे स्कूल के लिए पैसे चाहिए।",
+            "लेकिन तुम्हारे स्कूल के लिए पैसे चाहिए।"
+          ],
+          "to": "insist"
+        }
+      ]
+    },
+    {
+      "id": "insist",
+      "text": [
+        "“मेरे स्कूल के लिए? नहीं, पापा! मुझे ये पैसे नहीं चाहिए। ये हमारे नहीं हैं!”"
+      ],
+      "english": [
+        "“For my school? No, Papa! I don't want this money. It isn't ours!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her OK, the two of you have to go to the gentleman's house.",
+          "answers": [
+            "ठीक है, हमें साहब के घर जाना है।",
+            "ठीक है, हमें उस आदमी के घर जाना है।"
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell her that this money is yours (the two of you) now.",
+          "answers": [
+            "ये पैसे अब हमारे हैं।",
+            "अब ये पैसे हमारे हैं।"
+          ],
+          "to": "next"
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "अब मैं और मेरी बेटी साहब के घर के बाहर हैं। साहब भी बाहर हैं।",
+        "“साहब, यह आपका बटुआ है। यह मेरे ऑटो में था।”",
+        "“ओह, सारे पैसे यहीं हैं! ये मेरी बेटी की शादी के पैसे हैं। भैया, आपको कुछ पैसे चाहिए?”"
+      ],
+      "english": [
+        "Now my daughter and I are outside the gentleman's house. The gentleman is outside too.",
+        "“Sir, this is your wallet. It was in my auto.”",
+        "“Oh, all the money is here! This is the money for my daughter's wedding. Bhaiya, do you want some money?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you need money for your daughter's school.",
+          "answers": [
+            "हाँ, मेरी बेटी के स्कूल के लिए पैसे चाहिए।",
+            "हाँ, मुझे बेटी के स्कूल के लिए पैसे चाहिए।"
+          ],
+          "to": "loan"
+        },
+        {
+          "english": "Tell him no, you don't want money.",
+          "answers": [
+            "नहीं साहब, मुझे पैसे नहीं चाहिए।",
+            "नहीं, मुझे पैसे नहीं चाहिए।"
+          ],
+          "to": "wedding"
+        }
+      ]
+    },
+    {
+      "id": "loan",
+      "text": [
+        "“स्कूल के लिए? हाँ, हाँ! बटुए में बहुत पैसे हैं। कुछ आपकी बेटी के स्कूल के लिए, और कुछ मेरी बेटी की शादी के लिए!”",
+        "“शुक्रिया, साहब! कल आपको कहाँ जाना है? मेरा ऑटो आपका है, और मुझे पैसे नहीं चाहिए!”",
+        "“कल? काम पर!”",
+        "और फिर? मेरी बेटी स्कूल में है, और इक़बाल साहब मेरे ऑटो में काम पर जा रहे हैं।"
+      ],
+      "english": [
+        "“For school? Yes, yes! There's a lot of money in the wallet. Some for your daughter's school, and some for my daughter's wedding!”",
+        "“Thank you, sir! Where do you have to go tomorrow? My auto is yours, and I don't want any money!”",
+        "“Tomorrow? To work!”",
+        "And then? My daughter is at school, and Iqbal sahab is going to work in my auto."
+      ]
+    },
+    {
+      "id": "wedding",
+      "text": [
+        "“नहीं? तो आपको मेरी बेटी की शादी में आना होगा! आपको, और आपके घर के सब लोगों को!”",
+        "“शुक्रिया, साहब!”",
+        "मेरे पास अभी भी स्कूल के लिए पैसे नहीं हैं। आज मुझे बहुत काम करना है।",
+        "लेकिन बटुआ अब इक़बाल साहब के पास है, और यही सही है।"
+      ],
+      "english": [
+        "“No? Then you have to come to my daughter's wedding! You, and everybody at your house!”",
+        "“Thank you, sir!”",
+        "I still don't have the money for school. I have to do a lot of work today.",
+        "But Iqbal sahab has the wallet now, and that's what's right."
+      ]
+    },
+    {
+      "id": "next",
+      "text": [
+        "कल मैंने बटुआ वापस नहीं किया। आज बटुए में सारे पैसे नहीं हैं। कुछ पैसे अब मेरी बेटी के स्कूल के पास हैं।",
+        "और आज वह साहब फिर मेरे ऑटो के पास हैं।",
+        "“भैया, मैं इक़बाल हूँ। कल मैं आपके ऑटो में था। क्या मेरा बटुआ वहाँ था? बटुए में मेरी बेटी की शादी के पैसे थे!”"
+      ],
+      "english": [
+        "Yesterday I didn't give the wallet back. Today not all the money is in the wallet. My daughter's school has some of it now.",
+        "And today that gentleman is by my auto again.",
+        "“Bhaiya, I'm Iqbal. Yesterday I was in your auto. Was my wallet there? The money for my daughter's wedding was in the wallet!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you have the wallet.",
+          "answers": [
+            "हाँ, बटुआ मेरे पास है।",
+            "हाँ साहब, आपका बटुआ मेरे पास है।"
+          ],
+          "to": "confess"
+        },
+        {
+          "english": "Tell him no, you didn't see anything.",
+          "answers": [
+            "नहीं, मैंने कुछ नहीं देखा।",
+            "नहीं साहब, मैंने कुछ नहीं देखा।"
+          ],
+          "to": "kept"
+        }
+      ]
+    },
+    {
+      "id": "confess",
+      "text": [
+        "“लेकिन यहाँ सारे पैसे नहीं हैं!”",
+        "“हाँ, साहब। मुझे कुछ पैसे अपनी बेटी के स्कूल के लिए चाहिए थे। मैंने अच्छा नहीं किया।”",
+        "“नहीं, अच्छा नहीं किया। मुझे सारे पैसे वापस चाहिए।”",
+        "“जी, साहब।”",
+        "अब मुझे बहुत काम करना है। पहले मुझे बेटी के स्कूल के लिए पैसे चाहिए थे, और अब इक़बाल साहब के लिए।"
+      ],
+      "english": [
+        "“But not all the money is here!”",
+        "“That's right, sir. I needed some money for my daughter's school. I didn't do right.”",
+        "“No, you didn't. I want all the money back.”",
+        "“Yes, sir.”",
+        "Now I have to do a lot of work. First I needed money for my daughter's school, and now I need it for Iqbal sahab."
+      ]
+    },
+    {
+      "id": "kept",
+      "text": [
+        "“ठीक है, भैया। शुक्रिया।”",
+        "अब इक़बाल साहब एक और ऑटो के पास हैं। “भैया, मेरा बटुआ…”",
+        "वहाँ भी कुछ नहीं है। बटुआ तो मेरे पास है।",
+        "मेरी बेटी स्कूल में है। लेकिन इक़बाल साहब की बेटी की शादी के लिए अब पैसे नहीं हैं।"
+      ],
+      "english": [
+        "“All right, bhaiya. Thank you.”",
+        "Now Iqbal sahab is by another auto. “Bhaiya, my wallet…”",
+        "There's nothing there either. I'm the one who has the wallet.",
+        "My daughter is at school. But now there's no money for Iqbal sahab's daughter's wedding."
+      ]
+    }
+  ]
+}

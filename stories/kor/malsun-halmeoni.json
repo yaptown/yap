@@ -1,0 +1,513 @@
+{
+  "language": "kor",
+  "grams": 750,
+  "choice_grams": 750,
+  "title": "말순 할머니",
+  "title_english": "Grandma Malsun",
+  "genre": "crime comedy",
+  "names": [
+    "말순"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "도둑"
+      ],
+      "english": "thief"
+    },
+    {
+      "forms": [
+        "텔레비전"
+      ],
+      "english": "TV"
+    },
+    {
+      "forms": [
+        "고쳐",
+        "고치는",
+        "고칠게요",
+        "고쳤어",
+        "고쳤어요"
+      ],
+      "english": "fix"
+    },
+    {
+      "forms": [
+        "가지고"
+      ],
+      "english": "with, taking along (something)"
+    },
+    {
+      "forms": [
+        "기분이",
+        "기분은"
+      ],
+      "english": "feeling, mood"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "나는 도둑이에요. 지금 말순 할머니 집에 있어요. 이 집에는 돈이 많이 있어요. 그리고 오늘은 집에 아무도 없어요.",
+        "어? 아니에요. 할머니가 집에 있어요! 할머니가 나를 봐요. 그런데 아주 좋아해요.",
+        "“아이고, 왜 이제 왔어! 텔레비전 고치는 사람이지? 우리 집 텔레비전이 안 나와!”",
+        "“네? 텔레비전이요?”",
+        "“그래! 오늘 밤에 텔레비전에서 영화를 해. 그 영화에 우리 아들이 나와! 난 그걸 꼭 봐야 해.”"
+      ],
+      "english": [
+        "I’m a thief. Right now I’m in Grandma Malsun’s house. There’s a lot of money in this house. And nobody is home today.",
+        "Huh? No. Grandma is home! She sees me. But she’s delighted.",
+        "“Goodness, what took you so long! You’re the person who fixes TVs, right? My TV isn’t working!”",
+        "“Pardon? The TV?”",
+        "“Yes! There’s a movie on TV tonight. My son is in that movie! I just have to see it.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you’re the person who fixes TVs.",
+          "answers": [
+            "네, 텔레비전 고치는 사람이에요.",
+            "네, 제가 텔레비전 고치는 사람이에요."
+          ],
+          "to": "tv"
+        },
+        {
+          "english": "Tell her the truth: you’re a thief.",
+          "answers": [
+            "저는 도둑이에요.",
+            "사실 저는 도둑이에요.",
+            "아니요, 저는 도둑이에요."
+          ],
+          "to": "thief"
+        }
+      ]
+    },
+    {
+      "id": "tv",
+      "text": [
+        "“그래, 이쪽으로 와. 자, 이게 우리 텔레비전이야. 봐, 아무것도 안 나와.”",
+        "“돈은 걱정 마. 저기 우리 아들 사진 뒤에 많이 있어. 밥은 내가 할게. 같이 먹어야지.”",
+        "할머니는 밥을 하고 있어요. 나는 혼자 그 사진을 봐요. 뒤에 정말 돈이 많이 있어요!",
+        "그런데 나는 텔레비전을 고쳐 본 적이 없어요. 할머니가 말해요.",
+        "“어때? 할 수 있어?”"
+      ],
+      "english": [
+        "“Good, come this way. Here, this is my TV. Look, nothing comes on.”",
+        "“Don’t worry about money. There’s plenty over there, behind my son’s photo. I’ll make us some food. You should eat with me.”",
+        "Grandma is making the food. On my own, I look at that photo. There really is a lot of money behind it!",
+        "But I’ve never fixed a TV. Grandma says to me:",
+        "“How is it? Can you do it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you’ll fix it.",
+          "answers": [
+            "네, 제가 고칠게요.",
+            "네, 고칠게요.",
+            "제가 고칠게요."
+          ],
+          "to": "fix"
+        },
+        {
+          "english": "Tell her no, you can’t fix it.",
+          "answers": [
+            "아니요, 못 고쳐요.",
+            "저는 못 고쳐요.",
+            "못 고쳐요."
+          ],
+          "to": "cannot"
+        },
+        {
+          "english": "Leave with the money.",
+          "answers": [
+            "돈을 가지고 나가요.",
+            "그냥 돈을 가지고 나가요.",
+            "돈을 가지고 가요."
+          ],
+          "to": "run"
+        }
+      ]
+    },
+    {
+      "id": "run",
+      "text": [
+        "나는 돈을 가지고 빨리 나가요. 할머니는 아무것도 몰라요. 아직도 밥을 하고 있어요.",
+        "오늘 밤, 나는 우리 집에서 혼자 텔레비전을 봐요. 텔레비전에서 그 영화를 해요. 어떤 남자가 나와요.",
+        "“손님, 커피 여기 있어요.”",
+        "아, 이 사람이 말순 할머니 아들이에요! 사진에서 봤어요.",
+        "하지만 할머니는 아들을 못 봐요. 할머니 집 텔레비전은 안 나와요. 그리고 할머니는 이제 돈도 없어요.",
+        "나는 이제 돈이 많은 사람이에요. 그런데 기분이 하나도 안 좋아요."
+      ],
+      "english": [
+        "I leave quickly with the money. Grandma has no idea. She’s still making the food.",
+        "Tonight, I watch TV alone at my place. That movie is on. A man appears.",
+        "“Here’s your coffee, sir.”",
+        "Ah, this is Grandma Malsun’s son! I saw him in the photo.",
+        "But Grandma can’t see her son. The TV at her house doesn’t work. And now she has no money either.",
+        "I have a lot of money now. But I’m not happy at all."
+      ]
+    },
+    {
+      "id": "cannot",
+      "text": [
+        "“텔레비전 고치는 사람이 텔레비전을 못 고쳐? 그럼 우리 아들은? 난 그 영화를 꼭 봐야 해.”",
+        "“아들이 집에 안 와요?”",
+        "“잘 안 와. 전화도 잘 안 해. 일이 많아서 그래. 난 그냥 우리 아들이 보고 싶어.”",
+        "할머니가 사진을 봐요. 아들 사진이에요. 나는 이제 돈 생각을 안 해요.",
+        "우리 집에도 텔레비전이 하나 있어요. 그건 잘 나와요."
+      ],
+      "english": [
+        "“A TV repairman who can’t fix a TV? Then what about my son? I just have to see that movie.”",
+        "“Doesn’t your son come home?”",
+        "“Not often. He doesn’t call much either. It’s because he has a lot of work. I just miss my son.”",
+        "Grandma looks at the photo. It’s a photo of her son. I’m not thinking about the money anymore.",
+        "I have a TV at my place too. That one works fine."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you’ll fix it after all.",
+          "answers": [
+            "그래도 제가 고칠게요.",
+            "제가 고칠게요.",
+            "그럼 제가 고칠게요."
+          ],
+          "to": "fix"
+        },
+        {
+          "english": "Tell her that you have a TV at home.",
+          "answers": [
+            "우리 집에 텔레비전이 있어요.",
+            "우리 집에 텔레비전이 하나 있어요.",
+            "저는 집에 텔레비전이 있어요."
+          ],
+          "to": "bring"
+        }
+      ]
+    },
+    {
+      "id": "bring",
+      "text": [
+        "“그럼 그걸 가져와! 빨리!”",
+        "나는 집에 가서 텔레비전을 가지고 와요. 도둑이 할머니 집에 텔레비전을 가지고 와요!",
+        "“아이고, 나와! 텔레비전이 나와! 정말 고마워!”",
+        "“이제 곧 영화를 해. 밥도 다 됐어. 여기 앉아. 같이 봐.”"
+      ],
+      "english": [
+        "“Then bring it here! Quick!”",
+        "I go home and come back with the TV. A thief, bringing a TV into Grandma’s house!",
+        "“Goodness, it works! The TV works! Thank you so much!”",
+        "“The movie is on soon. The food’s ready too. Sit here. Let’s watch it together.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her OK, let’s watch it together.",
+          "answers": [
+            "네, 같이 봐요.",
+            "좋아요, 같이 봐요.",
+            "네, 영화 같이 봐요."
+          ],
+          "to": "movie"
+        },
+        {
+          "english": "Tell her that you have to go now.",
+          "answers": [
+            "저는 이제 가야 해요.",
+            "이제 가야 해요.",
+            "저는 가야 해요."
+          ],
+          "to": "gift"
+        }
+      ]
+    },
+    {
+      "id": "fix",
+      "text": [
+        "텔레비전 뒤에 뭐가 많이 있어요. 나는 하나도 몰라요. 그냥 손으로 이렇게 해 봐요. 또 이렇게 해 봐요.",
+        "어? 텔레비전이 나와요! 내가 고쳤어요! 어떻게요? 나도 몰라요.",
+        "“아이고, 나와! 텔레비전이 나와! 정말 고마워!”",
+        "그때 전화가 와요. 할머니가 전화로 말해요. “네? 텔레비전 고치는 사람이요? 오늘은 못 와요?”",
+        "이제 할머니가 나를 봐요. “텔레비전 고치는 사람은 오늘 못 와. 그럼 너는 누구야?”"
+      ],
+      "english": [
+        "There are a lot of things behind the TV. I have no idea what they are. I just try this with my hand. Then I try that.",
+        "Huh? The TV is on! I fixed it! How? I don’t know either.",
+        "“Goodness, it works! The TV works! Thank you so much!”",
+        "Just then the phone rings. Grandma talks on the phone. “Pardon? The person who fixes TVs? You can’t come today?”",
+        "Now Grandma looks at me. “The TV repairman can’t come today. Then who are you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: you’re a thief.",
+          "answers": [
+            "저는 도둑이에요.",
+            "사실 저는 도둑이에요.",
+            "사실은 도둑이에요."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell her that you’re her son’s friend.",
+          "answers": [
+            "할머니 아들 친구예요.",
+            "저는 할머니 아들 친구예요.",
+            "저는 아들 친구예요."
+          ],
+          "to": "friend"
+        }
+      ]
+    },
+    {
+      "id": "friend",
+      "text": [
+        "“우리 아들 친구? 진짜? 그럼 우리 아들 이름이 뭐야?”",
+        "나는 몰라요. 아들 사진은 봤어요. 그런데 사진에 이름은 없어요.",
+        "“친구 이름도 몰라? 그럼 친구가 아니잖아. 그래도 텔레비전은 고쳤어. 정말 고마워. 그런데 너 진짜 누구야?”"
+      ],
+      "english": [
+        "“My son’s friend? Really? Then what’s my son’s name?”",
+        "I don’t know. I’ve seen the son’s photo. But there’s no name on the photo.",
+        "“You don’t even know your friend’s name? Then you’re not his friend. Still, you fixed the TV. Thank you so much. But who are you really?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: you’re a thief.",
+          "answers": [
+            "저는 도둑이에요.",
+            "사실 저는 도둑이에요.",
+            "사실은 도둑이에요."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell her that you have to go now.",
+          "answers": [
+            "저는 이제 가야 해요.",
+            "이제 가야 해요.",
+            "저는 가야 해요."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "“도둑? 도둑이 왜 텔레비전을 고쳐?”",
+        "“돈 때문에 왔어요. 그런데 할머니는 좋은 사람이에요. 그래서 이제 돈은 필요 없어요.”",
+        "할머니가 아들 사진을 봐요. 뒤에 돈이 다 있어요.",
+        "“돈이 여기 다 있어. 그리고 텔레비전도 고쳤어. 그럼 넌 좋은 도둑이네. 밥이 다 됐어. 앉아. 같이 영화 봐.”"
+      ],
+      "english": [
+        "“A thief? Why would a thief fix my TV?”",
+        "“I came for the money. But you’re a good person. So I don’t need the money anymore.”",
+        "Grandma looks at her son’s photo. All the money is there behind it.",
+        "“All the money’s here. And you fixed the TV. Then you’re a good thief. The food’s ready. Sit down. Let’s watch the movie together.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her OK, let’s watch it together.",
+          "answers": [
+            "네, 같이 봐요.",
+            "좋아요, 같이 봐요.",
+            "네, 영화 같이 봐요."
+          ],
+          "to": "movie"
+        },
+        {
+          "english": "Tell her that you have to go now.",
+          "answers": [
+            "저는 이제 가야 해요.",
+            "이제 가야 해요.",
+            "저는 가야 해요."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "movie",
+      "text": [
+        "우리는 같이 밥을 먹어요. 그리고 같이 영화를 봐요. 할머니는 계속 아들을 기다려요.",
+        "“지금이야! 봐! 우리 아들이야!”",
+        "영화에 어떤 남자가 나와요. “손님, 커피 여기 있어요.” 그게 다예요. 이제 아들은 안 나와요.",
+        "“봤어? 우리 아들 봤어?”",
+        "“네, 봤어요! 정말 잘했어요!”",
+        "할머니는 아주 좋아해요. “내일도 와. 밥은 내가 할게.”",
+        "나는 돈 때문에 이 집에 왔어요. 그런데 돈은 아직도 사진 뒤에 있어요. 나는 이제 도둑이 아니에요."
+      ],
+      "english": [
+        "We eat together. And we watch the movie together. Grandma keeps waiting for her son.",
+        "“Now! Look! That’s my son!”",
+        "A man appears in the movie. “Here’s your coffee, sir.” That’s all. The son doesn’t appear again.",
+        "“Did you see? Did you see my son?”",
+        "“Yes, I saw him! He was really good!”",
+        "Grandma is delighted. “Come again tomorrow. I’ll make the food.”",
+        "I came to this house for the money. But the money is still behind the photo. I’m not a thief anymore."
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "“가? 그래, 잘 가. 텔레비전은 정말 고마워!”",
+        "“네. 할머니, 영화 꼭 보세요.”",
+        "나는 그냥 나가요. 돈은 안 가지고 가요.",
+        "오늘 밤, 나는 우리 집에서 혼자 그 영화를 봐요. 어떤 남자가 나와요. “손님, 커피 여기 있어요.”",
+        "이 사람이 할머니 아들이에요! 지금 할머니도 아들을 보고 있어요.",
+        "나는 오늘 돈이 하나도 없어요. 그래도 기분은 아주 좋아요."
+      ],
+      "english": [
+        "“You’re going? All right, take care. Thank you so much for the TV!”",
+        "“Sure. Be sure to watch the movie, Grandma.”",
+        "I just leave. I don’t take any money.",
+        "Tonight, I watch that movie alone at my place. A man appears. “Here’s your coffee, sir.”",
+        "This is Grandma’s son! Right now Grandma is watching him too.",
+        "I have no money at all today. But I feel great."
+      ]
+    },
+    {
+      "id": "gift",
+      "text": [
+        "“벌써 가? 네 텔레비전은?”",
+        "“할머니가 보세요. 저는 괜찮아요.”",
+        "나는 집에 가요. 이제 우리 집에는 텔레비전이 없어요. 돈도 없어요.",
+        "하지만 지금 할머니는 내 텔레비전으로 아들을 보고 있어요.",
+        "나는 도둑이에요. 그런데 오늘은 참 좋은 일을 했어요."
+      ],
+      "english": [
+        "“You’re leaving already? What about your TV?”",
+        "“You watch it, Grandma. I’m fine.”",
+        "I go home. Now there’s no TV at my place. There’s no money either.",
+        "But right now Grandma is watching her son on my TV.",
+        "I’m a thief. But today I did something really good."
+      ]
+    },
+    {
+      "id": "thief",
+      "text": [
+        "“도둑? 그럼 경찰에 전화를 해야지.”",
+        "할머니가 전화를 해요. “경찰이죠? 우리 집에 도둑이 왔어요. 네? 지금 와요? 아니요, 지금은 안 돼요! 먼저 텔레비전을 고쳐야 해요. 그리고 오늘 밤에 영화를 봐야 해요. 나중에 와 주세요.”",
+        "이제 할머니가 나를 봐요. “경찰은 나중에 와. 그런데 너, 텔레비전 좀 고쳐 줘. 난 우리 아들이 정말 보고 싶어.”",
+        "할머니가 나한테 아들 사진을 보여 줘요. 나는 빨리 나가야 해요. 그런데 할머니는 아들을 정말 보고 싶어 해요. 그래서 그냥은 못 가요.",
+        "나는 텔레비전을 고쳐 본 적이 없어요. 하지만 우리 집에 텔레비전이 하나 있어요. 그건 잘 나와요."
+      ],
+      "english": [
+        "“A thief? Then I have to call the police.”",
+        "Grandma makes a call. “Is this the police? There’s a thief in my house. Pardon? You’re coming now? No, not now! First my TV has to be fixed. And I have to watch a movie tonight. Please come later.”",
+        "Now Grandma looks at me. “The police are coming later. But you, please fix my TV. I really want to see my son.”",
+        "Grandma shows me a photo of her son. I have to get out quickly. But Grandma really wants to see her son. So I can’t just leave.",
+        "I’ve never fixed a TV. But I have a TV at my place. That one works fine."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you’ll fix it.",
+          "answers": [
+            "네, 제가 고칠게요.",
+            "제가 고칠게요.",
+            "네, 고칠게요."
+          ],
+          "to": "fix_t"
+        },
+        {
+          "english": "Tell her that you have a TV at home.",
+          "answers": [
+            "우리 집에 텔레비전이 있어요.",
+            "우리 집에 텔레비전이 하나 있어요.",
+            "저는 집에 텔레비전이 있어요."
+          ],
+          "to": "bring_t"
+        }
+      ]
+    },
+    {
+      "id": "fix_t",
+      "text": [
+        "텔레비전 뒤에 뭐가 많이 있어요. 나는 하나도 몰라요. 그냥 손으로 이렇게 해 봐요. 또 이렇게 해 봐요.",
+        "어? 텔레비전이 나와요! 내가 고쳤어요! 어떻게요? 나도 몰라요.",
+        "“아이고, 나와! 도둑이 텔레비전을 고쳤어! 정말 고마워!”",
+        "“경찰은 걱정 마. 내가 경찰한테 ‘여기 도둑은 없어요’라고 해야지. 이제 곧 영화를 해. 앉아. 같이 봐.”"
+      ],
+      "english": [
+        "There are a lot of things behind the TV. I have no idea what they are. I just try this with my hand. Then I try that.",
+        "Huh? The TV is on! I fixed it! How? I don’t know either.",
+        "“Goodness, it works! The thief fixed the TV! Thank you so much!”",
+        "“Don’t worry about the police. I’ll tell them, ‘There’s no thief here.’ The movie is on soon. Sit down. Let’s watch it together.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her OK, let’s watch it together.",
+          "answers": [
+            "네, 같이 봐요.",
+            "좋아요, 같이 봐요.",
+            "네, 영화 같이 봐요."
+          ],
+          "to": "police"
+        },
+        {
+          "english": "Tell her that you have to go now.",
+          "answers": [
+            "저는 이제 가야 해요.",
+            "이제 가야 해요.",
+            "저는 가야 해요."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "bring_t",
+      "text": [
+        "“그럼 그걸 가져와! 빨리!”",
+        "나는 집에 가서 텔레비전을 가지고 와요.",
+        "“아이고, 나와! 도둑이 우리 집에 텔레비전을 가지고 왔어! 정말 고마워!”",
+        "“경찰은 걱정 마. 내가 경찰한테 ‘여기 도둑은 없어요’라고 해야지. 이제 곧 영화를 해. 앉아. 같이 봐.”"
+      ],
+      "english": [
+        "“Then bring it here! Quick!”",
+        "I go home and come back with the TV.",
+        "“Goodness, it works! A thief brought a TV into my house! Thank you so much!”",
+        "“Don’t worry about the police. I’ll tell them, ‘There’s no thief here.’ The movie is on soon. Sit down. Let’s watch it together.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her OK, let’s watch it together.",
+          "answers": [
+            "네, 같이 봐요.",
+            "좋아요, 같이 봐요.",
+            "네, 영화 같이 봐요."
+          ],
+          "to": "police"
+        },
+        {
+          "english": "Tell her that you have to go now.",
+          "answers": [
+            "저는 이제 가야 해요.",
+            "이제 가야 해요.",
+            "저는 가야 해요."
+          ],
+          "to": "gift"
+        }
+      ]
+    },
+    {
+      "id": "police",
+      "text": [
+        "나는 할머니랑 같이 영화를 봐요. 어떤 남자가 나와요. “손님, 커피 여기 있어요.” 그게 다예요. 이제 그 남자는 안 나와요.",
+        "“봤어? 우리 아들이야!” 할머니는 아주 좋아해요.",
+        "그리고 경찰이 와요. “할머니, 도둑은 어디 있어요?”",
+        "“도둑이요? 여기 도둑은 없어요. 이 사람은 텔레비전 때문에 왔어요.”",
+        "“아, 텔레비전 고치는 사람이에요? 우리 집 텔레비전도 안 나와요! 우리 집에도 와 주세요.”",
+        "“네… 제가 고칠게요.”",
+        "나는 도둑이에요. 그런데 이제 경찰 집에 가야 해요. 텔레비전 때문에요."
+      ],
+      "english": [
+        "I watch the movie with Grandma. A man appears. “Here’s your coffee, sir.” That’s all. The man doesn’t appear again.",
+        "“Did you see? That’s my son!” Grandma is delighted.",
+        "And then the police come. “Ma’am, where’s the thief?”",
+        "“Thief? There’s no thief here. This person came about the TV.”",
+        "“Oh, you’re a TV repairman? My TV isn’t working either! Please come to my house too.”",
+        "“Yes… I’ll fix it.”",
+        "I’m a thief. But now I have to go to a police officer’s house. Because of a TV."
+      ]
+    }
+  ]
+}

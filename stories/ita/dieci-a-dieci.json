@@ -1,0 +1,456 @@
+{
+  "language": "ita",
+  "grams": 5000,
+  "choice_grams": 2500,
+  "title": "Dieci a dieci",
+  "title_english": "Ten to Ten",
+  "genre": "social drama",
+  "names": [
+    "Pietro",
+    "Nora",
+    "Valbruna"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "diga"
+      ],
+      "english": "dam"
+    },
+    {
+      "forms": [
+        "voto",
+        "votare",
+        "votato"
+      ],
+      "english": "vote"
+    },
+    {
+      "forms": [
+        "sindaco"
+      ],
+      "english": "mayor"
+    },
+    {
+      "forms": [
+        "neve"
+      ],
+      "english": "snow"
+    },
+    {
+      "forms": [
+        "sott'acqua"
+      ],
+      "english": "under water"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Vogliono costruire una diga vicino a Valbruna, il mio paese. Se la fanno, tutto il paese finisce sott'acqua. Però ogni famiglia avrà i soldi per una casa in città.",
+        "Stasera siamo tutti in chiesa per votare. Io sono l'ultimo: arrivo adesso dal lavoro.",
+        "«Dieci sì e dieci no» mi dice il sindaco. «Manca solo il tuo voto. Hai un'ora. Se siamo ancora dieci a dieci, dovrà decidere il governo. E allora non so se i soldi arrivano».",
+        "Mio padre, Pietro, ha votato no: non vuole lasciare la sua casa. Mia moglie, Nora, ha votato sì: è incinta, e qui non c'è un medico.",
+        "Viviamo tutti e tre nella stessa casa. Adesso tutti e due vogliono parlare con me."
+      ],
+      "english": [
+        "They want to build a dam near Valbruna, my village. If they do it, the whole village ends up under water. But every family will get the money for a house in the city.",
+        "Tonight we're all in church to vote. I'm the last one: I've just come from work.",
+        "“Ten yes and ten no,” the mayor tells me. “Only your vote is missing. You have an hour. If we're still at ten to ten, the government will have to decide. And then I don't know if the money will come.”",
+        "My father, Pietro, voted no: he doesn't want to leave his house. My wife, Nora, voted yes: she's pregnant, and there's no doctor here.",
+        "The three of us live in the same house. Now they both want to talk to me."
+      ],
+      "choices": [
+        {
+          "english": "Talk to your father.",
+          "answers": [
+            "Voglio parlare con mio padre.",
+            "Parlo con mio padre.",
+            "Vado a parlare con mio padre."
+          ],
+          "to": "padre"
+        },
+        {
+          "english": "Talk to Nora.",
+          "answers": [
+            "Voglio parlare con Nora.",
+            "Parlo con Nora.",
+            "Vado a parlare con Nora."
+          ],
+          "to": "nora"
+        }
+      ]
+    },
+    {
+      "id": "padre",
+      "text": [
+        "Mio padre e io andiamo fuori, al freddo.",
+        "«Davanti a casa c'è l'albero di tua madre» dice. «Quando eri piccolo tu, era piccolo anche lui. Adesso è più alto della casa. Lo guardo ogni mattina, mentre prendo il caffè».",
+        "«Lo so, papà».",
+        "«Da quando è morta, in casa non ho cambiato niente. È tutto come l'ha lasciato lei. Sono vecchio, e voglio restare lì»."
+      ],
+      "english": [
+        "My father and I go outside, into the cold.",
+        "“Your mother's tree is in front of the house,” he says. “When you were little, it was little too. Now it's taller than the house. I look at it every morning while I have my coffee.”",
+        "“I know, Dad.”",
+        "“Since she died, I haven't changed anything in the house. It's all just as she left it. I'm old, and I want to stay there.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he wants to live with you two in the city.",
+          "answers": [
+            "Vuoi vivere con noi in città?",
+            "Papà, vuoi vivere con noi in città?",
+            "Vuoi venire a vivere con noi in città?"
+          ],
+          "to": "citta"
+        },
+        {
+          "english": "Say that now you want to talk to Nora.",
+          "answers": [
+            "Adesso voglio parlare con Nora.",
+            "Ora voglio parlare con Nora.",
+            "Adesso vado a parlare con Nora."
+          ],
+          "to": "nora2"
+        }
+      ]
+    },
+    {
+      "id": "nora",
+      "text": [
+        "Parliamo in macchina, perché in chiesa fa freddo.",
+        "«Tra tre mesi saremo in quattro» dice. «E da qui all'ospedale ci vogliono due ore. Quando c'è la neve, non si passa. Tua madre è morta per questo: è arrivata troppo tardi. Io ho paura».",
+        "Ha ragione. Quella notte ero in macchina con mia madre."
+      ],
+      "english": [
+        "We talk in the car, because it's cold in the church.",
+        "“In three months there'll be four of us,” she says. “And it takes two hours to get to the hospital from here. When there's snow, you can't get through. That's why your mother died: she got there too late. I'm afraid.”",
+        "She's right. That night I was in the car with my mother."
+      ],
+      "choices": [
+        {
+          "english": "Ask her if you can leave without the dam.",
+          "answers": [
+            "Possiamo andare via senza la diga?",
+            "Non possiamo andare via senza la diga?",
+            "Possiamo andare via anche senza la diga?"
+          ],
+          "to": "soldi"
+        },
+        {
+          "english": "Say that now you want to talk to your father.",
+          "answers": [
+            "Adesso voglio parlare con mio padre.",
+            "Ora voglio parlare con mio padre.",
+            "Adesso vado a parlare con mio padre."
+          ],
+          "to": "padre2"
+        }
+      ]
+    },
+    {
+      "id": "citta",
+      "text": [
+        "«E che cosa faccio in città?» dice mio padre. «Qui conosco tutti. Lì non conosco nessuno».",
+        "«Conosci noi».",
+        "«Nora fa bene ad avere paura» dice alla fine. «Da qui all'ospedale ci vogliono due ore, e con la neve non si passa. Tua madre è arrivata troppo tardi, ed è morta. Ma io in quella casa ho tutta la mia vita. Nora è arrabbiata con me?»",
+        "Non lo so. Loro due non ne parlano mai."
+      ],
+      "english": [
+        "“And what would I do in the city?” says my father. “Here I know everyone. There I don't know anyone.”",
+        "“You know us.”",
+        "“Nora is right to be afraid,” he says in the end. “It takes two hours to get to the hospital from here, and with the snow you can't get through. Your mother got there too late, and she died. But my whole life is in that house. Is Nora angry with me?”",
+        "I don't know. The two of them never talk about it."
+      ],
+      "choices": [
+        {
+          "english": "Say that the three of you have to talk together.",
+          "answers": [
+            "Dobbiamo parlare tutti e tre insieme.",
+            "Dobbiamo parlare tutti insieme.",
+            "Dobbiamo parlare insieme, tutti e tre."
+          ],
+          "to": "insieme"
+        },
+        {
+          "english": "Say that you're going to vote now.",
+          "answers": [
+            "Adesso vado a votare.",
+            "Vado a votare.",
+            "Ora vado a votare."
+          ],
+          "to": "voto"
+        }
+      ]
+    },
+    {
+      "id": "nora2",
+      "text": [
+        "Nora è in macchina, perché in chiesa fa freddo.",
+        "«Mio padre non vuole lasciare la casa» le dico. «È tutto come l'ha lasciato la mamma».",
+        "«Lo so. Ma tra tre mesi saremo in quattro. E da qui all'ospedale ci vogliono due ore. Quando c'è la neve, non si passa. Tua madre è morta per questo: è arrivata troppo tardi. Io ho paura».",
+        "Poi mi chiede: «Tuo padre è arrabbiato con me?»",
+        "Non lo so. Loro due non ne parlano mai."
+      ],
+      "english": [
+        "Nora is in the car, because it's cold in the church.",
+        "“My father doesn't want to leave the house,” I tell her. “It's all just as Mum left it.”",
+        "“I know. But in three months there'll be four of us. And it takes two hours to get to the hospital from here. When there's snow, you can't get through. That's why your mother died: she got there too late. I'm afraid.”",
+        "Then she asks me, “Is your father angry with me?”",
+        "I don't know. The two of them never talk about it."
+      ],
+      "choices": [
+        {
+          "english": "Say that the three of you have to talk together.",
+          "answers": [
+            "Dobbiamo parlare tutti e tre insieme.",
+            "Dobbiamo parlare tutti insieme.",
+            "Dobbiamo parlare insieme, tutti e tre."
+          ],
+          "to": "insieme"
+        },
+        {
+          "english": "Say that you're going to vote now.",
+          "answers": [
+            "Adesso vado a votare.",
+            "Vado a votare.",
+            "Ora vado a votare."
+          ],
+          "to": "voto"
+        }
+      ]
+    },
+    {
+      "id": "soldi",
+      "text": [
+        "«E con quali soldi?» dice Nora. «La vita in città costa molto. Qui nessuno vuole comprare la nostra casa, e quella di mia sorella è troppo piccola per tutti noi. Se fanno la diga, invece, avremo i soldi per andare via».",
+        "«Mio padre non vuole lasciare la casa. Lì davanti c'è l'albero della mamma».",
+        "«Lo so, e mi dispiace. Gli voglio bene. È arrabbiato con me?»",
+        "Non lo so. Loro due non ne parlano mai."
+      ],
+      "english": [
+        "“And with what money?” says Nora. “Life in the city costs a lot. Nobody wants to buy our house here, and my sister's is too small for all of us. But if they build the dam, we'll have the money to leave.”",
+        "“My father doesn't want to leave the house. Mum's tree is there in front of it.”",
+        "“I know, and I'm sorry. I love him. Is he angry with me?”",
+        "I don't know. The two of them never talk about it."
+      ],
+      "choices": [
+        {
+          "english": "Say that the three of you have to talk together.",
+          "answers": [
+            "Dobbiamo parlare tutti e tre insieme.",
+            "Dobbiamo parlare tutti insieme.",
+            "Dobbiamo parlare insieme, tutti e tre."
+          ],
+          "to": "insieme"
+        },
+        {
+          "english": "Say that you're going to vote now.",
+          "answers": [
+            "Adesso vado a votare.",
+            "Vado a votare.",
+            "Ora vado a votare."
+          ],
+          "to": "voto"
+        }
+      ]
+    },
+    {
+      "id": "padre2",
+      "text": [
+        "Mio padre è fuori, al freddo.",
+        "«Davanti a casa c'è l'albero di tua madre» dice. «Quando eri piccolo tu, era piccolo anche lui. Adesso è più alto della casa. E dentro è tutto come l'ha lasciato lei. Io voglio restare lì».",
+        "«Nora ha paura, papà. È incinta, e qui siamo lontano da tutto».",
+        "«Lo so, e ha ragione. È arrabbiata con me?»",
+        "Non lo so. Loro due non ne parlano mai."
+      ],
+      "english": [
+        "My father is outside, in the cold.",
+        "“Your mother's tree is in front of the house,” he says. “When you were little, it was little too. Now it's taller than the house. And inside, it's all just as she left it. I want to stay there.”",
+        "“Nora's afraid, Dad. She's pregnant, and we're far from everything here.”",
+        "“I know, and she's right. Is she angry with me?”",
+        "I don't know. The two of them never talk about it."
+      ],
+      "choices": [
+        {
+          "english": "Say that the three of you have to talk together.",
+          "answers": [
+            "Dobbiamo parlare tutti e tre insieme.",
+            "Dobbiamo parlare tutti insieme.",
+            "Dobbiamo parlare insieme, tutti e tre."
+          ],
+          "to": "insieme"
+        },
+        {
+          "english": "Say that you're going to vote now.",
+          "answers": [
+            "Adesso vado a votare.",
+            "Vado a votare.",
+            "Ora vado a votare."
+          ],
+          "to": "voto"
+        }
+      ]
+    },
+    {
+      "id": "insieme",
+      "text": [
+        "Siamo tutti e tre in macchina.",
+        "«Nora, non sono arrabbiato con te» dice mio padre.",
+        "«Neanche io con te, Pietro. Ma ho paura per il bambino».",
+        "«Allora sentite. Io ho dei soldi. Non sono abbastanza per comprare una casa, ma potete vivere in città per un anno. Se non fanno la diga, li potete prendere voi. Voi andate, e io posso restare a casa mia».",
+        "«E se la fanno, tu vieni a vivere con noi» dice Nora.",
+        "«Va bene» dice mio padre. Poi mi guarda. «Adesso devi decidere tu».",
+        "Torniamo in chiesa. Il sindaco vuole il mio voto."
+      ],
+      "english": [
+        "The three of us are in the car.",
+        "“Nora, I'm not angry with you,” says my father.",
+        "“Nor am I with you, Pietro. But I'm afraid for the baby.”",
+        "“Then listen. I have some money. It isn't enough to buy a house, but you can live in the city for a year. If they don't build the dam, you can take it. You two go, and I can stay in my own house.”",
+        "“And if they do build it, you come and live with us,” says Nora.",
+        "“All right,” says my father. Then he looks at me. “Now you have to decide.”",
+        "We go back into the church. The mayor wants my vote."
+      ],
+      "choices": [
+        {
+          "english": "Vote yes.",
+          "answers": [
+            "Voto sì.",
+            "Io voto sì.",
+            "Il mio voto è sì."
+          ],
+          "to": "si_insieme"
+        },
+        {
+          "english": "Vote no.",
+          "answers": [
+            "Voto no.",
+            "Io voto no.",
+            "Il mio voto è no."
+          ],
+          "to": "no_insieme"
+        }
+      ]
+    },
+    {
+      "id": "voto",
+      "text": [
+        "In chiesa nessuno parla. Mio padre è a destra, con quelli del no. Nora è a sinistra, con quelli del sì.",
+        "«Allora?» mi chiede il sindaco. «Qual è il tuo voto?»"
+      ],
+      "english": [
+        "In the church nobody is talking. My father is on the right, with the no people. Nora is on the left, with the yes people.",
+        "“Well?” the mayor asks me. “What's your vote?”"
+      ],
+      "choices": [
+        {
+          "english": "Vote yes.",
+          "answers": [
+            "Voto sì.",
+            "Io voto sì.",
+            "Il mio voto è sì."
+          ],
+          "to": "si"
+        },
+        {
+          "english": "Vote no.",
+          "answers": [
+            "Voto no.",
+            "Io voto no.",
+            "Il mio voto è no."
+          ],
+          "to": "no"
+        },
+        {
+          "english": "Say that you don't want to vote.",
+          "answers": [
+            "Non voglio votare.",
+            "Io non voglio votare.",
+            "Non voto."
+          ],
+          "to": "niente"
+        }
+      ]
+    },
+    {
+      "id": "si_insieme",
+      "text": [
+        "«Voto sì» dico. E così la diga si fa.",
+        "Andiamo a vivere in città tutti e tre, e tre mesi dopo siamo in quattro. È una bambina. Dalla casa nuova all'ospedale ci vogliono dieci minuti.",
+        "Due anni dopo Valbruna è sott'acqua. Mio padre non vuole andare a vederla. All'inizio in città non gli piaceva niente, nemmeno il caffè. Adesso porta la bambina al parco ogni mattina, e lì conosce già tutti.",
+        "Davanti alla casa nuova ha voluto un albero. Per ora è più piccolo della bambina."
+      ],
+      "english": [
+        "“I vote yes,” I say. And so the dam goes ahead.",
+        "All three of us go to live in the city, and three months later there are four of us. It's a girl. It takes ten minutes to get from the new house to the hospital.",
+        "Two years later Valbruna is under water. My father doesn't want to go and see it. At first he didn't like anything in the city, not even the coffee. Now he takes the little girl to the park every morning, and he already knows everyone there.",
+        "He wanted a tree in front of the new house. For now it's smaller than the little girl."
+      ]
+    },
+    {
+      "id": "no_insieme",
+      "text": [
+        "«Voto no» dico. E così la diga non si fa.",
+        "Con i soldi di mio padre, Nora e io andiamo a vivere in città. Tre mesi dopo arriva una bambina. Dalla casa nuova all'ospedale ci vogliono dieci minuti.",
+        "La domenica, quando non c'è la neve, andiamo a Valbruna. Mio padre ci aspetta sotto l'albero della mamma. È felice di essere a casa sua, ma adesso è solo, e ci chiama ogni giorno prima di andare a letto.",
+        "Abbiamo soldi solo per un anno. Dopo, non lo so. Ma questa volta possiamo decidere tutti e tre insieme."
+      ],
+      "english": [
+        "“I vote no,” I say. And so the dam doesn't go ahead.",
+        "With my father's money, Nora and I go to live in the city. Three months later a baby girl arrives. It takes ten minutes to get from the new house to the hospital.",
+        "On Sundays, when there's no snow, we go to Valbruna. My father waits for us under Mum's tree. He's happy to be in his own house, but now he's alone, and he calls us every day before going to bed.",
+        "We have money for only a year. After that, I don't know. But this time the three of us can decide together."
+      ]
+    },
+    {
+      "id": "si",
+      "text": [
+        "«Voto sì» dico. E così la diga si fa. Nora mi prende la mano. Mio padre va via senza dire una parola. Pensa di non essere importante per me.",
+        "Nora e io andiamo a vivere in città, e tre mesi dopo arriva una bambina. Mio padre non vuole venire con noi. Va a vivere da suo fratello, in un altro paese, e non risponde al telefono.",
+        "Due anni dopo, finalmente, è lui che mi chiama. Vuole vedere Valbruna. Andiamo tutti insieme. La casa è sott'acqua, ma l'albero è così alto che si vede ancora.",
+        "Mio padre lo guarda a lungo. Poi, per la prima volta, prende la mano della bambina."
+      ],
+      "english": [
+        "“I vote yes,” I say. And so the dam goes ahead. Nora takes my hand. My father leaves without saying a word. He thinks he isn't important to me.",
+        "Nora and I go to live in the city, and three months later a baby girl arrives. My father doesn't want to come with us. He goes to live with his brother, in another village, and he doesn't answer the phone.",
+        "Two years later, at last, he's the one who calls me. He wants to see Valbruna. We all go together. The house is under water, but the tree is so tall that you can still see it.",
+        "My father looks at it for a long time. Then, for the first time, he takes the little girl's hand."
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "«Voto no» dico. E così la diga non si fa.",
+        "«Io qui non voglio restare» mi dice Nora più tardi, a casa. «Ho troppo paura». Il giorno dopo va a vivere da sua sorella, in città. Io non riesco a lasciare mio padre da solo.",
+        "Tre mesi dopo Nora è in ospedale, e io voglio andare da lei. Ma c'è la neve, e non si passa. Quando finalmente arrivo, mia figlia ha già due giorni.",
+        "Mio padre prende il caffè sotto l'albero, e mi dice sempre grazie. Ma io non posso restare qui con lui. Voglio vivere con mia moglie e mia figlia."
+      ],
+      "english": [
+        "“I vote no,” I say. And so the dam doesn't go ahead.",
+        "“I don't want to stay here,” Nora tells me later, at home. “I'm too afraid.” The next day she goes to live with her sister, in the city. I can't bring myself to leave my father on his own.",
+        "Three months later Nora is in hospital, and I want to go to her. But there's snow, and you can't get through. When I finally arrive, my daughter is already two days old.",
+        "My father has his coffee under the tree, and he's always thanking me. But I can't stay here with him. I want to live with my wife and my daughter."
+      ]
+    },
+    {
+      "id": "niente",
+      "text": [
+        "«Non voglio votare» dico. «Non posso scegliere tra mio padre e mia moglie».",
+        "«Allora deve decidere il governo» dice il sindaco.",
+        "Il governo dice sì alla diga. Ma il paese non ha detto sì, e così i soldi non arrivano. Dobbiamo andare via lo stesso.",
+        "Adesso viviamo in città in quattro: mio padre, Nora, la bambina e io. La casa è così piccola che mio padre dorme in cucina, e io lavoro anche di notte per pagare tutto.",
+        "Lui e Nora parlano molto, adesso. Su una cosa sono sempre d'accordo: io dovevo votare."
+      ],
+      "english": [
+        "“I don't want to vote,” I say. “I can't choose between my father and my wife.”",
+        "“Then the government has to decide,” says the mayor.",
+        "The government says yes to the dam. But the village didn't say yes, and so the money doesn't come. We have to leave all the same.",
+        "Now the four of us live in the city: my father, Nora, the baby and I. The house is so small that my father sleeps in the kitchen, and I work at night too, to pay for everything.",
+        "He and Nora talk a lot now. On one thing they always agree: I should have voted."
+      ]
+    }
+  ]
+}

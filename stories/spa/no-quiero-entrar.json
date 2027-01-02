@@ -1,0 +1,440 @@
+{
+  "language": "spa",
+  "grams": 400,
+  "choice_grams": 400,
+  "title": "No quiero entrar",
+  "title_english": "I Don't Want to Go In",
+  "genre": "family",
+  "names": [
+    "Emma"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "hija"
+      ],
+      "english": "daughter"
+    },
+    {
+      "forms": [
+        "entrar",
+        "entra",
+        "entras"
+      ],
+      "english": "to go in"
+    },
+    {
+      "forms": [
+        "maestra"
+      ],
+      "english": "teacher"
+    },
+    {
+      "forms": [
+        "miedo"
+      ],
+      "english": "fear"
+    },
+    {
+      "forms": [
+        "quedarme",
+        "quedarte",
+        "quedo"
+      ],
+      "english": "to stay (me quedo: I stay)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Emma es mi hija. Siempre está en casa conmigo. Pero hoy tiene que ir a la escuela.",
+        "Aquí estamos, en la puerta de la escuela.",
+        "—No quiero entrar."
+      ],
+      "english": [
+        "Emma is my daughter. She's always at home with me. But today she has to go to school.",
+        "Here we are, at the door of the school.",
+        "“I don't want to go in.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why she doesn't want to go in.",
+          "answers": [
+            "¿Por qué no quieres entrar?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell her that she has to go in.",
+          "answers": [
+            "Tienes que entrar."
+          ],
+          "to": "must"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "—Porque tengo miedo.",
+        "—¿Miedo de qué?",
+        "—De la maestra. No sé quién es. ¿Y si no quiere hablar conmigo?"
+      ],
+      "english": [
+        "“Because I'm afraid.”",
+        "“Afraid of what?”",
+        "“Of the teacher. I don't know who she is. What if she doesn't want to talk to me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're going to go in with her.",
+          "answers": [
+            "Voy a entrar contigo.",
+            "Yo voy a entrar contigo."
+          ],
+          "to": "inside"
+        },
+        {
+          "english": "Suggest going to talk to the teacher.",
+          "answers": [
+            "Vamos a hablar con la maestra."
+          ],
+          "to": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "must",
+      "text": [
+        "—¡No, no y no! En casa estoy bien. Aquí no.",
+        "—¿Por qué aquí no?",
+        "—Porque tú no entras conmigo. Y tengo miedo."
+      ],
+      "english": [
+        "“No, no and no! At home I'm fine. Not here.”",
+        "“Why not here?”",
+        "“Because you're not going in with me. And I'm afraid.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're going to go in with her.",
+          "answers": [
+            "Voy a entrar contigo.",
+            "Yo voy a entrar contigo."
+          ],
+          "to": "inside"
+        },
+        {
+          "english": "Tell her that you're afraid too.",
+          "answers": [
+            "Yo también tengo miedo."
+          ],
+          "to": "me"
+        },
+        {
+          "english": "Suggest going home.",
+          "answers": [
+            "Vamos a casa.",
+            "Entonces vamos a casa."
+          ],
+          "to": "back"
+        }
+      ]
+    },
+    {
+      "id": "me",
+      "text": [
+        "—¿Tú? ¿Por qué?",
+        "—Porque siempre estás en casa conmigo. Y hoy no.",
+        "—Pero esta noche sí.",
+        "—Sí, esta noche sí.",
+        "—Entonces está bien. Voy a entrar. ¿Y tú?"
+      ],
+      "english": [
+        "“You? Why?”",
+        "“Because you're always at home with me. And today you're not.”",
+        "“But tonight I will be.”",
+        "“Yes, tonight you will.”",
+        "“Then it's all right. I'm going to go in. And you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're going to stay here, at the door.",
+          "answers": [
+            "Voy a quedarme aquí, en la puerta.",
+            "Me quedo aquí, en la puerta."
+          ],
+          "to": "door"
+        },
+        {
+          "english": "Tell her that you have to go home.",
+          "answers": [
+            "Tengo que ir a casa.",
+            "Yo tengo que ir a casa."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "teacher",
+      "text": [
+        "La maestra está en la puerta.",
+        "—Hola. Esta es mi hija Emma. Tiene un poco de miedo.",
+        "—Hola, Emma. Pues yo también tengo miedo. Es que antes yo no era maestra, y hoy sí. Y no sé dónde está nada en la escuela. ¿Quieres entrar conmigo?",
+        "Ahora Emma quiere hablar conmigo.",
+        "—¿Puedo ir con ella?"
+      ],
+      "english": [
+        "The teacher is at the door.",
+        "“Hello. This is my daughter Emma. She's a little afraid.”",
+        "“Hello, Emma. Well, I'm afraid too. You see, before I wasn't a teacher, and today I am. And I don't know where anything is in the school. Do you want to go in with me?”",
+        "Now Emma wants to talk to me.",
+        "“Can I go with her?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, she has to help the teacher.",
+          "answers": [
+            "Sí, tienes que ayudar a la maestra.",
+            "Sí. Tienes que ayudar a la maestra."
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Tell her yes, and that you're going to go in with her too.",
+          "answers": [
+            "Sí, y yo también voy a entrar contigo.",
+            "Sí, y yo voy a entrar contigo también."
+          ],
+          "to": "inside2"
+        }
+      ]
+    },
+    {
+      "id": "inside",
+      "text": [
+        "Ahora estoy en la escuela con Emma. Todo el mundo está aquí, y la maestra también. Ella quiere hablar con Emma.",
+        "—Hola. ¿Quieres quedarte aquí, con nosotros?",
+        "—¡Sí!",
+        "Emma ya no tiene miedo. Ahora quiere hablar conmigo.",
+        "—Yo estoy bien aquí. ¿Y tú?"
+      ],
+      "english": [
+        "Now I'm in the school with Emma. Everybody is here, and the teacher too. She wants to talk to Emma.",
+        "“Hello. Do you want to stay here, with us?”",
+        "“Yes!”",
+        "Emma isn't afraid anymore. Now she wants to talk to me.",
+        "“I'm fine here. And you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're going to stay here with her.",
+          "answers": [
+            "Voy a quedarme aquí contigo.",
+            "Me quedo aquí contigo."
+          ],
+          "to": "stay"
+        },
+        {
+          "english": "Tell her that you have to go home.",
+          "answers": [
+            "Tengo que ir a casa.",
+            "Yo tengo que ir a casa."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "inside2",
+      "text": [
+        "Ahora estoy en la escuela con Emma y la maestra. Todo el mundo está aquí.",
+        "—Maestra, ¿todavía tiene miedo?",
+        "—No, Emma. Ya no. ¿Y tú?",
+        "—Yo ya no.",
+        "Ahora Emma quiere hablar conmigo.",
+        "—Yo estoy bien aquí. ¿Y tú?"
+      ],
+      "english": [
+        "Now I'm in the school with Emma and the teacher. Everybody is here.",
+        "“Teacher, are you still afraid?”",
+        "“No, Emma. Not anymore. And you?”",
+        "“I'm not anymore either.”",
+        "Now Emma wants to talk to me.",
+        "“I'm fine here. And you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're going to stay here with her.",
+          "answers": [
+            "Voy a quedarme aquí contigo.",
+            "Me quedo aquí contigo."
+          ],
+          "to": "stay"
+        },
+        {
+          "english": "Tell her that you have to go home.",
+          "answers": [
+            "Tengo que ir a casa.",
+            "Yo tengo que ir a casa."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "Ahora Emma está en casa conmigo. Pero no le gusta.",
+        "—¿Y ahora qué? Aquí no hay nadie más.",
+        "—No. Todo el mundo está en la escuela.",
+        "—Entonces, ¿por qué estoy aquí? ¡Yo también quiero ir a la escuela!"
+      ],
+      "english": [
+        "Now Emma is at home with me. But she doesn't like it.",
+        "“And now what? There's nobody else here.”",
+        "“No. Everybody is at school.”",
+        "“Then why am I here? I want to go to school too!”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest going to the school.",
+          "answers": [
+            "Vamos a la escuela."
+          ],
+          "to": "again"
+        },
+        {
+          "english": "Tell her not today, tomorrow.",
+          "answers": [
+            "Hoy no. Mañana.",
+            "Hoy no, mañana."
+          ],
+          "to": "tomorrow"
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "text": [
+        "Aquí estamos otra vez, en la puerta de la escuela.",
+        "—¿Todavía tienes miedo?",
+        "—Un poco. Pero voy a entrar. ¿Y tú?"
+      ],
+      "english": [
+        "Here we are again, at the door of the school.",
+        "“Are you still afraid?”",
+        "“A little. But I'm going to go in. And you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're going to stay here, at the door.",
+          "answers": [
+            "Voy a quedarme aquí, en la puerta.",
+            "Me quedo aquí, en la puerta."
+          ],
+          "to": "door"
+        },
+        {
+          "english": "Tell her that you have to go home.",
+          "answers": [
+            "Tengo que ir a casa.",
+            "Yo tengo que ir a casa."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "door",
+      "text": [
+        "—¿Aquí? ¿Todo el día?",
+        "—Sí, todo el día.",
+        "Emma entra en la escuela, y yo me quedo en la puerta todo el día.",
+        "Después de la escuela, Emma está en la puerta otra vez.",
+        "—Hola, Emma. ¿Vamos a casa?",
+        "—¿Ya? ¡No! ¡Quiero quedarme aquí!"
+      ],
+      "english": [
+        "“Here? All day?”",
+        "“Yes, all day.”",
+        "Emma goes into the school, and I stay at the door all day.",
+        "After school, Emma is at the door again.",
+        "“Hello, Emma. Shall we go home?”",
+        "“Already? No! I want to stay here!”"
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "—Está bien. Te veo después de la escuela.",
+        "—Muy bien, Emma.",
+        "Ahora ella está en la escuela, y yo estoy en casa. No me gusta estar aquí sin ella.",
+        "Después de la escuela, Emma está en casa otra vez.",
+        "—¡Me gusta la escuela! ¿Puedo ir mañana?"
+      ],
+      "english": [
+        "“All right. I'll see you after school.”",
+        "“Very good, Emma.”",
+        "Now she's at school, and I'm at home. I don't like being here without her.",
+        "After school, Emma is at home again.",
+        "“I like school! Can I go tomorrow?”"
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "—Está bien. Maestra, ¡aquí estoy!",
+        "—Gracias, Emma.",
+        "Emma entra con la maestra. Yo tengo que ir a casa.",
+        "Después de la escuela, Emma está en casa otra vez.",
+        "—¿Cómo está la maestra?",
+        "—Muy bien. Ya no tiene miedo. ¡Y siempre quiere hablar conmigo!"
+      ],
+      "english": [
+        "“All right. Teacher, here I am!”",
+        "“Thank you, Emma.”",
+        "Emma goes in with the teacher. I have to go home.",
+        "After school, Emma is at home again.",
+        "“How is the teacher?”",
+        "“Very well. She isn't afraid anymore. And she always wants to talk to me!”"
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "Estoy todo el día en la escuela con Emma. Y a ella le gusta mucho.",
+        "—Emma, ¿vamos a casa?",
+        "—No, todavía no. Un poco más, por favor.",
+        "—Pero ya no hay nadie. ¡La maestra también se fue!"
+      ],
+      "english": [
+        "I'm at the school with Emma all day. And she likes it a lot.",
+        "“Emma, shall we go home?”",
+        "“No, not yet. A little longer, please.”",
+        "“But there's nobody here anymore. The teacher left too!”"
+      ]
+    },
+    {
+      "id": "tomorrow",
+      "text": [
+        "—¿Mañana? ¡No! ¡Quiero ir ahora!",
+        "—No, Emma. Hoy tengo que hacer algo en casa.",
+        "Por la noche, Emma está en la puerta de la casa.",
+        "—¿Ya es mañana?",
+        "—No, Emma. Todavía es hoy.",
+        "Ella ya no tiene miedo. Ahora quiere ir a la escuela."
+      ],
+      "english": [
+        "“Tomorrow? No! I want to go now!”",
+        "“No, Emma. Today I have to do something at home.”",
+        "At night, Emma is at the door of the house.",
+        "“Is it tomorrow yet?”",
+        "“No, Emma. It's still today.”",
+        "She isn't afraid anymore. Now she wants to go to school."
+      ]
+    }
+  ]
+}

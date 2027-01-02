@@ -1,0 +1,270 @@
+{
+  "language": "jpn",
+  "grams": 100,
+  "choice_grams": 100,
+  "title": "猫とベッド",
+  "title_english": "The Cat and the Bed",
+  "genre": "everyday",
+  "names": [
+    "タマ"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "猫"
+      ],
+      "english": "cat"
+    },
+    {
+      "forms": [
+        "ベッド"
+      ],
+      "english": "bed"
+    },
+    {
+      "forms": [
+        "寝る",
+        "寝て",
+        "寝ている",
+        "寝ない",
+        "寝られない",
+        "寝ていない"
+      ],
+      "english": "to sleep, to go to bed"
+    },
+    {
+      "forms": [
+        "ごはん"
+      ],
+      "english": "food, a meal"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "私はもう寝る。",
+        "でも、タマが私のベッドで寝ている。タマは私の猫だ。",
+        "タマは、自分のベッドが好きじゃない。私のベッドが好きだ。"
+      ],
+      "english": [
+        "I'm going to bed now.",
+        "But Tama is sleeping in my bed. Tama is my cat.",
+        "She doesn't like her own bed. She likes my bed."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that this is your bed.",
+          "answers": [
+            "これは私のベッドだよ。",
+            "タマ、これは私のベッドだよ。"
+          ],
+          "to": "mine"
+        },
+        {
+          "english": "Tell her to sleep in her own bed.",
+          "answers": [
+            "自分のベッドで寝て。",
+            "タマ、自分のベッドで寝て。",
+            "タマのベッドで寝て。"
+          ],
+          "to": "own"
+        }
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "「タマ、これは私のベッドだよ。タマのじゃないよ」",
+        "でも、タマは寝ている。"
+      ],
+      "english": [
+        "“Tama, this is my bed. It isn't yours.”",
+        "But Tama is asleep."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it's food time.",
+          "answers": [
+            "ごはんだよ。",
+            "タマ、ごはんだよ。"
+          ],
+          "to": "food"
+        },
+        {
+          "english": "Tell her that you're going to sleep in her bed.",
+          "answers": [
+            "私はタマのベッドで寝るよ。",
+            "タマのベッドで寝るよ。"
+          ],
+          "to": "hers"
+        }
+      ]
+    },
+    {
+      "id": "own",
+      "text": [
+        "「タマ、自分のベッドで寝て」",
+        "でも、タマは私のベッドで寝ている。"
+      ],
+      "english": [
+        "“Tama, sleep in your own bed.”",
+        "But Tama is sleeping in my bed."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it's food time.",
+          "answers": [
+            "ごはんだよ。",
+            "タマ、ごはんだよ。"
+          ],
+          "to": "food"
+        },
+        {
+          "english": "Tell her that you're going to sleep in her bed.",
+          "answers": [
+            "私はタマのベッドで寝るよ。",
+            "タマのベッドで寝るよ。"
+          ],
+          "to": "hers"
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "text": [
+        "「タマ、ごはんだよ！」",
+        "タマはごはんが好きだ。だから、もう寝ていない。",
+        "私は自分のベッドに行く。でも、もうタマのごはんがない。タマが私のベッドを見る。"
+      ],
+      "english": [
+        "“Tama, food!”",
+        "Tama likes her food. So she isn't sleeping anymore.",
+        "I go to my own bed. But Tama's food is already gone. Tama looks at my bed."
+      ],
+      "choices": [
+        {
+          "english": "Tell her to sleep in her own bed.",
+          "answers": [
+            "自分のベッドで寝て。",
+            "タマ、自分のベッドで寝て。",
+            "タマのベッドで寝て。"
+          ],
+          "to": "alone"
+        },
+        {
+          "english": "Tell her that it's OK to sleep in this bed.",
+          "answers": [
+            "このベッドで寝ていいよ。",
+            "いいよ、このベッドで寝て。"
+          ],
+          "to": "together"
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "タマはいい猫だ。自分のベッドに行く。",
+        "でも、タマは寝ない。自分のベッドから、私のベッドを見る。"
+      ],
+      "english": [
+        "Tama is a good cat. She goes to her own bed.",
+        "But Tama doesn't sleep. From her own bed, she looks at my bed."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it's OK to sleep in this bed.",
+          "answers": [
+            "このベッドで寝ていいよ。",
+            "いいよ、このベッドで寝て。"
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Tell her that you're going to sleep now.",
+          "answers": [
+            "もう寝るよ。",
+            "私はもう寝るよ。"
+          ],
+          "to": "apart"
+        }
+      ]
+    },
+    {
+      "id": "apart",
+      "text": [
+        "タマは自分のベッドで寝る。私は自分のベッドで寝る。",
+        "私はタマが好きだ。でも、自分のベッドも好きだ。"
+      ],
+      "english": [
+        "Tama sleeps in her own bed. I sleep in my own bed.",
+        "I like Tama. But I like my own bed too."
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "タマは私のベッドで寝る。私はタマと寝る。",
+        "もう、これは私のベッドじゃない。タマと私のベッドだ。"
+      ],
+      "english": [
+        "Tama sleeps in my bed. I sleep with Tama.",
+        "This isn't my bed anymore. It's Tama's and mine."
+      ]
+    },
+    {
+      "id": "hers",
+      "text": [
+        "私はタマのベッドにいる。これは猫のベッドだ。でも、私は猫じゃない。",
+        "だから、私は寝られない。",
+        "もうタマもこのベッドにいる！"
+      ],
+      "english": [
+        "I'm in Tama's bed. This is a cat bed. But I'm not a cat.",
+        "So I can't sleep.",
+        "Now Tama is in this bed too!"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're going to your own bed.",
+          "answers": [
+            "私は自分のベッドに行くよ。",
+            "自分のベッドに行くよ。"
+          ],
+          "to": "follow"
+        },
+        {
+          "english": "Tell her that you like her.",
+          "answers": [
+            "タマが好きだよ。",
+            "タマのことが好きだよ。"
+          ],
+          "to": "small"
+        }
+      ]
+    },
+    {
+      "id": "follow",
+      "text": [
+        "私は自分のベッドに行く。でも、もうタマも私のベッドにいる！",
+        "タマは私のことが好きだ。だから、私のベッドが好きなのだ。"
+      ],
+      "english": [
+        "I go to my own bed. But Tama is already in my bed too!",
+        "Tama likes me. That's why she likes my bed."
+      ]
+    },
+    {
+      "id": "small",
+      "text": [
+        "タマと私は、猫のベッドにいる。タマは、もう寝ている。",
+        "私は寝られない。でも、いい。私はタマが好きだ。タマも、私のことが好きだ。"
+      ],
+      "english": [
+        "Tama and I are in the cat bed. Tama is already asleep.",
+        "I can't sleep. But that's all right. I like Tama. And Tama likes me."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,448 @@
+{
+  "language": "ita",
+  "grams": 2500,
+  "choice_grams": 1500,
+  "title": "Un caffè?",
+  "title_english": "A Coffee?",
+  "genre": "comedy",
+  "names": [
+    "Wanda",
+    "Alfredo"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "riparare",
+        "riparato",
+        "riparata",
+        "riparo",
+        "ripariamo",
+        "ripararla"
+      ],
+      "english": "to repair"
+    },
+    {
+      "forms": [
+        "rompere",
+        "rotta",
+        "rompeva",
+        "rompo"
+      ],
+      "english": "to break"
+    },
+    {
+      "forms": [
+        "radio"
+      ],
+      "english": "radio"
+    },
+    {
+      "forms": [
+        "vendere",
+        "vendo"
+      ],
+      "english": "to sell"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Mia zia Wanda è morta e mi ha lasciato la sua casa. Io sto in città, in un posto molto piccolo. Voglio vendere la casa di mia zia e comprare una casa in città, tutta mia.",
+        "Oggi sono venuto a vedere la casa, perché domani arriva una signora che la vuole comprare.",
+        "Ma in cucina c'è un uomo molto vecchio. Sta facendo il caffè.",
+        "«Salve» dico io. «Questa è la casa di mia zia. Lei chi è?»",
+        "«Mi chiamo Alfredo. Sono qui per riparare la porta».",
+        "«Ah. E quando è arrivato?»",
+        "«Dieci anni fa» dice Alfredo. «Un caffè?»"
+      ],
+      "english": [
+        "My aunt Wanda has died and left me her house. I live in the city, in a very small place. I want to sell my aunt's house and buy a house in the city that's all mine.",
+        "I've come to see it today, because tomorrow a lady is coming who wants to buy it.",
+        "But there's a very old man in the kitchen. He's making coffee.",
+        "“Hello,” I say. “This is my aunt's house. Who are you?”",
+        "“My name is Alfredo. I'm here to repair the door.”",
+        "“Ah. And when did you arrive?”",
+        "“Ten years ago,” says Alfredo. “A coffee?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes to the coffee.",
+          "answers": [
+            "Sì, grazie.",
+            "Sì, per favore.",
+            "Grazie, sì."
+          ],
+          "to": "caffe"
+        },
+        {
+          "english": "Say that you want to see the door.",
+          "answers": [
+            "Voglio vedere la porta.",
+            "Posso vedere la porta?",
+            "Prima voglio vedere la porta."
+          ],
+          "to": "porta"
+        }
+      ]
+    },
+    {
+      "id": "caffe",
+      "text": [
+        "Il caffè è molto buono. Anche Alfredo ne beve uno.",
+        "«Ho riparato la porta il primo giorno» mi dice. «Ma il giorno dopo era rotta la luce. Poi il telefono, poi di nuovo la porta. E Wanda: “È tardi, resta qui a dormire!” Ogni giorno così».",
+        "«Ma che cosa succede in questa casa?»",
+        "«Niente. Era Wanda che rompeva le cose».",
+        "«E lei, Alfredo, non ha detto niente?»",
+        "«No» dice Alfredo. «Anch'io volevo restare. Adesso è rotta la radio. Wanda l'ha rotta il giorno prima di morire»."
+      ],
+      "english": [
+        "The coffee is very good. Alfredo drinks one too.",
+        "“I repaired the door on the first day,” he says to me. “But the day after, the light was broken. Then the telephone, then the door again. And Wanda: 'It's late, stay here and sleep!' Every day like that.”",
+        "“But what goes on in this house?”",
+        "“Nothing. It was Wanda who broke things.”",
+        "“And you, Alfredo, didn't say anything?”",
+        "“No,” says Alfredo. “I wanted to stay too. Now the radio is broken. Wanda broke it the day before she died.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he has to leave.",
+          "answers": [
+            "Deve andare via.",
+            "Lei deve andare via.",
+            "Mi dispiace, deve andare via."
+          ],
+          "to": "via"
+        },
+        {
+          "english": "Ask him if he was happy here.",
+          "answers": [
+            "Era felice qui?",
+            "Lei era felice qui?",
+            "È stato felice qui?"
+          ],
+          "to": "felice"
+        }
+      ]
+    },
+    {
+      "id": "porta",
+      "text": [
+        "Vado a vedere la porta. Non ha niente che non va.",
+        "«Ma questa porta funziona!»",
+        "«Certo. L'ho riparata il primo giorno» dice Alfredo. «Ma il giorno dopo era rotta la luce. Poi il telefono, poi di nuovo la porta. E Wanda: “È tardi, resta qui a dormire!” Ogni giorno così. Era Wanda che rompeva le cose».",
+        "«E lei, Alfredo, non ha detto niente?»",
+        "«No. Anch'io volevo restare. Adesso è rotta la radio. Wanda l'ha rotta il giorno prima di morire».",
+        "Poi mi fa un caffè. È molto buono."
+      ],
+      "english": [
+        "I go to see the door. There's nothing wrong with it.",
+        "“But this door works!”",
+        "“Of course. I repaired it on the first day,” says Alfredo. “But the day after, the light was broken. Then the telephone, then the door again. And Wanda: 'It's late, stay here and sleep!' Every day like that. It was Wanda who broke things.”",
+        "“And you, Alfredo, didn't say anything?”",
+        "“No. I wanted to stay too. Now the radio is broken. Wanda broke it the day before she died.”",
+        "Then he makes me a coffee. It's very good."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he has to leave.",
+          "answers": [
+            "Deve andare via.",
+            "Lei deve andare via.",
+            "Mi dispiace, deve andare via."
+          ],
+          "to": "via"
+        },
+        {
+          "english": "Ask him if he was happy here.",
+          "answers": [
+            "Era felice qui?",
+            "Lei era felice qui?",
+            "È stato felice qui?"
+          ],
+          "to": "felice"
+        }
+      ]
+    },
+    {
+      "id": "felice",
+      "text": [
+        "«Sì» dice Alfredo. «Wanda era la donna della mia vita».",
+        "«E non le ha mai detto niente?»",
+        "«No, mai. Ma ogni giorno io ero qui a fare il caffè per Wanda, e ogni giorno Wanda rompeva qualcosa per me. Forse non c'era bisogno di parlare».",
+        "Poi mi guarda. «E adesso che cosa vuole fare con la casa?»",
+        "«La vendo. Domani viene una signora a vedere la casa».",
+        "«Ah» dice Alfredo. «Un altro caffè?»"
+      ],
+      "english": [
+        "“Yes,” says Alfredo. “Wanda was the love of my life.”",
+        "“And you never told her anything?”",
+        "“No, never. But every day I was here making coffee for Wanda, and every day Wanda broke something for me. Maybe there was no need to talk.”",
+        "Then he looks at me. “And now what do you want to do with the house?”",
+        "“I'm selling it. A lady is coming to see the house tomorrow.”",
+        "“Ah,” says Alfredo. “Another coffee?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he has to leave.",
+          "answers": [
+            "Deve andare via.",
+            "Lei deve andare via.",
+            "Mi dispiace, deve andare via."
+          ],
+          "to": "via"
+        },
+        {
+          "english": "Tell him that he can stay until tomorrow.",
+          "answers": [
+            "Può restare fino a domani.",
+            "Può restare qui fino a domani.",
+            "Può stare qui fino a domani."
+          ],
+          "to": "signora"
+        }
+      ]
+    },
+    {
+      "id": "via",
+      "text": [
+        "«Ma il lavoro non è finito» dice Alfredo. «C'è ancora la radio».",
+        "«E quanto tempo ci vuole?»",
+        "«Un'ora».",
+        "«Un'ora? E perché non l'ha già riparata?»",
+        "«Perché poi il lavoro è finito, e io devo andare via» dice Alfredo. «Posso andare a vivere da mia sorella, in città. Ma i miei ricordi sono tutti in questa casa».",
+        "La radio è lì, vicino al caffè."
+      ],
+      "english": [
+        "“But the job isn't finished,” says Alfredo. “There's still the radio.”",
+        "“And how long does it take?”",
+        "“An hour.”",
+        "“An hour? And why haven't you repaired it already?”",
+        "“Because then the job is finished, and I have to leave,” says Alfredo. “I can go and live at my sister's, in the city. But my memories are all in this house.”",
+        "The radio is there, next to the coffee."
+      ],
+      "choices": [
+        {
+          "english": "Say: let's repair the radio together.",
+          "answers": [
+            "Ripariamo la radio insieme.",
+            "Possiamo riparare la radio insieme.",
+            "Ripariamo insieme la radio."
+          ],
+          "to": "radio"
+        },
+        {
+          "english": "Tell him that he can stay until tomorrow.",
+          "answers": [
+            "Può restare fino a domani.",
+            "Può restare qui fino a domani.",
+            "Può stare qui fino a domani."
+          ],
+          "to": "signora"
+        }
+      ]
+    },
+    {
+      "id": "radio",
+      "text": [
+        "Alfredo ci pensa un momento. «Va bene» dice alla fine.",
+        "E così ripariamo la radio insieme. Io non so fare niente, ma lui è un bravo insegnante. Mi parla anche di Wanda. Mi fa ridere, e capisco che di lei non so quasi niente.",
+        "Dopo un'ora la radio funziona. La musica è molto bella, e Alfredo la vuole sentire tutta.",
+        "«Ecco» dice poi. «Adesso ho finito davvero». Va a prendere le sue cose, e un minuto dopo è alla porta.",
+        "Posso solo dire grazie. O posso fare come Wanda."
+      ],
+      "english": [
+        "Alfredo thinks about it for a moment. “All right,” he says at last.",
+        "And so we repair the radio together. I don't know how to do anything, but he's a good teacher. He talks to me about Wanda too. He makes me laugh, and I realise that I know almost nothing about her.",
+        "After an hour the radio works. The music is very beautiful, and Alfredo wants to hear all of it.",
+        "“There,” he says then. “Now I've really finished.” He goes to get his things, and a minute later he's at the door.",
+        "I can just say thank you. Or I can do as Wanda did."
+      ],
+      "choices": [
+        {
+          "english": "Thank him for everything.",
+          "answers": [
+            "Grazie di tutto.",
+            "Grazie di tutto, Alfredo.",
+            "Grazie per tutto."
+          ],
+          "to": "fine_ciao"
+        },
+        {
+          "english": "Tell him that the door is broken.",
+          "answers": [
+            "La porta è rotta.",
+            "È rotta la porta.",
+            "Ma la porta è rotta!"
+          ],
+          "to": "fine_porta"
+        }
+      ]
+    },
+    {
+      "id": "signora",
+      "text": [
+        "Il giorno dopo arriva la signora. Guarda tutta la casa, e le piace molto.",
+        "In cucina c'è Alfredo. «Buongiorno, signora» dice. «Un caffè?»",
+        "«Sì, grazie. È molto gentile». La signora beve il caffè e mi guarda. «È suo padre?»"
+      ],
+      "english": [
+        "The next day the lady arrives. She looks at the whole house, and she likes it a lot.",
+        "Alfredo is in the kitchen. “Good morning, madam,” he says. “A coffee?”",
+        "“Yes, thank you. That's very kind of you.” The lady drinks the coffee and looks at me. “Is he your father?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her no, he lives here.",
+          "answers": [
+            "No, vive qui.",
+            "No, lui vive qui.",
+            "No, è Alfredo. Vive qui."
+          ],
+          "to": "vivequi"
+        },
+        {
+          "english": "Tell her no, he's here to repair the radio.",
+          "answers": [
+            "No, è qui per riparare la radio.",
+            "No, deve riparare la radio.",
+            "No, è qui per la radio."
+          ],
+          "to": "fine_signora"
+        }
+      ]
+    },
+    {
+      "id": "vivequi",
+      "text": [
+        "«Vive qui?» dice la signora. «E quando va via?»",
+        "«Quando il lavoro è finito» dice Alfredo.",
+        "La signora ci pensa. «La casa mi piace, e la voglio comprare» mi dice. «Ma senza di lui. Voglio vivere da sola».",
+        "Alfredo non dice niente. Guarda la radio."
+      ],
+      "english": [
+        "“He lives here?” says the lady. “And when is he leaving?”",
+        "“When the job is finished,” says Alfredo.",
+        "The lady thinks about it. “I like the house, and I want to buy it,” she says to me. “But without him. I want to live alone.”",
+        "Alfredo doesn't say anything. He looks at the radio."
+      ],
+      "choices": [
+        {
+          "english": "Tell Alfredo that he has to leave.",
+          "answers": [
+            "Alfredo, deve andare via.",
+            "Deve andare via, Alfredo.",
+            "Mi dispiace, Alfredo, deve andare via."
+          ],
+          "to": "fine_via"
+        },
+        {
+          "english": "Say that you don't want to sell the house any more.",
+          "answers": [
+            "Non voglio più vendere la casa.",
+            "Non vendo più la casa.",
+            "La casa non la vendo più."
+          ],
+          "to": "fine_resto"
+        }
+      ]
+    },
+    {
+      "id": "fine_ciao",
+      "text": [
+        "Alfredo va a vivere da sua sorella, e io vendo la casa alla signora.",
+        "Adesso ho una casa in città, tutta mia. Ma la porta è rotta. Ho provato a ripararla da solo, e adesso è rotta anche la chiave.",
+        "Alla fine devo chiamare Alfredo. Arriva subito e guarda la porta.",
+        "«Ci vuole tempo» dice.",
+        "«Lo so» dico io. «Un caffè?»"
+      ],
+      "english": [
+        "Alfredo goes to live at his sister's, and I sell the house to the lady.",
+        "Now I have a house in the city that's all mine. But the door is broken. I tried to repair it on my own, and now the key is broken too.",
+        "In the end I have to call Alfredo. He comes right away and looks at the door.",
+        "“It'll take time,” he says.",
+        "“I know,” I say. “A coffee?”"
+      ]
+    },
+    {
+      "id": "fine_porta",
+      "text": [
+        "Alfredo guarda la porta. Funziona. Poi guarda me.",
+        "«Eh, sì» dice. «È proprio rotta. Ci vuole tempo». Poi torna in cucina con le sue cose.",
+        "Il giorno dopo dico alla signora che non vendo più la casa.",
+        "«E perché?» dice lei.",
+        "«Perché ci sono ancora molte cose da riparare».",
+        "Adesso in questa casa siamo in due. A volte io rompo qualcosa, e ogni giorno Alfredo mi fa il caffè."
+      ],
+      "english": [
+        "Alfredo looks at the door. It works. Then he looks at me.",
+        "“Oh, yes,” he says. “It really is broken. It'll take time.” Then he goes back to the kitchen with his things.",
+        "The next day I tell the lady that I'm not selling the house any more.",
+        "“And why not?” she says.",
+        "“Because there are still a lot of things to repair.”",
+        "Now there are two of us in this house. Sometimes I break something, and every day Alfredo makes me coffee."
+      ]
+    },
+    {
+      "id": "fine_signora",
+      "text": [
+        "«Ah, che bravo!» dice la signora. «E quanto tempo ci vuole?»",
+        "«Poco» dico io.",
+        "«Molto» dice Alfredo.",
+        "La signora è felice, e io le vendo la casa. Ma non le ho detto tutta la verità, e ho paura. Una settimana dopo mi chiama.",
+        "«Alfredo è ancora qui!»",
+        "«Lo so, signora. Mi dispiace…»",
+        "«No, no, è fantastico! Ma ieri ha riparato la radio, e adesso dice che va via. Mi aiuti: che cosa posso rompere?»"
+      ],
+      "english": [
+        "“Ah, how good of him!” says the lady. “And how long will it take?”",
+        "“Not long,” I say.",
+        "“A long time,” says Alfredo.",
+        "The lady is happy, and I sell her the house. But I haven't told her the whole truth, and I'm scared. A week later she calls me.",
+        "“Alfredo is still here!”",
+        "“I know, madam. I'm sorry…”",
+        "“No, no, he's wonderful! But yesterday he repaired the radio, and now he says that he's leaving. Help me: what can I break?”"
+      ]
+    },
+    {
+      "id": "fine_via",
+      "text": [
+        "«Capisco» dice Alfredo. Va a prendere le sue cose e la radio, e va via.",
+        "Io vendo la casa alla signora, e adesso ne ho una in città. È nuova, e funziona tutto. Ma non viene mai nessuno.",
+        "Un giorno, per strada, vedo Alfredo. Adesso vive da sua sorella.",
+        "«E la radio?» gli dico.",
+        "«È ancora rotta» mi dice. «Non la riparo, perché è un ricordo di Wanda».",
+        "«Vuole un caffè?»",
+        "«No, grazie» dice lui. «Mia sorella mi sta aspettando»."
+      ],
+      "english": [
+        "“I understand,” says Alfredo. He goes to get his things and the radio, and he leaves.",
+        "I sell the house to the lady, and now I have one in the city. It's new, and everything works. But nobody ever comes.",
+        "One day, in the street, I see Alfredo. He lives at his sister's now.",
+        "“And the radio?” I say to him.",
+        "“It's still broken,” he says to me. “I'm not repairing it, because it's a keepsake from Wanda.”",
+        "“Would you like a coffee?”",
+        "“No, thank you,” he says. “My sister is waiting for me.”"
+      ]
+    },
+    {
+      "id": "fine_resto",
+      "text": [
+        "«Capisco» dice la signora, e va via.",
+        "«Ma perché non la vuole più vendere?» dice Alfredo.",
+        "«Perché in città nessuno mi fa il caffè».",
+        "Adesso sto qui con lui. Vado al lavoro in città con il treno, e questa casa mi piace sempre di più.",
+        "La radio è ancora rotta. «La riparo domani» dice Alfredo ogni giorno.",
+        "«Può aspettare» dico io."
+      ],
+      "english": [
+        "“I understand,” says the lady, and she leaves.",
+        "“But why don't you want to sell it any more?” says Alfredo.",
+        "“Because in the city nobody makes me coffee.”",
+        "Now I live here with him. I go to work in the city by train, and I like this house more and more.",
+        "The radio is still broken. “I'll repair it tomorrow,” says Alfredo every day.",
+        "“It can wait,” I say."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,428 @@
+{
+  "language": "ita",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "Il negozio delle cose perse",
+  "title_english": "The Shop of Lost Things",
+  "genre": "fantasy",
+  "names": [
+    "Amedeo"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "negozio"
+      ],
+      "english": "shop"
+    },
+    {
+      "forms": [
+        "perse",
+        "perso",
+        "perde"
+      ],
+      "english": "lost"
+    },
+    {
+      "forms": [
+        "prezzo"
+      ],
+      "english": "price"
+    },
+    {
+      "forms": [
+        "segreto"
+      ],
+      "english": "secret"
+    },
+    {
+      "forms": [
+        "esco",
+        "esci"
+      ],
+      "english": "I go out, I leave (esci: you go out)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Lunedì ho perso il lavoro, e mia moglie non lo sa. Ho paura di dirlo. Così ogni giorno esco di casa come sempre, e sto in giro fino a tardi.",
+        "Stasera ho perso anche la chiave di casa. La sto cercando per strada, e davanti a me vedo un negozio. Ieri non c'era. Sulla porta ci sono queste parole: «Il negozio delle cose perse».",
+        "Dentro c'è un uomo vecchio. «Salve, sono Amedeo» dice. «Qui c'è tutto quello che la gente ha perso. Lei che cosa ha perso?»"
+      ],
+      "english": [
+        "On Monday I lost my job, and my wife doesn't know. I'm afraid to say it. So every day I leave the house as usual, and wander around until late.",
+        "Tonight I've lost my house key too. I'm looking for it in the street, and in front of me I see a shop. It wasn't there yesterday. On the door there are these words: “The Shop of Lost Things”.",
+        "Inside there's an old man. “Hello, I'm Amedeo,” he says. “Everything that people have lost is here. What have you lost?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you've lost your key.",
+          "answers": [
+            "Ho perso la chiave."
+          ],
+          "to": "chiave"
+        },
+        {
+          "english": "Tell him that you've lost your job.",
+          "answers": [
+            "Ho perso il lavoro."
+          ],
+          "to": "lavoro"
+        }
+      ]
+    },
+    {
+      "id": "chiave",
+      "text": [
+        "Amedeo va a cercare la chiave, e dopo un minuto è di nuovo qui. È proprio la chiave di casa mia!",
+        "«Sì, è quella! Quanto devo pagare?»",
+        "«Io non voglio soldi» dice Amedeo. «Ma qui tutto ha un prezzo, e per la chiave il prezzo è un segreto. Deve dire una cosa che non ha mai detto a nessuno»."
+      ],
+      "english": [
+        "Amedeo goes and looks for the key, and after a minute he's back. It really is the key to my house!",
+        "“Yes, that's it! How much do I have to pay?”",
+        "“I don't want money,” says Amedeo. “But everything here has a price, and for the key the price is a secret. You have to say something that you've never told anybody.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him your secret: you've lost your job, and your wife doesn't know.",
+          "answers": [
+            "Ho perso il lavoro, e mia moglie non lo sa.",
+            "Mia moglie non sa che ho perso il lavoro."
+          ],
+          "to": "segreto"
+        },
+        {
+          "english": "Tell him that you've lost your job too, and ask if it's here.",
+          "answers": [
+            "Ho perso anche il lavoro. È qui?",
+            "Ho perso anche il lavoro. C'è anche quello?"
+          ],
+          "to": "lavoro"
+        }
+      ]
+    },
+    {
+      "id": "lavoro",
+      "text": [
+        "«Certo, anche il suo lavoro è qui» dice Amedeo, e mi fa vedere una foto. C'è un ragazzo con un bambino piccolo.",
+        "«Chi è?»",
+        "«Adesso il suo lavoro lo fa lui. Se vuole, da domani lo fa di nuovo lei, come se niente fosse. Ma il prezzo è questo: il ragazzo lo perde»."
+      ],
+      "english": [
+        "“Of course, your job is here too,” says Amedeo, and he shows me a photo. There's a young man with a small child.",
+        "“Who's that?”",
+        "“He's the one who does your job now. If you like, from tomorrow you do it again, as if nothing had happened. But the price is this: the young man loses it.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you want the job.",
+          "answers": [
+            "Voglio il lavoro.",
+            "Sì, voglio il lavoro.",
+            "Lo voglio."
+          ],
+          "to": "ripreso"
+        },
+        {
+          "english": "Say that you only want your key.",
+          "answers": [
+            "Voglio solo la chiave.",
+            "No, voglio solo la chiave."
+          ],
+          "to": "solochiave"
+        }
+      ]
+    },
+    {
+      "id": "solochiave",
+      "text": [
+        "«La chiave? Va bene» dice Amedeo. «Ma il prezzo è un segreto, uno vero: una cosa che non ha mai detto a nessuno».",
+        "Io ho un segreto, ma ho paura di dirlo."
+      ],
+      "english": [
+        "“The key? All right,” says Amedeo. “But the price is a secret, a real one: something that you've never told anybody.”",
+        "I do have a secret, but I'm afraid to say it."
+      ],
+      "choices": [
+        {
+          "english": "Tell him your secret: your wife doesn't know that you've lost your job.",
+          "answers": [
+            "Mia moglie non sa che ho perso il lavoro.",
+            "Ho perso il lavoro, e mia moglie non lo sa."
+          ],
+          "to": "segreto"
+        },
+        {
+          "english": "Say that you can't tell him, and you're going home.",
+          "answers": [
+            "Non lo posso dire. Vado a casa.",
+            "Non posso dire niente. Vado a casa."
+          ],
+          "to": "senzachiave"
+        }
+      ]
+    },
+    {
+      "id": "segreto",
+      "text": [
+        "Ecco, adesso qualcuno lo sa. Mia moglie, invece, no.",
+        "«E perché non lo dice a sua moglie?»",
+        "«Perché ho paura».",
+        "«Ma l'ha detto a me, e non è successo niente di male. Ecco la chiave»."
+      ],
+      "english": [
+        "There, now somebody knows. But not my wife.",
+        "“And why don't you tell your wife?”",
+        "“Because I'm afraid.”",
+        "“But you've told me, and nothing bad has happened. Here's the key.”"
+      ],
+      "choices": [
+        {
+          "english": "Say thank you and go home.",
+          "answers": [
+            "Grazie, vado a casa.",
+            "Grazie. Adesso vado a casa."
+          ],
+          "to": "casa"
+        },
+        {
+          "english": "Ask him what he has lost.",
+          "answers": [
+            "E lei, che cosa ha perso?",
+            "Lei che cosa ha perso?",
+            "E lei ha perso qualcosa?"
+          ],
+          "to": "amedeo"
+        }
+      ]
+    },
+    {
+      "id": "amedeo",
+      "text": [
+        "«Io? Io ho perso la strada di casa» dice Amedeo. «È qui nel negozio, ma anche per me c'è un prezzo. Prima di andare via, devo trovare qualcuno per questo lavoro. Sto cercando da molto tempo, ma la gente vuole solo le sue cose, e poi va via».",
+        "«E chi lavora qui non può andare a casa a dormire?»",
+        "«Certo che può. Basta conoscere la strada, e io non la conosco più. Ma è un buon lavoro. Ogni lunedì ci sono dei soldi sotto la porta, e sono per chi lavora qui»."
+      ],
+      "english": [
+        "“Me? I lost my way home,” says Amedeo. “It's here in the shop, but there's a price for me too. Before I leave, I have to find somebody for this job. I've been looking for a long time, but people only want their things, and then they leave.”",
+        "“And can't whoever works here go home to sleep?”",
+        "“Of course they can. You just have to know the way, and I don't know it any more. But it's a good job. Every Monday there's some money under the door, and it's for whoever works here.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you want to work here.",
+          "answers": [
+            "Voglio lavorare qui.",
+            "Io voglio lavorare qui.",
+            "Voglio lavorare qui io."
+          ],
+          "to": "negozio"
+        },
+        {
+          "english": "Say you're sorry, but you're going home.",
+          "answers": [
+            "Mi dispiace, vado a casa.",
+            "Mi dispiace, ma vado a casa."
+          ],
+          "to": "casa"
+        }
+      ]
+    },
+    {
+      "id": "casa",
+      "text": [
+        "Mia moglie mi sta aspettando alla porta.",
+        "«Finalmente!» dice. «È tardi! Va tutto bene al lavoro?»"
+      ],
+      "english": [
+        "My wife is waiting for me at the door.",
+        "“At last!” she says. “It's late! Is everything all right at work?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: you've lost your job.",
+          "answers": [
+            "Ho perso il lavoro.",
+            "La verità è che ho perso il lavoro.",
+            "No, ho perso il lavoro."
+          ],
+          "to": "verita"
+        },
+        {
+          "english": "Tell her that everything is fine.",
+          "answers": [
+            "Sì, va tutto bene.",
+            "Va tutto bene.",
+            "Sì, tutto bene."
+          ],
+          "to": "bugia"
+        }
+      ]
+    },
+    {
+      "id": "senzachiave",
+      "text": [
+        "Mia moglie mi sta aspettando alla porta.",
+        "«Finalmente!» dice. «È tardi!»",
+        "«Ho perso la chiave di casa».",
+        "«Non importa, ne abbiamo un'altra. E al lavoro va tutto bene?»"
+      ],
+      "english": [
+        "My wife is waiting for me at the door.",
+        "“At last!” she says. “It's late!”",
+        "“I've lost the house key.”",
+        "“It doesn't matter, we have another one. And is everything all right at work?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: you've lost your job.",
+          "answers": [
+            "Ho perso il lavoro.",
+            "La verità è che ho perso il lavoro.",
+            "No, ho perso il lavoro."
+          ],
+          "to": "verita"
+        },
+        {
+          "english": "Tell her that everything is fine.",
+          "answers": [
+            "Sì, va tutto bene.",
+            "Va tutto bene.",
+            "Sì, tutto bene."
+          ],
+          "to": "bugia"
+        }
+      ]
+    },
+    {
+      "id": "ripreso",
+      "text": [
+        "Un attimo dopo il negozio non c'è più. Non ho ancora la chiave, ma a casa c'è mia moglie.",
+        "Il giorno dopo vado al lavoro. «Buongiorno!» mi dice il capo, come sempre. Per lui, lunedì non è successo niente.",
+        "Più tardi arriva un ragazzo con un bambino piccolo. È lui, il ragazzo della foto! Ma non sa che il suo lavoro era proprio questo.",
+        "«Ieri avevo un lavoro, e oggi non più» mi dice. «Non so neanche perché. E il bambino deve mangiare. Avete bisogno di qualcuno, qui?»"
+      ],
+      "english": [
+        "A moment later the shop is gone. I still don't have the key, but my wife is at home.",
+        "The next day I go to work. “Good morning!” the boss says to me, as always. For him, nothing happened on Monday.",
+        "Later a young man arrives with a small child. It's him, the young man from the photo! But he doesn't know that his job was this very one.",
+        "“Yesterday I had a job, and today I don't,” he says to me. “I don't even know why. And the child has to eat. Do you need anybody here?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, you're sorry.",
+          "answers": [
+            "No, mi dispiace.",
+            "Mi dispiace, no."
+          ],
+          "to": "no"
+        },
+        {
+          "english": "Tell him that he can work here, and you'll leave.",
+          "answers": [
+            "Può lavorare qui, e io vado via.",
+            "Lei può lavorare qui. Io vado via.",
+            "Può lavorare qui lei, io vado via."
+          ],
+          "to": "ridato"
+        }
+      ]
+    },
+    {
+      "id": "negozio",
+      "text": [
+        "«Lei? Davvero?» Amedeo è felice come un bambino. «Allora il lavoro è per lei!»",
+        "Poi guarda fuori. «Ma certo! Adesso mi ricordo! Prima di qua, e poi di là!» E va a casa.",
+        "Anch'io vado a casa, e questa sera non ho più paura di dire la verità a mia moglie.",
+        "«Hai perso il lavoro lunedì? E perché non me l'hai detto?»",
+        "«Perché avevo paura. Ma adesso ho un nuovo lavoro».",
+        "Il giorno dopo mia moglie viene a vedere il negozio. «Ma questa è una foto di mia madre!» dice. «La sto cercando da molto tempo. La posso avere?»",
+        "«Certo. Ma qui tutto ha un prezzo: oggi devi mangiare con me»."
+      ],
+      "english": [
+        "“You? Really?” Amedeo is as happy as a child. “Then the job is for you!”",
+        "Then he looks outside. “But of course! Now I remember! First this way, and then that way!” And he goes home.",
+        "I go home too, and this evening I'm not afraid to tell my wife the truth any more.",
+        "“You lost your job on Monday? And why didn't you tell me?”",
+        "“Because I was afraid. But now I have a new job.”",
+        "The next day my wife comes to see the shop. “But this is a photo of my mother!” she says. “I've been looking for it for a long time. Can I have it?”",
+        "“Of course. But everything here has a price: today you have to eat with me.”"
+      ]
+    },
+    {
+      "id": "verita",
+      "text": [
+        "«Quando?»",
+        "«Lunedì».",
+        "«Lunedì! Ma tu esci ogni giorno!»",
+        "«Sto in giro. Avevo paura di dire la verità».",
+        "«Il lavoro non importa» dice mia moglie. «Ma a me devi dire la verità, sempre».",
+        "Poi, però, fa il caffè per tutti e due. «Adesso dobbiamo trovare un altro lavoro» dice.",
+        "«Dobbiamo?»",
+        "«Sì, io e te. È più facile in due»."
+      ],
+      "english": [
+        "“When?”",
+        "“On Monday.”",
+        "“On Monday! But you go out every day!”",
+        "“I wander around. I was afraid to tell the truth.”",
+        "“The job doesn't matter,” says my wife. “But you have to tell me the truth, always.”",
+        "But then she makes coffee for both of us. “Now we have to find another job,” she says.",
+        "“We?”",
+        "“Yes, you and me. It's easier with two.”"
+      ]
+    },
+    {
+      "id": "bugia",
+      "text": [
+        "«Bene» dice lei, e va a dormire.",
+        "E così il giorno dopo vado di nuovo in giro, e il giorno dopo ancora. Il negozio non c'è più.",
+        "Poi, un giorno, mia moglie chiama al lavoro. Vuole parlare con me, ma al telefono c'è il capo: «Suo marito? Non lavora più qui».",
+        "A casa lei sa già tutto. «Il lavoro non importa» mi dice. «Ma tu hai detto: “Va tutto bene”. Adesso, quando mi dici una cosa, non so più se è vero»."
+      ],
+      "english": [
+        "“Good,” she says, and goes to bed.",
+        "And so the next day I wander around again, and the day after that too. The shop is gone.",
+        "Then, one day, my wife calls my work. She wants to talk to me, but it's the boss on the phone: “Your husband? He doesn't work here any more.”",
+        "At home she already knows everything. “The job doesn't matter,” she tells me. “But you said, ‘Everything's fine.’ Now, when you tell me something, I don't know any more if it's true.”"
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "Il ragazzo va via con il bambino.",
+        "Io ho di nuovo il mio lavoro, e mia moglie non sa niente. Va tutto bene.",
+        "Ma da allora vedo il ragazzo tutti i giorni. È sempre in giro per la città con il bambino, a cercare un lavoro.",
+        "Prima ero io quello per strada. Adesso c'è lui."
+      ],
+      "english": [
+        "The young man goes away with the child.",
+        "I have my job again, and my wife doesn't know anything. Everything's fine.",
+        "But since then I see the young man every day. He's always wandering around the city with the child, looking for a job.",
+        "Before, I was the one in the street. Now it's him."
+      ]
+    },
+    {
+      "id": "ridato",
+      "text": [
+        "Vado subito dal capo. «Me ne vado. Ma questo ragazzo può fare il mio lavoro».",
+        "Il ragazzo non sa perché lo faccio, ma è molto felice.",
+        "E questa sera anche mia moglie sa tutto: il lavoro, il negozio, il ragazzo.",
+        "«Quindi hai perso il lavoro di nuovo?»",
+        "«Sì. Ma adesso tra noi non c'è più nessun segreto».",
+        "«Un negozio delle cose perse… Non so se è vero» dice lei. «Ma adesso dobbiamo trovare un lavoro anche per te»."
+      ],
+      "english": [
+        "I go straight to the boss. “I'm leaving. But this young man can do my job.”",
+        "The young man doesn't know why I'm doing it, but he's very happy.",
+        "And this evening my wife knows everything too: the job, the shop, the young man.",
+        "“So you've lost your job again?”",
+        "“Yes. But now there are no more secrets between us.”",
+        "“A shop of lost things… I don't know if it's true,” she says. “But now we have to find a job for you too.”"
+      ]
+    }
+  ]
+}

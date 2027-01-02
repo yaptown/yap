@@ -1,0 +1,414 @@
+{
+  "language": "por",
+  "grams": 200,
+  "choice_grams": 200,
+  "title": "Só tem um brigadeiro",
+  "title_english": "There's Only One Brigadeiro",
+  "genre": "family",
+  "names": [
+    "Bia",
+    "Murilo"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "brigadeiro"
+      ],
+      "english": "brigadeiro (a chocolate sweet)"
+    },
+    {
+      "forms": [
+        "festa"
+      ],
+      "english": "party"
+    },
+    {
+      "forms": [
+        "irmão",
+        "irmã"
+      ],
+      "english": "brother / sister"
+    },
+    {
+      "forms": [
+        "metade"
+      ],
+      "english": "half"
+    },
+    {
+      "forms": [
+        "todo"
+      ],
+      "english": "whole, all (o brigadeiro todo: the whole brigadeiro)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Eu tenho um irmão, o Murilo, e uma irmã, a Bia.",
+        "Hoje foi a festa da Bia. Agora só tem um brigadeiro, e eu quero!",
+        "Mas o Murilo está aqui comigo, e ele também quer.",
+        "— Esse brigadeiro é meu!"
+      ],
+      "english": [
+        "I have a brother, Murilo, and a sister, Bia.",
+        "Today was Bia's party. Now there's only one brigadeiro, and I want it!",
+        "But Murilo is here with me, and he wants it too.",
+        "“That brigadeiro is mine!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's Bia's.",
+          "answers": [
+            "É da Bia.",
+            "O brigadeiro é da Bia.",
+            "Não, é da Bia."
+          ],
+          "to": "bia"
+        },
+        {
+          "english": "Tell him no, it's yours.",
+          "answers": [
+            "Não, é meu.",
+            "Não, o brigadeiro é meu."
+          ],
+          "to": "fight"
+        },
+        {
+          "english": "Suggest half for him and half for you.",
+          "answers": [
+            "Metade para você e metade para mim.",
+            "Metade para mim e metade para você."
+          ],
+          "to": "half"
+        }
+      ]
+    },
+    {
+      "id": "bia",
+      "text": [
+        "— Da Bia? Por que da Bia?",
+        "— Porque a festa era dela.",
+        "— Mas ela não está aqui, e eu, sim!"
+      ],
+      "english": [
+        "“Bia's? Why Bia's?”",
+        "“Because it was her party.”",
+        "“But she isn't here, and I am!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to go and talk to her.",
+          "answers": [
+            "Vai falar com ela.",
+            "Vai lá falar com ela.",
+            "Vai falar com a Bia."
+          ],
+          "to": "alone"
+        },
+        {
+          "english": "Suggest half for him and half for you.",
+          "answers": [
+            "Metade para você e metade para mim.",
+            "Metade para mim e metade para você."
+          ],
+          "to": "half"
+        }
+      ]
+    },
+    {
+      "id": "half",
+      "text": [
+        "— Metade? Não! Eu quero o brigadeiro todo!"
+      ],
+      "english": [
+        "“Half? No! I want the whole brigadeiro!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him it's half or nothing.",
+          "answers": [
+            "Metade ou nada.",
+            "É metade ou nada."
+          ],
+          "to": "halved"
+        },
+        {
+          "english": "Tell him all right, it's all his.",
+          "answers": [
+            "Está bem, é todo seu.",
+            "Tudo bem, é todo seu.",
+            "Está bem, o brigadeiro é todo seu."
+          ],
+          "to": "give"
+        }
+      ]
+    },
+    {
+      "id": "halved",
+      "text": [
+        "— Está bem. Metade.",
+        "Agora eu tenho metade, e o Murilo tem metade.",
+        "E lá está a Bia!",
+        "— O que é isso aí? É brigadeiro?"
+      ],
+      "english": [
+        "“All right. Half.”",
+        "Now I have half, and Murilo has half.",
+        "And there's Bia!",
+        "“What's that there? Is it brigadeiro?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, and that it's for her.",
+          "answers": [
+            "Sim, e é para você.",
+            "É, e é para você.",
+            "Sim, é para você."
+          ],
+          "to": "offer"
+        },
+        {
+          "english": "Tell her that there isn't any more.",
+          "answers": [
+            "Não tem mais.",
+            "Não tem mais brigadeiro."
+          ],
+          "to": "nomore"
+        }
+      ]
+    },
+    {
+      "id": "offer",
+      "text": [
+        "— Para mim? Não, é seu. Eu tenho mais!",
+        "— Mais brigadeiro? Onde?",
+        "— Aqui comigo. É da festa! Tem para você, tem para o Murilo e tem para mim!"
+      ],
+      "english": [
+        "“For me? No, it's yours. I have more!”",
+        "“More brigadeiro? Where?”",
+        "“Here with me. It's from the party! There's some for you, some for Murilo and some for me!”"
+      ]
+    },
+    {
+      "id": "nomore",
+      "text": [
+        "— Não? E isso aí, o que é?",
+        "— É só metade, e não é para você!",
+        "— Está bem. Eu tenho mais brigadeiro da festa aqui comigo.",
+        "— Mais brigadeiro? Eu quero!",
+        "— Não, não. Esse é só para mim e para o Murilo!"
+      ],
+      "english": [
+        "“No? And that there, what is it?”",
+        "“It's only half, and it isn't for you!”",
+        "“All right. I have more brigadeiro from the party here with me.”",
+        "“More brigadeiro? I want some!”",
+        "“No, no. This is only for me and Murilo!”"
+      ]
+    },
+    {
+      "id": "give",
+      "text": [
+        "— Todo meu?",
+        "— Todo seu. Você é meu irmão.",
+        "— Mas você também quer.",
+        "— Quero, sim.",
+        "— Então metade é para você.",
+        "Agora eu tenho metade, e ele tem metade. Agora, sim!"
+      ],
+      "english": [
+        "“All mine?”",
+        "“All yours. You're my brother.”",
+        "“But you want it too.”",
+        "“Yes, I do.”",
+        "“Then half is for you.”",
+        "Now I have half, and he has half. That's more like it!"
+      ]
+    },
+    {
+      "id": "fight",
+      "text": [
+        "— Não é, não! É meu!",
+        "— É meu!",
+        "Agora a Bia também está aqui.",
+        "— O que foi?",
+        "— Só tem um brigadeiro. Eu quero, e o Murilo também quer.",
+        "— E para mim, não tem nada?"
+      ],
+      "english": [
+        "“No, it isn't! It's mine!”",
+        "“It's mine!”",
+        "Now Bia is here too.",
+        "“What's the matter?”",
+        "“There's only one brigadeiro. I want it, and Murilo wants it too.”",
+        "“And for me, there's nothing?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that the brigadeiro is hers.",
+          "answers": [
+            "O brigadeiro é seu.",
+            "É seu, Bia.",
+            "É para você, Bia."
+          ],
+          "to": "hers"
+        },
+        {
+          "english": "Tell her no, it's for Murilo.",
+          "answers": [
+            "Não, é para o Murilo.",
+            "Não, o brigadeiro é para o Murilo."
+          ],
+          "to": "giveb"
+        }
+      ]
+    },
+    {
+      "id": "hers",
+      "text": [
+        "— Todo meu?",
+        "— Todo seu. A festa era sua.",
+        "— É mesmo. Então é todo meu!",
+        "Agora a Bia tem o brigadeiro. O Murilo não tem nada, e eu também não.",
+        "— Amanhã eu vou fazer mais brigadeiro, só para vocês!"
+      ],
+      "english": [
+        "“All mine?”",
+        "“All yours. It was your party.”",
+        "“That's right. Then it's all mine!”",
+        "Now Bia has the brigadeiro. Murilo has nothing, and neither do I.",
+        "“Tomorrow I'm going to make more brigadeiro, just for you two!”"
+      ]
+    },
+    {
+      "id": "giveb",
+      "text": [
+        "— Para mim? O brigadeiro todo?",
+        "— Todo seu, Murilo. Você é meu irmão.",
+        "— Então metade é para a Bia. A festa era dela!",
+        "Agora ele tem metade, e ela tem metade.",
+        "Para mim não tem nada, mas está tudo bem."
+      ],
+      "english": [
+        "“For me? The whole brigadeiro?”",
+        "“All yours, Murilo. You're my brother.”",
+        "“Then half is for Bia. It was her party!”",
+        "Now he has half, and she has half.",
+        "There's nothing for me, but it's all right."
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "Agora o Murilo está com a Bia.",
+        "E aqui, só eu e o brigadeiro. Eu quero muito!"
+      ],
+      "english": [
+        "Now Murilo is with Bia.",
+        "And here, only me and the brigadeiro. I want it so much!"
+      ],
+      "choices": [
+        {
+          "english": "Say to yourself: now it's mine.",
+          "answers": [
+            "Agora é meu.",
+            "Agora o brigadeiro é meu."
+          ],
+          "to": "ate"
+        },
+        {
+          "english": "Say to yourself: it isn't mine, it's Bia's.",
+          "answers": [
+            "Não é meu, é da Bia.",
+            "O brigadeiro não é meu, é da Bia."
+          ],
+          "to": "resist"
+        }
+      ]
+    },
+    {
+      "id": "resist",
+      "text": [
+        "O Murilo está aqui de novo, agora com a Bia.",
+        "— O brigadeiro ainda está aqui?",
+        "— Está, sim. É da Bia.",
+        "— Meu? Mas eu não quero mais brigadeiro! É para vocês: metade para o Murilo e metade para você.",
+        "Só metade! Mas assim também é bom."
+      ],
+      "english": [
+        "Murilo is here again, now with Bia.",
+        "“Is the brigadeiro still here?”",
+        "“Yes, it is. It's Bia's.”",
+        "“Mine? But I don't want any more brigadeiro! It's for you two: half for Murilo and half for you.”",
+        "Only half! But that's good too."
+      ]
+    },
+    {
+      "id": "ate",
+      "text": [
+        "E agora não tem mais brigadeiro.",
+        "O Murilo está aqui de novo, com a Bia.",
+        "— O brigadeiro é para o Murilo. Eu não quero mais.",
+        "— Mas onde está?"
+      ],
+      "english": [
+        "And now there's no more brigadeiro.",
+        "Murilo is here again, with Bia.",
+        "“The brigadeiro is for Murilo. I don't want any more.”",
+        "“But where is it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them you don't know.",
+          "answers": [
+            "Não sei.",
+            "Eu não sei.",
+            "Não sei onde está."
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell them there isn't any more.",
+          "answers": [
+            "Não tem mais.",
+            "Não tem mais brigadeiro."
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "— Não? E o que é isso aí em você?",
+        "— Onde? Não é nada.",
+        "— É brigadeiro! Foi você!",
+        "— Amanhã eu vou fazer mais brigadeiro para o Murilo. Para você, não!"
+      ],
+      "english": [
+        "“No? And what's that there on you?”",
+        "“Where? It's nothing.”",
+        "“It's brigadeiro! It was you!”",
+        "“Tomorrow I'm going to make more brigadeiro for Murilo. Not for you!”"
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "— Não tem mais? Foi você?",
+        "— É… Mas era só um!",
+        "O Murilo não tem nada, e isso não é bom.",
+        "— Está bem. Amanhã eu vou fazer mais brigadeiro, só para ele!"
+      ],
+      "english": [
+        "“There isn't any more? Was it you?”",
+        "“Yes… But it was only one!”",
+        "Murilo has nothing, and that isn't good.",
+        "“All right. Tomorrow I'm going to make more brigadeiro, just for him!”"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,448 @@
+{
+  "language": "fra",
+  "grams": 1500,
+  "choice_grams": 1000,
+  "title": "La grotte",
+  "title_english": "The Cave",
+  "genre": "adventure",
+  "names": [
+    "Étienne",
+    "Marcel",
+    "Pataud",
+    "Paris",
+    "1950"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "grotte"
+      ],
+      "english": "cave"
+    },
+    {
+      "forms": [
+        "lampe"
+      ],
+      "english": "lamp"
+    },
+    {
+      "forms": [
+        "animaux",
+        "animal"
+      ],
+      "english": "animals"
+    },
+    {
+      "forms": [
+        "mur",
+        "murs"
+      ],
+      "english": "wall"
+    },
+    {
+      "forms": [
+        "vois",
+        "voit"
+      ],
+      "english": "see (voir)"
+    },
+    {
+      "forms": [
+        "retrouver"
+      ],
+      "english": "to find (again)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Nous sommes en 1950. Pataud, c'est le chien de mon ami Étienne. Il est parti hier soir, et on ne sait pas où il est.",
+        "Alors, on est dehors depuis ce matin, Étienne et moi, pour le retrouver.",
+        "On est derrière la maison du vieux Marcel. On n'a pas le droit d'être ici : Marcel n'aime pas les enfants.",
+        "— Écoute ! dit Étienne. C'est Pataud ! Mais il est où ?",
+        "C'est vrai. Il y a une grotte ici, et Pataud est tombé dans la grotte. Il ne peut pas sortir tout seul.",
+        "C'est tout petit, mais on peut entrer. Et Étienne a une lampe."
+      ],
+      "english": [
+        "It's 1950. Pataud is my friend Étienne's dog. He went off yesterday evening, and we don't know where he is.",
+        "So Étienne and I have been outside since this morning, to find him.",
+        "We're behind old Marcel's house. We're not allowed to be here: Marcel doesn't like children.",
+        "“Listen!” says Étienne. “It's Pataud! But where is he?”",
+        "It's true. There's a cave here, and Pataud has fallen into the cave. He can't get out by himself.",
+        "It's tiny, but we can get in. And Étienne has a lamp."
+      ],
+      "choices": [
+        {
+          "english": "Say you're going to go in.",
+          "answers": [
+            "On va entrer.",
+            "On y va !"
+          ],
+          "to": "in"
+        },
+        {
+          "english": "Say you have to talk to Marcel.",
+          "answers": [
+            "Il faut parler à Marcel.",
+            "On doit parler à Marcel."
+          ],
+          "to": "marcel"
+        }
+      ]
+    },
+    {
+      "id": "in",
+      "text": [
+        "C'est très petit, et puis, d'un coup, c'est beaucoup plus grand, et il y a de l'eau.",
+        "Étienne a la lampe, et on regarde les murs.",
+        "— Regarde ! dis-je à Étienne.",
+        "Il y a des animaux sur les murs, en rouge. Il y en a partout, devant nous, derrière nous. On dirait qu'ils vont marcher.",
+        "— C'est si beau ! dit Étienne. Qui a fait ça ?",
+        "— Je ne sais pas. Mais ça a l'air très vieux.",
+        "On veut rester pour tout voir. Mais on n'a toujours pas trouvé Pataud."
+      ],
+      "english": [
+        "It's very small, and then, all of a sudden, it's much bigger, and there's water.",
+        "Étienne has the lamp, and we look at the walls.",
+        "“Look!” I say to Étienne.",
+        "There are animals on the walls, in red. They're everywhere, in front of us, behind us. They look as if they're about to walk.",
+        "“It's so beautiful!” says Étienne. “Who did this?”",
+        "“I don't know. But it looks very old.”",
+        "We want to stay and see everything. But we still haven't found Pataud."
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to see where Pataud is.",
+          "answers": [
+            "On va voir où est Pataud.",
+            "Je vais voir où est Pataud."
+          ],
+          "to": "dog"
+        },
+        {
+          "english": "Say that you want to stay a little.",
+          "answers": [
+            "Je veux rester un peu.",
+            "Moi, je veux rester un peu."
+          ],
+          "to": "hand"
+        }
+      ]
+    },
+    {
+      "id": "hand",
+      "text": [
+        "On regarde tout. Et là, sur un mur, je vois la main d'un enfant, toute rouge.",
+        "— Il était petit, comme nous, dit Étienne. Il a mis la main sur le mur, et elle est encore là. Et regarde l'eau, ici ! Elle est toute rouge. C'est avec ça qu'on a fait les animaux, et la main !",
+        "Étienne a déjà la main dans l'eau.",
+        "— Nous aussi, on peut faire quelque chose ! Je vais écrire « Étienne » sur le mur ! D'accord ?"
+      ],
+      "english": [
+        "We look at everything. And there, on a wall, I see a child's hand, all red.",
+        "“He was small, like us,” says Étienne. “He put his hand on the wall, and it's still there. And look at the water here! It's all red. That's what they made the animals with, and the hand!”",
+        "Étienne already has his hand in the water.",
+        "“We can do something too! I'm going to write 'Étienne' on the wall! All right?”"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, he can do it.",
+          "answers": [
+            "D'accord, tu peux le faire.",
+            "D'accord, vas-y."
+          ],
+          "to": "names"
+        },
+        {
+          "english": "Say no, he mustn't do that.",
+          "answers": [
+            "Non, il ne faut pas faire ça.",
+            "Non, ne fais pas ça."
+          ],
+          "to": "dog"
+        }
+      ]
+    },
+    {
+      "id": "names",
+      "text": [
+        "Et voilà : maintenant, il y a « Étienne » sur le mur, tout rouge, sur un des animaux.",
+        "Étienne regarde le mur. Il n'a pas l'air content.",
+        "— C'était plus beau avant, dit-il. Je n'aime pas ça du tout.",
+        "Et voilà Pataud ! Il va bien, et il est très content de nous voir.",
+        "— Là-bas, l'eau n'est pas rouge, dit Étienne. Avec un peu d'eau, ça va peut-être partir."
+      ],
+      "english": [
+        "And there it is: now it says “Étienne” on the wall, all red, on top of one of the animals.",
+        "Étienne looks at the wall. He doesn't look happy.",
+        "“It was more beautiful before,” he says. “I don't like it at all.”",
+        "And here's Pataud! He's fine, and he's very happy to see us.",
+        "“Over there, the water isn't red,” says Étienne. “With a little water, maybe it'll come off.”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, with water.",
+          "answers": [
+            "Oui, avec de l'eau.",
+            "D'accord, avec de l'eau."
+          ],
+          "to": "end_washed"
+        },
+        {
+          "english": "Say no, you have to tell them at school.",
+          "answers": [
+            "Non, il faut le dire à l'école.",
+            "Non, on doit le dire à l'école."
+          ],
+          "to": "end_names"
+        }
+      ]
+    },
+    {
+      "id": "dog",
+      "text": [
+        "— D'accord, dit Étienne. Pataud ! Pataud ! Viens ici !",
+        "Et le voilà ! Il va bien. Il est si heureux de voir Étienne qu'il veut jouer avec lui. Et d'un coup, Étienne est dans l'eau, et la lampe aussi !",
+        "Maintenant, on n'a plus de lampe, et on ne voit plus rien.",
+        "— Et comment on va sortir d'ici ? dis-je à Étienne. J'ai peur.",
+        "— Moi aussi, dit Étienne. Mais j'ai la main sur Pataud, et il veut aller par là. Il a l'air de savoir où il va."
+      ],
+      "english": [
+        "“All right,” says Étienne. “Pataud! Pataud! Come here!”",
+        "And there he is! He's fine. He's so happy to see Étienne that he wants to play with him. And all of a sudden, Étienne is in the water, and so is the lamp!",
+        "Now we have no lamp any more, and we can't see anything.",
+        "“And how are we going to get out of here?” I say to Étienne. “I'm scared.”",
+        "“Me too,” says Étienne. “But I've got my hand on Pataud, and he wants to go that way. He seems to know where he's going.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you have to go with Pataud.",
+          "answers": [
+            "Il faut aller avec Pataud.",
+            "On doit aller avec Pataud."
+          ],
+          "to": "out"
+        },
+        {
+          "english": "Say that you need Marcel.",
+          "answers": [
+            "On a besoin de Marcel.",
+            "Il nous faut Marcel."
+          ],
+          "to": "rescue"
+        }
+      ]
+    },
+    {
+      "id": "out",
+      "text": [
+        "— Pataud, on va rentrer à la maison ! dit Étienne.",
+        "Pataud va devant. Étienne a la main sur Pataud, et moi, j'ai la main sur Étienne. Je ne vois rien.",
+        "Et enfin, on voit le jour ! Pour Pataud, c'est trop difficile de sortir tout seul, mais on est là pour l'aider. Et voilà, on est dehors tous les trois !",
+        "— Et les animaux ? me dit Étienne. On le dit à quelqu'un ?"
+      ],
+      "english": [
+        "“Pataud, we're going home!” says Étienne.",
+        "Pataud goes in front. Étienne has his hand on Pataud, and I have my hand on Étienne. I can't see anything.",
+        "And finally, we see daylight! For Pataud, it's too hard to get out by himself, but we're here to help him. And there, we're outside, all three of us!",
+        "“And the animals?” Étienne says to me. “Do we tell somebody?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, you have to tell them at school.",
+          "answers": [
+            "Oui, il faut le dire à l'école.",
+            "Oui, on doit le dire à l'école."
+          ],
+          "to": "end_school"
+        },
+        {
+          "english": "Say no, you're not going to tell anyone.",
+          "answers": [
+            "Non, on ne va le dire à personne.",
+            "Non, on ne dit rien à personne."
+          ],
+          "to": "end_secret"
+        }
+      ]
+    },
+    {
+      "id": "marcel",
+      "text": [
+        "— Qu'est-ce que vous faites chez moi ? dit le vieux Marcel.",
+        "— C'est le chien, monsieur ! Il est tombé dans une grotte, derrière chez vous !",
+        "— Dans la grotte ? Je sais où c'est. Venez avec moi.",
+        "Marcel aussi a une lampe. On va dans la grotte avec lui, et Pataud est là ! Il est si heureux de nous voir !",
+        "— Vous avez bien fait de venir me voir, dit Marcel. Et maintenant, regardez les murs.",
+        "Il y a des animaux partout sur les murs, en rouge. C'est très beau, et ça a l'air très vieux.",
+        "— J'ai trouvé cette grotte quand j'étais petit comme vous, dit Marcel. Je ne l'ai jamais dit à personne. Si toute la ville est ici tous les jours, ce n'est pas bon pour les murs, et un jour, on ne va plus rien voir."
+      ],
+      "english": [
+        "“What are you doing at my place?” says old Marcel.",
+        "“It's the dog, sir! He's fallen into a cave, behind your house!”",
+        "“Into the cave? I know where that is. Come with me.”",
+        "Marcel has a lamp too. We go into the cave with him, and Pataud is there! He's so happy to see us!",
+        "“You did the right thing coming to see me,” says Marcel. “And now, look at the walls.”",
+        "There are animals everywhere on the walls, in red. It's very beautiful, and it looks very old.",
+        "“I found this cave when I was small like you,” says Marcel. “I've never told anyone. If the whole town is here every day, it isn't good for the walls, and one day we won't see anything any more.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're not going to say anything.",
+          "answers": [
+            "On ne va rien dire.",
+            "On ne dit rien."
+          ],
+          "to": "end_marcel"
+        },
+        {
+          "english": "Say that you have to tell everyone.",
+          "answers": [
+            "Il faut le dire à tout le monde.",
+            "On doit le dire à tout le monde."
+          ],
+          "to": "end_told"
+        }
+      ]
+    },
+    {
+      "id": "rescue",
+      "text": [
+        "— Marcel ! Marcel ! On est là !",
+        "Une heure après, il y a enfin quelqu'un. C'est le vieux Marcel, et il a une lampe.",
+        "— Qu'est-ce que vous faites là-dedans ?",
+        "— On est là pour le chien, monsieur, dit Étienne. Et on a vu les animaux sur les murs !",
+        "Mais Marcel n'est pas en colère. Il vient dans la grotte, et il regarde les murs avec nous.",
+        "— J'ai trouvé cette grotte quand j'étais petit comme vous, dit-il. Je ne l'ai jamais dit à personne. Si toute la ville est ici tous les jours, ce n'est pas bon pour les murs, et un jour, on ne va plus rien voir."
+      ],
+      "english": [
+        "“Marcel! Marcel! We're here!”",
+        "An hour later, there's finally somebody. It's old Marcel, and he has a lamp.",
+        "“What are you doing in there?”",
+        "“We're here for the dog, sir,” says Étienne. “And we saw the animals on the walls!”",
+        "But Marcel isn't angry. He comes into the cave, and he looks at the walls with us.",
+        "“I found this cave when I was small like you,” he says. “I've never told anyone. If the whole town is here every day, it isn't good for the walls, and one day we won't see anything any more.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're not going to say anything.",
+          "answers": [
+            "On ne va rien dire.",
+            "On ne dit rien."
+          ],
+          "to": "end_marcel"
+        },
+        {
+          "english": "Say that you have to tell everyone.",
+          "answers": [
+            "Il faut le dire à tout le monde.",
+            "On doit le dire à tout le monde."
+          ],
+          "to": "end_told"
+        }
+      ]
+    },
+    {
+      "id": "end_school",
+      "text": [
+        "On le dit à l'école, et bientôt, tout le monde est au courant.",
+        "Un homme est venu de Paris pour voir la grotte.",
+        "— C'est très, très vieux, dit-il. C'est beaucoup plus vieux que Paris !",
+        "Après lui, il y a des gens dans la grotte tous les jours. Tout le monde veut nous parler, à Étienne et à moi, et on aime bien ça.",
+        "Mais tout ça n'est pas bon pour les murs. Un jour, on ne voit presque plus les animaux.",
+        "Alors maintenant, plus personne n'a le droit d'entrer dans la grotte. Même pas nous."
+      ],
+      "english": [
+        "We tell them at school, and soon everyone knows about it.",
+        "A man came from Paris to see the cave.",
+        "“It's very, very old,” he says. “It's much older than Paris!”",
+        "After him, there are people in the cave every day. Everyone wants to talk to us, to Étienne and me, and we like it.",
+        "But all that isn't good for the walls. One day, you can hardly see the animals any more.",
+        "So now nobody is allowed to go into the cave any more. Not even us."
+      ]
+    },
+    {
+      "id": "end_told",
+      "text": [
+        "Marcel n'est pas d'accord, mais on le dit à l'école, et bientôt, tout le monde est au courant.",
+        "Un homme est venu de Paris.",
+        "— C'est très, très vieux, dit-il. C'est beaucoup plus vieux que Paris !",
+        "Après lui, il y a des gens derrière la maison de Marcel tous les jours. Tout le monde veut voir les animaux. Mais Marcel, lui, ne veut plus nous voir.",
+        "Et un jour, on ne voit presque plus les animaux. Marcel nous l'avait bien dit !",
+        "Alors maintenant, plus personne n'a le droit d'entrer dans la grotte. Même pas lui."
+      ],
+      "english": [
+        "Marcel doesn't agree, but we tell them at school, and soon everyone knows about it.",
+        "A man came from Paris.",
+        "“It's very, very old,” he says. “It's much older than Paris!”",
+        "After him, there are people behind Marcel's house every day. Everyone wants to see the animals. But Marcel doesn't want to see us any more.",
+        "And one day, you can hardly see the animals any more. Marcel had told us so!",
+        "So now nobody is allowed to go into the cave any more. Not even him."
+      ]
+    },
+    {
+      "id": "end_secret",
+      "text": [
+        "On ne dit rien, ni à l'école ni à la maison. Mais on y va souvent, avec Pataud et une autre lampe, quand le vieux Marcel n'est pas là.",
+        "Plus tard, Étienne est parti travailler à Paris. Moi, je suis toujours ici, et la grotte aussi.",
+        "Aujourd'hui, j'ai une fille, et elle est petite, comme moi en 1950. Je prends la lampe.",
+        "— Viens avec moi, lui dis-je. Tu vas voir quelque chose de très beau. Mais il ne faut le dire à personne."
+      ],
+      "english": [
+        "We don't say anything, at school or at home. But we go there often, with Pataud and another lamp, when old Marcel isn't around.",
+        "Later, Étienne went away to work in Paris. I'm still here, and so is the cave.",
+        "Today, I have a daughter, and she's small, like me in 1950. I take the lamp.",
+        "“Come with me,” I tell her. “You're going to see something very beautiful. But you mustn't tell anyone.”"
+      ]
+    },
+    {
+      "id": "end_marcel",
+      "text": [
+        "— Merci, dit Marcel. Alors, vous deux, vous pouvez venir ici quand vous voulez.",
+        "Et on y va souvent, après l'école.",
+        "Un jour, Marcel est trop vieux pour entrer dans la grotte. Alors, on va chez lui, après, et on lui parle des animaux. Il veut tout savoir.",
+        "— Moi, je suis vieux, dit-il. Mais après moi, c'est à vous.",
+        "Il aime bien les enfants, maintenant."
+      ],
+      "english": [
+        "“Thank you,” says Marcel. “Then you two can come here whenever you want.”",
+        "And we go there often, after school.",
+        "One day, Marcel is too old to go into the cave. So we go to his house afterwards, and we talk to him about the animals. He wants to know everything.",
+        "“I'm old,” he says. “But after me, it's yours.”",
+        "He likes children now."
+      ]
+    },
+    {
+      "id": "end_washed",
+      "text": [
+        "Étienne a mis de l'eau sur le mur. « Étienne » est parti, mais l'animal aussi ! Il n'y a plus rien, juste un peu de rouge dans l'eau.",
+        "— Il était là bien avant nous, dit Étienne, et moi, je l'ai tué.",
+        "Quand on est enfin dehors avec Pataud, Étienne est très triste.",
+        "Il y a encore beaucoup d'animaux sur les murs. Mais on ne va plus jamais dans la grotte, et on ne dit rien à personne."
+      ],
+      "english": [
+        "Étienne has put water on the wall. “Étienne” has gone, but so has the animal! There's nothing left, just a little red in the water.",
+        "“It was there long before us,” says Étienne, “and I killed it.”",
+        "When we're finally outside with Pataud, Étienne is very sad.",
+        "There are still a lot of animals on the walls. But we never go into the cave again, and we don't tell anyone anything."
+      ]
+    },
+    {
+      "id": "end_names",
+      "text": [
+        "Quand on est enfin dehors avec Pataud, on va tout dire à l'école.",
+        "Un homme est venu de Paris pour voir les animaux.",
+        "— C'est très, très vieux, dit-il. C'est beaucoup plus vieux que Paris. Et « Étienne », c'est très vieux aussi ?",
+        "— Non, monsieur, dit Étienne. Ça, c'est moi.",
+        "Maintenant, il y a des gens dans la grotte tous les jours. Et quand ils sont devant les animaux, tout le monde veut savoir la même chose : qui est Étienne ?"
+      ],
+      "english": [
+        "When we're finally outside with Pataud, we go and tell them everything at school.",
+        "A man came from Paris to see the animals.",
+        "“It's very, very old,” he says. “It's much older than Paris. And 'Étienne', is that very old too?”",
+        "“No, sir,” says Étienne. “That's me.”",
+        "Now there are people in the cave every day. And when they're in front of the animals, everyone wants to know the same thing: who is Étienne?"
+      ]
+    }
+  ]
+}

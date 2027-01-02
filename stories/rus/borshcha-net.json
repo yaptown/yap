@@ -1,0 +1,371 @@
+{
+  "language": "rus",
+  "grams": 200,
+  "choice_grams": 200,
+  "title": "Борща нет",
+  "title_english": "There's No Borscht",
+  "genre": "comedy",
+  "names": [
+    "Зина",
+    "Зине",
+    "Зиной"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "борщ",
+        "борща"
+      ],
+      "english": "borscht (beetroot soup)"
+    },
+    {
+      "forms": [
+        "меню"
+      ],
+      "english": "menu (here, in a canteen)"
+    },
+    {
+      "forms": [
+        "котлеты",
+        "котлет"
+      ],
+      "english": "meat patties"
+    },
+    {
+      "forms": [
+        "компот"
+      ],
+      "english": "kompot (a sweet fruit drink)"
+    },
+    {
+      "forms": [
+        "помочь"
+      ],
+      "english": "to help"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Вот меню. В меню борщ, котлеты и компот.",
+        "А это Зина. Это её меню.",
+        "— Что вам?"
+      ],
+      "english": [
+        "Here's the menu. On the menu there's borscht, meat patties and kompot.",
+        "And this is Zina. It's her menu.",
+        "“What would you like?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask for borscht, please.",
+          "answers": [
+            "Борщ, пожалуйста.",
+            "Мне борщ, пожалуйста.",
+            "Можно мне борщ, пожалуйста?"
+          ],
+          "to": "bor"
+        },
+        {
+          "english": "Ask for meat patties, please.",
+          "answers": [
+            "Котлеты, пожалуйста.",
+            "Мне котлеты, пожалуйста.",
+            "Можно мне котлеты, пожалуйста?"
+          ],
+          "to": "cut"
+        }
+      ]
+    },
+    {
+      "id": "bor",
+      "text": [
+        "— Борща нет.",
+        "— Как нет?",
+        "— А вот так. Ещё нет."
+      ],
+      "english": [
+        "“There's no borscht.”",
+        "“What do you mean, there isn't any?”",
+        "“That's just how it is. There isn't any yet.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask for meat patties, then.",
+          "answers": [
+            "Тогда котлеты, пожалуйста.",
+            "Тогда мне котлеты, пожалуйста.",
+            "Тогда мне котлеты."
+          ],
+          "to": "neither"
+        },
+        {
+          "english": "Ask her what she has.",
+          "answers": [
+            "А что у вас есть?",
+            "Что у вас есть?",
+            "А что есть?"
+          ],
+          "to": "what"
+        }
+      ]
+    },
+    {
+      "id": "cut",
+      "text": [
+        "— Котлет нет.",
+        "— Как нет? Но они в меню!",
+        "— В меню есть, а у меня ещё нет."
+      ],
+      "english": [
+        "“There are no patties.”",
+        "“What do you mean, there aren't any? But they're on the menu!”",
+        "“They're on the menu, but I don't have any yet.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask for borscht, then.",
+          "answers": [
+            "Тогда борщ, пожалуйста.",
+            "Тогда мне борщ, пожалуйста.",
+            "Тогда мне борщ."
+          ],
+          "to": "neither"
+        },
+        {
+          "english": "Ask her what she has.",
+          "answers": [
+            "А что у вас есть?",
+            "Что у вас есть?",
+            "А что есть?"
+          ],
+          "to": "what"
+        }
+      ]
+    },
+    {
+      "id": "neither",
+      "text": [
+        "— Борща нет, и котлет нет. Вам что-нибудь ещё?"
+      ],
+      "english": [
+        "“There's no borscht, and there are no patties. Anything else for you?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her what she has.",
+          "answers": [
+            "А что у вас есть?",
+            "Что у вас есть?",
+            "А что есть?"
+          ],
+          "to": "what"
+        },
+        {
+          "english": "Ask why there's no borscht.",
+          "answers": [
+            "Почему нет борща?",
+            "Почему борща нет?",
+            "А почему борща нет?"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "what",
+      "text": [
+        "— Компот.",
+        "— И это всё?",
+        "— Это всё. Вам компот?"
+      ],
+      "english": [
+        "“Kompot.”",
+        "“And that's all?”",
+        "“That's all. Kompot for you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, please.",
+          "answers": [
+            "Да, пожалуйста.",
+            "Да, компот, пожалуйста."
+          ],
+          "to": "compote"
+        },
+        {
+          "english": "Ask why there's only kompot.",
+          "answers": [
+            "Почему только компот?",
+            "А почему только компот?",
+            "Почему есть только компот?"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "— Потому что сегодня здесь только я! И всё это сделать надо мне: и борщ, и котлеты, и компот. Компот уже есть, а борща и котлет ещё нет."
+      ],
+      "english": [
+        "“Because I'm the only one here today! And I'm the one who has to make it all: the borscht, the patties and the kompot. The kompot's ready, but there's no borscht yet, and no patties.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you can help her.",
+          "answers": [
+            "Я могу вам помочь.",
+            "Я могу помочь вам."
+          ],
+          "to": "good"
+        },
+        {
+          "english": "Tell her that you want borscht.",
+          "answers": [
+            "Но я хочу борщ.",
+            "А я хочу борщ.",
+            "Я хочу борщ."
+          ],
+          "to": "wait"
+        },
+        {
+          "english": "Tell her that you're going home, then.",
+          "answers": [
+            "Тогда я домой."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "— Домой? А у вас дома есть борщ?"
+      ],
+      "english": [
+        "“Home? And do you have borscht at home?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you do.",
+          "answers": [
+            "Да, есть.",
+            "Да, у меня дома есть борщ.",
+            "Да, дома есть борщ."
+          ],
+          "to": "zhome"
+        },
+        {
+          "english": "Tell her no, you don't.",
+          "answers": [
+            "Нет, у меня нет борща.",
+            "Нет, дома борща нет.",
+            "Нет, борща нет."
+          ],
+          "to": "nohome"
+        }
+      ]
+    },
+    {
+      "id": "nohome",
+      "text": [
+        "— Вот и здесь борща ещё нет. А вы можете мне помочь?"
+      ],
+      "english": [
+        "“Well, there's no borscht here yet either. Can you help me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you can.",
+          "answers": [
+            "Да, я могу.",
+            "Я могу."
+          ],
+          "to": "good"
+        },
+        {
+          "english": "Tell her no, but you want borscht.",
+          "answers": [
+            "Нет, но я хочу борщ."
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "compote",
+      "text": [
+        "— Вот вам компот. А вот ещё. И ещё!",
+        "— Мне больше не надо!",
+        "— Надо, надо! Борща нет, котлет нет, а компот у меня есть!",
+        "Теперь у меня есть компот, компот и ещё компот."
+      ],
+      "english": [
+        "“Here's your kompot. And here's some more. And more!”",
+        "“I don't need any more!”",
+        "“You do, you do! There's no borscht, there are no patties, but kompot I have!”",
+        "Now I have kompot, kompot and more kompot."
+      ]
+    },
+    {
+      "id": "good",
+      "text": [
+        "— Тогда вам сюда, пожалуйста!",
+        "И вот борщ уже есть! Немного мне, немного Зине.",
+        "А вот и ещё кто-то.",
+        "— У вас есть борщ?",
+        "— У нас есть борщ!",
+        "— А котлеты?",
+        "— Котлет ещё нет. Вы можете нам помочь?"
+      ],
+      "english": [
+        "“Then come this way, please!”",
+        "And now there's borscht! A little for me, a little for Zina.",
+        "And here's somebody else.",
+        "“Do you have borscht?”",
+        "“We have borscht!”",
+        "“And patties?”",
+        "“There aren't any patties yet. Can you help us?”"
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "— Тогда вот вам компот, а мне туда. Я сейчас!",
+        "Теперь у меня есть компот. А Зина уже там.",
+        "— Борщ уже есть?",
+        "— Ещё нет!",
+        "— А теперь?",
+        "— Теперь есть! Вот, пожалуйста: это вам, а это мне."
+      ],
+      "english": [
+        "“Then here's some kompot for you, and I need to go in there. I won't be long!”",
+        "Now I have kompot. And Zina's already in there.",
+        "“Is there borscht yet?”",
+        "“Not yet!”",
+        "“And now?”",
+        "“Now there is! Here you are: this is for you, and this is for me.”"
+      ]
+    },
+    {
+      "id": "zhome",
+      "text": [
+        "— Есть? А можно мне с вами? Здесь у меня только компот!",
+        "И вот мы с Зиной у меня дома. Борщ есть! Немного мне, немного Зине.",
+        "— А котлеты у вас есть?",
+        "— Котлет нет. Но есть компот!",
+        "— Компот? Пожалуйста, только не это!"
+      ],
+      "english": [
+        "“You do? Can I come with you? All I have here is kompot!”",
+        "And so Zina and I are at my place. There's borscht! A little for me, a little for Zina.",
+        "“And do you have patties?”",
+        "“No patties. But there's kompot!”",
+        "“Kompot? Please, anything but that!”"
+      ]
+    }
+  ]
+}

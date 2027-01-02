@@ -1,0 +1,659 @@
+{
+  "language": "rus",
+  "grams": 750,
+  "choice_grams": 750,
+  "title": "Кто эта женщина?",
+  "title_english": "Who Is This Woman?",
+  "genre": "psychological",
+  "names": [
+    "Вера",
+    "Веры",
+    "Верой"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "больница",
+        "больнице"
+      ],
+      "english": "hospital"
+    },
+    {
+      "forms": [
+        "авария",
+        "аварии"
+      ],
+      "english": "car accident"
+    },
+    {
+      "forms": [
+        "помнить",
+        "помнишь",
+        "помню"
+      ],
+      "english": "to remember"
+    },
+    {
+      "forms": [
+        "жена"
+      ],
+      "english": "wife"
+    },
+    {
+      "forms": [
+        "палате"
+      ],
+      "english": "ward, hospital room"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Я в больнице. Почему я здесь? Не знаю.",
+        "Со мной в палате женщина. Её я тоже не знаю.",
+        "— Ну вот, ты снова с нами! — говорит она. — Как ты?"
+      ],
+      "english": [
+        "I'm in hospital. Why am I here? I don't know.",
+        "There's a woman in the room with me. I don't know her either.",
+        "“There, you're back with us!” she says. “How are you?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her who she is.",
+          "answers": [
+            "Кто вы?",
+            "А кто вы?",
+            "Вы кто?"
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Ask her why you're here.",
+          "answers": [
+            "Почему я здесь?",
+            "А почему я здесь?",
+            "Почему я в больнице?"
+          ],
+          "to": "where"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "— Я Вера. Ты меня не помнишь?",
+        "— Нет. Простите.",
+        "— Мы с тобой давно вместе.",
+        "— Вы моя жена?",
+        "— Да. И со мной можно на «ты». Вчера была авария. Ты был в машине один. Доктор сказал, что после аварии ты можешь что-то не помнить.",
+        "Кажется, ей очень плохо, потому что я её не помню."
+      ],
+      "english": [
+        "“I'm Vera. You don't remember me?”",
+        "“No. I'm sorry.”",
+        "“You and I have been together for a long time.”",
+        "“You're my wife?”",
+        "“Yes. And you don't have to be so formal with me. There was an accident yesterday. You were alone in the car. The doctor said that after the accident there might be things you don't remember.”",
+        "She seems to feel very bad because I don't remember her."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you don't believe her.",
+          "answers": [
+            "Я тебе не верю.",
+            "Не верю.",
+            "Я не верю тебе."
+          ],
+          "to": "proof"
+        },
+        {
+          "english": "Ask where the doctor is.",
+          "answers": [
+            "Где доктор?",
+            "А где доктор?",
+            "Где мой доктор?"
+          ],
+          "to": "doctor"
+        },
+        {
+          "english": "Tell her that you remember her now.",
+          "answers": [
+            "Я тебя помню.",
+            "Теперь я тебя помню.",
+            "Теперь я помню тебя."
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "text": [
+        "— Вчера была авария. Ты был в машине один.",
+        "— А вы кто?",
+        "— Я Вера. Ты меня не помнишь? Мы с тобой давно вместе.",
+        "— Вы моя жена?",
+        "— Да. И со мной можно на «ты». Доктор сказал, что после аварии ты можешь что-то не помнить.",
+        "Кажется, ей очень плохо, потому что я её не помню."
+      ],
+      "english": [
+        "“There was an accident yesterday. You were alone in the car.”",
+        "“And who are you?”",
+        "“I'm Vera. You don't remember me? You and I have been together for a long time.”",
+        "“You're my wife?”",
+        "“Yes. And you don't have to be so formal with me. The doctor said that after the accident there might be things you don't remember.”",
+        "She seems to feel very bad because I don't remember her."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you don't believe her.",
+          "answers": [
+            "Я тебе не верю.",
+            "Не верю.",
+            "Я не верю тебе."
+          ],
+          "to": "proof"
+        },
+        {
+          "english": "Ask where the doctor is.",
+          "answers": [
+            "Где доктор?",
+            "А где доктор?",
+            "Где мой доктор?"
+          ],
+          "to": "doctor"
+        },
+        {
+          "english": "Tell her that you remember her now.",
+          "answers": [
+            "Я тебя помню.",
+            "Теперь я тебя помню.",
+            "Теперь я помню тебя."
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "proof",
+      "text": [
+        "— Тогда слушай, — говорит Вера. — Ты любишь кофе. Тебе не нравится, когда дома много людей. И когда тебе плохо, ты говоришь, что всё в порядке.",
+        "Это правда. Она меня очень хорошо знает. Значит, она действительно моя жена.",
+        "А я ничего о ней не знаю."
+      ],
+      "english": [
+        "“Then listen,” says Vera. “You love coffee. You don't like it when there are a lot of people at home. And when you feel bad, you say that everything's fine.”",
+        "It's true. She knows me very well. So she really is my wife.",
+        "But I don't know anything about her."
+      ],
+      "choices": [
+        {
+          "english": "Ask Vera what happened before the accident.",
+          "answers": [
+            "Что было до аварии?",
+            "Что случилось до аварии?",
+            "Вера, что было до аварии?"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell Vera that you want to go home.",
+          "answers": [
+            "Я хочу домой.",
+            "Вера, я хочу домой."
+          ],
+          "to": "truth_home"
+        }
+      ]
+    },
+    {
+      "id": "doctor",
+      "text": [
+        "А вот и доктор.",
+        "— Доктор, кто эта женщина?",
+        "— Это Вера, — говорит доктор. — Вы с ней давно вместе. Она здесь весь день. Я сказал ей, что надо пойти домой и спать, но она не хочет.",
+        "— А почему я её не помню?",
+        "— Это после аварии. Может быть, скоро всё будет хорошо. А может быть, и нет. А теперь мне надо идти.",
+        "Значит, Вера сказала мне правду."
+      ],
+      "english": [
+        "And here's the doctor.",
+        "“Doctor, who is this woman?”",
+        "“That's Vera,” says the doctor. “You and she have been together for a long time. She's been here all day. I told her she should go home and sleep, but she doesn't want to.”",
+        "“And why don't I remember her?”",
+        "“It's from the accident. Maybe everything will be all right soon. And maybe not. And now I have to go.”",
+        "So Vera told me the truth."
+      ],
+      "choices": [
+        {
+          "english": "Ask Vera what happened before the accident.",
+          "answers": [
+            "Что было до аварии?",
+            "Что случилось до аварии?",
+            "Вера, что было до аварии?"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell Vera that you want to go home.",
+          "answers": [
+            "Я хочу домой.",
+            "Вера, я хочу домой."
+          ],
+          "to": "truth_home"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "Это не так. Я просто не хочу, чтобы ей было плохо.",
+        "— Правда? — говорит Вера. — И ты помнишь, что ты мне вчера сказал?"
+      ],
+      "english": [
+        "It's not true. I just don't want her to feel bad.",
+        "“Really?” says Vera. “And do you remember what you said to me yesterday?”"
+      ],
+      "choices": [
+        {
+          "english": "Admit that you don't remember anything.",
+          "answers": [
+            "Нет, я ничего не помню.",
+            "Я ничего не помню.",
+            "Нет, я не помню."
+          ],
+          "to": "truth_honest"
+        },
+        {
+          "english": "Tell her that you remember everything.",
+          "answers": [
+            "Да, я всё помню.",
+            "Я всё помню.",
+            "Да, я помню."
+          ],
+          "to": "truth_lied"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "— Хорошо. Ты должен это знать, — говорит Вера.",
+        "— Вчера ты сказал, что больше так не можешь и хочешь уйти от меня. А потом — машина, авария и больница.",
+        "— Я этого не помню. А ты сказала мне правду. Почему?",
+        "— Я не хочу, чтобы ты был со мной только потому, что всё забыл."
+      ],
+      "english": [
+        "“All right. You have to know this,” says Vera.",
+        "“Yesterday you said that you couldn't go on like this and wanted to leave me. And then came the car, the accident and the hospital.”",
+        "“I don't remember that. But you told me the truth. Why?”",
+        "“I don't want you to be with me only because you've forgotten everything.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why you wanted to leave.",
+          "answers": [
+            "Почему я хотел уйти?",
+            "А почему я хотел уйти?",
+            "Почему я хотел уйти от тебя?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Ask her if she loves you.",
+          "answers": [
+            "Ты любишь меня?",
+            "А ты любишь меня?"
+          ],
+          "to": "love"
+        },
+        {
+          "english": "Tell her that you want to be alone.",
+          "answers": [
+            "Я хочу остаться один.",
+            "Сейчас я хочу остаться один."
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "truth_home",
+      "text": [
+        "— Домой? — говорит Вера. — Сначала ты должен кое-что знать.",
+        "— Вчера ты сказал, что больше так не можешь и хочешь уйти от меня. А потом — машина, авария и больница.",
+        "— Я этого не помню. Зачем ты говоришь мне это?",
+        "— Я не хочу, чтобы ты был со мной только потому, что всё забыл."
+      ],
+      "english": [
+        "“Home?” says Vera. “First there's something you have to know.”",
+        "“Yesterday you said that you couldn't go on like this and wanted to leave me. And then came the car, the accident and the hospital.”",
+        "“I don't remember that. Why are you telling me this?”",
+        "“I don't want you to be with me only because you've forgotten everything.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why you wanted to leave.",
+          "answers": [
+            "Почему я хотел уйти?",
+            "А почему я хотел уйти?",
+            "Почему я хотел уйти от тебя?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Ask her if she loves you.",
+          "answers": [
+            "Ты любишь меня?",
+            "А ты любишь меня?"
+          ],
+          "to": "love"
+        },
+        {
+          "english": "Tell her that you want to be alone.",
+          "answers": [
+            "Я хочу остаться один.",
+            "Сейчас я хочу остаться один."
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "truth_honest",
+      "text": [
+        "— И меня не помнишь?",
+        "— Нет. Я просто не хотел, чтобы тебе было плохо.",
+        "— Не надо так. Лучше говорить правду. И я тоже хочу сказать тебе правду.",
+        "— Вчера ты сказал, что больше так не можешь и хочешь уйти от меня. А потом — машина, авария и больница.",
+        "— Я этого не помню. Зачем ты говоришь мне это?",
+        "— Я не хочу, чтобы ты был со мной только потому, что всё забыл."
+      ],
+      "english": [
+        "“And you don't remember me either?”",
+        "“No. I just didn't want you to feel bad.”",
+        "“Don't do that. It's better to tell the truth. And I want to tell you the truth too.”",
+        "“Yesterday you said that you couldn't go on like this and wanted to leave me. And then came the car, the accident and the hospital.”",
+        "“I don't remember that. Why are you telling me this?”",
+        "“I don't want you to be with me only because you've forgotten everything.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why you wanted to leave.",
+          "answers": [
+            "Почему я хотел уйти?",
+            "А почему я хотел уйти?",
+            "Почему я хотел уйти от тебя?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Ask her if she loves you.",
+          "answers": [
+            "Ты любишь меня?",
+            "А ты любишь меня?"
+          ],
+          "to": "love"
+        },
+        {
+          "english": "Tell her that you want to be alone.",
+          "answers": [
+            "Я хочу остаться один.",
+            "Сейчас я хочу остаться один."
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "truth_lied",
+      "text": [
+        "— И ты всё ещё хочешь уйти от меня?",
+        "— Уйти от тебя? Почему?",
+        "— Значит, ты ничего не помнишь, — говорит Вера. — Не надо так. Лучше говорить правду.",
+        "— Вчера ты сказал, что больше так не можешь и хочешь уйти от меня. А потом — машина, авария и больница.",
+        "— Я этого не помню. Зачем ты говоришь мне это?",
+        "— Я не хочу, чтобы ты был со мной только потому, что всё забыл."
+      ],
+      "english": [
+        "“And do you still want to leave me?”",
+        "“Leave you? Why?”",
+        "“So you don't remember anything,” says Vera. “Don't do that. It's better to tell the truth.”",
+        "“Yesterday you said that you couldn't go on like this and wanted to leave me. And then came the car, the accident and the hospital.”",
+        "“I don't remember that. Why are you telling me this?”",
+        "“I don't want you to be with me only because you've forgotten everything.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why you wanted to leave.",
+          "answers": [
+            "Почему я хотел уйти?",
+            "А почему я хотел уйти?",
+            "Почему я хотел уйти от тебя?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Ask her if she loves you.",
+          "answers": [
+            "Ты любишь меня?",
+            "А ты любишь меня?"
+          ],
+          "to": "love"
+        },
+        {
+          "english": "Tell her that you want to be alone.",
+          "answers": [
+            "Я хочу остаться один.",
+            "Сейчас я хочу остаться один."
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "— У тебя всегда была работа, и у меня тоже, — говорит Вера. — Дома мы почти никогда не были вместе. И ты сказал: «Я так больше не могу».",
+        "— А что ты мне сказала?",
+        "— Ничего. А надо было сказать, что я люблю тебя."
+      ],
+      "english": [
+        "“You always had work, and so did I,” says Vera. “We were hardly ever at home together. And you said, ‘I can't go on like this.’”",
+        "“And what did you say to me?”",
+        "“Nothing. But I should have said that I love you.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her to tell you about herself.",
+          "answers": [
+            "Расскажи мне о себе.",
+            "Вера, расскажи мне о себе."
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Tell her that you want to go home with her.",
+          "answers": [
+            "Я хочу домой с тобой.",
+            "Я хочу пойти домой с тобой.",
+            "Я хочу с тобой домой."
+          ],
+          "to": "home"
+        },
+        {
+          "english": "Tell her that you want to leave.",
+          "answers": [
+            "Я всё ещё хочу уйти.",
+            "Я хочу уйти."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "love",
+      "text": [
+        "— Да, — говорит Вера. — Вчера я тебе этого не сказала, а надо было. Но ты ничего мне не должен. Если хочешь уйти, можешь уйти."
+      ],
+      "english": [
+        "“Yes,” says Vera. “I didn't tell you that yesterday, and I should have. But you don't owe me anything. If you want to leave, you can leave.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her to tell you about herself.",
+          "answers": [
+            "Расскажи мне о себе.",
+            "Вера, расскажи мне о себе."
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Tell her that you want to go home with her.",
+          "answers": [
+            "Я хочу домой с тобой.",
+            "Я хочу пойти домой с тобой.",
+            "Я хочу с тобой домой."
+          ],
+          "to": "home"
+        },
+        {
+          "english": "Tell her that you want to leave.",
+          "answers": [
+            "Я всё ещё хочу уйти.",
+            "Я хочу уйти."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "— Хорошо, — говорит Вера. — Вот твой телефон. Если что-то нужно, я здесь, в больнице.",
+        "Теперь в палате только я и мой телефон. Там есть письмо для Веры. Оно от меня:",
+        "«Вера, я всё сказал не так. Я люблю тебя. Я хочу домой».",
+        "Вчера я хотел ей это сказать, но потом — авария. Вера до сих пор ничего об этом не знает.",
+        "И вот Вера снова здесь.",
+        "— Ну, как ты? — говорит она."
+      ],
+      "english": [
+        "“All right,” says Vera. “Here's your phone. If you need anything, I'm here at the hospital.”",
+        "Now it's just me and my phone in the room. There's a letter for Vera on it. It's from me:",
+        "“Vera, I said it all wrong. I love you. I want to come home.”",
+        "Yesterday I wanted to tell her this, but then came the accident. Vera still doesn't know anything about it.",
+        "And now Vera is back.",
+        "“So, how are you?” she says."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you have a letter for her.",
+          "answers": [
+            "Вера, у меня есть для тебя письмо.",
+            "У меня есть письмо для тебя.",
+            "Вера, у меня для тебя письмо."
+          ],
+          "to": "letter"
+        },
+        {
+          "english": "Say nothing about the letter, and tell her that you want to leave.",
+          "answers": [
+            "Вера, я хочу уйти.",
+            "Я хочу уйти.",
+            "Я всё ещё хочу уйти."
+          ],
+          "to": "hide"
+        }
+      ]
+    },
+    {
+      "id": "letter",
+      "text": [
+        "— Это мне? — говорит Вера. — От тебя?",
+        "— Да. Я этого не помню, но вчера, ещё до аварии, я хотел тебе это сказать.",
+        "Теперь она знает всё.",
+        "— Ты хотел домой, ко мне, — говорит она. — А сейчас?",
+        "— И сейчас хочу.",
+        "— Тогда пошли домой, — говорит Вера."
+      ],
+      "english": [
+        "“It's for me?” says Vera. “From you?”",
+        "“Yes. I don't remember it, but yesterday, before the accident, I wanted to tell you this.”",
+        "Now she knows everything.",
+        "“You wanted to come home, to me,” she says. “And now?”",
+        "“I still want to.”",
+        "“Then let's go home,” says Vera."
+      ]
+    },
+    {
+      "id": "hide",
+      "text": [
+        "— Хорошо, — говорит Вера. — Ты сказал это вчера, и сегодня тоже. Значит, это правда.",
+        "Теперь мы с Верой не вместе. Дома только я и мой телефон.",
+        "Там всё ещё есть письмо для Веры, но она о нём ничего не знает."
+      ],
+      "english": [
+        "“All right,” says Vera. “You said it yesterday, and today too. So it's true.”",
+        "Now Vera and I aren't together. At home there's only me and my phone.",
+        "There's still a letter for Vera on it, but she doesn't know anything about it."
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "— О себе? — говорит Вера. — Хорошо. Я люблю кофе, как и ты. И я люблю, когда дома много людей.",
+        "— А я нет!",
+        "— Я знаю.",
+        "Весь день она говорит о себе, а я хочу знать всё больше. Я её не помню, но она мне очень нравится.",
+        "— Ты всё ещё хочешь уйти? — говорит она.",
+        "— Нет. Расскажи мне ещё что-нибудь."
+      ],
+      "english": [
+        "“About myself?” says Vera. “All right. I love coffee, like you. And I love it when there are a lot of people at home.”",
+        "“I don't!”",
+        "“I know.”",
+        "She talks about herself all day, and I want to know more and more. I don't remember her, but I like her very much.",
+        "“Do you still want to leave?” she says.",
+        "“No. Tell me something else.”"
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "— Со мной? — говорит Вера. — Но ты ведь меня не помнишь.",
+        "— Нет. Но ты сказала мне правду, и мне с тобой хорошо.",
+        "И вот мы дома.",
+        "— Вот здесь ты любишь пить кофе, — говорит Вера.",
+        "— А ты?",
+        "— А я обычно там.",
+        "— А теперь давай здесь, вместе."
+      ],
+      "english": [
+        "“With me?” says Vera. “But you don't remember me.”",
+        "“No. But you told me the truth, and I feel good with you.”",
+        "And here we are at home.",
+        "“This is where you like to drink your coffee,” says Vera.",
+        "“And you?”",
+        "“I'm usually over there.”",
+        "“And now let's do it here, together.”"
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "— Хорошо, — говорит Вера. — Ты сказал это вчера, и сегодня тоже. Значит, это правда.",
+        "Теперь мы с Верой не вместе, но мы друзья. Она часто у меня дома, и мы можем говорить весь день.",
+        "— Расскажи мне, как было раньше.",
+        "И она всегда говорит мне правду."
+      ],
+      "english": [
+        "“All right,” says Vera. “You said it yesterday, and today too. So it's true.”",
+        "Now Vera and I aren't together, but we're friends. She's often at my place, and we can talk all day.",
+        "“Tell me how things were before.”",
+        "And she always tells me the truth."
+      ]
+    }
+  ]
+}

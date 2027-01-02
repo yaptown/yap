@@ -1,0 +1,492 @@
+{
+  "language": "hin",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "कॉपी में चिट्ठी",
+  "title_english": "The Letter in the Notebook",
+  "genre": "school",
+  "names": [
+    "तनु",
+    "सक्सेना",
+    "जतिन"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "कॉपी",
+        "कॉपियाँ"
+      ],
+      "english": "school notebook"
+    },
+    {
+      "forms": [
+        "गणित"
+      ],
+      "english": "maths"
+    },
+    {
+      "forms": [
+        "सोमवार"
+      ],
+      "english": "Monday"
+    },
+    {
+      "forms": [
+        "हँसना",
+        "हँस"
+      ],
+      "english": "to laugh"
+    },
+    {
+      "forms": [
+        "रहता"
+      ],
+      "english": "stays, is (अकेला रहता है: is always alone)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "आज मैं अपनी क्लास की कॉपियाँ देख रही थी। मैं उनकी गणित की टीचर हूँ, और हर कॉपी में गणित के दस जवाब थे।",
+        "तनु की कॉपी में सिर्फ़ दो जवाब सही थे। और वहीं मुझे एक चिट्ठी मिली:",
+        "“मैडम, इस क्लास में कोई मुझसे बात नहीं करता। मैं यहाँ बिलकुल अकेला हूँ। सोमवार को मैं यह स्कूल छोड़ दूँगा। पापा को यह बात पता नहीं है।”",
+        "चिट्ठी में नाम नहीं था। लेकिन तनु तो लड़की है, और चिट्ठी में ‘अकेली’ नहीं, ‘अकेला’ लिखा है। यह किसी लड़के की चिट्ठी थी!",
+        "आज के बाद दो दिन की छुट्टी थी, और फिर सोमवार। मेरे पास बहुत कम समय था।"
+      ],
+      "english": [
+        "Today I was looking at my class's notebooks. I'm their maths teacher, and in every notebook there were ten maths answers.",
+        "In Tanu's notebook only two answers were right. And there I found a letter:",
+        "“Madam, nobody in this class talks to me. I'm all alone here. On Monday I'll leave this school. Papa doesn't know about this.”",
+        "There was no name in the letter. But Tanu is a girl, and the letter says “akela,” as a boy says “alone,” and not “akeli.” It was some boy's letter!",
+        "After today there were two days off, and then Monday. I had very little time."
+      ],
+      "choices": [
+        {
+          "english": "Ask Tanu if she knows anything.",
+          "answers": [
+            "तनु, क्या तुम्हें कुछ पता है?",
+            "तनु, तुम्हें कुछ पता है क्या?"
+          ],
+          "to": "tanu"
+        },
+        {
+          "english": "Ask Saksena, an older teacher, for help.",
+          "answers": [
+            "सक्सेना सर, मुझे आपकी मदद चाहिए।",
+            "सक्सेना सर, मैं क्या करूँ?"
+          ],
+          "to": "saksena"
+        }
+      ]
+    },
+    {
+      "id": "saksena",
+      "text": [
+        "सक्सेना सर इस स्कूल में सालों से टीचर हैं, और मैं यहाँ नई हूँ। मैंने उन्हें चिट्ठी दिखा दी, और बताया कि वह तनु की कॉपी में थी।",
+        "“यह तो आसान है,” उन्होंने कहा। “सब बच्चों के सामने यह चिट्ठी पढ़ दीजिए। फिर वह लड़का खुद आपके पास आएगा।”",
+        "“लेकिन उसने अपना नाम नहीं बताया,” मैंने कहा। “शायद उसे डर है कि बच्चे क्या कहेंगे।”",
+        "“तो पहले तनु से बात कीजिए,” उन्होंने कहा। “लेकिन जल्दी कीजिए, मैडम। सोमवार दूर नहीं है।”"
+      ],
+      "english": [
+        "Saksena sir has been a teacher at this school for years, and I'm new here. I showed him the letter, and told him that it was in Tanu's notebook.",
+        "“That's easy,” he said. “Read this letter out in front of all the children. Then that boy will come to you himself.”",
+        "“But he didn't give his name,” I said. “Maybe he's afraid of what the children will say.”",
+        "“Then talk to Tanu first,” he said. “But be quick, madam. Monday isn't far away.”"
+      ],
+      "choices": [
+        {
+          "english": "Read the letter to the whole class.",
+          "answers": [
+            "सब लोग सुनो!",
+            "सुनो, इसमें क्या लिखा है।"
+          ],
+          "to": "class"
+        },
+        {
+          "english": "Ask Tanu to come outside.",
+          "answers": [
+            "तनु, ज़रा बाहर आओ।",
+            "तनु, मेरे साथ बाहर आओ।"
+          ],
+          "to": "tanu"
+        }
+      ]
+    },
+    {
+      "id": "tanu",
+      "text": [
+        "तनु मेरे साथ क्लास के बाहर आ गई। वहाँ और कोई नहीं था। मैंने उसे चिट्ठी दिखा दी।",
+        "“यह मेरी चिट्ठी नहीं है, मैडम!” तनु ने कहा। “मेरे तो बहुत सारे दोस्त हैं।”",
+        "“मुझे पता है। लेकिन यह तुम्हारी कॉपी में थी।”",
+        "“क्लास के बाद सारी कॉपियाँ जतिन के पास थीं,” तनु ने कहा। “शायद यह चिट्ठी उसी की है। वह स्कूल में नया है, और हमेशा अकेला रहता है। मैंने यह देखा है, लेकिन मैंने कभी उससे बात नहीं की।”",
+        "हाँ, मुझे भी याद आया। जतिन ही सारी कॉपियाँ लेकर मेरे पास आया था।"
+      ],
+      "english": [
+        "Tanu came out of the classroom with me. There was nobody else there. I showed her the letter.",
+        "“This isn't my letter, madam!” said Tanu. “I have lots of friends.”",
+        "“I know. But it was in your notebook.”",
+        "“After class, Jatin had all the notebooks,” said Tanu. “Maybe this letter is his. He's new at school, and he's always alone. I've seen that, but I've never talked to him.”",
+        "Yes, I remembered too. It was Jatin who had come to me with all the notebooks."
+      ],
+      "choices": [
+        {
+          "english": "Go and see Jatin yourself.",
+          "answers": [
+            "मुझे जतिन से मिलना है।",
+            "जतिन कहाँ है?"
+          ],
+          "to": "jatin"
+        },
+        {
+          "english": "Ask Tanu to talk to him.",
+          "answers": [
+            "तनु, तुम जतिन से बात करो।",
+            "तुम जाओ और उससे बात करो।"
+          ],
+          "to": "tanu_talk"
+        }
+      ]
+    },
+    {
+      "id": "class",
+      "text": [
+        "मैंने पूरी क्लास के सामने चिट्ठी पढ़ दी।",
+        "“यह तो जतिन है!” एक लड़के ने कहा। “वह नया लड़का! वह हमेशा अकेला रहता है!” कुछ बच्चे हँस रहे थे।",
+        "जतिन ने कुछ नहीं कहा। वह चुपचाप क्लास से बाहर चला गया।",
+        "“मैडम, हमें हँसना नहीं चाहिए था,” तनु ने कहा। “और मैंने भी कभी उससे बात नहीं की।”"
+      ],
+      "english": [
+        "I read the letter out in front of the whole class.",
+        "“That's Jatin!” said one boy. “The new boy! He's always alone!” Some children were laughing.",
+        "Jatin said nothing. He went out of the classroom without a word.",
+        "“Madam, we shouldn't have laughed,” said Tanu. “And I've never talked to him either.”"
+      ],
+      "choices": [
+        {
+          "english": "Go after Jatin yourself.",
+          "answers": [
+            "जतिन, रुको!",
+            "रुको, जतिन!"
+          ],
+          "to": "jatin2"
+        },
+        {
+          "english": "Ask Tanu to talk to him.",
+          "answers": [
+            "तनु, तुम जतिन से बात करो।",
+            "तुम जाओ और उससे बात करो।"
+          ],
+          "to": "tanu_talk"
+        }
+      ]
+    },
+    {
+      "id": "tanu_talk",
+      "text": [
+        "जतिन स्कूल के बाहर अकेला था। तनु उसके पास गई, और मैं दूर से देख रही थी। लेकिन वह बहुत जल्दी वापस आ गई।",
+        "“मैंने उससे कहा, ‘मुझे पता है कि वह चिट्ठी तुम्हारी है,’” तनु ने कहा। “और उसने कहा, ‘वह चिट्ठी सिर्फ़ मैडम के लिए थी!’ फिर उसने मुझसे बात नहीं की।”",
+        "“यह मेरी गलती है, तनु,” मैंने कहा। “अब मुझे खुद कुछ करना होगा।”"
+      ],
+      "english": [
+        "Jatin was outside the school, alone. Tanu went to him, and I watched from a distance. But she came back very soon.",
+        "“I told him, ‘I know that letter is yours,’” said Tanu. “And he said, ‘That letter was only for Madam!’ Then he wouldn't talk to me.”",
+        "“This is my fault, Tanu,” I said. “Now I have to do something myself.”"
+      ],
+      "choices": [
+        {
+          "english": "Say sorry to Jatin.",
+          "answers": [
+            "माफ़ करना, जतिन।",
+            "जतिन, मुझे माफ़ करना।"
+          ],
+          "to": "jatin2"
+        },
+        {
+          "english": "Tell Jatin's father.",
+          "answers": [
+            "मुझे जतिन के पापा को बताना है।",
+            "जतिन के पापा को पता होना चाहिए।"
+          ],
+          "to": "papa"
+        }
+      ]
+    },
+    {
+      "id": "jatin",
+      "text": [
+        "जतिन स्कूल के बाहर अकेला था। मैंने उसे चिट्ठी दिखा दी।",
+        "“जी, मैडम, यह मेरी है,” उसने धीरे से कहा। “लेकिन अपना नाम बताना मेरे लिए मुश्किल था। इसलिए मैंने चिट्ठी तनु की कॉपी में डाल दी।”",
+        "“और तुम्हारे पापा?”",
+        "“इस शहर में उन्हें नई नौकरी मिली है, और वे बहुत खुश हैं। इसलिए मैंने उन्हें कुछ नहीं बताया। आप भी मत बताइए।”",
+        "“और सोमवार को तुम कहाँ जा रहे हो?” मैंने पूछा। उसने कोई जवाब नहीं दिया।"
+      ],
+      "english": [
+        "Jatin was outside the school, alone. I showed him the letter.",
+        "“Yes, madam, it's mine,” he said softly. “But it was difficult for me to tell you my name. So I put the letter in Tanu's notebook.”",
+        "“And your papa?”",
+        "“He got a new job in this city, and he's very happy. So I haven't told him anything. Please don't tell him either.”",
+        "“And where are you going on Monday?” I asked. He gave no answer."
+      ],
+      "choices": [
+        {
+          "english": "Ask Jatin for his help.",
+          "answers": [
+            "जतिन, मुझे तुम्हारी मदद चाहिए।",
+            "जतिन, क्या तुम मेरी मदद कर सकते हो?"
+          ],
+          "to": "help"
+        },
+        {
+          "english": "Say that his father has to know.",
+          "answers": [
+            "तुम्हारे पापा को पता होना चाहिए।",
+            "मुझे तुम्हारे पापा को बताना है।"
+          ],
+          "to": "papa"
+        },
+        {
+          "english": "Say all right, you're not telling his father.",
+          "answers": [
+            "ठीक है, पापा को नहीं बताना है।",
+            "ठीक है, मैं उन्हें कुछ नहीं बता रही हूँ।"
+          ],
+          "to": "secret"
+        }
+      ]
+    },
+    {
+      "id": "jatin2",
+      "text": [
+        "जतिन स्कूल के बाहर अकेला था।",
+        "“वह चिट्ठी सिर्फ़ आपके लिए थी, मैडम,” उसने कहा। “मैं अपना नाम नहीं बताना चाहता था, इसलिए मैंने उसे तनु की कॉपी में डाल दिया।”",
+        "“हाँ। मुझसे गलती हो गई,” मैंने कहा। “माफ़ करना, जतिन। तुमने अपने पापा को क्यों नहीं बताया?”",
+        "“क्योंकि इस शहर में उन्हें नई नौकरी मिली है, और वे बहुत खुश हैं। आप भी उन्हें मत बताइए।”",
+        "“और सोमवार को तुम कहाँ जा रहे हो?” मैंने पूछा। उसने कोई जवाब नहीं दिया।"
+      ],
+      "english": [
+        "Jatin was outside the school, alone.",
+        "“That letter was only for you, madam,” he said. “I didn't want to tell you my name, so I put it in Tanu's notebook.”",
+        "“Yes. I made a mistake,” I said. “I'm sorry, Jatin. Why didn't you tell your papa?”",
+        "“Because he got a new job in this city, and he's very happy. Please don't tell him either.”",
+        "“And where are you going on Monday?” I asked. He gave no answer."
+      ],
+      "choices": [
+        {
+          "english": "Ask Jatin for his help.",
+          "answers": [
+            "जतिन, मुझे तुम्हारी मदद चाहिए।",
+            "जतिन, क्या तुम मेरी मदद कर सकते हो?"
+          ],
+          "to": "help"
+        },
+        {
+          "english": "Say that his father has to know.",
+          "answers": [
+            "तुम्हारे पापा को पता होना चाहिए।",
+            "मुझे तुम्हारे पापा को बताना है।"
+          ],
+          "to": "papa"
+        },
+        {
+          "english": "Say all right, you're not telling his father.",
+          "answers": [
+            "ठीक है, पापा को नहीं बताना है।",
+            "ठीक है, मैं उन्हें कुछ नहीं बता रही हूँ।"
+          ],
+          "to": "secret"
+        }
+      ]
+    },
+    {
+      "id": "secret",
+      "text": [
+        "“शुक्रिया, मैडम,” जतिन ने कहा। लेकिन वह अब भी खुश नहीं था।",
+        "“और सोमवार?” मैंने पूछा।",
+        "“पता नहीं, मैडम,” उसने कहा।"
+      ],
+      "english": [
+        "“Thank you, madam,” said Jatin. But he still wasn't happy.",
+        "“And Monday?” I asked.",
+        "“I don't know, madam,” he said."
+      ],
+      "choices": [
+        {
+          "english": "Ask Jatin for his help.",
+          "answers": [
+            "जतिन, मुझे तुम्हारी मदद चाहिए।",
+            "जतिन, क्या तुम मेरी मदद कर सकते हो?"
+          ],
+          "to": "help"
+        },
+        {
+          "english": "Tell him it's all right, he can go back inside.",
+          "answers": [
+            "ठीक है, अंदर जाओ।",
+            "ठीक है, तुम अंदर जा सकते हो।"
+          ],
+          "to": "end_empty"
+        }
+      ]
+    },
+    {
+      "id": "help",
+      "text": [
+        "“मेरी मदद?” जतिन ने पूछा।",
+        "“हाँ। तुम्हारी कॉपी में सारे जवाब सही हैं। लेकिन तनु के सिर्फ़ दो जवाब सही हैं। उसे गणित समझ नहीं आता। तुम उसकी मदद कर सकते हो।”",
+        "जतिन थोड़ी देर तक चुप रहा। “मुझे लगा था कि यहाँ किसी को मेरी ज़रूरत नहीं है,” उसने कहा।",
+        "“तनु को तुम्हारी ज़रूरत है। और वह अभी क्लास में है।”",
+        "“लेकिन मैंने तो कभी ऐसा नहीं किया,” जतिन ने कहा। “मुझे नहीं पता कि उससे क्या कहना है।”"
+      ],
+      "english": [
+        "“My help?” asked Jatin.",
+        "“Yes. In your notebook all the answers are right. But only two of Tanu's answers are right. She doesn't understand maths. You can help her.”",
+        "Jatin was silent for a little while. “I thought that nobody here needed me,” he said.",
+        "“Tanu needs you. And she's in the classroom right now.”",
+        "“But I've never done anything like that,” said Jatin. “I don't know what to say to her.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you're coming with him.",
+          "answers": [
+            "चलो, मैं भी तुम्हारे साथ आ रही हूँ।",
+            "मैं तुम्हारे साथ हूँ।"
+          ],
+          "to": "end_class"
+        },
+        {
+          "english": "Tell him to talk to her on his own.",
+          "answers": [
+            "तुम खुद उससे बात करो।",
+            "तुम अकेले जाओ और उससे बात करो।"
+          ],
+          "to": "end_tanu"
+        }
+      ]
+    },
+    {
+      "id": "papa",
+      "text": [
+        "मैंने जतिन के पापा को फ़ोन किया, और वे तुरंत स्कूल आ गए। मैंने उन्हें सब कुछ बताया।",
+        "“तुमने मुझे क्यों नहीं बताया, बेटा?” उन्होंने पूछा।",
+        "“क्योंकि आपको इस शहर में नई नौकरी मिली है, और आप बहुत खुश हैं, पापा,” जतिन ने कहा।",
+        "“मैं? मुझे तो लगा कि तुम खुश हो! इस शहर में मेरा भी कोई दोस्त नहीं है। लेकिन मैंने तुम्हें नहीं बताया।”",
+        "फिर उन्होंने मुझसे पूछा, “मैडम, अब हम क्या करें? क्या हमें वापस अपने शहर जाना चाहिए?”"
+      ],
+      "english": [
+        "I phoned Jatin's papa, and he came to the school at once. I told him everything.",
+        "“Why didn't you tell me, son?” he asked.",
+        "“Because you've got a new job in this city, and you're very happy, Papa,” said Jatin.",
+        "“Me? I thought you were happy! I don't have any friends in this city either. But I didn't tell you.”",
+        "Then he asked me, “Madam, what do we do now? Should we go back to our own city?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to ask Jatin.",
+          "answers": [
+            "जतिन से बात कीजिए।",
+            "जतिन क्या चाहता है?"
+          ],
+          "to": "end_papa"
+        },
+        {
+          "english": "Tell him yes, go back.",
+          "answers": [
+            "हाँ, आप वापस जा सकते हैं।",
+            "जी हाँ, आपको वापस जाना चाहिए।"
+          ],
+          "to": "end_back"
+        }
+      ]
+    },
+    {
+      "id": "end_class",
+      "text": [
+        "मैं जतिन के साथ क्लास में गई। “तनु,” मैंने कहा, “जतिन तुम्हारी मदद कर सकता है।”",
+        "“सच में?” तनु ने कहा। वह बहुत खुश हो गई।",
+        "सोमवार को स्कूल के बाद मैं, जतिन और तनु साथ में बैठ गए। फिर दो और बच्चे आ गए, क्योंकि उन्हें भी गणित समझ नहीं आता था।",
+        "अब यह क्लास हर दिन होती है, और बच्चे मुझसे नहीं, जतिन से सवाल पूछते हैं। वे उसे ‘जतिन सर’ कहते हैं।",
+        "“मैडम,” जतिन ने एक दिन मुझसे कहा, “यहाँ तो बहुत सारा काम है। मैं यह स्कूल नहीं छोड़ सकता!”"
+      ],
+      "english": [
+        "I went to the classroom with Jatin. “Tanu,” I said, “Jatin can help you.”",
+        "“Really?” said Tanu. She was very happy.",
+        "On Monday after school, Jatin, Tanu and I sat down together. Then two more children came, because they didn't understand maths either.",
+        "Now this class happens every day, and the children don't ask me questions, they ask Jatin. They call him “Jatin sir.”",
+        "“Madam,” Jatin said to me one day, “there's so much work here. I can't leave this school!”"
+      ]
+    },
+    {
+      "id": "end_tanu",
+      "text": [
+        "जतिन क्लास में गया, और मैं बाहर ही रुक गई। वहाँ से मैं सब सुन सकती थी।",
+        "“तनु,” उसने कहा, “मैं गणित में तुम्हारी मदद कर सकता हूँ।”",
+        "“सच में?” तनु ने कहा। “लेकिन मुझे तो कुछ भी समझ नहीं आता!”",
+        "“कोई बात नहीं,” जतिन ने कहा। “मेरे पास बहुत समय है।”",
+        "सोमवार को जतिन स्कूल आया। वह और तनु साथ में गणित का काम कर रहे थे, और दोनों हँस रहे थे।",
+        "कुछ दिन बाद तनु की कॉपी में आठ जवाब सही थे। और जतिन की कॉपी में एक चिट्ठी थी: “मैडम, मैं यह स्कूल नहीं छोड़ रहा हूँ। जतिन।”"
+      ],
+      "english": [
+        "Jatin went into the classroom, and I stayed outside. From there I could hear everything.",
+        "“Tanu,” he said, “I can help you with maths.”",
+        "“Really?” said Tanu. “But I don't understand anything!”",
+        "“No problem,” said Jatin. “I have a lot of time.”",
+        "On Monday Jatin came to school. He and Tanu were doing maths together, and they were both laughing.",
+        "A few days later eight answers in Tanu's notebook were right. And in Jatin's notebook there was a letter: “Madam, I'm not leaving this school. Jatin.”"
+      ]
+    },
+    {
+      "id": "end_papa",
+      "text": [
+        "“तुम क्या चाहते हो, जतिन?” पापा ने पूछा।",
+        "जतिन ने थोड़ी देर सोचा। “हम एक साल और कोशिश कर सकते हैं,” उसने कहा। “लेकिन अब हम दोनों को सच बोलना होगा, पापा।”",
+        "“हाँ,” पापा ने कहा। “और मेरे पास एक प्लान है। सोमवार से हम दोनों नए दोस्त बनाने की कोशिश करेंगे। फिर हर रात देखते हैं कि कौन जीत रहा है!”",
+        "सोमवार को जतिन स्कूल आया, और उसने तीन बच्चों से बात की।",
+        "अगले दिन वह बहुत खुश था। “पापा ने तो सिर्फ़ एक आदमी से बात की,” उसने मुझे बताया। “मैं जीत गया, मैडम!”"
+      ],
+      "english": [
+        "“What do you want, Jatin?” asked his papa.",
+        "Jatin thought for a little while. “We can try for one more year,” he said. “But now we both have to tell the truth, Papa.”",
+        "“Yes,” said Papa. “And I have a plan. From Monday, we'll both try to make new friends. Then every night we'll see who's winning!”",
+        "On Monday Jatin came to school, and he talked to three children.",
+        "The next day he was very happy. “Papa only talked to one man,” he told me. “I won, madam!”"
+      ]
+    },
+    {
+      "id": "end_back",
+      "text": [
+        "सोमवार को जतिन की जगह खाली थी। वह और उसके पापा वापस अपने शहर चले गए थे।",
+        "तनु ने उस खाली जगह को बहुत देर तक देखा।",
+        "कुछ दिन बाद मुझे एक चिट्ठी मिली। इस बार उसमें नाम था:",
+        "“मैडम, मैं जतिन हूँ। यहाँ मेरे सारे दोस्त हैं। पापा को भी अपनी पुरानी नौकरी वापस मिल गई है। आपकी क्लास में कोई नया बच्चा आए, तो पहले दिन ही उससे बात कीजिए।”",
+        "मैंने वह चिट्ठी अपनी मेज़ पर रख दी है, और हर नए बच्चे से मैं पहले दिन ही बात करती हूँ।"
+      ],
+      "english": [
+        "On Monday Jatin's place was empty. He and his papa had gone back to their own city.",
+        "Tanu looked at that empty place for a long time.",
+        "A few days later I got a letter. This time there was a name in it:",
+        "“Madam, this is Jatin. All my friends are here. Papa has got his old job back too. If a new child comes to your class, talk to them on the very first day.”",
+        "I've put that letter on my desk, and I talk to every new child on the very first day."
+      ]
+    },
+    {
+      "id": "end_empty",
+      "text": [
+        "सोमवार को जतिन की जगह खाली थी। मैंने उसके पापा को फ़ोन किया।",
+        "“वह स्कूल में नहीं है?” उन्होंने पूछा। “लेकिन वह तो सुबह स्कूल के लिए निकल गया था!”",
+        "हम दोनों हर जगह गए। रात को वह हमें स्टेशन पर मिला। वह पूरे दिन वहाँ अकेला था।",
+        "“जतिन ने मुझे सब बता दिया है,” उसके पापा ने कहा। “और आपको पहले से पता था?”",
+        "“जी,” मैंने कहा। “मुझे आपको बताना चाहिए था। यह मेरी गलती है।”",
+        "अब जतिन दूसरे स्कूल में है। उसकी चिट्ठी अब भी मेरे पास है।"
+      ],
+      "english": [
+        "On Monday Jatin's place was empty. I phoned his papa.",
+        "“He isn't at school?” he asked. “But he left for school this morning!”",
+        "The two of us went everywhere. At night we found him at the station. He'd been there alone the whole day.",
+        "“Jatin has told me everything,” said his papa. “And you already knew?”",
+        "“Yes,” I said. “I should have told you. This is my fault.”",
+        "Now Jatin is at another school. I still have his letter."
+      ]
+    }
+  ]
+}

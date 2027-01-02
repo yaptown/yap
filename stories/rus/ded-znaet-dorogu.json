@@ -1,0 +1,635 @@
+{
+  "language": "rus",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "Я знаю дорогу!",
+  "title_english": "I Know the Way!",
+  "genre": "family comedy",
+  "names": [
+    "Федя",
+    "Федей",
+    "Нюра",
+    "Нюры"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "дед",
+        "деда",
+        "деду",
+        "дедом"
+      ],
+      "english": "grandfather, grandpa"
+    },
+    {
+      "forms": [
+        "лес",
+        "лесу"
+      ],
+      "english": "forest"
+    },
+    {
+      "forms": [
+        "гриб",
+        "грибов"
+      ],
+      "english": "mushroom"
+    },
+    {
+      "forms": [
+        "дорога",
+        "дорогу"
+      ],
+      "english": "road, way"
+    },
+    {
+      "forms": [
+        "помогу"
+      ],
+      "english": "I'll help"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Мы с дедом в лесу. У нас уже много грибов, и я хочу домой.",
+        "— Дед, а это что за гриб?",
+        "— О, этот гриб есть нельзя! — говорит дед. — А теперь домой. Нам туда. Я знаю дорогу!",
+        "Но я думаю, что нам не туда, а сюда."
+      ],
+      "english": [
+        "Grandpa and I are in the forest. We already have a lot of mushrooms, and I want to go home.",
+        "“Grandpa, what kind of mushroom is this?”",
+        "“Oh, you can't eat this mushroom!” says Grandpa. “And now, home. It's that way. I know the way!”",
+        "But I think it's this way, not that way."
+      ],
+      "choices": [
+        {
+          "english": "Agree to go that way.",
+          "answers": [
+            "Хорошо, давай туда.",
+            "Давай туда.",
+            "Ладно, давай туда."
+          ],
+          "to": "circle"
+        },
+        {
+          "english": "Tell him that you think it's this way.",
+          "answers": [
+            "Я думаю, нам сюда.",
+            "Я думаю, что нам сюда.",
+            "Мне кажется, нам сюда.",
+            "Нет, нам сюда."
+          ],
+          "to": "argue"
+        }
+      ]
+    },
+    {
+      "id": "argue",
+      "text": [
+        "— Федя, кто здесь дед? — говорит он.",
+        "— Ты.",
+        "— Вот! А я знаю дорогу. Нам туда!"
+      ],
+      "english": [
+        "“Fedya, who's the grandpa here?” he says.",
+        "“You are.”",
+        "“There you go! And I know the way. It's that way!”"
+      ],
+      "choices": [
+        {
+          "english": "Agree to go that way.",
+          "answers": [
+            "Хорошо, давай туда.",
+            "Давай туда.",
+            "Ладно, давай туда."
+          ],
+          "to": "circle"
+        },
+        {
+          "english": "Tell him that you'll go this way, then.",
+          "answers": [
+            "Тогда я пойду сюда.",
+            "А я пойду сюда.",
+            "Я пойду сюда."
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "circle",
+      "text": [
+        "Я очень хочу домой, но мы всё ещё в лесу.",
+        "— Дед, опять этот гриб! Его нельзя есть. Я его уже видел!",
+        "— Да, мы были здесь, — говорит дед. — А теперь нам туда!",
+        "Но в лесу не только мы. Там ещё какой-то человек. Дед его тоже видел."
+      ],
+      "english": [
+        "I really want to go home, but we're still in the forest.",
+        "“Grandpa, this mushroom again! The one you can't eat. I've already seen it!”",
+        "“Yes, we were here,” says Grandpa. “And now it's that way!”",
+        "But we're not the only ones in the forest. There's some man over there too. Grandpa has seen him as well."
+      ],
+      "choices": [
+        {
+          "english": "Ask Grandpa if he knows the way.",
+          "answers": [
+            "Ты знаешь дорогу?",
+            "Дед, ты знаешь дорогу?",
+            "А ты знаешь дорогу?"
+          ],
+          "to": "honest"
+        },
+        {
+          "english": "Tell Grandpa that this man can help you.",
+          "answers": [
+            "Этот человек может нам помочь.",
+            "Он может нам помочь."
+          ],
+          "to": "man"
+        },
+        {
+          "english": "Agree to go that way.",
+          "answers": [
+            "Хорошо, давай туда.",
+            "Давай туда.",
+            "Ладно, давай туда."
+          ],
+          "to": "house"
+        }
+      ]
+    },
+    {
+      "id": "man",
+      "text": [
+        "— Не надо! — говорит дед. — Я знаю дорогу!",
+        "Но человек уже здесь.",
+        "— Вам помочь? — говорит он.",
+        "— Нет, спасибо, у нас всё хорошо! — говорит дед."
+      ],
+      "english": [
+        "“No need!” says Grandpa. “I know the way!”",
+        "But the man is already here.",
+        "“Do you need help?” he says.",
+        "“No, thank you, we're fine!” says Grandpa."
+      ],
+      "choices": [
+        {
+          "english": "Ask the man where the road is.",
+          "answers": [
+            "Где здесь дорога?",
+            "Вы знаете, где дорога?",
+            "А где дорога?"
+          ],
+          "to": "asked"
+        },
+        {
+          "english": "Tell the man that everything's fine, too.",
+          "answers": [
+            "Да, у нас всё хорошо.",
+            "Да, у нас всё в порядке.",
+            "Да, всё хорошо, спасибо."
+          ],
+          "to": "fine"
+        }
+      ]
+    },
+    {
+      "id": "asked",
+      "text": [
+        "— Дорога? Вот же она! — говорит человек.",
+        "И действительно, вот она, дорога!",
+        "— Ну вот! — говорит дед. — Я же говорил!",
+        "Скоро мы дома. А дома мама.",
+        "— Где вы были? — говорит она."
+      ],
+      "english": [
+        "“The road? It's right here!” says the man.",
+        "And sure enough, here it is, the road!",
+        "“There you go!” says Grandpa. “I told you!”",
+        "Soon we're home. And Mum is at home.",
+        "“Where have you been?” she says."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you needed a lot of mushrooms.",
+          "answers": [
+            "Нам нужно было много грибов.",
+            "Нам надо было много грибов."
+          ],
+          "to": "cover"
+        },
+        {
+          "english": "Tell her that a man told you where the road was.",
+          "answers": [
+            "Один человек сказал нам, где дорога.",
+            "Нам один человек сказал, где дорога."
+          ],
+          "to": "tell"
+        }
+      ]
+    },
+    {
+      "id": "cover",
+      "text": [
+        "— Да, грибов у вас много! — говорит мама.",
+        "Потом дед говорит мне:",
+        "— Спасибо, что ничего не сказал про дорогу. Ну что, завтра опять в лес?",
+        "— Давай! Но завтра я буду говорить, куда идти."
+      ],
+      "english": [
+        "“Yes, you do have a lot of mushrooms!” says Mum.",
+        "Later Grandpa says to me:",
+        "“Thanks for not saying anything about the road. So, back to the forest tomorrow?”",
+        "“Let's! But tomorrow I'll be the one saying which way to go.”"
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "— Человек? — говорит мама. — Дед, но ты всегда говорил: «Я знаю дорогу»!",
+        "— Я знаю дорогу! — говорит дед. — Но не всегда.",
+        "— Ладно, — говорит мама. — Но теперь в лес только со мной!"
+      ],
+      "english": [
+        "“A man?” says Mum. “But Grandpa, you always said, ‘I know the way’!”",
+        "“I do know the way!” says Grandpa. “But not always.”",
+        "“All right,” says Mum. “But from now on, you only go to the forest with me!”"
+      ]
+    },
+    {
+      "id": "fine",
+      "text": [
+        "— Ну, хорошо, — говорит человек.",
+        "Он уже не с нами, а там, в лесу.",
+        "— Спасибо, Федя, — говорит дед. — Ты ему ничего не сказал про дорогу."
+      ],
+      "english": [
+        "“Well, all right,” says the man.",
+        "He isn't with us any more, but over there, in the forest.",
+        "“Thank you, Fedya,” says Grandpa. “You didn't say anything to him about the road.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he knows the way.",
+          "answers": [
+            "Ты знаешь дорогу?",
+            "Дед, ты знаешь дорогу?",
+            "А ты знаешь дорогу?"
+          ],
+          "to": "honest"
+        },
+        {
+          "english": "Ask him which way to go now.",
+          "answers": [
+            "Куда теперь?",
+            "А теперь куда?",
+            "Куда нам теперь?",
+            "Куда нам теперь идти?"
+          ],
+          "to": "house"
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "text": [
+        "— Ну… Нет, Федя, — говорит дед. — Я не знаю, где дорога.",
+        "— А почему ты раньше не сказал?",
+        "— Раньше со мной в лесу всегда был мой отец. Он говорил мне, куда идти. Потом отец умер, и теперь дед — это я. Теперь я должен говорить, куда идти!"
+      ],
+      "english": [
+        "“Well… No, Fedya,” says Grandpa. “I don't know where the road is.”",
+        "“So why didn't you say so before?”",
+        "“My father always used to be with me in the forest. He told me which way to go. Then my father died, and now the grandpa is me. Now I'm the one who has to say which way to go!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him what his father used to say.",
+          "answers": [
+            "А что говорил твой отец?",
+            "Что говорил твой отец?",
+            "А что он говорил?",
+            "Что он говорил?"
+          ],
+          "to": "father"
+        },
+        {
+          "english": "Tell him that you can do it together.",
+          "answers": [
+            "Мы можем сделать это вместе.",
+            "Давай вместе."
+          ],
+          "to": "together"
+        }
+      ]
+    },
+    {
+      "id": "father",
+      "text": [
+        "— Он всегда говорил: «Где люди, там и дорога», — говорит дед.",
+        "А где здесь люди? Я знаю! В лесу был ещё человек. Он был там."
+      ],
+      "english": [
+        "“He always said, ‘Where there are people, there's a road,’” says Grandpa.",
+        "And where are there people here? I know! There was another man in the forest. He was over there."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that there was a man over there.",
+          "answers": [
+            "Там был человек.",
+            "Дед, там был человек.",
+            "Там был ещё человек.",
+            "Там был какой-то человек."
+          ],
+          "to": "car"
+        },
+        {
+          "english": "Tell him that it's that way.",
+          "answers": [
+            "Нам туда.",
+            "Нам туда!",
+            "Давай туда!",
+            "Я думаю, нам туда."
+          ],
+          "to": "car"
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "— Вместе? Хорошо! — говорит дед. — Куда нам теперь?",
+        "В лесу был ещё человек. Он был там. Может быть, там и дорога!"
+      ],
+      "english": [
+        "“Together? Good!” says Grandpa. “Which way now?”",
+        "There was another man in the forest. He was over there. Maybe the road is there too!"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that there was a man over there.",
+          "answers": [
+            "Там был человек.",
+            "Дед, там был человек.",
+            "Там был ещё человек.",
+            "Там был какой-то человек."
+          ],
+          "to": "car"
+        },
+        {
+          "english": "Tell him that it's that way.",
+          "answers": [
+            "Нам туда.",
+            "Нам туда!",
+            "Давай туда!",
+            "Я думаю, нам туда."
+          ],
+          "to": "car"
+        }
+      ]
+    },
+    {
+      "id": "car",
+      "text": [
+        "— Туда, где был человек? Хорошо! — говорит дед.",
+        "И вот она, дорога! Скоро мы дома, и мама тоже дома.",
+        "— Завтра мы с Федей опять в лес, — говорит ей дед. — Он говорит мне, куда идти, а я говорю ему, что можно есть."
+      ],
+      "english": [
+        "“Over to where the man was? All right!” says Grandpa.",
+        "And here it is, the road! Soon we're home, and Mum is home too.",
+        "“Tomorrow Fedya and I are off to the forest again,” Grandpa tells her. “He tells me which way to go, and I tell him what you can eat.”"
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "Вот она, дорога! Я уже дома, а дед ещё в лесу.",
+        "— Федя, а где дед? — говорит мама."
+      ],
+      "english": [
+        "Here it is, the road! I'm already home, but Grandpa is still in the forest.",
+        "“Fedya, where's Grandpa?” says Mum."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that he's still in the forest.",
+          "answers": [
+            "Он ещё в лесу.",
+            "Дед ещё в лесу.",
+            "Он всё ещё в лесу.",
+            "Он в лесу."
+          ],
+          "to": "mum"
+        },
+        {
+          "english": "Tell her that he'll be home soon.",
+          "answers": [
+            "Он скоро будет дома.",
+            "Дед скоро будет дома.",
+            "Скоро будет.",
+            "Он скоро будет."
+          ],
+          "to": "soon"
+        }
+      ]
+    },
+    {
+      "id": "soon",
+      "text": [
+        "— Ну, хорошо, — говорит мама.",
+        "Но деда всё нет и нет."
+      ],
+      "english": [
+        "“Well, all right,” says Mum.",
+        "But there's still no sign of Grandpa."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that he's alone in the forest.",
+          "answers": [
+            "Он один в лесу.",
+            "Он там один.",
+            "Дед один в лесу.",
+            "Он в лесу один."
+          ],
+          "to": "mum"
+        },
+        {
+          "english": "Tell her that you'll go and help him.",
+          "answers": [
+            "Я пойду помогу ему.",
+            "Я пойду ему помогу.",
+            "Тогда я пойду помогу ему."
+          ],
+          "to": "find"
+        }
+      ]
+    },
+    {
+      "id": "mum",
+      "text": [
+        "— Дед в лесу один? — говорит мама. — Ему надо помочь!"
+      ],
+      "english": [
+        "“Grandpa's in the forest alone?” says Mum. “He needs help!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'll go and help him.",
+          "answers": [
+            "Я пойду помогу ему.",
+            "Я пойду ему помогу.",
+            "Тогда я пойду помогу ему."
+          ],
+          "to": "find"
+        },
+        {
+          "english": "Tell her that you know where he is.",
+          "answers": [
+            "Я знаю, где он.",
+            "Мама, я знаю, где дед.",
+            "Я знаю, где дед."
+          ],
+          "to": "find"
+        }
+      ]
+    },
+    {
+      "id": "find",
+      "text": [
+        "Я опять в лесу. Вот опять этот гриб. А вот и дед!",
+        "— Дед, почему ты ещё здесь? Давай я тебе помогу!",
+        "— Здесь хорошо, — говорит дед. — И грибов много. А ты уже был дома?",
+        "— Да. Я знаю дорогу.",
+        "— Вот и хорошо! — говорит дед. — Тогда я с тобой."
+      ],
+      "english": [
+        "I'm in the forest again. Here's that mushroom again. And here's Grandpa!",
+        "“Grandpa, why are you still here? Let me help you!”",
+        "“It's nice here,” says Grandpa. “And there are lots of mushrooms. Have you been home already?”",
+        "“Yes. I know the way.”",
+        "“That's good!” says Grandpa. “Then I'm coming with you.”"
+      ]
+    },
+    {
+      "id": "house",
+      "text": [
+        "— Туда! — говорит дед. — Ещё немного, и мы дома!",
+        "Это уже не лес, а дом. Но это не наш дом!",
+        "— Привет, Нюра! — говорит дед.",
+        "— Привет! Опять ты? — говорит она. — А кто это с тобой?",
+        "— Это Федя, — говорит дед.",
+        "— Федя, твой дед у меня каждый день! — говорит Нюра. — Сначала он в лесу, а потом здесь."
+      ],
+      "english": [
+        "“That way!” says Grandpa. “A little further and we're home!”",
+        "This isn't forest any more, it's a house. But it isn't our house!",
+        "“Hi, Nyura!” says Grandpa.",
+        "“Hi! You again?” she says. “And who's this with you?”",
+        "“This is Fedya,” says Grandpa.",
+        "“Fedya, your grandpa's at my place every day!” says Nyura. “First he's in the forest, and then he's here.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Nyura where the road is.",
+          "answers": [
+            "А где дорога?",
+            "Где здесь дорога?",
+            "Вы знаете, где дорога?"
+          ],
+          "to": "nroad"
+        },
+        {
+          "english": "Ask Grandpa why he's here every day.",
+          "answers": [
+            "Почему ты здесь каждый день?",
+            "Дед, почему ты здесь каждый день?",
+            "А почему ты здесь каждый день?"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "— Потому что я знаю дорогу только сюда, — говорит дед.",
+        "— А где дорога домой, я говорю ему каждый день, — говорит Нюра. — Вы хотите кофе?"
+      ],
+      "english": [
+        "“Because this is the only place I know the way to,” says Grandpa.",
+        "“And I tell him every day where the road home is,” says Nyura. “Do you two want coffee?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, please.",
+          "answers": [
+            "Да, пожалуйста.",
+            "Да, кофе, пожалуйста.",
+            "Да, спасибо!"
+          ],
+          "to": "coffee"
+        },
+        {
+          "english": "Tell her thanks, but you have to go home.",
+          "answers": [
+            "Спасибо, но нам надо домой.",
+            "Нет, спасибо, нам надо домой."
+          ],
+          "to": "coffee"
+        }
+      ]
+    },
+    {
+      "id": "nroad",
+      "text": [
+        "— Дорога? — говорит Нюра. — Я говорю это деду каждый день! Но сначала… Вы хотите кофе?"
+      ],
+      "english": [
+        "“The road?” says Nyura. “I tell Grandpa that every day! But first… Do you two want coffee?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, please.",
+          "answers": [
+            "Да, пожалуйста.",
+            "Да, кофе, пожалуйста.",
+            "Да, спасибо!"
+          ],
+          "to": "coffee"
+        },
+        {
+          "english": "Tell her thanks, but you have to go home.",
+          "answers": [
+            "Спасибо, но нам надо домой.",
+            "Нет, спасибо, нам надо домой."
+          ],
+          "to": "coffee"
+        }
+      ]
+    },
+    {
+      "id": "coffee",
+      "text": [
+        "— Сначала кофе! — говорит дед. — А потом домой.",
+        "И вот у нас кофе, а у Нюры — немного грибов.",
+        "Потом Нюра говорит:",
+        "— Дорога там.",
+        "— Я знаю, — говорит дед. — До завтра, Нюра!"
+      ],
+      "english": [
+        "“Coffee first!” says Grandpa. “And then home.”",
+        "And so we have coffee, and Nyura has a few mushrooms.",
+        "Then Nyura says:",
+        "“The road's over there.”",
+        "“I know,” says Grandpa. “See you tomorrow, Nyura!”"
+      ]
+    }
+  ]
+}

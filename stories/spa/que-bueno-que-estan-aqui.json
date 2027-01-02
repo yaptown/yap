@@ -1,0 +1,469 @@
+{
+  "language": "spa",
+  "grams": 750,
+  "choice_grams": 750,
+  "title": "¡Qué bueno que están aquí!",
+  "title_english": "I'm So Glad You're Here!",
+  "genre": "crime comedy",
+  "names": [
+    "Beto"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "ladrones"
+      ],
+      "english": "thieves"
+    },
+    {
+      "forms": [
+        "pollo"
+      ],
+      "english": "chicken"
+    },
+    {
+      "forms": [
+        "cumpleaños"
+      ],
+      "english": "birthday"
+    },
+    {
+      "forms": [
+        "dice",
+        "digo"
+      ],
+      "english": "says"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Mi amigo Beto y yo somos ladrones. Ahora estamos en la casa de una señora, y ella no está.",
+        "—Beto, ¿dónde está el dinero?",
+        "—No lo sé. ¡Pero mira, hay pollo!",
+        "—No estamos aquí para comer.",
+        "Entonces hay alguien en la puerta. ¡Es la señora de la casa! Nos mira, y parece muy feliz.",
+        "—¡Qué bueno que están aquí! Mi hermano me dijo: «Hoy voy a estar contigo, con dos amigos». Son ustedes, ¿verdad?"
+      ],
+      "english": [
+        "My friend Beto and I are thieves. Right now we're in a lady's house, and she isn't home.",
+        "“Beto, where's the money?”",
+        "“I don't know. But look, there's chicken!”",
+        "“We're not here to eat.”",
+        "Then there's someone at the door. It's the lady of the house. She looks at us, and she seems very happy.",
+        "“I'm so glad you're here! My brother told me, ‘Today I'm going to be with you, with two friends.’ That's you, right?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, you're her brother's friends.",
+          "answers": [
+            "Sí, somos amigos de su hermano.",
+            "Sí, señora, somos los amigos de su hermano."
+          ],
+          "to": "yes"
+        },
+        {
+          "english": "Tell her the truth: you're thieves.",
+          "answers": [
+            "No, somos ladrones.",
+            "No, señora, somos ladrones."
+          ],
+          "to": "thieves"
+        },
+        {
+          "english": "Say that you have to go.",
+          "answers": [
+            "Nos tenemos que ir.",
+            "Tenemos que ir a casa."
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "yes",
+      "text": [
+        "—¡Muy bien! Hoy es mi cumpleaños, y quiero comer con todos ustedes. Pero mi hermano todavía no está aquí.",
+        "—Hay pollo para todos. ¿Vamos a comer?",
+        "Beto me mira. Quiere el pollo."
+      ],
+      "english": [
+        "“Very good! Today is my birthday, and I want to eat with all of you. But my brother isn't here yet.”",
+        "“There's chicken for everyone. Shall we eat?”",
+        "Beto looks at me. He wants the chicken."
+      ],
+      "choices": [
+        {
+          "english": "Wish her a happy birthday.",
+          "answers": [
+            "¡Feliz cumpleaños!",
+            "¡Feliz cumpleaños, señora!"
+          ],
+          "to": "table"
+        },
+        {
+          "english": "Say that you have to go.",
+          "answers": [
+            "Nos tenemos que ir.",
+            "Tenemos que ir a casa."
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "—¿Tan pronto? ¡No, por favor! Es mi cumpleaños, y mi hermano todavía no está aquí. Quiero comer con alguien.",
+        "—Hay pollo —me dice Beto."
+      ],
+      "english": [
+        "“So soon? No, please! It's my birthday, and my brother isn't here yet. I want to eat with somebody.”",
+        "“There's chicken,” Beto tells me."
+      ],
+      "choices": [
+        {
+          "english": "Say all right, let's eat.",
+          "answers": [
+            "De acuerdo, vamos a comer.",
+            "Está bien, vamos a comer."
+          ],
+          "to": "table"
+        },
+        {
+          "english": "Say you're sorry, but you're leaving.",
+          "answers": [
+            "Lo siento, pero nos vamos.",
+            "Lo siento, señora, nos vamos."
+          ],
+          "to": "end_leave"
+        }
+      ]
+    },
+    {
+      "id": "thieves",
+      "text": [
+        "—¿Ladrones? Entonces, ¿no son los amigos de mi hermano?",
+        "—No, señora. Estamos aquí por el dinero.",
+        "—Pues el dinero no es para ustedes. Pero hoy es mi cumpleaños. Mi hermano todavía no está aquí, y quiero comer con alguien. Hay pollo. ¿Por qué no vamos a comer los tres?",
+        "La gente nunca nos habla así."
+      ],
+      "english": [
+        "“Thieves? So you're not my brother's friends?”",
+        "“No, ma'am. We're here for the money.”",
+        "“Well, the money isn't for you. But today is my birthday. My brother isn't here yet, and I want to eat with somebody. There's chicken. Why don't the three of us eat?”",
+        "People never talk to us like this."
+      ],
+      "choices": [
+        {
+          "english": "Say all right, let's eat.",
+          "answers": [
+            "De acuerdo, vamos a comer.",
+            "Está bien, vamos a comer."
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Say you're sorry, but you're leaving.",
+          "answers": [
+            "Lo siento, pero nos vamos.",
+            "Lo siento, señora, nos vamos."
+          ],
+          "to": "end_leave"
+        }
+      ]
+    },
+    {
+      "id": "table",
+      "text": [
+        "Ahora hay pollo para los tres. Está muy bueno, y la señora habla mucho de su hermano.",
+        "—Mi hermano quiere vivir en la ciudad, y para eso necesita dinero. ¿Ven el libro que está ahí? Todo mi dinero está en el libro. Es para él.",
+        "Luego la señora tiene que ir a buscar agua. Ahora no está con nosotros.",
+        "—Es mucho dinero —me dice Beto—. ¿Qué vamos a hacer?"
+      ],
+      "english": [
+        "Now there's chicken for the three of us. It's very good, and the lady talks a lot about her brother.",
+        "“My brother wants to live in the city, and he needs money for that. Do you see the book over there? All my money is in the book. It's for him.”",
+        "Then the lady has to go and get water. Now she isn't with us.",
+        "“It's a lot of money,” Beto tells me. “What are we going to do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Beto you're leaving with the money.",
+          "answers": [
+            "Nos vamos con el dinero.",
+            "Vamos a casa con el dinero."
+          ],
+          "to": "run"
+        },
+        {
+          "english": "Tell Beto no: the money is for her brother.",
+          "answers": [
+            "No, el dinero es para su hermano.",
+            "No, Beto, es para su hermano."
+          ],
+          "to": "honest"
+        },
+        {
+          "english": "Tell Beto you want to tell the lady the truth.",
+          "answers": [
+            "Quiero decir la verdad.",
+            "Vamos a decir la verdad."
+          ],
+          "to": "confess"
+        }
+      ]
+    },
+    {
+      "id": "confess",
+      "text": [
+        "La señora ya está aquí otra vez, con el agua.",
+        "—Señora —le digo—, no somos los amigos de su hermano. Somos ladrones. Lo siento mucho.",
+        "Ella mira el libro. Todo el dinero todavía está ahí.",
+        "—Bueno —me dice—. Gracias por decir la verdad. Todavía hay pollo."
+      ],
+      "english": [
+        "The lady is back with the water.",
+        "“Ma'am,” I tell her, “we're not your brother's friends. We're thieves. I'm very sorry.”",
+        "She looks at the book. All the money is still there.",
+        "“Well,” she tells me. “Thank you for telling the truth. There's still chicken.”"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, you'll eat some more.",
+          "answers": [
+            "De acuerdo, vamos a comer más.",
+            "Está bien, vamos a comer más."
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Say you're sorry, but you're leaving.",
+          "answers": [
+            "Lo siento, pero nos vamos.",
+            "Lo siento, señora, nos vamos."
+          ],
+          "to": "end_leave"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "—¿Y por qué son ladrones? —me dice la señora.",
+        "—Porque no tenemos trabajo.",
+        "—Pues aquí hay trabajo para los dos. Es mucho para mí, y no puedo hacerlo todo. Pero no quiero ladrones en casa. ¿De acuerdo?",
+        "Beto me mira. Él sí quiere."
+      ],
+      "english": [
+        "“And why are you thieves?” the lady says to me.",
+        "“Because we don't have work.”",
+        "“Well, there's work here for you both. It's a lot for me, and I can't do it all. But I don't want thieves in the house. All right?”",
+        "Beto looks at me. He wants to."
+      ],
+      "choices": [
+        {
+          "english": "Say yes, you want the job.",
+          "answers": [
+            "Sí, quiero el trabajo.",
+            "Sí, señora, quiero trabajar aquí."
+          ],
+          "to": "end_job"
+        },
+        {
+          "english": "Say you're sorry, but you're leaving.",
+          "answers": [
+            "Lo siento, pero nos vamos.",
+            "Lo siento, señora, nos vamos."
+          ],
+          "to": "end_leave"
+        }
+      ]
+    },
+    {
+      "id": "run",
+      "text": [
+        "Tengo el libro en la mano. Pero en la puerta hay un señor con dos amigos. Es el hermano de la señora.",
+        "—Hola. ¿Son amigos de mi hermana? ¿Y por qué tienen el libro del dinero?"
+      ],
+      "english": [
+        "I have the book in my hand. But there's a man at the door with two friends. It's the lady's brother.",
+        "“Hello. Are you friends of my sister's? And why do you have the book with the money?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Beto to hurry: let's go.",
+          "answers": [
+            "¡Vamos, Beto, rápido!",
+            "¡Rápido, Beto, vamos!"
+          ],
+          "to": "end_run"
+        },
+        {
+          "english": "Tell him the money is for him.",
+          "answers": [
+            "El dinero es para usted.",
+            "Es dinero para usted."
+          ],
+          "to": "end_party"
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "text": [
+        "—De acuerdo —me dice Beto—. Hoy no somos ladrones.",
+        "La señora ya está aquí otra vez, con el agua. Un momento después, su hermano está en la puerta con dos amigos.",
+        "—¡Feliz cumpleaños! Mira, mis amigos también están aquí.",
+        "—¿Cómo? ¡Pero si tus amigos ya están aquí!",
+        "—No, ellos dos no son mis amigos.",
+        "Ahora todo el mundo nos mira a Beto y a mí."
+      ],
+      "english": [
+        "“All right,” Beto tells me. “Today we're not thieves.”",
+        "The lady is back with the water. A moment later, her brother is at the door with two friends.",
+        "“Happy birthday! Look, my friends are here too.”",
+        "“What? But your friends are already here!”",
+        "“No, those two aren't my friends.”",
+        "Now everybody is looking at Beto and me."
+      ],
+      "choices": [
+        {
+          "english": "Tell the truth: you're thieves.",
+          "answers": [
+            "Somos ladrones.",
+            "La verdad es que somos ladrones."
+          ],
+          "to": "end_truth"
+        },
+        {
+          "english": "Tell him you're his sister's friends.",
+          "answers": [
+            "Somos amigos de la señora.",
+            "Somos amigos de ella."
+          ],
+          "to": "end_friends"
+        }
+      ]
+    },
+    {
+      "id": "end_leave",
+      "text": [
+        "Ya estamos afuera, sin el dinero.",
+        "—La señora quería estar con nosotros —me dice Beto—. Y es su cumpleaños.",
+        "—Lo sé.",
+        "Por la mañana, Beto tiene un pollo.",
+        "—¿Es para ti?",
+        "—No. Es para la señora.",
+        "Y aquí estamos otra vez, en la puerta de la casa. Pero ahora no estamos aquí por el dinero.",
+        "—Ya sé que no son los amigos de mi hermano —me dice la señora—. ¡Pero qué bueno que están aquí!"
+      ],
+      "english": [
+        "We're outside now, without the money.",
+        "“The lady wanted to be with us,” Beto tells me. “And it's her birthday.”",
+        "“I know.”",
+        "In the morning, Beto has a chicken.",
+        "“Is it for you?”",
+        "“No. It's for the lady.”",
+        "And here we are again, at the door of the house. But now we're not here for the money.",
+        "“I know that you're not my brother's friends,” the lady tells me. “But I'm so glad you're here!”"
+      ]
+    },
+    {
+      "id": "end_run",
+      "text": [
+        "El hermano no puede hacer nada, porque todo es muy rápido. Un momento después ya estamos en mi casa, y tenemos el dinero.",
+        "—Era su cumpleaños —me dice Beto.",
+        "—Lo sé.",
+        "—Y era todo el dinero que tenía.",
+        "—Lo sé, Beto.",
+        "Tenemos mucho dinero, pero no me siento bien. Y Beto no quiere comer nada."
+      ],
+      "english": [
+        "The brother can't do anything, because it's all very quick. A moment later we're at my house, and we have the money.",
+        "“It was her birthday,” Beto tells me.",
+        "“I know.”",
+        "“And it was all the money she had.”",
+        "“I know, Beto.”",
+        "We have a lot of money, but I don't feel good. And Beto doesn't want to eat anything."
+      ]
+    },
+    {
+      "id": "end_party",
+      "text": [
+        "—¿Para mí?",
+        "—Sí, para vivir en la ciudad. Ella me lo dijo.",
+        "Ahora él tiene el libro. Y la señora también está en la puerta, con el agua.",
+        "—¡Ya estás aquí! ¡Y con dos amigos más! ¡Qué bien!",
+        "Para él, somos amigos de la señora. Para ella, somos amigos de su hermano. Yo no le dije a nadie que somos ladrones.",
+        "No tenemos el dinero, pero hay pollo para todos."
+      ],
+      "english": [
+        "“For me?”",
+        "“Yes, to live in the city. She told me so.”",
+        "Now he has the book. And the lady is at the door too, with the water.",
+        "“You're here! And with two more friends! How nice!”",
+        "As far as he knows, we're the lady's friends. As far as she knows, we're her brother's friends. I didn't tell anybody that we're thieves.",
+        "We don't have the money, but there's chicken for everyone."
+      ]
+    },
+    {
+      "id": "end_truth",
+      "text": [
+        "—¿Ladrones? —La señora mira el libro. Todo el dinero todavía está ahí—. ¿Y por qué no lo tienen ustedes?",
+        "—Porque es para su hermano. Y porque hoy es su cumpleaños, señora.",
+        "—Gracias. Entonces, hoy son mis amigos. ¡Y todavía hay pollo!",
+        "No hay mucho pollo para todos, pero la señora está muy feliz."
+      ],
+      "english": [
+        "“Thieves?” The lady looks at the book. All the money is still there. “And why don't you have it?”",
+        "“Because it's for your brother. And because today is your birthday, ma'am.”",
+        "“Thank you. Then today you're my friends. And there's still chicken!”",
+        "There isn't much chicken for all of us, but the lady is very happy."
+      ]
+    },
+    {
+      "id": "end_friends",
+      "text": [
+        "La señora me mira.",
+        "—Es verdad. Ahora son mis amigos.",
+        "Después de comer todos juntos, en la puerta, ella habla con Beto y conmigo.",
+        "—No sé por qué están en mi casa. Pero es mi cumpleaños, y quería comer con alguien. Gracias.",
+        "—Gracias a usted, señora.",
+        "—Mañana también hay pollo.",
+        "—¡Hasta mañana! —le digo."
+      ],
+      "english": [
+        "The lady looks at me.",
+        "“It's true. Now they're my friends.”",
+        "After we all eat together, at the door, she talks to Beto and me.",
+        "“I don't know why you're in my house. But it's my birthday, and I wanted to eat with somebody. Thank you.”",
+        "“Thank you, ma'am.”",
+        "“There's chicken tomorrow too.”",
+        "“See you tomorrow!” I tell her."
+      ]
+    },
+    {
+      "id": "end_job",
+      "text": [
+        "—¡Muy bien! Mañana, a trabajar. Pero hoy, a comer.",
+        "Un momento después, su hermano está en la puerta con dos amigos.",
+        "—¡Feliz cumpleaños! ¿Y ellos dos?",
+        "—Antes eran ladrones. Pero ahora su trabajo está aquí, conmigo.",
+        "—¿Ladrones? ¿En la casa de mi hermana?",
+        "—Ya no, señor.",
+        "Ahora Beto y yo tenemos un trabajo de verdad. Y la señora siempre tiene pollo para nosotros."
+      ],
+      "english": [
+        "“Very good! Tomorrow, to work. But today, to eat.”",
+        "A moment later, her brother is at the door with two friends.",
+        "“Happy birthday! And those two?”",
+        "“They used to be thieves. But now their job is here, with me.”",
+        "“Thieves? In my sister's house?”",
+        "“Not anymore, sir.”",
+        "Now Beto and I have a real job. And the lady always has chicken for us."
+      ]
+    }
+  ]
+}

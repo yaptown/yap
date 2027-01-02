@@ -1,0 +1,474 @@
+{
+  "language": "rus",
+  "grams": 5000,
+  "choice_grams": 2500,
+  "title": "Деревня и вода",
+  "title_english": "The Village and the Water",
+  "genre": "social drama",
+  "names": [
+    "Галина",
+    "Галине",
+    "Галиной",
+    "Мирон"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "плотина",
+        "плотину"
+      ],
+      "english": "dam"
+    },
+    {
+      "forms": [
+        "деревня",
+        "деревни"
+      ],
+      "english": "village"
+    },
+    {
+      "forms": [
+        "построить",
+        "построил",
+        "построили"
+      ],
+      "english": "to build"
+    },
+    {
+      "forms": [
+        "перевезти",
+        "перевёз"
+      ],
+      "english": "to move (to a new place)"
+    },
+    {
+      "forms": [
+        "разобрать"
+      ],
+      "english": "to take apart"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Здесь хотят построить плотину. Тогда вместо деревни тут будет вода, но каждый сможет получить новую квартиру в городе. Если деревня скажет «нет», плотина будет в другом месте.",
+        "Сегодня в школе каждый человек в деревне должен был сказать «да» или «нет». Я водитель, у меня автобус. Я работал весь день и вернулся только сейчас. Меня уже ждёт директор школы.",
+        "— Тридцать человек за плотину и тридцать против, — говорит он. — Решать тебе. Вечером все опять будут в школе, чтобы услышать твой ответ.",
+        "Моя жена Галина за плотину. Зимой она была очень больна. Врач приехал из города только через три часа, и она чуть не умерла. Теперь она хочет жить в городе.",
+        "А мой отец Мирон против. Он сам построил свой дом и хочет в нём остаться."
+      ],
+      "english": [
+        "They want to build a dam here. Then there'll be water here instead of the village, but everyone will be able to get a new flat in the city. If the village says no, the dam will be somewhere else.",
+        "Today at the school everyone in the village had to say yes or no. I'm a driver; I have a bus. I've been working all day and I've only just got back. The head of the school is already waiting for me.",
+        "“Thirty people are for the dam and thirty are against it,” he says. “It's up to you. This evening everyone will be at the school again to hear your answer.”",
+        "My wife Galina is for the dam. In the winter she was very ill. The doctor only got here from the city three hours later, and she nearly died. Now she wants to live in the city.",
+        "But my father Miron is against it. He built his house himself and wants to stay in it."
+      ],
+      "choices": [
+        {
+          "english": "Go and talk to your wife first.",
+          "answers": [
+            "Мне надо поговорить с Галиной.",
+            "Я иду к Галине.",
+            "Где моя жена?"
+          ],
+          "to": "galina"
+        },
+        {
+          "english": "Go and see your father first.",
+          "answers": [
+            "Мне надо увидеть отца.",
+            "Я хочу увидеть отца.",
+            "Где мой отец?"
+          ],
+          "to": "miron"
+        }
+      ]
+    },
+    {
+      "id": "galina",
+      "text": [
+        "Галина уже дома и готовит ужин. На столе лежит фотография: это наша новая квартира в городе.",
+        "— Смотри, какая хорошая квартира, — говорит она. — И врач совсем рядом.",
+        "— А мой отец? Он не хочет жить в городе.",
+        "— Я знаю, и мне его очень жаль. Но зимой мне здесь страшно. А если мне опять станет плохо?"
+      ],
+      "english": [
+        "Galina is already home, making dinner. There's a photo lying on the table: it's our new flat in the city.",
+        "“Look what a good flat it is,” she says. “And the doctor's very close.”",
+        "“And my father? He doesn't want to live in the city.”",
+        "“I know, and I'm very sorry for him. But I'm scared here in the winter. What if I get ill again?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her if she wants to leave without you.",
+          "answers": [
+            "Ты хочешь уехать без меня?",
+            "Ты хочешь уехать одна?"
+          ],
+          "to": "leave"
+        },
+        {
+          "english": "Suggest that your father eats with you both.",
+          "answers": [
+            "Отец может поесть с нами.",
+            "Отец тоже может поесть с нами."
+          ],
+          "to": "table"
+        }
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "— Да, — говорит Галина. — Если деревня останется, я буду жить в городе одна. Я люблю тебя, но здесь я больше не могу.",
+        "— А если будет плотина?",
+        "— Тогда мы будем жить там вместе. И твой отец тоже. В квартире есть комната и для него."
+      ],
+      "english": [
+        "“Yes,” says Galina. “If the village stays, I'll live in the city on my own. I love you, but I can't stand it here any more.”",
+        "“And if there's a dam?”",
+        "“Then we'll live there together. And your father too. There's a room for him in the flat as well.”"
+      ],
+      "choices": [
+        {
+          "english": "Promise her that you'll say yes to the dam.",
+          "answers": [
+            "Хорошо, я скажу «да».",
+            "Я скажу «да»."
+          ],
+          "to": "road"
+        },
+        {
+          "english": "Tell her that you have to see your father first.",
+          "answers": [
+            "Мне надо увидеть отца.",
+            "Я хочу увидеть отца."
+          ],
+          "to": "miron"
+        }
+      ]
+    },
+    {
+      "id": "table",
+      "text": [
+        "И вот отец уже сидит у нас на кухне. Галина говорит ему, как ей было страшно зимой. Она хочет жить в городе, даже если деревня останется.",
+        "— Я всё понимаю, — говорит он. — Вам надо жить в городе. А я останусь в деревне, у себя дома.",
+        "— Папа, если будет плотина, здесь будет только вода!",
+        "— Дом можно перевезти. Мой отец перевёз свой дом. Это просто дерево. Можно всё разобрать, положить в грузовик, а потом поставить на новое место.",
+        "— А если перевезти все дома? — говорит Галина. — Наверх, туда, где большая дорога? Туда врач сможет приехать быстро!",
+        "— Хорошая идея, — говорит отец. — Но на это нужны деньги, а у нас их нет. В школе сейчас сидит начальник из города. Это он хочет построить плотину. Тебе надо поговорить с ним."
+      ],
+      "english": [
+        "Now my father is sitting in our kitchen. Galina tells him how scared she was in the winter. She wants to live in the city even if the village stays.",
+        "“I understand all that,” he says. “You two should live in the city. And I'll stay in the village, in my own home.”",
+        "“Dad, if there's a dam, there'll only be water here!”",
+        "“A house can be moved. My father moved his house. It's just wood. You can take it all apart, put it in a truck, and then put it up in a new place.”",
+        "“And what if we moved all the houses?” says Galina. “Up there, where the main road is? A doctor could get there quickly!”",
+        "“Good idea,” says my father. “But that takes money, and we have none. The official from the city is at the school right now. He's the one who wants to build the dam. You need to talk to him.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you'll talk to the official.",
+          "answers": [
+            "Хорошо, я пойду к нему.",
+            "Я хочу поговорить с ним.",
+            "Мне надо поговорить с ним."
+          ],
+          "to": "boss"
+        },
+        {
+          "english": "Say that it's too difficult, and that you're going to go and decide now.",
+          "answers": [
+            "Это слишком трудно. Я иду в школу.",
+            "Это очень трудно. Я иду в школу."
+          ],
+          "to": "school"
+        }
+      ]
+    },
+    {
+      "id": "miron",
+      "text": [
+        "Отец сидит в саду и смотрит на свой дом.",
+        "— Папа, Галина боится жить здесь зимой, — говорю я. — Она хочет жить в городе, даже если деревня останется.",
+        "— Я знаю. Когда она была больна, я тоже ждал врача. Вам надо жить в городе. А я останусь в деревне, у себя дома.",
+        "— Но если будет плотина, здесь будет только вода!",
+        "— Дом можно перевезти. Мой отец перевёз свой дом. Это просто дерево. Можно всё разобрать, положить в грузовик, а потом поставить на новое место."
+      ],
+      "english": [
+        "My father is sitting in the garden, looking at his house.",
+        "“Dad, Galina's afraid of living here in the winter,” I say. “She wants to live in the city even if the village stays.”",
+        "“I know. When she was ill, I was waiting for the doctor too. You two should live in the city. And I'll stay in the village, in my own home.”",
+        "“But if there's a dam, there'll only be water here!”",
+        "“A house can be moved. My father moved his house. It's just wood. You can take it all apart, put it in a truck, and then put it up in a new place.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if all the houses can be moved.",
+          "answers": [
+            "А можно перевезти все дома?",
+            "Можно перевезти все дома?"
+          ],
+          "to": "move"
+        },
+        {
+          "english": "Say that it's too difficult, and that you're going to go and decide now.",
+          "answers": [
+            "Это слишком трудно. Я иду в школу.",
+            "Это очень трудно. Я иду в школу."
+          ],
+          "to": "school"
+        }
+      ]
+    },
+    {
+      "id": "move",
+      "text": [
+        "— Все дома? — говорит отец. — А куда?",
+        "— Наверх, туда, где большая дорога. Там не будет воды, и врач сможет приехать быстро.",
+        "— Хорошая идея! Но на это нужны деньги, а у нас их нет. В школе сейчас сидит начальник из города. Это он хочет построить плотину. Тебе надо поговорить с ним."
+      ],
+      "english": [
+        "“All the houses?” says my father. “But where to?”",
+        "“Up there, where the main road is. There won't be any water there, and a doctor could get there quickly.”",
+        "“Good idea! But that takes money, and we have none. The official from the city is at the school right now. He's the one who wants to build the dam. You need to talk to him.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you'll talk to the official.",
+          "answers": [
+            "Хорошо, я пойду к нему.",
+            "Я хочу поговорить с ним.",
+            "Мне надо поговорить с ним."
+          ],
+          "to": "boss"
+        },
+        {
+          "english": "Say that there's no time, and that you're going to go and decide now.",
+          "answers": [
+            "У нас нет времени. Я иду в школу.",
+            "Нет времени, я иду в школу."
+          ],
+          "to": "school"
+        }
+      ]
+    },
+    {
+      "id": "boss",
+      "text": [
+        "Начальник из города сидит один и пьёт чай. Я говорю ему, что мы хотим перевезти все дома наверх, туда, где большая дорога.",
+        "— Интересно, — говорит он. — Но я один не могу это решить. Сегодня скажите «да», а завтра я позвоню в город.",
+        "— А если город скажет «нет»?",
+        "— Тогда вы будете жить в городе. Это тоже неплохо!"
+      ],
+      "english": [
+        "The official from the city is sitting alone, drinking tea. I tell him that we want to move all the houses up to where the main road is.",
+        "“Interesting,” he says. “But I can't decide that on my own. Say yes today, and tomorrow I'll phone the city.”",
+        "“And if the city says no?”",
+        "“Then you'll live in the city. That's not bad either!”"
+      ],
+      "choices": [
+        {
+          "english": "Agree to say yes to the dam.",
+          "answers": [
+            "Хорошо, я скажу «да».",
+            "Я скажу «да»."
+          ],
+          "to": "refused"
+        },
+        {
+          "english": "Tell him to phone the city right now.",
+          "answers": [
+            "Вы должны позвонить сейчас.",
+            "Вам надо позвонить прямо сейчас.",
+            "Надо позвонить сейчас."
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Say no: you're against the dam.",
+          "answers": [
+            "Нет, я против.",
+            "Я против.",
+            "Нет, тогда я против."
+          ],
+          "to": "protiv"
+        }
+      ]
+    },
+    {
+      "id": "school",
+      "text": [
+        "Вечером вся деревня опять в школе. Галина сидит с друзьями, а отец один.",
+        "— Тридцать за и тридцать против, — говорит директор. — Что скажешь ты?"
+      ],
+      "english": [
+        "In the evening the whole village is at the school again. Galina is sitting with friends, and my father is on his own.",
+        "“Thirty for and thirty against,” says the head of the school. “What do you say?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're for the dam.",
+          "answers": [
+            "Я за плотину.",
+            "Я за.",
+            "Я говорю «да»."
+          ],
+          "to": "za"
+        },
+        {
+          "english": "Say that you're against the dam.",
+          "answers": [
+            "Я против.",
+            "Я говорю «нет»."
+          ],
+          "to": "protiv"
+        }
+      ]
+    },
+    {
+      "id": "road",
+      "text": [
+        "По дороге в школу я встретил отца.",
+        "— Папа, я скажу «да», — говорю я. — Галина не может здесь жить.",
+        "— Я понимаю. Но я в городе жить не хочу. Мой отец перевёз свой дом на новое место, и я тоже хочу перевезти свой дом. Наверх, туда, где большая дорога. Но я не могу сделать это один. Мне нужна помощь."
+      ],
+      "english": [
+        "On the way to the school I met my father.",
+        "“Dad, I'm going to say yes,” I say. “Galina can't live here.”",
+        "“I understand. But I don't want to live in the city. My father moved his house to a new place, and I want to move mine too. Up there, where the main road is. But I can't do it alone. I need help.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you want to help him.",
+          "answers": [
+            "Конечно, папа.",
+            "Да, я хочу помочь тебе.",
+            "Да, я готов помочь тебе."
+          ],
+          "to": "onehouse"
+        },
+        {
+          "english": "Tell him no, he has to live with you in the city.",
+          "answers": [
+            "Нет, ты должен жить с нами.",
+            "Нет, ты будешь жить с нами."
+          ],
+          "to": "za"
+        }
+      ]
+    },
+    {
+      "id": "refused",
+      "text": [
+        "Я говорю «да». Через три дня начальник звонит мне.",
+        "— К сожалению, город сказал «нет», — говорит он. — Денег на это не будет. Но у вас будет новая квартира!",
+        "Я сразу иду к отцу.",
+        "— Я в городе жить не хочу, — говорит он. — Тогда я хочу перевезти хотя бы свой дом. Наверх, туда, где большая дорога. Но я не могу сделать это один. Мне нужна помощь."
+      ],
+      "english": [
+        "I say yes. Three days later the official phones me.",
+        "“Unfortunately the city said no,” he says. “There won’t be any money for that. But you'll have a new flat!”",
+        "I go straight to my father.",
+        "“I don't want to live in the city,” he says. “Then I want to move at least my own house. Up there, where the main road is. But I can't do it alone. I need help.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you want to help him.",
+          "answers": [
+            "Конечно, папа.",
+            "Да, я хочу помочь тебе.",
+            "Да, я готов помочь тебе."
+          ],
+          "to": "onehouse"
+        },
+        {
+          "english": "Tell him no, he has to live with you in the city.",
+          "answers": [
+            "Нет, ты должен жить с нами.",
+            "Нет, ты будешь жить с нами."
+          ],
+          "to": "za"
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "— Сейчас? Уже поздно! — говорит начальник.",
+        "— Без меня у вас только тридцать человек, — говорю я. — Если город не поможет нам перевезти дома, я скажу «нет».",
+        "Он долго говорит по телефону. Потом он пишет: «Город поможет перевезти все дома». Вот теперь я говорю «да».",
+        "Летом мы все работали вместе, и отец говорил нам, что надо делать. Теперь наша деревня стоит наверху, а внизу только вода.",
+        "Врач может приехать очень быстро, и Галине зимой больше не страшно.",
+        "Раньше в саду у отца были яблоки. А теперь у него только одно дерево, совсем новое.",
+        "— Теперь яблоки будут только через десять лет! — говорю я.",
+        "— Ничего, — говорит он. — Время у меня есть."
+      ],
+      "english": [
+        "“Now? It's late!” says the official.",
+        "“Without me you only have thirty people,” I say. “If the city doesn't help us move the houses, I'll say no.”",
+        "He talks on the phone for a long time. Then he writes: “The city will help to move all the houses.” Only now do I say yes.",
+        "In the summer we all worked together, and my father told us what to do. Now our village stands up at the top, and down below there's only water.",
+        "The doctor can get here very quickly, and Galina isn't scared in the winter any more.",
+        "My father used to have apples in his garden. And now he has only one tree, a brand-new one.",
+        "“Now there won't be any apples for ten years!” I say.",
+        "“That's all right,” he says. “I have time.”"
+      ]
+    },
+    {
+      "id": "onehouse",
+      "text": [
+        "Всё лето мы с отцом работали. Мои друзья тоже. Теперь его дом стоит наверху, а внизу, вместо деревни, только вода.",
+        "А мы живём в городе. Врач совсем рядом, и Галине зимой больше не страшно.",
+        "Каждое утро мой автобус идёт туда, где стоит дом отца. Отец уже ждёт меня.",
+        "— Хочешь чаю? — говорит он.",
+        "Люди в автобусе уже знают: здесь надо подождать десять минут."
+      ],
+      "english": [
+        "My father and I worked all summer. My friends did too. Now his house stands up at the top, and down below, instead of the village, there's only water.",
+        "And we live in the city. The doctor is very close, and Galina isn't scared in the winter any more.",
+        "Every morning my bus goes to where my father's house stands. My father is already waiting for me.",
+        "“Do you want some tea?” he says.",
+        "The people on the bus already know: here they have to wait ten minutes."
+      ]
+    },
+    {
+      "id": "za",
+      "text": [
+        "Теперь вместо деревни здесь вода, а мы живём в городе. Врач совсем рядом, и Галине зимой больше не страшно.",
+        "Без помощи отец не смог перевезти свой дом. Теперь он живёт с нами. Сначала он каждый день сидел дома и смотрел в окно. А потом он сделал нам новый стол. Наши соседи тоже хотят такой.",
+        "Теперь у него много работы.",
+        "— Тебе здесь нравится? — говорю я.",
+        "— Нет, — говорит отец. — Я хочу домой. Но здесь я нужен людям."
+      ],
+      "english": [
+        "Now there's water here instead of the village. And we live in the city. The doctor is very close, and Galina isn't scared in the winter any more.",
+        "Without help my father couldn't move his house. Now he lives with us. At first he sat at home every day and looked out of the window. And then he made us a new table. Our neighbours want one like it too.",
+        "Now he has a lot of work.",
+        "“Do you like it here?” I say.",
+        "“No,” says my father. “I want to go home. But people need me here.”"
+      ]
+    },
+    {
+      "id": "protiv",
+      "text": [
+        "Плотину построили в другом месте, и наша деревня осталась. Отец очень рад.",
+        "А Галина нашла в городе работу и комнату и теперь живёт там. Она любит меня, но жить здесь зимой она больше не может.",
+        "Каждое утро мой автобус едет в город. Там меня ждёт Галина, и мы вместе идём обедать. А вечером я опять в деревне, и меня ждёт ужин у отца.",
+        "— Ты должен жить с Галиной, — говорит он.",
+        "— А кто тебе поможет, если тебе станет плохо? — говорю я.",
+        "Он не знает, что ответить. И я тоже не знаю."
+      ],
+      "english": [
+        "They built the dam somewhere else, and our village is still here. My father is very glad.",
+        "But Galina found a job and a room in the city, and now she lives there. She loves me, but she can't live here in the winter any more.",
+        "Every morning my bus goes to the city. Galina is waiting for me there, and we go to have lunch together. And in the evening I'm in the village again, and dinner is waiting for me at my father's.",
+        "“You should live with Galina,” he says.",
+        "“And who'll help you if you get ill?” I say.",
+        "He doesn't know what to answer. And I don't know either."
+      ]
+    }
+  ]
+}

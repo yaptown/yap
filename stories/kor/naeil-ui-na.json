@@ -1,0 +1,521 @@
+{
+  "language": "kor",
+  "grams": 1250,
+  "choice_grams": 1000,
+  "title": "내일의 나",
+  "title_english": "Tomorrow’s Me",
+  "genre": "science fiction",
+  "names": [
+    "승우"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "사장님"
+      ],
+      "english": "boss"
+    },
+    {
+      "forms": [
+        "발표"
+      ],
+      "english": "presentation (at work)"
+    },
+    {
+      "forms": [
+        "달라져",
+        "달라졌어"
+      ],
+      "english": "changes, becomes different"
+    },
+    {
+      "forms": [
+        "잤어",
+        "잤어요",
+        "자요",
+        "자고",
+        "자면",
+        "잘게"
+      ],
+      "english": "slept (자요: sleep, 잘게: I’ll sleep)"
+    },
+    {
+      "forms": [
+        "혼잣말"
+      ],
+      "english": "talking to yourself"
+    },
+    {
+      "forms": [
+        "누구세요"
+      ],
+      "english": "who is it? (polite)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "나는 승우예요. 내일 아침에 나는 발표를 해야 해요. 사장님도 와요. 그리고 아주 중요한 손님도 와요.",
+        "그런데 준비를 하나도 안 했어요. 어제 사장님한테는 ‘준비 다 했어요’라고 했어요. 그건 거짓말이었어요.",
+        "지금은 저녁이에요. 나는 영화를 보고 싶어요.",
+        "“괜찮아. 내일의 내가 할 거야.” 나는 혼잣말을 해요.",
+        "그때 전화가 와요.",
+        "“야, 승우야! 지금 영화 보면 안 돼!”",
+        "“누구세요?”",
+        "“나는 너야. 내일의 너! 방금 ‘내일의 내가 할 거야’라고 했지? 그 내일의 내가 바로 나야!”"
+      ],
+      "english": [
+        "I’m Seungwoo. Tomorrow morning I have to give a presentation. The boss is coming, and so is a very important client.",
+        "But I haven’t prepared anything at all. Yesterday I told the boss, “I’m all prepared.” That was a lie.",
+        "It’s evening now. I want to watch a film.",
+        "“It’s fine. Tomorrow’s me will do it,” I say to myself.",
+        "Just then the phone rings.",
+        "“Hey, Seungwoo! You can’t watch a film now!”",
+        "“Who is this?”",
+        "“I’m you. Tomorrow’s you! Just now you said ‘Tomorrow’s me will do it’, right? That tomorrow’s me is me!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that’s nonsense.",
+          "answers": [
+            "말도 안 돼.",
+            "그건 말도 안 돼.",
+            "말도 안 돼요."
+          ],
+          "to": "proof"
+        },
+        {
+          "english": "Ask him what happens tomorrow.",
+          "answers": [
+            "내일 무슨 일이 있어?",
+            "내일 무슨 일 있어?",
+            "내일 무슨 일이 있어요?"
+          ],
+          "to": "tomorrow"
+        }
+      ]
+    },
+    {
+      "id": "proof",
+      "text": [
+        "“잘 들어 봐. 넌 사장님한테 ‘준비 다 했어요’라고 했지? 그거 거짓말이잖아. 난 다 알아!”",
+        "맞아요. 그게 거짓말인 건 나만 알아요. 이 사람은 정말 나예요!",
+        "“여기는 지금 내일이야. 나는 화장실에 있어. 사장님이랑 손님은 밖에 있어. 둘 다 내 발표를 기다려. 그런데 난 할 말이 하나도 없어! 어제 네가 영화만 보고 그냥 잤어!”",
+        "“네가 지금 준비만 하면 여기도 달라져. 제발!”"
+      ],
+      "english": [
+        "“Listen carefully. You told the boss, ‘I’m all prepared,’ didn’t you? That’s a lie. I know everything!”",
+        "That’s right. Only I know that it was a lie. This person really is me!",
+        "“It’s tomorrow here now. I’m in the toilet. The boss and the client are outside. They’re both waiting for my presentation. But I have nothing at all to say! Yesterday you just watched a film and went to sleep!”",
+        "“If you just prepare now, things change here too. Please!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you’ll do it.",
+          "answers": [
+            "알았어. 내가 할게.",
+            "그래, 내가 할게.",
+            "내가 할게."
+          ],
+          "to": "work"
+        },
+        {
+          "english": "Tell him to do it himself.",
+          "answers": [
+            "네가 해.",
+            "싫어. 네가 해.",
+            "그냥 네가 해."
+          ],
+          "to": "youdo"
+        },
+        {
+          "english": "Tell him that you have to phone the boss.",
+          "answers": [
+            "나는 사장님한테 전화해야 해.",
+            "난 사장님한테 전화해야 해.",
+            "나 사장님한테 전화해야 해."
+          ],
+          "to": "boss"
+        }
+      ]
+    },
+    {
+      "id": "tomorrow",
+      "text": [
+        "“응! 아주 큰 문제가 있어!”",
+        "“여기는 지금 내일이야. 나는 화장실에 있어. 사장님이랑 손님은 밖에 있어. 둘 다 내 발표를 기다려. 그런데 난 할 말이 하나도 없어! 어제 네가 영화만 보고 그냥 잤어!”",
+        "“네가 지금 준비만 하면 여기도 달라져. 제발!”",
+        "이상한 전화예요. 하지만 이 사람은 정말 나처럼 말해요. 그리고 내가 방금 혼자 한 말도 알아요."
+      ],
+      "english": [
+        "“Yes! There’s a very big problem!”",
+        "“It’s tomorrow here now. I’m in the toilet. The boss and the client are outside. They’re both waiting for my presentation. But I have nothing at all to say! Yesterday you just watched a film and went to sleep!”",
+        "“If you just prepare now, things change here too. Please!”",
+        "It’s a strange call. But this person really talks like me. And he even knows what I just said to myself."
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you’ll do it.",
+          "answers": [
+            "알았어. 내가 할게.",
+            "그래, 내가 할게.",
+            "내가 할게."
+          ],
+          "to": "work"
+        },
+        {
+          "english": "Tell him to do it himself.",
+          "answers": [
+            "네가 해.",
+            "싫어. 네가 해.",
+            "그냥 네가 해."
+          ],
+          "to": "youdo"
+        },
+        {
+          "english": "Tell him that you have to phone the boss.",
+          "answers": [
+            "나는 사장님한테 전화해야 해.",
+            "난 사장님한테 전화해야 해.",
+            "나 사장님한테 전화해야 해."
+          ],
+          "to": "boss"
+        }
+      ]
+    },
+    {
+      "id": "youdo",
+      "text": [
+        "“내가? 난 시간이 없어! 사장님이 벌써 화장실 문 앞에 왔어! ‘승우 씨, 안에 있어요?’라고 해!”",
+        "“그건 네 문제야. 내 문제가 아니야.”",
+        "“아니야! 네가 지금 영화를 보면, 내일은 네가 이 화장실에 있어야 해!”"
+      ],
+      "english": [
+        "“Me? I have no time! The boss is already at the toilet door! He’s saying, ‘Seungwoo, are you in there?’”",
+        "“That’s your problem. It’s not my problem.”",
+        "“No! If you watch a film now, tomorrow you’ll have to be in this toilet!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you’ll do it.",
+          "answers": [
+            "알았어. 내가 할게.",
+            "그래, 내가 할게.",
+            "내가 할게."
+          ],
+          "to": "work"
+        },
+        {
+          "english": "Tell him you still want to watch the film.",
+          "answers": [
+            "그래도 영화 보고 싶어.",
+            "그래도 난 영화 보고 싶어.",
+            "난 그래도 영화 보고 싶어."
+          ],
+          "to": "toilet"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "text": [
+        "나는 영화를 안 봐요. 전화를 옆에 두고 발표 준비를 해요. 그때 내일의 내가 전화로 말해요.",
+        "“어? 내 가방 안에 뭐가 있어! 아까는 없었어! 이거, 네가 지금 하는 발표 준비야! 진짜로 여기가 달라졌어!”",
+        "“그럼 이제 발표를 할 수 있어?”",
+        "“아직 안 돼. 아직 조금밖에 없어. 계속해! 나중에 또 얘기하자!”",
+        "그런데 바로 또 전화가 와요. 내 친구예요.",
+        "“승우야, 뭐 해? 오늘 밤에 우리 집에 와! 같이 영화 보고 싶어!”"
+      ],
+      "english": [
+        "I don’t watch the film. I put the phone beside me and prepare the presentation. Then tomorrow’s me says over the phone,",
+        "“Huh? There’s something in my bag! It wasn’t there before! This is the preparation you’re doing right now! Things really changed here!”",
+        "“So can you give the presentation now?”",
+        "“Not yet. There’s still only a little. Keep going! Talk to you later!”",
+        "But right away the phone rings again. It’s my friend.",
+        "“Seungwoo, what are you doing? Come to my place tonight! I want to watch a film with you!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell your friend you’re sorry, you can’t today.",
+          "answers": [
+            "미안해. 오늘은 안 돼.",
+            "오늘은 안 돼. 미안해.",
+            "미안해, 나 오늘은 안 돼."
+          ],
+          "to": "night"
+        },
+        {
+          "english": "Tell your friend great, you’re coming now.",
+          "answers": [
+            "좋아. 지금 갈게.",
+            "그래, 지금 갈게.",
+            "좋아, 바로 갈게."
+          ],
+          "to": "out"
+        },
+        {
+          "english": "Ask your friend to look at your presentation.",
+          "answers": [
+            "내 발표 좀 봐 줘.",
+            "우리 집에 와서 내 발표 좀 봐 줘.",
+            "내 발표를 좀 봐 줘."
+          ],
+          "to": "friend"
+        }
+      ]
+    },
+    {
+      "id": "out",
+      "text": [
+        "나는 친구 집에서 영화를 봐요. 시간이 정말 빨리 가요. 발표 생각은 하나도 안 해요.",
+        "영화가 끝났어요. “나 이제 잘게. 잘 가!” 친구가 말해요. 그때 또 전화가 와요. 내일의 나예요.",
+        "“야! 너 지금 어디야? 내 가방 안에는 아직도 조금밖에 없어! 사장님이 계속 ‘승우 씨, 빨리 나와요!’라고 해!”"
+      ],
+      "english": [
+        "I watch the film at my friend’s place. Time goes really fast. I don’t think about the presentation at all.",
+        "The film is over. “I’m going to sleep now. Bye!” says my friend. Just then the phone rings again. It’s tomorrow’s me.",
+        "“Hey! Where are you right now? There’s still only a little in my bag! The boss keeps saying, ‘Seungwoo, come out, quick!’”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you’re going home.",
+          "answers": [
+            "알았어. 집에 갈게.",
+            "지금 집에 갈게.",
+            "그래, 집에 갈게."
+          ],
+          "to": "night"
+        },
+        {
+          "english": "Tell him you’re going to sleep now.",
+          "answers": [
+            "난 이제 잘게.",
+            "나 이제 잘게.",
+            "이제 잘게."
+          ],
+          "to": "toilet2"
+        }
+      ]
+    },
+    {
+      "id": "friend",
+      "text": [
+        "친구가 바로 우리 집에 와요. 나는 친구한테 내일 발표 얘기를 해요.",
+        "“좋아. 그럼 먼저 나한테 발표를 해 봐.”",
+        "나는 친구한테 발표를 해요. 친구는 잘 들어요.",
+        "“음… 솔직히 무슨 말인지 하나도 모르겠어.”",
+        "우리는 처음부터 다시 해요. 친구는 계속 ‘왜?’라고 하고, 나는 계속 말해요. 이제는 친구도 다 알아요.",
+        "그때 또 전화가 와요. 내일의 나예요.",
+        "“승우야! 방금 발표 다 했어! 손님이 아주 좋아해! 사장님이 ‘최고의 발표였어요!’라고 했어! 친구한테 ‘고마워’라고 꼭 말해 줘!”",
+        "“고마워.” 나는 친구한테 말해요. “내일의 나도 너한테 고마워해.”",
+        "“내일의 너? 그건 또 무슨 말이야? 됐어. 준비 다 했지? 그럼 이제 같이 영화 봐야지!”"
+      ],
+      "english": [
+        "My friend comes straight to my place. I tell my friend about tomorrow’s presentation.",
+        "“OK. Then try giving the presentation to me first.”",
+        "I give the presentation to my friend. My friend listens carefully.",
+        "“Hmm… Honestly, I have no idea what you’re saying.”",
+        "We do it again from the beginning. My friend keeps saying “Why?”, and I keep talking. Now my friend understands it all too.",
+        "Just then the phone rings again. It’s tomorrow’s me.",
+        "“Seungwoo! I just finished the presentation! The client really likes it! The boss said, ‘That was the best presentation!’ Be sure to tell our friend ‘thank you’!”",
+        "“Thank you,” I tell my friend. “Tomorrow’s me thanks you too.”",
+        "“Tomorrow’s you? What’s that supposed to mean? Never mind. You’re all prepared now, right? Then let’s watch a film together!”"
+      ]
+    },
+    {
+      "id": "night",
+      "text": [
+        "나는 집에서 밤에도 혼자 준비를 계속해요. 이제 정말 자고 싶어요.",
+        "또 전화가 와요. 내일의 나예요.",
+        "“승우야! 이제 가방 안에 거의 다 있어! 그런데 마지막 얘기가 없어. 마지막에는 무슨 말을 해?”"
+      ],
+      "english": [
+        "At home, I go on preparing alone into the night. Now I really want to sleep.",
+        "The phone rings again. It’s tomorrow’s me.",
+        "“Seungwoo! Now almost all of it is in the bag! But the last part isn’t there. What do I say at the end?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you’ll do the last part too.",
+          "answers": [
+            "마지막도 내가 할게.",
+            "알았어. 마지막도 내가 할게.",
+            "그래, 마지막도 내가 할게."
+          ],
+          "to": "all"
+        },
+        {
+          "english": "Tell him that you’re going to sleep, and that he should do the last part.",
+          "answers": [
+            "난 이제 잘게. 마지막은 네가 해.",
+            "나 이제 잘게. 마지막은 네가 해.",
+            "이제 잘게. 마지막은 네가 해."
+          ],
+          "to": "half"
+        }
+      ]
+    },
+    {
+      "id": "all",
+      "text": [
+        "나는 마지막 얘기까지 다 해요. 그래서 거의 못 자요.",
+        "다음 날 아침에 나는 사장님이랑 손님한테 발표를 해요. 화장실에는 안 가요. 준비를 다 했어요!",
+        "“승우 씨, 정말 잘했어요! 손님이 아주 좋아해요. 그럼 내일 발표도 승우 씨가 해 줘요.”",
+        "“네? 내일도 발표가 있어요?”",
+        "나는 집에 와요. 지금은 정말 자고 싶어요.",
+        "“괜찮아. 그건 내일의 내가 할 거야.” 나는 혼잣말을 해요.",
+        "그때 전화가 와요.",
+        "“야, 승우야! 자면 안 돼!”"
+      ],
+      "english": [
+        "I do all of it, right up to the last part. So I hardly sleep.",
+        "The next morning I give the presentation to the boss and the client. I don’t go to the toilet. I’m fully prepared!",
+        "“Seungwoo, you did really well! The client really likes it. Then please do tomorrow’s presentation too.”",
+        "“What? There’s a presentation tomorrow too?”",
+        "I come home. Right now I really want to sleep.",
+        "“It’s fine. Tomorrow’s me will do that,” I say to myself.",
+        "Just then the phone rings.",
+        "“Hey, Seungwoo! You can’t sleep!”"
+      ]
+    },
+    {
+      "id": "half",
+      "text": [
+        "“알았어. 마지막은 내가 해야지. 그건 나도 할 수 있어. 잘 자!”",
+        "나는 정말 잘 잤어요. 다음 날 아침에 시간이 조금 있어요. 나는 커피를 옆에 두고 마지막 얘기를 준비해요. 어제 거의 다 했어요. 그래서 금방 다 됐어요.",
+        "이제 사장님도, 손님도 다 왔어요. 나는 화장실에 안 가요. 바로 발표를 해요.",
+        "“승우 씨, 잘했어요!” 사장님이 말해요.",
+        "“어제의 나, 고마워.” 나는 혼잣말을 해요."
+      ],
+      "english": [
+        "“OK. I should do the last part. I can do that much. Sleep well!”",
+        "I slept really well. The next morning I have a little time. I put a coffee beside me and prepare the last part. I did almost everything yesterday. So it’s done in no time.",
+        "Now the boss and the client are both here. I don’t go to the toilet. I give the presentation right away.",
+        "“Well done, Seungwoo!” says the boss.",
+        "“Thank you, yesterday’s me,” I say to myself."
+      ]
+    },
+    {
+      "id": "toilet",
+      "text": [
+        "나는 영화를 봐요. 정말 좋은 영화예요. 그리고 그냥 자요.",
+        "다음 날 아침에 나는 화장실에 있어요. 사장님이랑 손님은 밖에 있어요. 둘 다 내 발표를 기다려요. 그런데 나는 할 말이 없어요!",
+        "“승우 씨, 안에 있어요?” 사장님이 문 앞에 왔어요.",
+        "이제는 내가 내일의 나예요! 나는 빨리 어제의 나한테 전화를 해요.",
+        "“야, 승우야! 지금 영화 보면 안 돼!”",
+        "“누구세요?” 어제의 내가 말해요."
+      ],
+      "english": [
+        "I watch the film. It’s a really good film. And then I just sleep.",
+        "The next morning I’m in the toilet. The boss and the client are outside. They’re both waiting for my presentation. But I have nothing to say!",
+        "“Seungwoo, are you in there?” The boss has come to the door.",
+        "Now I’m tomorrow’s me! Quickly, I phone yesterday’s me.",
+        "“Hey, Seungwoo! You can’t watch a film now!”",
+        "“Who is this?” says yesterday’s me."
+      ]
+    },
+    {
+      "id": "toilet2",
+      "text": [
+        "나는 집에 가서 그냥 자요. 발표 준비는 아주 조금만 했어요.",
+        "다음 날 아침에 나는 화장실에 있어요. 사장님이랑 손님은 밖에 있어요. 둘 다 내 발표를 기다려요. 그런데 나는 할 말이 조금밖에 없어요!",
+        "“승우 씨, 안에 있어요?” 사장님이 문 앞에 왔어요.",
+        "이제는 내가 내일의 나예요! 나는 빨리 어제의 나한테 전화를 해요.",
+        "“야, 승우야! 지금 영화 보면 안 돼!”",
+        "“누구세요?” 어제의 내가 말해요."
+      ],
+      "english": [
+        "I go home and just sleep. I’ve only done a tiny bit of preparation.",
+        "The next morning I’m in the toilet. The boss and the client are outside. They’re both waiting for my presentation. But I have very little to say!",
+        "“Seungwoo, are you in there?” The boss has come to the door.",
+        "Now I’m tomorrow’s me! Quickly, I phone yesterday’s me.",
+        "“Hey, Seungwoo! You can’t watch a film now!”",
+        "“Who is this?” says yesterday’s me."
+      ]
+    },
+    {
+      "id": "boss",
+      "text": [
+        "나는 사장님한테 전화를 해요.",
+        "“사장님, 저 승우예요. 사실은 내일 발표 준비를 하나도 안 했어요. 어제는 거짓말을 했어요. 저는 항상 ‘내일의 내가 할 거야’라고 해요. 정말 죄송해요.”",
+        "“하나도 안 했어요? 음… 사실은 나도 내일 발표를 해야 해요. 그런데 나도 하나도 안 했어요.”",
+        "“네? 사장님도요?”",
+        "“나도 매일 그렇게 말해요. ‘내일의 내가 할 거야!’ 승우 씨, 이제 우리 어떻게 해요?”"
+      ],
+      "english": [
+        "I phone the boss.",
+        "“Hello, it’s Seungwoo. The truth is, I haven’t prepared tomorrow’s presentation at all. Yesterday I lied. I always say, ‘Tomorrow’s me will do it.’ I’m really sorry.”",
+        "“You haven’t done any of it? Hmm… The truth is, I have to give a presentation tomorrow too. But I haven’t done any of it either.”",
+        "“What? You too?”",
+        "“I say that every day too. ‘Tomorrow’s me will do it!’ Seungwoo, what do we do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest doing it together now.",
+          "answers": [
+            "지금 같이 해요.",
+            "그럼 지금 같이 해요.",
+            "우리 지금 같이 해요."
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Suggest doing the presentations another time.",
+          "answers": [
+            "그럼 발표는 다음에 해요.",
+            "발표는 다음에 해요.",
+            "우리 발표는 다음에 해요."
+          ],
+          "to": "later"
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "우리는 밤에 전화로 같이 준비를 해요. 먼저 내가 사장님한테 발표를 해요. 그리고 사장님이 나한테 발표를 해요.",
+        "“사장님, 솔직히 무슨 말인지 잘 모르겠어요.”",
+        "“그래요? 사실은 나도 잘 모르겠어요. 처음부터 다시 해요!”",
+        "이제 준비가 다 됐어요. 그때 전화가 와요. 내일의 나예요.",
+        "“승우야! 사장님도 나도 방금 발표를 다 했어! 손님이 아주 좋아해!”",
+        "“정말? 사장님은 뭐라고 했어?”",
+        "“‘승우 씨, 다음부터는 우리 바로 준비해요’라고 했어. 그래서 난 ‘네, 사장님!’이라고 했어.”",
+        "“그거 또 거짓말이지?”",
+        "“응. 너도 잘 알지?”"
+      ],
+      "english": [
+        "That night we prepare together over the phone. First I give my presentation to the boss. And then the boss gives his to me.",
+        "“Honestly, I’m not sure what you’re saying.”",
+        "“Really? To be honest, I’m not sure either. Let’s do it again from the beginning!”",
+        "Now everything is ready. Just then the phone rings. It’s tomorrow’s me.",
+        "“Seungwoo! The boss and I both just finished our presentations! The client really likes them!”",
+        "“Really? What did the boss say?”",
+        "“He said, ‘Seungwoo, from now on let’s prepare right away.’ So I said, ‘Yes, boss!’”",
+        "“That’s another lie, isn’t it?”",
+        "“Yes. You know how it is, don’t you?”"
+      ]
+    },
+    {
+      "id": "later",
+      "text": [
+        "“다음에요? 아주 좋은 생각이에요! 손님한테는 내가 얘기해야죠. 승우 씨, 정말 고마워요!”",
+        "바로 또 전화가 와요. 내일의 나예요.",
+        "“승우야, 여기가 달라졌어! 이제 밖에 아무도 없어. 사장님도, 손님도 없어. 나 이제 화장실에서 나가도 돼?”",
+        "“응, 나가도 돼. 발표는 다음에 할 거야.”",
+        "“정말? 고마워! 그럼 준비는 언제 해?”",
+        "“그건 나중에 하자. 나는 이제 영화 봐야 해.”",
+        "“좋아! 나도 집에 가서 영화 봐야지!”"
+      ],
+      "english": [
+        "“Another time? That’s a very good idea! I’ll talk to the client. Seungwoo, thank you so much!”",
+        "Right away the phone rings again. It’s tomorrow’s me.",
+        "“Seungwoo, things changed here! There’s nobody outside now. No boss, no client. Can I leave the toilet now?”",
+        "“Yes, you can leave. We’re doing the presentation another time.”",
+        "“Really? Thank you! So when do we prepare?”",
+        "“We’ll do that later. I have to watch a film now.”",
+        "“Great! I should go home and watch a film too!”"
+      ]
+    }
+  ]
+}

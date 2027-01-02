@@ -1,0 +1,407 @@
+{
+  "language": "rus",
+  "grams": 300,
+  "choice_grams": 300,
+  "title": "Сегодня или завтра?",
+  "title_english": "Today or Tomorrow?",
+  "genre": "family",
+  "names": [
+    "Света",
+    "Артём"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "день рождения",
+        "днём рождения"
+      ],
+      "english": "birthday"
+    },
+    {
+      "forms": [
+        "торт",
+        "торта"
+      ],
+      "english": "cake"
+    },
+    {
+      "forms": [
+        "говорит"
+      ],
+      "english": "says"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Сегодня у меня день рождения! Я дома. Со мной здесь Артём и Света, его мама.",
+        "— Привет, папа! — говорит Артём.",
+        "— Привет, — говорит Света.",
+        "Это всё. Никто не сказал мне «С днём рождения»."
+      ],
+      "english": [
+        "Today is my birthday! I'm at home. Artyom is here with me, and so is Sveta, his mum.",
+        "“Hi, Dad!” says Artyom.",
+        "“Hi,” says Sveta.",
+        "That's all. Nobody has said “Happy birthday” to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell them that today is your birthday.",
+          "answers": [
+            "Сегодня у меня день рождения.",
+            "У меня сегодня день рождения.",
+            "Сегодня мой день рождения.",
+            "У меня день рождения!"
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Ask if they have anything for you.",
+          "answers": [
+            "У вас для меня ничего нет?",
+            "У вас есть что-нибудь для меня?",
+            "У вас есть что-то для меня?",
+            "А для меня ничего нет?",
+            "У вас ничего нет для меня?"
+          ],
+          "to": "hint"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "— Нет, папа, завтра! — говорит Артём.",
+        "— Завтра, — говорит Света. — И торт будет завтра.",
+        "— Это мой день рождения, и он сегодня!",
+        "— Сегодня? О нет! — говорит Света. — А торта ещё нет!"
+      ],
+      "english": [
+        "“No, Dad, it's tomorrow!” says Artyom.",
+        "“Tomorrow,” says Sveta. “And the cake will be tomorrow.”",
+        "“It's my birthday, and it's today!”",
+        "“Today? Oh no!” says Sveta. “And there's no cake yet!”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest making the cake together.",
+          "answers": [
+            "Мы можем сделать это вместе.",
+            "Давайте делать торт вместе.",
+            "Давайте вместе!"
+          ],
+          "to": "work"
+        },
+        {
+          "english": "Tell them that the cake can be tomorrow.",
+          "answers": [
+            "Торт можно и завтра.",
+            "Можно и завтра.",
+            "Торт может быть и завтра."
+          ],
+          "to": "later"
+        }
+      ]
+    },
+    {
+      "id": "hint",
+      "text": [
+        "— Сегодня нет, — говорит Артём. — А завтра будет торт! Завтра у тебя день рождения!",
+        "— Артём, не надо было это говорить! — говорит Света.",
+        "Завтра? Но мой день рождения сегодня!"
+      ],
+      "english": [
+        "“Not today,” says Artyom. “But tomorrow there'll be a cake! Tomorrow's your birthday!”",
+        "“Artyom, you weren't supposed to say that!” says Sveta.",
+        "Tomorrow? But my birthday is today!"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that your birthday is today.",
+          "answers": [
+            "Мой день рождения сегодня.",
+            "Сегодня мой день рождения.",
+            "У меня день рождения сегодня.",
+            "Сегодня у меня день рождения.",
+            "Но мой день рождения сегодня!",
+            "Нет, мой день рождения сегодня."
+          ],
+          "to": "told2"
+        },
+        {
+          "english": "Go along with it: all right, tomorrow.",
+          "answers": [
+            "Ладно, завтра.",
+            "Ладно, тогда завтра.",
+            "Да, завтра."
+          ],
+          "to": "along"
+        }
+      ]
+    },
+    {
+      "id": "told2",
+      "text": [
+        "— Сегодня? Не завтра? — говорит Света.",
+        "— Сегодня.",
+        "— О нет! А торта ещё нет!"
+      ],
+      "english": [
+        "“Today? Not tomorrow?” says Sveta.",
+        "“Today.”",
+        "“Oh no! And there's no cake yet!”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest making the cake together.",
+          "answers": [
+            "Мы можем сделать это вместе.",
+            "Давайте делать торт вместе.",
+            "Давайте вместе!"
+          ],
+          "to": "work"
+        },
+        {
+          "english": "Tell them that the cake can be tomorrow.",
+          "answers": [
+            "Торт можно и завтра.",
+            "Можно и завтра.",
+            "Торт может быть и завтра."
+          ],
+          "to": "later"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "text": [
+        "— Да! Давайте вместе! — говорит Артём.",
+        "— Нет, — говорит мне Света. — Этот торт для тебя! Тебе не надо ничего делать."
+      ],
+      "english": [
+        "“Yes! Let's do it together!” says Artyom.",
+        "“No,” Sveta tells me. “This cake is for you! You don't have to do anything.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that you want to make it with them.",
+          "answers": [
+            "Но я хочу сделать это с вами!",
+            "Я хочу сделать это с вами.",
+            "Я хочу это сделать с вами.",
+            "Я хочу делать торт с вами."
+          ],
+          "to": "make"
+        },
+        {
+          "english": "Agree: all right, you won't do anything.",
+          "answers": [
+            "Ладно, я не буду ничего делать.",
+            "Ладно, я ничего не буду делать.",
+            "Ладно, не буду."
+          ],
+          "to": "watch"
+        }
+      ]
+    },
+    {
+      "id": "make",
+      "text": [
+        "— Ладно, — говорит Света. — Тогда давай вместе!",
+        "— Папа, не так! — говорит Артём. — Вот как надо!",
+        "Теперь у нас есть торт.",
+        "— Торт не очень, — говорит Света.",
+        "— Но он у нас есть! — говорит Артём. — С днём рождения, папа!"
+      ],
+      "english": [
+        "“All right,” says Sveta. “Then let's do it together!”",
+        "“Dad, not like that!” says Artyom. “This is how you do it!”",
+        "And now we have a cake.",
+        "“It's not a great cake,” says Sveta.",
+        "“But we have one!” says Artyom. “Happy birthday, Dad!”"
+      ]
+    },
+    {
+      "id": "watch",
+      "text": [
+        "Теперь Света и Артём там, а я здесь.",
+        "— Папа, тебе сюда нельзя! — говорит Артём.",
+        "А потом:",
+        "— Папа, теперь можно!",
+        "И вот торт. Он для меня!",
+        "— С днём рождения! — говорит Света.",
+        "— Папа, а можно мне тоже немного торта? — говорит Артём."
+      ],
+      "english": [
+        "Now Sveta and Artyom are in there, and I'm out here.",
+        "“Dad, you're not allowed in here!” says Artyom.",
+        "And later:",
+        "“Dad, now you can come in!”",
+        "And there's the cake. It's for me!",
+        "“Happy birthday!” says Sveta.",
+        "“Dad, can I have a little cake too?” says Artyom."
+      ]
+    },
+    {
+      "id": "later",
+      "text": [
+        "— Но завтра уже не день рождения! — говорит Артём.",
+        "— Да, — говорит Света. — А что ты хочешь сегодня?"
+      ],
+      "english": [
+        "“But tomorrow it won't be your birthday any more!” says Artyom.",
+        "“That's right,” says Sveta. “So what do you want today?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that they can just say “Happy birthday” to you.",
+          "answers": [
+            "Вы можете просто сказать мне «С днём рождения».",
+            "Вы можете просто сказать «С днём рождения».",
+            "Вы можете сказать мне «С днём рождения».",
+            "Можно просто сказать «С днём рождения»."
+          ],
+          "to": "twice"
+        },
+        {
+          "english": "Suggest making the cake together.",
+          "answers": [
+            "Мы можем сделать это вместе.",
+            "Давайте делать торт вместе.",
+            "Давайте вместе!"
+          ],
+          "to": "work"
+        }
+      ]
+    },
+    {
+      "id": "twice",
+      "text": [
+        "— С днём рождения! — говорит Света.",
+        "— С днём рождения, папа! — говорит Артём. — А завтра что? Только торт?",
+        "— Нет! Завтра у меня снова день рождения.",
+        "— И сегодня, и завтра? Я хочу, чтобы у меня тоже так было!"
+      ],
+      "english": [
+        "“Happy birthday!” says Sveta.",
+        "“Happy birthday, Dad!” says Artyom. “And what about tomorrow? Just cake?”",
+        "“No! Tomorrow it's my birthday again.”",
+        "“Today and tomorrow? I want mine to be like that too!”"
+      ]
+    },
+    {
+      "id": "along",
+      "text": [
+        "— Артём, — говорит Света, — нам надо делать торт!",
+        "Теперь они там, а я здесь.",
+        "— Папа, тебе сюда нельзя! — говорит Артём.",
+        "— Почему?",
+        "— Потому что торт для тебя! Он на завтра!"
+      ],
+      "english": [
+        "“Artyom,” says Sveta, “we need to make the cake!”",
+        "Now they're in there, and I'm out here.",
+        "“Dad, you're not allowed in here!” says Artyom.",
+        "“Why?”",
+        "“Because the cake is for you! It's for tomorrow!”"
+      ],
+      "choices": [
+        {
+          "english": "Agree: all right, tomorrow then.",
+          "answers": [
+            "Ладно, тогда завтра.",
+            "Ладно, завтра.",
+            "Да, завтра."
+          ],
+          "to": "next"
+        },
+        {
+          "english": "Ask if you can join them.",
+          "answers": [
+            "Можно мне с вами?",
+            "А можно мне с вами?",
+            "Можно мне к вам?",
+            "А можно мне к вам?"
+          ],
+          "to": "join"
+        }
+      ]
+    },
+    {
+      "id": "join",
+      "text": [
+        "— Нет, нельзя! — говорит Света.",
+        "— Мама, ну пожалуйста! — говорит Артём. — Я хочу, чтобы папа был с нами!",
+        "— Ладно, — говорит Света. — Давай к нам.",
+        "И вот мы вместе, и у нас есть торт!",
+        "— Но это на завтра, — говорит Света."
+      ],
+      "english": [
+        "“No, you can't!” says Sveta.",
+        "“Mum, oh please!” says Artyom. “I want Dad to be with us!”",
+        "“All right,” says Sveta. “Come and join us.”",
+        "And so we're together, and we have a cake!",
+        "“But it's for tomorrow,” says Sveta."
+      ],
+      "choices": [
+        {
+          "english": "Tell them that your birthday is today.",
+          "answers": [
+            "Мой день рождения сегодня.",
+            "Сегодня мой день рождения.",
+            "У меня день рождения сегодня.",
+            "Сегодня у меня день рождения.",
+            "Но мой день рождения сегодня!",
+            "Нет, мой день рождения сегодня."
+          ],
+          "to": "now"
+        },
+        {
+          "english": "Go along with it: all right, tomorrow.",
+          "answers": [
+            "Ладно, завтра.",
+            "Ладно, тогда завтра.",
+            "Да, завтра."
+          ],
+          "to": "next"
+        }
+      ]
+    },
+    {
+      "id": "now",
+      "text": [
+        "— Сегодня?! — говорит Света. — Почему ты нам не сказал?",
+        "— Ну вот, теперь сказал.",
+        "— Тогда и торт сегодня! — говорит Артём. — С днём рождения, папа!",
+        "Завтра торта уже не будет. Ну и ладно!"
+      ],
+      "english": [
+        "“Today?!” says Sveta. “Why didn't you tell us?”",
+        "“Well, now I have.”",
+        "“Then the cake's today too!” says Artyom. “Happy birthday, Dad!”",
+        "Tomorrow there won't be any cake left. Oh well!"
+      ]
+    },
+    {
+      "id": "next",
+      "text": [
+        "Вчера у меня был день рождения, а сегодня у меня торт.",
+        "— С днём рождения, папа! — говорит Артём.",
+        "— Спасибо! Но мой день рождения был вчера.",
+        "— Вчера?! — говорит Света. — Почему ты нам не сказал?",
+        "— Потому что торт был на сегодня.",
+        "— А можно завтра снова торт? — говорит Артём."
+      ],
+      "english": [
+        "Yesterday was my birthday, and today I have a cake.",
+        "“Happy birthday, Dad!” says Artyom.",
+        "“Thank you! But my birthday was yesterday.”",
+        "“Yesterday?!” says Sveta. “Why didn't you tell us?”",
+        "“Because the cake was for today.”",
+        "“Can we have cake again tomorrow?” says Artyom."
+      ]
+    }
+  ]
+}

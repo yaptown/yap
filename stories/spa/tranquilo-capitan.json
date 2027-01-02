@@ -1,0 +1,667 @@
+{
+  "language": "spa",
+  "grams": 4000,
+  "choice_grams": 2000,
+  "title": "Tranquilo, Capitán",
+  "title_english": "Easy, Capitán",
+  "genre": "historical",
+  "names": [
+    "Capitán",
+    "Mateo",
+    "Emil"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "soldado",
+        "soldados"
+      ],
+      "english": "soldier"
+    },
+    {
+      "forms": [
+        "enemigo"
+      ],
+      "english": "enemy"
+    },
+    {
+      "forms": [
+        "granero"
+      ],
+      "english": "barn"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "inicio",
+      "text": [
+        "La guerra empezó hace dos años. Mi hijo Mateo es soldado, y está muy lejos. Yo vivo sola en el campo, con un cerdo enorme. El cerdo se llama Capitán. Ese nombre se lo puso Mateo.",
+        "Esta noche hay ruido en el granero, donde duerme Capitán. Voy a ver qué pasa.",
+        "Al lado del cerdo hay un hombre joven en el suelo. Es un soldado, pero no es de los nuestros. Es un soldado enemigo. Le dispararon en la pierna.",
+        "—Por favor —me dice—, no llame a nadie."
+      ],
+      "english": [
+        "The war started two years ago. My son Mateo is a soldier, and he's very far away. I live alone in the country, with an enormous pig. The pig is called Capitán, “Captain”. Mateo gave him that name.",
+        "Tonight there's noise in the barn, where Capitán sleeps. I go to see what's going on.",
+        "Next to the pig there's a young man on the ground. He's a soldier, but he isn't one of ours. He's an enemy soldier. He's been shot in the leg.",
+        "“Please,” he tells me, “don't call anybody.”"
+      ],
+      "choices": [
+        {
+          "english": "Give him some water.",
+          "answers": [
+            "Aquí tienes agua.",
+            "Toma, un poco de agua.",
+            "Te voy a dar agua."
+          ],
+          "to": "agua"
+        },
+        {
+          "english": "Ask him what he's doing here.",
+          "answers": [
+            "¿Qué haces aquí?",
+            "¿Qué estás haciendo aquí?",
+            "¿Por qué estás aquí?"
+          ],
+          "to": "pregunta"
+        }
+      ]
+    },
+    {
+      "id": "agua",
+      "text": [
+        "Bebe toda el agua, muy rápido.",
+        "—Gracias, señora. Me llamo Emil. No quiero hacer daño a nadie. Sólo quiero volver a casa. Mi casa está muy cerca.",
+        "El río está a una hora de aquí, y al otro lado está el país de Emil. El barco de Mateo todavía está en el río.",
+        "Emil es muy joven, como Mateo. Un día mi hijo podría estar así, en la casa de una mujer del otro lado. Espero que ella lo quiera ayudar.",
+        "—¡Señora! —dice alguien desde el camino—. ¡Estamos buscando a un hombre!",
+        "Son soldados de los nuestros."
+      ],
+      "english": [
+        "He drinks all the water, very fast.",
+        "“Thank you, ma'am. My name is Emil. I don't want to hurt anybody. I just want to go back home. My house is very near.”",
+        "The river is an hour from here, and on the other side is Emil's country. Mateo's boat is still on the river.",
+        "Emil is very young, like Mateo. One day my son could be like this, in the house of a woman from the other side. I hope she'll want to help him.",
+        "“Ma'am!” says somebody from the road. “We're looking for a man!”",
+        "They're our own soldiers."
+      ],
+      "choices": [
+        {
+          "english": "Tell Emil to get behind Capitán.",
+          "answers": [
+            "Detrás de Capitán, rápido.",
+            "Tienes que ir detrás de Capitán.",
+            "Ve detrás de Capitán."
+          ],
+          "to": "esconder"
+        },
+        {
+          "english": "Go out and talk to the soldiers.",
+          "answers": [
+            "Voy a hablar con los soldados.",
+            "Voy a salir a hablar con ellos."
+          ],
+          "to": "puerta"
+        }
+      ]
+    },
+    {
+      "id": "pregunta",
+      "text": [
+        "—Me duele mucho la pierna —me dice—, y no puedo caminar más. Me llamo Emil. No quiero hacer daño a nadie, señora. Sólo quiero volver a casa. Mi casa está muy cerca.",
+        "El río está a una hora de aquí, y al otro lado está el país de Emil. El barco de Mateo todavía está en el río.",
+        "Emil es muy joven, como Mateo. Un día mi hijo podría estar así, en la casa de una mujer del otro lado. Espero que ella lo quiera ayudar.",
+        "—¡Señora! —dice alguien desde el camino—. ¡Estamos buscando a un hombre!",
+        "Son soldados de los nuestros."
+      ],
+      "english": [
+        "“My leg hurts a lot,” he tells me, “and I can't walk anymore. My name is Emil. I don't want to hurt anybody, ma'am. I just want to go back home. My house is very near.”",
+        "The river is an hour from here, and on the other side is Emil's country. Mateo's boat is still on the river.",
+        "Emil is very young, like Mateo. One day my son could be like this, in the house of a woman from the other side. I hope she'll want to help him.",
+        "“Ma'am!” says somebody from the road. “We're looking for a man!”",
+        "They're our own soldiers."
+      ],
+      "choices": [
+        {
+          "english": "Tell Emil to get behind Capitán.",
+          "answers": [
+            "Detrás de Capitán, rápido.",
+            "Tienes que ir detrás de Capitán.",
+            "Ve detrás de Capitán."
+          ],
+          "to": "esconder"
+        },
+        {
+          "english": "Go out and talk to the soldiers.",
+          "answers": [
+            "Voy a hablar con los soldados.",
+            "Voy a salir a hablar con ellos."
+          ],
+          "to": "puerta"
+        }
+      ]
+    },
+    {
+      "id": "esconder",
+      "text": [
+        "Capitán es tan grande que detrás de él no se ve nada. Emil se queda allí, en silencio.",
+        "Voy a la puerta del granero. Afuera hay un capitán con dos soldados.",
+        "—Buenas noches, señora —dice el capitán—. Estamos buscando a un soldado enemigo. Le dispararon en la pierna, así que está cerca. ¿Hay alguien aquí con usted?",
+        "Tengo miedo. Quien ayuda a un enemigo va a la cárcel."
+      ],
+      "english": [
+        "Capitán is so big that behind him you can't see anything. Emil stays there, in silence.",
+        "I go to the barn door. Outside there's a captain with two soldiers.",
+        "“Good evening, ma'am,” says the captain. “We're looking for an enemy soldier. He was shot in the leg, so he's near. Is there anybody here with you?”",
+        "I'm afraid. Anybody who helps an enemy goes to prison."
+      ],
+      "choices": [
+        {
+          "english": "Say there's nobody here.",
+          "answers": [
+            "Aquí no hay nadie.",
+            "No hay nadie aquí.",
+            "No, no hay nadie."
+          ],
+          "to": "nadie"
+        },
+        {
+          "english": "Say that he's in the barn.",
+          "answers": [
+            "Está en el granero.",
+            "Hay un soldado en el granero."
+          ],
+          "to": "verdad"
+        }
+      ]
+    },
+    {
+      "id": "puerta",
+      "text": [
+        "Emil se queda en el suelo, al lado del cerdo. Yo voy a la puerta del granero. Afuera hay un capitán con dos soldados.",
+        "—Buenas noches, señora —dice el capitán—. Estamos buscando a un soldado enemigo. Le dispararon en la pierna, así que está cerca. ¿Hay alguien aquí con usted?",
+        "Tengo miedo. Quien ayuda a un enemigo va a la cárcel."
+      ],
+      "english": [
+        "Emil stays on the ground, next to the pig. I go to the barn door. Outside there's a captain with two soldiers.",
+        "“Good evening, ma'am,” says the captain. “We're looking for an enemy soldier. He was shot in the leg, so he's near. Is there anybody here with you?”",
+        "I'm afraid. Anybody who helps an enemy goes to prison."
+      ],
+      "choices": [
+        {
+          "english": "Say there's nobody here.",
+          "answers": [
+            "Aquí no hay nadie.",
+            "No hay nadie aquí.",
+            "No, no hay nadie."
+          ],
+          "to": "abierto"
+        },
+        {
+          "english": "Say that he's in the barn.",
+          "answers": [
+            "Está en el granero.",
+            "Hay un soldado en el granero."
+          ],
+          "to": "verdad"
+        }
+      ]
+    },
+    {
+      "id": "nadie",
+      "text": [
+        "—Tenemos que buscar en el granero —dice el capitán.",
+        "Entra con los dos soldados. A Capitán no le gusta la gente que no conoce, y empieza a hacer un ruido terrible.",
+        "Los soldados están buscando por todas partes. Ya están muy cerca de Emil.",
+        "—¿Qué le pasa a ese cerdo? —pregunta el capitán."
+      ],
+      "english": [
+        "“We have to look in the barn,” says the captain.",
+        "He goes in with the two soldiers. Capitán doesn't like people he doesn't know, and he starts to make a terrible noise.",
+        "The soldiers are searching everywhere. They're already very close to Emil.",
+        "“What's wrong with that pig?” asks the captain."
+      ],
+      "choices": [
+        {
+          "english": "Tell Capitán to calm down.",
+          "answers": [
+            "Tranquilo, Capitán.",
+            "¡Capitán, tranquilo!",
+            "Todo está bien, Capitán."
+          ],
+          "to": "callate"
+        },
+        {
+          "english": "Tell them that Capitán isn't well.",
+          "answers": [
+            "Capitán no está bien.",
+            "Capitán está muy mal.",
+            "No está bien."
+          ],
+          "to": "enfermo"
+        }
+      ]
+    },
+    {
+      "id": "abierto",
+      "text": [
+        "—Tenemos que buscar en el granero —dice el capitán.",
+        "Emil está en el suelo, al lado del cerdo. Si el capitán abre la puerta, lo va a ver.",
+        "Dentro del granero, el cerdo empieza a hacer ruido. No le gusta la gente que no conoce."
+      ],
+      "english": [
+        "“We have to look in the barn,” says the captain.",
+        "Emil is on the ground, next to the pig. If the captain opens the door, he's going to see him.",
+        "Inside the barn, the pig starts to make noise. He doesn't like people he doesn't know."
+      ],
+      "choices": [
+        {
+          "english": "Tell them that Capitán doesn't like people.",
+          "answers": [
+            "A Capitán no le gusta la gente.",
+            "No le gusta la gente."
+          ],
+          "to": "peligro"
+        },
+        {
+          "english": "Tell them they can go in.",
+          "answers": [
+            "Pueden entrar.",
+            "Sí, pueden entrar."
+          ],
+          "to": "encuentran"
+        }
+      ]
+    },
+    {
+      "id": "callate",
+      "text": [
+        "—¡Tranquilo, Capitán! —le digo al cerdo.",
+        "—Estoy muy tranquilo, señora —me dice el capitán.",
+        "—Usted no, señor. El cerdo se llama Capitán.",
+        "Uno de los soldados empieza a reír. El capitán no. Ya no piensa en el soldado enemigo. Sólo piensa en el cerdo.",
+        "—¿Y por qué se llama así?"
+      ],
+      "english": [
+        "“Easy, Capitán!” I tell the pig.",
+        "“I'm very calm, ma'am,” the captain tells me.",
+        "“Not you, sir. The pig is called Capitán.”",
+        "One of the soldiers starts to laugh. The captain doesn't. He isn't thinking about the enemy soldier anymore. He's only thinking about the pig.",
+        "“And why is he called that?”"
+      ],
+      "choices": [
+        {
+          "english": "Say it's because he's big and strong.",
+          "answers": [
+            "Porque es grande y fuerte.",
+            "Es grande y fuerte."
+          ],
+          "to": "valiente"
+        },
+        {
+          "english": "Say it's because he only wants to eat and sleep.",
+          "answers": [
+            "Porque sólo quiere comer y dormir.",
+            "Sólo quiere comer y dormir."
+          ],
+          "to": "come"
+        }
+      ]
+    },
+    {
+      "id": "valiente",
+      "text": [
+        "—¿Grande y fuerte? —dice el capitán. Mira al cerdo, y por fin se ríe—. Entonces es un buen nombre. Vámonos, muchachos. Aquí no hay nadie.",
+        "Los tres se van.",
+        "Emil está a salvo, pero tiene la pierna muy mal. En el pueblo hay un doctor que es amigo mío. Y la casa de Emil está cerca de aquí. Si vamos esta noche, nadie nos va a ver."
+      ],
+      "english": [
+        "“Big and strong?” says the captain. He looks at the pig, and at last he laughs. “Then it's a good name. Let's go, boys. There's nobody here.”",
+        "The three of them leave.",
+        "Emil is safe, but his leg is very bad. In the village there's a doctor who's a friend of mine. And Emil's home is near here. If we go tonight, nobody will see us."
+      ],
+      "choices": [
+        {
+          "english": "Get the doctor.",
+          "answers": [
+            "Voy a llamar al doctor.",
+            "Voy a buscar al doctor.",
+            "Necesitamos un doctor."
+          ],
+          "to": "medico"
+        },
+        {
+          "english": "Take Emil home tonight.",
+          "answers": [
+            "Te voy a llevar a casa.",
+            "Te voy a llevar a tu casa.",
+            "Vamos a tu casa esta noche."
+          ],
+          "to": "rio"
+        }
+      ]
+    },
+    {
+      "id": "come",
+      "text": [
+        "—¿Piensa usted que yo también soy así? —dice el capitán. Está muy serio—. Mis soldados tienen hambre, señora. Mañana vamos a volver por ese cerdo.",
+        "Los tres ya van hacia la puerta. No saben que Emil está aquí. Pero mañana se van a comer a Capitán.",
+        "En la cocina tengo pan y carne. Quizás es suficiente para tres hombres con hambre.",
+        "Y mi hermana vive en la montaña. Allí no hay soldados. Si Emil, Capitán y yo nos vamos esta noche, mañana no van a encontrar a nadie."
+      ],
+      "english": [
+        "“Do you think I'm like that too?” says the captain. He's very serious. “My soldiers are hungry, ma'am. Tomorrow we're going to come back for that pig.”",
+        "The three of them are already going towards the door. They don't know that Emil is here. But tomorrow they're going to eat Capitán.",
+        "In the kitchen I have bread and meat. Maybe it's enough for three hungry men.",
+        "And my sister lives in the mountains. There are no soldiers there. If Emil, Capitán and I leave tonight, tomorrow they won't find anybody."
+      ],
+      "choices": [
+        {
+          "english": "Give the soldiers something to eat.",
+          "answers": [
+            "Les voy a dar comida.",
+            "¿Quieren comer algo?",
+            "Pueden comer aquí."
+          ],
+          "to": "pan"
+        },
+        {
+          "english": "Go to your sister's house tonight.",
+          "answers": [
+            "Esta noche vamos a la casa de mi hermana.",
+            "Voy a ir a la casa de mi hermana."
+          ],
+          "to": "hermana"
+        }
+      ]
+    },
+    {
+      "id": "pan",
+      "text": [
+        "Los tres van conmigo a la cocina. En diez minutos se comen todo el pan y toda la carne.",
+        "—Hace meses que no como tan bien —dice el capitán—. Gracias, señora. Puede quedarse con su cerdo.",
+        "Por fin se van.",
+        "Emil está a salvo, pero tiene la pierna muy mal. En el pueblo hay un doctor que es amigo mío. Y la casa de Emil está cerca de aquí. Si vamos esta noche, nadie nos va a ver."
+      ],
+      "english": [
+        "The three of them go with me to the kitchen. In ten minutes they eat up all the bread and all the meat.",
+        "“I haven't eaten this well in months,” says the captain. “Thank you, ma'am. You can keep your pig.”",
+        "At last they leave.",
+        "Emil is safe, but his leg is very bad. In the village there's a doctor who's a friend of mine. And Emil's home is near here. If we go tonight, nobody will see us."
+      ],
+      "choices": [
+        {
+          "english": "Get the doctor.",
+          "answers": [
+            "Voy a llamar al doctor.",
+            "Voy a buscar al doctor.",
+            "Necesitamos un doctor."
+          ],
+          "to": "medico"
+        },
+        {
+          "english": "Take Emil home tonight.",
+          "answers": [
+            "Te voy a llevar a casa.",
+            "Te voy a llevar a tu casa.",
+            "Vamos a tu casa esta noche."
+          ],
+          "to": "rio"
+        }
+      ]
+    },
+    {
+      "id": "enfermo",
+      "text": [
+        "—Capitán está muy mal —les digo.",
+        "—Yo estoy muy bien —dice el capitán.",
+        "—Usted no, señor. El cerdo se llama Capitán.",
+        "Uno de los soldados empieza a reír. El capitán no.",
+        "—¿Y qué tiene ese cerdo?",
+        "—No lo sé. Pero ayer vino un hombre a verlo, y hoy está en el hospital.",
+        "No es verdad, pero el capitán me cree. Los tres se van corriendo.",
+        "Emil está a salvo, pero tiene la pierna muy mal. En el pueblo hay un doctor que es amigo mío. Y la casa de Emil está cerca de aquí. Si vamos esta noche, nadie nos va a ver."
+      ],
+      "english": [
+        "“Capitán is very unwell,” I tell them.",
+        "“I'm very well,” says the captain.",
+        "“Not you, sir. The pig is called Capitán.”",
+        "One of the soldiers starts to laugh. The captain doesn't.",
+        "“And what's wrong with that pig?”",
+        "“I don't know. But yesterday a man came to see him, and today he's in the hospital.”",
+        "It isn't true, but the captain believes me. The three of them run off.",
+        "Emil is safe, but his leg is very bad. In the village there's a doctor who's a friend of mine. And Emil's home is near here. If we go tonight, nobody will see us."
+      ],
+      "choices": [
+        {
+          "english": "Get the doctor.",
+          "answers": [
+            "Voy a llamar al doctor.",
+            "Voy a buscar al doctor.",
+            "Necesitamos un doctor."
+          ],
+          "to": "medico"
+        },
+        {
+          "english": "Take Emil home tonight.",
+          "answers": [
+            "Te voy a llevar a casa.",
+            "Te voy a llevar a tu casa.",
+            "Vamos a tu casa esta noche."
+          ],
+          "to": "rio"
+        }
+      ]
+    },
+    {
+      "id": "peligro",
+      "text": [
+        "—No tengo miedo de un cerdo —dice el capitán.",
+        "Abre la puerta, y el cerdo sale corriendo. Es enorme, y no le gusta nada el capitán. Un segundo después, el capitán está en el suelo.",
+        "—¡Tranquilo, Capitán! —le digo al cerdo.",
+        "—¡No estoy tranquilo! —dice el capitán desde el suelo.",
+        "—Usted no, señor. El cerdo se llama Capitán.",
+        "Los dos soldados no pueden parar de reír. Yo voy rápido a cerrar la puerta. Nadie sabe que Emil está dentro.",
+        "El capitán tiene mierda hasta en el pelo.",
+        "—¡Vámonos! —les dice a los soldados—. Ahí dentro no hay nadie.",
+        "Emil está a salvo, pero tiene la pierna muy mal. En el pueblo hay un doctor que es amigo mío. Y la casa de Emil está cerca de aquí. Si vamos esta noche, nadie nos va a ver."
+      ],
+      "english": [
+        "“I'm not afraid of a pig,” says the captain.",
+        "He opens the door, and the pig comes running out. He's enormous, and he doesn't like the captain at all. A second later, the captain is on the ground.",
+        "“Easy, Capitán!” I tell the pig.",
+        "“I'm not calm!” says the captain from the ground.",
+        "“Not you, sir. The pig is called Capitán.”",
+        "The two soldiers can't stop laughing. I go quickly to close the door. Nobody knows that Emil is inside.",
+        "The captain even has shit in his hair.",
+        "“Let's go!” he tells the soldiers. “There's nobody in there.”",
+        "Emil is safe, but his leg is very bad. In the village there's a doctor who's a friend of mine. And Emil's home is near here. If we go tonight, nobody will see us."
+      ],
+      "choices": [
+        {
+          "english": "Get the doctor.",
+          "answers": [
+            "Voy a llamar al doctor.",
+            "Voy a buscar al doctor.",
+            "Necesitamos un doctor."
+          ],
+          "to": "medico"
+        },
+        {
+          "english": "Take Emil home tonight.",
+          "answers": [
+            "Te voy a llevar a casa.",
+            "Te voy a llevar a tu casa.",
+            "Vamos a tu casa esta noche."
+          ],
+          "to": "rio"
+        }
+      ]
+    },
+    {
+      "id": "verdad",
+      "text": [
+        "El capitán entra en el granero con los soldados, y ve a Emil.",
+        "Emil me mira. No está enojado. Tiene miedo.",
+        "—Gracias, señora —dice el capitán—. Este hombre se va con nosotros a la cárcel.",
+        "La pierna de Emil está muy mal. Y en la cárcel no hay ningún doctor."
+      ],
+      "english": [
+        "The captain goes into the barn with the soldiers, and sees Emil.",
+        "Emil looks at me. He isn't angry. He's afraid.",
+        "“Thank you, ma'am,” says the captain. “This man is coming with us to prison.”",
+        "Emil's leg is very bad. And there's no doctor in the prison."
+      ],
+      "choices": [
+        {
+          "english": "Say that he needs to go to the hospital.",
+          "answers": [
+            "Necesita ir al hospital.",
+            "Tiene que ir al hospital.",
+            "Este hombre necesita ir al hospital."
+          ],
+          "to": "hospital"
+        },
+        {
+          "english": "Say goodbye to them.",
+          "answers": [
+            "Buenas noches.",
+            "Adiós."
+          ],
+          "to": "carcel"
+        }
+      ]
+    },
+    {
+      "id": "encuentran",
+      "text": [
+        "El capitán entra en el granero con los soldados, y ve a Emil en el suelo.",
+        "—¿Y este hombre, señora? —me pregunta el capitán.",
+        "—La señora no sabía nada —dice Emil—. Cuando llegué, ella estaba en la cama.",
+        "El capitán le cree, porque yo no tenía miedo de abrir la puerta.",
+        "—Este hombre se va con nosotros a la cárcel —dice.",
+        "La pierna de Emil está muy mal. Y en la cárcel no hay ningún doctor."
+      ],
+      "english": [
+        "The captain goes into the barn with the soldiers, and sees Emil on the ground.",
+        "“And this man, ma'am?” the captain asks me.",
+        "“The lady didn't know anything,” says Emil. “When I arrived, she was in bed.”",
+        "The captain believes him, because I wasn't afraid to open the door.",
+        "“This man is coming with us to prison,” he says.",
+        "Emil's leg is very bad. And there's no doctor in the prison."
+      ],
+      "choices": [
+        {
+          "english": "Say that he needs to go to the hospital.",
+          "answers": [
+            "Necesita ir al hospital.",
+            "Tiene que ir al hospital.",
+            "Este hombre necesita ir al hospital."
+          ],
+          "to": "hospital"
+        },
+        {
+          "english": "Say goodbye to them.",
+          "answers": [
+            "Buenas noches.",
+            "Adiós."
+          ],
+          "to": "carcel"
+        }
+      ]
+    },
+    {
+      "id": "medico",
+      "text": [
+        "El doctor llega una hora después. Mira la pierna de Emil y trabaja toda la noche.",
+        "—Va a poder caminar —me dice—. Pero tiene que quedarse en cama un mes.",
+        "Emil duerme en la habitación de Mateo, con la ropa de Mateo. En el pueblo digo que es el hijo de mi hermana.",
+        "La guerra termina en el verano. Un día, Mateo entra por la puerta y ve a Emil en la cocina.",
+        "—Mamá, ¿quién es este? —me pregunta—. ¿Y por qué tiene mis zapatos?",
+        "—Es Emil. Siéntate a comer con nosotros. Es una historia muy larga."
+      ],
+      "english": [
+        "The doctor arrives an hour later. He looks at Emil's leg and works all night.",
+        "“He's going to be able to walk,” he tells me. “But he has to stay in bed for a month.”",
+        "Emil sleeps in Mateo's room, in Mateo's clothes. In the village I say that he's my sister's son.",
+        "The war ends in the summer. One day, Mateo comes in through the door and sees Emil in the kitchen.",
+        "“Mom, who's this?” he asks me. “And why does he have my shoes?”",
+        "“It's Emil. Sit down and eat with us. It's a very long story.”"
+      ]
+    },
+    {
+      "id": "rio",
+      "text": [
+        "Emil no puede caminar tanto, así que va encima de Capitán. Después de una hora, por fin veo el río.",
+        "—¿Por qué me ayuda? —me pregunta.",
+        "—Porque tengo un hijo como tú.",
+        "Allí está el barco de Mateo. Le digo a Emil que es para él, y lo veo llegar al otro lado.",
+        "La guerra termina en el verano, y Mateo vuelve a casa. Un mes después llega una carta del otro lado:",
+        "«Señora: estoy bien, y ya puedo caminar. Mi madre le da las gracias. ¿Cómo está Capitán? Emil»."
+      ],
+      "english": [
+        "Emil can't walk that much, so he rides on top of Capitán. After an hour, at last I see the river.",
+        "“Why are you helping me?” he asks me.",
+        "“Because I have a son like you.”",
+        "Mateo's boat is there. I tell Emil that it's for him, and I see him get to the other side.",
+        "The war ends in the summer, and Mateo comes back home. A month later a letter arrives from the other side:",
+        "“Ma'am: I'm well, and I can walk now. My mother says thank you. How is Capitán? Emil.”"
+      ]
+    },
+    {
+      "id": "hermana",
+      "text": [
+        "Los soldados se van. Después nos vamos nosotros: Emil, el cerdo y yo. Emil no puede caminar tanto, así que va encima de Capitán.",
+        "Mi hermana abre la puerta y nos mira a los tres.",
+        "—¿Quién es este hombre? —me pregunta—. ¿Y por qué va encima de un cerdo?",
+        "—Es una historia muy larga —le digo.",
+        "Nos quedamos con ella hasta el final de la guerra. Entonces Emil vuelve a su casa. Yo voy a mi casa con Capitán, y Mateo ya me está esperando en la puerta.",
+        "—¿Dónde estabas, mamá? —me dice—. ¿Y por qué está Capitán tan gordo?"
+      ],
+      "english": [
+        "The soldiers leave. Then we leave: Emil, the pig and me. Emil can't walk that much, so he rides on top of Capitán.",
+        "My sister opens the door and looks at the three of us.",
+        "“Who's this man?” she asks me. “And why is he on top of a pig?”",
+        "“It's a very long story,” I tell her.",
+        "We stay with her until the end of the war. Then Emil goes back to his home. I go to my house with Capitán, and Mateo is already waiting for me at the door.",
+        "“Where were you, Mom?” he says to me. “And why is Capitán so fat?”"
+      ]
+    },
+    {
+      "id": "hospital",
+      "text": [
+        "—¿Al hospital? —dice el capitán—. Es un enemigo.",
+        "—Sí. Pero mi hijo también es soldado. Si un día le pasa lo mismo, quiero que vaya al hospital, no a la cárcel.",
+        "El capitán piensa un momento.",
+        "—Yo también tengo un hijo —dice—. Está bien. Primero vamos al hospital.",
+        "La guerra termina en el verano, y Mateo vuelve a casa. Un mes después llega una carta de Emil. Estuvo en la cárcel hasta el final, pero está vivo, y puede caminar.",
+        "«Señora: gracias por hablar con el capitán», escribe."
+      ],
+      "english": [
+        "“To the hospital?” says the captain. “He's an enemy.”",
+        "“Yes. But my son is a soldier too. If one day the same thing happens to him, I want him to go to the hospital, not to prison.”",
+        "The captain thinks for a moment.",
+        "“I have a son too,” he says. “All right. First we'll go to the hospital.”",
+        "The war ends in the summer, and Mateo comes back home. A month later a letter arrives from Emil. He was in prison until the end, but he's alive, and he can walk.",
+        "“Ma'am: thank you for talking to the captain,” he writes."
+      ]
+    },
+    {
+      "id": "carcel",
+      "text": [
+        "Se van por el camino con Emil. Él no puede caminar bien, y nadie lo quiere ayudar.",
+        "La guerra termina en el verano, y Mateo vuelve a casa. A él también le dispararon en la pierna.",
+        "—Pero una mujer del otro lado me dejó entrar en su casa —me dice—. Me dio comida y ropa. Estoy vivo gracias a ella, mamá.",
+        "Entonces le hablo de Emil. Le digo que yo tenía miedo, y que por eso los soldados lo encontraron.",
+        "Todavía no sé qué pasó con él."
+      ],
+      "english": [
+        "They go off down the road with Emil. He can't walk well, and nobody wants to help him.",
+        "The war ends in the summer, and Mateo comes back home. They shot him in the leg too.",
+        "“But a woman from the other side let me into her house,” he tells me. “She gave me food and clothes. I'm alive thanks to her, Mom.”",
+        "Then I tell him about Emil. I tell him that I was afraid, and that because of that the soldiers found him.",
+        "I still don't know what happened to him."
+      ]
+    }
+  ]
+}

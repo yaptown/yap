@@ -1,0 +1,521 @@
+{
+  "language": "hin",
+  "grams": 1500,
+  "choice_grams": 1000,
+  "title": "आज खाना मैं बनाऊँगा",
+  "title_english": "I'm Cooking Today",
+  "genre": "workplace comedy",
+  "names": [
+    "बलबीर",
+    "डिसूज़ा"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "ढाबा",
+        "ढाबे"
+      ],
+      "english": "dhaba (simple roadside restaurant)"
+    },
+    {
+      "forms": [
+        "बनाना",
+        "बनाने",
+        "बनाऊँगा"
+      ],
+      "english": "to make, to cook"
+    },
+    {
+      "forms": [
+        "बर्तन"
+      ],
+      "english": "dishes"
+    },
+    {
+      "forms": [
+        "दाल"
+      ],
+      "english": "dal (lentils)"
+    },
+    {
+      "forms": [
+        "तेज़"
+      ],
+      "english": "high, strong (of a fire)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "मैं बलबीर जी के ढाबे में काम कर रहा था। मेरा काम सिर्फ़ बर्तन साफ़ करना था।",
+        "एक रात बलबीर जी मेरे पास आए। वह बहुत परेशान थे। “वह चला गया!” उन्होंने कहा। “हमारा खाना बनाने वाला चला गया! और बाहर डिसूज़ा साहब बैठे हैं!”",
+        "डिसूज़ा साहब का टीवी पर एक शो है। उस शो में वह रोज़ एक नए ढाबे का खाना खाते हैं, और पूरे शहर को वह शो पसंद है।",
+        "“अगर उन्हें खाना पसंद नहीं आया, तो मेरा ढाबा बंद हो जाएगा!” बलबीर जी ने कहा। “और उन्हें मछली चाहिए!”"
+      ],
+      "english": [
+        "I was working at Balbir's dhaba. My job was only to clean the dishes.",
+        "One night Balbir came to me. He was very worried. “He's gone!” he said. “Our cook has gone! And Mr. D'Souza is sitting outside!”",
+        "Mr. D'Souza has a show on TV. On that show he eats at a new dhaba every day, and the whole city likes the show.",
+        "“If he doesn't like the food, my dhaba will close!” said Balbir. “And he wants fish!”"
+      ],
+      "choices": [
+        {
+          "english": "Offer to cook.",
+          "answers": [
+            "मैं खाना बना सकता हूँ।",
+            "खाना मैं बना सकता हूँ।",
+            "आज खाना मैं बनाऊँगा।"
+          ],
+          "to": "offer"
+        },
+        {
+          "english": "Ask him why the cook left.",
+          "answers": [
+            "वह क्यों चला गया?",
+            "खाना बनाने वाला क्यों चला गया?"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "offer",
+      "text": [
+        "“तुम?” उन्होंने कहा। “तुम तो बर्तन साफ़ करते हो! तुम क्या बना सकते हो?”",
+        "“मेरी माँ की दाल,” मैंने कहा। “मछली के बारे में मुझे कुछ नहीं पता।”",
+        "बलबीर जी ने मुझे देखा, फिर बाहर देखा। “ठीक है। अगर डिसूज़ा साहब को खाना पसंद आया, तो मैं तुम्हें तुम्हारे सारे पैसे दे दूँगा।”",
+        "मुझे बहुत समय से पैसे नहीं मिले थे।"
+      ],
+      "english": [
+        "“You?” he said. “You clean the dishes! What can you make?”",
+        "“My mother's dal,” I said. “I don't know anything about fish.”",
+        "Balbir looked at me, then he looked outside. “All right. If Mr. D'Souza likes the food, I'll give you all your money.”",
+        "I hadn't been paid for a long time."
+      ],
+      "choices": [
+        {
+          "english": "Say that you'll make what he wants.",
+          "answers": [
+            "उन्हें जो चाहिए, मैं वही बनाऊँगा।",
+            "मैं वही बनाऊँगा जो उन्हें चाहिए।",
+            "जो उन्हें चाहिए, मैं वही बनाऊँगा।"
+          ],
+          "to": "fish"
+        },
+        {
+          "english": "Say that you'll make the dal.",
+          "answers": [
+            "मैं दाल बनाऊँगा।",
+            "मैं माँ की दाल बनाऊँगा।",
+            "मैं अपनी माँ की दाल बनाऊँगा।"
+          ],
+          "to": "dal"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“उसे अपने पैसे चाहिए थे,” बलबीर जी ने कहा। “उसे बहुत समय से पैसे नहीं मिले।”",
+        "“मुझे भी नहीं मिले,” मैंने कहा।",
+        "“मुझे पता है! लेकिन अब मैं क्या करूँ? मैं तो चाय भी नहीं बना सकता!”",
+        "“मैं एक चीज़ बना सकता हूँ,” मैंने कहा। “मेरी माँ की दाल। लेकिन मछली के बारे में मुझे कुछ नहीं पता।”"
+      ],
+      "english": [
+        "“He wanted his money,” said Balbir. “He hasn't been paid for a long time.”",
+        "“I haven't been paid either,” I said.",
+        "“I know! But what do I do now? I can't even make tea!”",
+        "“I can make one thing,” I said. “My mother's dal. But I don't know anything about fish.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to phone the cook.",
+          "answers": [
+            "उसे फ़ोन कीजिए।",
+            "उसे अभी फ़ोन कीजिए।",
+            "आपको उसे फ़ोन करना चाहिए।"
+          ],
+          "to": "phone"
+        },
+        {
+          "english": "Say that you'll make your mother's dal.",
+          "answers": [
+            "मैं माँ की दाल बनाऊँगा।",
+            "मैं अपनी माँ की दाल बनाऊँगा।",
+            "मैं दाल बनाऊँगा।"
+          ],
+          "to": "dal"
+        }
+      ]
+    },
+    {
+      "id": "phone",
+      "text": [
+        "बलबीर जी ने उसे फ़ोन किया और मछली के बारे में बताया।",
+        "“मैं वापस नहीं आ रहा हूँ,” उसने कहा। “मुझे दूसरी नौकरी मिल गई है। मछली बनाने में मैं फ़ोन पर मदद कर सकता हूँ। लेकिन पहले मेरे पैसे!”",
+        "बलबीर जी ने मुझे देखा। “अब क्या करूँ?”"
+      ],
+      "english": [
+        "Balbir phoned him and told him about the fish.",
+        "“I'm not coming back,” he said. “I've found another job. I can help on the phone with making the fish. But first my money!”",
+        "Balbir looked at me. “What do I do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the cook is right.",
+          "answers": [
+            "उसकी बात सही है।",
+            "वह सही कह रहा है।",
+            "वह सही है।"
+          ],
+          "to": "fish_phone"
+        },
+        {
+          "english": "Say that you'll make your mother's dal.",
+          "answers": [
+            "मैं माँ की दाल बनाऊँगा।",
+            "मैं अपनी माँ की दाल बनाऊँगा।",
+            "मैं दाल बनाऊँगा।"
+          ],
+          "to": "dal"
+        }
+      ]
+    },
+    {
+      "id": "fish",
+      "text": [
+        "मैंने आग पर मछली रख दी। “जल्दी करो!” बलबीर जी ने कहा। “वह इंतज़ार कर रहे हैं!”",
+        "तो मैंने आग तेज़ कर दी। बहुत तेज़।",
+        "दो मिनट बाद मछली के ऊपर भी आग थी, और नीचे भी। हमने पानी डाल दिया। अब उसका रंग मछली जैसा नहीं था।"
+      ],
+      "english": [
+        "I put the fish on the fire. “Hurry up!” said Balbir. “He's waiting!”",
+        "So I turned the fire up high. Very high.",
+        "Two minutes later there was fire above the fish and below it too. We threw water on it. Now it wasn't the colour of a fish."
+      ],
+      "choices": [
+        {
+          "english": "Decide that it's all right like this.",
+          "answers": [
+            "यह ठीक है।",
+            "कोई बात नहीं, यह ठीक है।",
+            "यह ऐसे ही ठीक है।"
+          ],
+          "to": "burnt"
+        },
+        {
+          "english": "Decide to make your mother's dal.",
+          "answers": [
+            "मैं माँ की दाल बनाऊँगा।",
+            "मैं अपनी माँ की दाल बनाऊँगा।",
+            "मैं दाल बनाऊँगा।"
+          ],
+          "to": "dal"
+        }
+      ]
+    },
+    {
+      "id": "burnt",
+      "text": [
+        "“अब भगवान ही हमारी मदद करें,” बलबीर जी ने कहा। मैंने वह मछली डिसूज़ा साहब के सामने रख दी।",
+        "“यह क्या है?” उन्होंने पूछा।",
+        "“मछली,” मैंने कहा।",
+        "“सच में?”"
+      ],
+      "english": [
+        "“May God help us now,” said Balbir. I put that fish in front of Mr. D'Souza.",
+        "“What is this?” he asked.",
+        "“Fish,” I said.",
+        "“Really?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him it's the best food in the city.",
+          "answers": [
+            "यह शहर का सबसे अच्छा खाना है।",
+            "हाँ, यह शहर का सबसे अच्छा खाना है।"
+          ],
+          "to": "end_disaster"
+        },
+        {
+          "english": "Say sorry, it's your mistake.",
+          "answers": [
+            "सॉरी, यह मेरी गलती है।",
+            "सॉरी, मेरी गलती है।"
+          ],
+          "to": "burnt_truth"
+        }
+      ]
+    },
+    {
+      "id": "burnt_truth",
+      "text": [
+        "“मैं तो बर्तन साफ़ करता हूँ,” मैंने कहा। “खाना बनाने वाला आज चला गया। मैंने पहली बार मछली बनाने की कोशिश की।”",
+        "“आपने सच बताया, यह अच्छी बात है,” उन्होंने कहा। “तो आप क्या बना सकते हैं?”",
+        "मैंने जल्दी से माँ की दाल बना दी। उन्होंने सारी दाल खा ली। “बहुत बढ़िया!” उन्होंने कहा। “मैं अपने शो में इस दाल के बारे में बात करूँगा, मछली के बारे में नहीं।”",
+        "बलबीर जी बहुत खुश हो गए। “कल से खाना बनाना तुम्हारा काम है!” उन्होंने मुझसे कहा।"
+      ],
+      "english": [
+        "“I clean the dishes,” I said. “The cook left today. I tried to make fish for the first time.”",
+        "“You told the truth, that's good,” he said. “So what can you make?”",
+        "I quickly made my mother's dal. He ate all the dal. “Excellent!” he said. “On my show I'll talk about this dal, not about the fish.”",
+        "Balbir became very happy. “From tomorrow, cooking is your job!” he said to me."
+      ],
+      "choices": [
+        {
+          "english": "Say that you want your money first.",
+          "answers": [
+            "पहले मुझे मेरे पैसे चाहिए।",
+            "पहले मुझे अपने पैसे चाहिए।",
+            "ठीक है, लेकिन पहले मेरे पैसे।"
+          ],
+          "to": "end_cook"
+        },
+        {
+          "english": "Say no, you want your own dhaba.",
+          "answers": [
+            "नहीं, मुझे अपना ढाबा चाहिए।",
+            "नहीं, मुझे अपना ढाबा शुरू करना है।"
+          ],
+          "to": "end_own"
+        }
+      ]
+    },
+    {
+      "id": "fish_phone",
+      "text": [
+        "“ठीक है, अपने पैसे अभी फ़ोन पर ले लो!” बलबीर जी ने कहा। एक मिनट बाद उसने बताया, “हाँ, सारे पैसे मिल गए।”",
+        "फिर उसने मुझे मछली के बारे में सब कुछ बताया, और मैंने वही किया।",
+        "डिसूज़ा साहब ने पूरी मछली खा ली। फिर वह अंदर आए। “बहुत बढ़िया!” उन्होंने कहा। “यह खाना किसने बनाया?”",
+        "“मैंने!” बलबीर जी ने कहा।"
+      ],
+      "english": [
+        "“All right, take your money now, by phone!” said Balbir. A minute later the cook said, “Yes, I've got all the money.”",
+        "Then he told me everything about the fish, and I did just that.",
+        "Mr. D'Souza ate the whole fish. Then he came inside. “Excellent!” he said. “Who made this food?”",
+        "“I did!” said Balbir."
+      ],
+      "choices": [
+        {
+          "english": "Say that you made it.",
+          "answers": [
+            "नहीं, मैंने बनाया।",
+            "यह खाना मैंने बनाया।",
+            "नहीं, यह खाना मैंने बनाया है।"
+          ],
+          "to": "end_two"
+        },
+        {
+          "english": "Say yes, Balbir made it.",
+          "answers": [
+            "हाँ, बलबीर जी ने बनाया।",
+            "हाँ, यह खाना बलबीर जी ने बनाया।"
+          ],
+          "to": "end_silent"
+        }
+      ]
+    },
+    {
+      "id": "dal",
+      "text": [
+        "“ठीक है, दाल ही सही,” बलबीर जी ने कहा। मैंने जल्दी से माँ की दाल बना दी और डिसूज़ा साहब के सामने रख दी।",
+        "“यह क्या है?” उन्होंने पूछा। “मुझे मछली चाहिए थी।”",
+        "पीछे से बलबीर जी हमें देख रहे थे।"
+      ],
+      "english": [
+        "“All right, dal it is,” said Balbir. I quickly made my mother's dal and put it in front of Mr. D'Souza.",
+        "“What is this?” he asked. “I wanted fish.”",
+        "From behind, Balbir was watching us."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that today there is only dal.",
+          "answers": [
+            "आज सिर्फ़ दाल है।",
+            "सॉरी, आज सिर्फ़ दाल है।",
+            "आज हमारे पास सिर्फ़ दाल है।"
+          ],
+          "to": "dal_truth"
+        },
+        {
+          "english": "Tell him that it's the best thing in your dhaba.",
+          "answers": [
+            "यह हमारे ढाबे का सबसे अच्छा खाना है।",
+            "यह ढाबे का सबसे अच्छा खाना है।"
+          ],
+          "to": "dal_best"
+        }
+      ]
+    },
+    {
+      "id": "dal_truth",
+      "text": [
+        "“खाना बनाने वाला आज चला गया,” मैंने कहा। “मैं यहाँ बर्तन साफ़ करता हूँ। यह मेरी माँ की दाल है, और मैंने इसे बनाया है।”",
+        "उन्होंने पहले थोड़ी दाल ली। फिर सारी दाल खा ली। “बहुत बढ़िया!” उन्होंने कहा। “मैं अपने शो में इस दाल के बारे में बात करूँगा।”",
+        "बलबीर जी बहुत खुश हो गए। “कल से खाना बनाना तुम्हारा काम है!” उन्होंने मुझसे कहा।"
+      ],
+      "english": [
+        "“The cook left today,” I said. “I clean the dishes here. This is my mother's dal, and I made it.”",
+        "First he took a little dal. Then he ate all the dal. “Excellent!” he said. “On my show I'll talk about this dal.”",
+        "Balbir became very happy. “From tomorrow, cooking is your job!” he said to me."
+      ],
+      "choices": [
+        {
+          "english": "Say that you want your money first.",
+          "answers": [
+            "पहले मुझे मेरे पैसे चाहिए।",
+            "पहले मुझे अपने पैसे चाहिए।",
+            "ठीक है, लेकिन पहले मेरे पैसे।"
+          ],
+          "to": "end_cook"
+        },
+        {
+          "english": "Say no, you want your own dhaba.",
+          "answers": [
+            "नहीं, मुझे अपना ढाबा चाहिए।",
+            "नहीं, मुझे अपना ढाबा शुरू करना है।"
+          ],
+          "to": "end_own"
+        }
+      ]
+    },
+    {
+      "id": "dal_best",
+      "text": [
+        "“अच्छा? तो देख लेते हैं,” उन्होंने कहा।",
+        "उन्होंने सारी दाल खा ली। फिर वह अंदर आए, जहाँ मैं बर्तन साफ़ कर रहा था। “बहुत बढ़िया!” उन्होंने कहा। “यह खाना किसने बनाया?”",
+        "“मैंने!” बलबीर जी ने कहा।"
+      ],
+      "english": [
+        "“Really? Then let's see,” he said.",
+        "He ate all the dal. Then he came inside, where I was cleaning the dishes. “Excellent!” he said. “Who made this food?”",
+        "“I did!” said Balbir."
+      ],
+      "choices": [
+        {
+          "english": "Say that you made it.",
+          "answers": [
+            "नहीं, मैंने बनाया।",
+            "यह खाना मैंने बनाया।",
+            "नहीं, यह खाना मैंने बनाया है।"
+          ],
+          "to": "job"
+        },
+        {
+          "english": "Say yes, Balbir made it.",
+          "answers": [
+            "हाँ, बलबीर जी ने बनाया।",
+            "हाँ, यह खाना बलबीर जी ने बनाया।"
+          ],
+          "to": "end_silent"
+        }
+      ]
+    },
+    {
+      "id": "job",
+      "text": [
+        "डिसूज़ा साहब ने बलबीर जी से पूछा, “तो बताइए, इस दाल में क्या-क्या है?”",
+        "“दाल,” बलबीर जी ने कहा। “और… पानी।”",
+        "तो मैंने डिसूज़ा साहब को बताया कि इसमें और क्या-क्या है। “मैं अपने शो में आपके बारे में बात करूँगा,” उन्होंने मुझसे कहा, और चले गए।",
+        "“माफ़ करना,” बलबीर जी ने कहा। “कल से खाना बनाना तुम्हारा काम है!”"
+      ],
+      "english": [
+        "Mr. D'Souza asked Balbir, “Then tell me, what is in this dal?”",
+        "“Dal,” said Balbir. “And… water.”",
+        "So I told Mr. D'Souza what else is in it. “On my show I'll talk about you,” he told me, and left.",
+        "“Sorry,” said Balbir. “From tomorrow, cooking is your job!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you want your money first.",
+          "answers": [
+            "पहले मुझे मेरे पैसे चाहिए।",
+            "पहले मुझे अपने पैसे चाहिए।",
+            "ठीक है, लेकिन पहले मेरे पैसे।"
+          ],
+          "to": "end_cook"
+        },
+        {
+          "english": "Say no, you want your own dhaba.",
+          "answers": [
+            "नहीं, मुझे अपना ढाबा चाहिए।",
+            "नहीं, मुझे अपना ढाबा शुरू करना है।"
+          ],
+          "to": "end_own"
+        }
+      ]
+    },
+    {
+      "id": "end_cook",
+      "text": [
+        "मुझे तुरंत मेरे सारे पैसे मिल गए।",
+        "डिसूज़ा साहब के शो के बाद बहुत लोग आए। सबको माँ की दाल चाहिए थी।",
+        "अब खाना बनाना मेरा काम है। और बर्तन? जब तक कोई नया आदमी नहीं है, तब तक यह बलबीर जी का काम है।"
+      ],
+      "english": [
+        "I got all my money at once.",
+        "After Mr. D'Souza's show a lot of people came. Everybody wanted my mother's dal.",
+        "Now cooking is my job. And the dishes? As long as there's no new man, that's Balbir's job."
+      ]
+    },
+    {
+      "id": "end_own",
+      "text": [
+        "“लेकिन तुम्हारे पास तो पैसे नहीं हैं!” बलबीर जी ने कहा।",
+        "“मेरे पैसे आपके पास हैं,” मैंने कहा। तो उन्होंने मुझे सारा पैसा दे दिया।",
+        "अब स्टेशन के पास मेरा अपना ढाबा है। वहाँ खाने में सिर्फ़ एक चीज़ है: माँ की दाल। डिसूज़ा साहब रोज़ आते हैं।"
+      ],
+      "english": [
+        "“But you don't have any money!” said Balbir.",
+        "“You have my money,” I said. So he gave me all of it.",
+        "Now I have my own dhaba near the station. There's only one thing to eat there: my mother's dal. Mr. D'Souza comes every day."
+      ]
+    },
+    {
+      "id": "end_two",
+      "text": [
+        "“मैंने बनाया,” मैंने कहा, “लेकिन हमारे खाना बनाने वाले ने मुझे फ़ोन पर सब बताया। वह आज यहाँ से चला गया।”",
+        "डिसूज़ा साहब ने टीवी पर हम दोनों का नाम लिया, बलबीर जी का नहीं।",
+        "उसके बाद बहुत लोग आए, और सबको वही मछली चाहिए थी। “पहले मेरे पैसे,” मैंने बलबीर जी से कहा, और मुझे भी सारे पैसे मिल गए।",
+        "अब खाना बनाना मेरा काम है। और जब मुझे कुछ नहीं पता होता, तो मैं उसे फ़ोन करता हूँ।"
+      ],
+      "english": [
+        "“I made it,” I said, “but our cook told me everything on the phone. He left here today.”",
+        "On TV Mr. D'Souza named the two of us, not Balbir.",
+        "After that a lot of people came, and everybody wanted that same fish. “First my money,” I told Balbir, and I got all my money too.",
+        "Now cooking is my job. And when I don't know something, I phone him."
+      ]
+    },
+    {
+      "id": "end_silent",
+      "text": [
+        "दो दिन बाद डिसूज़ा साहब ने टीवी पर कहा, “बलबीर जी का खाना शहर का सबसे अच्छा खाना है!”",
+        "उस रात बहुत लोग आए, और सबको बलबीर जी का खाना चाहिए था। लेकिन बलबीर जी तो चाय भी नहीं बना सकते।",
+        "“तुम बना दो,” उन्होंने मुझसे कहा, “लेकिन किसी को मत बताना।”",
+        "अब खाना बनाना भी मेरा काम है, और बर्तन साफ़ करना भी। लोग बलबीर जी से कहते हैं, “बहुत बढ़िया!” और जब मैं अपने पैसे की बात करता हूँ, तब वह कहते हैं, “कल!”"
+      ],
+      "english": [
+        "Two days later Mr. D'Souza said on TV, “Balbir's food is the best food in the city!”",
+        "That night a lot of people came, and everybody wanted Balbir's food. But Balbir can't even make tea.",
+        "“You make it,” he said to me, “but don't tell anybody.”",
+        "Now cooking is my job, and cleaning the dishes is too. People tell Balbir, “Excellent!” And when I bring up my money, he says, “Tomorrow!”"
+      ]
+    },
+    {
+      "id": "end_disaster",
+      "text": [
+        "उन्होंने थोड़ी मछली ली। “पानी!” उन्होंने कहा। “जल्दी, पानी!” फिर वह चले गए।",
+        "अगले दिन वह टीवी पर थे। “बलबीर के ढाबे में मत जाना,” उन्होंने कहा। “वहाँ पानी अच्छा है। बस पानी।”",
+        "उसके बाद कोई नहीं आया, और ढाबा बंद हो गया।",
+        "अब मैं एक दूसरे ढाबे में बर्तन साफ़ करता हूँ। बलबीर जी भी वहीं हैं। वह भी बर्तन साफ़ करते हैं।"
+      ],
+      "english": [
+        "He took a little fish. “Water!” he said. “Quick, water!” Then he left.",
+        "The next day he was on TV. “Don't go to Balbir's dhaba,” he said. “The water is good there. Only the water.”",
+        "After that nobody came, and the dhaba closed.",
+        "Now I clean dishes in another dhaba. Balbir is there too. He cleans dishes as well."
+      ]
+    }
+  ]
+}

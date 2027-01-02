@@ -1,0 +1,336 @@
+{
+  "language": "kor",
+  "grams": 200,
+  "choice_grams": 200,
+  "title": "비가 와요",
+  "title_english": "It's Raining",
+  "genre": "everyday",
+  "names": [
+    "콩이",
+    "서연"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "비가 와",
+        "비가 와요",
+        "비가 안 와요",
+        "비를"
+      ],
+      "english": "it's raining"
+    },
+    {
+      "forms": [
+        "개"
+      ],
+      "english": "dog"
+    },
+    {
+      "forms": [
+        "산책"
+      ],
+      "english": "walk"
+    },
+    {
+      "forms": [
+        "갈게"
+      ],
+      "english": "I'll go"
+    },
+    {
+      "forms": [
+        "이따가"
+      ],
+      "english": "a bit later (today)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "우리 집에는 서연이와 나, 그리고 우리 개 콩이가 있어요.",
+        "콩이가 계속 우리를 봐요. 산책 가자는 말이에요. 하지만 지금 비가 와요.",
+        "서연이가 나를 봐요.",
+        "“난 안 가. 비가 와. 네가 가.”"
+      ],
+      "english": [
+        "In our home there's Seoyeon and me, and our dog Kongi.",
+        "Kongi keeps looking at us. That means “let's go for a walk”. But it's raining now.",
+        "Seoyeon looks at me.",
+        "“I'm not going. It's raining. You go.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Seoyeon that you'll go.",
+          "answers": [
+            "내가 갈게.",
+            "그래, 내가 갈게.",
+            "그럼 내가 갈게."
+          ],
+          "to": "door"
+        },
+        {
+          "english": "Tell Seoyeon that you're not going either.",
+          "answers": [
+            "나도 안 가.",
+            "나도 안 가, 서연아."
+          ],
+          "to": "argue"
+        },
+        {
+          "english": "Suggest going together.",
+          "answers": [
+            "같이 가자.",
+            "우리 같이 가자.",
+            "그럼 같이 가자."
+          ],
+          "to": "together"
+        }
+      ]
+    },
+    {
+      "id": "argue",
+      "text": [
+        "“그럼 누가 가?”",
+        "콩이가 서연이를 봐요. 그리고 다시 나를 봐요."
+      ],
+      "english": [
+        "“Then who's going?”",
+        "Kongi looks at Seoyeon. Then he looks at me again."
+      ],
+      "choices": [
+        {
+          "english": "Ask Kongi who's going.",
+          "answers": [
+            "콩이야, 누가 가?",
+            "누가 가, 콩이야?"
+          ],
+          "to": "pick"
+        },
+        {
+          "english": "Tell Kongi that you can't go now.",
+          "answers": [
+            "콩이야, 지금은 안 돼.",
+            "지금은 안 돼.",
+            "콩이야, 지금은 못 가."
+          ],
+          "to": "wait"
+        },
+        {
+          "english": "Tell Seoyeon that you'll go.",
+          "answers": [
+            "내가 갈게.",
+            "그래, 내가 갈게.",
+            "그럼 내가 갈게."
+          ],
+          "to": "door"
+        }
+      ]
+    },
+    {
+      "id": "pick",
+      "text": [
+        "콩이가 서연이한테 가요.",
+        "“나? 왜 나야?”",
+        "콩이는 계속 서연이를 봐요.",
+        "“그래, 콩이야. 내가 갈게.”"
+      ],
+      "english": [
+        "Kongi goes to Seoyeon.",
+        "“Me? Why me?”",
+        "Kongi keeps looking at Seoyeon.",
+        "“OK, Kongi. I'll go.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Seoyeon to go quickly.",
+          "answers": [
+            "빨리 가.",
+            "어서 가.",
+            "서연아, 빨리 가."
+          ],
+          "to": "she"
+        },
+        {
+          "english": "Suggest going together.",
+          "answers": [
+            "같이 가자.",
+            "우리 같이 가자.",
+            "그럼 같이 가자."
+          ],
+          "to": "together"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "하지만 콩이는 계속 나를 봐요.",
+        "“콩이가 계속 너를 봐. 산책 가자는 거야. 너 이따가 가?”"
+      ],
+      "english": [
+        "But Kongi keeps looking at me.",
+        "“Kongi keeps looking at you. He wants to go for a walk. Are you going later?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Kongi, let’s go a bit later.",
+          "answers": [
+            "콩이야, 이따가 가자.",
+            "이따가 가자.",
+            "우리 이따가 가자."
+          ],
+          "to": "dry"
+        },
+        {
+          "english": "Tell Kongi that we're not going today.",
+          "answers": [
+            "콩이야, 오늘은 안 가.",
+            "오늘은 안 가.",
+            "우리 오늘은 안 가."
+          ],
+          "to": "sulk"
+        }
+      ]
+    },
+    {
+      "id": "door",
+      "text": [
+        "나는 콩이와 산책을 가요. 서연이는 그냥 집에 있어요.",
+        "하지만 콩이가 비를 봐요. 그리고 안 가요!",
+        "“콩이야, 왜 그래? 산책이야!”"
+      ],
+      "english": [
+        "I go for a walk with Kongi. Seoyeon just stays home.",
+        "But Kongi looks at the rain. And he won't go!",
+        "“Kongi, what's wrong? It's your walk!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Kongi it's OK, let's go.",
+          "answers": [
+            "콩이야, 괜찮아. 가자!",
+            "괜찮아, 가자.",
+            "괜찮아, 콩이야. 가자."
+          ],
+          "to": "walk"
+        },
+        {
+          "english": "Say let's go home.",
+          "answers": [
+            "집에 가자.",
+            "콩이야, 집에 가자.",
+            "우리 집에 가자."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "“너도 가? 그래! 그럼 같이 가자!”",
+        "우리는 다 같이 산책을 가요. 하지만 콩이가 비를 봐요. 그리고 안 가요!",
+        "“콩이야, 왜 그래? 산책이야!”"
+      ],
+      "english": [
+        "“You're going too? OK! Then let's go together!”",
+        "We all go for a walk together. But Kongi looks at the rain. And he won't go!",
+        "“Kongi, what's wrong? It's your walk!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Kongi it's OK, let's go.",
+          "answers": [
+            "콩이야, 괜찮아. 가자!",
+            "괜찮아, 가자.",
+            "괜찮아, 콩이야. 가자."
+          ],
+          "to": "walk"
+        },
+        {
+          "english": "Say let's go home.",
+          "answers": [
+            "집에 가자.",
+            "콩이야, 집에 가자.",
+            "우리 집에 가자."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "walk",
+      "text": [
+        "이제 콩이가 가요. 아주 빨리 가요!",
+        "비가 와요. 하지만 콩이는 이제 괜찮아요. 계속 가요.",
+        "“콩이야, 이제 집에 가자!”",
+        "하지만 콩이는 집에 안 가요."
+      ],
+      "english": [
+        "Now Kongi goes. He goes very fast!",
+        "It's raining. But Kongi is fine now. He keeps going.",
+        "“Kongi, let's go home now!”",
+        "But Kongi won't go home."
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "콩이는 아주 빨리 집에 가요.",
+        "이제 우리는 다 집에 있어요. 오늘 산책은 이게 다예요.",
+        "하지만 콩이는 괜찮아요. 이제 우리를 안 봐요."
+      ],
+      "english": [
+        "Kongi goes home very fast.",
+        "Now we're all at home. That's all the walk there is today.",
+        "But Kongi is fine. He's not looking at us anymore."
+      ]
+    },
+    {
+      "id": "she",
+      "text": [
+        "서연이가 콩이와 산책을 가요. 나는 집에 있어요.",
+        "하지만 서연이가 곧 다시 와요! 콩이도 같이 와요!",
+        "“뭐야? 왜 이렇게 빨리?”",
+        "“콩이가 안 가! 비가 와. 그래서 안 가!”"
+      ],
+      "english": [
+        "Seoyeon goes for a walk with Kongi. I'm at home.",
+        "But Seoyeon soon comes back! Kongi comes back too!",
+        "“What? Why so soon?”",
+        "“Kongi won't go! It's raining. So he won't go!”"
+      ]
+    },
+    {
+      "id": "dry",
+      "text": [
+        "우리는 그냥 집에 있어요. 아, 이제 비가 안 와요!",
+        "서연이가 콩이를 봐요.",
+        "“콩이야, 산책 가자! 내가 갈게.”",
+        "“아니야, 내가 갈게!”",
+        "그래서 우리는 다 같이 산책을 가요."
+      ],
+      "english": [
+        "We just stay home. Oh, now it's not raining!",
+        "Seoyeon looks at Kongi.",
+        "“Kongi, let's go for a walk! I'll go.”",
+        "“No, I'll go!”",
+        "So we all go for a walk together."
+      ]
+    },
+    {
+      "id": "sulk",
+      "text": [
+        "이제 콩이는 나를 안 봐요.",
+        "“콩이야, 이리 와. 괜찮아?”",
+        "하지만 콩이는 서연이한테 가요. 그리고 서연이를 봐요."
+      ],
+      "english": [
+        "Now Kongi doesn't look at me.",
+        "“Kongi, come here. Are you OK?”",
+        "But Kongi goes to Seoyeon. And he looks at her."
+      ]
+    }
+  ]
+}

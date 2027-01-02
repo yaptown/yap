@@ -1,0 +1,356 @@
+{
+  "language": "hin",
+  "grams": 4000,
+  "choice_grams": 2000,
+  "title": "मेरी कहानी का हीरो",
+  "title_english": "The Hero of My Story",
+  "genre": "metafiction",
+  "names": [
+    "शमशेर",
+    "रुख़साना"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "सीरियल"
+      ],
+      "english": "TV serial"
+    },
+    {
+      "forms": [
+        "स्क्रीन"
+      ],
+      "english": "screen"
+    },
+    {
+      "forms": [
+        "सीन"
+      ],
+      "english": "scene"
+    },
+    {
+      "forms": [
+        "चेहरा"
+      ],
+      "english": "face"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "मैं छह साल से टीवी के लिए एक सीरियल लिख रही हूँ। उसका हीरो इंस्पेक्टर शमशेर है। वह हर रात लोगों की मदद करता है।",
+        "लेकिन जो एक्टर शमशेर का रोल करता है, उसे अब बहुत ज़्यादा पैसे चाहिए। मेरे बॉस उसे इतने पैसे नहीं देना चाहते। इसलिए उन्होंने मुझसे कहा, “आज के सीन में शमशेर को मार दीजिए।”",
+        "मैंने लिखा: “एक चोर की गोली शमशेर के दिल में लगी, और वह मर गया।”",
+        "तभी स्क्रीन पर कुछ नए शब्द आए। मैंने उन्हें नहीं लिखा था: “नहीं। मैं नहीं मरा।”"
+      ],
+      "english": [
+        "For six years I've been writing a serial for TV. Its hero is Inspector Shamsher. Every night he helps people.",
+        "But the actor who plays Shamsher now wants far too much money. My boss doesn't want to give him that much. So he told me, “Kill Shamsher in today's scene.”",
+        "I wrote: “A thief's bullet hit Shamsher in the heart, and he died.”",
+        "Just then some new words appeared on the screen. I hadn't written them: “No. I didn't die.”"
+      ],
+      "choices": [
+        {
+          "english": "Write again that Shamsher died.",
+          "answers": [
+            "शमशेर मर गया।",
+            "नहीं, शमशेर मर गया।"
+          ],
+          "to": "again"
+        },
+        {
+          "english": "Ask who is writing this.",
+          "answers": [
+            "यह कौन लिख रहा है?",
+            "ये शब्द कौन लिख रहा है?"
+          ],
+          "to": "who"
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "text": [
+        "स्क्रीन पर फिर से नए शब्द आए: “गोली मुझे नहीं लगी। वह मेरी घड़ी में लगी।”",
+        "“आप मुझे छह साल से गोली मार रही हैं, और मैं हर बार बच जाता हूँ। यह भी तो आपने ही लिखा है! मैं शमशेर हूँ। फिर आज आप मुझे सच में क्यों मार रही हैं?”",
+        "मेरा हीरो मुझसे बात कर रहा था!"
+      ],
+      "english": [
+        "New words appeared on the screen again: “The bullet didn't hit me. It hit my watch.”",
+        "“You've been shooting me for six years, and every time I survive. You wrote that too, after all! I'm Shamsher. So why are you really killing me today?”",
+        "My hero was talking to me!"
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: it's about money.",
+          "answers": [
+            "यह पैसे की बात है।",
+            "बात पैसे की है।"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him that it's good for the story.",
+          "answers": [
+            "यह कहानी के लिए अच्छा है।",
+            "कहानी के लिए यह अच्छा है।"
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "“मैं शमशेर हूँ,” स्क्रीन पर लिखा था। “आपने ही मुझे बनाया है। मैं आपके सारे शब्द पढ़ सकता हूँ, और आज मैं जवाब भी दे रहा हूँ।”",
+        "मेरा हीरो मुझसे बात कर रहा था!",
+        "“छह साल से मैं आपके लिए काम कर रहा हूँ,” उसने लिखा। “फिर आप मुझे क्यों मार रही हैं?”"
+      ],
+      "english": [
+        "“I'm Shamsher,” it said on the screen. “It was you who made me. I can read all your words, and today I'm answering too.”",
+        "My hero was talking to me!",
+        "“I've been working for you for six years,” he wrote. “So why are you killing me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: it's about money.",
+          "answers": [
+            "यह पैसे की बात है।",
+            "बात पैसे की है।"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him that it's good for the story.",
+          "answers": [
+            "यह कहानी के लिए अच्छा है।",
+            "कहानी के लिए यह अच्छा है।"
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "मैंने उसे एक्टर और बॉस के बारे में सब कुछ बता दिया।",
+        "“पैसे उस एक्टर को चाहिए, मुझे नहीं!” शमशेर ने लिखा। “मुझे तो छह साल में एक रुपया भी नहीं मिला।”",
+        "“मुझे सिर्फ़ रुख़साना से शादी करनी है। आपने तीन बार हमारी शादी लिखी, और हर बार बीच में कोई बंदूक लेकर आ गया। प्लीज़, एक बार हमारी शादी होने दीजिए!”"
+      ],
+      "english": [
+        "I told him everything about the actor and the boss.",
+        "“It's that actor who wants money, not me!” wrote Shamsher. “I haven't got a single rupee in six years.”",
+        "“I only want to marry Rukhsana. You wrote our wedding three times, and every time somebody came in with a gun in the middle of it. Please, for once let our wedding happen!”"
+      ],
+      "choices": [
+        {
+          "english": "Agree, and write the wedding.",
+          "answers": [
+            "ठीक है, आज तुम्हारी शादी होगी।",
+            "ठीक है, मैं तुम्हारी शादी लिख रही हूँ।"
+          ],
+          "to": "wedding"
+        },
+        {
+          "english": "Say sorry, but you have to kill him.",
+          "answers": [
+            "सॉरी, मुझे तुम्हें मारना है।",
+            "सॉरी, लेकिन मुझे तुम्हें मारना है।"
+          ],
+          "to": "must"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "“यह सच नहीं है,” शमशेर ने लिखा। “मैं आपसे सच सुनना चाहता था। आज सुबह आपने अपनी बहन को लिखा था, ‘मुझे शमशेर को मारना पड़ेगा, क्योंकि बॉस उस एक्टर को इतने पैसे नहीं देंगे।’ मैं वह सब पढ़ सकता हूँ। पैसे उस एक्टर को चाहिए, मुझे नहीं!”",
+        "“मुझे सिर्फ़ रुख़साना से शादी करनी है। आपने तीन बार हमारी शादी लिखी, और हर बार बीच में कोई बंदूक लेकर आ गया। प्लीज़, एक बार हमारी शादी होने दीजिए!”"
+      ],
+      "english": [
+        "“That isn't true,” wrote Shamsher. “I wanted to hear the truth from you. This morning you wrote to your sister, ‘I'll have to kill Shamsher, because the boss won't give that actor so much money.’ I can read all of that. It's that actor who wants money, not me!”",
+        "“I only want to marry Rukhsana. You wrote our wedding three times, and every time somebody came in with a gun in the middle of it. Please, for once let our wedding happen!”"
+      ],
+      "choices": [
+        {
+          "english": "Agree, and write the wedding.",
+          "answers": [
+            "ठीक है, आज तुम्हारी शादी होगी।",
+            "ठीक है, मैं तुम्हारी शादी लिख रही हूँ।"
+          ],
+          "to": "wedding"
+        },
+        {
+          "english": "Say sorry, but you have to kill him.",
+          "answers": [
+            "सॉरी, मुझे तुम्हें मारना है।",
+            "सॉरी, लेकिन मुझे तुम्हें मारना है।"
+          ],
+          "to": "must"
+        }
+      ]
+    },
+    {
+      "id": "wedding",
+      "text": [
+        "मैंने लिखा: “उस दिन शमशेर और रुख़साना की शादी थी। सब लोग खुश थे, और किसी के पास बंदूक नहीं थी।”",
+        "“धन्यवाद!” शमशेर ने लिखा।",
+        "लेकिन फिर स्क्रीन पर किसी और के शब्द आए: “रुकिए! यह शादी अभी नहीं होगी। मैं रुख़साना हूँ, और मुझसे तो किसी ने पूछा ही नहीं!”",
+        "“मैं शमशेर से प्यार करती हूँ,” उसने लिखा। “लेकिन छह साल से मैं हर रात खिड़की के पास बैठकर उसका इंतज़ार कर रही हूँ। मेरे पास और कोई काम नहीं है। क्या शादी के बाद भी मैं यही करूँगी?”"
+      ],
+      "english": [
+        "I wrote: “That day was Shamsher and Rukhsana's wedding. Everybody was happy, and nobody had a gun.”",
+        "“Thank you!” wrote Shamsher.",
+        "But then somebody else's words appeared on the screen: “Wait! This wedding isn't happening yet. I'm Rukhsana, and nobody asked me!”",
+        "“I love Shamsher,” she wrote. “But for six years, every night, I've been sitting by the window waiting for him. I have nothing else to do. Is that what I'll do after the wedding too?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Rukhsana what she wants.",
+          "answers": [
+            "रुख़साना, तुम्हें क्या चाहिए?",
+            "तुम्हें क्या चाहिए, रुख़साना?"
+          ],
+          "to": "rukhsana"
+        },
+        {
+          "english": "Say that there won't be a wedding: you have to kill Shamsher.",
+          "answers": [
+            "शादी नहीं होगी, मुझे शमशेर को मारना है।",
+            "सॉरी, शादी नहीं होगी। मुझे शमशेर को मारना है।"
+          ],
+          "to": "must"
+        }
+      ]
+    },
+    {
+      "id": "rukhsana",
+      "text": [
+        "“मैं भी इंस्पेक्टर बनना चाहती हूँ!” रुख़साना ने लिखा। “मैं भी लोगों की जान बचा सकती हूँ। शमशेर को हर बार गोली लग जाती है। मैं उससे ज़्यादा होशियार हूँ।”",
+        "“यह सच है,” शमशेर ने लिखा। “और मैं बहुत थक गया हूँ। छह साल से मुझे एक रात भी आराम नहीं मिला।”",
+        "तभी मेरे बॉस कमरे में आए। “सीन कहाँ है?” उन्होंने पूछा। “हम उस एक्टर को एक और दिन के पैसे नहीं दे सकते!”"
+      ],
+      "english": [
+        "“I want to be an inspector too!” wrote Rukhsana. “I can save people's lives too. Shamsher gets shot every time. I'm cleverer than he is.”",
+        "“That's true,” wrote Shamsher. “And I'm very tired. I haven't had a single night's rest in six years.”",
+        "Just then my boss came into the room. “Where's the scene?” he asked. “We can't pay that actor for one more day!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that from today it's Rukhsana's story.",
+          "answers": [
+            "आज से यह रुख़साना की कहानी है।",
+            "आज से यह कहानी रुख़साना की है।"
+          ],
+          "to": "end_rukhsana"
+        },
+        {
+          "english": "Tell him that you can't kill Shamsher.",
+          "answers": [
+            "मैं शमशेर को नहीं मार सकती।",
+            "नहीं, मैं उसे नहीं मार सकती।"
+          ],
+          "to": "end_leave"
+        }
+      ]
+    },
+    {
+      "id": "must",
+      "text": [
+        "“शादी भी नहीं, और मुझे आज ही मरना पड़ेगा?” शमशेर ने लिखा। “मुझे मरने से डर नहीं लगता। लेकिन मैं हीरो हूँ! मुझे किसी चोर की गोली से नहीं मरना है।”",
+        "तभी मेरे बॉस कमरे में आए। “सीन तैयार है?” उन्होंने पूछा। “मुझे वह दस मिनट में चाहिए। और हम उस एक्टर को एक और दिन के पैसे नहीं दे सकते!”",
+        "स्क्रीन पर लिखा था: “प्लीज़, कुछ कीजिए।”"
+      ],
+      "english": [
+        "“No wedding, and I'll have to die this very day?” wrote Shamsher. “I'm not afraid of dying. But I'm a hero! I don't want to die from some thief's bullet.”",
+        "Just then my boss came into the room. “Is the scene ready?” he asked. “I need it in ten minutes. And we can't pay that actor for one more day!”",
+        "On the screen it said: “Please, do something.”"
+      ],
+      "choices": [
+        {
+          "english": "Promise Shamsher a good death.",
+          "answers": [
+            "शमशेर, तुम्हें अच्छी मौत मिलेगी।",
+            "तुम्हें एक अच्छी मौत मिलेगी।"
+          ],
+          "to": "end_death"
+        },
+        {
+          "english": "Tell your boss that Shamsher needs a new face.",
+          "answers": [
+            "शमशेर को नया चेहरा चाहिए।",
+            "शमशेर को एक नया चेहरा चाहिए।"
+          ],
+          "to": "end_face"
+        },
+        {
+          "english": "Tell your boss that you can't kill Shamsher.",
+          "answers": [
+            "मैं शमशेर को नहीं मार सकती।",
+            "नहीं, मैं उसे नहीं मार सकती।"
+          ],
+          "to": "end_leave"
+        }
+      ]
+    },
+    {
+      "id": "end_rukhsana",
+      "text": [
+        "“आज शमशेर का आखिरी सीन है,” मैंने अपने बॉस से कहा। “शादी के बाद वह पुलिस की नौकरी छोड़ देगा, और रुख़साना इंस्पेक्टर बन जाएगी।”",
+        "“बहुत अच्छा!” उन्होंने कहा। “जो एक्टर रुख़साना का रोल करती है, उसे बहुत कम पैसे चाहिए।” उस रात टीवी पर उन दोनों की शादी हुई, और इस बार कोई बंदूक लेकर नहीं आया।",
+        "अब पहले से भी ज़्यादा लोग हमारा सीरियल देखते हैं। शमशेर अब सीरियल में नहीं आता, लेकिन कभी-कभी मेरी स्क्रीन पर उसके शब्द आते हैं: “कल रात मुझे बहुत अच्छी नींद आई। धन्यवाद!”"
+      ],
+      "english": [
+        "“Today is Shamsher's last scene,” I told my boss. “After the wedding he'll leave his job in the police, and Rukhsana will become an inspector.”",
+        "“Very good!” he said. “The actor who plays Rukhsana wants much less money.” That night the two of them got married on TV, and this time nobody came in with a gun.",
+        "Now even more people watch our serial than before. Shamsher isn't in the serial any more, but sometimes his words appear on my screen: “I slept very well last night. Thank you!”"
+      ]
+    },
+    {
+      "id": "end_face",
+      "text": [
+        "“नया चेहरा?” मेरे बॉस ने पूछा।",
+        "“हाँ,” मैंने कहा। “आज शमशेर एक बच्चे को बचाने के लिए आग में जाएगा, और उसका चेहरा खराब हो जाएगा। फिर डॉक्टर उसे नया चेहरा देंगे। नया चेहरा, नया एक्टर, और कम पैसे!” मेरे बॉस बहुत खुश हुए।",
+        "अगले दिन सीरियल में शमशेर ने अपना नया चेहरा देखा। रात को स्क्रीन पर नए शब्द आए: “मैं ज़िंदा हूँ, धन्यवाद। लेकिन यह नाक किसकी है? यह तो बहुत बड़ी है!”",
+        "फिर रुख़साना के शब्द भी आए: “मुझे यह नाक पसंद है।”"
+      ],
+      "english": [
+        "“A new face?” asked my boss.",
+        "“Yes,” I said. “Today Shamsher will go into a fire to save a child, and his face will be ruined. Then the doctors will give him a new face. A new face, a new actor, and less money!” My boss was very pleased.",
+        "The next day in the serial Shamsher saw his new face. At night new words appeared on the screen: “I'm alive, thank you. But whose nose is this? It's very big!”",
+        "Then Rukhsana's words appeared too: “I like this nose.”"
+      ]
+    },
+    {
+      "id": "end_death",
+      "text": [
+        "“मैं किसी को बचाने के लिए मरना चाहता हूँ,” शमशेर ने लिखा। “और रुख़साना मेरे पास होनी चाहिए।”",
+        "हमने वह सीन साथ में लिखा। शमशेर आग में गया और एक बच्चे को बाहर ले आया, लेकिन उसे बहुत गहरी चोट लग गई। रुख़साना ने उसका हाथ पकड़ा, और वह मर गया।",
+        "उस रात पूरे देश में लोग रो रहे थे। मेरे बॉस ने कहा कि यह हमारा सबसे अच्छा सीन था।",
+        "घर जाने से पहले मैंने लिखा, “शमशेर, क्या तुम सुन रहे हो?” मैंने बहुत देर तक इंतज़ार किया, लेकिन स्क्रीन पर कोई जवाब नहीं आया।"
+      ],
+      "english": [
+        "“I want to die to save somebody,” wrote Shamsher. “And Rukhsana should be with me.”",
+        "We wrote that scene together. Shamsher went into a fire and brought out a child, but he was very badly hurt. Rukhsana held his hand, and he died.",
+        "That night people were crying all over the country. My boss said it was our best scene.",
+        "Before going home I wrote, “Shamsher, are you listening?” I waited for a long time, but no answer appeared on the screen."
+      ]
+    },
+    {
+      "id": "end_leave",
+      "text": [
+        "“तो आपकी नौकरी खत्म,” मेरे बॉस ने कहा। “यह काम कोई और करेगा।”",
+        "उसी रात टीवी पर शमशेर मर गया। किसी और ने वह सीन लिखा था, और वह बहुत खराब था।",
+        "लेकिन मेरी स्क्रीन पर शमशेर अभी भी ज़िंदा है। अब मैं उसके बारे में एक किताब लिख रही हूँ, और वह मेरी मदद करता है। इस किताब में रुख़साना भी इंस्पेक्टर है।",
+        "“मुझे एक नई बंदूक दीजिए,” वह मुझसे कहता है। “और हमारी शादी कब है?”"
+      ],
+      "english": [
+        "“Then your job is over,” said my boss. “Somebody else will do this work.”",
+        "That same night Shamsher died on TV. Somebody else had written that scene, and it was very bad.",
+        "But on my screen Shamsher is still alive. Now I'm writing a book about him, and he helps me. In this book Rukhsana is an inspector too.",
+        "“Give me a new gun,” he tells me. “And when is our wedding?”"
+      ]
+    }
+  ]
+}

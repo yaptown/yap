@@ -1,0 +1,382 @@
+{
+  "language": "tha",
+  "grams": 100,
+  "choice_grams": 100,
+  "title": "แมวไม่ไป",
+  "title_english": "The Cat Won't Go",
+  "genre": "everyday",
+  "names": [
+    "โมจิ"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "แมว"
+      ],
+      "english": "cat"
+    },
+    {
+      "forms": [
+        "นอน",
+        "ที่นอน",
+        "หลับ"
+      ],
+      "english": "to sleep, to go to bed (ที่นอน: bed; นอนหลับ: to be asleep; นอนไม่หลับ: can't get to sleep)"
+    },
+    {
+      "forms": [
+        "ปลา"
+      ],
+      "english": "fish"
+    },
+    {
+      "forms": [
+        "บน"
+      ],
+      "english": "on"
+    },
+    {
+      "forms": [
+        "กิน"
+      ],
+      "english": "to eat"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "ฉันต้องนอนแล้ว แต่มีแมวนอนบนที่นอนของฉัน",
+        "มันคือโมจิ แมวของฉัน",
+        "โมจิก็มีที่นอนนะ แต่มันไม่ไปนอน"
+      ],
+      "english": [
+        "I have to go to bed now. But there’s a cat sleeping in my bed.",
+        "It’s Mochi, my cat.",
+        "Mochi has a bed too, but he won’t go and sleep in it."
+      ],
+      "choices": [
+        {
+          "english": "Tell Mochi that this is your bed.",
+          "answers": [
+            "นี่ที่นอนของฉัน",
+            "นี่ที่นอนของฉันนะ",
+            "โมจิ นี่ที่นอนของฉัน"
+          ],
+          "to": "mine"
+        },
+        {
+          "english": "Tell Mochi to go and sleep in his own bed.",
+          "answers": [
+            "ไปนอนบนที่นอนของโมจิ",
+            "โมจิ ไปนอนบนที่นอนของโมจิสิ",
+            "ไปนอนที่นอนของโมจินะ"
+          ],
+          "to": "go"
+        }
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "“โมจิ นี่ที่นอนของฉันนะ ไม่ใช่ของโมจิ”",
+        "โมจิรู้ว่านี่ไม่ใช่ที่นอนของมัน แต่มันก็ไม่ไป"
+      ],
+      "english": [
+        "“Mochi, this is my bed. It isn’t Mochi’s.”",
+        "Mochi knows that this isn’t his bed. But he still doesn’t go."
+      ],
+      "choices": [
+        {
+          "english": "Tell Mochi that there’s fish.",
+          "answers": [
+            "มีปลา",
+            "มีปลานะ",
+            "โมจิ มีปลานะ"
+          ],
+          "to": "fish"
+        },
+        {
+          "english": "Say that you’re going to put Mochi out.",
+          "answers": [
+            "ฉันจะเอาโมจิออกไป",
+            "ฉันจะเอาแมวออกไป"
+          ],
+          "to": "carry"
+        },
+        {
+          "english": "Say that you’re going to sleep in Mochi’s bed.",
+          "answers": [
+            "ฉันจะไปนอนบนที่นอนของโมจิ",
+            "ฉันจะนอนบนที่นอนของโมจิ",
+            "ฉันจะไปนอนที่นอนของโมจิ"
+          ],
+          "to": "catbed"
+        }
+      ]
+    },
+    {
+      "id": "go",
+      "text": [
+        "“โมจิ ไปนอนบนที่นอนของโมจิสิ”",
+        "โมจิไม่ไป มันไม่ทำอะไรเลย"
+      ],
+      "english": [
+        "“Mochi, go and sleep in your own bed.”",
+        "Mochi doesn’t go. He doesn’t do anything at all."
+      ],
+      "choices": [
+        {
+          "english": "Tell Mochi that there’s fish.",
+          "answers": [
+            "มีปลา",
+            "มีปลานะ",
+            "โมจิ มีปลานะ"
+          ],
+          "to": "fish"
+        },
+        {
+          "english": "Say that you’re going to put Mochi out.",
+          "answers": [
+            "ฉันจะเอาโมจิออกไป",
+            "ฉันจะเอาแมวออกไป"
+          ],
+          "to": "carry"
+        },
+        {
+          "english": "Say that you’re going to sleep in Mochi’s bed.",
+          "answers": [
+            "ฉันจะไปนอนบนที่นอนของโมจิ",
+            "ฉันจะนอนบนที่นอนของโมจิ",
+            "ฉันจะไปนอนที่นอนของโมจิ"
+          ],
+          "to": "catbed"
+        }
+      ]
+    },
+    {
+      "id": "fish",
+      "text": [
+        "“โมจิ มีปลานะ”",
+        "ฉันเอาปลามาให้จริงๆ โมจิก็เลยมากินปลา",
+        "ตอนนี้บนที่นอนของฉันไม่มีแมวแล้ว"
+      ],
+      "english": [
+        "“Mochi, there’s fish.”",
+        "I really do bring him some fish, so Mochi comes to eat it.",
+        "Now there’s no cat in my bed anymore."
+      ],
+      "choices": [
+        {
+          "english": "Say that you’re going to sleep now.",
+          "answers": [
+            "ฉันจะนอนแล้ว",
+            "ฉันนอนแล้วนะ",
+            "ตอนนี้ฉันจะนอนแล้ว"
+          ],
+          "to": "fishbed"
+        },
+        {
+          "english": "Tell Mochi to go and sleep in his own bed.",
+          "answers": [
+            "ไปนอนบนที่นอนของโมจิ",
+            "โมจิ ไปนอนบนที่นอนของโมจิสิ",
+            "ไปนอนที่นอนของโมจินะ"
+          ],
+          "to": "own"
+        }
+      ]
+    },
+    {
+      "id": "fishbed",
+      "text": [
+        "ฉันก็เลยนอน แต่แล้วโมจิก็มา",
+        "ตอนนี้ไม่มีปลาแล้ว มันก็เลยมานอนบนที่นอนของฉัน"
+      ],
+      "english": [
+        "So I go to bed. But then Mochi comes.",
+        "The fish is gone now, so he comes to sleep in my bed."
+      ],
+      "choices": [
+        {
+          "english": "Tell Mochi that he can sleep with you.",
+          "answers": [
+            "นอนด้วยก็ได้",
+            "โมจินอนด้วยก็ได้",
+            "โมจินอนด้วยได้นะ"
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Tell Mochi to get out.",
+          "answers": [
+            "ออกไป",
+            "ออกไปเลย",
+            "โมจิ ออกไป"
+          ],
+          "to": "out"
+        }
+      ]
+    },
+    {
+      "id": "carry",
+      "text": [
+        "ฉันเอาโมจิออกไป ตอนนี้ฉันนอนได้แล้ว",
+        "แต่แล้วโมจิก็มา มันมานอนบนที่นอนของฉันด้วย"
+      ],
+      "english": [
+        "I put Mochi out. Now I can go to bed.",
+        "But then Mochi comes. He comes to sleep in my bed too."
+      ],
+      "choices": [
+        {
+          "english": "Tell Mochi that he can sleep with you.",
+          "answers": [
+            "นอนด้วยก็ได้",
+            "โมจินอนด้วยก็ได้",
+            "โมจินอนด้วยได้นะ"
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Tell Mochi to get out.",
+          "answers": [
+            "ออกไป",
+            "ออกไปเลย",
+            "โมจิ ออกไป"
+          ],
+          "to": "out"
+        }
+      ]
+    },
+    {
+      "id": "catbed",
+      "text": [
+        "ฉันไปนอนบนที่นอนของโมจิ แต่ที่นอนนี้ทำมาให้แมวนอน ไม่ใช่ให้คนนอน",
+        "แล้วโมจิก็มา มันมานอนบนที่นอนของมันด้วย",
+        "ตอนนี้บนที่นอนของฉันไม่มีแมวแล้ว"
+      ],
+      "english": [
+        "I go and lie down in Mochi’s bed. But this bed is made for cats to sleep in, not people.",
+        "Then Mochi comes. He comes to sleep in his bed too.",
+        "Now there’s no cat in my bed anymore."
+      ],
+      "choices": [
+        {
+          "english": "Tell Mochi that he can sleep with you.",
+          "answers": [
+            "นอนด้วยก็ได้",
+            "โมจินอนด้วยก็ได้",
+            "โมจินอนด้วยได้นะ"
+          ],
+          "to": "catboth"
+        },
+        {
+          "english": "Say that you’re going to sleep in your own bed.",
+          "answers": [
+            "ฉันจะไปนอนบนที่นอนของฉัน",
+            "ฉันจะนอนบนที่นอนของฉัน",
+            "ฉันจะไปนอนที่นอนของฉัน"
+          ],
+          "to": "swap"
+        }
+      ]
+    },
+    {
+      "id": "out",
+      "text": [
+        "“ออกไปเลยโมจิ! ออกไป!”",
+        "โมจิออกไปแล้ว มันไปนอนบนที่นอนของมัน",
+        "แต่ฉันนอนไม่หลับ ไม่มีโมจิ ฉันก็นอนไม่หลับ"
+      ],
+      "english": [
+        "“Get out, Mochi! Out!”",
+        "Mochi has gone out. He’s gone to sleep in his own bed.",
+        "But I can’t get to sleep. Without Mochi, I can’t get to sleep."
+      ],
+      "choices": [
+        {
+          "english": "Tell Mochi to come here.",
+          "answers": [
+            "โมจิ มานี่",
+            "มานี่สิโมจิ",
+            "มานี่"
+          ],
+          "to": "called"
+        },
+        {
+          "english": "Say that you’re going to sleep in Mochi’s bed.",
+          "answers": [
+            "ฉันจะไปนอนบนที่นอนของโมจิ",
+            "ฉันจะนอนบนที่นอนของโมจิ",
+            "ฉันจะไปนอนที่นอนของโมจิ"
+          ],
+          "to": "catboth"
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "โมจินอนหลับ แล้วฉันก็นอนหลับด้วย",
+        "ตอนนี้ที่นอนของฉันเป็นของเราแล้ว"
+      ],
+      "english": [
+        "Mochi falls asleep, and then I fall asleep too.",
+        "Now my bed is our bed."
+      ]
+    },
+    {
+      "id": "called",
+      "text": [
+        "โมจิมาแล้ว มันมานอนด้วย",
+        "ตอนนี้มีแมวบนที่นอนของฉันแล้ว ฉันก็เลยนอนหลับได้"
+      ],
+      "english": [
+        "Mochi comes. He comes to sleep with me.",
+        "Now there’s a cat in my bed, so I can sleep."
+      ]
+    },
+    {
+      "id": "catboth",
+      "text": [
+        "ตอนนี้ฉันนอนบนที่นอนของแมว มีโมจินอนด้วย",
+        "โมจินอนหลับ ฉันก็นอนหลับ",
+        "แต่บนที่นอนของฉันไม่มีใครเลย"
+      ],
+      "english": [
+        "Now I’m lying in the cat’s bed, with Mochi next to me.",
+        "Mochi falls asleep, and so do I.",
+        "But there’s nobody at all in my bed."
+      ]
+    },
+    {
+      "id": "own",
+      "text": [
+        "“โมจิ ไปนอนบนที่นอนของโมจินะ”",
+        "โมจิได้ปลาแล้ว มันก็เลยไปนอน",
+        "มันนอนบนที่นอนของมัน ฉันก็นอนบนที่นอนของฉัน",
+        "ตอนนี้ฉันนอนหลับได้แล้ว"
+      ],
+      "english": [
+        "“Mochi, go and sleep in your own bed, OK?”",
+        "Mochi has got his fish now, so he goes to bed.",
+        "He sleeps in his bed, and I sleep in my bed.",
+        "Now I can sleep."
+      ]
+    },
+    {
+      "id": "swap",
+      "text": [
+        "โมจิไม่มาด้วย มันนอนหลับแล้ว",
+        "มันนอนบนที่นอนของมัน ฉันก็นอนบนที่นอนของฉัน",
+        "ตอนนี้ฉันนอนหลับได้แล้ว"
+      ],
+      "english": [
+        "Mochi doesn’t come with me. He’s already asleep.",
+        "He sleeps in his bed, and I sleep in my bed.",
+        "Now I can sleep."
+      ]
+    }
+  ]
+}

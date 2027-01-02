@@ -1,0 +1,419 @@
+{
+  "language": "tha",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "ยายเรียกผิดคน",
+  "title_english": "Grandma Calls Me Someone Else",
+  "genre": "family drama",
+  "names": [
+    "ทองใบ",
+    "ประยูร"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "ยาย"
+      ],
+      "english": "grandmother (your mother's mother)"
+    },
+    {
+      "forms": [
+        "จับมือ"
+      ],
+      "english": "to hold someone's hand"
+    },
+    {
+      "forms": [
+        "ป่วย"
+      ],
+      "english": "ill"
+    },
+    {
+      "forms": [
+        "วันต่อมา"
+      ],
+      "english": "the next day"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "วันนี้ผมอยู่กับยายทองใบ แม่ออกไปซื้อของ เดี๋ยวก็กลับมา",
+        "ตอนนี้ยายลืมอะไรเยอะมาก บางทียายก็รู้ว่าผมเป็นใคร บางทีก็ไม่รู้",
+        "ยายมองหน้าผม แล้วก็ยิ้ม “พี่ประยูร! พี่มาแล้ว ฉันรอพี่มานานมาก”",
+        "แม่เคยเล่าเรื่องประยูรให้ผมฟัง เขาคือคนที่ยายรักก่อนที่ยายจะแต่งงาน แต่คืนหนึ่งเขาขึ้นเรือไป แล้วก็ไม่กลับมาอีกเลย เขาตายไปนานแล้ว"
+      ],
+      "english": [
+        "Today I'm with Grandma Thongbai. Mom has gone out shopping and will be back soon.",
+        "Grandma forgets a lot now. Sometimes she knows who I am, and sometimes she doesn't.",
+        "Grandma looks at my face and smiles. “Prayoon! You've come. I've waited for you for so long.”",
+        "Mom has told me about Prayoon. He's the man Grandma loved before she got married. But one night he left on a ship, and he never came back. He died long ago."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're her grandson.",
+          "answers": [
+            "ผมเป็นหลานยายครับ",
+            "ผมเป็นหลานครับยาย",
+            "ยายครับ ผมเป็นหลาน"
+          ],
+          "to": "grandson"
+        },
+        {
+          "english": "Answer as Prayoon: tell her you're here.",
+          "answers": [
+            "ผมมาแล้ว",
+            "ผมมาแล้วครับ",
+            "พี่มาแล้ว"
+          ],
+          "to": "came"
+        }
+      ]
+    },
+    {
+      "id": "grandson",
+      "text": [
+        "“หลานเหรอ หลานฉันยังเป็นเด็กอยู่เลย เพิ่งเริ่มไปโรงเรียน” ยายบอก",
+        "แล้วยายก็หยุดยิ้ม “พี่ยังโกรธฉันใช่ไหม พี่ถึงพูดแบบนี้”"
+      ],
+      "english": [
+        "“My grandson? My grandson is still a child. He's only just started school,” says Grandma.",
+        "Then she stops smiling. “You're still angry with me, aren't you? That's why you say this.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why Prayoon would be angry.",
+          "answers": [
+            "ทำไมผมต้องโกรธครับ",
+            "ทำไมต้องโกรธครับ",
+            "โกรธเรื่องอะไรครับ"
+          ],
+          "to": "night"
+        },
+        {
+          "english": "Show her a photo of the two of you.",
+          "answers": [
+            "ยายดูรูปนี้สิครับ",
+            "ยายครับ ดูรูปนี้สิ",
+            "ดูรูปของเราสิครับ"
+          ],
+          "to": "photo"
+        }
+      ]
+    },
+    {
+      "id": "came",
+      "text": [
+        "“นั่งก่อนสิพี่ ฉันมีเรื่องต้องบอกพี่ เรื่องคืนนั้น”",
+        "แม่เล่าแค่ว่าคืนนั้นประยูรขึ้นเรือไป ผมไม่รู้ว่าเกิดอะไรขึ้นอีก"
+      ],
+      "english": [
+        "“Do sit down. There's something I have to tell you. About that night.”",
+        "Mom only told me that Prayoon left on the ship that night. I don't know what else happened."
+      ],
+      "choices": [
+        {
+          "english": "Ask her what happened that night.",
+          "answers": [
+            "คืนนั้นเกิดอะไรขึ้นครับ",
+            "คืนนั้นมีอะไรครับ",
+            "เกิดอะไรขึ้นคืนนั้นครับ"
+          ],
+          "to": "night"
+        },
+        {
+          "english": "Tell her that you have to go.",
+          "answers": [
+            "ผมต้องไปแล้วครับ",
+            "ผมต้องไปแล้ว",
+            "ผมไปก่อนนะครับ"
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "“อย่าไปนะพี่! คืนนั้นพี่ก็ไป แล้วฉันก็ไม่ได้บอกอะไรพี่เลย”",
+        "ยายจับมือผมไว้"
+      ],
+      "english": [
+        "“Don't go! That night you left too, and I never got to tell you anything.”",
+        "Grandma holds on to my hand."
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll stay and listen.",
+          "answers": [
+            "ผมจะอยู่ฟังครับ",
+            "ผมไม่ไปแล้ว ผมจะฟังครับ",
+            "ผมจะอยู่ฟัง"
+          ],
+          "to": "night"
+        },
+        {
+          "english": "Tell her you really have to go.",
+          "answers": [
+            "ผมต้องไปจริงๆ ครับ",
+            "ผมต้องไปจริงๆ",
+            "ผมอยู่ไม่ได้ครับ"
+          ],
+          "to": "end_leave"
+        }
+      ]
+    },
+    {
+      "id": "night",
+      "text": [
+        "“คืนนั้นเราจะหนีไปด้วยกัน พี่บอกให้ฉันไปหาพี่ที่เรือ แต่ฉันไม่ได้ไป”",
+        "ยายร้องไห้ “ฉันอยากไปนะพี่ แต่แม่ฉันป่วยมาก ไม่มีใครดูแลแม่เลย ฉันออกจากบ้านไม่ได้”",
+        "“แล้วเรือก็ออกไป ฉันไม่เคยได้บอกพี่เลยว่าทำไม พี่คงคิดว่าฉันไม่รักพี่”"
+      ],
+      "english": [
+        "“That night we were going to run away together. You told me to come to you at the ship. But I didn't go.”",
+        "Grandma is crying. “I wanted to go. But my mother was very ill, and there was nobody to look after her. I couldn't leave the house.”",
+        "“And then the ship left. I never got to tell you why. You must have thought I didn't love you.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her, as Prayoon, that you're not angry.",
+          "answers": [
+            "ผมไม่โกรธครับ",
+            "ผมไม่โกรธ",
+            "พี่ไม่โกรธ",
+            "ผมไม่เคยโกรธเลยครับ"
+          ],
+          "to": "forgive"
+        },
+        {
+          "english": "Tell her that you're not Prayoon.",
+          "answers": [
+            "ผมไม่ใช่ประยูรครับ",
+            "ยายครับ ผมไม่ใช่ประยูร",
+            "ผมไม่ใช่พี่ประยูรครับ"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "forgive",
+      "text": [
+        "“ไม่โกรธจริงๆ เหรอ”",
+        "“จริงๆ ครับ ตอนนี้ผมเข้าใจแล้ว”",
+        "ยายหยุดร้องไห้ “ฉันอยากบอกพี่มานานแล้ว วันนี้ได้บอกแล้ว ดีจังเลย”"
+      ],
+      "english": [
+        "“You're really not angry?”",
+        "“Really. I understand now.”",
+        "Grandma stops crying. “I've wanted to tell you for so long. Today I have. That's so good.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her how her life has been.",
+          "answers": [
+            "ชีวิตเป็นยังไงบ้างครับ",
+            "แล้วชีวิตเป็นยังไงบ้าง",
+            "ชีวิตของเธอเป็นยังไงบ้าง"
+          ],
+          "to": "life"
+        },
+        {
+          "english": "Tell her to rest: you'll be right here.",
+          "answers": [
+            "นอนพักนะครับ ผมอยู่ตรงนี้",
+            "พักก่อนนะครับ ผมจะอยู่ตรงนี้",
+            "พักเถอะครับ ผมอยู่นี่"
+          ],
+          "to": "end_rest"
+        }
+      ]
+    },
+    {
+      "id": "life",
+      "text": [
+        "“ฉันแต่งงานแล้วนะพี่ เขาเป็นคนดี ฉันรักเขามาก พี่อย่าเสียใจนะ”",
+        "“ไม่เสียใจครับ ดีแล้ว”",
+        "“ฉันมีหลานคนหนึ่งด้วย เขาเป็นเด็กดี มาหาฉันทุกวันเลย”",
+        "ยายกำลังพูดถึงผม"
+      ],
+      "english": [
+        "“I got married, you know. He was a good man, and I loved him very much. Don't be sad.”",
+        "“I'm not sad. That's good.”",
+        "“I have a grandson too. He's a good boy. He comes to see me every day.”",
+        "Grandma is talking about me."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that her grandson loves her very much.",
+          "answers": [
+            "หลานรักยายมากครับ",
+            "หลานก็รักยายครับ",
+            "หลานของยายรักยายมากครับ"
+          ],
+          "to": "end_know"
+        },
+        {
+          "english": "Say goodbye as Prayoon.",
+          "answers": [
+            "ผมไปก่อนนะครับ",
+            "ผมต้องไปแล้วครับ",
+            "พี่ไปแล้วนะ",
+            "ผมไปแล้วนะ"
+          ],
+          "to": "end_bye"
+        }
+      ]
+    },
+    {
+      "id": "photo",
+      "text": [
+        "ผมเอารูปให้ยายดู ในรูปมียายกับผม ถ่ายไว้เมื่อปีก่อน",
+        "“นี่ยาย แล้วนี่ก็ผมครับ”",
+        "ยายดูรูป แล้วก็มองหน้าผม “จริงด้วย หลานยายเอง… แล้วพี่ประยูรอยู่ที่ไหนล่ะ ยายมีเรื่องต้องบอกเขา”"
+      ],
+      "english": [
+        "I show Grandma a photo. It's of Grandma and me, taken a year ago.",
+        "“This is you, Grandma, and this is me.”",
+        "Grandma looks at the photo, and then at my face. “So it is. It's my own grandson… Then where is Prayoon? There's something I have to tell him.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: Prayoon is dead.",
+          "answers": [
+            "เขาไม่อยู่แล้วครับ เขาตายไปนานแล้ว",
+            "เขาตายไปนานแล้วครับ",
+            "ประยูรตายไปนานแล้วครับ"
+          ],
+          "to": "end_truth"
+        },
+        {
+          "english": "Offer to tell him for her.",
+          "answers": [
+            "ผมจะบอกเขาให้ครับ",
+            "ผมบอกเขาให้ไหมครับ",
+            "เดี๋ยวผมบอกเขาให้ครับ"
+          ],
+          "to": "end_message"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "ยายมองหน้าผมนานมาก “ไม่ใช่เหรอ… จริงด้วย นี่หลานยายนี่”",
+        "“ครับยาย”",
+        "“แล้วพี่ประยูรอยู่ที่ไหนล่ะ ยายต้องบอกเขาเรื่องคืนนั้น”"
+      ],
+      "english": [
+        "Grandma looks at my face for a very long time. “You're not?… No, you're not. You're my grandson.”",
+        "“Yes, Grandma.”",
+        "“Then where is Prayoon? I have to tell him about that night.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: Prayoon is dead.",
+          "answers": [
+            "เขาไม่อยู่แล้วครับ เขาตายไปนานแล้ว",
+            "เขาตายไปนานแล้วครับ",
+            "ประยูรตายไปนานแล้วครับ"
+          ],
+          "to": "end_truth"
+        },
+        {
+          "english": "Offer to tell him for her.",
+          "answers": [
+            "ผมจะบอกเขาให้ครับ",
+            "ผมบอกเขาให้ไหมครับ",
+            "เดี๋ยวผมบอกเขาให้ครับ"
+          ],
+          "to": "end_message"
+        }
+      ]
+    },
+    {
+      "id": "end_leave",
+      "text": [
+        "ผมไม่รู้ว่าต้องพูดอะไร ผมก็เลยออกไปรอแม่ที่ประตู ผมได้ยินยายเรียก “พี่ประยูร… พี่ประยูร…” แล้วก็เงียบไป",
+        "แม่กลับมาแล้วก็ถามยายว่า “วันนี้เป็นยังไงบ้างคะแม่”",
+        "“พี่ประยูรมาหาแม่” ยายตอบ “แต่เขารีบไป แม่ก็เลยไม่ได้บอกเขาเรื่องคืนนั้น”"
+      ],
+      "english": [
+        "I don't know what I should say, so I go out and wait for Mom at the door. I hear Grandma calling, “Prayoon… Prayoon…” Then she goes quiet.",
+        "Mom gets back and asks Grandma, “How was your day?”",
+        "“Prayoon came to see me,” Grandma answers. “But he left in a hurry. So I didn't get to tell him about that night.”"
+      ]
+    },
+    {
+      "id": "end_rest",
+      "text": [
+        "ยายนอนลง แล้วก็จับมือผมไว้ ผมก็เลยนั่งอยู่ตรงนั้น ไม่ไปไหน",
+        "แม่กลับมาแล้วก็ถามผมว่า “ยายเป็นยังไงบ้าง”",
+        "“ดีครับ วันนี้ยายได้คุยกับคนที่ยายอยากคุยด้วยแล้ว”"
+      ],
+      "english": [
+        "Grandma lies down and holds my hand. So I sit there and don't go anywhere.",
+        "When Mom gets back, she asks me, “How's Grandma?”",
+        "“She's fine. Today she got to talk to the person she wanted to talk to.”"
+      ]
+    },
+    {
+      "id": "end_know",
+      "text": [
+        "ยายมองหน้าผม แล้วก็ยิ้ม “รู้สิ ยายก็รักหลานเหมือนกัน”",
+        "“ยายรู้แล้วเหรอครับว่าผมเป็นใคร”",
+        "“หลานยายไง จะเป็นใครล่ะ” ยายจับมือผม “มานานหรือยัง กินอะไรหรือยังลูก”"
+      ],
+      "english": [
+        "Grandma looks at my face and smiles. “I know. And I love you too.”",
+        "“Do you know who I am now, Grandma?”",
+        "“You're my grandson. Who else would you be?” Grandma holds my hand. “Have you been here long? Have you eaten, dear?”"
+      ]
+    },
+    {
+      "id": "end_bye",
+      "text": [
+        "“ไปเถอะพี่ คืนนั้นพี่ต้องไปคนเดียว ไม่มีใครไปส่ง วันนี้ฉันจะไปส่งพี่เอง”",
+        "ยายเดินกับผมไปถึงประตู แล้วก็ยืนยิ้มให้ผม",
+        "ผมเดินออกไป รอนิดหน่อย แล้วก็เดินกลับเข้ามา",
+        "“อ้าว หลานยายมาแล้ว” ยายบอก “พี่ประยูรเพิ่งไปเอง”"
+      ],
+      "english": [
+        "“Go on, then. That night you had to go alone, with nobody to see you off. Today I'll see you off myself.”",
+        "Grandma walks with me to the door and stands there smiling at me.",
+        "I go out, wait a little, and walk back in.",
+        "“Oh, here's my grandson,” says Grandma. “Prayoon has only just left.”"
+      ]
+    },
+    {
+      "id": "end_truth",
+      "text": [
+        "ยายร้องไห้ “คืนนั้นยายจะหนีไปกับเขา แต่ยายไปไม่ได้ เพราะแม่ของยายป่วยมาก เขาไม่เคยรู้เลย”",
+        "ผมจับมือยาย “เล่าเรื่องเขาให้ผมฟังสิครับ ผมอยากรู้จักเขา”",
+        "ยายเล่าให้ผมฟังทุกอย่าง เรื่องเพลงที่เขาชอบ แล้วก็เรื่องที่เขาเคยทำให้ยายยิ้ม ตอนที่แม่ของผมกลับมา ยายก็ยิ้มได้แล้ว"
+      ],
+      "english": [
+        "Grandma cries. “I was going to run away with him that night, but I couldn't go, because my mother was very ill. He never knew.”",
+        "I hold her hand. “Tell me about him. I'd like to know him.”",
+        "Grandma tells me everything: the songs he liked, and the things he did to make her smile. By the time my mom gets back, she can smile again."
+      ]
+    },
+    {
+      "id": "end_message",
+      "text": [
+        "“บอกเขานะ ว่าคืนนั้นยายอยากหนีไปกับเขาจริงๆ แต่แม่ของยายป่วยมาก ยายก็เลยไม่ได้ไปที่เรือ”",
+        "“ครับยาย ผมจะบอกเขา”",
+        "ผมถามแม่ว่าเรือที่ประยูรขึ้นออกจากที่ไหน วันต่อมา ผมไปที่นั่น ไม่มีใครอยู่เลย แต่ผมก็พูดกับประยูร บอกเขาทุกอย่าง",
+        "ผมกลับมาบอกยาย ยายก็ยิ้ม “ขอบคุณนะลูก”"
+      ],
+      "english": [
+        "“Tell him that I really wanted to run away with him that night. But my mother was very ill, so I didn't go to the ship.”",
+        "“Yes, Grandma. I'll tell him.”",
+        "I ask Mom where the ship Prayoon took left from. The next day I go there. There's nobody around, but I talk to Prayoon and tell him everything.",
+        "I come back and tell Grandma, and she smiles. “Thank you, dear.”"
+      ]
+    }
+  ]
+}

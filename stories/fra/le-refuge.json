@@ -1,0 +1,493 @@
+{
+  "language": "fra",
+  "grams": 750,
+  "choice_grams": 750,
+  "title": "Le refuge",
+  "title_english": "The Mountain Hut",
+  "genre": "adventure",
+  "names": [
+    "Hugo",
+    "Maëlle"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "refuge"
+      ],
+      "english": "mountain hut"
+    },
+    {
+      "forms": [
+        "lac"
+      ],
+      "english": "lake"
+    },
+    {
+      "forms": [
+        "tempête"
+      ],
+      "english": "storm"
+    },
+    {
+      "forms": [
+        "lampe"
+      ],
+      "english": "lamp"
+    },
+    {
+      "forms": [
+        "voit"
+      ],
+      "english": "can see"
+    },
+    {
+      "forms": [
+        "mettre"
+      ],
+      "english": "to put"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "On est trois : Hugo, Maëlle et moi. Hugo est mon frère. Ce soir, on va dormir dans un refuge.",
+        "Mais Maëlle n'est pas là. Avant de partir, elle m'a dit : « Je vais au lac. Je veux le voir avant la nuit. » Moi, je sais où est le lac.",
+        "Maintenant, c'est la nuit, et c'est la tempête. On n'a qu'une lampe, et elle est ici, avec nous.",
+        "— Où est Maëlle ? me dit Hugo. Il faut faire quelque chose !"
+      ],
+      "english": [
+        "There are three of us: Hugo, Maëlle and me. Hugo is my brother. Tonight, we're going to sleep in a mountain hut.",
+        "But Maëlle isn't here. Before leaving, she told me: “I'm going to the lake. I want to see it before night.” I know where the lake is.",
+        "Now it's night, and there's a storm. We only have one lamp, and it's here with us.",
+        "“Where is Maëlle?” Hugo says to me. “We have to do something!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that she's at the lake.",
+          "answers": [
+            "Elle est au lac.",
+            "Maëlle est au lac."
+          ],
+          "to": "lake"
+        },
+        {
+          "english": "Tell him that we have to wait here.",
+          "answers": [
+            "Il faut attendre ici.",
+            "On doit attendre ici."
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "lake",
+      "text": [
+        "— Au lac ? me dit Hugo. Avec cette tempête ?",
+        "Dehors, on ne voit rien.",
+        "— Sans lampe, elle ne peut pas voir le refuge ! me dit-il.",
+        "On peut aller au lac avec la lampe. Ou alors, on peut mettre la lampe dehors. Comme ça, Maëlle va voir où est le refuge."
+      ],
+      "english": [
+        "“At the lake?” Hugo says to me. “In this storm?”",
+        "Outside, you can't see anything.",
+        "“Without a lamp, she can't see the hut!” he says to me.",
+        "We can go to the lake with the lamp. Or else we can put the lamp outside. That way, Maëlle will see where the hut is."
+      ],
+      "choices": [
+        {
+          "english": "Say: let's go to the lake with the lamp.",
+          "answers": [
+            "On va au lac avec la lampe.",
+            "On y va avec la lampe."
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Say that you have to put the lamp outside.",
+          "answers": [
+            "Il faut mettre la lampe dehors.",
+            "On doit mettre la lampe dehors."
+          ],
+          "to": "light"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "— Attendre ? me dit Hugo. Maëlle est dehors, avec cette tempête ! Moi, je ne peux pas attendre !",
+        "Et le voilà déjà à la porte, sans la lampe. Il va trop vite ! Et il ne sait pas où est Maëlle."
+      ],
+      "english": [
+        "“Wait?” Hugo says to me. “Maëlle is outside, in this storm! I can't wait!”",
+        "And there he is at the door already, without the lamp. He's going too fast! And he doesn't know where Maëlle is."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that she's at the lake.",
+          "answers": [
+            "Elle est au lac.",
+            "Attends ! Elle est au lac."
+          ],
+          "to": "lake"
+        },
+        {
+          "english": "Tell him that you're waiting here.",
+          "answers": [
+            "Moi, j'attends ici.",
+            "J'attends ici."
+          ],
+          "to": "gone"
+        }
+      ]
+    },
+    {
+      "id": "gone",
+      "text": [
+        "Hugo est parti. Je suis seul au refuge, avec la lampe.",
+        "Un peu plus tard, il y a quelqu'un à la porte. Mais ce n'est pas Hugo. C'est Maëlle !",
+        "— Me voilà ! me dit-elle. On a du mal à voir le refuge, sans lampe ! Et Hugo, où est-il ?",
+        "— Il est dehors, sans lampe. Et il ne sait pas où tu es.",
+        "— Mais je t'ai dit : « Je vais au lac » !",
+        "— Je sais. Je voulais le dire à Hugo, mais il est parti trop vite."
+      ],
+      "english": [
+        "Hugo is gone. I'm alone in the hut, with the lamp.",
+        "A little later, there's somebody at the door. But it isn't Hugo. It's Maëlle!",
+        "“Here I am!” she says to me. “It's hard to see the hut without a lamp! And Hugo, where is he?”",
+        "“He's outside, without a lamp. And he doesn't know where you are.”",
+        "“But I told you: 'I'm going to the lake'!”",
+        "“I know. I wanted to tell Hugo, but he left too quickly.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you have to put the lamp outside.",
+          "answers": [
+            "Il faut mettre la lampe dehors.",
+            "On doit mettre la lampe dehors."
+          ],
+          "to": "end_door"
+        },
+        {
+          "english": "Say: let's go out there with the lamp.",
+          "answers": [
+            "On y va avec la lampe.",
+            "On va voir dehors avec la lampe."
+          ],
+          "to": "end_circle"
+        }
+      ]
+    },
+    {
+      "id": "light",
+      "text": [
+        "La lampe est dehors, à la porte du refuge. On doit attendre.",
+        "— Je ne peux plus attendre, me dit Hugo. Je veux aller au lac !",
+        "— Sans lampe ?",
+        "— Oui, sans lampe !"
+      ],
+      "english": [
+        "The lamp is outside, at the door of the hut. We have to wait.",
+        "“I can't wait any longer,” Hugo says to me. “I want to go to the lake!”",
+        "“Without a lamp?”",
+        "“Yes, without a lamp!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to wait a little longer.",
+          "answers": [
+            "Attends encore un peu.",
+            "Non, attends encore un peu."
+          ],
+          "to": "end_light"
+        },
+        {
+          "english": "Tell him to go, you're waiting here.",
+          "answers": [
+            "Vas-y, j'attends ici.",
+            "Vas-y. Moi, j'attends ici."
+          ],
+          "to": "split"
+        }
+      ]
+    },
+    {
+      "id": "split",
+      "text": [
+        "Hugo est parti. Un peu plus tard, il y a quelqu'un à la porte. C'est Maëlle !",
+        "— J'ai vu la lampe ! me dit-elle. Et Hugo, où est-il ?",
+        "— Au lac. Il y est allé pour toi.",
+        "— Mais moi, je ne suis plus au lac !"
+      ],
+      "english": [
+        "Hugo is gone. A little later, there's somebody at the door. It's Maëlle!",
+        "“I saw the lamp!” she says to me. “And Hugo, where is he?”",
+        "“At the lake. He went there for you.”",
+        "“But I'm not at the lake anymore!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you have to wait for him here.",
+          "answers": [
+            "On doit l'attendre ici.",
+            "Il faut l'attendre ici."
+          ],
+          "to": "end_door"
+        },
+        {
+          "english": "Say: let's go to the lake with the lamp.",
+          "answers": [
+            "On va au lac avec la lampe.",
+            "On y va avec la lampe."
+          ],
+          "to": "end_hugo"
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "On est dehors, Hugo et moi. On a la lampe, mais on a du mal à voir où on va.",
+        "— Maëlle ! Maëlle ! dit Hugo.",
+        "Rien.",
+        "— On dirait qu'il y a quelqu'un par là ! me dit Hugo.",
+        "Moi, je crois qu'il n'y a personne. Et je sais que le lac, c'est par ici."
+      ],
+      "english": [
+        "We're outside, Hugo and I. We have the lamp, but it's hard to see where we're going.",
+        "“Maëlle! Maëlle!” says Hugo.",
+        "Nothing.",
+        "“It looks like there's somebody that way!” Hugo says to me.",
+        "I think there's nobody. And I know that the lake is this way."
+      ],
+      "choices": [
+        {
+          "english": "Say: let's go to the lake.",
+          "answers": [
+            "On va au lac.",
+            "Non, on va au lac."
+          ],
+          "to": "atlake"
+        },
+        {
+          "english": "Say all right, let's go that way.",
+          "answers": [
+            "D'accord, on va par là.",
+            "On va par là."
+          ],
+          "to": "lost"
+        }
+      ]
+    },
+    {
+      "id": "atlake",
+      "text": [
+        "Voici le lac. Et Maëlle est là !",
+        "— Ah, c'est vous, dit-elle. Je ne sais plus où est le refuge. Alors, je vais dormir ici.",
+        "— Dormir ici ? me dit Hugo. Avec cette tempête, elle va mourir !"
+      ],
+      "english": [
+        "Here's the lake. And Maëlle is there!",
+        "“Ah, it's you,” she says. “I don't know where the hut is anymore. So I'm going to sleep here.”",
+        "“Sleep here?” Hugo says to me. “In this storm, she's going to die!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Maëlle to come with you to the hut.",
+          "answers": [
+            "Viens avec nous au refuge.",
+            "Maëlle, viens au refuge avec nous !"
+          ],
+          "to": "end_back"
+        },
+        {
+          "english": "Tell Maëlle you're going to wait here with her.",
+          "answers": [
+            "On va attendre ici avec toi.",
+            "Maëlle, on va attendre ici avec toi."
+          ],
+          "to": "end_lead"
+        }
+      ]
+    },
+    {
+      "id": "lost",
+      "text": [
+        "On va par là, mais il n'y a personne. Et maintenant, je ne sais plus où est le refuge.",
+        "— C'est vous ?",
+        "C'est Maëlle !",
+        "— J'étais au lac, dit-elle, et j'ai vu la lampe. Alors, où est le refuge ?",
+        "— Je ne sais plus, lui dit Hugo.",
+        "Mais moi, si je sais où est le lac, je sais aussi où est le refuge."
+      ],
+      "english": [
+        "We go that way, but there's nobody. And now I don't know where the hut is anymore.",
+        "“Is that you?”",
+        "It's Maëlle!",
+        "“I was at the lake,” she says, “and I saw the lamp. So, where is the hut?”",
+        "“I don't know anymore,” Hugo tells her.",
+        "But if I know where the lake is, I know where the hut is too."
+      ],
+      "choices": [
+        {
+          "english": "Ask Maëlle where the lake is.",
+          "answers": [
+            "Où est le lac ?",
+            "Maëlle, où est le lac ?"
+          ],
+          "to": "end_found"
+        },
+        {
+          "english": "Say that you have to wait here.",
+          "answers": [
+            "On doit attendre ici.",
+            "Il faut attendre ici."
+          ],
+          "to": "end_night"
+        }
+      ]
+    },
+    {
+      "id": "end_back",
+      "text": [
+        "On va au refuge, la main dans la main.",
+        "— Le refuge ! dit-elle. Je vois le refuge !",
+        "Un peu plus tard, on est tous les trois au refuge. Dehors, c'est toujours la tempête. Nous, on va manger.",
+        "— Alors, c'était comment, le lac ? dit Hugo.",
+        "— Très bien, dit Maëlle. Avant la tempête !"
+      ],
+      "english": [
+        "We go to the hut, hand in hand.",
+        "“The hut!” she says. “I see the hut!”",
+        "A little later, all three of us are in the hut. Outside, the storm is still going. As for us, we're going to eat.",
+        "“So, how was the lake?” says Hugo.",
+        "“Very nice,” says Maëlle. “Before the storm!”"
+      ]
+    },
+    {
+      "id": "end_lead",
+      "text": [
+        "— Attendre ici ? me dit Hugo. Mais on va tous mourir !",
+        "Et maintenant, c'est lui qui a la lampe.",
+        "— Allez, vite, au refuge ! Tous les deux !",
+        "On va au refuge avec lui, et tout va bien.",
+        "— Merci, Hugo, dit Maëlle. Moi, je voulais juste dormir."
+      ],
+      "english": [
+        "“Wait here?” Hugo says to me. “But we're all going to die!”",
+        "And now he's the one who has the lamp.",
+        "“Come on, quickly, to the hut! Both of you!”",
+        "We go to the hut with him, and everything is fine.",
+        "“Thank you, Hugo,” says Maëlle. “I just wanted to sleep.”"
+      ]
+    },
+    {
+      "id": "end_found",
+      "text": [
+        "— Le lac ? Mais je ne veux plus le voir, moi ! dit Maëlle. C'est par là.",
+        "— Alors, le refuge, c'est par ici !",
+        "On va par ici, tous les trois ensemble. Et voilà la porte du refuge !",
+        "— Demain, dit Hugo, personne ne va au lac."
+      ],
+      "english": [
+        "“The lake? But I don't want to see it anymore!” says Maëlle. “It's that way.”",
+        "“Then the hut is this way!”",
+        "We go this way, all three together. And there's the door of the hut!",
+        "“Tomorrow,” says Hugo, “nobody goes to the lake.”"
+      ]
+    },
+    {
+      "id": "end_night",
+      "text": [
+        "On est tous les trois dehors, et c'est toujours la tempête.",
+        "— Dormir ici, c'est mourir, dit Hugo. Alors, il faut parler !",
+        "Alors, on a parlé. On a parlé du lac, de la vie, de tout.",
+        "Beaucoup plus tard, la tempête n'est plus là.",
+        "— Regarde ! me dit Maëlle. Le refuge ! Il est juste là !"
+      ],
+      "english": [
+        "All three of us are outside, and the storm is still going.",
+        "“To sleep here is to die,” says Hugo. “So we have to talk!”",
+        "So we talked. We talked about the lake, about life, about everything.",
+        "Much later, the storm is gone.",
+        "“Look!” Maëlle says to me. “The hut! It's right there!”"
+      ]
+    },
+    {
+      "id": "end_light",
+      "text": [
+        "— D'accord, me dit Hugo. Mais juste un peu !",
+        "Et un peu plus tard, il y a quelqu'un à la porte. C'est Maëlle !",
+        "— On ne voit rien dehors, dit-elle. Mais j'ai vu la lampe !",
+        "— Moi, je voulais aller au lac, lui dit Hugo.",
+        "— On peut y aller demain, dit Maëlle, tous les trois. Mais pas la nuit !"
+      ],
+      "english": [
+        "“All right,” Hugo says to me. “But just a little!”",
+        "And a little later, there's somebody at the door. It's Maëlle!",
+        "“You can't see anything outside,” she says. “But I saw the lamp!”",
+        "“I wanted to go to the lake,” Hugo tells her.",
+        "“We can go tomorrow,” says Maëlle, “all three of us. But not at night!”"
+      ]
+    },
+    {
+      "id": "end_door",
+      "text": [
+        "La lampe est dehors, et on doit attendre. Maëlle est à la porte.",
+        "— Je crois que c'est lui ! me dit-elle.",
+        "C'est Hugo !",
+        "— J'ai vu la lampe, dit-il. Mais je n'ai pas vu Maëlle !",
+        "— Je suis là, Hugo.",
+        "Nous voilà tous les trois. Et maintenant, personne ne s'en va."
+      ],
+      "english": [
+        "The lamp is outside, and we have to wait. Maëlle is at the door.",
+        "“I think it's him!” she says to me.",
+        "It's Hugo!",
+        "“I saw the lamp,” he says. “But I didn't see Maëlle!”",
+        "“I'm here, Hugo.”",
+        "Here we are, all three of us. And now, nobody is leaving."
+      ]
+    },
+    {
+      "id": "end_circle",
+      "text": [
+        "On va par ici, on va par là.",
+        "— Hugo ! Hugo ! dit Maëlle.",
+        "Rien. Hugo n'est pas là. Alors, on va au refuge.",
+        "Et au refuge, il y a déjà quelqu'un. C'est Hugo !",
+        "— Sans lampe, on ne voit rien dehors ! nous dit-il. Alors, me voilà.",
+        "— Et nous, on était dehors pour toi, avec la lampe ! lui dit Maëlle."
+      ],
+      "english": [
+        "We go this way, we go that way.",
+        "“Hugo! Hugo!” says Maëlle.",
+        "Nothing. Hugo isn't there. So we go to the hut.",
+        "And in the hut, there's already somebody. It's Hugo!",
+        "“Without a lamp, you can't see anything outside!” he says to us. “So here I am.”",
+        "“And we were outside for you, with the lamp!” Maëlle tells him."
+      ]
+    },
+    {
+      "id": "end_hugo",
+      "text": [
+        "Hugo est là, tout seul.",
+        "— Maëlle n'est pas au lac ! me dit-il. Je crois qu'elle est dans l'eau !",
+        "— Mais non, Hugo, dit Maëlle. Je suis là.",
+        "Avec la lampe, on va vite au refuge, tous les trois.",
+        "— Alors, dit Maëlle, c'était bien, le lac ?",
+        "— Non ! dit Hugo."
+      ],
+      "english": [
+        "Hugo is there, all alone.",
+        "“Maëlle isn't at the lake!” he says to me. “I think she's in the water!”",
+        "“No, Hugo,” says Maëlle. “I'm here.”",
+        "With the lamp, we go quickly to the hut, all three of us.",
+        "“So,” says Maëlle, “was the lake nice?”",
+        "“No!” says Hugo."
+      ]
+    }
+  ]
+}

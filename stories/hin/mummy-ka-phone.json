@@ -1,0 +1,415 @@
+{
+  "language": "hin",
+  "grams": 250,
+  "choice_grams": 250,
+  "title": "मम्मी का फ़ोन",
+  "title_english": "Mum's Calling",
+  "genre": "romance",
+  "names": [
+    "करण"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "फ़ोन"
+      ],
+      "english": "phone, phone call"
+    },
+    {
+      "forms": [
+        "कॉफ़ी"
+      ],
+      "english": "coffee"
+    },
+    {
+      "forms": [
+        "मम्मी"
+      ],
+      "english": "Mum"
+    },
+    {
+      "forms": [
+        "पसंद"
+      ],
+      "english": "liked (मुझे पसंद है: I like it)"
+    },
+    {
+      "forms": [
+        "मिलना"
+      ],
+      "english": "to meet"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "आज करण और मैं कॉफ़ी के लिए बाहर हैं।",
+        "मुझे करण बहुत पसंद है। लेकिन मम्मी को उसके बारे में नहीं पता है।",
+        "अरे! मम्मी का फ़ोन है।",
+        "“बेटा, तू कहाँ है?”"
+      ],
+      "english": [
+        "Today Karan and I are out for coffee.",
+        "I like Karan a lot. But Mum doesn't know about him.",
+        "Oh! Mum's calling.",
+        "“Where are you, dear?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're at work.",
+          "answers": [
+            "मैं काम पर हूँ।",
+            "काम पर हूँ।"
+          ],
+          "to": "atwork"
+        },
+        {
+          "english": "Tell her that you're with a friend.",
+          "answers": [
+            "मैं एक दोस्त के साथ हूँ।",
+            "मैं दोस्त के साथ हूँ।",
+            "एक दोस्त के साथ हूँ।"
+          ],
+          "to": "afriend"
+        }
+      ]
+    },
+    {
+      "id": "atwork",
+      "text": [
+        "“ठीक है, बेटा। अपना काम कर।”",
+        "अब मम्मी फ़ोन पर नहीं हैं। लेकिन करण यहाँ है।",
+        "“तुम काम पर हो? तो मैं कौन हूँ? तुम्हारा काम?”"
+      ],
+      "english": [
+        "“All right, dear. Do your work.”",
+        "Now Mum isn't on the phone. But Karan is here.",
+        "“You're at work? Then who am I? Your work?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Mum doesn't know about him.",
+          "answers": [
+            "मम्मी को तुम्हारे बारे में नहीं पता है।",
+            "मम्मी को तुम्हारे बारे में कुछ नहीं पता है।"
+          ],
+          "to": "nodk"
+        },
+        {
+          "english": "Tell him that you like him a lot.",
+          "answers": [
+            "तुम मुझे बहुत पसंद हो।",
+            "मुझे तुम बहुत पसंद हो।"
+          ],
+          "to": "liked"
+        }
+      ]
+    },
+    {
+      "id": "nodk",
+      "text": [
+        "“क्यों नहीं? मेरी मम्मी को तो तुम्हारे बारे में सब पता है!”",
+        "अरे! फिर से मम्मी का फ़ोन है।",
+        "“बेटा, काम हो गया है?”"
+      ],
+      "english": [
+        "“Why not? My mum knows everything about you!”",
+        "Oh! Mum's calling again.",
+        "“Is your work done, dear?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're with Karan.",
+          "answers": [
+            "मैं करण के साथ हूँ।",
+            "मम्मी, मैं करण के साथ हूँ।"
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Tell her that you have work right now.",
+          "answers": [
+            "अभी मुझे काम है।",
+            "मुझे अभी काम है।"
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "liked",
+      "text": [
+        "“मुझे भी तुम बहुत पसंद हो। लेकिन तुम्हारी मम्मी को यह क्यों नहीं पता है?”",
+        "अरे! फिर से मम्मी का फ़ोन है।",
+        "“बेटा, काम हो गया है?”"
+      ],
+      "english": [
+        "“I like you a lot too. But why doesn't your mum know that?”",
+        "Oh! Mum's calling again.",
+        "“Is your work done, dear?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're with Karan.",
+          "answers": [
+            "मैं करण के साथ हूँ।",
+            "मम्मी, मैं करण के साथ हूँ।"
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Tell her that you have work right now.",
+          "answers": [
+            "अभी मुझे काम है।",
+            "मुझे अभी काम है।"
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "“करण? करण कौन है? तू काम पर नहीं है?”",
+        "“नहीं, मम्मी। मैं कॉफ़ी के लिए बाहर हूँ। मुझे करण बहुत पसंद है।”",
+        "“पसंद है? तो वह कभी हमारे घर क्यों नहीं आया? मुझे उससे मिलना है!”"
+      ],
+      "english": [
+        "“Karan? Who's Karan? Aren't you at work?”",
+        "“No, Mum. I'm out for coffee. I like Karan a lot.”",
+        "“You like him? Then why has he never come to our house? I want to meet him!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that this is Karan.",
+          "answers": [
+            "मम्मी, यह करण है।",
+            "यह करण है।",
+            "मम्मी, ये करण है।"
+          ],
+          "to": "phone"
+        },
+        {
+          "english": "Tell Karan: come on, let's go home.",
+          "answers": [
+            "चलो, घर चलो।",
+            "करण, चलो, घर चलो।",
+            "करण, घर चलो।"
+          ],
+          "to": "home"
+        },
+        {
+          "english": "Tell her not today.",
+          "answers": [
+            "आज नहीं, मम्मी।",
+            "आज नहीं।"
+          ],
+          "to": "today"
+        }
+      ]
+    },
+    {
+      "id": "afriend",
+      "text": [
+        "“दोस्त? कौन है वह? उसका घर कहाँ है?”"
+      ],
+      "english": [
+        "“A friend? Who is it? Where do they live?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you like him a lot.",
+          "answers": [
+            "मुझे वह बहुत पसंद है।",
+            "मुझे वो बहुत पसंद है।",
+            "वह मुझे बहुत पसंद है।"
+          ],
+          "to": "love"
+        },
+        {
+          "english": "Tell her that he's just a friend.",
+          "answers": [
+            "वह बस एक दोस्त है।",
+            "वो बस एक दोस्त है।",
+            "बस एक दोस्त है।"
+          ],
+          "to": "justfriend"
+        }
+      ]
+    },
+    {
+      "id": "justfriend",
+      "text": [
+        "“ठीक है, बेटा।”",
+        "अब मम्मी फ़ोन पर नहीं हैं। लेकिन करण यहाँ है।",
+        "“मैं बस एक दोस्त हूँ?”"
+      ],
+      "english": [
+        "“All right, dear.”",
+        "Now Mum isn't on the phone. But Karan is here.",
+        "“I'm just a friend?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, you like him a lot.",
+          "answers": [
+            "नहीं, तुम मुझे बहुत पसंद हो।",
+            "नहीं, मुझे तुम बहुत पसंद हो।"
+          ],
+          "to": "likedf"
+        },
+        {
+          "english": "Tell him yes, he's just a friend.",
+          "answers": [
+            "हाँ, तुम बस एक दोस्त हो।",
+            "हाँ, बस एक दोस्त हो।"
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "likedf",
+      "text": [
+        "“मुझे भी तुम बहुत पसंद हो। लेकिन तुम्हारी मम्मी को यह क्यों नहीं पता है?”",
+        "अरे! फिर से मम्मी का फ़ोन है।",
+        "“बेटा, वह दोस्त अभी भी वहाँ है?”"
+      ],
+      "english": [
+        "“I like you a lot too. But why doesn't your mum know that?”",
+        "Oh! Mum's calling again.",
+        "“Is that friend still there, dear?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, and you like him a lot.",
+          "answers": [
+            "हाँ, और मुझे वह बहुत पसंद है।",
+            "हाँ, मुझे वह बहुत पसंद है।",
+            "हाँ, और वह मुझे बहुत पसंद है।"
+          ],
+          "to": "love"
+        },
+        {
+          "english": "Tell her that nobody is here.",
+          "answers": [
+            "यहाँ कोई नहीं है।",
+            "नहीं, यहाँ कोई नहीं है।",
+            "कोई नहीं है।"
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "love",
+      "text": [
+        "“बहुत पसंद है? तो वह कभी हमारे घर क्यों नहीं आया? मुझे उससे मिलना है!”"
+      ],
+      "english": [
+        "“You like him a lot? Then why has he never come to our house? I want to meet him!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that this is Karan.",
+          "answers": [
+            "मम्मी, यह करण है।",
+            "यह करण है।",
+            "मम्मी, ये करण है।"
+          ],
+          "to": "phone"
+        },
+        {
+          "english": "Tell Karan: come on, let's go home.",
+          "answers": [
+            "चलो, घर चलो।",
+            "करण, चलो, घर चलो।",
+            "करण, घर चलो।"
+          ],
+          "to": "home"
+        },
+        {
+          "english": "Tell her not today.",
+          "answers": [
+            "आज नहीं, मम्मी।",
+            "आज नहीं।"
+          ],
+          "to": "today"
+        }
+      ]
+    },
+    {
+      "id": "phone",
+      "text": [
+        "अब मेरा फ़ोन करण के पास है।",
+        "“जी, मैं करण हूँ… जी, घर में हम दो भाई हैं… जी, मुझे भी कॉफ़ी पसंद है…”",
+        "करण अभी भी फ़ोन पर है। और मैं? मेरे पास बस कॉफ़ी है।",
+        "“करण, मम्मी को क्या चाहिए?”",
+        "“कुछ नहीं। उन्हें मैं पसंद हूँ!”"
+      ],
+      "english": [
+        "Now Karan has my phone.",
+        "“Yes, I'm Karan… Yes, there are two of us brothers at home… Yes, I like coffee too…”",
+        "Karan is still on the phone. And me? I just have coffee.",
+        "“Karan, what does Mum want?”",
+        "“Nothing. She likes me!”"
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "अब हम घर पर हैं: मम्मी, करण और मैं।",
+        "“करण बेटा, और कॉफ़ी? और कुछ चाहिए?”",
+        "“मम्मी, मुझे भी कॉफ़ी चाहिए!”",
+        "“अभी नहीं, बेटा! पहले करण!”",
+        "मुझे लगता है कि मम्मी को भी करण बहुत पसंद है।"
+      ],
+      "english": [
+        "Now we're at home: Mum, Karan and I.",
+        "“More coffee, Karan dear? Do you need anything else?”",
+        "“Mum, I want coffee too!”",
+        "“Not now, dear! Karan first!”",
+        "I think Mum likes Karan a lot too."
+      ]
+    },
+    {
+      "id": "today",
+      "text": [
+        "“ठीक है, आज नहीं। लेकिन जल्दी, बेटा!”",
+        "अब मम्मी फ़ोन पर नहीं हैं।",
+        "“तो अब तुम्हारी मम्मी को मेरे बारे में पता है?”",
+        "“हाँ, करण। अब उन्हें पता है।”",
+        "अरे! फिर से मम्मी का फ़ोन है।",
+        "“बेटा, उसे क्या-क्या पसंद है?”"
+      ],
+      "english": [
+        "“All right, not today. But soon, dear!”",
+        "Now Mum isn't on the phone.",
+        "“So now your mum knows about me?”",
+        "“Yes, Karan. Now she knows.”",
+        "Oh! Mum's calling again.",
+        "“What kinds of things does he like, dear?”"
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "करण को अब कॉफ़ी नहीं चाहिए।",
+        "“मुझे जाना है।”",
+        "अब करण यहाँ नहीं है। फिर से मम्मी का फ़ोन है।",
+        "“बेटा, सब ठीक है?”",
+        "“हाँ, मम्मी। सब ठीक है।”",
+        "लेकिन यहाँ बस मैं हूँ, और दो कॉफ़ी।"
+      ],
+      "english": [
+        "Karan doesn't want his coffee anymore.",
+        "“I have to go.”",
+        "Now Karan isn't here. Mum's calling again.",
+        "“Is everything all right, dear?”",
+        "“Yes, Mum. Everything's all right.”",
+        "But here there's only me, and two coffees."
+      ]
+    }
+  ]
+}

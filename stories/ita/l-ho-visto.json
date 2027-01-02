@@ -1,0 +1,423 @@
+{
+  "language": "ita",
+  "grams": 2500,
+  "choice_grams": 1500,
+  "title": "L'ho visto",
+  "title_english": "I Saw It",
+  "genre": "courtroom drama",
+  "names": [
+    "Franco",
+    "Manuela"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "processo"
+      ],
+      "english": "trial"
+    },
+    {
+      "forms": [
+        "giudice"
+      ],
+      "english": "judge"
+    },
+    {
+      "forms": [
+        "guidava",
+        "guidavo"
+      ],
+      "english": "was driving"
+    },
+    {
+      "forms": [
+        "investito"
+      ],
+      "english": "hit (with a car)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Un anno fa, di notte, una macchina ha investito un uomo davanti a casa mia, e poi è andata via. L'uomo non è morto, ma non può più camminare bene.",
+        "Era la macchina di Franco. Lui dice che era a casa a dormire. Ma vive da solo, e nessuno può dire se è vero.",
+        "Io ero per strada. Ho parlato con quell'uomo finché non è arrivato un dottore. Ma prima ho visto chi guidava. Non era Franco. Era Manuela.",
+        "Io e Manuela siamo amiche da sempre. Così, quando la polizia mi ha chiesto chi guidava, ho detto: «Non lo so».",
+        "Oggi c'è il processo di Franco, e devo parlare con il giudice. Manuela è qui fuori con me, perché lavora per Franco. Non sa che io ho visto tutto.",
+        "«Ho paura per Franco» mi dice. «Non voglio che vada in prigione»."
+      ],
+      "english": [
+        "A year ago, at night, a car hit a man in front of my house, and then it drove away. The man didn't die, but he can't walk well any more.",
+        "It was Franco's car. He says that he was at home asleep. But he lives alone, and nobody can say if it's true.",
+        "I was in the street. I talked to that man until a doctor arrived. But before that I saw who was driving. It wasn't Franco. It was Manuela.",
+        "Manuela and I have been friends forever. So when the police asked me who was driving, I said, “I don't know.”",
+        "Today is Franco's trial, and I have to talk to the judge. Manuela is out here with me, because she works for Franco. She doesn't know that I saw everything.",
+        "“I'm afraid for Franco,” she says to me. “I don't want him to go to prison.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you saw everything.",
+          "answers": [
+            "Ho visto tutto.",
+            "Io ho visto tutto."
+          ],
+          "to": "visto"
+        },
+        {
+          "english": "Ask her who was driving the car.",
+          "answers": [
+            "Chi guidava la macchina?",
+            "Ma chi guidava la macchina?",
+            "Chi guidava?"
+          ],
+          "to": "dove"
+        }
+      ]
+    },
+    {
+      "id": "dove",
+      "text": [
+        "«Non lo so» dice Manuela. «Mio figlio stava male, e io ero a casa con lui. Perché?»",
+        "Ma non mi guarda. È la prima volta che non mi dice la verità, e io lo so.",
+        "Poi arriva un uomo. «Signora, tra un minuto può entrare» mi dice, e va via.",
+        "«Andiamo?» dice Manuela."
+      ],
+      "english": [
+        "“I don't know,” says Manuela. “My son was ill, and I was at home with him. Why?”",
+        "But she doesn't look at me. It's the first time that she hasn't told me the truth, and I know it.",
+        "Then a man comes. “You can go in in a minute, madam,” he says to me, and he leaves.",
+        "“Shall we go?” says Manuela."
+      ],
+      "choices": [
+        {
+          "english": "Tell Manuela that you saw everything.",
+          "answers": [
+            "Ho visto tutto.",
+            "Io ho visto tutto.",
+            "Manuela, ho visto tutto."
+          ],
+          "to": "visto"
+        },
+        {
+          "english": "Say all right, let's go.",
+          "answers": [
+            "Va bene, andiamo.",
+            "Sì, andiamo.",
+            "Va bene."
+          ],
+          "to": "aula"
+        }
+      ]
+    },
+    {
+      "id": "visto",
+      "text": [
+        "Manuela ha paura. «Mio figlio stava molto male» dice. «Dovevo andare subito all'ospedale con lui, e io non ho la macchina. Allora ho pensato a quella di Franco: so dov'è la chiave. La volevo usare solo per un'ora. Avevo paura per mio figlio, e quell'uomo l'ho visto troppo tardi».",
+        "«Ma anche quell'uomo aveva bisogno di aiuto!»",
+        "«Lo so. Ma pensavo solo a mio figlio. Dopo, la macchina era di nuovo davanti a casa di Franco, e io non ho detto niente a nessuno».",
+        "«Ma adesso Franco può andare in prigione per tre anni!»",
+        "«Lo so. Ma se in prigione ci vado io, mio figlio resta solo. Ha soltanto me»."
+      ],
+      "english": [
+        "Manuela is scared. “My son was very ill,” she says. “I had to go to the hospital with him right away, and I don't have a car. So I thought of Franco's: I know where the key is. I only wanted to use it for an hour. I was afraid for my son, and I saw that man too late.”",
+        "“But that man needed help too!”",
+        "“I know. But I was only thinking about my son. Afterwards the car was in front of Franco's house again, and I didn't say anything to anyone.”",
+        "“But now Franco could go to prison for three years!”",
+        "“I know. But if I'm the one who goes to prison, my son is left alone. He only has me.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she has to talk to the judge.",
+          "answers": [
+            "Devi parlare con il giudice.",
+            "Tu devi parlare con il giudice."
+          ],
+          "to": "insieme"
+        },
+        {
+          "english": "Tell her all right, you didn't see anything.",
+          "answers": [
+            "Va bene, non ho visto niente.",
+            "Va bene. Io non ho visto niente."
+          ],
+          "to": "promessa"
+        }
+      ]
+    },
+    {
+      "id": "insieme",
+      "text": [
+        "«Io?» dice Manuela. «Davanti a tutti?»",
+        "«Sì. Se dici tutto tu, per te è meglio. Forse stai in prigione meno tempo. E Franco non ha fatto niente di male. Lo sai».",
+        "«E mio figlio? Non lo posso lasciare solo. Ha bisogno di qualcuno»."
+      ],
+      "english": [
+        "“Me?” says Manuela. “In front of everyone?”",
+        "“Yes. If you say it all yourself, it's better for you. Maybe you'll stay in prison for less time. And Franco hasn't done anything wrong. You know that.”",
+        "“And my son? I can't leave him alone. He needs somebody.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that her son can live with you.",
+          "answers": [
+            "Può vivere con me.",
+            "Può stare con me.",
+            "Lui può stare con me."
+          ],
+          "to": "fine_lei"
+        },
+        {
+          "english": "Tell her that then you have to be the one to talk.",
+          "answers": [
+            "Allora devo parlare io.",
+            "Allora devo parlare io con il giudice.",
+            "Allora con il giudice devo parlare io."
+          ],
+          "to": "aula"
+        }
+      ]
+    },
+    {
+      "id": "promessa",
+      "text": [
+        "«Grazie» dice Manuela, ed entra.",
+        "Un minuto dopo arriva Franco. Sembra molto stanco.",
+        "«Signora, lei quella notte era per strada» mi dice. «Prima avevo un sacco di amici. Adesso nessuno vuole più parlare con me. Ma io ero a casa! La prego, deve dire la verità».",
+        "Andiamo dentro anche noi. Manuela è in fondo. Il giudice mi guarda.",
+        "«Signora» dice, «chi guidava la macchina quella notte?»"
+      ],
+      "english": [
+        "“Thank you,” says Manuela, and she goes inside.",
+        "A minute later Franco arrives. He looks very tired.",
+        "“Madam, you were in the street that night,” he says to me. “I used to have loads of friends. Now nobody wants to talk to me any more. But I was at home! Please, you have to tell the truth.”",
+        "We go inside too. Manuela is at the back. The judge looks at me.",
+        "“Madam,” he says, “who was driving the car that night?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that it wasn't Franco.",
+          "answers": [
+            "Non era Franco.",
+            "Non è stato Franco."
+          ],
+          "to": "nonfranco"
+        },
+        {
+          "english": "Say that you don't know.",
+          "answers": [
+            "Non lo so.",
+            "Non so chi guidava.",
+            "Non so chi era."
+          ],
+          "to": "nonvisto"
+        }
+      ]
+    },
+    {
+      "id": "aula",
+      "text": [
+        "Dentro c'è un sacco di gente. Franco è davanti al giudice, e sembra molto stanco. Manuela va in fondo e non mi guarda.",
+        "«Signora» mi dice il giudice, «quella notte lei era per strada. Chi guidava la macchina?»",
+        "«Io ero a casa!» dice Franco. «La prego, signora, deve dire la verità!»"
+      ],
+      "english": [
+        "There are loads of people inside. Franco is in front of the judge, and he looks very tired. Manuela goes to the back and doesn't look at me.",
+        "“Madam,” the judge says to me, “you were in the street that night. Who was driving the car?”",
+        "“I was at home!” says Franco. “Please, madam, you have to tell the truth!”"
+      ],
+      "choices": [
+        {
+          "english": "Say that it wasn't Franco.",
+          "answers": [
+            "Non era Franco.",
+            "Non è stato Franco."
+          ],
+          "to": "nonfranco"
+        },
+        {
+          "english": "Say that you don't know.",
+          "answers": [
+            "Non lo so.",
+            "Non so chi guidava.",
+            "Non so chi era."
+          ],
+          "to": "nonvisto"
+        }
+      ]
+    },
+    {
+      "id": "nonvisto",
+      "text": [
+        "«Allora abbiamo solo la macchina» dice il giudice, «e la macchina è di Franco».",
+        "«Ma non sono stato io!» dice Franco.",
+        "Il giudice mi guarda di nuovo. «Signora, è importante. Per una cosa del genere, un uomo può andare in prigione per tre anni. È sicura di non avere visto niente?»"
+      ],
+      "english": [
+        "“Then we only have the car,” says the judge, “and the car is Franco's.”",
+        "“But it wasn't me!” says Franco.",
+        "The judge looks at me again. “Madam, this is important. For something like this, a man can go to prison for three years. Are you sure that you didn't see anything?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that it wasn't Franco.",
+          "answers": [
+            "Non era Franco.",
+            "Non è stato Franco."
+          ],
+          "to": "nonfranco"
+        },
+        {
+          "english": "Say that you didn't see anything.",
+          "answers": [
+            "Non ho visto niente.",
+            "No, non ho visto niente.",
+            "Sì, non ho visto niente."
+          ],
+          "to": "fine_franco"
+        }
+      ]
+    },
+    {
+      "id": "nonfranco",
+      "text": [
+        "«Grazie!» dice Franco. «Grazie!»",
+        "Ma al giudice non basta. «Allora lei ha visto chi guidava. E perché non l'ha detto prima?»",
+        "«Perché conosco la persona che guidava. È una persona a cui voglio bene».",
+        "«Capisco. Ma adesso mi serve il nome».",
+        "In fondo, Manuela ha la testa tra le mani."
+      ],
+      "english": [
+        "“Thank you!” says Franco. “Thank you!”",
+        "But that isn't enough for the judge. “So you did see who was driving. And why didn't you say so before?”",
+        "“Because I know the person who was driving. It's someone I care about.”",
+        "“I understand. But now I need the name.”",
+        "At the back, Manuela has her head in her hands."
+      ],
+      "choices": [
+        {
+          "english": "Say that it was Manuela.",
+          "answers": [
+            "Era Manuela.",
+            "Guidava Manuela.",
+            "È stata Manuela."
+          ],
+          "to": "fine_nome"
+        },
+        {
+          "english": "Say that you can't tell him.",
+          "answers": [
+            "Non lo posso dire.",
+            "Non posso dire il nome.",
+            "Non posso dire chi è.",
+            "Non posso dire chi era."
+          ],
+          "to": "zitta"
+        }
+      ]
+    },
+    {
+      "id": "zitta",
+      "text": [
+        "«Non può o non vuole?»",
+        "«Non voglio».",
+        "«Signora, Franco può andare a casa, perché lei ha visto che non era lui. Ma qui deve dire tutta la verità. Se non mi dice quel nome, oggi in prigione ci va lei»."
+      ],
+      "english": [
+        "“You can't, or you don't want to?”",
+        "“I don't want to.”",
+        "“Madam, Franco can go home, because you saw that it wasn't him. But here you have to tell the whole truth. If you don't tell me that name, you're the one who goes to prison today.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that it was Manuela.",
+          "answers": [
+            "Era Manuela.",
+            "Guidava Manuela.",
+            "È stata Manuela."
+          ],
+          "to": "fine_nome"
+        },
+        {
+          "english": "Say that then you'll go to prison.",
+          "answers": [
+            "Allora vado in prigione.",
+            "Allora vado in prigione io.",
+            "Va bene, vado in prigione."
+          ],
+          "to": "fine_zitta"
+        }
+      ]
+    },
+    {
+      "id": "fine_lei",
+      "text": [
+        "Manuela mi guarda a lungo. Poi andiamo dentro insieme.",
+        "«Quella notte guidavo io» dice al giudice. E poi gli dice tutto: di suo figlio e della paura di quella notte.",
+        "Franco torna a casa. Manuela va in prigione, ma solo per un anno, perché ha detto tutto lei. Suo figlio adesso vive con me, e spesso andiamo insieme a trovare la mamma.",
+        "Franco non vuole più parlare con lei. Ma ieri è venuto a casa mia con un regalo.",
+        "«È per il bambino» mi ha detto. «Lui non ha fatto niente di male»."
+      ],
+      "english": [
+        "Manuela looks at me for a long time. Then we go inside together.",
+        "“I was driving that night,” she says to the judge. And then she tells him everything: about her son and about the fear of that night.",
+        "Franco goes home. Manuela goes to prison, but only for a year, because she told everything herself. Her son lives with me now, and we often go together to see his mum.",
+        "Franco doesn't want to talk to her any more. But yesterday he came to my house with a present.",
+        "“It's for the boy,” he said to me. “He hasn't done anything wrong.”"
+      ]
+    },
+    {
+      "id": "fine_nome",
+      "text": [
+        "«Manuela?» dice Franco. «La Manuela che lavora per me?»",
+        "«Sì, guidavo io» dice lei. «Mio figlio stava male, e dovevo andare all'ospedale. Mi dispiace, Franco».",
+        "Adesso Franco è libero. Manuela deve stare in prigione per tre anni. Non vuole che suo figlio stia con me, e così il bambino vive con una famiglia che non conosce.",
+        "Vado spesso a trovare Manuela, ma lei non mi vuole vedere.",
+        "Franco non ha fatto niente di male, e io dovevo dire la verità. Ma Manuela era la persona a cui volevo più bene, e adesso non la vedo più."
+      ],
+      "english": [
+        "“Manuela?” says Franco. “The Manuela who works for me?”",
+        "“Yes, I was driving,” she says. “My son was ill, and I had to go to the hospital. I'm sorry, Franco.”",
+        "Now Franco is free. Manuela has to stay in prison for three years. She doesn't want her son to be with me, and so the boy lives with a family he doesn't know.",
+        "I often go to see Manuela, but she doesn't want to see me.",
+        "Franco did nothing wrong, and I had to tell the truth. But Manuela was the person I cared about most, and now I don't see her any more."
+      ]
+    },
+    {
+      "id": "fine_zitta",
+      "text": [
+        "Franco torna a casa, e in prigione ci vado io.",
+        "Tre giorni dopo arriva un uomo. «Lei può andare a casa» mi dice.",
+        "«Perché?»",
+        "«Stamattina una donna ha detto al giudice: “Quella notte guidavo io”».",
+        "Fuori c'è un bambino che mi sta aspettando. È il figlio di Manuela.",
+        "«Quella notte stavo male, e la mamma aveva paura per me» dice. «Posso stare con te finché non torna?»"
+      ],
+      "english": [
+        "Franco goes home, and I'm the one who goes to prison.",
+        "Three days later a man comes. “You can go home,” he says to me.",
+        "“Why?”",
+        "“This morning a woman told the judge, 'I was driving that night.'”",
+        "Outside there's a boy waiting for me. It's Manuela's son.",
+        "“I was ill that night, and Mum was afraid for me,” he says. “Can I stay with you until she comes back?”"
+      ]
+    },
+    {
+      "id": "fine_franco",
+      "text": [
+        "E così Franco va in prigione per tre anni. Non ha fatto niente di male, e io lo so.",
+        "Manuela è a casa con suo figlio. A volte vado a cena da lei, ma di quella notte non parliamo mai.",
+        "Un giorno, per strada, vedo l'uomo che non può più camminare bene.",
+        "«Grazie per quella notte, signora» mi dice. «Adesso quel Franco è in prigione, e io posso dormire».",
+        "Non so che cosa dire. Lui adesso può dormire. Io no."
+      ],
+      "english": [
+        "And so Franco goes to prison for three years. He did nothing wrong, and I know it.",
+        "Manuela is at home with her son. Sometimes I go to dinner at her place, but we never talk about that night.",
+        "One day, in the street, I see the man who can't walk well any more.",
+        "“Thank you for that night, madam,” he says to me. “That Franco is in prison now, and I can sleep.”",
+        "I don't know what to say. He can sleep now. I can't."
+      ]
+    }
+  ]
+}

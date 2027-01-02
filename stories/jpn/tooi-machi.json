@@ -1,0 +1,630 @@
+{
+  "language": "jpn",
+  "grams": 500,
+  "choice_grams": 500,
+  "title": "遠い北海道",
+  "title_english": "Faraway Hokkaido",
+  "genre": "drama",
+  "names": [
+    "亮",
+    "北海道"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "引っ越す",
+        "引っ越し",
+        "引っ越した",
+        "引っ越しても"
+      ],
+      "english": "to move (house)"
+    },
+    {
+      "forms": [
+        "遠い"
+      ],
+      "english": "far away"
+    },
+    {
+      "forms": [
+        "ゲーム"
+      ],
+      "english": "game, video game"
+    },
+    {
+      "forms": [
+        "言わなかった",
+        "言わない"
+      ],
+      "english": "didn't say, didn't tell"
+    },
+    {
+      "forms": [
+        "バイト"
+      ],
+      "english": "part-time job"
+    },
+    {
+      "forms": [
+        "お金"
+      ],
+      "english": "money"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "亮は僕の友達だ。いつも亮の家で一緒にゲームをする。",
+        "今日、学校に行くと、他の友達が言った。「亮は明日、北海道に引っ越すんだって？　遠いね」",
+        "明日？　北海道？　亮は何も言わなかった。",
+        "そこに亮が来る。「今日もゲームする？」"
+      ],
+      "english": [
+        "Ryo is my friend. We always play video games together at his house.",
+        "When I went to school today, another friend said, “I hear Ryo is moving to Hokkaido tomorrow? That's far away.”",
+        "Tomorrow? Hokkaido? Ryo didn't say anything.",
+        "Then Ryo comes. “Want to play today too?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he's moving away tomorrow.",
+          "answers": [
+            "明日、引っ越すの？",
+            "明日引っ越すの？",
+            "明日、北海道に引っ越すの？"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Tell him that's fine.",
+          "answers": [
+            "いいよ。",
+            "いいね。",
+            "いいよ。ゲームをする。"
+          ],
+          "to": "play"
+        },
+        {
+          "english": "Tell him that you can't play today.",
+          "answers": [
+            "今日はできないよ。",
+            "今日はゲームはできないよ。",
+            "今日はできない。"
+          ],
+          "to": "refuse"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "「……そうだよ。明日だ」と亮。",
+        "「どうして言わなかったの？」",
+        "「言うのがいやだったんだ。引っ越しの話より、お前とゲームがしたいんだよ」"
+      ],
+      "english": [
+        "“…Yes. It's tomorrow,” says Ryo.",
+        "“Why didn't you tell me?”",
+        "“I hated the idea of saying it. I want to play games with you, not talk about moving.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him: “But I'm your friend.”",
+          "answers": [
+            "友達なのに。",
+            "僕は友達なのに。"
+          ],
+          "to": "angry"
+        },
+        {
+          "english": "Tell him that you'll go to Hokkaido.",
+          "answers": [
+            "僕が北海道に行くよ。",
+            "じゃあ、僕が北海道に行くよ。"
+          ],
+          "to": "visitq"
+        },
+        {
+          "english": "Suggest playing the game now.",
+          "answers": [
+            "じゃあ、今からゲームをする？",
+            "今からゲームする？",
+            "ゲームをする？"
+          ],
+          "to": "game"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "「明日、北海道に引っ越すんだ」と亮。",
+        "「どうして言わなかったの？」",
+        "「言うのがいやだったんだ。引っ越しの話より、お前とゲームがしたいんだよ」"
+      ],
+      "english": [
+        "“I'm moving to Hokkaido tomorrow,” says Ryo.",
+        "“Why didn't you tell me?”",
+        "“I hated the idea of saying it. I want to play games with you, not talk about moving.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him: “But I'm your friend.”",
+          "answers": [
+            "友達なのに。",
+            "僕は友達なのに。"
+          ],
+          "to": "angry"
+        },
+        {
+          "english": "Tell him that you'll go to Hokkaido.",
+          "answers": [
+            "僕が北海道に行くよ。",
+            "じゃあ、僕が北海道に行くよ。"
+          ],
+          "to": "visitq"
+        },
+        {
+          "english": "Suggest playing the game now.",
+          "answers": [
+            "じゃあ、今からゲームをする？",
+            "今からゲームする？",
+            "ゲームをする？"
+          ],
+          "to": "game"
+        }
+      ]
+    },
+    {
+      "id": "play",
+      "text": [
+        "亮の家に着く。もう何もない。ゲームがあるだけだ。",
+        "でも、亮は引っ越しのことを何も言わない。"
+      ],
+      "english": [
+        "We get to Ryo's house. There's nothing left. There's only the game.",
+        "But Ryo doesn't say anything about moving."
+      ],
+      "choices": [
+        {
+          "english": "Ask him why there's nothing here.",
+          "answers": [
+            "どうして何もないの？",
+            "なんで何もないの？",
+            "どうしてここには何もないの？"
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Ask him if there's something he has to say.",
+          "answers": [
+            "何か言うことはない？",
+            "何か言うことがあるの？",
+            "言うことはないの？"
+          ],
+          "to": "told"
+        }
+      ]
+    },
+    {
+      "id": "refuse",
+      "text": [
+        "「そうか……。じゃあ、またね」と亮。",
+        "明日は引っ越しなのに、亮はまだ何も言わない。"
+      ],
+      "english": [
+        "“I see… See you, then,” says Ryo.",
+        "The move is tomorrow, but Ryo still doesn't say anything."
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he's moving away tomorrow.",
+          "answers": [
+            "明日、引っ越すの？",
+            "明日引っ越すの？",
+            "明日、北海道に引っ越すの？"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Go to Ryo's house later.",
+          "answers": [
+            "後で亮の家に行く。",
+            "後で、亮の家に行く。"
+          ],
+          "to": "house"
+        },
+        {
+          "english": "Don't say anything.",
+          "answers": [
+            "僕は何も言わない。",
+            "何も言わない。"
+          ],
+          "to": "day"
+        }
+      ]
+    },
+    {
+      "id": "house",
+      "text": [
+        "亮の家に着く。もう何もない。ゲームがあるだけだ。",
+        "「『今日はできない』って言ったのに？」と亮。"
+      ],
+      "english": [
+        "I get to Ryo's house. There's nothing left. There's only the game.",
+        "“But you said you couldn't play today,” says Ryo."
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he's moving away tomorrow.",
+          "answers": [
+            "明日、引っ越すの？",
+            "明日引っ越すの？",
+            "明日、北海道に引っ越すの？"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Ask him if there's something he has to say.",
+          "answers": [
+            "何か言うことはない？",
+            "何か言うことがあるの？",
+            "言うことはないの？"
+          ],
+          "to": "told"
+        }
+      ]
+    },
+    {
+      "id": "day",
+      "text": [
+        "今日は、亮の引っ越しだ。",
+        "亮からは、まだ何もない。"
+      ],
+      "english": [
+        "Today is Ryo's move.",
+        "Still nothing from Ryo."
+      ],
+      "choices": [
+        {
+          "english": "Go to Ryo's house right away.",
+          "answers": [
+            "すぐに亮の家に行く。",
+            "今すぐ亮の家に行く。",
+            "亮の家に行く。"
+          ],
+          "to": "front"
+        },
+        {
+          "english": "Stay at home.",
+          "answers": [
+            "家にいる。",
+            "僕は家にいる。",
+            "ずっと家にいる。"
+          ],
+          "to": "nothing"
+        }
+      ]
+    },
+    {
+      "id": "front",
+      "text": [
+        "亮の家に着く。亮はまだここにいる。",
+        "「どうしてここに？　引っ越しのこと、知っているの？」と亮。",
+        "「知っているよ。どうして言わなかったの？」",
+        "「お前だから、言うのがいやだったんだ。北海道には、お前がいないから」"
+      ],
+      "english": [
+        "I get to Ryo's house. Ryo is still here.",
+        "“Why are you here? Do you know about the move?” says Ryo.",
+        "“I know. Why didn't you tell me?”",
+        "“I hated saying it because it's you. Because you won't be in Hokkaido.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you can play games together in Hokkaido too.",
+          "answers": [
+            "北海道でも一緒にゲームができるよ。",
+            "北海道でも、一緒にゲームはできるよ。"
+          ],
+          "to": "online"
+        },
+        {
+          "english": "Tell him that you hate him not being here.",
+          "answers": [
+            "亮がいないのはいやだ。",
+            "亮がいないのはいやだよ。"
+          ],
+          "to": "sad2"
+        }
+      ]
+    },
+    {
+      "id": "angry",
+      "text": [
+        "「そうだよ。お前は俺の友達だよ」と亮。",
+        "「他の友達は知っているのに」",
+        "「お前だから、言うのがいやだったんだ。北海道には、お前がいないから」"
+      ],
+      "english": [
+        "“That's right. You're my friend,” says Ryo.",
+        "“But our other friends know.”",
+        "“I hated saying it because it's you. Because you won't be in Hokkaido.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's OK now, and suggest playing.",
+          "answers": [
+            "もういいよ。ゲームをする？",
+            "いいよ。ゲームする？",
+            "もういいよ。今からゲームをする？"
+          ],
+          "to": "game"
+        },
+        {
+          "english": "Tell him that you won't play games any more.",
+          "answers": [
+            "もうゲームはしない。",
+            "もうゲームをしない。",
+            "もう一緒にゲームはしない。"
+          ],
+          "to": "goodbye"
+        }
+      ]
+    },
+    {
+      "id": "visitq",
+      "text": [
+        "「本当に？　でも、北海道は遠いよ。お金はあるの？」"
+      ],
+      "english": [
+        "“Really? But Hokkaido is far. Do you have the money?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you'll get a part-time job.",
+          "answers": [
+            "バイトをするよ。",
+            "バイトするよ。"
+          ],
+          "to": "job"
+        },
+        {
+          "english": "Tell him you don't, and suggest playing.",
+          "answers": [
+            "ないよ。ゲームをする？",
+            "ない。今からゲームをする？"
+          ],
+          "to": "game"
+        }
+      ]
+    },
+    {
+      "id": "job",
+      "text": [
+        "亮は北海道に引っ越した。僕はバイトをした。",
+        "バイト、バイト、またバイトだ。",
+        "そして今日、もうお金はある！",
+        "でも、新しいゲームもある。とてもいいゲームだ。"
+      ],
+      "english": [
+        "Ryo moved to Hokkaido. I got a part-time job.",
+        "Work, work, and more work.",
+        "And today, I have the money!",
+        "But there's a new game too. It's a very good game."
+      ],
+      "choices": [
+        {
+          "english": "Go to Hokkaido.",
+          "answers": [
+            "北海道に行く。",
+            "僕は北海道に行く。"
+          ],
+          "to": "visit"
+        },
+        {
+          "english": "Buy the new game.",
+          "answers": [
+            "新しいゲームを買う。",
+            "ゲームを買う。"
+          ],
+          "to": "newgame"
+        }
+      ]
+    },
+    {
+      "id": "visit",
+      "text": [
+        "僕は今、北海道にいる。本当に遠い。",
+        "僕は亮に電話して、「今、北海道にいるよ！」と言った。",
+        "すぐに亮が来る。「本当にいる！」",
+        "「何がしたい？」と亮。「ゲーム？」",
+        "「それがいいね」"
+      ],
+      "english": [
+        "I'm in Hokkaido now. It really is far.",
+        "I phoned Ryo and said, “I'm in Hokkaido now!”",
+        "Ryo comes right away. “You're really here!”",
+        "“What do you want to do?” says Ryo. “Games?”",
+        "“That sounds good.”"
+      ]
+    },
+    {
+      "id": "newgame",
+      "text": [
+        "僕は亮に電話して、「今、新しいゲームをしているよ！」と言った。",
+        "「いいね！　でも、北海道に来るお金はあるの？」と亮。",
+        "「ないよ。全部ゲームになったから」",
+        "だから、今日からまたバイトだ。"
+      ],
+      "english": [
+        "I phoned Ryo and said, “I'm playing the new game now!”",
+        "“Great! But do you have the money to come to Hokkaido?” says Ryo.",
+        "“No. It all went on the game.”",
+        "So from today, it's work again."
+      ]
+    },
+    {
+      "id": "game",
+      "text": [
+        "亮の家で一緒にゲームをする。でも、亮はいつものようにできない。",
+        "引っ越しのことが気になっているのだろう。"
+      ],
+      "english": [
+        "We play the game together at Ryo's house. But Ryo can't play like he usually does.",
+        "The move must be on his mind."
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he hates going to Hokkaido.",
+          "answers": [
+            "北海道に行くのはいや？",
+            "北海道に行くのは、いやなの？"
+          ],
+          "to": "wants"
+        },
+        {
+          "english": "Tell him to hurry up.",
+          "answers": [
+            "早くしろよ。",
+            "早く早く！",
+            "早くして。"
+          ],
+          "to": "push"
+        }
+      ]
+    },
+    {
+      "id": "wants",
+      "text": [
+        "「いやだよ。でも、北海道に新しい仕事があるから、みんなで行くんだよ」"
+      ],
+      "english": [
+        "“I do. But there's a new job for my family in Hokkaido, so we're all going.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you can play games together in Hokkaido too.",
+          "answers": [
+            "北海道でも一緒にゲームができるよ。",
+            "北海道でも、一緒にゲームはできるよ。"
+          ],
+          "to": "online"
+        },
+        {
+          "english": "Tell him that you hate him not being here.",
+          "answers": [
+            "亮がいないのはいやだ。",
+            "亮がいないのはいやだよ。"
+          ],
+          "to": "sad"
+        }
+      ]
+    },
+    {
+      "id": "push",
+      "text": [
+        "「早くしろって？　お前よりも、俺の方が早くできるよ！」と亮。",
+        "ずっと一緒にゲームをする。",
+        "「でも、もう時間がないね」と亮。「明日は引っ越しだから」"
+      ],
+      "english": [
+        "“Hurry up? I can do it faster than you!” says Ryo.",
+        "We play together for ages.",
+        "“But there's no time left,” says Ryo. “The move is tomorrow.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you can play games together in Hokkaido too.",
+          "answers": [
+            "北海道でも一緒にゲームができるよ。",
+            "北海道でも、一緒にゲームはできるよ。"
+          ],
+          "to": "online"
+        },
+        {
+          "english": "Tell him that you hate him not being here.",
+          "answers": [
+            "亮がいないのはいやだ。",
+            "亮がいないのはいやだよ。"
+          ],
+          "to": "sad"
+        }
+      ]
+    },
+    {
+      "id": "online",
+      "text": [
+        "「そうだね！　一緒にできるね！」と亮。",
+        "今、亮は北海道にいる。とても遠い。",
+        "でも、亮はゲームの中にもいる。",
+        "「早くしろよ！」と亮。",
+        "いつもの亮だ。"
+      ],
+      "english": [
+        "“That's right! We can play together!” says Ryo.",
+        "Now Ryo is in Hokkaido. It's very far away.",
+        "But Ryo is in the game too.",
+        "“Hurry up!” says Ryo.",
+        "He's the same Ryo as always."
+      ]
+    },
+    {
+      "id": "sad",
+      "text": [
+        "「俺の方がもっといやだよ」と亮。",
+        "「いや、僕の方がいやだよ」",
+        "明日、亮は北海道に引っ越す。",
+        "でも、今はまだ一緒にゲームをしている。"
+      ],
+      "english": [
+        "“I hate it more,” says Ryo.",
+        "“No, I hate it more.”",
+        "Tomorrow Ryo is moving to Hokkaido.",
+        "But for now we're still playing games together."
+      ]
+    },
+    {
+      "id": "sad2",
+      "text": [
+        "「俺の方がもっといやだよ」と亮。",
+        "「いや、僕の方がいやだよ」",
+        "亮はもういない。でも、引っ越しても、亮は僕の友達だ。"
+      ],
+      "english": [
+        "“I hate it more,” says Ryo.",
+        "“No, I hate it more.”",
+        "Ryo is gone now. But even though he's moved, Ryo is my friend."
+      ]
+    },
+    {
+      "id": "goodbye",
+      "text": [
+        "「そうか……」と亮。",
+        "亮は北海道に引っ越した。そして今日、北海道でこれを書いた。",
+        "『北海道でもゲームはできる。でも、一緒にする友達がまだいない。電話して』",
+        "僕は亮に電話して、「今からゲームする？」と言った。"
+      ],
+      "english": [
+        "“I see…” says Ryo.",
+        "Ryo moved to Hokkaido. And today, in Hokkaido, he wrote this.",
+        "“I can play games in Hokkaido too. But I still have no friend to play with. Phone me.”",
+        "I phoned Ryo and said, “Want to play now?”"
+      ]
+    },
+    {
+      "id": "nothing",
+      "text": [
+        "亮は北海道に引っ越した。亮の家には、もう誰もいない。",
+        "亮は引っ越しのことを言わなかった。僕は「知っている」と言わなかった。",
+        "今、僕は一人でゲームをしている。"
+      ],
+      "english": [
+        "Ryo moved to Hokkaido. There's nobody at his house any more.",
+        "Ryo didn't tell me about the move. I didn't tell him that I knew.",
+        "Now I'm playing games by myself."
+      ]
+    }
+  ]
+}

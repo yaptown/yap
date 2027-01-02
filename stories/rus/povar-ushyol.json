@@ -1,0 +1,714 @@
+{
+  "language": "rus",
+  "grams": 1500,
+  "choice_grams": 1000,
+  "title": "Повар ушёл",
+  "title_english": "The Cook Has Left",
+  "genre": "workplace comedy",
+  "names": [
+    "Руслан",
+    "Руслане",
+    "Руслана",
+    "Руслану",
+    "Русланом",
+    "Эмма",
+    "Эмме",
+    "Эммы"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "повар",
+        "повара",
+        "поваром"
+      ],
+      "english": "cook"
+    },
+    {
+      "forms": [
+        "критик"
+      ],
+      "english": "critic"
+    },
+    {
+      "forms": [
+        "суп",
+        "супа"
+      ],
+      "english": "soup"
+    },
+    {
+      "forms": [
+        "мою посуду",
+        "мыть посуду"
+      ],
+      "english": "wash the dishes"
+    },
+    {
+      "forms": [
+        "кафе"
+      ],
+      "english": "café"
+    },
+    {
+      "forms": [
+        "сварить",
+        "варить"
+      ],
+      "english": "to cook, to make (soup)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "У моего отца кафе. Руслан — наш повар. А я мою посуду. Я тоже хочу быть поваром, но отец всегда говорит: «Не сейчас».",
+        "Отец всё время говорит Руслану, что делать: «Не так! Дай я сам!» Сегодня Руслан сказал: «Ну вот сам и будь поваром!» И ушёл.",
+        "А потом к нам пришла Эмма. Она критик, и она будет писать о нас.",
+        "— Она хочет суп! — говорит отец. — А повара у нас нет! Если будет плохо, к нам больше никто не придёт. Что делать?",
+        "Отец не умеет варить суп. А я каждый день рядом с Русланом и видел, как он это делает."
+      ],
+      "english": [
+        "My father has a café. Ruslan is our cook. And I wash the dishes. I want to be a cook too, but my father always says, “Not now.”",
+        "My father is always telling Ruslan what to do: “Not like that! Let me do it!” Today Ruslan said, “Then be the cook yourself!” And he left.",
+        "And then Emma came to our place. She's a critic, and she's going to write about us.",
+        "“She wants soup!” says my father. “And we don't have a cook! If it's bad, nobody will ever come here again. What do we do?”",
+        "My father can't make soup. But I'm next to Ruslan every day, and I've seen how he does it."
+      ],
+      "choices": [
+        {
+          "english": "Say that you can make the soup.",
+          "answers": [
+            "Я могу сварить суп.",
+            "Я сам могу сварить суп."
+          ],
+          "to": "soup"
+        },
+        {
+          "english": "Say that you need to find Ruslan.",
+          "answers": [
+            "Нам нужно найти Руслана.",
+            "Надо найти Руслана."
+          ],
+          "to": "ruslan"
+        },
+        {
+          "english": "Say that Emma has to be told the truth.",
+          "answers": [
+            "Надо сказать Эмме правду.",
+            "Нам надо сказать Эмме правду."
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "soup",
+      "text": [
+        "— Ты? — говорит отец. — Ну ладно. Попробуй.",
+        "Он говорит Эмме, что надо немного подождать. Но вот он уже на кухне, рядом со мной.",
+        "— Не так! — говорит он. — Дай я сам! Нужно больше воды!",
+        "Но воды уже достаточно. Руслан всегда так делает."
+      ],
+      "english": [
+        "“You?” says my father. “Well, all right. Try.”",
+        "He tells Emma that she has to wait a little. But now he's already in the kitchen, next to me.",
+        "“Not like that!” he says. “Let me do it! It needs more water!”",
+        "But there's enough water already. Ruslan always does it this way."
+      ],
+      "choices": [
+        {
+          "english": "Tell your father that you want to do it yourself.",
+          "answers": [
+            "Папа, я хочу сделать это сам.",
+            "Я хочу всё сделать сам.",
+            "Папа, я сам."
+          ],
+          "to": "good"
+        },
+        {
+          "english": "Say OK, more water.",
+          "answers": [
+            "Хорошо, больше воды.",
+            "Ладно, пусть будет больше воды."
+          ],
+          "to": "water"
+        }
+      ]
+    },
+    {
+      "id": "ruslan",
+      "text": [
+        "Руслан ещё на улице: его автобус пока не пришёл.",
+        "— Руслан, у нас критик, а повара нет!",
+        "— И что? А твой отец? Он же всё знает лучше, чем я!",
+        "— Он не умеет варить суп. Ты нам очень нужен.",
+        "— Но я так не могу! — говорит Руслан. — Я вернусь, только если отца на кухне не будет."
+      ],
+      "english": [
+        "Ruslan is still outside: his bus hasn't come yet.",
+        "“Ruslan, we've got a critic, and no cook!”",
+        "“So what? What about your father? He knows everything better than I do, doesn't he?”",
+        "“He can't make soup. We really need you.”",
+        "“But I can't work like this!” says Ruslan. “I'll come back only if your father isn't in the kitchen.”"
+      ],
+      "choices": [
+        {
+          "english": "Promise that your father won't be there.",
+          "answers": [
+            "Его там не будет.",
+            "Отца там не будет.",
+            "Хорошо, его там не будет."
+          ],
+          "to": "back"
+        },
+        {
+          "english": "Ask him to tell you how to make the soup.",
+          "answers": [
+            "Скажи мне, как сварить суп.",
+            "Скажи, как сварить суп.",
+            "Расскажи мне, как сварить суп."
+          ],
+          "to": "phone"
+        }
+      ]
+    },
+    {
+      "id": "phone",
+      "text": [
+        "— Ладно, — говорит Руслан. — Вот мой номер. Можешь мне позвонить, и я скажу, что делать.",
+        "Скоро я опять на кухне, и телефон рядом. Руслан говорит мне, что делать. Но отец тоже здесь, и он тоже говорит мне, что делать.",
+        "— Не так! — говорит отец. — Нужно больше воды!",
+        "— Не слушай его! — говорит Руслан. — Больше воды не надо!"
+      ],
+      "english": [
+        "“All right,” says Ruslan. “Here's my number. You can call me, and I'll tell you what to do.”",
+        "Soon I'm in the kitchen again, with the phone next to me. Ruslan is telling me what to do. But my father is here too, and he's also telling me what to do.",
+        "“Not like that!” says my father. “It needs more water!”",
+        "“Don't listen to him!” says Ruslan. “It doesn't need more water!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell your father that you want to do it yourself.",
+          "answers": [
+            "Папа, я хочу сделать это сам.",
+            "Я хочу всё сделать сам.",
+            "Папа, я сам."
+          ],
+          "to": "good_phone"
+        },
+        {
+          "english": "Say OK, more water.",
+          "answers": [
+            "Хорошо, больше воды.",
+            "Ладно, пусть будет больше воды."
+          ],
+          "to": "water"
+        }
+      ]
+    },
+    {
+      "id": "good",
+      "text": [
+        "— И ты правда всё можешь сделать сам? — говорит отец.",
+        "— Да, папа. А Эмма там совсем одна. Ты можешь с ней поговорить.",
+        "Отец пошёл к Эмме. Теперь на кухне тихо, и я делаю всё так, как Руслан.",
+        "И вот суп готов. А потом Эмма сама пришла ко мне.",
+        "— Это очень хороший суп! — говорит она. — Кто его сделал?"
+      ],
+      "english": [
+        "“And can you really do it all yourself?” says my father.",
+        "“Yes, Dad. And Emma's all alone out there. You can talk to her.”",
+        "My father went to Emma. Now it's quiet in the kitchen, and I do everything the way Ruslan does.",
+        "And now the soup is ready. And then Emma came to me herself.",
+        "“This is very good soup!” she says. “Who made it?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you made it.",
+          "answers": [
+            "Его сделал я.",
+            "Это я сделал.",
+            "Суп сделал я."
+          ],
+          "to": "end_cook"
+        },
+        {
+          "english": "Say that it's Ruslan's soup.",
+          "answers": [
+            "Это суп Руслана."
+          ],
+          "to": "end_ruslan"
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "text": [
+        "— Вот теперь хорошо! — говорит отец.",
+        "Но теперь это не суп, а вода. А Эмма больше не хочет ждать.",
+        "— Что это такое? — говорит Эмма. — Это же просто вода!"
+      ],
+      "english": [
+        "“Now it's good!” says my father.",
+        "But now it isn't soup, it's water. And Emma doesn't want to wait any longer.",
+        "“What is this?” says Emma. “This is just water!”"
+      ],
+      "choices": [
+        {
+          "english": "Say you're sorry, there's nothing else.",
+          "answers": [
+            "Простите, но у нас больше ничего нет.",
+            "Простите, больше ничего нет."
+          ],
+          "to": "end_bad"
+        },
+        {
+          "english": "Ask her to wait a little longer.",
+          "answers": [
+            "Вы можете ещё немного подождать?",
+            "Можете ещё немного подождать?"
+          ],
+          "to": "again"
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "text": [
+        "— Хорошо, — говорит Эмма. — Но я не буду ждать весь день!",
+        "Отец на кухне, рядом со мной.",
+        "— Прости меня, — говорит он. — Воды было слишком много. Что мне теперь делать?"
+      ],
+      "english": [
+        "“All right,” says Emma. “But I'm not going to wait all day!”",
+        "My father is in the kitchen, next to me.",
+        "“I'm sorry,” he says. “There was too much water. What should I do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to do it yourself.",
+          "answers": [
+            "Папа, я хочу сделать это сам.",
+            "Я хочу всё сделать сам.",
+            "Папа, я сам."
+          ],
+          "to": "good"
+        },
+        {
+          "english": "Tell him that he can help you.",
+          "answers": [
+            "Ты можешь мне помочь.",
+            "Папа, ты можешь мне помочь."
+          ],
+          "to": "end_together"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "Руслан опять на кухне. Я попросил отца сюда не ходить. Но он уже здесь.",
+        "— Руслан, ты вернулся! — говорит он. — Так, где вода? Дай я сам!",
+        "— Ты сказал, что его здесь не будет, — говорит мне Руслан."
+      ],
+      "english": [
+        "Ruslan is in the kitchen again. I asked my father not to come in here. But here he is already.",
+        "“Ruslan, you're back!” he says. “Right, where's the water? Let me do it!”",
+        "“You said he wouldn't be here,” Ruslan says to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell your father that he can't be here.",
+          "answers": [
+            "Папа, тебе нельзя здесь быть.",
+            "Папа, тебе нельзя быть здесь."
+          ],
+          "to": "deal"
+        },
+        {
+          "english": "Ask Ruslan if your father can stay.",
+          "answers": [
+            "Он может остаться?",
+            "Можно ему остаться?",
+            "Руслан, он может остаться?"
+          ],
+          "to": "gone"
+        }
+      ]
+    },
+    {
+      "id": "deal",
+      "text": [
+        "— Как это нельзя? — говорит отец.",
+        "— Папа, если ты здесь, Руслан не может работать. А Эмма там совсем одна. Ты можешь с ней поговорить.",
+        "Отец пошёл к Эмме. Теперь на кухне тихо. Скоро суп готов, и Эмме он очень нравится.",
+        "— Спасибо, — говорит Руслан. — Но завтра он опять придёт. Слушай. У меня есть друг, и у него тоже есть кафе. А повара там нет. Я хочу работать там. А ты хочешь со мной? Ты тоже будешь поваром."
+      ],
+      "english": [
+        "“What do you mean, I can't?” says my father.",
+        "“Dad, if you're here, Ruslan can't work. And Emma's all alone out there. You can talk to her.”",
+        "My father went to Emma. Now it's quiet in the kitchen. Soon the soup is ready, and Emma likes it very much.",
+        "“Thank you,” says Ruslan. “But tomorrow he'll come in again. Listen. I have a friend, and he has a café too. And there's no cook there. I want to work there. And you, do you want to come with me? You'll be a cook too.”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, you want to go with him.",
+          "answers": [
+            "Да, я хочу пойти с тобой.",
+            "Да, хочу.",
+            "Да, я хочу с тобой."
+          ],
+          "to": "end_go"
+        },
+        {
+          "english": "Say no, you want to stay here.",
+          "answers": [
+            "Нет, я хочу остаться здесь.",
+            "Я хочу остаться здесь.",
+            "Нет, я хочу остаться."
+          ],
+          "to": "end_stay"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "— Наш повар сегодня ушёл, — говорит отец Эмме. — И супа нет.",
+        "— Ушёл? А почему?",
+        "— Он сказал, что я всё время говорю ему, что делать. И это правда.",
+        "— Но я очень хочу есть! — говорит Эмма. — Я могу сварить суп сама. Можно?"
+      ],
+      "english": [
+        "“Our cook left today,” my father says to Emma. “And there's no soup.”",
+        "“He left? Why?”",
+        "“He said that I'm always telling him what to do. And it's true.”",
+        "“But I'm very hungry!” says Emma. “I can make the soup myself. May I?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, of course.",
+          "answers": [
+            "Да, конечно.",
+            "Конечно, можно.",
+            "Да, можно."
+          ],
+          "to": "emma"
+        },
+        {
+          "english": "Say no, you need to find Ruslan.",
+          "answers": [
+            "Нет, нам нужно найти Руслана.",
+            "Нам нужно найти Руслана.",
+            "Нет, надо найти Руслана."
+          ],
+          "to": "sorry"
+        }
+      ]
+    },
+    {
+      "id": "emma",
+      "text": [
+        "Эмма у нас на кухне, и она знает, что делать. Но отец уже рядом с ней.",
+        "— Не так! — говорит он. — Можно я сам? Нужно больше воды!",
+        "— Кто из нас критик? — говорит Эмма. — Воды достаточно!",
+        "А потом она говорит мне:",
+        "— А вы как думаете?"
+      ],
+      "english": [
+        "Emma is in our kitchen, and she knows what to do. But my father is already next to her.",
+        "“Not like that!” he says. “May I do it? It needs more water!”",
+        "“Which of us is the critic?” says Emma. “There's enough water!”",
+        "And then she says to me:",
+        "“What do you think?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that Emma knows what to do.",
+          "answers": [
+            "Папа, она знает, что делать.",
+            "Папа, Эмма знает, что делать.",
+            "Эмма знает, что делать."
+          ],
+          "to": "end_emma"
+        },
+        {
+          "english": "Say that it needs more water.",
+          "answers": [
+            "Нужно больше воды.",
+            "Да, нужно больше воды.",
+            "Я думаю, нужно больше воды."
+          ],
+          "to": "emma_water"
+        }
+      ]
+    },
+    {
+      "id": "end_cook",
+      "text": [
+        "— Так вы повар? — говорит Эмма.",
+        "— Нет. Я мою посуду. Но я очень хочу быть поваром.",
+        "— Тогда вы должны быть поваром! — говорит она.",
+        "Потом она всем сказала, что у нас очень хороший суп, и теперь у нас каждый день много людей.",
+        "Руслан не вернулся, и отец больше не говорит мне: «Не сейчас». Теперь я повар. А мыть посуду должен он."
+      ],
+      "english": [
+        "“So you're a cook?” says Emma.",
+        "“No. I wash the dishes. But I really want to be a cook.”",
+        "“Then you should be the cook!” she says.",
+        "Afterwards she told everyone that we have very good soup, and now we have a lot of people every day.",
+        "Ruslan didn't come back, and my father doesn't tell me “Not now” any more. Now I'm the cook. And he's the one who has to wash the dishes."
+      ]
+    },
+    {
+      "id": "end_ruslan",
+      "text": [
+        "— А кто это? — говорит Эмма.",
+        "— Наш повар. Сегодня его нет, но я сделал всё так, как он.",
+        "— Он должен вернуться! — говорит Эмма.",
+        "Отец всё слышал и сразу пошёл к Руслану домой. «Прости меня, — сказал он. — Ты нам очень нужен. А мой сын сделал твой суп!»",
+        "Руслан вернулся. «Твой сын тоже должен быть поваром», — сказал он, и теперь у нас два повара.",
+        "Иногда отец ещё говорит: «Может быть, немного больше воды?» И тогда Руслан говорит ему: «Нет!»"
+      ],
+      "english": [
+        "“And who's that?” says Emma.",
+        "“Our cook. He isn't here today, but I did everything the way he does.”",
+        "“He has to come back!” says Emma.",
+        "My father heard it all and went to Ruslan's home right away. “I'm sorry,” he said. “We really need you. And my son made your soup!”",
+        "Ruslan came back. “Your son should be a cook too,” he said, and now we have two cooks.",
+        "Sometimes my father still says, “Maybe a little more water?” And then Ruslan tells him, “No!”"
+      ]
+    },
+    {
+      "id": "end_bad",
+      "text": [
+        "— Тогда я пойду, — говорит Эмма.",
+        "Потом она всем сказала: «Не надо туда ходить. Там не суп, а вода». И у нас долго никого не было.",
+        "Отец пошёл к Руслану домой:",
+        "— Прости меня. Ты нам очень нужен.",
+        "Руслан вернулся, и люди тоже. А я опять мою посуду.",
+        "— Папа, можно мне сварить суп? Но без тебя.",
+        "— Не сейчас, — говорит отец."
+      ],
+      "english": [
+        "“Then I'm going,” says Emma.",
+        "Afterwards she told everyone, “Don't go there. It isn't soup there, it's water.” And for a long time we had nobody.",
+        "My father went to Ruslan's home:",
+        "“I'm sorry. We really need you.”",
+        "Ruslan came back, and so did the people. And I'm washing the dishes again.",
+        "“Dad, can I make soup? But without you.”",
+        "“Not now,” says my father."
+      ]
+    },
+    {
+      "id": "end_together",
+      "text": [
+        "— Хорошо, — говорит отец. — Скажи мне, что делать.",
+        "Раньше он никогда так не говорил. Теперь я говорю, а он делает, и скоро суп готов.",
+        "— Очень хороший суп! — говорит Эмма. — Кто его сделал?",
+        "— Мой сын, — говорит отец. — Он повар. А я ему помог.",
+        "Потом отец попросил Руслана вернуться. Теперь у нас два повара: Руслан и я. А отец каждый день говорит нам: «Скажите мне, что делать!»"
+      ],
+      "english": [
+        "“All right,” says my father. “Tell me what to do.”",
+        "He never used to say that. Now I say what to do and he does it, and soon the soup is ready.",
+        "“Very good soup!” says Emma. “Who made it?”",
+        "“My son,” says my father. “He's a cook. And I helped him.”",
+        "Then my father asked Ruslan to come back. Now we have two cooks: Ruslan and me. And every day my father says to us, “Tell me what to do!”"
+      ]
+    },
+    {
+      "id": "end_go",
+      "text": [
+        "Отец уже вернулся и всё слышал. Потом он долго не хотел со мной разговаривать.",
+        "Теперь я работаю вместе с Русланом, и я тоже повар. Никто не говорит нам, что делать.",
+        "Однажды отец пришёл к нам поесть.",
+        "— Очень хороший суп, — сказал он. — Но нужно немного больше воды."
+      ],
+      "english": [
+        "My father had already come back, and he heard it all. For a long time after that he didn't want to talk to me.",
+        "Now I work together with Ruslan, and I'm a cook too. Nobody tells us what to do.",
+        "One day my father came to our place to eat.",
+        "“Very good soup,” he said. “But it needs a little more water.”"
+      ]
+    },
+    {
+      "id": "end_stay",
+      "text": [
+        "— Почему? — говорит Руслан.",
+        "— Потому что это кафе моего отца. Без меня он будет совсем один.",
+        "Отец уже вернулся и всё слышал.",
+        "— Руслан, — говорит он, — а если меня на кухне больше не будет? Ты можешь остаться? И мой сын тоже будет поваром.",
+        "— Ладно, — говорит Руслан. — Можно попробовать.",
+        "Теперь у нас два повара: Руслан и я. Отца на кухне нет. Он всем говорит: «Мой сын — повар!»"
+      ],
+      "english": [
+        "“Why?” says Ruslan.",
+        "“Because this is my father's café. Without me he'll be all alone.”",
+        "My father had already come back, and he heard it all.",
+        "“Ruslan,” he says, “what if I'm not in the kitchen any more? Can you stay? And my son will be a cook too.”",
+        "“All right,” says Ruslan. “We can try.”",
+        "Now we have two cooks: Ruslan and me. My father isn't in the kitchen. He tells everyone, “My son is a cook!”"
+      ]
+    },
+    {
+      "id": "end_emma",
+      "text": [
+        "— Хорошо, — говорит отец. — Я больше ничего не скажу.",
+        "Суп был очень хороший. Потом Эмма всем сказала: «У них прекрасно! И суп очень хороший. Я сама его сделала!»",
+        "Теперь у нас каждый день много людей: суп Эммы всем очень нравится. Я видел, как она его делает, так что теперь я тоже повар.",
+        "И Руслан вернулся. Отец сказал ему: «Прости меня. На кухне меня больше не будет»."
+      ],
+      "english": [
+        "“All right,” says my father. “I won't say anything more.”",
+        "The soup was very good. Afterwards Emma told everyone, “It's wonderful there! And the soup is very good. I made it myself!”",
+        "Now we have a lot of people every day: everyone likes Emma's soup very much. I saw how she makes it, so now I'm a cook too.",
+        "And Ruslan came back. My father told him, “I'm sorry. I won't be in the kitchen any more.”"
+      ]
+    },
+    {
+      "id": "good_phone",
+      "text": [
+        "— Правильно! — говорит Руслан.",
+        "— Ну, тогда я пойду к Эмме, — говорит отец.",
+        "Теперь на кухне тихо, и я делаю всё, что говорит Руслан.",
+        "И вот суп готов. А потом Эмма сама пришла ко мне.",
+        "— Это очень хороший суп! — говорит она. — Кто его сделал?"
+      ],
+      "english": [
+        "“That's right!” says Ruslan.",
+        "“Well, then I'll go to Emma,” says my father.",
+        "Now it's quiet in the kitchen, and I do everything that Ruslan says.",
+        "And now the soup is ready. And then Emma came to me herself.",
+        "“This is very good soup!” she says. “Who made it?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you made it.",
+          "answers": [
+            "Его сделал я.",
+            "Это я сделал.",
+            "Суп сделал я."
+          ],
+          "to": "end_cook"
+        },
+        {
+          "english": "Say that it's Ruslan's soup.",
+          "answers": [
+            "Это суп Руслана."
+          ],
+          "to": "end_ruslan"
+        }
+      ]
+    },
+    {
+      "id": "sorry",
+      "text": [
+        "Руслан ещё на улице: его автобус пока не пришёл.",
+        "— Прости меня, — говорит отец. — Я больше не буду говорить тебе, что делать.",
+        "— Ладно, — говорит Руслан.",
+        "Скоро он опять на кухне. И отец тоже.",
+        "— Так, где вода? — говорит отец. — Дай я сам!",
+        "— Ну вот, опять! — говорит мне Руслан."
+      ],
+      "english": [
+        "Ruslan is still outside: his bus hasn't come yet.",
+        "“I'm sorry,” says my father. “I won't tell you what to do any more.”",
+        "“All right,” says Ruslan.",
+        "Soon he's in the kitchen again. And so is my father.",
+        "“Right, where's the water?” says my father. “Let me do it!”",
+        "“There, again!” Ruslan says to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell your father that he can't be here.",
+          "answers": [
+            "Папа, тебе нельзя здесь быть.",
+            "Папа, тебе нельзя быть здесь."
+          ],
+          "to": "deal"
+        },
+        {
+          "english": "Ask Ruslan if your father can stay.",
+          "answers": [
+            "Он может остаться?",
+            "Можно ему остаться?",
+            "Руслан, он может остаться?"
+          ],
+          "to": "gone"
+        }
+      ]
+    },
+    {
+      "id": "gone",
+      "text": [
+        "— Нет! — говорит Руслан. — Я так не могу.",
+        "И он опять ушёл.",
+        "— Тогда я сам! — говорит отец. — Нужно больше воды!",
+        "И вот его суп уже у Эммы.",
+        "— Что это такое? — говорит она. — Это же просто вода!"
+      ],
+      "english": [
+        "“No!” says Ruslan. “I can't work like this.”",
+        "And he left again.",
+        "“Then I'll do it myself!” says my father. “It needs more water!”",
+        "And now Emma has his soup.",
+        "“What is this?” she says. “This is just water!”"
+      ],
+      "choices": [
+        {
+          "english": "Say you're sorry, there's nothing else.",
+          "answers": [
+            "Простите, но у нас больше ничего нет.",
+            "Простите, больше ничего нет."
+          ],
+          "to": "end_bad"
+        },
+        {
+          "english": "Ask her to wait a little longer.",
+          "answers": [
+            "Вы можете ещё немного подождать?",
+            "Можете ещё немного подождать?"
+          ],
+          "to": "again"
+        }
+      ]
+    },
+    {
+      "id": "emma_water",
+      "text": [
+        "— Ну, если вы тоже так думаете… — говорит Эмма. — Ладно, больше воды.",
+        "Но теперь это не суп, а вода.",
+        "— И это сделала я? — говорит она. — Нет, я критик, а не повар!",
+        "И она пошла обратно. Теперь суп должны сварить мы."
+      ],
+      "english": [
+        "“Well, if you think so too…” says Emma. “All right, more water.”",
+        "But now it isn't soup, it's water.",
+        "“And I made this?” she says. “No, I'm a critic, not a cook!”",
+        "And she went back. Now we have to make the soup."
+      ],
+      "choices": [
+        {
+          "english": "Tell your father that you can make the soup.",
+          "answers": [
+            "Папа, я могу сварить суп.",
+            "Я могу сварить суп.",
+            "Папа, я сам могу сварить суп."
+          ],
+          "to": "good"
+        },
+        {
+          "english": "Tell your father that he can help you make it.",
+          "answers": [
+            "Папа, ты можешь мне помочь.",
+            "Ты можешь мне помочь.",
+            "Ты можешь помочь мне сварить суп."
+          ],
+          "to": "end_together"
+        }
+      ]
+    }
+  ]
+}

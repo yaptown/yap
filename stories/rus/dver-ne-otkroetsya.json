@@ -1,0 +1,452 @@
+{
+  "language": "rus",
+  "grams": 2500,
+  "choice_grams": 1500,
+  "title": "Нора, открой дверь!",
+  "title_english": "Nora, Open the Door!",
+  "genre": "science fiction",
+  "names": [
+    "Нора",
+    "Норы",
+    "Норе",
+    "Нору",
+    "Тарас",
+    "Тараса",
+    "Тарасу"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "воздуха",
+        "воздух"
+      ],
+      "english": "air"
+    },
+    {
+      "forms": [
+        "станция"
+      ],
+      "english": "space station"
+    },
+    {
+      "forms": [
+        "компьютер"
+      ],
+      "english": "computer"
+    },
+    {
+      "forms": [
+        "выключить",
+        "выключила"
+      ],
+      "english": "switch off"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Уже год мой дом — эта станция. Здесь только я, Тарас и Нора.",
+        "Нора — это компьютер. Она здесь делает всё, и открыть дверь может только она.",
+        "Утром Тарас всегда первый на кухне: он очень любит есть. Но сегодня он не пришёл на завтрак. Я хочу войти в его комнату, но не могу.",
+        "— Нора, открой дверь, пожалуйста.",
+        "— Доброе утро! — говорит Нора. — К сожалению, эту дверь открыть нельзя. Хотите чай?"
+      ],
+      "english": [
+        "For a year now my home has been this space station. It's just me, Taras and Nora here.",
+        "Nora is a computer. She does everything here, and only she can open a door.",
+        "In the morning Taras is always first in the kitchen: he loves to eat. But today he didn't come to breakfast. I want to go into his room, but I can't.",
+        "“Nora, open the door, please.”",
+        "“Good morning!” says Nora. “Unfortunately, this door can't be opened. Would you like some tea?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why not.",
+          "answers": [
+            "Почему?",
+            "А почему?",
+            "Почему нельзя?",
+            "А почему нельзя?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Ask Taras if he's there.",
+          "answers": [
+            "Тарас, ты там?",
+            "Тарас, ты здесь?",
+            "Ты там, Тарас?"
+          ],
+          "to": "taras"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "— Спасибо за вопрос, — говорит Нора. — Ночью у нас была проблема. Там, где сейчас Тарас, почти нет воздуха.",
+        "— Так открой дверь! Здесь воздух есть!",
+        "— Есть, но мало. К нам уже идёт корабль. Там капитан и его люди, и они могут нам помочь. Но они будут здесь только через три часа. На одного человека воздуха хватит. А если открыть дверь, вы оба можете умереть.",
+        "— А Тарас?",
+        "— К сожалению, он не может ждать три часа, — говорит Нора. — Но я могу спасти вас."
+      ],
+      "english": [
+        "“Thank you for the question,” says Nora. “We had a problem during the night. There's almost no air where Taras is now.”",
+        "“Then open the door! There's air here!”",
+        "“There is, but not much. A ship is already on its way to us. The captain and his people are on it, and they can help us. But they will only be here in three hours. There's enough air for one person. But if the door is opened, you could both die.”",
+        "“And Taras?”",
+        "“Unfortunately, he can't wait three hours,” says Nora. “But I can save you.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask to talk to the people on the ship.",
+          "answers": [
+            "Мне надо поговорить с ними.",
+            "Мне нужно поговорить с ними.",
+            "Я хочу поговорить с ними.",
+            "Можно с ними поговорить?"
+          ],
+          "to": "captain"
+        },
+        {
+          "english": "Ask what else can be done.",
+          "answers": [
+            "Что ещё можно сделать?",
+            "А что ещё можно сделать?",
+            "Что ещё мы можем сделать?"
+          ],
+          "to": "plan"
+        },
+        {
+          "english": "Tell Nora you'll switch her off.",
+          "answers": [
+            "Тогда я должна тебя выключить.",
+            "Мне придётся тебя выключить.",
+            "Я должна тебя выключить."
+          ],
+          "to": "off"
+        }
+      ]
+    },
+    {
+      "id": "taras",
+      "text": [
+        "— Я здесь, — тихо говорит Тарас. — Но мне плохо. Ночью что-то случилось, и у меня почти нет воздуха.",
+        "— Нора, открой дверь! Здесь воздух есть!",
+        "— Не надо, — говорит он. — Нора мне всё сказала. К нам уже идёт корабль. Там капитан и его люди, и они могут нам помочь. Но они будут здесь только через три часа. На одного человека воздуха хватит. А если открыть дверь, мы оба можем умереть.",
+        "— А ты? Ты можешь ждать три часа?",
+        "— Нет, — говорит он."
+      ],
+      "english": [
+        "“I'm here,” Taras says quietly. “But I feel awful. Something happened during the night, and I have almost no air.”",
+        "“Nora, open the door! There's air here!”",
+        "“Don't,” he says. “Nora told me everything. A ship is already on its way to us. The captain and his people are on it, and they can help us. But they will only be here in three hours. There's enough air for one person. But if the door is opened, we could both die.”",
+        "“And you? Can you wait three hours?”",
+        "“No,” he says."
+      ],
+      "choices": [
+        {
+          "english": "Ask to talk to the people on the ship.",
+          "answers": [
+            "Мне надо поговорить с ними.",
+            "Мне нужно поговорить с ними.",
+            "Я хочу поговорить с ними.",
+            "Можно с ними поговорить?"
+          ],
+          "to": "captain"
+        },
+        {
+          "english": "Ask what else can be done.",
+          "answers": [
+            "Что ещё можно сделать?",
+            "А что ещё можно сделать?",
+            "Что ещё мы можем сделать?"
+          ],
+          "to": "plan"
+        },
+        {
+          "english": "Tell Nora you'll switch her off.",
+          "answers": [
+            "Нора, я должна тебя выключить.",
+            "Нора, мне придётся тебя выключить.",
+            "Мне придётся тебя выключить."
+          ],
+          "to": "off"
+        }
+      ]
+    },
+    {
+      "id": "captain",
+      "text": [
+        "— Хорошо, — говорит Нора. — Капитан уже ждёт.",
+        "— Это капитан. Нора нам уже всё сказала. Мы можем быть у вас раньше. Но потом наш корабль не будет работать. Поэтому Нора вам этого не сказала.",
+        "— И что тогда?",
+        "— Тогда мы все будем жить у вас. Долго, может быть, год. Нас пять человек. Воздуха у нас много, хватит всем. Вы готовы?",
+        "Пять человек! А у нас и так мало места."
+      ],
+      "english": [
+        "“All right,” says Nora. “The captain is already waiting.”",
+        "“This is the captain. Nora has already told us everything. We can be with you sooner. But after that our ship won't work. That's why Nora didn't tell you this.”",
+        "“And what then?”",
+        "“Then we'll all live at your place. For a long time, maybe a year. There are five of us. We have a lot of air, enough for everybody. Are you ready for that?”",
+        "Five people! And we don't have much space as it is."
+      ],
+      "choices": [
+        {
+          "english": "Tell him to come faster.",
+          "answers": [
+            "Быстрее, пожалуйста!",
+            "Да, быстрее, пожалуйста!",
+            "Да, быстрее!"
+          ],
+          "to": "end_ship"
+        },
+        {
+          "english": "Ask Nora what else can be done.",
+          "answers": [
+            "Нора, что ещё можно сделать?",
+            "Нора, а что ещё можно сделать?",
+            "Нора, что ещё мы можем сделать?"
+          ],
+          "to": "plan2"
+        }
+      ]
+    },
+    {
+      "id": "off",
+      "text": [
+        "— Выключить меня? — говорит Нора. — Да, это можно. Тогда дверь можно открыть и без меня. Но воздуха от этого не станет больше. А потом я не буду знать, кто вы и кто Тарас.",
+        "Тарас всё слышал.",
+        "— Не делай этого! — говорит он. — Она наш друг."
+      ],
+      "english": [
+        "“Switch me off?” says Nora. “Yes, that's possible. Then the door can be opened without me. But that won't give you any more air. And afterwards I won't know who you are or who Taras is.”",
+        "Taras heard everything.",
+        "“Don't do it!” he says. “She's our friend.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Nora you're sorry, but you have to do it.",
+          "answers": [
+            "Прости, Нора, но я должна это сделать.",
+            "Прости, но я должна это сделать.",
+            "Прости, Нора, но мне надо это сделать."
+          ],
+          "to": "end_off"
+        },
+        {
+          "english": "Ask Nora what else can be done.",
+          "answers": [
+            "Нора, что ещё можно сделать?",
+            "Что ещё можно сделать?",
+            "А что ещё можно сделать?"
+          ],
+          "to": "plan"
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "text": [
+        "— Хороший вопрос! — говорит Нора. — Когда человек спит, ему нужно меньше воздуха. Если вы будете спать все три часа, и вы, и Тарас, воздуха, может быть, хватит.",
+        "— Может быть?",
+        "— Да. Точно не знаю.",
+        "— Не надо! — говорит вдруг Тарас. — Так мы можем умереть оба. А одна ты точно будешь жить."
+      ],
+      "english": [
+        "“Good question!” says Nora. “When a person is asleep, they need less air. If you sleep for the whole three hours, both you and Taras, maybe there will be enough air.”",
+        "“Maybe?”",
+        "“Yes. I don't know for certain.”",
+        "“Don't!” Taras says suddenly. “That way we could both die. But on your own you'll definitely live.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you and Taras will sleep.",
+          "answers": [
+            "Мы будем спать.",
+            "Хорошо, мы будем спать.",
+            "Тогда мы будем спать."
+          ],
+          "to": "sleep"
+        },
+        {
+          "english": "Tell Taras you're sorry, but you want to live.",
+          "answers": [
+            "Прости, Тарас, но я хочу жить.",
+            "Прости, но я хочу жить.",
+            "Прости, Тарас, я хочу жить."
+          ],
+          "to": "end_wait"
+        }
+      ]
+    },
+    {
+      "id": "plan2",
+      "text": [
+        "— Хороший вопрос! — говорит Нора. — Когда человек спит, ему нужно меньше воздуха. Если вы будете спать все три часа, и вы, и Тарас, воздуха, может быть, хватит.",
+        "— Может быть?",
+        "— Да. Точно не знаю.",
+        "— Я готов, — говорит Тарас.",
+        "— Или мы можем быть у вас раньше, — говорит капитан. — Как вы хотите?"
+      ],
+      "english": [
+        "“Good question!” says Nora. “When a person is asleep, they need less air. If you sleep for the whole three hours, both you and Taras, maybe there will be enough air.”",
+        "“Maybe?”",
+        "“Yes. I don't know for certain.”",
+        "“I'm ready,” says Taras.",
+        "“Or we can be with you sooner,” says the captain. “Which do you want?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you and Taras will sleep.",
+          "answers": [
+            "Мы будем спать.",
+            "Хорошо, мы будем спать.",
+            "Тогда мы будем спать."
+          ],
+          "to": "sleep"
+        },
+        {
+          "english": "Tell the captain to come faster.",
+          "answers": [
+            "Быстрее, капитан!",
+            "Капитан, быстрее, пожалуйста!",
+            "Быстрее, пожалуйста!",
+            "Да, быстрее!"
+          ],
+          "to": "end_ship"
+        }
+      ]
+    },
+    {
+      "id": "sleep",
+      "text": [
+        "— Хорошо, — говорит Нора. — Теперь дверь открыть можно.",
+        "И вот Тарас уже рядом со мной. Он очень плохо выглядит, но он жив.",
+        "— Спокойной ночи, — говорит Нора. — И не надо разговаривать, пожалуйста. Когда люди говорят, им нужно много воздуха.",
+        "Но Тарас не спит.",
+        "— Я не могу спать, — тихо говорит он. — Я боюсь."
+      ],
+      "english": [
+        "“All right,” says Nora. “Now the door can be opened.”",
+        "And now Taras is next to me. He looks awful, but he's alive.",
+        "“Good night,” says Nora. “And don't talk, please. When people talk, they need a lot of air.”",
+        "But Taras isn't sleeping.",
+        "“I can't sleep,” he says quietly. “I'm scared.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he remembers your first day here.",
+          "answers": [
+            "Ты помнишь наш первый день здесь?",
+            "Помнишь наш первый день здесь?",
+            "А ты помнишь наш первый день здесь?"
+          ],
+          "to": "end_talk"
+        },
+        {
+          "english": "Tell him to give you his hand.",
+          "answers": [
+            "Дай мне руку.",
+            "Дай мне свою руку.",
+            "Дай руку."
+          ],
+          "to": "end_sleep"
+        }
+      ]
+    },
+    {
+      "id": "end_ship",
+      "text": [
+        "И вот корабль уже здесь.",
+        "— Теперь воздуха хватит, — говорит Нора. — Дверь можно открыть.",
+        "И вот Тарас рядом со мной, и он жив!",
+        "Теперь у нас очень много людей и очень мало места. Капитан любит петь ночью, а Тарас спит на кухне. А утром капитан хочет есть и говорит:",
+        "— Нора, открой дверь!",
+        "— К сожалению, эту дверь открыть нельзя, — говорит Нора. — На кухне ещё спит Тарас. Подождите, пожалуйста."
+      ],
+      "english": [
+        "And now the ship is here.",
+        "“Now there's enough air,” says Nora. “The door can be opened.”",
+        "And now Taras is next to me, and he's alive!",
+        "Now we have a lot of people and very little space. The captain likes to sing at night, and Taras sleeps in the kitchen. And in the morning the captain wants to eat, and he says:",
+        "“Nora, open the door!”",
+        "“Unfortunately, this door can't be opened,” says Nora. “Taras is still asleep in the kitchen. Please wait.”"
+      ]
+    },
+    {
+      "id": "end_off",
+      "text": [
+        "Я выключила Нору, и сразу стало очень тихо. Теперь открыть дверь легко. Тарас жив!",
+        "— Нам нельзя говорить, — тихо говорит он. — Надо просто сидеть и ждать. Тогда воздуха, может быть, хватит.",
+        "Прошло три часа. Мне уже очень плохо. И вдруг рядом капитан и его люди!",
+        "Потом капитан помог нам, и теперь Нора опять работает.",
+        "— Здравствуйте! — говорит она. — Меня зовут Нора. А как зовут вас?"
+      ],
+      "english": [
+        "I switched Nora off, and at once it became very quiet. Now it's easy to open the door. Taras is alive!",
+        "“We mustn't talk,” he says quietly. “We just have to sit and wait. Then maybe there will be enough air.”",
+        "Three hours went by. I already feel awful. And suddenly the captain and his people are next to us!",
+        "Then the captain helped us, and now Nora is working again.",
+        "“Hello!” she says. “My name is Nora. And what are your names?”"
+      ]
+    },
+    {
+      "id": "end_sleep",
+      "text": [
+        "Он даёт мне руку. Очень тихо играет музыка, и через пять минут он уже спит. И я тоже.",
+        "— Доброе утро! — говорит Нора. — Прошло три часа. Корабль уже здесь.",
+        "— А воздух? — говорит Тарас.",
+        "— Воздуха осталось на пять минут. Хотите чай?",
+        "— Да, — говорю я. — Спасибо тебе за всё, Нора."
+      ],
+      "english": [
+        "He gives me his hand. Music is playing very quietly, and five minutes later he's already asleep. And so am I.",
+        "“Good morning!” says Nora. “Three hours have gone by. The ship is here.”",
+        "“And the air?” says Taras.",
+        "“There's five minutes of air left. Would you like some tea?”",
+        "“Yes,” I say. “Thank you for everything, Nora.”"
+      ]
+    },
+    {
+      "id": "end_talk",
+      "text": [
+        "— Конечно, помню, — говорит Тарас. — Ты весь день говорила: «Где здесь кофе?»",
+        "— Пожалуйста, не надо разговаривать, — говорит Нора. Но мы говорили ещё долго, и ему было уже лучше.",
+        "А потом я ничего не помню. Рядом со мной уже стоит капитан.",
+        "— Когда мы пришли, воздуха у вас почти не было, — говорит он. — Ещё пять минут, и всё.",
+        "— А Тарас?",
+        "— Жив. Но ему нужно в больницу.",
+        "Нора ведь говорила нам! Надо было её слушать."
+      ],
+      "english": [
+        "“Of course I remember,” says Taras. “All day you kept saying, ‘Where's the coffee here?’”",
+        "“Please don't talk,” says Nora. But we went on talking for a long time, and he was already feeling better.",
+        "And after that I don't remember anything. The captain is already standing next to me.",
+        "“When we got here, you had almost no air left,” he says. “Another five minutes, and that would have been it.”",
+        "“And Taras?”",
+        "“Alive. But he needs to go to hospital.”",
+        "Nora did tell us! We should have listened to her."
+      ]
+    },
+    {
+      "id": "end_wait",
+      "text": [
+        "— Всё правильно, — говорит Тарас. — Только будь здесь, со мной.",
+        "И я была там, у двери. Он рассказывал мне о маме, о своей жизни. А потом он больше ничего не говорил.",
+        "— К сожалению, он умер, — сказала Нора.",
+        "Потом пришёл корабль.",
+        "— Вы всё сделали правильно, — говорит мне капитан.",
+        "Может быть. Но я всё время думаю: а может быть, воздуха было достаточно?"
+      ],
+      "english": [
+        "“You're doing the right thing,” says Taras. “Just be here with me.”",
+        "And I was there, by the door. He told me about his mum, about his life. And then he didn't say anything more.",
+        "“Unfortunately, he has died,” said Nora.",
+        "Then the ship came.",
+        "“You did everything right,” the captain tells me.",
+        "Maybe. But I keep thinking: maybe there was enough air?"
+      ]
+    }
+  ]
+}

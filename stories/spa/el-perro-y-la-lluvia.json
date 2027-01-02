@@ -1,0 +1,387 @@
+{
+  "language": "spa",
+  "grams": 150,
+  "choice_grams": 150,
+  "title": "Hoy llueve",
+  "title_english": "It's Raining Today",
+  "genre": "everyday",
+  "names": [
+    "Coco",
+    "Pablo"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "perro"
+      ],
+      "english": "dog"
+    },
+    {
+      "forms": [
+        "salir",
+        "salimos"
+      ],
+      "english": "to go out (salimos: we go out)"
+    },
+    {
+      "forms": [
+        "llueve"
+      ],
+      "english": "it rains, it's raining"
+    },
+    {
+      "forms": [
+        "pipí"
+      ],
+      "english": "pee"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Coco es el perro de Pablo, y también es mi perro.",
+        "Hay que salir con él, pero hoy llueve mucho.",
+        "—Pablo, hay que salir con Coco.",
+        "—Sí, pero llueve. Yo no quiero salir. ¿Y tú?"
+      ],
+      "english": [
+        "Coco is Pablo's dog, and he's my dog too.",
+        "Someone has to go out with him, but it's raining a lot today.",
+        "“Pablo, someone has to go out with Coco.”",
+        "“Yes, but it's raining. I don't want to go out. Do you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you don't want to go out.",
+          "answers": [
+            "No quiero salir.",
+            "Yo no quiero salir.",
+            "No, yo no quiero salir."
+          ],
+          "to": "nobody"
+        },
+        {
+          "english": "Suggest that he goes today and you go tomorrow.",
+          "answers": [
+            "Hoy tú y mañana yo.",
+            "Hoy tú, mañana yo."
+          ],
+          "to": "deal"
+        },
+        {
+          "english": "Tell him all right, you're going to go out.",
+          "answers": [
+            "Está bien, voy a salir.",
+            "Está bien, voy a salir yo.",
+            "Bien, voy a salir yo."
+          ],
+          "to": "me"
+        }
+      ]
+    },
+    {
+      "id": "nobody",
+      "text": [
+        "—Entonces, mañana.",
+        "—¿Mañana? Coco es un perro. ¿Y el pipí?",
+        "—No sé. Pero hoy llueve mucho."
+      ],
+      "english": [
+        "“Tomorrow, then.”",
+        "“Tomorrow? Coco is a dog. What about the pee?”",
+        "“I don't know. But it's raining a lot today.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him all right, tomorrow.",
+          "answers": [
+            "Está bien, mañana.",
+            "Bien, mañana."
+          ],
+          "to": "wait"
+        },
+        {
+          "english": "Suggest that you and Pablo go out with Coco together.",
+          "answers": [
+            "¿Y si salimos tú y yo con Coco?",
+            "¿Y si salimos tú y yo con él?",
+            "¿Y si salimos tú y yo?"
+          ],
+          "to": "both"
+        }
+      ]
+    },
+    {
+      "id": "deal",
+      "text": [
+        "—¿Mañana tú? ¿Y si mañana también llueve?"
+      ],
+      "english": [
+        "“You tomorrow? And what if it rains tomorrow too?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you'll go out even if it rains.",
+          "answers": [
+            "Si llueve, también.",
+            "También si llueve.",
+            "Si llueve, voy a salir también."
+          ],
+          "to": "sure"
+        },
+        {
+          "english": "Tell him that you won't if it rains.",
+          "answers": [
+            "Si llueve, no.",
+            "Si llueve, yo no."
+          ],
+          "to": "refuse"
+        }
+      ]
+    },
+    {
+      "id": "sure",
+      "text": [
+        "—¿Sí? ¿Y si llueve mucho, mucho?"
+      ],
+      "english": [
+        "“Really? And what if it rains really, really hard?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, Coco is your dog too.",
+          "answers": [
+            "Sí, Coco también es mi perro.",
+            "Sí, también es mi perro."
+          ],
+          "to": "pablo"
+        },
+        {
+          "english": "Tell him that you won't if it rains a lot.",
+          "answers": [
+            "Si llueve mucho, no.",
+            "Si llueve mucho, yo no."
+          ],
+          "to": "refuse"
+        }
+      ]
+    },
+    {
+      "id": "refuse",
+      "text": [
+        "—¿No? Entonces hoy yo no.",
+        "—Pero Coco es un perro. ¿Y el pipí?",
+        "—No sé. Pero creo que mañana no llueve."
+      ],
+      "english": [
+        "“No? Then I'm not going today.”",
+        "“But Coco is a dog. What about the pee?”",
+        "“I don't know. But I don't think it's going to rain tomorrow.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him all right, tomorrow.",
+          "answers": [
+            "Está bien, mañana.",
+            "Bien, mañana."
+          ],
+          "to": "pee"
+        },
+        {
+          "english": "Suggest that you and Pablo go out with Coco today.",
+          "answers": [
+            "¿Y si hoy salimos tú y yo con Coco?",
+            "¿Y si salimos hoy tú y yo con Coco?",
+            "¿Y si hoy salimos tú y yo?"
+          ],
+          "to": "both"
+        }
+      ]
+    },
+    {
+      "id": "me",
+      "text": [
+        "—¿Tú? ¿Con todo lo que llueve?"
+      ],
+      "english": [
+        "“You? With all this rain?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, Coco is your dog too.",
+          "answers": [
+            "Sí, Coco también es mi perro.",
+            "Sí, también es mi perro."
+          ],
+          "to": "alone"
+        },
+        {
+          "english": "Suggest that you and Pablo go out with Coco together.",
+          "answers": [
+            "¿Y si salimos tú y yo con Coco?",
+            "¿Y si salimos tú y yo con él?",
+            "¿Y si salimos tú y yo?"
+          ],
+          "to": "both"
+        }
+      ]
+    },
+    {
+      "id": "pablo",
+      "text": [
+        "—Está bien. Entonces, hoy yo y mañana tú. ¡Coco, ahora tú y yo!",
+        "Mañana tengo que salir yo. Pero creo que mañana no llueve."
+      ],
+      "english": [
+        "“All right. Then me today and you tomorrow. Coco, now it's you and me!”",
+        "Tomorrow I'm the one who has to go out. But I don't think it's going to rain tomorrow."
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "—¡Bien! ¿Y mañana? ¿Tú o yo?"
+      ],
+      "english": [
+        "“Good! And tomorrow? You or me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you'll go tomorrow.",
+          "answers": [
+            "Mañana yo.",
+            "Mañana voy a salir yo."
+          ],
+          "to": "pee"
+        },
+        {
+          "english": "Suggest that you and Pablo go out with Coco now.",
+          "answers": [
+            "¿Y si salimos ahora tú y yo con Coco?",
+            "¿Y si salimos ahora tú y yo con él?",
+            "¿Y si salimos ahora tú y yo?"
+          ],
+          "to": "both"
+        }
+      ]
+    },
+    {
+      "id": "pee",
+      "text": [
+        "Así que hoy no salimos.",
+        "Pero ahora aquí hay algo. ¿Qué es? ¡Es pipí!",
+        "—¡Pablo! ¡Aquí hay pipí! ¡Y ahí también!",
+        "—Entonces ya no hay que salir, ¿no?"
+      ],
+      "english": [
+        "So we don't go out today.",
+        "But now there's something here. What is it? It's pee!",
+        "“Pablo! There's pee here! And there too!”",
+        "“Then we don't have to go out anymore, right?”"
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "—¿Tú y yo con él? Así sí me gusta salir.",
+        "Así que salimos con Coco. Llueve mucho, pero a él le gusta.",
+        "—Un pipí aquí, un pipí ahí… Ya no hay más, Pablo.",
+        "—¡Bien! ¿Y ahora qué?"
+      ],
+      "english": [
+        "“You and me with him? Like that, I do like going out.”",
+        "So we go out with Coco. It's raining a lot, but he likes it.",
+        "“A pee here, a pee there… There's no more, Pablo.”",
+        "“Good! So what do we do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Coco it's time to go home.",
+          "answers": [
+            "¡A casa, Coco!",
+            "¡Coco, a casa!"
+          ],
+          "to": "home"
+        },
+        {
+          "english": "Say that you like being here.",
+          "answers": [
+            "Me gusta estar aquí."
+          ],
+          "to": "together"
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "Así que Coco y yo salimos. Llueve mucho, pero a él le gusta.",
+        "Un pipí aquí, un pipí ahí… Ya no hay más."
+      ],
+      "english": [
+        "So Coco and I go out. It's raining a lot, but he likes it.",
+        "A pee here, a pee there… There's no more."
+      ],
+      "choices": [
+        {
+          "english": "Tell Coco it's time to go home.",
+          "answers": [
+            "¡A casa, Coco!",
+            "¡Coco, a casa!"
+          ],
+          "to": "home"
+        },
+        {
+          "english": "Tell Coco that you like being here.",
+          "answers": [
+            "Me gusta estar aquí.",
+            "Coco, me gusta estar aquí."
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "Pero a Coco le gusta mucho estar aquí.",
+        "—¡A casa, Coco! ¡Por favor!",
+        "No, no y no. ¡Y ahora llueve más!",
+        "Salir con Coco siempre es así."
+      ],
+      "english": [
+        "But Coco really likes being here.",
+        "“Home, Coco! Please!”",
+        "No, no and no. And now it's raining harder!",
+        "Going out with Coco is always like this."
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "—¿Sí? ¿Con todo lo que llueve?",
+        "—Sí. Me gusta cuando salimos todos.",
+        "—Entonces mañana también salimos todos. ¡Y si llueve, también!"
+      ],
+      "english": [
+        "“Really? With all this rain?”",
+        "“Yes. I like it when we all go out.”",
+        "“Then we're all going out again tomorrow. Even if it rains!”"
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "Llueve mucho, sí. Pero está bien.",
+        "Me gusta salir con mi perro, y a él le gusta mucho salir.",
+        "Así que mañana también voy a salir yo."
+      ],
+      "english": [
+        "It's raining a lot, yes. But that's fine.",
+        "I like going out with my dog, and he really likes going out.",
+        "So I'm going to be the one who goes out tomorrow too."
+      ]
+    }
+  ]
+}

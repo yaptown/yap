@@ -1,0 +1,307 @@
+{
+  "language": "por",
+  "grams": 100,
+  "choice_grams": 100,
+  "title": "Não é para você",
+  "title_english": "It's Not for You",
+  "genre": "everyday",
+  "names": [
+    "Enzo"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "presente"
+      ],
+      "english": "present, gift"
+    },
+    {
+      "forms": [
+        "mãe",
+        "mamãe"
+      ],
+      "english": "mother, mum"
+    },
+    {
+      "forms": [
+        "chocolate"
+      ],
+      "english": "chocolate"
+    },
+    {
+      "forms": [
+        "mim"
+      ],
+      "english": "me (after “para”: for me)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Aqui está um presente. É chocolate, e é para a mãe do Enzo.",
+        "Mas agora ela não está aqui. Só eu e o Enzo.",
+        "— Um presente! É para mim!"
+      ],
+      "english": [
+        "Here's a present. It's chocolate, and it's for Enzo's mum.",
+        "But right now she isn't here. Just me and Enzo.",
+        "“A present! It's for me!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's for Mum.",
+          "answers": [
+            "É para a mamãe.",
+            "Isso é para a mamãe."
+          ],
+          "to": "mum"
+        },
+        {
+          "english": "Tell him that it isn't for him.",
+          "answers": [
+            "Não é para você.",
+            "Não, não é para você."
+          ],
+          "to": "notyou"
+        }
+      ]
+    },
+    {
+      "id": "notyou",
+      "text": [
+        "— Como não? É um presente, e eu sou o Enzo!"
+      ],
+      "english": [
+        "“What do you mean, no? It's a present, and I'm Enzo!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's for Mum.",
+          "answers": [
+            "É para a mamãe.",
+            "Isso é para a mamãe."
+          ],
+          "to": "mum"
+        },
+        {
+          "english": "Ask him if everything is for him.",
+          "answers": [
+            "Tudo é para você?",
+            "É tudo para você?"
+          ],
+          "to": "notall"
+        }
+      ]
+    },
+    {
+      "id": "notall",
+      "text": [
+        "— Tudo, não. Mas se isso não é para mim, para quem é?",
+        "— É para a mamãe.",
+        "— Para ela? E para mim, nada? O que é?"
+      ],
+      "english": [
+        "“Not everything. But if this isn't for me, who is it for?”",
+        "“It's for Mum.”",
+        "“For her? And nothing for me? What is it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's chocolate.",
+          "answers": [
+            "É chocolate."
+          ],
+          "to": "choc"
+        },
+        {
+          "english": "Tell him that you don't know.",
+          "answers": [
+            "Não sei.",
+            "Eu não sei."
+          ],
+          "to": "dunno"
+        }
+      ]
+    },
+    {
+      "id": "mum",
+      "text": [
+        "— Para a mamãe? E para mim, nada?",
+        "— Nada.",
+        "— Mas o que é?"
+      ],
+      "english": [
+        "“For Mum? And nothing for me?”",
+        "“Nothing.”",
+        "“But what is it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's chocolate.",
+          "answers": [
+            "É chocolate."
+          ],
+          "to": "choc"
+        },
+        {
+          "english": "Tell him that you don't know.",
+          "answers": [
+            "Não sei.",
+            "Eu não sei."
+          ],
+          "to": "dunno"
+        }
+      ]
+    },
+    {
+      "id": "choc",
+      "text": [
+        "— Chocolate! Eu quero! Só um, por favor!"
+      ],
+      "english": [
+        "“Chocolate! I want some! Just one, please!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him: just one for him.",
+          "answers": [
+            "Só um para você.",
+            "É só um para você."
+          ],
+          "to": "one"
+        },
+        {
+          "english": "Tell him that he can't, it's Mum's.",
+          "answers": [
+            "Não pode, é da mamãe.",
+            "Você não pode, é da mamãe.",
+            "Não pode. O chocolate é da mamãe."
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "dunno",
+      "text": [
+        "— Será que é chocolate?"
+      ],
+      "english": [
+        "“Could it be chocolate?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, it's chocolate.",
+          "answers": [
+            "É, é chocolate.",
+            "É chocolate."
+          ],
+          "to": "choc"
+        },
+        {
+          "english": "Tell him no, it isn't chocolate.",
+          "answers": [
+            "Não, não é chocolate.",
+            "Não é chocolate."
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "one",
+      "text": [
+        "Um para o Enzo. E mais um. E mais um. E mais um… Mas isso não é só um!",
+        "Agora o chocolate não está mais aqui. Mas a mãe do Enzo está!",
+        "— Mas o que foi isso?"
+      ],
+      "english": [
+        "One for Enzo. And another one. And another one. And another one… But that isn't just one!",
+        "Now the chocolate isn't here anymore. But Enzo's mum is!",
+        "“But what happened here?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it was a present for her.",
+          "answers": [
+            "Era um presente para você.",
+            "Isso era um presente para você."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell her that it was Enzo.",
+          "answers": [
+            "Foi o Enzo."
+          ],
+          "to": "blame"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "— Um presente para mim? E agora, nada?",
+        "— Como nada? Eu sou o seu presente, mamãe!",
+        "Para ela, o Enzo é muito mais do que chocolate."
+      ],
+      "english": [
+        "“A present for me? And now, nothing?”",
+        "“What do you mean, nothing? I'm your present, Mum!”",
+        "To her, Enzo is much more than chocolate."
+      ]
+    },
+    {
+      "id": "blame",
+      "text": [
+        "— Foi você, Enzo?",
+        "— Eu não, mamãe!",
+        "Mas o Enzo está com chocolate aqui, aqui e aqui.",
+        "— Não? E o que é isso aqui?",
+        "— É… chocolate. Era para você, mamãe. Mas foi só um!"
+      ],
+      "english": [
+        "“Was it you, Enzo?”",
+        "“Not me, Mum!”",
+        "But Enzo has chocolate here, here and here.",
+        "“No? And what's this here?”",
+        "“It's… chocolate. It was for you, Mum. But it was just one!”"
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "— Tudo? É muito chocolate só para ela!",
+        "Agora a mãe do Enzo está aqui.",
+        "— Mamãe, é um presente para você! É chocolate!",
+        "— Para mim? É muito! É para mim e para você, Enzo."
+      ],
+      "english": [
+        "“All of it? That's a lot of chocolate just for her!”",
+        "Now Enzo's mum is here.",
+        "“Mum, it's a present for you! It's chocolate!”",
+        "“For me? It's a lot! It's for me and for you, Enzo.”"
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "— Não? Se não é chocolate, não é para mim.",
+        "Agora a mãe do Enzo está aqui.",
+        "— Mamãe, isso é para você. Não é chocolate.",
+        "Agora o presente está com ela.",
+        "— Não é? Mas isso é chocolate, Enzo!",
+        "— Chocolate? Se é chocolate, é para mim também!"
+      ],
+      "english": [
+        "“No? If it isn't chocolate, it's not for me.”",
+        "Now Enzo's mum is here.",
+        "“Mum, this is for you. It isn't chocolate.”",
+        "Now she has the present.",
+        "“It isn't? But this is chocolate, Enzo!”",
+        "“Chocolate? If it's chocolate, it's for me too!”"
+      ]
+    }
+  ]
+}

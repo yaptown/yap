@@ -1,0 +1,623 @@
+{
+  "language": "por",
+  "grams": 4000,
+  "choice_grams": 2000,
+  "title": "O soldado no celeiro",
+  "title_english": "The Soldier in the Barn",
+  "genre": "historical",
+  "names": [
+    "Benedita",
+    "Lino",
+    "Minas",
+    "Paulo",
+    "1932"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "celeiro"
+      ],
+      "english": "barn"
+    },
+    {
+      "forms": [
+        "cavalo",
+        "cavalos"
+      ],
+      "english": "horse"
+    },
+    {
+      "forms": [
+        "soldado",
+        "soldados"
+      ],
+      "english": "soldier"
+    },
+    {
+      "forms": [
+        "uai"
+      ],
+      "english": "well!, hey! (people from Minas say it all the time)"
+    },
+    {
+      "forms": [
+        "tiver"
+      ],
+      "english": "has (se ele tiver: if he has)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "inicio",
+      "text": [
+        "Estamos em 1932. São Paulo está em guerra contra o governo. O meu irmão é soldado de São Paulo, e não escreve há um mês.",
+        "Agora somos só duas em casa: a vovó Benedita e eu. Temos um pouco de terra, um celeiro e um cavalo.",
+        "Hoje cedo, vejo um rapaz no chão do celeiro, com muito sangue na roupa. É um soldado do outro lado.",
+        "Ele tem uma arma na mão.",
+        "— Água — diz ele. — Por favor."
+      ],
+      "english": [
+        "It’s 1932. São Paulo is at war with the government. My brother is a soldier for São Paulo, and he hasn’t written for a month.",
+        "Now it’s just us two women at home: Grandma Benedita and me. We have a little land, a barn and a horse.",
+        "Early today, I see a young man on the floor of the barn, with a lot of blood on his clothes. He’s a soldier from the other side.",
+        "He has a gun in his hand.",
+        "“Water,” he says. “Please.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you'll go and get water.",
+          "answers": [
+            "Vou pegar água.",
+            "Vou pegar água para você.",
+            "Vou trazer água."
+          ],
+          "to": "agua"
+        },
+        {
+          "english": "Point at the gun and tell him to give you that first.",
+          "answers": [
+            "Primeiro me dá isso.",
+            "Me dá isso primeiro."
+          ],
+          "to": "arma"
+        }
+      ]
+    },
+    {
+      "id": "agua",
+      "text": [
+        "Vou buscar água, e ele bebe tudo. Depois, me dá a arma.",
+        "— Pode ficar com ela. Eu não quero mais lutar. O meu nome é Lino.",
+        "— O que aconteceu com você?",
+        "— Ontem, a gente teve que lutar com os soldados de vocês. Os meus amigos morreram, e eu tive que fugir. Só quero voltar para casa, uai. A minha mãe mora em Minas.",
+        "Só gente de Minas fala “uai”. E Minas está com o governo."
+      ],
+      "english": [
+        "I go and get water, and he drinks it all. Then he gives me the gun.",
+        "“You can keep it. I don’t want to fight anymore. My name is Lino.”",
+        "“What happened to you?”",
+        "“Yesterday, we had to fight your soldiers. My friends died, and I had to run away. I just want to go home, uai. My mother lives in Minas.”",
+        "Only people from Minas say “uai”. And Minas is with the government."
+      ],
+      "choices": [
+        {
+          "english": "Tell him he can stay here.",
+          "answers": [
+            "Você pode ficar aqui.",
+            "Pode ficar aqui."
+          ],
+          "to": "fica"
+        },
+        {
+          "english": "Tell him he can't stay here.",
+          "answers": [
+            "Você não pode ficar aqui.",
+            "Você tem que ir embora."
+          ],
+          "to": "sai"
+        }
+      ]
+    },
+    {
+      "id": "arma",
+      "text": [
+        "— Pode ficar com ela — diz ele, e me dá a arma. — Eu não quero mais lutar. O meu nome é Lino.",
+        "Então vou buscar água, e ele bebe tudo.",
+        "— O que aconteceu com você?",
+        "— Ontem, a gente teve que lutar com os soldados de vocês. Os meus amigos morreram, e eu tive que fugir. Só quero voltar para casa, uai. A minha mãe mora em Minas.",
+        "Só gente de Minas fala “uai”. E Minas está com o governo."
+      ],
+      "english": [
+        "“You can keep it,” he says, and he gives me the gun. “I don’t want to fight anymore. My name is Lino.”",
+        "So I go and get water, and he drinks it all.",
+        "“What happened to you?”",
+        "“Yesterday, we had to fight your soldiers. My friends died, and I had to run away. I just want to go home, uai. My mother lives in Minas.”",
+        "Only people from Minas say “uai”. And Minas is with the government."
+      ],
+      "choices": [
+        {
+          "english": "Tell him he can stay here.",
+          "answers": [
+            "Você pode ficar aqui.",
+            "Pode ficar aqui."
+          ],
+          "to": "fica"
+        },
+        {
+          "english": "Tell him he can't stay here.",
+          "answers": [
+            "Você não pode ficar aqui.",
+            "Você tem que ir embora."
+          ],
+          "to": "sai"
+        }
+      ]
+    },
+    {
+      "id": "fica",
+      "text": [
+        "— Uai, obrigado! — diz Lino.",
+        "Vou chamar a vovó. Ela vê a roupa dele e começa a limpar o sangue.",
+        "— Vovó, ele é do outro lado.",
+        "— Eu sei. Mas ele não consegue nem andar. E se fosse o seu irmão? Alguém tem que ajudar este menino.",
+        "Então chega um capitão com quatro homens. Um deles não tem cavalo. São soldados de São Paulo, como o meu irmão.",
+        "— Eles estão me procurando — diz Lino.",
+        "— A roupa do seu irmão está no quarto — diz a vovó para mim. — Se ele usar essa roupa, ninguém vai saber."
+      ],
+      "english": [
+        "“Uai, thank you!” says Lino.",
+        "I go and get Grandma. She sees his clothes and starts to clean up the blood.",
+        "“Grandma, he’s from the other side.”",
+        "“I know. But he can’t even walk. And what if it were your brother? Somebody has to help this boy.”",
+        "Then a captain arrives with four men. One of them has no horse. They’re soldiers from São Paulo, like my brother.",
+        "“They’re looking for me,” says Lino.",
+        "“Your brother’s clothes are in the bedroom,” Grandma says to me. “If he wears those clothes, nobody will know.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Lino that now he's your brother.",
+          "answers": [
+            "Agora você é meu irmão.",
+            "Lino, agora você é meu irmão."
+          ],
+          "to": "mesa"
+        },
+        {
+          "english": "Tell Lino to stay in the barn.",
+          "answers": [
+            "Fica aqui no celeiro.",
+            "Fica no celeiro.",
+            "Não sai do celeiro."
+          ],
+          "to": "portao"
+        },
+        {
+          "english": "Tell Lino that you're going to tell them he's here.",
+          "answers": [
+            "Vou dizer que você está aqui.",
+            "Vou falar que você está aqui."
+          ],
+          "to": "entrega"
+        }
+      ]
+    },
+    {
+      "id": "sai",
+      "text": [
+        "— Eu sei — diz Lino. Ele tenta ir embora, mas não consegue ficar de pé.",
+        "Nessa hora, a vovó entra no celeiro. Ela vê a roupa dele e começa a limpar o sangue.",
+        "— Vovó, ele é do outro lado. Ele tem que ir embora.",
+        "— Ele não consegue nem andar. E se fosse o seu irmão? Alguém tem que ajudar este menino.",
+        "Então chega um capitão com quatro homens. Um deles não tem cavalo. São soldados de São Paulo, como o meu irmão.",
+        "— Eles estão me procurando — diz Lino.",
+        "— A roupa do seu irmão está no quarto — diz a vovó para mim. — Se ele usar essa roupa, ninguém vai saber."
+      ],
+      "english": [
+        "“I know,” says Lino. He tries to leave, but he can’t stand up.",
+        "At that moment, Grandma comes into the barn. She sees his clothes and starts to clean up the blood.",
+        "“Grandma, he’s from the other side. He has to leave.”",
+        "“He can’t even walk. And what if it were your brother? Somebody has to help this boy.”",
+        "Then a captain arrives with four men. One of them has no horse. They’re soldiers from São Paulo, like my brother.",
+        "“They’re looking for me,” says Lino.",
+        "“Your brother’s clothes are in the bedroom,” Grandma says to me. “If he wears those clothes, nobody will know.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Lino that now he's your brother.",
+          "answers": [
+            "Agora você é meu irmão.",
+            "Lino, agora você é meu irmão."
+          ],
+          "to": "mesa"
+        },
+        {
+          "english": "Tell Lino to stay in the barn.",
+          "answers": [
+            "Fica aqui no celeiro.",
+            "Fica no celeiro.",
+            "Não sai do celeiro."
+          ],
+          "to": "portao"
+        },
+        {
+          "english": "Tell Lino that you're going to tell them he's here.",
+          "answers": [
+            "Vou dizer que você está aqui.",
+            "Vou falar que você está aqui."
+          ],
+          "to": "entrega"
+        }
+      ]
+    },
+    {
+      "id": "portao",
+      "text": [
+        "A vovó e eu vamos falar com o capitão.",
+        "— Estamos procurando um soldado do outro lado — diz ele. — Ontem, ele perdeu muito sangue, mas conseguiu fugir. Nós perdemos um cavalo, e agora um dos meus homens tem que ir andando. Vocês viram alguém?"
+      ],
+      "english": [
+        "Grandma and I go and talk to the captain.",
+        "“We’re looking for a soldier from the other side,” he says. “Yesterday he lost a lot of blood, but he managed to run away. We lost a horse, and now one of my men has to go on foot. Have you seen anyone?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him what he's going to do with the soldier.",
+          "answers": [
+            "O que o senhor vai fazer com ele?",
+            "O que vocês vão fazer com ele?"
+          ],
+          "to": "pergunta"
+        },
+        {
+          "english": "Tell him you haven't seen anyone.",
+          "answers": [
+            "Não vi ninguém.",
+            "Não, eu não vi ninguém."
+          ],
+          "to": "nega"
+        }
+      ]
+    },
+    {
+      "id": "pergunta",
+      "text": [
+        "— Se ele ainda tiver uma arma, vamos atirar — diz o capitão. — Se não tiver, ele vai preso.",
+        "— E quem vai ajudar ele?",
+        "— Isso eu não sei. No hospital falta remédio até para os nossos soldados. Mas por que quer saber? Ele está aqui?"
+      ],
+      "english": [
+        "“If he still has a gun, we’ll shoot,” says the captain. “If he doesn’t, he’ll be locked up.”",
+        "“And who will help him?”",
+        "“That I don’t know. At the hospital there isn’t enough medicine even for our own soldiers. But why do you want to know? Is he here?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, and that the soldier needs help.",
+          "answers": [
+            "Está, e ele precisa de ajuda.",
+            "Sim, e ele precisa de ajuda.",
+            "Ele está aqui e precisa de ajuda."
+          ],
+          "to": "fim_hospital"
+        },
+        {
+          "english": "Tell him you haven't seen anyone.",
+          "answers": [
+            "Não vi ninguém.",
+            "Não, eu não vi ninguém."
+          ],
+          "to": "nega"
+        }
+      ]
+    },
+    {
+      "id": "nega",
+      "text": [
+        "— Então eu posso olhar o celeiro — diz o capitão.",
+        "— Pode — diz a vovó. — Mas acabei de fazer pão, e os seus homens parecem estar com fome.",
+        "O capitão ainda está olhando para o celeiro. Depois, ele vê o nosso cavalo.",
+        "— É um bom cavalo — diz ele. — Eu preciso muito de um."
+      ],
+      "english": [
+        "“Then I can look in the barn,” says the captain.",
+        "“You can,” says Grandma. “But I’ve just made bread, and your men look hungry.”",
+        "The captain is still looking at the barn. Then he sees our horse.",
+        "“That’s a good horse,” he says. “I really need one.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him he can take the horse.",
+          "answers": [
+            "Pode levar o cavalo.",
+            "O senhor pode levar o cavalo."
+          ],
+          "to": "fim_cavalo"
+        },
+        {
+          "english": "Tell him it's better to eat first.",
+          "answers": [
+            "É melhor comer primeiro.",
+            "Primeiro vamos comer."
+          ],
+          "to": "come"
+        },
+        {
+          "english": "Tell him he can look in the barn.",
+          "answers": [
+            "Pode olhar o celeiro.",
+            "O senhor pode olhar o celeiro."
+          ],
+          "to": "fim_achado"
+        }
+      ]
+    },
+    {
+      "id": "come",
+      "text": [
+        "O capitão e os homens dele estão comendo com a vovó na cozinha. Ninguém está olhando para mim.",
+        "O Lino não consegue andar, mas pode ir no cavalo. Até Minas são só cinco horas."
+      ],
+      "english": [
+        "The captain and his men are eating with Grandma in the kitchen. Nobody is watching me.",
+        "Lino can’t walk, but he can go on the horse. It’s only five hours to Minas."
+      ],
+      "choices": [
+        {
+          "english": "Decide to go to Minas with Lino.",
+          "answers": [
+            "Vou com o Lino para Minas.",
+            "Vou levar o Lino para Minas."
+          ],
+          "to": "fim_minas"
+        },
+        {
+          "english": "Tell the captain that there's a man in the barn, and he needs help.",
+          "answers": [
+            "Tem um homem no celeiro. Ele precisa de ajuda.",
+            "Tem um homem no celeiro, e ele precisa de ajuda."
+          ],
+          "to": "fim_hospital2"
+        }
+      ]
+    },
+    {
+      "id": "mesa",
+      "text": [
+        "Com a nossa ajuda, o Lino chega em casa antes do capitão. Agora ele está na cozinha, com a roupa do meu irmão. Então o capitão entra.",
+        "— Estamos procurando um soldado do outro lado — diz ele. — Ontem, ele perdeu muito sangue, mas conseguiu fugir. Nós perdemos um cavalo, e agora um dos meus homens tem que ir andando. Vocês viram alguém?",
+        "— Ninguém — diz a vovó. — O senhor quer um café?",
+        "— Quero. E este rapaz, quem é?",
+        "— É o meu irmão — digo. — Ele caiu do cavalo e não consegue andar.",
+        "A vovó também dá café para o Lino, e ele bebe rápido demais.",
+        "— Uai, está quente! — diz ele.",
+        "— Só gente de Minas fala “uai” — diz o capitão. — Este é o soldado que eu estou procurando."
+      ],
+      "english": [
+        "With our help, Lino gets to the house before the captain. Now he’s in the kitchen, in my brother’s clothes. Then the captain comes in.",
+        "“We’re looking for a soldier from the other side,” he says. “Yesterday he lost a lot of blood, but he managed to run away. We lost a horse, and now one of my men has to go on foot. Have you seen anyone?”",
+        "“Nobody,” says Grandma. “Would you like a coffee?”",
+        "“I would. And this young man, who is he?”",
+        "“He’s my brother,” I say. “He fell off the horse and he can’t walk.”",
+        "Grandma gives Lino coffee too, and he drinks it too fast.",
+        "“Uai, it’s hot!” he says.",
+        "“Only people from Minas say “uai”,” says the captain. “This is the soldier I’m looking for.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Lino needs help.",
+          "answers": [
+            "Ele precisa de ajuda.",
+            "Mas ele precisa de ajuda."
+          ],
+          "to": "fim_hospital3"
+        },
+        {
+          "english": "Tell him he can take your horse, but not Lino.",
+          "answers": [
+            "Pode levar o cavalo, mas não o Lino.",
+            "Pode levar o cavalo, mas não ele."
+          ],
+          "to": "fim_cavalo2"
+        }
+      ]
+    },
+    {
+      "id": "entrega",
+      "text": [
+        "A vovó não gosta disso, mas eu vou falar com o capitão.",
+        "— Estamos procurando um soldado do outro lado — diz ele. — Ontem, ele perdeu muito sangue, mas conseguiu fugir.",
+        "— Ele está no nosso celeiro — digo.",
+        "— Muito bem. Ele vai preso.",
+        "— E quem vai ajudar ele?",
+        "— Isso eu não sei. No hospital falta remédio até para os nossos soldados."
+      ],
+      "english": [
+        "Grandma doesn’t like it, but I go and talk to the captain.",
+        "“We’re looking for a soldier from the other side,” he says. “Yesterday he lost a lot of blood, but he managed to run away.”",
+        "“He’s in our barn,” I say.",
+        "“Very good. He’ll be locked up.”",
+        "“And who will help him?”",
+        "“That I don’t know. At the hospital there isn’t enough medicine even for our own soldiers.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Lino needs help.",
+          "answers": [
+            "Mas ele precisa de ajuda.",
+            "Ele precisa de ajuda."
+          ],
+          "to": "fim_hospital"
+        },
+        {
+          "english": "Tell him he can take Lino.",
+          "answers": [
+            "Pode levar ele.",
+            "Está bem, pode levar o Lino.",
+            "O senhor pode levar o Lino."
+          ],
+          "to": "fim_levado"
+        }
+      ]
+    },
+    {
+      "id": "fim_hospital",
+      "text": [
+        "O capitão vai comigo até o celeiro. Ele vê que o Lino não consegue ficar de pé.",
+        "— E a arma dele?",
+        "— Está comigo — digo. — Aqui está. Ele não quer mais lutar. O meu irmão também é soldado. E se fosse ele, sozinho, do outro lado?",
+        "O capitão pensa um pouco.",
+        "— Está bem — diz ele. — Ele vai preso, mas primeiro um médico vai ver ele.",
+        "Um mês depois, chega uma carta do meu irmão. Ele está vivo! No mesmo dia, vamos ver o Lino no hospital. Ele está preso, mas está muito melhor. Na cama ao lado, tem um soldado de São Paulo. Os dois já são amigos.",
+        "A vovó trouxe pão para o Lino. Ele dá metade para o outro."
+      ],
+      "english": [
+        "The captain goes to the barn with me. He sees that Lino can’t stand up.",
+        "“And his gun?”",
+        "“I have it,” I say. “Here it is. He doesn’t want to fight anymore. My brother is a soldier too. What if it were him, alone, on the other side?”",
+        "The captain thinks for a bit.",
+        "“All right,” he says. “He’ll be locked up, but first a doctor will see him.”",
+        "A month later, a letter arrives from my brother. He’s alive! The same day, we go to see Lino at the hospital. He’s a prisoner, but he’s much better. In the next bed there’s a soldier from São Paulo. The two of them are already friends.",
+        "Grandma has brought bread for Lino. He gives half to the other one."
+      ]
+    },
+    {
+      "id": "fim_hospital2",
+      "text": [
+        "— Você disse que não viu ninguém! — diz o capitão.",
+        "— Eu fiquei com medo — digo.",
+        "Vamos até o celeiro. O capitão vê que o Lino não consegue ficar de pé.",
+        "— E a arma dele?",
+        "— Está comigo — digo. — Aqui está. Ele não quer mais lutar. O meu irmão também é soldado. E se fosse ele, sozinho, do outro lado?",
+        "O capitão pensa um pouco.",
+        "— Está bem — diz ele. — Ele vai preso, mas primeiro um médico vai ver ele.",
+        "Um mês depois, chega uma carta do meu irmão. Ele está vivo! No mesmo dia, vamos ver o Lino no hospital. Ele está preso, mas está muito melhor. Na cama ao lado, tem um soldado de São Paulo. Os dois já são amigos.",
+        "A vovó trouxe pão para o Lino. Ele dá metade para o outro."
+      ],
+      "english": [
+        "“You said you hadn’t seen anyone!” says the captain.",
+        "“I was afraid,” I say.",
+        "We go to the barn. The captain sees that Lino can’t stand up.",
+        "“And his gun?”",
+        "“I have it,” I say. “Here it is. He doesn’t want to fight anymore. My brother is a soldier too. What if it were him, alone, on the other side?”",
+        "The captain thinks for a bit.",
+        "“All right,” he says. “He’ll be locked up, but first a doctor will see him.”",
+        "A month later, a letter arrives from my brother. He’s alive! The same day, we go to see Lino at the hospital. He’s a prisoner, but he’s much better. In the next bed there’s a soldier from São Paulo. The two of them are already friends.",
+        "Grandma has brought bread for Lino. He gives half to the other one."
+      ]
+    },
+    {
+      "id": "fim_hospital3",
+      "text": [
+        "— E você disse que era o seu irmão! — diz o capitão.",
+        "— Eu fiquei com medo — digo. — Ele não consegue nem ficar de pé.",
+        "— E a arma dele?",
+        "— Está comigo — digo. — Aqui está. Ele não quer mais lutar. O meu irmão também é soldado. E se fosse ele, sozinho, do outro lado?",
+        "O capitão pensa um pouco.",
+        "— Está bem — diz ele. — Ele vai preso, mas primeiro um médico vai ver ele.",
+        "Um mês depois, chega uma carta do meu irmão. Ele está vivo! No mesmo dia, vamos ver o Lino no hospital. Ele está preso, mas está muito melhor. Na cama ao lado, tem um soldado de São Paulo. Os dois já são amigos.",
+        "A vovó trouxe pão para o Lino. Ele dá metade para o outro."
+      ],
+      "english": [
+        "“And you said he was your brother!” says the captain.",
+        "“I was afraid,” I say. “He can’t even stand up.”",
+        "“And his gun?”",
+        "“I have it,” I say. “Here it is. He doesn’t want to fight anymore. My brother is a soldier too. What if it were him, alone, on the other side?”",
+        "The captain thinks for a bit.",
+        "“All right,” he says. “He’ll be locked up, but first a doctor will see him.”",
+        "A month later, a letter arrives from my brother. He’s alive! The same day, we go to see Lino at the hospital. He’s a prisoner, but he’s much better. In the next bed there’s a soldier from São Paulo. The two of them are already friends.",
+        "Grandma has brought bread for Lino. He gives half to the other one."
+      ]
+    },
+    {
+      "id": "fim_cavalo",
+      "text": [
+        "— Eu não sou cego — diz o capitão. — Sei que o soldado está aqui. Mas preciso mais de um cavalo do que de um soldado que perdeu muito sangue.",
+        "Eles vão embora com o nosso cavalo, e o Lino fica com a gente. Quando ele volta a andar, faz o trabalho do cavalo, que não é pouco.",
+        "Um mês depois, a guerra já acabou. São Paulo perdeu, mas o meu irmão está vivo e volta para casa. O Lino também volta para a casa dele.",
+        "Um dia, ele volta com dois cavalos.",
+        "— Um é meu — diz ele. — O outro é de vocês, uai."
+      ],
+      "english": [
+        "“I’m not blind,” says the captain. “I know the soldier is here. But I need a horse more than I need a soldier who’s lost a lot of blood.”",
+        "They leave with our horse, and Lino stays with us. When he can walk again, he does the horse’s work, which isn’t a little.",
+        "A month later, the war is over. São Paulo lost, but my brother is alive and comes home. Lino goes back to his home too.",
+        "One day, he comes back with two horses.",
+        "“One is mine,” he says. “The other one is yours, uai.”"
+      ]
+    },
+    {
+      "id": "fim_cavalo2",
+      "text": [
+        "— Um cavalo por um soldado? — O capitão pensa um pouco. — Está bem. Preciso mais de um cavalo do que de um soldado que perdeu muito sangue.",
+        "Eles vão embora com o nosso cavalo, e o Lino fica com a gente. Quando ele volta a andar, faz o trabalho do cavalo, que não é pouco.",
+        "Um mês depois, a guerra já acabou. São Paulo perdeu, mas o meu irmão está vivo e volta para casa. O Lino também volta para a casa dele.",
+        "Um dia, ele volta com dois cavalos.",
+        "— Um é meu — diz ele. — O outro é de vocês, uai."
+      ],
+      "english": [
+        "“A horse for a soldier?” The captain thinks for a bit. “All right. I need a horse more than I need a soldier who’s lost a lot of blood.”",
+        "They leave with our horse, and Lino stays with us. When he can walk again, he does the horse’s work, which isn’t a little.",
+        "A month later, the war is over. São Paulo lost, but my brother is alive and comes home. Lino goes back to his home too.",
+        "One day, he comes back with two horses.",
+        "“One is mine,” he says. “The other one is yours, uai.”"
+      ]
+    },
+    {
+      "id": "fim_minas",
+      "text": [
+        "O Lino vai no cavalo, e eu vou andando ao lado dele, bem devagar. Já é noite quando alguém diz:",
+        "— Pare! Quem está aí?",
+        "É um soldado de Minas, com a arma na mão. Aqui, a pessoa do outro lado sou eu.",
+        "— Calma, uai! — diz Lino. — Eu também sou soldado de Minas! E estou vivo por causa dela!",
+        "O soldado me dá água e pão, e eu posso voltar para casa com o cavalo. A vovó está me esperando na porta.",
+        "— E o capitão? — digo.",
+        "— Ficou com raiva. Ele queria encontrar o soldado e o nosso cavalo, e só encontrou o meu pão."
+      ],
+      "english": [
+        "Lino goes on the horse, and I walk next to him, very slowly. It’s already night when someone says:",
+        "“Stop! Who’s there?”",
+        "It’s a soldier from Minas, with his gun in his hand. Here, the person from the other side is me.",
+        "“Easy, uai!” says Lino. “I’m a soldier from Minas too! And I’m alive because of her!”",
+        "The soldier gives me water and bread, and I can go back home with the horse. Grandma is waiting for me at the door.",
+        "“And the captain?” I say.",
+        "“He got angry. He wanted to find the soldier and our horse, and he only found my bread.”"
+      ]
+    },
+    {
+      "id": "fim_achado",
+      "text": [
+        "O capitão entra no celeiro e vê o Lino.",
+        "— Você disse que não viu ninguém — diz ele para mim. — Agora eu vou levar o soldado e o cavalo também.",
+        "E eles vão embora com o Lino no nosso cavalo.",
+        "Um mês depois, a guerra já acabou. O meu irmão volta para casa e faz muitas perguntas sobre o cavalo.",
+        "Depois, chega uma carta de Minas. O Lino ficou preso até o fim, mas agora está na casa da mãe dele. “Obrigado pela água”, escreve ele. “E desculpa pelo cavalo.”"
+      ],
+      "english": [
+        "The captain goes into the barn and sees Lino.",
+        "“You said you hadn’t seen anyone,” he says to me. “Now I’m going to take the soldier, and the horse too.”",
+        "And they leave with Lino on our horse.",
+        "A month later, the war is over. My brother comes home and asks a lot of questions about the horse.",
+        "Then a letter arrives from Minas. Lino was locked up until the end, but now he’s at his mother’s house. “Thank you for the water,” he writes. “And sorry about the horse.”"
+      ]
+    },
+    {
+      "id": "fim_levado",
+      "text": [
+        "Os homens vão buscar o Lino.",
+        "— Obrigado pela água — diz ele para mim.",
+        "Eles vão embora, e a vovó não fala comigo o dia todo.",
+        "Um mês depois, a guerra já acabou. São Paulo perdeu, mas o meu irmão volta para casa. Ele também perdeu muito sangue na guerra.",
+        "— Eu fiquei três dias num celeiro, em Minas — diz ele. — Uma senhora me deu água e pão, e não contou para ninguém.",
+        "Eu não sei o que aconteceu com o Lino."
+      ],
+      "english": [
+        "The men go and get Lino.",
+        "“Thank you for the water,” he says to me.",
+        "They leave, and Grandma doesn’t speak to me all day.",
+        "A month later, the war is over. São Paulo lost, but my brother comes home. He lost a lot of blood in the war too.",
+        "“I spent three days in a barn, in Minas,” he says. “A lady gave me water and bread, and she didn’t tell anyone.”",
+        "I don’t know what happened to Lino."
+      ]
+    }
+  ]
+}

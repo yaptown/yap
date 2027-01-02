@@ -1,0 +1,414 @@
+{
+  "language": "zho-hans",
+  "grams": 400,
+  "choice_grams": 400,
+  "title": "红包",
+  "title_english": "The Red Envelope",
+  "genre": "family comedy",
+  "names": [
+    "冬冬"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "红包"
+      ],
+      "english": "red envelope (with money in it, for New Year)"
+    },
+    {
+      "forms": [
+        "姑姑"
+      ],
+      "english": "aunt (your dad's sister)"
+    },
+    {
+      "forms": [
+        "过年"
+      ],
+      "english": "to celebrate Chinese New Year"
+    },
+    {
+      "forms": [
+        "口袋"
+      ],
+      "english": "pocket"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "过年了，姑姑来看我们。妈妈先跟我说：",
+        "“冬冬，姑姑会给你红包。你别拿，别人的钱不能要。”",
+        "可是我很想要！红包里有钱，我可以买东西。",
+        "姑姑来了。“冬冬，过来！这个红包是给你的！”"
+      ],
+      "english": [
+        "It's New Year, and my aunt is coming to see us. First Mom tells me:",
+        "“Dongdong, your aunt will give you a red envelope. Don't take it. You mustn't take other people's money.”",
+        "But I really want it! There's money in a red envelope, and I can buy things.",
+        "My aunt arrives. “Dongdong, come here! This red envelope is for you!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell your aunt you don't want it.",
+          "answers": [
+            "我不要。",
+            "姑姑，我不要。",
+            "不要。"
+          ],
+          "to": "no"
+        },
+        {
+          "english": "Thank your aunt.",
+          "answers": [
+            "谢谢姑姑！",
+            "谢谢！",
+            "谢谢你，姑姑！"
+          ],
+          "to": "take"
+        },
+        {
+          "english": "Ask Mom if you can take it.",
+          "answers": [
+            "妈妈，我能拿吗？",
+            "妈妈，我可以拿吗？",
+            "我能不能拿，妈妈？"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "“不能。”妈妈说。",
+        "“能！”姑姑说，“过年嘛，红包就是孩子的！”",
+        "妈妈看着我，姑姑也看着我。"
+      ],
+      "english": [
+        "“No,” says Mom.",
+        "“Yes!” says my aunt. “It's New Year! Red envelopes are for kids!”",
+        "Mom is looking at me, and so is my aunt."
+      ],
+      "choices": [
+        {
+          "english": "Tell your aunt you don't want it.",
+          "answers": [
+            "我不要。",
+            "姑姑，我不要。",
+            "不要。"
+          ],
+          "to": "no"
+        },
+        {
+          "english": "Thank your aunt.",
+          "answers": [
+            "谢谢姑姑！",
+            "谢谢！",
+            "谢谢你，姑姑！"
+          ],
+          "to": "take"
+        }
+      ]
+    },
+    {
+      "id": "take",
+      "text": [
+        "我把红包拿过来了。",
+        "“冬冬！”妈妈说，“我怎么跟你说的？”"
+      ],
+      "english": [
+        "I take the red envelope.",
+        "“Dongdong!” says Mom. “What did I tell you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Mom that you really want it.",
+          "answers": [
+            "可是我很想要。",
+            "我真的很想要。",
+            "妈妈，我很想要！"
+          ],
+          "to": "want"
+        },
+        {
+          "english": "Tell your aunt to take it back.",
+          "answers": [
+            "姑姑，你拿回去吧。",
+            "你拿回去吧，姑姑。",
+            "你拿回去吧。"
+          ],
+          "to": "no"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "“你看，冬冬不要。”妈妈说。",
+        "“拿着，拿着！”姑姑又把红包给我。",
+        "“不行，不行！”妈妈把红包拿走了。姑姑又把它拿了回来。",
+        "“冬冬，”姑姑问我，“你自己说，你想不想要？”"
+      ],
+      "english": [
+        "“You see, Dongdong doesn't want it,” says Mom.",
+        "“Take it, take it!” My aunt gives me the red envelope again.",
+        "“No, no!” Mom takes the red envelope away. My aunt takes it back again.",
+        "“Dongdong,” my aunt asks me, “you tell me yourself. Do you want it or not?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell your aunt that you want it.",
+          "answers": [
+            "我想要。",
+            "想要。",
+            "姑姑，我想要。"
+          ],
+          "to": "want"
+        },
+        {
+          "english": "Tell your aunt that you don't want it.",
+          "answers": [
+            "我不想要。",
+            "不想要。",
+            "姑姑，我不想要。"
+          ],
+          "to": "pocket"
+        }
+      ]
+    },
+    {
+      "id": "want",
+      "text": [
+        "“你听，孩子想要！”姑姑说，“过年就是要有红包！”",
+        "“好吧，好吧。”妈妈说，“冬冬，那你拿着吧。”",
+        "太好了！然后姑姑走了，妈妈跟我说：",
+        "“冬冬，把红包给我吧。妈妈帮你拿着。”"
+      ],
+      "english": [
+        "“You hear that? The kid wants it!” says my aunt. “You have to have a red envelope at New Year!”",
+        "“All right, all right,” says Mom. “Go ahead and keep it, Dongdong.”",
+        "Great! Then my aunt leaves, and Mom tells me:",
+        "“Dongdong, give me the red envelope. Mom will hold on to it for you.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Mom OK, and give it to her.",
+          "answers": [
+            "好，给你。",
+            "好的，给你。",
+            "好吧，给你。"
+          ],
+          "to": "given"
+        },
+        {
+          "english": "Tell Mom no, it's yours.",
+          "answers": [
+            "不行，这是我的。",
+            "不，这是我的。",
+            "不行，是我的！"
+          ],
+          "to": "mine"
+        },
+        {
+          "english": "Ask Mom when you can have it back.",
+          "answers": [
+            "我什么时候可以拿回来？",
+            "我什么时候能拿回来？",
+            "那我什么时候可以拿回来？"
+          ],
+          "to": "when"
+        }
+      ]
+    },
+    {
+      "id": "pocket",
+      "text": [
+        "“好吧，那我拿回去了。”姑姑就走了。",
+        "可是，我口袋里有东西。是姑姑的红包！",
+        "妈妈还不知道。"
+      ],
+      "english": [
+        "“All right, then I'll take it back,” says my aunt. And she leaves.",
+        "But there's something in my pocket. It's my aunt's red envelope!",
+        "Mom doesn't know yet."
+      ],
+      "choices": [
+        {
+          "english": "Tell Mom that the red envelope is in your pocket.",
+          "answers": [
+            "妈妈，红包在我口袋里。",
+            "红包在我口袋里。",
+            "妈妈，红包在我的口袋里！"
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Decide not to tell Mom.",
+          "answers": [
+            "我不跟妈妈说。",
+            "我不说。",
+            "不跟妈妈说。"
+          ],
+          "to": "secret"
+        }
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "“什么？你姑姑真是的！”",
+        "妈妈打电话问姑姑。姑姑说：“过年就是要有红包！我不会拿回去的！”",
+        "“好吧，好吧。”妈妈说，然后过来找我。",
+        "“冬冬，把红包给我吧。妈妈帮你拿着。”"
+      ],
+      "english": [
+        "“What? Oh, that aunt of yours!”",
+        "Mom calls my aunt and asks her about it. My aunt says, “You have to have a red envelope at New Year! I'm not taking it back!”",
+        "“All right, all right,” says Mom. Then she comes to find me.",
+        "“Dongdong, give me the red envelope. Mom will hold on to it for you.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Mom OK, and give it to her.",
+          "answers": [
+            "好，给你。",
+            "好的，给你。",
+            "好吧，给你。"
+          ],
+          "to": "given"
+        },
+        {
+          "english": "Tell Mom no, it's yours.",
+          "answers": [
+            "不行，这是我的。",
+            "不，这是我的。",
+            "不行，是我的！"
+          ],
+          "to": "mine"
+        },
+        {
+          "english": "Ask Mom when you can have it back.",
+          "answers": [
+            "我什么时候可以拿回来？",
+            "我什么时候能拿回来？",
+            "那我什么时候可以拿回来？"
+          ],
+          "to": "when"
+        }
+      ]
+    },
+    {
+      "id": "secret",
+      "text": [
+        "“冬冬，姑姑问你的时候，你说不想要，真是好孩子！”妈妈说，“这是妈妈给你的。”",
+        "又是红包！现在我有两个红包了。"
+      ],
+      "english": [
+        "“Dongdong, when your aunt asked, you said you didn't want it. What a good kid!” says Mom. “This is for you, from me.”",
+        "Another red envelope! Now I have two."
+      ],
+      "choices": [
+        {
+          "english": "Thank Mom.",
+          "answers": [
+            "谢谢妈妈！",
+            "谢谢！",
+            "谢谢你，妈妈！"
+          ],
+          "to": "caught"
+        },
+        {
+          "english": "Tell Mom that your aunt's red envelope is in your pocket.",
+          "answers": [
+            "姑姑的红包在我口袋里。",
+            "妈妈，姑姑的红包在我口袋里。"
+          ],
+          "to": "confess"
+        }
+      ]
+    },
+    {
+      "id": "given",
+      "text": [
+        "妈妈把红包拿走了。有一次，我想买东西，就去找她。",
+        "“妈妈，我的红包呢？”",
+        "“什么红包？”",
+        "“姑姑给我的啊！你说你帮我拿着！”",
+        "“那个啊？你吃的，喝的，都是我买的。你的钱都被你吃了！”"
+      ],
+      "english": [
+        "Mom takes the red envelope. One time, I want to buy something, so I go and find her.",
+        "“Mom, where's my red envelope?”",
+        "“What red envelope?”",
+        "“The one my aunt gave me! You said you'd hold on to it for me!”",
+        "“Oh, that one? Everything you eat and drink, I buy. You've eaten all your money!”"
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "“好，那你自己拿着。”妈妈说，“不过，你有钱了，你要什么就自己买吧。”",
+        "“吃的也自己买？”",
+        "“吃的，喝的，都自己买。”",
+        "我想了想。“妈妈，你还是帮我拿着吧。”"
+      ],
+      "english": [
+        "“OK, then hold on to it yourself,” says Mom. “But now you have money, so whatever you want, you buy it yourself.”",
+        "“Food too?”",
+        "“Food and drinks, you buy it all yourself.”",
+        "I think about it. “Mom, maybe you should hold on to it for me after all.”"
+      ]
+    },
+    {
+      "id": "when",
+      "text": [
+        "“你想买东西的时候。”",
+        "“我现在就想买！”",
+        "“你想买什么？”",
+        "“买你喜欢的东西。过年了，你都没有红包。”",
+        "“冬冬，你真好！”妈妈说，“那你自己拿着吧。”"
+      ],
+      "english": [
+        "“When you want to buy something.”",
+        "“I want to buy something right now!”",
+        "“What do you want to buy?”",
+        "“Something you like. It's New Year, and you didn't even get a red envelope.”",
+        "“Dongdong, you're so sweet!” says Mom. “Then you hold on to it yourself.”"
+      ]
+    },
+    {
+      "id": "caught",
+      "text": [
+        "然后姑姑打电话来了。妈妈听了，就过来找我。",
+        "“冬冬，你姑姑问，你喜欢她的红包吗？”",
+        "“……喜欢。”",
+        "“那你有她的就好了。我的，我拿回去了！”"
+      ],
+      "english": [
+        "Then my aunt calls. Mom listens, and then comes to find me.",
+        "“Dongdong, your aunt is asking: do you like her red envelope?”",
+        "“…I do.”",
+        "“Then hers is enough for you. I'm taking mine back!”"
+      ]
+    },
+    {
+      "id": "confess",
+      "text": [
+        "“你姑姑没拿回去？”妈妈问。",
+        "“没有。我没跟你说，因为我很想要。”",
+        "“可是你现在告诉我了，还是好孩子。”",
+        "“那……两个红包都是我的吗？”",
+        "“都是你的。来，妈妈帮你拿着！”"
+      ],
+      "english": [
+        "“Your aunt didn't take it back?” asks Mom.",
+        "“No. I didn't tell you, because I really wanted it.”",
+        "“But you've told me now, so you're still a good kid.”",
+        "“So… are both red envelopes mine?”",
+        "“They're both yours. Come on, Mom will hold on to them for you!”"
+      ]
+    }
+  ]
+}

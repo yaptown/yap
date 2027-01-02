@@ -1,0 +1,358 @@
+{
+  "language": "hin",
+  "grams": 300,
+  "choice_grams": 300,
+  "title": "आज मेरा जन्मदिन है",
+  "title_english": "Today Is My Birthday",
+  "genre": "family",
+  "names": [
+    "पूजा",
+    "रोहन"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "जन्मदिन"
+      ],
+      "english": "birthday"
+    },
+    {
+      "forms": [
+        "बहन"
+      ],
+      "english": "sister"
+    },
+    {
+      "forms": [
+        "भाई"
+      ],
+      "english": "brother"
+    },
+    {
+      "forms": [
+        "केक"
+      ],
+      "english": "cake"
+    },
+    {
+      "forms": [
+        "सबको"
+      ],
+      "english": "everybody (हम सबको केक खाना है: we all want to eat cake)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "आज मेरा जन्मदिन है। मैं घर पर हूँ। मेरी बहन पूजा और मेरा भाई रोहन भी यहाँ हैं।",
+        "“रोहन, आज तुम्हें क्या करना है?”",
+        "“मुझे बहुत काम है, पूजा। और तुम्हें?”",
+        "“मुझे भी।”",
+        "और मेरे जन्मदिन के बारे में? कुछ नहीं!"
+      ],
+      "english": [
+        "Today is my birthday. I'm at home. My sister Pooja and my brother Rohan are here too.",
+        "“Rohan, what do you have to do today?”",
+        "“I have a lot of work, Pooja. And you?”",
+        "“Me too.”",
+        "And about my birthday? Nothing!"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that today is your birthday.",
+          "answers": [
+            "आज मेरा जन्मदिन है।"
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Ask them what today is.",
+          "answers": [
+            "आज क्या है?"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "“आज? नहीं, नहीं, तुम्हारा जन्मदिन कल है! है ना, रोहन?”",
+        "“हाँ, पूजा। कल है।”",
+        "अब रोहन फ़ोन पर माँ से बात कर रहा है।",
+        "“हाँ, माँ, केक मेरे पास है। नहीं, उसे कुछ नहीं पता है। जल्दी घर आओ!”",
+        "अरे! तो उन्हें पता है कि आज मेरा जन्मदिन है!"
+      ],
+      "english": [
+        "“Today? No, no, your birthday is tomorrow! Isn't it, Rohan?”",
+        "“Yes, Pooja. It's tomorrow.”",
+        "Now Rohan is talking to Mum on the phone.",
+        "“Yes, Mum, I've got the cake. No, this one has no idea. Come home soon!”",
+        "Oh! So they do know that today is my birthday!"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that you know everything.",
+          "answers": [
+            "मुझे सब पता है।"
+          ],
+          "to": "know"
+        },
+        {
+          "english": "Ask who was on the phone.",
+          "answers": [
+            "फ़ोन पर कौन था?",
+            "कौन था फ़ोन पर?"
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Tell them that you want to go out.",
+          "answers": [
+            "मुझे बाहर जाना है।"
+          ],
+          "to": "out"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "“आज? आज कुछ नहीं है। है ना, रोहन?”",
+        "“हाँ, पूजा। कुछ नहीं।”",
+        "अब रोहन फ़ोन पर माँ से बात कर रहा है।",
+        "“हाँ, माँ, केक मेरे पास है। नहीं, उसे कुछ नहीं पता है। जल्दी घर आओ!”",
+        "अरे! तो उन्हें पता है कि आज मेरा जन्मदिन है!"
+      ],
+      "english": [
+        "“Today? There's nothing today. Right, Rohan?”",
+        "“Yes, Pooja. Nothing.”",
+        "Now Rohan is talking to Mum on the phone.",
+        "“Yes, Mum, I've got the cake. No, this one has no idea. Come home soon!”",
+        "Oh! So they do know that today is my birthday!"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that you know everything.",
+          "answers": [
+            "मुझे सब पता है।"
+          ],
+          "to": "know"
+        },
+        {
+          "english": "Ask who was on the phone.",
+          "answers": [
+            "फ़ोन पर कौन था?",
+            "कौन था फ़ोन पर?"
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Tell them that you want to go out.",
+          "answers": [
+            "मुझे बाहर जाना है।"
+          ],
+          "to": "out"
+        }
+      ]
+    },
+    {
+      "id": "know",
+      "text": [
+        "“सब? केक के बारे में भी?”",
+        "“हाँ, मुझे केक के बारे में भी पता है।”",
+        "“रोहन! यह तुमने क्या किया?”",
+        "“मैंने तो बस माँ से बात की!”",
+        "“ओह, रोहन! माँ अभी बाहर हैं, और यह केक हमें माँ के साथ खाना है!”"
+      ],
+      "english": [
+        "“Everything? About the cake too?”",
+        "“Yes, I know about the cake too.”",
+        "“Rohan! What have you done?”",
+        "“I only talked to Mum!”",
+        "“Oh, Rohan! Mum is out right now, and we have to eat this cake with Mum!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them you want to eat the cake now.",
+          "answers": [
+            "मुझे केक अभी खाना है।",
+            "मुझे अभी केक खाना है।"
+          ],
+          "to": "early"
+        },
+        {
+          "english": "Tell them you want to eat the cake with Mum.",
+          "answers": [
+            "मुझे केक माँ के साथ खाना है।",
+            "मुझे माँ के साथ केक खाना है।"
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "“फ़ोन पर? कोई नहीं था! है ना, पूजा?”",
+        "“हाँ, रोहन। कोई नहीं।”"
+      ],
+      "english": [
+        "“On the phone? It was nobody! Right, Pooja?”",
+        "“Yes, Rohan. Nobody.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask where the cake is.",
+          "answers": [
+            "केक कहाँ है?"
+          ],
+          "to": "cake"
+        },
+        {
+          "english": "Say all right, it was nobody.",
+          "answers": [
+            "ठीक है, कोई नहीं था।",
+            "ठीक है, कोई नहीं।"
+          ],
+          "to": "surprise"
+        }
+      ]
+    },
+    {
+      "id": "cake",
+      "text": [
+        "“केक? यहाँ कोई केक नहीं है! है ना, पूजा?”",
+        "“बस, रोहन! केक के बारे में अब सब जानते हैं। माँ अभी बाहर हैं, और यह केक हमें माँ के साथ खाना है।”"
+      ],
+      "english": [
+        "“Cake? There's no cake here! Right, Pooja?”",
+        "“Enough, Rohan! Everyone knows about the cake now. Mum is out right now, and we have to eat this cake with Mum.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them you want to eat the cake now.",
+          "answers": [
+            "मुझे केक अभी खाना है।",
+            "मुझे अभी केक खाना है।"
+          ],
+          "to": "early"
+        },
+        {
+          "english": "Tell them you want to eat the cake with Mum.",
+          "answers": [
+            "मुझे केक माँ के साथ खाना है।",
+            "मुझे माँ के साथ केक खाना है।"
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "out",
+      "text": [
+        "“बाहर? नहीं, नहीं! अभी बाहर मत जाओ! बाहर कुछ नहीं है! है ना, रोहन?”",
+        "“हाँ, पूजा! बाहर कुछ नहीं है, और बाहर माँ भी नहीं हैं!”",
+        "अरे, रोहन! तो माँ बाहर हैं!"
+      ],
+      "english": [
+        "“Out? No, no! Don't go out right now! There's nothing outside! Right, Rohan?”",
+        "“Yes, Pooja! There's nothing outside, and Mum isn't outside either!”",
+        "Oh, Rohan! So Mum is outside!"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, you don't want to go out.",
+          "answers": [
+            "ठीक है, मुझे बाहर नहीं जाना है।",
+            "ठीक है, बाहर नहीं जाना है।"
+          ],
+          "to": "surprise"
+        },
+        {
+          "english": "Say that you want to go out anyway.",
+          "answers": [
+            "फिर भी मुझे बाहर जाना है।",
+            "मुझे फिर भी बाहर जाना है।"
+          ],
+          "to": "mum"
+        }
+      ]
+    },
+    {
+      "id": "mum",
+      "text": [
+        "अब मैं घर के बाहर हूँ। और यहाँ… माँ हैं!",
+        "“माँ! मुझे केक के बारे में पता है। रोहन फ़ोन पर था… लेकिन पूजा और रोहन को यह नहीं पता है।”",
+        "“ओह, रोहन! ठीक है, बेटा। चलो, अंदर चलो। और तुम्हें अभी भी कुछ नहीं पता है, ठीक है?”",
+        "अब हम अंदर हैं। पूजा और रोहन के पास एक केक है।",
+        "“अरे! केक? यह केक मेरा है?”",
+        "बस माँ को पता है कि मुझे सब पता है।"
+      ],
+      "english": [
+        "Now I'm outside the house. And here… is Mum!",
+        "“Mum! I know about the cake. Rohan was on the phone… But Pooja and Rohan don't know that.”",
+        "“Oh, Rohan! All right, dear. Come on, let's go inside. And you still don't know anything, all right?”",
+        "Now we're inside. Pooja and Rohan have a cake.",
+        "“Oh! Cake? Is this cake mine?”",
+        "Only Mum knows that I know everything."
+      ]
+    },
+    {
+      "id": "surprise",
+      "text": [
+        "अब माँ भी घर पर हैं। और यहाँ एक केक है!",
+        "“अरे! यह क्या है?”",
+        "“यह तुम्हारा केक है! आज तुम्हारा जन्मदिन है!”",
+        "“देखो, माँ! उसे कुछ नहीं पता है!”",
+        "मुझे सब पता है, लेकिन रोहन को यह नहीं पता है।",
+        "और अब हम सबको केक खाना है!"
+      ],
+      "english": [
+        "Now Mum is home too. And there's a cake here!",
+        "“Oh! What's this?”",
+        "“It's your cake! Today is your birthday!”",
+        "“Look, Mum! This one has no idea!”",
+        "I know everything, but Rohan doesn't know that.",
+        "And now we all want to eat cake!"
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "अब माँ भी घर पर हैं।",
+        "“माँ, केक के बारे में अब सब जानते हैं!”",
+        "“सब? ओह, रोहन!”",
+        "“मैंने कुछ नहीं किया, माँ!”",
+        "“कोई बात नहीं, बेटा। आज जन्मदिन है, और यहाँ केक है!”",
+        "हाँ! आज मेरा जन्मदिन है, और अब हम सबको केक खाना है!"
+      ],
+      "english": [
+        "Now Mum is home too.",
+        "“Mum, everyone knows about the cake now!”",
+        "“Everyone? Oh, Rohan!”",
+        "“I didn't do anything, Mum!”",
+        "“It doesn't matter, dear. Today is a birthday, and there's cake here!”",
+        "Yes! Today is my birthday, and now we all want to eat cake!"
+      ]
+    },
+    {
+      "id": "early",
+      "text": [
+        "“ठीक है, आज तुम्हारा जन्मदिन है! लेकिन माँ के लिए भी केक चाहिए।”",
+        "केक बहुत अच्छा है! पहले मैं, फिर पूजा, फिर रोहन, फिर मैं, फिर पूजा, फिर रोहन…",
+        "अब माँ भी घर पर हैं। लेकिन अब केक नहीं है!",
+        "“माँ, अब केक नहीं है…”",
+        "“कोई बात नहीं, बेटा। मुझे पता है कि तुम लोग कैसे हो। मेरे पास एक और केक है!”"
+      ],
+      "english": [
+        "“All right, it's your birthday today! But we need some cake for Mum too.”",
+        "The cake is very good! First me, then Pooja, then Rohan, then me, then Pooja, then Rohan…",
+        "Now Mum is home too. But now there's no cake left!",
+        "“Mum, there's no cake left…”",
+        "“It doesn't matter, dear. I know what you're all like. I have another cake!”"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,485 @@
+{
+  "language": "spa",
+  "grams": 750,
+  "choice_grams": 750,
+  "title": "Habla Firulais",
+  "title_english": "Firulais Speaking",
+  "genre": "absurd comedy",
+  "names": [
+    "Firulais",
+    "Ruiz"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "perro",
+        "perros"
+      ],
+      "english": "dog"
+    },
+    {
+      "forms": [
+        "parque"
+      ],
+      "english": "park"
+    },
+    {
+      "forms": [
+        "dice",
+        "dijo"
+      ],
+      "english": "says (dijo: said)"
+    },
+    {
+      "forms": [
+        "quedarme",
+        "quedo"
+      ],
+      "english": "to stay (me quedo: I stay)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Tengo que ir al trabajo. Mi perro, Firulais, está en la puerta.",
+        "—Por favor, no vayas —me dice.",
+        "¡Mi perro habla!"
+      ],
+      "english": [
+        "I have to go to work. My dog, Firulais, is at the door.",
+        "“Please don't go,” he says to me.",
+        "My dog can talk!"
+      ],
+      "choices": [
+        {
+          "english": "Ask him since when he can talk.",
+          "answers": [
+            "¿Desde cuándo puedes hablar?"
+          ],
+          "to": "since"
+        },
+        {
+          "english": "Ask him why he doesn't want you to go.",
+          "answers": [
+            "¿Por qué no quieres que vaya?",
+            "¿Por qué no?"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "since",
+      "text": [
+        "—Desde hoy —dice Firulais—. Es que tengo que hablar contigo. No me gusta tu trabajo.",
+        "—¿Por qué no?",
+        "—Porque te vas todo el día, y yo me quedo solo en casa."
+      ],
+      "english": [
+        "“Since today,” says Firulais. “It's just that I have to talk to you. I don't like your job.”",
+        "“Why not?”",
+        "“Because you leave all day, and I'm left at home alone.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you need the money.",
+          "answers": [
+            "Necesito el dinero.",
+            "Necesitamos el dinero."
+          ],
+          "to": "need"
+        },
+        {
+          "english": "Tell him that you're sorry.",
+          "answers": [
+            "Lo siento.",
+            "Lo siento mucho."
+          ],
+          "to": "sorry"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "—Porque te vas todo el día —dice Firulais—. Y yo me quedo solo en casa.",
+        "—¿No tienes nada que hacer?",
+        "—Nada. Todo el día estoy en la puerta. Quiero estar contigo."
+      ],
+      "english": [
+        "“Because you leave all day,” says Firulais. “And I'm left at home alone.”",
+        "“Don't you have anything to do?”",
+        "“Nothing. I'm at the door all day. I want to be with you.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you need the money.",
+          "answers": [
+            "Necesito el dinero.",
+            "Necesitamos el dinero."
+          ],
+          "to": "need"
+        },
+        {
+          "english": "Tell him that you're sorry.",
+          "answers": [
+            "Lo siento.",
+            "Lo siento mucho."
+          ],
+          "to": "sorry"
+        }
+      ]
+    },
+    {
+      "id": "need",
+      "text": [
+        "—¿Para qué? —dice él.",
+        "—Para la casa. Y para tu comida.",
+        "A Firulais le gusta mucho la comida.",
+        "—Está bien, necesitamos comida —dice—. Pero no quiero quedarme solo en casa."
+      ],
+      "english": [
+        "“What for?” he says.",
+        "“For the house. And for your food.”",
+        "Firulais likes food a lot.",
+        "“OK, we need food,” he says. “But I don't want to stay at home alone.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to stay at home today.",
+          "answers": [
+            "Hoy quiero quedarme en casa.",
+            "Quiero quedarme en casa hoy."
+          ],
+          "to": "stay"
+        },
+        {
+          "english": "Tell him that he can go to work with you.",
+          "answers": [
+            "Puedes ir al trabajo conmigo.",
+            "Ven al trabajo conmigo."
+          ],
+          "to": "work"
+        },
+        {
+          "english": "Ask him if he wants a friend.",
+          "answers": [
+            "¿Quieres un amigo?"
+          ],
+          "to": "friend"
+        }
+      ]
+    },
+    {
+      "id": "sorry",
+      "text": [
+        "—Está bien —dice él—. Sé que me quieres.",
+        "—Y tú eres el mejor perro del mundo.",
+        "—Lo sé. Pero no quiero quedarme solo en casa."
+      ],
+      "english": [
+        "“It's OK,” he says. “I know that you love me.”",
+        "“And you're the best dog in the world.”",
+        "“I know. But I don't want to stay at home alone.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to stay at home today.",
+          "answers": [
+            "Hoy quiero quedarme en casa.",
+            "Quiero quedarme en casa hoy."
+          ],
+          "to": "stay"
+        },
+        {
+          "english": "Tell him that he can go to work with you.",
+          "answers": [
+            "Puedes ir al trabajo conmigo.",
+            "Ven al trabajo conmigo."
+          ],
+          "to": "work"
+        },
+        {
+          "english": "Ask him if he wants a friend.",
+          "answers": [
+            "¿Quieres un amigo?"
+          ],
+          "to": "friend"
+        }
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "—¿De verdad? ¿Todo el día? —dice Firulais. Está muy feliz.",
+        "Pero antes tengo que hablar con el señor Ruiz, del trabajo.",
+        "—Señor Ruiz, hoy no puedo ir al trabajo.",
+        "—¿Por qué no?"
+      ],
+      "english": [
+        "“Really? All day?” says Firulais. He's very happy.",
+        "But first I have to talk to Mr. Ruiz, from work.",
+        "“Mr. Ruiz, I can't go to work today.”",
+        "“Why not?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: you want to be with your dog.",
+          "answers": [
+            "Quiero estar con mi perro.",
+            "La verdad es que quiero estar con mi perro."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell him that you're not well.",
+          "answers": [
+            "No estoy bien.",
+            "Hoy no estoy bien."
+          ],
+          "to": "sick"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "—¿Tiene un perro? —dice el señor Ruiz—. ¡Quiero ver a su perro! ¿Lo puedo ver hoy?"
+      ],
+      "english": [
+        "“You have a dog?” says Mr. Ruiz. “I want to see your dog! Can I see him today?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're both going there.",
+          "answers": [
+            "Vamos los dos.",
+            "Está bien, vamos los dos."
+          ],
+          "to": "office"
+        },
+        {
+          "english": "Tell him no, today you want to stay at home.",
+          "answers": [
+            "No, hoy quiero quedarme en casa.",
+            "No. Quiero quedarme en casa hoy."
+          ],
+          "to": "park"
+        }
+      ]
+    },
+    {
+      "id": "sick",
+      "text": [
+        "—Lo siento mucho —dice el señor Ruiz—. ¿Qué necesita?",
+        "—¡Comida! —dice Firulais.",
+        "—¿Quién es ese? —dice el señor Ruiz."
+      ],
+      "english": [
+        "“I'm very sorry,” says Mr. Ruiz. “What do you need?”",
+        "“Food!” says Firulais.",
+        "“Who's that?” says Mr. Ruiz."
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: it's your dog.",
+          "answers": [
+            "Es mi perro.",
+            "La verdad es que es mi perro."
+          ],
+          "to": "job"
+        },
+        {
+          "english": "Tell him that it's a friend.",
+          "answers": [
+            "Es un amigo.",
+            "Es mi amigo."
+          ],
+          "to": "park"
+        }
+      ]
+    },
+    {
+      "id": "work",
+      "text": [
+        "—¿Yo? ¿Al trabajo? —dice Firulais—. ¿Hay comida?",
+        "—Sí, hay comida. Pero allí no puedes hablar.",
+        "—¿Por qué no?",
+        "—Porque eres un perro.",
+        "—Está bien."
+      ],
+      "english": [
+        "“Me? To work?” says Firulais. “Is there food?”",
+        "“Yes, there's food. But you can't talk there.”",
+        "“Why not?”",
+        "“Because you're a dog.”",
+        "“OK.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him: let's go.",
+          "answers": [
+            "Vamos.",
+            "Vamos al trabajo."
+          ],
+          "to": "office"
+        },
+        {
+          "english": "Tell him no, it's better to have a friend at home.",
+          "answers": [
+            "No, es mejor un amigo en casa.",
+            "Es mejor tener un amigo en casa."
+          ],
+          "to": "friend"
+        }
+      ]
+    },
+    {
+      "id": "office",
+      "text": [
+        "En el trabajo, a todo el mundo le gusta Firulais.",
+        "—Es el mejor perro del mundo —dice el señor Ruiz.",
+        "—Lo sé —dice Firulais.",
+        "—¿Quién dijo eso? —dice el señor Ruiz."
+      ],
+      "english": [
+        "At work, everybody likes Firulais.",
+        "“He's the best dog in the world,” says Mr. Ruiz.",
+        "“I know,” says Firulais.",
+        "“Who said that?” says Mr. Ruiz."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it was your dog.",
+          "answers": [
+            "Fue mi perro.",
+            "Mi perro."
+          ],
+          "to": "job"
+        },
+        {
+          "english": "Tell him that it was nobody.",
+          "answers": [
+            "Nadie.",
+            "No fue nadie."
+          ],
+          "to": "me"
+        }
+      ]
+    },
+    {
+      "id": "job",
+      "text": [
+        "—¿Su perro habla? —dice el señor Ruiz—. ¡Me gusta! ¿Quiere trabajar aquí?",
+        "—¿Hay comida? —dice Firulais.",
+        "—Sí.",
+        "—Entonces sí.",
+        "Ahora vamos al trabajo juntos todos los días. Firulais habla con la gente. Y a la gente le gusta más él que yo."
+      ],
+      "english": [
+        "“Your dog can talk?” says Mr. Ruiz. “I like him! Does he want to work here?”",
+        "“Is there food?” says Firulais.",
+        "“Yes.”",
+        "“Then yes.”",
+        "Now we go to work together every day. Firulais talks to people. And people like him more than me."
+      ]
+    },
+    {
+      "id": "me",
+      "text": [
+        "—¿Nadie? Bueno —dice el señor Ruiz—. Me gusta su perro. Lo quiero ver aquí todos los días.",
+        "Ahora vamos al trabajo juntos. Allí, Firulais ya no habla. Pero en casa habla todo el tiempo.",
+        "—¿Vamos al trabajo mañana? —me dice.",
+        "—Sí, Firulais. Los dos."
+      ],
+      "english": [
+        "“Nobody? Well,” says Mr. Ruiz. “I like your dog. I want to see him here every day.”",
+        "Now we go to work together. At work, Firulais doesn't talk anymore. But at home he talks all the time.",
+        "“Are we going to work tomorrow?” he says to me.",
+        "“Yes, Firulais. Both of us.”"
+      ]
+    },
+    {
+      "id": "park",
+      "text": [
+        "—Está bien. Hasta mañana —dice el señor Ruiz.",
+        "—¡Vamos al parque! —dice Firulais.",
+        "Estamos en el parque todo el día.",
+        "—Mañana tengo que ir al trabajo.",
+        "—Lo sé —dice él—. ¿Y después del trabajo?",
+        "—Después del trabajo, vamos al parque. Todos los días."
+      ],
+      "english": [
+        "“OK. See you tomorrow,” says Mr. Ruiz.",
+        "“Let's go to the park!” says Firulais.",
+        "We're in the park all day.",
+        "“Tomorrow I have to go to work.”",
+        "“I know,” he says. “And after work?”",
+        "“After work, we go to the park. Every day.”"
+      ]
+    },
+    {
+      "id": "friend",
+      "text": [
+        "—¿Un perro? —dice Firulais—. ¡Sí! ¡Quiero un amigo!",
+        "Después del trabajo vamos los dos a buscar un perro. Hay tres que no tienen a nadie.",
+        "Uno está en la puerta."
+      ],
+      "english": [
+        "“A dog?” says Firulais. “Yes! I want a friend!”",
+        "After work, the two of us go to look for a dog. There are three who have nobody.",
+        "One is at the door."
+      ],
+      "choices": [
+        {
+          "english": "Ask Firulais if he likes the one at the door.",
+          "answers": [
+            "¿Te gusta el de la puerta?",
+            "¿Te gusta ese?"
+          ],
+          "to": "small"
+        },
+        {
+          "english": "Ask Firulais who he likes most.",
+          "answers": [
+            "¿Quién te gusta más?"
+          ],
+          "to": "choose"
+        }
+      ]
+    },
+    {
+      "id": "small",
+      "text": [
+        "—Sí —dice Firulais—. Está solo en la puerta. Como yo antes.",
+        "Ahora tengo dos perros. Cuando me voy al trabajo, están juntos en casa.",
+        "—¡Hasta luego! —dice Firulais—. ¡Estamos bien!"
+      ],
+      "english": [
+        "“Yes,” says Firulais. “He's alone at the door. Like me before.”",
+        "Now I have two dogs. When I leave for work, they're at home together.",
+        "“See you later!” says Firulais. “We're fine!”"
+      ]
+    },
+    {
+      "id": "choose",
+      "text": [
+        "—¡Todos! —dice Firulais.",
+        "—No, no. Tres perros más, no.",
+        "—¿Dos?",
+        "—Está bien. Dos.",
+        "Ahora tengo tres perros. Están juntos todo el día, y Firulais está muy feliz.",
+        "Pero ahora necesito más dinero para la comida."
+      ],
+      "english": [
+        "“All of them!” says Firulais.",
+        "“No, no. Not three more dogs.”",
+        "“Two?”",
+        "“OK. Two.”",
+        "Now I have three dogs. They're together all day, and Firulais is very happy.",
+        "But now I need more money for food."
+      ]
+    }
+  ]
+}

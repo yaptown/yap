@@ -1,0 +1,429 @@
+{
+  "language": "tha",
+  "grams": 4000,
+  "choice_grams": 2000,
+  "title": "คนในยุ้งข้าว",
+  "title_english": "The Man in the Rice Barn",
+  "genre": "historical",
+  "names": [
+    "คำปัน",
+    "จอห์น",
+    "กาญจนบุรี"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "ยุ้งข้าว"
+      ],
+      "english": "rice barn"
+    },
+    {
+      "forms": [
+        "ญี่ปุ่น"
+      ],
+      "english": "Japan, Japanese"
+    },
+    {
+      "forms": [
+        "เชลย"
+      ],
+      "english": "prisoner of war"
+    },
+    {
+      "forms": [
+        "ไทย",
+        "คนไทย"
+      ],
+      "english": "Thai (คนไทย: a Thai person)"
+    },
+    {
+      "forms": [
+        "กลบ"
+      ],
+      "english": "to cover over (with rice, earth, sand)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "นี่เป็นช่วงสงคราม ทหารญี่ปุ่นกำลังสร้างทางรถไฟใกล้หมู่บ้านของฉันที่กาญจนบุรี คนที่ต้องทำงานคือเชลยฝรั่ง พวกเขาทั้งหิวทั้งป่วย แล้วก็ตายกันทุกวัน",
+        "บ้านเราขายข้าวให้ทหารในค่ายด้วย สามีฉันเดินทางไปขายข้าวที่อื่น อีกหลายวันถึงจะกลับ ฉันอยู่บ้านกับคำปัน ลูกชายคนเดียวของเรา เช้านี้ฉันเดินเข้าไปในยุ้งข้าว แล้วก็เห็นฝรั่งคนหนึ่งนอนอยู่ คำปันนั่งอยู่ข้างๆ เขา",
+        "“แม่อย่าโกรธนะ เขาชื่อจอห์น เขาหนีออกมาจากค่ายเมื่อคืนนี้ เขาป่วยมากเลยแม่”",
+        "“ช่วยผมด้วย” จอห์นพูดไทยได้นิดหน่อย",
+        "ใครช่วยเชลย คนนั้นก็จะโดนจับไปด้วย แล้วตอนนี้ก็มีทหารญี่ปุ่นมาตะโกนเรียกอยู่ที่หน้าบ้าน"
+      ],
+      "english": [
+        "It's wartime. Japanese soldiers are building a railway near my village in Kanchanaburi. The people who have to do the work are foreign prisoners. They're hungry and ill, and some of them die every day.",
+        "We sell rice to the soldiers in the camp too. My husband is away selling rice somewhere else, and won't be back for several days. I'm at home with Kampan, our only son. This morning I walk into the rice barn and see a foreigner lying there. Kampan is sitting beside him.",
+        "“Don't be angry, Mum. His name is John. He escaped from the camp last night. He's really ill, Mum.”",
+        "“Please help me.” John can speak a little Thai.",
+        "Anyone who helps a prisoner gets arrested too. And now there are Japanese soldiers shouting for us in front of the house."
+      ],
+      "choices": [
+        {
+          "english": "Tell John to hide in the rice.",
+          "answers": [
+            "ซ่อนในข้าว",
+            "ไปซ่อนในข้าวเร็ว",
+            "ซ่อนอยู่ในข้าวนะ",
+            "จอห์น ไปซ่อนในข้าว"
+          ],
+          "to": "hide"
+        },
+        {
+          "english": "Go out and talk to the soldiers.",
+          "answers": [
+            "ฉันจะไปคุยกับทหาร",
+            "ออกไปคุยกับทหาร",
+            "แม่จะไปคุยกับทหาร"
+          ],
+          "to": "gate"
+        }
+      ]
+    },
+    {
+      "id": "hide",
+      "text": [
+        "จอห์นนอนลง ฉันกับคำปันช่วยกันเอาข้าวมากลบตัวเขาไว้ เหลือแค่จมูกกับปากให้เขาหายใจ ถ้าไม่เข้าไปดูใกล้ๆ ก็มองไม่เห็น",
+        "ฉันบอกคำปันว่าอย่าพูดอะไรกับทหาร แล้วเราก็เดินไปที่หน้าบ้าน",
+        "ทหารญี่ปุ่นมากันสี่คน มีคนไทยมาด้วยคนหนึ่ง เขาพูดภาษาญี่ปุ่นได้ “มีเชลยหนีมาคนหนึ่ง” เขาบอกฉัน “ถ้าใครบอกได้ว่าอยู่ที่ไหน ทหารจะให้เงิน ตอนนี้พวกเขาจะขอค้นทุกบ้าน ยุ้งข้าวก็ต้องค้น”"
+      ],
+      "english": [
+        "John lies down. Kampan and I cover him with rice, leaving only his nose and mouth free so that he can breathe. You can't see him unless you go up close.",
+        "I tell Kampan not to say anything to the soldiers, and we walk to the front of the house.",
+        "There are four Japanese soldiers. A Thai man is with them, who can speak Japanese. “A prisoner has escaped,” he tells me. “If anyone can say where he is, the soldiers will give them money. Now they want to search every house, and the rice barns too.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them they can look in the rice barn.",
+          "answers": [
+            "ดูได้ค่ะ",
+            "ดูยุ้งข้าวได้ค่ะ",
+            "เข้าไปดูได้เลยค่ะ",
+            "เชิญดูยุ้งข้าวได้ค่ะ"
+          ],
+          "to": "search"
+        },
+        {
+          "english": "Invite them to eat first.",
+          "answers": [
+            "กินข้าวก่อนนะคะ",
+            "กินข้าวก่อนไหมคะ",
+            "มากินข้าวกันก่อนค่ะ"
+          ],
+          "to": "eat"
+        }
+      ]
+    },
+    {
+      "id": "gate",
+      "text": [
+        "ทหารญี่ปุ่นมากันสี่คน มีคนไทยมาด้วยคนหนึ่ง เขาพูดภาษาญี่ปุ่นได้ “มีเชลยหนีมาคนหนึ่ง” เขาบอกฉัน “ถ้าใครบอกได้ว่าอยู่ที่ไหน ทหารจะให้เงิน ตอนนี้พวกเขาจะขอค้นทุกบ้าน ยุ้งข้าวก็ต้องค้น”",
+        "คำปันเดินออกมาจากยุ้งข้าว แล้วมายืนข้างฉัน “แม่ ผมเอาข้าวกลบตัวเขาไว้แล้ว เหลือแค่จมูกกับปาก” เขาบอกฉัน คนอื่นไม่ได้ยิน"
+      ],
+      "english": [
+        "There are four Japanese soldiers. A Thai man is with them, who can speak Japanese. “A prisoner has escaped,” he tells me. “If anyone can say where he is, the soldiers will give them money. Now they want to search every house, and the rice barns too.”",
+        "Kampan walks out of the rice barn and comes to stand beside me. “Mum, I've covered him with rice, all but his nose and mouth,” he tells me. The others don't hear."
+      ],
+      "choices": [
+        {
+          "english": "Tell them they can look in the rice barn.",
+          "answers": [
+            "ดูได้ค่ะ",
+            "ดูยุ้งข้าวได้ค่ะ",
+            "เข้าไปดูได้เลยค่ะ",
+            "เชิญดูยุ้งข้าวได้ค่ะ"
+          ],
+          "to": "search"
+        },
+        {
+          "english": "Invite them to eat first.",
+          "answers": [
+            "กินข้าวก่อนนะคะ",
+            "กินข้าวก่อนไหมคะ",
+            "มากินข้าวกันก่อนค่ะ"
+          ],
+          "to": "eat"
+        }
+      ]
+    },
+    {
+      "id": "search",
+      "text": [
+        "หัวหน้าทหารเดินเข้าไปในยุ้งข้าว ฉันกับคนไทยคนนั้นเดินตามไป หัวหน้ามองข้าวกองใหญ่ แล้วก็ดึงดาบออกมา",
+        "เขาเอาดาบแทงลงไปในข้าวครั้งหนึ่ง ไม่โดนอะไร แต่ฉันเห็นจมูกของจอห์นอยู่ใกล้ตรงนั้นมาก แล้วเขาก็ยกดาบขึ้นอีก"
+      ],
+      "english": [
+        "The head soldier walks into the rice barn. The Thai man and I follow him. The soldier looks at the big pile of rice. Then he draws his sword.",
+        "He sticks the sword into the rice once. It doesn't hit anything, but I can see John's nose, very close to that spot. Then he raises the sword again."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that this rice is for the soldiers.",
+          "answers": [
+            "ข้าวนี้ของทหารค่ะ",
+            "ข้าวนี้สำหรับทหารค่ะ",
+            "ข้าวนี้ขายให้ทหารค่ะ"
+          ],
+          "to": "night_sword"
+        },
+        {
+          "english": "Tell him that the man is in the rice.",
+          "answers": [
+            "เขาอยู่ในข้าวค่ะ",
+            "เขาซ่อนอยู่ในข้าวค่ะ"
+          ],
+          "to": "end_told"
+        }
+      ]
+    },
+    {
+      "id": "eat",
+      "text": [
+        "ฉันเอาข้าวกับปลามาวาง ทหารกินกันเร็วมาก พวกเขาก็หิวเหมือนกัน คนหนึ่งยังเด็กมาก เขากินไปยิ้มไป แล้วก็เอาผลไม้ให้คำปัน",
+        "หัวหน้าทหารวางเงินไว้บนโต๊ะ แล้วพูดอะไรยาวๆ คนไทยคนนั้นบอกฉันว่า “เงินนี้ซื้อวัวได้สองตัว ถ้ารู้ว่าเชลยอยู่ไหน ก็บอกมาตอนนี้เลย”"
+      ],
+      "english": [
+        "I put out rice and fish. The soldiers eat very fast. They're hungry too. One of them is very young. He smiles as he eats, and gives Kampan some fruit.",
+        "The head soldier puts some money on the table and says something long. The Thai man tells me, “This money would buy two cows. If you know where the prisoner is, say so now.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you haven't seen anybody.",
+          "answers": [
+            "ฉันไม่เห็นใครค่ะ",
+            "ไม่เห็นใครเลยค่ะ",
+            "ฉันไม่เคยเห็นเขาค่ะ"
+          ],
+          "to": "night_meal"
+        },
+        {
+          "english": "Say that he's in the rice barn.",
+          "answers": [
+            "เขาอยู่ในยุ้งข้าวค่ะ",
+            "เขาซ่อนอยู่ในยุ้งข้าวค่ะ"
+          ],
+          "to": "end_told"
+        }
+      ]
+    },
+    {
+      "id": "night_sword",
+      "text": [
+        "“อาทิตย์หน้าสามีฉันจะเอาข้าวนี้ไปขายที่ค่ายค่ะ ถ้าค้นแบบนี้ ข้าวจะสกปรกหมดนะคะ” ฉันบอก คนไทยคนนั้นพูดกับหัวหน้าทหาร แล้วหัวหน้าก็เก็บดาบ",
+        "แต่ก่อนกลับ เขาบอกว่าถ้าพรุ่งนี้เช้ายังไม่เจอเชลย เขาจะเอาผู้ชายในหมู่บ้านสิบคนไปสร้างทางรถไฟ",
+        "คืนนั้น ฉันเล่าเรื่องนี้ให้จอห์นฟัง เขากินข้าวได้นิดหน่อย “เพื่อนผมในค่ายป่วยหนัก ผมออกมาหายาให้เขา แต่ผมก็ป่วยมาหลายวันแล้วเหมือนกัน” เขาบอก",
+        "“ถ้าทหารคิดว่าจอห์นตายแล้ว เขาก็คงไม่เอาคนในหมู่บ้านไปใช่ไหมแม่” คำปันถาม “เราเอาเสื้อจอห์นไปทิ้งในแม่น้ำก็ได้”",
+        "ฉันรู้ว่าเจ้าของร้านในเมืองแอบส่งยาให้เชลย แล้วในป่าอีกฝั่งของแม่น้ำก็มีคนไทยที่ช่วยคนหนี คืนนี้ฉันมีเวลาพายเรือไปได้แค่ที่เดียว"
+      ],
+      "english": [
+        "“My husband is going to sell this rice to the camp next week. If you search it like this, it'll all get dirty,” I say. The Thai man speaks to the head soldier, and he puts his sword away.",
+        "But before leaving, he says that if the prisoner still hasn't been found by tomorrow morning, he'll take ten men from the village to work on the railway.",
+        "That night I tell John about this. He manages to eat a little rice. “My friend in the camp is very ill. I came out to find medicine for him, but I've been ill for several days myself,” he says.",
+        "“If the soldiers think John is dead, they won't take anyone from the village, will they, Mum?” asks Kampan. “We could throw John's shirt in the river.”",
+        "I know that a shop owner in town secretly sends medicine to the prisoners. And in the forest on the other side of the river there are Thai people who help those who escape. Tonight I only have time to row to one of the two places."
+      ],
+      "choices": [
+        {
+          "english": "Go to town and get medicine.",
+          "answers": [
+            "ฉันจะไปเอายาในเมือง",
+            "ไปเอายาในเมือง",
+            "ฉันจะเข้าเมืองไปหายา",
+            "จะไปหายามาให้"
+          ],
+          "to": "shop"
+        },
+        {
+          "english": "Take John across to the forest.",
+          "answers": [
+            "ฉันจะพาจอห์นไปที่ป่า",
+            "พาจอห์นไปที่ป่า",
+            "จะพาคุณไปที่ป่า",
+            "ไปที่ป่ากัน"
+          ],
+          "to": "river"
+        }
+      ]
+    },
+    {
+      "id": "night_meal",
+      "text": [
+        "ทหารกินเสร็จแล้วก็ไปเปิดประตูยุ้งข้าวดูแป๊บเดียว เห็นแต่ข้าวกองใหญ่ พวกเขาเลยไม่ได้เข้าไป",
+        "แต่ก่อนกลับ หัวหน้าทหารบอกว่าถ้าพรุ่งนี้เช้ายังไม่เจอเชลย เขาจะเอาผู้ชายในหมู่บ้านสิบคนไปสร้างทางรถไฟ",
+        "คืนนั้น ฉันเล่าเรื่องนี้ให้จอห์นฟัง เขากินข้าวได้นิดหน่อย “เพื่อนผมในค่ายป่วยหนัก ผมออกมาหายาให้เขา แต่ผมก็ป่วยมาหลายวันแล้วเหมือนกัน” เขาบอก",
+        "“ถ้าทหารคิดว่าจอห์นตายแล้ว เขาก็คงไม่เอาคนในหมู่บ้านไปใช่ไหมแม่” คำปันถาม “เราเอาเสื้อจอห์นไปทิ้งในแม่น้ำก็ได้”",
+        "ฉันรู้ว่าเจ้าของร้านในเมืองแอบส่งยาให้เชลย แล้วในป่าอีกฝั่งของแม่น้ำก็มีคนไทยที่ช่วยคนหนี คืนนี้ฉันมีเวลาพายเรือไปได้แค่ที่เดียว"
+      ],
+      "english": [
+        "When they have finished eating, the soldiers open the door of the rice barn and look for just a moment. All they see is a big pile of rice, so they don't go in.",
+        "But before leaving, the head soldier says that if the prisoner still hasn't been found by tomorrow morning, he'll take ten men from the village to work on the railway.",
+        "That night I tell John about this. He manages to eat a little rice. “My friend in the camp is very ill. I came out to find medicine for him, but I've been ill for several days myself,” he says.",
+        "“If the soldiers think John is dead, they won't take anyone from the village, will they, Mum?” asks Kampan. “We could throw John's shirt in the river.”",
+        "I know that a shop owner in town secretly sends medicine to the prisoners. And in the forest on the other side of the river there are Thai people who help those who escape. Tonight I only have time to row to one of the two places."
+      ],
+      "choices": [
+        {
+          "english": "Go to town and get medicine.",
+          "answers": [
+            "ฉันจะไปเอายาในเมือง",
+            "ไปเอายาในเมือง",
+            "ฉันจะเข้าเมืองไปหายา",
+            "จะไปหายามาให้"
+          ],
+          "to": "shop"
+        },
+        {
+          "english": "Take John across to the forest.",
+          "answers": [
+            "ฉันจะพาจอห์นไปที่ป่า",
+            "พาจอห์นไปที่ป่า",
+            "จะพาคุณไปที่ป่า",
+            "ไปที่ป่ากัน"
+          ],
+          "to": "river"
+        }
+      ]
+    },
+    {
+      "id": "shop",
+      "text": [
+        "ฉันพายเรือไปถึงในเมืองตอนกลางคืน ฉันเล่าเรื่องจอห์นกับเพื่อนให้เจ้าของร้านฟัง เขาเอายากล่องเล็กๆ มาให้ฉัน แล้วก็ไม่เอาเงิน",
+        "“เหลืออยู่กล่องเดียว” เขาบอก “ช่วยได้แค่คนเดียว ต้องกินให้หมด ถ้าแบ่งกันกิน ก็จะไม่หายทั้งสองคน”",
+        "ฉันกลับถึงบ้านก่อนเช้า แล้วก็บอกจอห์นว่ายานี้ช่วยได้แค่คนเดียว เขามองกล่องยาอยู่นาน “เพื่อนผมป่วยหนักกว่าผม” เขาพูดช้าๆ “แต่ถ้าผมกลับไปที่ค่าย ผมอาจจะตายที่นั่น ผมอยากกลับบ้าน อยากเจอแม่ ผมควรทำยังไง”"
+      ],
+      "english": [
+        "I row to town in the night, and tell the shop owner about John and his friend. He gives me a small box of medicine, and won't take any money.",
+        "“It's the only box I have left,” he says. “It can save just one person, and he has to take all of it. If two people share it, neither of them will get better.”",
+        "I get home before morning, and tell John that this medicine can save just one person. He looks at the box for a long time. “My friend is more ill than I am,” he says slowly. “But if I go back to the camp, I may die there. I want to go home. I want to see my mother. What should I do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to take the medicine himself.",
+          "answers": [
+            "กินยานี้เถอะ",
+            "คุณกินยานี้เถอะ",
+            "คุณต้องกินยานี้",
+            "กินยาสิ"
+          ],
+          "to": "end_stay"
+        },
+        {
+          "english": "Tell him to take the medicine to his friend.",
+          "answers": [
+            "เอายาไปให้เพื่อนเถอะ",
+            "เอายาไปให้เพื่อนของคุณ",
+            "เอายากลับไปให้เพื่อน"
+          ],
+          "to": "end_back"
+        }
+      ]
+    },
+    {
+      "id": "river",
+      "text": [
+        "คืนนี้มืดมาก จอห์นนอนอยู่ในเรือ คำปันนั่งข้างหน้า ฉันพายไปช้าๆ ไม่ให้มีเสียง",
+        "ตอนที่เรือไปได้ครึ่งทาง คำปันเห็นแสงไฟ เรือของทหารญี่ปุ่นกำลังมาทางนี้ แต่พวกเขายังไม่เห็นเรา",
+        "“ผมยังว่ายน้ำไหว” จอห์นบอก “ถ้าพวกเขาเห็นเรา ผมจะโดดลงไป คุณกับลูกจะได้ไม่โดนจับ”"
+      ],
+      "english": [
+        "It's very dark tonight. John is lying in the boat and Kampan is sitting in front. I row slowly, so as not to make a sound.",
+        "When we are halfway across, Kampan sees a light. A Japanese army boat is coming this way, but they haven't seen us yet.",
+        "“I can still swim,” says John. “If they see us, I'll jump in, so that you and your son won't be caught.”"
+      ],
+      "choices": [
+        {
+          "english": "Stop the boat and keep quiet.",
+          "answers": [
+            "หยุดเรือแล้วเงียบๆ",
+            "หยุดเรือ เงียบๆ นะ",
+            "หยุดเรือก่อน เงียบๆ"
+          ],
+          "to": "end_forest"
+        },
+        {
+          "english": "Hurry to the other side.",
+          "answers": [
+            "รีบไปอีกฝั่ง",
+            "ฉันจะรีบไปอีกฝั่ง",
+            "รีบไปอีกฝั่งกันเถอะ",
+            "ต้องรีบไปอีกฝั่ง"
+          ],
+          "to": "end_jump"
+        }
+      ]
+    },
+    {
+      "id": "end_told",
+      "text": [
+        "ทหารดึงจอห์นออกมาจากข้าว เขายืนเองไม่ได้ ทหารสองคนต้องลากเขาไป จอห์นมองฉัน แต่เขาก็ไม่ได้บอกใครว่าเราช่วยเขาไว้ ทหารได้ตัวเชลยคืนก็พอใจแล้ว พวกเขาไม่ถามอะไรฉันเลย",
+        "หัวหน้าทหารให้เงินฉัน ฉันบอกลูกว่าแม่ต้องทำ เพราะถ้าทหารเจอเอง พวกเขาจะจับเราด้วย คำปันไม่ตอบ",
+        "วันต่อมา เงินหายไปหมด พ่อเคยเล่าให้คำปันฟังว่ามีเจ้าของร้านในเมืองแอบส่งยาให้เชลย คำปันเอาเงินไปให้เจ้าของร้านคนนั้น ลูกบอกฉันเอง แล้วก็รอให้ฉันตี แต่ฉันไม่ได้ตี ฉันเอาข้าวให้เขาไปส่งที่ร้านนั้นด้วย"
+      ],
+      "english": [
+        "The soldiers pull John out of the rice. He can't stand on his own, and two of them have to drag him away. John looks at me, but he doesn't tell anyone that we helped him. The soldiers are satisfied to have their prisoner back, and they don't ask me anything.",
+        "The head soldier gives me the money. I tell my son that I had to do it, because if they'd found him themselves, they would have arrested us too. Kampan doesn't answer.",
+        "The next day all the money is gone. His father once told Kampan about a shop owner in town who secretly sends medicine to the prisoners. Kampan has given that man the money. He tells me so himself, and waits for me to hit him. I don't. I give him some rice to take to that shop too."
+      ]
+    },
+    {
+      "id": "end_forest",
+      "text": [
+        "ฉันหยุดพาย คำปันเอามือปิดปากตัวเอง เรือของทหารผ่านไปใกล้มาก ฉันได้ยินพวกเขาคุยกัน แล้วแสงไฟก็ค่อยๆ ไกลออกไป",
+        "ที่อีกฝั่ง มีคนเฝ้าดูแม่น้ำอยู่ทุกคืน ผู้ชายสองคนออกมาจากป่ามารับจอห์น ก่อนไป จอห์นถอดเสื้อให้คำปัน คำปันทิ้งมันลงในแม่น้ำ",
+        "เช้าวันต่อมา ทหารเจอเสื้อ ก็คิดว่าเชลยตายแล้ว พวกเขาเลยไม่ได้เอาใครในหมู่บ้านไป",
+        "หลังสงครามจบ มีจดหมายมาถึงบ้านเราฉบับหนึ่ง ข้างในเป็นรูปของจอห์นกับแม่เขา คำปันติดรูปนั้นไว้ในยุ้งข้าว"
+      ],
+      "english": [
+        "I stop rowing. Kampan covers his mouth with his hand. The soldiers' boat passes very close, and I hear them talking. Then the light slowly moves away.",
+        "On the other side there are people who watch the river every night. Two men come out of the forest to meet John. Before he goes, he takes off his shirt and gives it to Kampan. Kampan throws it into the river.",
+        "The next morning the soldiers find the shirt and think that the prisoner is dead, so they don't take anyone from the village.",
+        "After the war ends, a letter comes to our house. Inside is a photo of John with his mother. Kampan puts it up in the rice barn."
+      ]
+    },
+    {
+      "id": "end_jump",
+      "text": [
+        "ฉันพายเร็วที่สุดเท่าที่ทำได้ แต่เสียงน้ำดังเกินไป ทหารได้ยิน แสงไฟกำลังจะหันมาทางเรา",
+        "จอห์นจับมือคำปัน แล้วก็โดดลงน้ำ เขาว่ายน้ำไปอีกทาง แล้วตะโกนเสียงดัง ทหารยิงแล้วก็ตามเขาไป พวกเขาเลยไม่เห็นเรา",
+        "เช้าวันต่อมา ทหารบอกคนในหมู่บ้านว่าเชลยตายในแม่น้ำแล้ว แต่พวกเขาหาศพไม่เจอ ไม่มีใครในหมู่บ้านโดนจับไป",
+        "ฉันไม่รู้ว่าจอห์นตายจริงหรือเปล่า แต่คำปันเชื่อว่าเขาว่ายน้ำหนีไปได้ เวลาพายเรือผ่านตรงนั้น คำปันยังมองหาเขาอยู่เสมอ"
+      ],
+      "english": [
+        "I row as fast as I can, but the water makes too much noise. The soldiers hear it, and the light is about to turn our way.",
+        "John takes Kampan's hand, then jumps into the water. He swims the other way, shouting loudly. The soldiers shoot and go after him. So they never see us.",
+        "The next morning the soldiers tell the villagers that the prisoner died in the river. But they haven't found a body. Nobody is taken from the village.",
+        "I don't know whether John really died. But Kampan believes that he swam away and escaped. Whenever we row past that place, he still looks for him."
+      ]
+    },
+    {
+      "id": "end_stay",
+      "text": [
+        "จอห์นกินยา ฉันกับคำปันเอาเสื้อของเขาไปทิ้งในแม่น้ำ ทหารเจอเสื้อตอนเช้า ก็คิดว่าเชลยจมน้ำตาย พวกเขาเลยไม่ได้เอาใครไป",
+        "จอห์นค่อยๆ ดีขึ้น เดือนต่อมา เราได้ข่าวว่าเพื่อนเขาตายแล้ว เขาไม่กินข้าวสองวัน",
+        "วันที่สาม เจ้าของร้านหายามาได้อีก จอห์นมาช่วยฉันกับสามีซ่อนยาไว้ในถุงข้าวที่จะไปส่งที่ค่าย “ผมช่วยเพื่อนคนนั้นไม่ได้ แต่ในค่ายยังมีอีกหลายคน” เขาบอก เราทำแบบนั้นทุกเดือนจนสงครามจบ แล้วจอห์นก็ได้กลับไปหาแม่"
+      ],
+      "english": [
+        "John takes the medicine. Kampan and I throw his shirt in the river. In the morning the soldiers find it and think that the prisoner has drowned, so they don't take anybody.",
+        "John slowly gets better. The next month, we hear that his friend has died. He doesn't eat for two days.",
+        "On the third day, the shop owner manages to get more medicine. John comes to help my husband and me hide it in the bags of rice that are going to the camp. “I couldn't help that friend, but there are still many others in there,” he says. We do that every month until the war ends, and John can go home to his mother."
+      ]
+    },
+    {
+      "id": "end_back",
+      "text": [
+        "จอห์นซ่อนยาไว้ในเสื้อ แล้วก็กอดคำปัน “ผมจะบอกทหารว่าผมอยู่ในป่าไม่ไหว ก็เลยกลับมาเอง” เขาบอก แล้วก็เดินกลับไปที่ค่าย",
+        "ทหารได้ตัวเชลยคืนแล้ว พวกเขาก็เลยไม่ได้มาเอาใครในหมู่บ้านไป",
+        "สองอาทิตย์ต่อมา ฉันเอาข้าวไปขายที่ค่าย ฉันเห็นจอห์นกำลังทำงานอยู่กับเพื่อน เพื่อนเขาหายแล้ว แต่จอห์นยังป่วยอยู่ แล้วก็มีแผลที่หน้าด้วย",
+        "จอห์นเห็นฉัน แต่เขาทำเหมือนไม่รู้จัก ฉันก็ทำเหมือนกัน ฉันวางถุงข้าวลง ในถุงนั้นมียาอีกกล่องหนึ่ง เจ้าของร้านเพิ่งหามาได้"
+      ],
+      "english": [
+        "John hides the medicine in his shirt and hugs Kampan. “I'll tell the soldiers that I couldn't survive in the forest, so I came back on my own,” he says. Then he walks back to the camp.",
+        "The soldiers have their prisoner back, so they don't come to take anyone from the village.",
+        "Two weeks later I go to the camp to sell rice. I see John working beside his friend. His friend is well again. But John is still ill, and there's a wound on his face.",
+        "John sees me, but he acts as if he doesn't know me. I do the same. I put down my bag of rice. In that bag there is another box of medicine. The shop owner has just managed to get it."
+      ]
+    }
+  ]
+}

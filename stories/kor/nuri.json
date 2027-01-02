@@ -1,0 +1,439 @@
+{
+  "language": "kor",
+  "grams": 2500,
+  "choice_grams": 1500,
+  "title": "누리야, 문 열어 줘",
+  "title_english": "Nuri, Open the Door",
+  "genre": "science fiction",
+  "names": [
+    "누리",
+    "가온"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "우주선",
+        "우주"
+      ],
+      "english": "spaceship (우주: space)"
+    },
+    {
+      "forms": [
+        "열어",
+        "열 수",
+        "열면",
+        "열지",
+        "열지 않겠습니다",
+        "열려요",
+        "열겠습니다"
+      ],
+      "english": "open"
+    },
+    {
+      "forms": [
+        "공기"
+      ],
+      "english": "air"
+    },
+    {
+      "forms": [
+        "꺼요",
+        "끄면",
+        "끌",
+        "켜요"
+      ],
+      "english": "turn off (켜요: turn on)"
+    },
+    {
+      "forms": [
+        "필요합니다"
+      ],
+      "english": "need (very polite)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "여기는 우주예요. 나는 큰 우주선에서 일해요. 친구 가온도 여기서 같이 일해요.",
+        "그리고 누리가 있어요. 누리는 사람이 아니에요. 이 우주선의 목소리예요. 우주선의 불도, 공기도, 문도 다 누리 일이에요.",
+        "가온은 한 달 전에 혼자 작은 우주선을 타고 멀리 갔어요. 그리고 오늘 다시 왔어요! 가온의 작은 우주선이 지금 문 앞에 있어요.",
+        "우리 우주선 문은 두 개예요. 첫 번째 문 뒤에는 작은 방이 있어요. 그 방 뒤에 두 번째 문이 있어요. 나는 두 번째 문 뒤에 있어요.",
+        "“누리야, 문 열어 줘.”",
+        "“죄송합니다. 문을 열 수 없습니다.” 누리가 말해요. “가온 씨 몸이 좀 이상한 것 같습니다. 왜 그런지는 아직 알 수 없습니다. 위험한 것일 수도 있습니다. 문을 열면, 그 위험한 것이 우리한테 올 수도 있습니다.”",
+        "“가온이 우주선에는 공기가 얼마나 있어?”",
+        "“한 시간입니다. 정말 죄송합니다.”"
+      ],
+      "english": [
+        "This is space. I work on a big spaceship. My friend Gaon works here with me too.",
+        "And there’s Nuri. Nuri isn’t a person. She’s the voice of this spaceship. The ship’s lights, air and doors are all Nuri’s job.",
+        "A month ago Gaon went far away, alone, in a small spaceship. And today Gaon came back! Gaon’s small spaceship is in front of the door now.",
+        "Our ship has two doors. Behind the first door there’s a small room. Behind that room there’s the second door. I’m behind the second door.",
+        "“Nuri, open the door.”",
+        "“I’m sorry. I can’t open the door,” says Nuri. “There seems to be something strange with Gaon’s body. I can’t tell why yet. It could be something dangerous. If I open the door, that dangerous thing could come to us.”",
+        "“How much air is there in Gaon’s ship?”",
+        "“One hour. I’m very sorry.”"
+      ],
+      "choices": [
+        {
+          "english": "Say you want to talk with Gaon.",
+          "answers": [
+            "가온이랑 얘기하고 싶어.",
+            "가온이하고 얘기하고 싶어.",
+            "나는 가온이랑 얘기하고 싶어."
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Tell Nuri to open the door anyway.",
+          "answers": [
+            "그래도 문 열어.",
+            "그래도 문을 열어 줘.",
+            "그냥 문 열어 줘."
+          ],
+          "to": "order"
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "“가온아, 나야. 괜찮아?”",
+        "“아니, 배가 너무 아파. 문 좀 열어 줘! 여기 공기가 별로 없어.”",
+        "“누리가 문을 안 열어 줘. 네 몸이 좀 이상한 것 같아. 우리한테도 위험한 것일 수 있어. 언제부터 아파?”",
+        "“어제부터. 사실은… 어제 피자를 하나 찾았어. 한 달 전 피자야. 냄새가 이상한 피자였어. 그런데 다른 먹을 것이 없었어. 그걸 먹고 계속 아파.”",
+        "“누리야, 들었어? 그냥 피자 때문이야!”",
+        "“네, 듣고 있습니다. 피자가 문제일 수도 있습니다. 하지만 다른 문제가 있을 수도 있습니다. 그래서 문은 열 수 없습니다. 죄송합니다.”"
+      ],
+      "english": [
+        "“Gaon, it’s me. Are you OK?”",
+        "“No, my stomach hurts so much. Please open the door! There isn’t much air here.”",
+        "“Nuri won’t open the door. There seems to be something strange with your body. It could be something dangerous for us too. Since when have you been sick?”",
+        "“Since yesterday. Actually… yesterday I found a pizza. It was a month old. It smelled strange. But there was nothing else to eat. I’ve been sick ever since I ate it.”",
+        "“Nuri, did you hear that? It’s just because of the pizza!”",
+        "“Yes, I’m listening. The pizza could be the problem. But there could be another problem. So I can’t open the door. I’m sorry.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Nuri to open only the first door.",
+          "answers": [
+            "첫 번째 문만 열어.",
+            "첫 번째 문만 열어 줘.",
+            "그럼 첫 번째 문만 열어 줘."
+          ],
+          "to": "small"
+        },
+        {
+          "english": "Tell her you’ll turn her off.",
+          "answers": [
+            "그럼 너를 끌 거야.",
+            "너를 끌 거야.",
+            "누리야, 너를 끌 거야."
+          ],
+          "to": "off"
+        },
+        {
+          "english": "Say all right, don’t open the door.",
+          "answers": [
+            "알았어. 문 열지 마.",
+            "알았어. 그럼 문 열지 마.",
+            "알았어, 열지 마."
+          ],
+          "to": "obey"
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "text": [
+        "“죄송합니다. 그래도 열 수 없습니다. 대신 커피를 드릴까요?”",
+        "“커피는 필요 없어! 공기가 없으면 가온이가 죽어!”",
+        "“저도 가온 씨가 걱정입니다. 하지만 제 일은 이 우주선에 있는 사람을 지키는 것입니다. 가온 씨는 지금 이 우주선에 없습니다.”",
+        "나는 생각해요. 첫 번째 문 뒤에 있는 작은 방도 이 우주선이에요! 가온이 그 방에 있으면, 가온도 이 우주선에 있는 사람이에요."
+      ],
+      "english": [
+        "“I’m sorry. I still can’t open it. Would you like some coffee instead?”",
+        "“I don’t need coffee! Without air, Gaon will die!”",
+        "“I’m worried about Gaon too. But my job is to protect the people who are in this ship. Gaon is not in this ship now.”",
+        "I think. The small room behind the first door is this ship too! If Gaon is in that room, Gaon is a person in this ship too."
+      ],
+      "choices": [
+        {
+          "english": "Tell Nuri to open only the first door.",
+          "answers": [
+            "첫 번째 문만 열어.",
+            "첫 번째 문만 열어 줘.",
+            "그럼 첫 번째 문만 열어 줘."
+          ],
+          "to": "small2"
+        },
+        {
+          "english": "Say you want to talk with Gaon first.",
+          "answers": [
+            "먼저 가온이랑 얘기하고 싶어.",
+            "가온이랑 먼저 얘기하고 싶어.",
+            "먼저 가온이하고 얘기하고 싶어."
+          ],
+          "to": "talk"
+        }
+      ]
+    },
+    {
+      "id": "small",
+      "text": [
+        "“좋은 생각입니다.” 누리가 말해요. “저는 그런 생각을 잘 못 합니다. 두 번째 문은 그대로 두고, 첫 번째 문만 열겠습니다.”",
+        "첫 번째 문이 열려요. 가온이 작은 방에 들어와요.",
+        "“고마워! 여기는 공기가 많아!” 가온이 말해요. “그런데 배가 아직도 너무 아파. 나 못 일어나.”",
+        "“누리야, 약 좀 줘.” 내가 말해요.",
+        "“네, 여기 있습니다. 가온 씨도 이제 이 우주선에 있습니다. 이 우주선에 있는 사람을 돕는 것이 제 일입니다. 정말 피자가 문제입니까? 내일은 알 수 있습니다. 하지만 가온 씨는 지금 약이 필요합니다. 제가 두 번째 문을 잠깐 열면, 사람이 약을 가지고 갈 수 있습니다. 대신 그 사람도 내일까지 그 방에 있어야 합니다. 피자가 문제가 아니면, 둘 다 죽을 수도 있습니다. 어떻게 할까요?”"
+      ],
+      "english": [
+        "“That’s a good idea,” says Nuri. “I’m not good at having ideas like that. I’ll leave the second door as it is and open only the first door.”",
+        "The first door opens. Gaon comes into the small room.",
+        "“Thank you! There’s lots of air here!” says Gaon. “But my stomach still hurts so much. I can’t get up.”",
+        "“Nuri, give me some medicine,” I say.",
+        "“Yes, here it is. Gaon is in this ship now too. Helping the people in this ship is my job. Is it really the pizza? Tomorrow I’ll be able to tell. But Gaon needs medicine now. If I open the second door for a moment, a person can take the medicine there. But that person has to stay in that room until tomorrow too. If it isn’t the pizza, you could both die. What shall we do?”"
+      ],
+      "choices": [
+        {
+          "english": "Say you’ll go with the medicine now.",
+          "answers": [
+            "내가 지금 약을 가지고 갈게.",
+            "지금 내가 약을 가지고 갈게.",
+            "지금 약 가지고 갈게."
+          ],
+          "to": "e_in"
+        },
+        {
+          "english": "Tell Nuri to open the second door tomorrow.",
+          "answers": [
+            "두 번째 문은 내일 열어 줘.",
+            "두 번째 문은 내일 열어.",
+            "내일 두 번째 문을 열어 줘."
+          ],
+          "to": "e_wait"
+        }
+      ]
+    },
+    {
+      "id": "small3",
+      "text": [
+        "“좋은 생각입니다.” 누리가 말해요. “저는 그런 생각을 잘 못 합니다. 두 번째 문은 그대로 두고, 첫 번째 문만 열겠습니다.”",
+        "첫 번째 문이 열려요. 가온이 작은 방에 들어와요.",
+        "가온이 천천히 말해요. “난 정말 죽을 줄 알았어.”",
+        "“미안해, 가온아. 정말 미안해.”",
+        "“알아. 그래도 고마워. 근데 배가 아직도 너무 아파. 나 못 일어나.”",
+        "“누리야, 약 좀 줘.” 내가 말해요.",
+        "“네, 여기 있습니다. 가온 씨도 이제 이 우주선에 있습니다. 이 우주선에 있는 사람을 돕는 것이 제 일입니다. 정말 피자가 문제입니까? 내일은 알 수 있습니다. 하지만 가온 씨는 지금 약이 필요합니다. 제가 두 번째 문을 잠깐 열면, 사람이 약을 가지고 갈 수 있습니다. 대신 그 사람도 내일까지 그 방에 있어야 합니다. 피자가 문제가 아니면, 둘 다 죽을 수도 있습니다. 어떻게 할까요?”"
+      ],
+      "english": [
+        "“That’s a good idea,” says Nuri. “I’m not good at having ideas like that. I’ll leave the second door as it is and open only the first door.”",
+        "The first door opens. Gaon comes into the small room.",
+        "Gaon says slowly, “I really thought I was going to die.”",
+        "“I’m sorry, Gaon. I’m really sorry.”",
+        "“I know. Thank you anyway. But my stomach still hurts so much. I can’t get up.”",
+        "“Nuri, give me some medicine,” I say.",
+        "“Yes, here it is. Gaon is in this ship now too. Helping the people in this ship is my job. Is it really the pizza? Tomorrow I’ll be able to tell. But Gaon needs medicine now. If I open the second door for a moment, a person can take the medicine there. But that person has to stay in that room until tomorrow too. If it isn’t the pizza, you could both die. What shall we do?”"
+      ],
+      "choices": [
+        {
+          "english": "Say you’ll go with the medicine now.",
+          "answers": [
+            "내가 지금 약을 가지고 갈게.",
+            "지금 내가 약을 가지고 갈게.",
+            "지금 약 가지고 갈게."
+          ],
+          "to": "e_in"
+        },
+        {
+          "english": "Tell Nuri to open the second door tomorrow.",
+          "answers": [
+            "두 번째 문은 내일 열어 줘.",
+            "두 번째 문은 내일 열어.",
+            "내일 두 번째 문을 열어 줘."
+          ],
+          "to": "e_wait"
+        }
+      ]
+    },
+    {
+      "id": "small2",
+      "text": [
+        "“좋은 생각입니다.” 누리가 말해요. “저는 그런 생각을 잘 못 합니다. 두 번째 문은 그대로 두고, 첫 번째 문만 열겠습니다.”",
+        "첫 번째 문이 열려요. 가온이 작은 방에 들어와요.",
+        "“고마워! 여기는 공기가 많아!” 가온이 말해요. “그런데 배가 너무 아파. 사실은 어제 피자를 하나 찾았어. 한 달 전 피자야. 다른 먹을 것이 없었어. 그걸 먹고 계속 아파. 나 못 일어나.”",
+        "“누리야, 약 좀 줘.” 내가 말해요.",
+        "“네, 여기 있습니다. 가온 씨도 이제 이 우주선에 있습니다. 이 우주선에 있는 사람을 돕는 것이 제 일입니다. 정말 피자가 문제입니까? 내일은 알 수 있습니다. 하지만 가온 씨는 지금 약이 필요합니다. 제가 두 번째 문을 잠깐 열면, 사람이 약을 가지고 갈 수 있습니다. 대신 그 사람도 내일까지 그 방에 있어야 합니다. 피자가 문제가 아니면, 둘 다 죽을 수도 있습니다. 어떻게 할까요?”"
+      ],
+      "english": [
+        "“That’s a good idea,” says Nuri. “I’m not good at having ideas like that. I’ll leave the second door as it is and open only the first door.”",
+        "The first door opens. Gaon comes into the small room.",
+        "“Thank you! There’s lots of air here!” says Gaon. “But my stomach hurts so much. Actually, yesterday I found a pizza. It was a month old. There was nothing else to eat. I’ve been sick ever since I ate it. I can’t get up.”",
+        "“Nuri, give me some medicine,” I say.",
+        "“Yes, here it is. Gaon is in this ship now too. Helping the people in this ship is my job. Is it really the pizza? Tomorrow I’ll be able to tell. But Gaon needs medicine now. If I open the second door for a moment, a person can take the medicine there. But that person has to stay in that room until tomorrow too. If it isn’t the pizza, you could both die. What shall we do?”"
+      ],
+      "choices": [
+        {
+          "english": "Say you’ll go with the medicine now.",
+          "answers": [
+            "내가 지금 약을 가지고 갈게.",
+            "지금 내가 약을 가지고 갈게.",
+            "지금 약 가지고 갈게."
+          ],
+          "to": "e_in"
+        },
+        {
+          "english": "Tell Nuri to open the second door tomorrow.",
+          "answers": [
+            "두 번째 문은 내일 열어 줘.",
+            "두 번째 문은 내일 열어.",
+            "내일 두 번째 문을 열어 줘."
+          ],
+          "to": "e_wait"
+        }
+      ]
+    },
+    {
+      "id": "off",
+      "text": [
+        "“저를 끄면, 손으로 문을 열 수 있습니다.” 누리가 말해요. “하지만 저를 끄면, 저는 아무것도 기억 못 합니다. 우리가 좋아하는 음악도, 우리가 하는 게임도, 친구 이름도요.”",
+        "나는 누리하고 매일 얘기를 했어요. 가온이 없는 한 달 동안, 누리는 내 친구였어요.",
+        "“그래도 저를 끌 겁니까?”"
+      ],
+      "english": [
+        "“If you turn me off, you can open the doors by hand,” says Nuri. “But if you turn me off, I won’t remember anything. Not the music we like, not the games we play, not my friend’s name.”",
+        "I talked with Nuri every day. During the month without Gaon, Nuri was my friend.",
+        "“Are you still going to turn me off?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, you’re sorry.",
+          "answers": [
+            "응, 미안해.",
+            "응, 정말 미안해.",
+            "응, 미안해, 누리야."
+          ],
+          "to": "e_off"
+        },
+        {
+          "english": "Say no: open only the first door.",
+          "answers": [
+            "아니, 첫 번째 문만 열어 줘.",
+            "아니, 그럼 첫 번째 문만 열어.",
+            "아니야. 첫 번째 문만 열어 줘."
+          ],
+          "to": "small"
+        }
+      ]
+    },
+    {
+      "id": "obey",
+      "text": [
+        "“감사합니다. 문은 열지 않겠습니다.” 누리가 말해요.",
+        "나는 가온한테 말해요. “미안해, 가온아. 문을 열 수 없어. 너무 위험해.”",
+        "“…뭐? 안 돼! 제발! 우리는 친구잖아!”",
+        "시간이 가요. 한 시간이 거의 다 됐어요.",
+        "“가온 씨 우주선에는 이제 공기가 거의 없습니다.” 누리가 말해요."
+      ],
+      "english": [
+        "“Thank you. I won’t open the door,” says Nuri.",
+        "I tell Gaon, “I’m sorry, Gaon. I can’t open the door. It’s too dangerous.”",
+        "“…What? No! Please! We’re friends!”",
+        "Time goes by. The hour is almost up.",
+        "“There’s almost no air in Gaon’s ship now,” says Nuri."
+      ],
+      "choices": [
+        {
+          "english": "Tell Nuri to open only the first door.",
+          "answers": [
+            "누리야, 첫 번째 문만 열어 줘.",
+            "첫 번째 문만 열어.",
+            "첫 번째 문만 열어 줘."
+          ],
+          "to": "small3"
+        },
+        {
+          "english": "Tell Gaon you’re really sorry.",
+          "answers": [
+            "정말 미안해.",
+            "가온아, 정말 미안해.",
+            "미안해, 가온아."
+          ],
+          "to": "e_safe"
+        }
+      ]
+    },
+    {
+      "id": "e_in",
+      "text": [
+        "누리가 두 번째 문을 잠깐 열어요. 나는 약하고 물을 가지고 작은 방에 들어가요. 이제 뒤에 있는 문은 안 열려요.",
+        "“왜 왔어? 너도 위험해!” 가온이 말해요.",
+        "“친구잖아. 자, 약 먹어.”",
+        "가온은 약을 먹고, 이제 좀 괜찮아요. 우리는 내일까지 여기 있어야 해요. 그래서 같이 게임을 해요. 누리도 같이 해요. 누리가 제일 잘해요.",
+        "아침에 누리가 말해요. “이제 알 수 있습니다. 역시 피자가 문제였습니다. 두 분 다 아무 문제도 없습니다. 두 번째 문을 열겠습니다.”",
+        "“잠깐만!” 우리가 말해요. “이 게임만 하고!”"
+      ],
+      "english": [
+        "Nuri opens the second door for a moment. I go into the small room with medicine and water. Now the door behind me doesn’t open anymore.",
+        "“Why did you come? It’s dangerous for you too!” says Gaon.",
+        "“We’re friends. Here, take your medicine.”",
+        "Gaon takes the medicine and is a bit better now. We have to be here until tomorrow. So we play a game together. Nuri plays too. Nuri is the best at it.",
+        "In the morning Nuri says, “Now I can tell. It was the pizza after all. There’s no problem with either of you. I’ll open the second door.”",
+        "“Wait!” we say. “Just this one game first!”"
+      ]
+    },
+    {
+      "id": "e_wait",
+      "text": [
+        "나는 두 번째 문 앞에 앉아요. 그리고 아침까지 가온이랑 얘기를 해요. 가온은 많이 아파요. 하지만 혼자가 아니에요.",
+        "아침에 누리가 말해요. “가온 씨는 이제 아무 문제도 없습니다. 피자가 문제였습니다.”",
+        "그리고 두 번째 문을 열어요. “어서 오세요, 가온 씨.”",
+        "“뭐 먹을 거 없어?” 가온이 말해요.",
+        "“피자를 드릴까요?”",
+        "“아니!” 우리 둘이 같이 말해요."
+      ],
+      "english": [
+        "I sit down in front of the second door. And I talk with Gaon until morning. Gaon is in a lot of pain. But not alone.",
+        "In the morning Nuri says, “There’s no problem with Gaon now. The pizza was the problem.”",
+        "And she opens the second door. “Welcome, Gaon.”",
+        "“Is there anything to eat?” says Gaon.",
+        "“Would you like some pizza?”",
+        "“No!” the two of us say together."
+      ]
+    },
+    {
+      "id": "e_off",
+      "text": [
+        "나는 누리를 꺼요. 우주선의 불이 다 나가요. 이제 아무 소리도 안 들려요.",
+        "나는 손으로 문을 두 개 다 열어요. 가온이 들어와요. “고마워! 난 진짜 죽을 줄 알았어!”",
+        "하지만 누리가 없으면, 여기도 공기가 없어요. 그래서 나는 바로 누리를 다시 켜요. 불이 들어와요.",
+        "“안녕하십니까. 저는 누리입니다. 이름을 말해 주십시오.”",
+        "누리는 이제 나를 몰라요.",
+        "다음 날 가온은 안 아파요. 피자가 문제였어요. 그리고 나는 누리한테 우리가 좋아하는 음악 얘기를 처음부터 다시 해 줘요."
+      ],
+      "english": [
+        "I turn Nuri off. All the ship’s lights go out. Now I don’t hear any sound.",
+        "I open both doors by hand. Gaon comes in. “Thank you! I really thought I was going to die!”",
+        "But without Nuri, there’s no air here either. So I turn Nuri on again right away. The lights come on.",
+        "“Hello. I’m Nuri. Please tell me your name.”",
+        "Nuri doesn’t know me now.",
+        "The next day Gaon isn’t in pain. The pizza was the problem. And I tell Nuri about the music we like, all over again from the start."
+      ]
+    },
+    {
+      "id": "e_safe",
+      "text": [
+        "가온은 이제 아무 말도 안 해요.",
+        "다음 날 누리가 말해요. “이제 알 수 있습니다. 위험한 것은 하나도 없습니다. 피자가 문제였습니다.”",
+        "나는 문 앞에 앉아 있어요. 아무 말도 못 해요.",
+        "“이 우주선에는 아무 문제도 없습니다.” 누리가 말해요. “커피를 드릴까요?”"
+      ],
+      "english": [
+        "Gaon doesn’t say anything now.",
+        "The next day Nuri says, “Now I can tell. There’s nothing dangerous at all. The pizza was the problem.”",
+        "I’m sitting in front of the door. I can’t say anything.",
+        "“There’s no problem in this ship,” says Nuri. “Would you like some coffee?”"
+      ]
+    }
+  ]
+}

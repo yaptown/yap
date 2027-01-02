@@ -1,0 +1,439 @@
+{
+  "language": "jpn",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "忘れ物",
+  "title_english": "Lost Property",
+  "genre": "fantasy",
+  "names": [
+    "遠野"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "忘れ物"
+      ],
+      "english": "something you've left behind; lost property"
+    },
+    {
+      "forms": [
+        "声",
+        "声が出ない",
+        "声が出た"
+      ],
+      "english": "voice (声が出ない: my voice won't come out)"
+    },
+    {
+      "forms": [
+        "箱"
+      ],
+      "english": "box"
+    },
+    {
+      "forms": [
+        "日曜日"
+      ],
+      "english": "Sunday"
+    },
+    {
+      "forms": [
+        "持って帰る",
+        "持って帰っても"
+      ],
+      "english": "to take home (持って帰っても: even if you take it home)"
+    },
+    {
+      "forms": [
+        "書いて見せる"
+      ],
+      "english": "to write something and show it"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "今朝から、声が出ない。私は病院に行った。でも、医者は言った。",
+        "「病気ではありません。声は、昨日行った所にあるんですよ。昨日、どこへ行ったんですか？」",
+        "昨日の夜、私は駅で昔の友達を見た。子供の頃、毎日一緒に学校へ行った友達だ。でも、もうずっと話をしていない。",
+        "私は、彼女の名前を呼ぶつもりだった。でも、彼女が私を覚えているかどうか、心配だった。だから、何も言わなかった。",
+        "私は駅に戻る。駅には『忘れ物』の部屋があった。中には、たくさんの箱と、男の人がいる。",
+        "「私は遠野です。忘れ物は何ですか？」",
+        "声が出ないから、私は電話に書くことにした。"
+      ],
+      "english": [
+        "Since this morning, my voice won't come out. I went to the hospital. But the doctor said:",
+        "“You're not ill. Your voice is in some place you went to yesterday. Where did you go yesterday?”",
+        "Last night, at the station, I saw an old friend. When we were children, we went to school together every day. But we haven't talked for a long time.",
+        "I was going to call her name. But I was worried about whether she remembered me. So I didn't say anything.",
+        "I go back to the station. There was a lost-property room there. Inside there are lots of boxes, and a man.",
+        "“My name is Tono. What have you left behind?”",
+        "My voice won't come out, so I decided to write on my phone."
+      ],
+      "choices": [
+        {
+          "english": "Write that you have no voice.",
+          "answers": [
+            "声が出ないんです。",
+            "声がないんです。",
+            "忘れ物は声です。"
+          ],
+          "to": "voice"
+        },
+        {
+          "english": "Ask what these boxes are.",
+          "answers": [
+            "この箱は何ですか？",
+            "これは何の箱ですか？",
+            "これは何ですか？"
+          ],
+          "to": "boxes"
+        }
+      ]
+    },
+    {
+      "id": "boxes",
+      "text": [
+        "「全部、忘れ物ですよ。帽子もありますし、時計もあります。でも、もっと変なものもあるんです。これは、おじさんの冗談です。そして、これは誰かの日曜日です」",
+        "遠野さんは、日曜日の箱を開ける。すると、部屋の中が、日曜日の朝になった。音楽が聞こえた。コーヒーと、おいしいパンもある。とてもいい朝だ。",
+        "「仕事が忙しい人の忘れ物なんです。でも、もう誰も来ないと思います。これが欲しいなら、どうぞ。でも、ここから持って行くのは、ひとつだけにしてください。あなたの忘れ物は、何ですか？」"
+      ],
+      "english": [
+        "“They're all things people left behind. There are hats, and there are watches. But there are stranger things too. This is some middle-aged man's joke. And this is somebody's Sunday.”",
+        "Tono opens the Sunday box. And the room turned into a Sunday morning. I could hear music. There's coffee, and delicious bread too. It's a lovely morning.",
+        "“Somebody busy with work left it behind. But I don't think anyone will come for it now. If you want it, please take it. But please take only one thing from here. What have you left behind?”"
+      ],
+      "choices": [
+        {
+          "english": "Write that you have no voice.",
+          "answers": [
+            "声が出ないんです。",
+            "声がないんです。",
+            "忘れ物は声です。"
+          ],
+          "to": "voice"
+        },
+        {
+          "english": "Say you want this Sunday.",
+          "answers": [
+            "この日曜日をください。",
+            "この日曜日が欲しいです。",
+            "この日曜日が欲しい。"
+          ],
+          "to": "sunday"
+        }
+      ]
+    },
+    {
+      "id": "voice",
+      "text": [
+        "「ああ、声ですか。昨日の夜の忘れ物ですね」",
+        "遠野さんは、小さな箱を持ってきた。そして、それを開ける。",
+        "「やっと来た！　私はここだよ！」",
+        "私の声だ！　箱の中で、私の声が話をしている。",
+        "「昨日、あの友達がいたでしょう？　私は、彼女と話がしたかった。でも、あなたは何も言わなかった。だから、私は駅で彼女を待つことにしたの。彼女と話をするまで、この箱にいるからね！」"
+      ],
+      "english": [
+        "“Ah, a voice. Left behind last night, wasn't it?”",
+        "Tono brought a small box. And he opens it.",
+        "“You've come at last! Here I am!”",
+        "It's my voice! My voice is talking, inside the box.",
+        "“That friend was here yesterday, wasn't she? I wanted to talk to her. But you didn't say anything. So I decided to wait for her at the station. Until I've talked to her, I'm staying in this box!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask your voice what you should do.",
+          "answers": [
+            "私は何をすればいい？",
+            "何をすればいいの？",
+            "私は何をすればいいですか？"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Tell your voice to come home with you.",
+          "answers": [
+            "一緒に家に帰るよ。",
+            "私と一緒に家に帰るんだよ。"
+          ],
+          "to": "force"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "「彼女と話をして。それだけでいいの」と私の声が言う。",
+        "「でも、彼女はどこにいるの？」と私は書く。",
+        "「昨日の夜、私もここにいて、あなたと彼女を見ていたんですよ。彼女は、夜、いつもこの駅を使うんです。もうすぐ来るでしょう」と遠野さんが言う。"
+      ],
+      "english": [
+        "“Talk to her,” says my voice. “That's all.”",
+        "“But where is she?” I write.",
+        "“I was here last night too, and I was watching you and her,” says Tono. “She uses this station every evening. She'll probably be here soon.”"
+      ],
+      "choices": [
+        {
+          "english": "Say you'll talk to her.",
+          "answers": [
+            "彼女と話をする。",
+            "彼女と話をするよ。",
+            "彼女と話す。"
+          ],
+          "to": "platform"
+        },
+        {
+          "english": "Say it's too hard for you.",
+          "answers": [
+            "私には難しい。",
+            "それは難しいよ。",
+            "私にはできない。"
+          ],
+          "to": "end_silent"
+        }
+      ]
+    },
+    {
+      "id": "force",
+      "text": [
+        "「嫌だ！　あなたはいつも一人でいるのに、誰にでも『大丈夫』と言うでしょう？　私は、嘘が嫌いなの！」と私の声が言う。",
+        "「声はあなたのものですから、家に持って帰っても大丈夫です。でも、昨日の夜、私も見ていたんですよ。あの友達は、夜、いつもこの駅を使うんです。今夜も来ると思いますよ」と遠野さんは言った。",
+        "「あなたは私の声だよ。一緒にいる方がいいよ」と私は書く。",
+        "「うん……。でも、一緒に帰るなら、私は本当のことだけを言うからね。いいの？」と私の声が言う。"
+      ],
+      "english": [
+        "“No! You're always alone, but you tell everybody, ‘I'm all right,’ don't you? I hate lies!” says my voice.",
+        "“It's your voice, so it's fine to take it home,” said Tono. “But I was watching last night, too. That friend of yours uses this station every evening. I think she'll come tonight, too.”",
+        "“You're my voice. It's better if we're together,” I write.",
+        "“OK… But if I go home with you, I'll say only what's true. Is that OK?” says my voice."
+      ],
+      "choices": [
+        {
+          "english": "Tell your voice that that's fine.",
+          "answers": [
+            "それでいいよ。",
+            "いいよ。",
+            "大丈夫だよ。"
+          ],
+          "to": "end_mother"
+        },
+        {
+          "english": "Say you'll talk to your friend, then.",
+          "answers": [
+            "じゃあ、彼女と話をするよ。",
+            "彼女と話をする。",
+            "じゃあ、友達と話をするよ。"
+          ],
+          "to": "platform"
+        }
+      ]
+    },
+    {
+      "id": "platform",
+      "text": [
+        "夜になった。私は駅で彼女を待つ。私の手の中には、声の箱がある。遠野さんも近くにいる。",
+        "「来た！　彼女だよ！」と私の声が言う。"
+      ],
+      "english": [
+        "Evening came. I wait for her in the station. In my hands is the box with my voice. Tono is nearby too.",
+        "“Here she comes! It's her!” says my voice."
+      ],
+      "choices": [
+        {
+          "english": "Tell your voice to call out to her.",
+          "answers": [
+            "彼女を呼ぶんだよ！",
+            "早く彼女を呼ぶんだよ。"
+          ],
+          "to": "end_voice"
+        },
+        {
+          "english": "Write your name on your phone and show her.",
+          "answers": [
+            "電話に名前を書いて見せる。",
+            "電話に私の名前を書いて見せる。"
+          ],
+          "to": "end_write"
+        },
+        {
+          "english": "Give the box back to Tono and go home.",
+          "answers": [
+            "箱をお願いします。私は家に帰るので。",
+            "お願いします。私は家に帰るので。"
+          ],
+          "to": "end_silent2"
+        }
+      ]
+    },
+    {
+      "id": "end_voice",
+      "text": [
+        "「ねえ、待って！　私だよ！」",
+        "とても大きな声だった。駅にいた人が、みんな私を見た。彼女も私を見た。",
+        "「ああ、やっぱり！　昨日も、この駅にいたよね？」",
+        "「私を見たの？」",
+        "あ、声が出た！　箱の中を見ると、もう何もない。",
+        "「うん、見たよ。でも、私を覚えているかどうか、心配だったの。だから、何も言わなかった」と彼女が言う。",
+        "「私も同じだよ！」",
+        "その夜、私たちは一緒に食事をした。話すことがたくさんあった。家に帰る時、私の声も疲れているようだった。"
+      ],
+      "english": [
+        "“Hey, wait! It's me!”",
+        "It was a very loud voice. Everyone in the station looked at me. She looked at me too.",
+        "“Oh, I knew it was you! You were in this station yesterday too, weren't you?”",
+        "“You saw me?”",
+        "Oh, my voice came out! I look in the box, and there's nothing there anymore.",
+        "“Yes, I did,” she says. “But I was worried about whether you remembered me. So I didn't say anything.”",
+        "“It was the same for me!”",
+        "That night, we had dinner together. We had so much to talk about. When I went home, even my voice seemed tired."
+      ]
+    },
+    {
+      "id": "end_write",
+      "text": [
+        "彼女は、電話の名前を見た。そして、私を見た。",
+        "「え、本当に？　ずっと話がしたかったの！」",
+        "「私も。でも、今は声が出ないの」と私は書く。",
+        "「じゃあ、私も書くね」と彼女は言った。そして、自分の電話に書いて見せる。",
+        "『子供の頃、授業の時、いつも私に手紙をくれたよね』",
+        "『うん。先生の変な絵をくれたね』と私も書いた。",
+        "彼女は、急いで電話の写真を探す。そして、私に写真を見せる。あの先生の写真だ！",
+        "「あの絵は、本当に先生に似てる！」と私は言った。",
+        "あ、声が出た！　箱の中を見ると、もう何もない。"
+      ],
+      "english": [
+        "She looked at the name on the phone. Then she looked at me.",
+        "“What, really? I've been wanting to talk to you all this time!”",
+        "“Me too. But my voice won't come out right now,” I write.",
+        "“Then I'll write too,” she said. And she writes on her own phone and shows me.",
+        "“When we were children, you were always giving me letters in class, remember?”",
+        "“Yes. And you gave me a funny drawing of the teacher,” I wrote back.",
+        "She hurries to look through the photos on her phone. And she shows me one. It's a photo of that teacher!",
+        "“That drawing really does look like the teacher!” I said.",
+        "Oh, my voice came out! I look in the box, and there's nothing there anymore."
+      ]
+    },
+    {
+      "id": "end_silent",
+      "text": [
+        "私は一人で家に帰る。私の声は、まだ駅の『忘れ物』の部屋にある。",
+        "家には、ほかに誰もいない。だから、声が出ないのも問題ではないと思った。",
+        "でも、夜、母から電話が来た。「今、いい？」と母が言う。でも、声が出ない。「ねえ、どうしたの？　大丈夫？」",
+        "次の朝、私はまたあの部屋に行った。",
+        "「やっぱり来た！」と私の声が言う。",
+        "「今夜は、彼女と話をするつもりだよ」と私は書いた。"
+      ],
+      "english": [
+        "I go home alone. My voice is still in the lost-property room at the station.",
+        "There's nobody else at home. So I thought it was no problem that my voice won't come out.",
+        "But that night, my mother phoned. “Is this a good time?” says my mother. But my voice won't come out. “Hey, what's wrong? Are you all right?”",
+        "The next morning, I went to that room again.",
+        "“I knew you'd come!” says my voice.",
+        "“Tonight I'm going to talk to her,” I wrote."
+      ]
+    },
+    {
+      "id": "end_silent2",
+      "text": [
+        "「嫌だ！　ねえ、待って！」と私の声が言う。でも、箱の中の声は小さい。彼女は、何も知らないで駅を出て行く。",
+        "私は一人で家に帰る。私の声は、まだ駅の『忘れ物』の部屋にある。",
+        "家には、ほかに誰もいない。だから、声が出ないのも問題ではないと思った。",
+        "でも、すぐに母から電話が来た。「今、いい？」と母が言う。でも、声が出ない。「ねえ、どうしたの？　大丈夫？」",
+        "次の朝、私はまたあの部屋に行った。",
+        "「やっぱり来た！」と私の声が言う。",
+        "「今夜は、必ず彼女と話をするよ」と私は書いた。"
+      ],
+      "english": [
+        "“No! Hey, wait!” says my voice. But a voice in a box is quiet. She walks out of the station without knowing anything.",
+        "I go home alone. My voice is still in the lost-property room at the station.",
+        "There's nobody else at home. So I thought it was no problem that my voice won't come out.",
+        "But right away, my mother phoned. “Is this a good time?” says my mother. But my voice won't come out. “Hey, what's wrong? Are you all right?”",
+        "The next morning, I went to that room again.",
+        "“I knew you'd come!” says my voice.",
+        "“Tonight I'll talk to her for sure,” I wrote."
+      ]
+    },
+    {
+      "id": "end_mother",
+      "text": [
+        "家に着くと、私は箱を開ける。「ああ、家だ！」　私の声が出た！",
+        "すぐに、母から電話が来た。",
+        "「大丈夫？　仕事はどう？」",
+        "「大丈夫だよ」と言うつもりだった。でも、私の声は、本当のことだけを言う。",
+        "「とても疲れているの。いつも一人で食事をしているし、昨日、昔の友達を見たのに、何も言わなかったの」",
+        "「え、そうなの？　いつも『大丈夫』と言っていたのに。明日、会いに行くからね」",
+        "次の夜、母は私の家に来て、料理をしてくれた。私たちは一緒に食事をする。",
+        "「どう？　おいしい？」と母が言う。",
+        "「この料理は、ちょっと変だよ」と私の声が言った。",
+        "「そう言うと思った。子供の頃と同じね」と母は言った。「それで、あの友達には、いつ会うの？」",
+        "「明日の夜、駅で！」と私の声が言った。私も、それがいいと思った。"
+      ],
+      "english": [
+        "When I get home, I open the box. “Ah, home!” My voice came out!",
+        "Right away, my mother phoned.",
+        "“Are you all right? How's work?”",
+        "I was going to say, “I'm all right.” But my voice says only what's true.",
+        "“I'm very tired. I always eat on my own, and yesterday I saw an old friend and didn't say anything.”",
+        "“What, really? But you always said, ‘I'm all right.’ I'm coming to see you tomorrow.”",
+        "The next evening, my mother came to my place and cooked for me. We have dinner together.",
+        "“How is it? Good?” says my mother.",
+        "“This food's a bit strange,” said my voice.",
+        "“I thought you'd say that. You're just the same as when you were little,” said my mother. “So, when are you going to see that friend?”",
+        "“Tomorrow night, at the station!” said my voice. I thought that was a good idea, too."
+      ]
+    },
+    {
+      "id": "sunday",
+      "text": [
+        "私は日曜日の箱を家に持って帰る。そして、すぐに箱を開ける。",
+        "私の部屋も、日曜日の朝になった。コーヒーも、パンも、とてもおいしい。でも、声が出ないし、ここには「おいしいね」と言う人もいない。",
+        "私は、また駅に戻ることにした。遠野さんは、まだ仕事をしている。私は、遠野さんの机に日曜日の箱を置く。",
+        "「日曜日は、もういいんですか？」"
+      ],
+      "english": [
+        "I take the Sunday box home. And I open it right away.",
+        "My room turned into a Sunday morning too. The coffee and the bread are both delicious. But my voice won't come out, and there's nobody here to say, “This is good, isn't it?”",
+        "I decided to go back to the station. Tono is still working. I put the Sunday box on his desk.",
+        "“Don't you want the Sunday anymore?”"
+      ],
+      "choices": [
+        {
+          "english": "Write that you have no voice.",
+          "answers": [
+            "声が出ないんです。",
+            "声がないんです。",
+            "忘れ物は声です。"
+          ],
+          "to": "voice"
+        },
+        {
+          "english": "Ask him if he has time to drink coffee with you.",
+          "answers": [
+            "一緒にコーヒーを飲む時間はありますか？",
+            "コーヒーを飲む時間はありますか？"
+          ],
+          "to": "end_sunday"
+        }
+      ]
+    },
+    {
+      "id": "end_sunday",
+      "text": [
+        "「私と一緒に？」　遠野さんは驚いた。「私は毎日仕事なんです。日曜日も、ずっとここにいるんですよ」",
+        "私は箱を開ける。『忘れ物』の部屋が、日曜日の朝になった。",
+        "「ああ、いい朝ですね」と遠野さんが言う。",
+        "私たちは一緒にコーヒーを飲む。遠野さんは、帽子を忘れる医者の話や、冗談を忘れるおじさんの話をしてくれた。とても面白い。",
+        "後で、私は電話に書いた。『忘れ物は、私の声なんです』",
+        "「声なら、ここにありますよ」と遠野さんは言った。「でも、まだ日曜日の朝です。コーヒーを、もう少しどうぞ」"
+      ],
+      "english": [
+        "“With me?” Tono was surprised. “I work every day. Even on Sundays, I'm here all day.”",
+        "I open the box. The lost-property room turned into a Sunday morning.",
+        "“Ah, what a lovely morning,” says Tono.",
+        "We drink coffee together. Tono told me about a doctor who keeps forgetting his hat, and a man who keeps forgetting his jokes. It's very funny.",
+        "Later, I wrote on my phone: “What I left behind is my voice.”",
+        "“If it's a voice, it's right here,” said Tono. “But it's still Sunday morning. Please, have a little more coffee.”"
+      ]
+    }
+  ]
+}

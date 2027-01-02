@@ -1,0 +1,603 @@
+{
+  "language": "zho-hans",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "妈妈的照片",
+  "title_english": "Mom's Photo",
+  "genre": "mystery",
+  "names": [
+    "许家明",
+    "许"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "书店"
+      ],
+      "english": "bookstore"
+    },
+    {
+      "forms": [
+        "舅舅"
+      ],
+      "english": "uncle (your mother's brother)"
+    },
+    {
+      "forms": [
+        "妹妹",
+        "哥"
+      ],
+      "english": "younger sister (哥: big brother, what you call him)"
+    },
+    {
+      "forms": [
+        "电话"
+      ],
+      "english": "telephone, phone number"
+    },
+    {
+      "forms": [
+        "去世"
+      ],
+      "english": "to pass away"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "昨天我在书店买了本书。那个书店不卖新书，只卖别人看过的书。",
+        "今天我打开书，里面有一张照片。照片上，一个男人和一个女孩坐在船上，女孩笑得很高兴。",
+        "那个女孩是我妈！可是那个男人不是我爸，我没见过他。",
+        "书里还写着一个名字：许家明。我也没听妈说过这个名字。",
+        "今天爸妈都在家。"
+      ],
+      "english": [
+        "Yesterday I bought a book at a bookstore. That bookstore doesn't sell new books, only books other people have already read.",
+        "Today I opened the book, and there was a photo inside. In the photo a man and a girl are sitting in a boat, and the girl is laughing happily.",
+        "The girl is my mom! But the man isn't my dad. I've never seen him.",
+        "There's also a name written in the book: Xu Jiaming. I've never heard Mom mention that name, either.",
+        "Mom and Dad are both home today."
+      ],
+      "choices": [
+        {
+          "english": "Show Mom the photo and ask her who he is.",
+          "answers": [
+            "妈，他是谁？",
+            "这个男人是谁？",
+            "妈，这个人是谁？"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Show Dad the photo and ask him if he knows who this is.",
+          "answers": [
+            "爸，你知道他是谁吗？",
+            "爸，你知道这是谁吗？",
+            "你知道这个男人是谁吗？"
+          ],
+          "to": "dad"
+        },
+        {
+          "english": "Tell them you're going to the bookstore.",
+          "answers": [
+            "我去书店。",
+            "我要去书店。",
+            "我去一下书店。"
+          ],
+          "to": "shop"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "妈拿着照片，看了很久。",
+        "“他叫许家明，”她说，“是我哥哥。”",
+        "“你有哥哥？那他就是我舅舅！你为什么没告诉我？”",
+        "“因为我们很久没说话了。”妈说。"
+      ],
+      "english": [
+        "Mom holds the photo and looks at it for a long time.",
+        "“His name is Xu Jiaming,” she says. “He's my brother.”",
+        "“You have a brother? Then he's my uncle! Why didn't you tell me?”",
+        "“Because we haven't spoken for a long time,” says Mom."
+      ],
+      "choices": [
+        {
+          "english": "Ask her why they don't speak.",
+          "answers": [
+            "你们为什么不说话？",
+            "为什么不说话了？",
+            "你们为什么不说话了？"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Ask her if she wants to see him.",
+          "answers": [
+            "你想见他吗？",
+            "你想不想见他？",
+            "你想见你哥哥吗？"
+          ],
+          "to": "want"
+        }
+      ]
+    },
+    {
+      "id": "want",
+      "text": [
+        "“想有什么用？”妈说，“他没来看过我。”",
+        "“那你去看过他吗？”",
+        "“没有。”妈说。"
+      ],
+      "english": [
+        "“What's the use of wanting to?” says Mom. “He's never come to see me.”",
+        "“And have you ever gone to see him?”",
+        "“No,” says Mom."
+      ],
+      "choices": [
+        {
+          "english": "Ask her why they don't speak.",
+          "answers": [
+            "你们为什么不说话？",
+            "为什么不说话了？",
+            "你们为什么不说话了？"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell her she should go and find him.",
+          "answers": [
+            "你应该去找他。",
+            "你去找他吧。",
+            "你去找他。"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "dad",
+      "text": [
+        "爸看到照片，马上把我叫到外面，不让妈听到我们说话。",
+        "“他叫许家明，是你妈的哥哥，”他说，“也就是你舅舅。”",
+        "“妈有哥哥？我怎么不知道？”",
+        "“我们结婚之前，他们就不说话了。你妈一听到他的名字就不高兴，所以我也不敢说。”",
+        "“他们为什么不说话？”",
+        "“这个你得问她。别说是我让你问的！”"
+      ],
+      "english": [
+        "When Dad sees the photo, he calls me outside right away so that Mom won't hear us talking.",
+        "“His name is Xu Jiaming. He's your mom's brother,” he says. “So he's your uncle.”",
+        "“Mom has a brother? How come I didn't know?”",
+        "“They'd already stopped speaking before we got married. Your mom gets upset whenever she hears his name, so I don't dare mention him either.”",
+        "“Why don't they speak?”",
+        "“You'll have to ask her that. Don't say I told you to ask!”"
+      ],
+      "choices": [
+        {
+          "english": "Show Mom the photo and ask why she doesn't speak to her brother.",
+          "answers": [
+            "妈，你为什么不跟你哥哥说话？",
+            "你为什么不和你哥哥说话？",
+            "你跟你哥哥为什么不说话？"
+          ],
+          "to": "whyd"
+        },
+        {
+          "english": "Tell Dad you're going to the bookstore first.",
+          "answers": [
+            "我先去书店。",
+            "我先去一下书店。",
+            "我想先去书店。"
+          ],
+          "to": "shop"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“是他不对，”妈看着照片说，“我们爸妈去世之后，他想自己做老板，需要钱，就把爸妈的房子卖了。那也是我的家！可是他卖了房子才告诉我。”",
+        "“然后呢？”",
+        "“我说，我没有你这个哥哥。他就走了。”她问我：“照片是在哪里找到的？”",
+        "“在一本书里。书是我昨天在书店买的，里面还写着他的名字。”",
+        "“那是他的书，”妈说，“他把书卖了，连我的照片也不要了。”"
+      ],
+      "english": [
+        "“He was in the wrong,” says Mom, looking at the photo. “After our parents passed away, he wanted to be his own boss. He needed money, so he sold our parents' house. It was my home too! But he only told me after he'd sold it.”",
+        "“And then?”",
+        "“I said, 'You're no brother of mine.' And he left.” She asks me, “Where did you find the photo?”",
+        "“In a book. I bought it at the bookstore yesterday, and it has his name in it.”",
+        "“That's his book,” says Mom. “He sold it, and he didn't even want to keep my photo.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll go and ask the bookstore owner.",
+          "answers": [
+            "我去问问书店老板。",
+            "我去问书店的老板。",
+            "我去问问老板。"
+          ],
+          "to": "shopb"
+        },
+        {
+          "english": "Tell her not to think about him anymore.",
+          "answers": [
+            "别想他了。",
+            "你别想他了。",
+            "别再想他了。"
+          ],
+          "to": "forget"
+        }
+      ]
+    },
+    {
+      "id": "whyd",
+      "text": [
+        "“是你爸告诉你的吧？”妈问。",
+        "我没有回答。",
+        "“是他不对，”妈看着照片说，“我们爸妈去世之后，他想自己做老板，需要钱，就把爸妈的房子卖了。那也是我的家！可是他卖了房子才告诉我。”",
+        "“然后呢？”",
+        "“我说，我没有你这个哥哥。他就走了。”她问我：“照片是在哪里找到的？”",
+        "“在一本书里。书是我昨天在书店买的，里面还写着他的名字。”",
+        "“那是他的书，”妈说，“他把书卖了，连我的照片也不要了。”"
+      ],
+      "english": [
+        "“Your dad told you, didn't he?” asks Mom.",
+        "I don't answer.",
+        "“He was in the wrong,” says Mom, looking at the photo. “After our parents passed away, he wanted to be his own boss. He needed money, so he sold our parents' house. It was my home too! But he only told me after he'd sold it.”",
+        "“And then?”",
+        "“I said, 'You're no brother of mine.' And he left.” She asks me, “Where did you find the photo?”",
+        "“In a book. I bought it at the bookstore yesterday, and it has his name in it.”",
+        "“That's his book,” says Mom. “He sold it, and he didn't even want to keep my photo.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll go and ask the bookstore owner.",
+          "answers": [
+            "我去问问书店老板。",
+            "我去问书店的老板。",
+            "我去问问老板。"
+          ],
+          "to": "shopb"
+        },
+        {
+          "english": "Tell her not to think about him anymore.",
+          "answers": [
+            "别想他了。",
+            "你别想他了。",
+            "别再想他了。"
+          ],
+          "to": "forget"
+        }
+      ]
+    },
+    {
+      "id": "shop",
+      "text": [
+        "书店老板一看到照片就笑了。",
+        "“终于找到了！那本书是许先生卖给我的，他不知道照片在里面。昨天你一走，他就来找照片了。他找了很久。”",
+        "“照片上的女孩是谁，他说了吗？”我问。",
+        "“是他妹妹。他说，她的照片他只有这一张。”",
+        "“他妹妹就是我妈，”我说，“可是她没告诉过我，她有个哥哥。”",
+        "“那你快给他打电话吧！”老板把他的电话给了我。"
+      ],
+      "english": [
+        "The bookstore owner smiles as soon as he sees the photo.",
+        "“Found at last! Mr. Xu sold me that book, and he didn't know the photo was in it. Yesterday, right after you left, he came to look for the photo. He looked for a long time.”",
+        "“Did he say who the girl in the photo is?” I ask.",
+        "“His younger sister. He said it's the only photo of her he has.”",
+        "“His sister is my mom,” I say. “But she's never told me she has a brother.”",
+        "“Then hurry up and call him!” The owner gives me his phone number."
+      ],
+      "choices": [
+        {
+          "english": "Say OK, you'll call him now.",
+          "answers": [
+            "好，我现在就给他打电话。",
+            "好，我给他打电话。",
+            "我现在就打。"
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Say you want to ask your mom first.",
+          "answers": [
+            "我想先问我妈。",
+            "我先问问我妈。",
+            "我要先问我妈。"
+          ],
+          "to": "moms"
+        }
+      ]
+    },
+    {
+      "id": "moms",
+      "text": [
+        "我回家，把照片给妈看。",
+        "“妈，你哥哥昨天去书店找这个了，找了很久。”",
+        "“你怎么知道我有哥哥？”",
+        "“书店老板说，照片上的女孩是他妹妹。那不就是你吗？”",
+        "妈坐下，看着照片。",
+        "“我们爸妈去世之后，他把房子卖了，”她说，“他想自己做老板，需要钱。可是那也是我的家，他卖了才告诉我！我说，我没有你这个哥哥。他就走了。”",
+        "然后她问：“他真的找了很久吗？”",
+        "“真的。我们现在就可以给他打电话。”"
+      ],
+      "english": [
+        "I go home and show Mom the photo.",
+        "“Mom, your brother went to the bookstore yesterday to look for this. He looked for a long time.”",
+        "“How do you know I have a brother?”",
+        "“The bookstore owner said the girl in the photo is his younger sister. Isn't that you?”",
+        "Mom sits down and looks at the photo.",
+        "“After our parents passed away, he sold their house,” she says. “He wanted to be his own boss, and he needed money. But it was my home too, and he only told me after he'd sold it! I said, 'You're no brother of mine.' And he left.”",
+        "Then she asks, “Did he really look for a long time?”",
+        "“Really. We can call him right now.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to call him.",
+          "answers": [
+            "你给他打电话吧。",
+            "你打吧。",
+            "妈，你给他打电话。"
+          ],
+          "to": "momcall"
+        },
+        {
+          "english": "Tell her you'll call him.",
+          "answers": [
+            "我给他打电话。",
+            "我来打吧。",
+            "我给他打电话吧。"
+          ],
+          "to": "mecall"
+        }
+      ]
+    },
+    {
+      "id": "shopb",
+      "text": [
+        "书店老板一看到照片就笑了。",
+        "“终于找到了！许先生不知道照片在书里。昨天你一走，他就来找照片了。他找了很久，说这是他妹妹，她的照片他只有这一张。”",
+        "我马上回家告诉妈：“他不是不要你的照片！他一直在找！”",
+        "“真的吗？”妈问。",
+        "“真的。老板把他的电话给我了。”",
+        "妈想打，又不敢打。"
+      ],
+      "english": [
+        "The bookstore owner smiles as soon as he sees the photo.",
+        "“Found at last! Mr. Xu didn't know the photo was in the book. Yesterday, right after you left, he came to look for it. He looked for a long time. He said this is his younger sister, and it's the only photo of her he has.”",
+        "I go straight home and tell Mom, “It's not that he didn't want your photo! He's been looking for it!”",
+        "“Really?” asks Mom.",
+        "“Really. The owner gave me his phone number.”",
+        "Mom wants to call, but she doesn't dare."
+      ],
+      "choices": [
+        {
+          "english": "Tell her to call him.",
+          "answers": [
+            "你给他打电话吧。",
+            "你打吧。",
+            "妈，你给他打电话。"
+          ],
+          "to": "momcall"
+        },
+        {
+          "english": "Tell her you'll call him.",
+          "answers": [
+            "我给他打电话。",
+            "我来打吧。",
+            "我给他打电话吧。"
+          ],
+          "to": "mecall"
+        }
+      ]
+    },
+    {
+      "id": "momcall",
+      "text": [
+        "妈打电话给他。",
+        "“喂？”一个男人说。",
+        "“哥，”妈说，“是我。”",
+        "“是你！”他说，“对不起，房子的事是我不对，我应该先问你。”",
+        "“我一直在等你说这个。”妈说。",
+        "晚上，舅舅来我们家吃饭。我问妈，照片上她为什么笑得那么高兴。",
+        "“因为他说他会开船，”妈说，“其实他根本不会！”",
+        "“那船呢？”我问。",
+        "“我们回来了，”舅舅说，“船没有回来。”"
+      ],
+      "english": [
+        "Mom calls him.",
+        "“Hello?” says a man.",
+        "“Brother,” says Mom, “it's me.”",
+        "“It's you!” he says. “I'm sorry. I was wrong about the house. I should have asked you first.”",
+        "“I've been waiting all this time for you to say that,” says Mom.",
+        "In the evening, my uncle comes to our home for dinner. I ask Mom why she's laughing so happily in the photo.",
+        "“Because he said he could drive a boat,” says Mom. “Actually, he couldn't at all!”",
+        "“And what about the boat?” I ask.",
+        "“We came back,” says my uncle. “The boat didn't.”"
+      ]
+    },
+    {
+      "id": "mecall",
+      "text": [
+        "我打电话的时候，妈坐在那里听。",
+        "“舅舅，你好。你妹妹是我妈，你的照片在我们家。”",
+        "“真的？”舅舅说，“你妈好吗？房子的事是我不对，我一直想跟她说对不起。”",
+        "我告诉了妈。她想了想，说：“问他吃饭了没有。”",
+        "“妈问你吃饭了没有。”",
+        "“还没有。”",
+        "“让他来我们家吃，”妈说，“让他快点。”",
+        "“妈让你……”",
+        "“我听到了！”舅舅说，“我马上来！你们住在哪里？”",
+        "他来的时候，拿着一条很大的鱼。妈看着鱼，终于笑了。“你还记得我喜欢吃鱼。”她说。"
+      ],
+      "english": [
+        "While I make the call, Mom sits there listening.",
+        "“Hello, Uncle. Your sister is my mom, and your photo is at our home.”",
+        "“Really?” says my uncle. “How's your mom? I was wrong about the house. I've always wanted to tell her I'm sorry.”",
+        "I tell Mom. She thinks about it and says, “Ask him if he's eaten.”",
+        "“Mom's asking if you've eaten.”",
+        "“Not yet.”",
+        "“Tell him to come and eat with us,” says Mom. “Tell him to hurry up.”",
+        "“Mom wants you to...”",
+        "“I heard her!” says my uncle. “I'm on my way! Where do you live?”",
+        "When he arrives, he's carrying a very big fish. Mom looks at the fish and smiles at last. “You still remember that I like fish,” she says."
+      ]
+    },
+    {
+      "id": "call",
+      "text": [
+        "“您好，是许先生吗？”我问，“我在书店，您的照片在我这里。”",
+        "“太好了！”他说，“请在书店等我，我马上就来！”",
+        "他是跑着来的。我一看就知道，他就是照片上的男人。我把照片给他，他看了又看。",
+        "“这是我妹妹，”他说，“我卖了爸妈的房子，没有先问她。是我不对。现在她不跟我说话，我也不敢去找她。”",
+        "他还不知道我是谁。"
+      ],
+      "english": [
+        "“Hello, is that Mr. Xu?” I ask. “I'm at the bookstore, and I have your photo here.”",
+        "“Wonderful!” he says. “Please wait for me at the bookstore. I'll be right there!”",
+        "He comes running. I can tell at once that he's the man in the photo. I give him the photo, and he looks at it again and again.",
+        "“This is my younger sister,” he says. “I sold our parents' house without asking her first. I was wrong. Now she doesn't speak to me, and I don't dare go to her.”",
+        "He still doesn't know who I am."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that his sister is your mom.",
+          "answers": [
+            "您妹妹是我妈。",
+            "她是我妈。",
+            "您的妹妹就是我妈妈。"
+          ],
+          "to": "reveal"
+        },
+        {
+          "english": "Tell him you have to go home.",
+          "answers": [
+            "我得回家了。",
+            "我要回家了。",
+            "我该回家了。"
+          ],
+          "to": "silent"
+        }
+      ]
+    },
+    {
+      "id": "reveal",
+      "text": [
+        "“你是她的孩子？”他看着我说，“那我就是你舅舅！你妈好吗？”",
+        "“很好，她今天在家。”",
+        "“我很想去看她，”舅舅说，“可是，她会让我进去吗？”"
+      ],
+      "english": [
+        "“You're her child?” he says, looking at me. “Then I'm your uncle! How's your mom?”",
+        "“She's fine. She's home today.”",
+        "“I'd really like to go and see her,” says my uncle. “But will she let me in?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to come home with you.",
+          "answers": [
+            "跟我回家吧。",
+            "你跟我回家吧。",
+            "我们一起回家吧。"
+          ],
+          "to": "home"
+        },
+        {
+          "english": "Tell him you'll go and ask her first.",
+          "answers": [
+            "我先去问问她。",
+            "我先问问我妈。",
+            "我先回家问她。"
+          ],
+          "to": "first"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "妈一看见舅舅，就不高兴了。",
+        "“你来做什么？”她问。",
+        "“我来说对不起，”舅舅说，“房子的事，我应该先问你。”",
+        "“今天你也没有先问我，”妈说，“我现在不想见你。”",
+        "舅舅把照片给了她，就走了。",
+        "晚上，妈一直坐在那里看照片。睡觉之前，她问我：“他明天还会来吗？”",
+        "“你想让他来吗？”",
+        "“让他来吧，”妈说，“可是这次，他要先打电话问我。”"
+      ],
+      "english": [
+        "As soon as Mom sees my uncle, she's upset.",
+        "“What are you doing here?” she asks.",
+        "“I've come to say I'm sorry,” says my uncle. “About the house. I should have asked you first.”",
+        "“You didn't ask me first today, either,” says Mom. “I don't want to see you now.”",
+        "My uncle gives her the photo and leaves.",
+        "All evening, Mom sits there looking at the photo. Before bed, she asks me, “Will he come again tomorrow?”",
+        "“Do you want him to?”",
+        "“Let him come,” says Mom. “But this time he has to call and ask me first.”"
+      ]
+    },
+    {
+      "id": "first",
+      "text": [
+        "“我见到你哥哥了，”我回家告诉妈，“他在书店，他想跟你说对不起。”",
+        "“你见到他了？他现在就在那里？”妈问。",
+        "“对，他在等你。”",
+        "妈马上就跑出去了。我也跟着她跑。",
+        "在书店里，舅舅说了对不起。妈哭了，然后他们就一直说话，说爸妈，说过去的家，说了很久很久。",
+        "“我得回家吃饭了，”书店老板说，“你们明天再来说，好不好？”",
+        "没有人听他的。"
+      ],
+      "english": [
+        "“I met your brother,” I tell Mom when I get home. “He's at the bookstore, and he wants to tell you he's sorry.”",
+        "“You met him? He's there right now?” asks Mom.",
+        "“Yes, he's waiting for you.”",
+        "Mom runs out right away. I run after her.",
+        "In the bookstore, my uncle says he's sorry. Mom cries, and then they talk and talk, about their parents and about their old home, for a very long time.",
+        "“I have to go home and eat,” says the bookstore owner. “Could you come back and talk tomorrow?”",
+        "Nobody listens to him."
+      ]
+    },
+    {
+      "id": "silent",
+      "text": [
+        "“谢谢你！”他说。他拿着照片，高兴地走了。",
+        "我到家的时候，妈看到了那本书，也看到了里面的名字。",
+        "“这是我哥哥的书！”她说。",
+        "“我知道，”我说，“我今天见到他了。他说房子的事是他不对。可是我没告诉他，我是你的孩子。”",
+        "“为什么？”",
+        "我不知道怎么回答。妈把书拿到了她的房间。每天睡觉之前，她都会看一看。可是她不给哥哥打电话，也不让我打。"
+      ],
+      "english": [
+        "“Thank you!” he says. He takes the photo and leaves happily.",
+        "When I get home, Mom sees the book, and the name inside it.",
+        "“This is my brother's book!” she says.",
+        "“I know,” I say. “I met him today. He said he was wrong about the house. But I didn't tell him that I'm your child.”",
+        "“Why not?”",
+        "I don't know what to answer. Mom takes the book to her room. Every day before bed, she looks at it. But she doesn't call her brother, and she doesn't let me call, either."
+      ]
+    },
+    {
+      "id": "forget",
+      "text": [
+        "“好，不想了。”妈说。可是她把照片拿到了她的房间。",
+        "一个月后，我又去了那个书店。",
+        "“你买的那本书里有没有一张照片？”老板问我，“许先生一直在找。他说，那是他妹妹，她的照片他只有这一张。”",
+        "“照片在我家！”我说，“他现在在哪里？”",
+        "“他昨天走了，不回来了。我打电话也找不到他了。”",
+        "舅舅不是不要妈妈的照片。可是我们知道的时候，他已经走了。"
+      ],
+      "english": [
+        "“All right, I won't,” says Mom. But she takes the photo to her room.",
+        "A month later, I go to that bookstore again.",
+        "“Was there a photo in that book you bought?” the owner asks me. “Mr. Xu kept looking for it. He said it's his younger sister, and it's the only photo of her he has.”",
+        "“The photo's at my home!” I say. “Where is he now?”",
+        "“He left yesterday, and he isn't coming back. I can't reach him by phone anymore, either.”",
+        "It wasn't that my uncle didn't want Mom's photo. But by the time we knew, he was gone."
+      ]
+    }
+  ]
+}

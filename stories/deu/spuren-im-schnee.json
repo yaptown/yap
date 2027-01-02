@@ -1,0 +1,514 @@
+{
+  "language": "deu",
+  "grams": 4000,
+  "choice_grams": 2000,
+  "title": "Spuren im Schnee",
+  "title_english": "Tracks in the Snow",
+  "genre": "whodunit",
+  "names": [
+    "Hofer",
+    "Clara",
+    "Winter",
+    "Alpen"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Spur",
+        "Spuren"
+      ],
+      "english": "track"
+    },
+    {
+      "forms": [
+        "Hotel"
+      ],
+      "english": "hotel"
+    },
+    {
+      "forms": [
+        "Keller"
+      ],
+      "english": "cellar"
+    },
+    {
+      "forms": [
+        "Treppe"
+      ],
+      "english": "stairs"
+    },
+    {
+      "forms": [
+        "schuldet",
+        "schulde"
+      ],
+      "english": "owes (money)"
+    },
+    {
+      "forms": [
+        "runtergefallen"
+      ],
+      "english": "fallen down"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Ich bin Arzt und habe endlich Urlaub. Ich wohne in einem kleinen Hotel in den Alpen. Seit gestern liegt so viel Schnee, dass kein Auto mehr fahren kann.",
+        "Wir sind nur vier Leute: Herr Hofer, dem das Hotel gehört, seine Tochter Clara, Herr Winter und ich. Herr Winter kommt aus der Stadt, und er ist sehr reich.",
+        "Aber heute Morgen kommt Herr Winter nicht zum Frühstück.",
+        "„Er ist weg“, sagt Herr Hofer. „Er ist heute Nacht zu Fuß ins Dorf gegangen. Sehen Sie, da draußen ist seine Spur!“",
+        "Ich sehe aus dem Fenster. Im Schnee ist nur eine Spur, und die geht vom Hotel weg. Eine andere gibt es nicht."
+      ],
+      "english": [
+        "I’m a doctor, and I’m finally on holiday. I’m staying in a small hotel in the Alps. Since yesterday there has been so much snow that no car can drive anymore.",
+        "There are only four of us: Mr. Hofer, who owns the hotel, his daughter Clara, Mr. Winter and me. Mr. Winter comes from the city, and he is very rich.",
+        "But this morning Mr. Winter doesn’t come to breakfast.",
+        "“He’s gone,” says Mr. Hofer. “He walked to the village last night. Look, there’s his track out there!”",
+        "I look out of the window. In the snow there is only one track, and it leads away from the hotel. There is no other."
+      ],
+      "choices": [
+        {
+          "english": "Follow the track.",
+          "answers": [
+            "Ich will der Spur folgen.",
+            "Ich möchte der Spur folgen.",
+            "Ich gehe der Spur nach."
+          ],
+          "to": "forest"
+        },
+        {
+          "english": "Look at Mr. Winter's room.",
+          "answers": [
+            "Ich möchte sein Zimmer sehen.",
+            "Ich will sein Zimmer sehen.",
+            "Ich möchte mir sein Zimmer ansehen."
+          ],
+          "to": "room"
+        }
+      ]
+    },
+    {
+      "id": "forest",
+      "text": [
+        "Ich gehe der Spur nach. Im Wald hört sie plötzlich auf. Aber Herr Winter ist nicht da, und eine andere Spur gibt es nicht. Ein Mensch kann doch nicht fliegen!",
+        "Ich sehe mir die Spur noch einmal genau an. Jemand ist hierher gegangen und dann in seiner eigenen Spur wieder zurück!",
+        "Also ist Herr Winter gar nicht ins Dorf gegangen. Aber warum hat Herr Hofer das gesagt?"
+      ],
+      "english": [
+        "I follow the track. In the forest it suddenly stops. But Mr. Winter isn’t there, and there is no other track. A person can’t fly!",
+        "I take another close look at the track. Somebody walked here and then back again in their own track!",
+        "So Mr. Winter didn’t go to the village at all. But why did Mr. Hofer say that?"
+      ],
+      "choices": [
+        {
+          "english": "Talk to Clara.",
+          "answers": [
+            "Ich muss mit Clara reden.",
+            "Ich will mit Clara sprechen.",
+            "Ich rede mit Clara."
+          ],
+          "to": "clara"
+        },
+        {
+          "english": "Talk to her father, Mr. Hofer.",
+          "answers": [
+            "Ich muss mit ihrem Vater reden.",
+            "Ich will mit ihrem Vater sprechen.",
+            "Ich muss mit dem Vater reden."
+          ],
+          "to": "hofer"
+        }
+      ]
+    },
+    {
+      "id": "room",
+      "text": [
+        "Die Tür ist offen. In seinem Bett hat Herr Winter nicht geschlafen. Sein Mantel hängt noch da, und sein Koffer ist auch noch hier. Nur seine Schuhe sind weg.",
+        "Draußen ist es sehr kalt. Niemand geht nachts ohne Mantel ins Dorf!",
+        "Auf dem Tisch liegt ein Brief von Herrn Hofer: „Bitte geben Sie mir noch drei Monate Zeit. Dann bekommen Sie Ihr Geld zurück.“"
+      ],
+      "english": [
+        "The door is open. Mr. Winter hasn’t slept in his bed. His coat is still hanging there, and his suitcase is still here too. Only his shoes are gone.",
+        "It’s very cold outside. Nobody walks to the village at night without a coat!",
+        "On the table there’s a letter from Mr. Hofer: “Please give me another three months. Then you’ll get your money back.”"
+      ],
+      "choices": [
+        {
+          "english": "Talk to Clara.",
+          "answers": [
+            "Ich muss mit Clara reden.",
+            "Ich will mit Clara sprechen.",
+            "Ich rede mit Clara."
+          ],
+          "to": "clara"
+        },
+        {
+          "english": "Talk to her father, Mr. Hofer.",
+          "answers": [
+            "Ich muss mit ihrem Vater reden.",
+            "Ich will mit ihrem Vater sprechen.",
+            "Ich muss mit dem Vater reden."
+          ],
+          "to": "hofer"
+        }
+      ]
+    },
+    {
+      "id": "clara",
+      "text": [
+        "Clara steht in der Küche und macht Suppe. Ich sehe, dass sie Angst hat.",
+        "„Clara, Herr Winter ist nicht ins Dorf gegangen“, sage ich.",
+        "„Ich darf nicht darüber reden“, sagt sie. Aber dann erzählt sie es mir doch. „Mein Vater schuldet Herrn Winter viel Geld, aber wir haben es nicht. Darum will Herr Winter unser Hotel haben. Heute Nacht habe ich sie an der Treppe zum Keller gehört. Sie waren sehr wütend. Dann ist etwas gefallen, und danach war es still. Mein Vater sagt, dass es nur ein Traum war. Aber der Keller ist sonst immer offen, und heute darf ich nicht rein. Ich weiß, wo der Schlüssel ist, aber ich habe Angst.“"
+      ],
+      "english": [
+        "Clara is in the kitchen, making soup. I can see that she’s scared.",
+        "“Clara, Mr. Winter didn’t go to the village,” I say.",
+        "“I’m not allowed to talk about it,” she says. But then she tells me after all. “My father owes Mr. Winter a lot of money, but we don’t have it. That’s why Mr. Winter wants our hotel. Last night I heard them at the stairs to the cellar. They were very angry. Then something fell, and after that it was quiet. My father says that it was only a dream. But normally the cellar is always open, and today I’m not allowed in. I know where the key is, but I’m scared.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her to open the cellar.",
+          "answers": [
+            "Machen Sie bitte den Keller auf!",
+            "Bitte machen Sie den Keller auf!"
+          ],
+          "to": "cellar_clara"
+        },
+        {
+          "english": "Say that you're calling the police.",
+          "answers": [
+            "Ich rufe die Polizei.",
+            "Ich rufe jetzt die Polizei.",
+            "Ich rufe die Polizei an."
+          ],
+          "to": "police_clara"
+        }
+      ]
+    },
+    {
+      "id": "hofer",
+      "text": [
+        "Herr Hofer ist im Büro. Neben der Tür stehen große Schuhe, und sie sind ganz nass.",
+        "„Herr Winter ist nicht ins Dorf gegangen“, sage ich. „Wo ist er?“",
+        "„Aber Sie haben doch die Spur gesehen!“",
+        "„Und wem gehören diese Schuhe? Für Sie sind die doch viel zu groß.“",
+        "Herr Hofer sagt nichts. Und da hören wir es beide: Unter uns ruft jemand um Hilfe!",
+        "„Das kommt aus dem Keller“, sage ich.",
+        "„Er lebt?“, fragt Herr Hofer. „Aber ich dachte, er ist tot!“"
+      ],
+      "english": [
+        "Mr. Hofer is in the office. Next to the door are some big shoes, and they’re all wet.",
+        "“Mr. Winter didn’t go to the village,” I say. “Where is he?”",
+        "“But you saw the track!”",
+        "“And whose shoes are these? They’re much too big for you.”",
+        "Mr. Hofer says nothing. And then we both hear it: somebody below us is calling for help!",
+        "“That’s coming from the cellar,” I say.",
+        "“He’s alive?” asks Mr. Hofer. “But I thought he was dead!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to open the cellar.",
+          "answers": [
+            "Machen Sie den Keller auf!",
+            "Machen Sie sofort den Keller auf!",
+            "Machen Sie jetzt den Keller auf!"
+          ],
+          "to": "cellar_hofer"
+        },
+        {
+          "english": "Say that you're calling the police.",
+          "answers": [
+            "Ich rufe die Polizei.",
+            "Ich rufe jetzt die Polizei.",
+            "Ich rufe die Polizei an."
+          ],
+          "to": "police"
+        }
+      ]
+    },
+    {
+      "id": "police",
+      "text": [
+        "„Wir kommen“, sagt ein Mann von der Polizei. „Aber bei dem Schnee brauchen wir drei Stunden. Warten Sie auf uns! Vielleicht ist Herr Hofer gefährlich.“",
+        "Jetzt kommt auch Clara ins Büro. Herr Hofer gibt mir den Schlüssel für den Keller. „Ich bin nicht gefährlich“, sagt er zu mir. „Sie sind doch Arzt. Bitte helfen Sie ihm!“",
+        "Unten ruft Herr Winter noch einmal. In dem Keller ist es bestimmt so kalt wie draußen im Schnee."
+      ],
+      "english": [
+        "“We’re coming,” says a man from the police. “But in this snow we need three hours. Wait for us! Mr. Hofer may be dangerous.”",
+        "Now Clara comes into the office too. Mr. Hofer gives me the key to the cellar. “I’m not dangerous,” he says to me. “You’re a doctor. Please help him!”",
+        "Downstairs Mr. Winter calls out again. It must be as cold in that cellar as it is outside in the snow."
+      ],
+      "choices": [
+        {
+          "english": "Go down to the cellar now.",
+          "answers": [
+            "Wir gehen jetzt in den Keller.",
+            "Ich gehe jetzt in den Keller.",
+            "Ich muss sofort in den Keller."
+          ],
+          "to": "cellar_hofer"
+        },
+        {
+          "english": "Wait for the police.",
+          "answers": [
+            "Wir warten auf die Polizei.",
+            "Ich warte auf die Polizei.",
+            "Wir müssen auf die Polizei warten."
+          ],
+          "to": "end_late"
+        }
+      ]
+    },
+    {
+      "id": "police_clara",
+      "text": [
+        "„Wir kommen“, sagt ein Mann von der Polizei. „Aber bei dem Schnee brauchen wir drei Stunden. Warten Sie auf uns! Vielleicht ist Herr Hofer gefährlich.“",
+        "Da hören wir es beide: Unter uns ruft jemand um Hilfe!",
+        "„Das ist Herr Winter!“, sagt Clara. Sie hat den Schlüssel für den Keller schon in der Hand. „Da unten ist es so kalt wie draußen im Schnee! Was sollen wir machen?“"
+      ],
+      "english": [
+        "“We’re coming,” says a man from the police. “But in this snow we need three hours. Wait for us! Mr. Hofer may be dangerous.”",
+        "Then we both hear it: somebody below us is calling for help!",
+        "“That’s Mr. Winter!” says Clara. She already has the key to the cellar in her hand. “It’s as cold down there as it is outside in the snow! What should we do?”"
+      ],
+      "choices": [
+        {
+          "english": "Go down to the cellar now.",
+          "answers": [
+            "Wir gehen jetzt in den Keller.",
+            "Ich gehe jetzt in den Keller.",
+            "Wir müssen sofort in den Keller."
+          ],
+          "to": "cellar_clara"
+        },
+        {
+          "english": "Wait for the police.",
+          "answers": [
+            "Wir warten auf die Polizei.",
+            "Ich warte auf die Polizei.",
+            "Wir müssen auf die Polizei warten."
+          ],
+          "to": "end_late"
+        }
+      ]
+    },
+    {
+      "id": "cellar_clara",
+      "text": [
+        "Clara macht den Keller auf, und wir laufen die Treppe runter. Unten liegt Herr Winter, ohne Schuhe. Er ist ganz kalt, und er kann nicht aufstehen. Aber er lebt!",
+        "Da kommt Herr Hofer hinter uns die Treppe runter. „Er lebt?“, ruft er. „Ich dachte, er ist tot!“",
+        "Dann erzählt er uns alles. „Er wollte mir das Hotel nehmen. Ich war so wütend, dass ich ihn geschlagen habe. Da ist er die Treppe runtergefallen, bis ganz nach unten, und ich hatte Angst. Also habe ich seine Schuhe genommen und damit die Spur im Schnee gemacht. Dann bin ich in meiner eigenen Spur wieder zurück ins Hotel gegangen. Alle sollten glauben, dass er ins Dorf gegangen ist.“"
+      ],
+      "english": [
+        "Clara opens the cellar, and we run down the stairs. At the bottom lies Mr. Winter, without any shoes. He’s very cold, and he can’t get up. But he’s alive!",
+        "Then Mr. Hofer comes down the stairs behind us. “He’s alive?” he cries. “I thought he was dead!”",
+        "Then he tells us everything. “He wanted to take the hotel from me. I was so angry that I hit him. Then he fell down the stairs, all the way to the bottom, and I was scared. So I took his shoes and made the track in the snow with them. Then I walked back to the hotel again in my own track. Everybody was supposed to believe that he’d gone to the village.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you have to get Mr. Winter upstairs.",
+          "answers": [
+            "Wir müssen ihn nach oben bringen.",
+            "Er muss sofort nach oben.",
+            "Wir bringen ihn nach oben."
+          ],
+          "to": "bed"
+        },
+        {
+          "english": "Ask Mr. Hofer why he didn't tell you anything.",
+          "answers": [
+            "Warum haben Sie mir nichts gesagt?",
+            "Wieso haben Sie mir nichts gesagt?",
+            "Warum haben Sie mir das nicht gesagt?"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "cellar_hofer",
+      "text": [
+        "Wir laufen in den Keller, und Clara kommt mit. Unten vor der Treppe liegt Herr Winter, ohne Schuhe. Er ist ganz kalt, und er kann nicht aufstehen. Aber er lebt!",
+        "„Papa, was hast du getan?“, fragt Clara.",
+        "„Ich schulde ihm viel Geld, aber ich habe es nicht“, sagt Herr Hofer. „Darum wollte er mir das Hotel nehmen. Ich war so wütend, dass ich ihn geschlagen habe. Da ist er die Treppe runtergefallen, bis ganz nach unten, und ich hatte Angst. Also habe ich seine Schuhe genommen und damit die Spur im Schnee gemacht. Dann bin ich in meiner eigenen Spur wieder zurück ins Hotel gegangen. Alle sollten glauben, dass er ins Dorf gegangen ist.“"
+      ],
+      "english": [
+        "We run into the cellar, and Clara comes with us. At the bottom of the stairs lies Mr. Winter, without any shoes. He’s very cold, and he can’t get up. But he’s alive!",
+        "“Dad, what have you done?” asks Clara.",
+        "“I owe him a lot of money, but I don’t have it,” says Mr. Hofer. “That’s why he wanted to take the hotel from me. I was so angry that I hit him. Then he fell down the stairs, all the way to the bottom, and I was scared. So I took his shoes and made the track in the snow with them. Then I walked back to the hotel again in my own track. Everybody was supposed to believe that he’d gone to the village.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you have to get Mr. Winter upstairs.",
+          "answers": [
+            "Wir müssen ihn nach oben bringen.",
+            "Er muss sofort nach oben.",
+            "Wir bringen ihn nach oben."
+          ],
+          "to": "bed"
+        },
+        {
+          "english": "Ask Mr. Hofer why he didn't tell you anything.",
+          "answers": [
+            "Warum haben Sie mir nichts gesagt?",
+            "Wieso haben Sie mir nichts gesagt?",
+            "Warum haben Sie mir das nicht gesagt?"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "bed",
+      "text": [
+        "Zusammen tragen wir ihn nach oben ins Bett, und ich sehe ihn mir genau an. Er wird wieder gesund, aber er muss ins Krankenhaus. Clara ruft dort an. Weil so viel Schnee liegt, kommt auch die Polizei mit.",
+        "Eine Stunde später geht es Herrn Winter schon besser. „Hören Sie gut zu, Hofer“, sagt er. „Sie geben mir das Hotel. Dann sage ich der Polizei, dass ich einfach die Treppe runtergefallen bin. Wenn nicht, sitzen Sie bald im Gefängnis.“",
+        "Herr Hofer sieht mich an. „Was soll ich machen?“, fragt er."
+      ],
+      "english": [
+        "Together we carry him upstairs to bed, and I take a close look at him. He’ll get well again, but he has to go to the hospital. Clara calls there. Because there’s so much snow, the police are coming along too.",
+        "An hour later Mr. Winter is already feeling better. “Listen carefully, Hofer,” he says. “You give me the hotel. Then I’ll tell the police that I simply fell down the stairs. If not, you’ll soon be in prison.”",
+        "Mr. Hofer looks at me. “What should I do?” he asks."
+      ],
+      "choices": [
+        {
+          "english": "Tell Mr. Hofer to give him the hotel.",
+          "answers": [
+            "Geben Sie ihm das Hotel.",
+            "Sie müssen ihm das Hotel geben.",
+            "Sie sollten ihm das Hotel geben."
+          ],
+          "to": "end_deal"
+        },
+        {
+          "english": "Tell Mr. Hofer to tell the police the truth.",
+          "answers": [
+            "Sagen Sie der Polizei die Wahrheit.",
+            "Sie müssen der Polizei die Wahrheit sagen.",
+            "Sie sollten der Polizei die Wahrheit sagen."
+          ],
+          "to": "end_truth"
+        },
+        {
+          "english": "Warn Mr. Winter that you'll tell the police what he just said.",
+          "answers": [
+            "Herr Winter, das werde ich der Polizei sagen.",
+            "Das werde ich der Polizei sagen, Herr Winter.",
+            "Ich werde der Polizei sagen, was Sie gerade gesagt haben."
+          ],
+          "to": "end_both"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "„Ich war doch die ganze Nacht oben in meinem Zimmer“, sage ich. „Und ich bin Arzt!“",
+        "„Ich weiß“, sagt Herr Hofer. „Aber ich dachte, dass er tot ist. Und dann habe ich nur noch an Clara und an das Hotel gedacht.“",
+        "Zusammen tragen wir Herrn Winter nach oben ins Bett, und ich sehe ihn mir genau an. Er wird wieder gesund, aber er muss ins Krankenhaus. Clara ruft dort an. Weil so viel Schnee liegt, kommt auch die Polizei mit.",
+        "Eine Stunde später geht es ihm schon besser. „Hören Sie gut zu, Hofer“, sagt er. „Sie geben mir das Hotel. Dann sage ich der Polizei, dass ich einfach die Treppe runtergefallen bin. Wenn nicht, sitzen Sie bald im Gefängnis.“",
+        "Herr Hofer sieht mich an. „Was soll ich machen?“, fragt er."
+      ],
+      "english": [
+        "“I was upstairs in my room all night,” I say. “And I’m a doctor!”",
+        "“I know,” says Mr. Hofer. “But I thought he was dead. And then I only thought of Clara and the hotel.”",
+        "Together we carry Mr. Winter upstairs to bed, and I take a close look at him. He’ll get well again, but he has to go to the hospital. Clara calls there. Because there’s so much snow, the police are coming along too.",
+        "An hour later he’s already feeling better. “Listen carefully, Hofer,” he says. “You give me the hotel. Then I’ll tell the police that I simply fell down the stairs. If not, you’ll soon be in prison.”",
+        "Mr. Hofer looks at me. “What should I do?” he asks."
+      ],
+      "choices": [
+        {
+          "english": "Tell Mr. Hofer to give him the hotel.",
+          "answers": [
+            "Geben Sie ihm das Hotel.",
+            "Sie müssen ihm das Hotel geben.",
+            "Sie sollten ihm das Hotel geben."
+          ],
+          "to": "end_deal"
+        },
+        {
+          "english": "Tell Mr. Hofer to tell the police the truth.",
+          "answers": [
+            "Sagen Sie der Polizei die Wahrheit.",
+            "Sie müssen der Polizei die Wahrheit sagen.",
+            "Sie sollten der Polizei die Wahrheit sagen."
+          ],
+          "to": "end_truth"
+        },
+        {
+          "english": "Warn Mr. Winter that you'll tell the police what he just said.",
+          "answers": [
+            "Herr Winter, das werde ich der Polizei sagen.",
+            "Das werde ich der Polizei sagen, Herr Winter.",
+            "Ich werde der Polizei sagen, was Sie gerade gesagt haben."
+          ],
+          "to": "end_both"
+        }
+      ]
+    },
+    {
+      "id": "end_deal",
+      "text": [
+        "Zwei Stunden später ist Hilfe da, und die Polizei auch.",
+        "„Ich bin die Treppe runtergefallen“, sagt Herr Winter. Dann fragt die Polizei auch mich, was passiert ist. „Es war ein Unfall“, sage ich.",
+        "Im Sommer schreibt mir Clara einen Brief: „Das Hotel gehört jetzt Herrn Winter, und er hat schon viel verändert. Ich arbeite noch in der Küche. Wenigstens ist mein Vater nicht im Gefängnis. Aber er kommt nie hierher. Er will das Hotel nicht mehr sehen.“"
+      ],
+      "english": [
+        "Two hours later help is here, and so are the police.",
+        "“I fell down the stairs,” says Mr. Winter. Then the police ask me too what happened. “It was an accident,” I say.",
+        "In the summer Clara writes me a letter: “The hotel belongs to Mr. Winter now, and he has already changed a lot. I still work in the kitchen. At least my father isn’t in prison. But he never comes here. He doesn’t want to see the hotel anymore.”"
+      ]
+    },
+    {
+      "id": "end_truth",
+      "text": [
+        "„Sag die Wahrheit, Papa“, sagt auch Clara.",
+        "Zwei Stunden später kommt die Polizei. Herr Hofer erzählt ihr alles: von dem Geld, von der Treppe und von der Spur im Schnee. Dann muss er mitkommen.",
+        "Er sitzt ein Jahr im Gefängnis. Herr Winter wird wieder gesund, und Clara führt jetzt das Hotel. Langsam gibt sie Herrn Winter das Geld zurück.",
+        "Ein Jahr später mache ich wieder Urlaub bei ihr. Es liegt viel Schnee, und jemand hat schon den Weg zur Tür frei gemacht. „Papa ist wieder da!“, sagt Clara."
+      ],
+      "english": [
+        "“Tell the truth, Dad,” says Clara too.",
+        "Two hours later the police come. Mr. Hofer tells them everything: about the money, about the stairs and about the track in the snow. Then he has to go with them.",
+        "He spends a year in prison. Mr. Winter gets well again, and Clara runs the hotel now. Slowly she gives Mr. Winter the money back.",
+        "A year later I’m on holiday at her place again. There’s a lot of snow, and somebody has already cleared the path to the door. “Dad’s back!” says Clara."
+      ]
+    },
+    {
+      "id": "end_both",
+      "text": [
+        "„Was habe ich denn getan?“, fragt Herr Winter wütend.",
+        "„Sie wollen das Hotel haben, und dafür sagen Sie der Polizei nicht die Wahrheit“, sage ich. „Dafür sitzen Sie auch bald im Gefängnis.“",
+        "Herr Winter denkt lange nach. Er will keinen Ärger. „Na gut“, sagt er endlich. „Vergessen wir das mit dem Hotel. Sie bekommen noch ein Jahr Zeit für das Geld, Hofer. Aber was Sie getan haben, müssen Sie der Polizei selbst sagen.“",
+        "Zwei Stunden später kommt die Polizei, und Herr Hofer erzählt alles. Er bekommt großen Ärger, aber er bleibt frei, weil Herr Winter ihm hilft.",
+        "Am Morgen danach macht Clara mir Frühstück. „Das Hotel gehört immer noch uns“, sagt sie. „Jetzt müssen wir nur noch das Geld finden.“"
+      ],
+      "english": [
+        "“What have I done?” asks Mr. Winter angrily.",
+        "“You want to have the hotel, and in return you won’t tell the police the truth,” I say. “For that, you’ll soon be in prison too.”",
+        "Mr. Winter thinks for a long time. He doesn’t want any trouble. “All right,” he says at last. “Let’s forget about the hotel. You get another year for the money, Hofer. But what you did, you have to tell the police yourself.”",
+        "Two hours later the police come, and Mr. Hofer tells them everything. He gets into a lot of trouble, but he stays free, because Mr. Winter helps him.",
+        "The morning after that, Clara makes me breakfast. “The hotel still belongs to us,” she says. “Now we just have to find the money.”"
+      ]
+    },
+    {
+      "id": "end_late",
+      "text": [
+        "Clara will sofort in den Keller. „Nein“, sage ich. „Wir sollen auf die Polizei warten.“ Eine Stunde lang höre ich Herrn Winter noch rufen. Dann wird es still.",
+        "Nach drei Stunden kommt die Polizei, und wir machen den Keller auf. Herr Winter liegt unten vor der Treppe. Er lebt noch, aber er macht die Augen nicht mehr auf. In der Nacht stirbt er im Krankenhaus.",
+        "Herr Hofer erzählt der Polizei alles. Er hat Herrn Winter geschlagen, und der ist die Treppe runtergefallen. Dann hat Herr Hofer die Schuhe von Herrn Winter genommen und damit die Spur im Schnee gemacht. Und dann ist er in seiner eigenen Spur wieder zurück ins Hotel gegangen. Alle sollten glauben, dass Herr Winter weg ist.",
+        "„Es war zu kalt da unten“, sagt der Arzt im Krankenhaus zu mir. „Drei Stunden früher hätte man ihn noch retten können. War denn niemand da, der ihm helfen konnte?“",
+        "Doch. Ich war da."
+      ],
+      "english": [
+        "Clara wants to go to the cellar at once. “No,” I say. “We’re supposed to wait for the police.” For an hour I can still hear Mr. Winter calling. Then it goes quiet.",
+        "After three hours the police come, and we open the cellar. Mr. Winter is lying at the bottom of the stairs. He’s still alive, but he doesn’t open his eyes anymore. That night he dies in the hospital.",
+        "Mr. Hofer tells the police everything. He hit Mr. Winter, who fell down the stairs. Then Mr. Hofer took Mr. Winter’s shoes and made the track in the snow with them. And then he walked back to the hotel again in his own track. Everybody was supposed to believe that Mr. Winter was gone.",
+        "“It was too cold down there,” the doctor at the hospital says to me. “Three hours earlier, he could still have been saved. Wasn’t there anybody who could help him?”",
+        "Yes, there was. I was there."
+      ]
+    }
+  ]
+}

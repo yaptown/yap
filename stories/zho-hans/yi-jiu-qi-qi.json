@@ -1,0 +1,635 @@
+{
+  "language": "zho-hans",
+  "grams": 4000,
+  "choice_grams": 2000,
+  "title": "一九七七",
+  "title_english": "1977",
+  "genre": "historical",
+  "names": [
+    "建国",
+    "秀英",
+    "曹",
+    "一九七七",
+    "一九七七年"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "考试",
+        "考",
+        "第三题",
+        "题"
+      ],
+      "english": "exam, to take an exam (题: exam question; 第三题: question three)"
+    },
+    {
+      "forms": [
+        "村子",
+        "村里",
+        "村",
+        "城里"
+      ],
+      "english": "village (城里: in the city)"
+    },
+    {
+      "forms": [
+        "队长"
+      ],
+      "english": "team leader (the head of the village)"
+    },
+    {
+      "forms": [
+        "十年"
+      ],
+      "english": "ten years"
+    },
+    {
+      "forms": [
+        "摔了一跤"
+      ],
+      "english": "to have a fall"
+    },
+    {
+      "forms": [
+        "上午"
+      ],
+      "english": "morning (before noon)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "一九七七年冬天，报纸上说，今年大家又可以考大学了。这个考试已经停了十年。",
+        "我和丈夫建国都是从城里来的年轻人。我们是来村里干活的，后来我们在这里结婚了。村里的学校很小，只有两个老师，就是我们。",
+        "建国喜欢历史，做梦都想上大学。我想当医生。这个村子没有医生，生病的人要走一天的路才能到医院。",
+        "要考试，得先让曹队长同意。今天早上，他在路上叫住了我。",
+        "“秀英，你和建国，我只能让一个人去考，”他说，“两个老师都走了，孩子们怎么办？你们商量一下，明天告诉我谁去。”",
+        "建国还不知道只能去一个人。"
+      ],
+      "english": [
+        "In the winter of 1977, the newspaper says that this year people can take the university entrance exam again. It had been stopped for ten years.",
+        "My husband Jianguo and I are both young people from the city. We came to the village to work, and later we got married here. The village school is very small and has only two teachers: us.",
+        "Jianguo loves history, and he dreams of going to university. I want to be a doctor. This village has no doctor, and sick people have to walk for a day to get to a hospital.",
+        "To take the exam, you first need Team Leader Cao to agree. This morning he stopped me on the road.",
+        "“Xiuying, of you and Jianguo, I can only let one take the exam,” he says. “If both teachers leave, what will the children do? Talk it over and tell me tomorrow who's going.”",
+        "Jianguo doesn't know yet that only one can go."
+      ],
+      "choices": [
+        {
+          "english": "Go home and tell Jianguo that only one of you can go.",
+          "answers": [
+            "建国，我们只能去一个人。",
+            "我们两个只能去一个。",
+            "曹队长说，我们只能去一个人。"
+          ],
+          "to": "tell"
+        },
+        {
+          "english": "Ask Cao if you can both go if you find a new teacher.",
+          "answers": [
+            "找到新老师，我们能都去吗？",
+            "如果有新老师，我们可以都去吗？",
+            "要是我们找到新老师，两个人都能去吗？"
+          ],
+          "to": "newteacher"
+        },
+        {
+          "english": "Tell Cao right now that you're the one who's going.",
+          "answers": [
+            "我去。",
+            "我去考试。",
+            "让我去吧。"
+          ],
+          "to": "secret"
+        }
+      ]
+    },
+    {
+      "id": "tell",
+      "text": [
+        "“只能去一个？”建国放下手里的书，“那你去吧。村里需要医生，不需要懂历史的人。”",
+        "“可是你也想去，”我说，“你等这一天，已经等了十年。”",
+        "“我可以明年再考。”",
+        "“明年？这个考试停了十年，谁知道明年还有没有？”",
+        "他没有回答。他也不知道。"
+      ],
+      "english": [
+        "“Only one?” Jianguo puts down the book in his hand. “Then you go. The village needs a doctor. It doesn't need somebody who knows history.”",
+        "“But you want to go too,” I say. “You've been waiting ten years for this day.”",
+        "“I can take it next year.”",
+        "“Next year? This exam was stopped for ten years. Who knows if there'll be one next year?”",
+        "He has no answer. He doesn't know either."
+      ],
+      "choices": [
+        {
+          "english": "Say OK, you'll go.",
+          "answers": [
+            "好，我去。",
+            "好，那我去。",
+            "那我去考试吧。"
+          ],
+          "to": "study"
+        },
+        {
+          "english": "Tell him that he should go, and you'll stay.",
+          "answers": [
+            "你去吧，我留下。",
+            "你去考试，我留下来。",
+            "还是你去吧。"
+          ],
+          "to": "hego"
+        },
+        {
+          "english": "Say you should look for a new teacher, so you can both go.",
+          "answers": [
+            "我们找个新老师吧。",
+            "我们去找一个新老师，两个人都去。",
+            "找个新老师，我们就能都去了。"
+          ],
+          "to": "who"
+        }
+      ]
+    },
+    {
+      "id": "newteacher",
+      "text": [
+        "“新老师？”曹队长笑了，“年轻人都想回城市，谁愿意来这里当老师？”",
+        "“可是，要是真的有人呢？”",
+        "“那你们就都去。不过，你们只有今天和明天两天时间。”",
+        "我马上回家，把这些话都告诉了建国。",
+        "“只能去一个的话，你去，”他说，“村里需要医生。”"
+      ],
+      "english": [
+        "“A new teacher?” Team Leader Cao laughs. “The young people all want to go back to the city. Who'd be willing to come here and teach?”",
+        "“But what if there really is someone?”",
+        "“Then you can both go. But you only have two days, today and tomorrow.”",
+        "I go straight home and tell Jianguo all of this.",
+        "“If only one can go, it's you,” he says. “The village needs a doctor.”"
+      ],
+      "choices": [
+        {
+          "english": "Say OK, you'll go.",
+          "answers": [
+            "好，我去。",
+            "好，那我去。",
+            "那我去考试吧。"
+          ],
+          "to": "study"
+        },
+        {
+          "english": "Say you want to look for a new teacher first.",
+          "answers": [
+            "我们先找新老师吧。",
+            "我想先找一个新老师。",
+            "先去找个新老师吧。"
+          ],
+          "to": "who"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "“村里谁能当老师呢？”我问。",
+        "我们马上想到了一个人：曹队长的女儿。她小时候就是我们的学生，学校里的书她都读过。现在她长大了，在家里做饭、洗衣服，有时间就来学校帮我们教小孩子。",
+        "我们去找她。她正在洗衣服，听我们说完，她高兴地站了起来。",
+        "“我愿意！”她说，“可是我爸一定不同意。他总说我还是个孩子，什么都不会做。”"
+      ],
+      "english": [
+        "“Who in the village could teach?” I ask.",
+        "We think of somebody at once: Team Leader Cao's daughter. She was our student when she was little, and she's read every book in the school. Now she's grown up. She cooks and washes clothes at home, and when she has time she comes to school and helps us teach the little ones.",
+        "We go to find her. She's washing clothes. When she's heard us out, she stands up happily.",
+        "“I'd love to!” she says. “But my dad will never agree. He always says I'm still a child and can't do anything.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to teach tomorrow, and let her dad come and watch.",
+          "answers": [
+            "你明天来教孩子们，让你爸爸来看。",
+            "明天你当老师，让你爸爸来看看。",
+            "你明天先教，让你爸爸来看。"
+          ],
+          "to": "class"
+        },
+        {
+          "english": "Say that you should all go and ask her dad now.",
+          "answers": [
+            "我们现在就去问你爸爸。",
+            "我们现在去跟你爸爸说吧。",
+            "我们去问问你爸爸吧。"
+          ],
+          "to": "askdad"
+        }
+      ]
+    },
+    {
+      "id": "askdad",
+      "text": [
+        "曹队长正在吃饭。",
+        "“她？”他说，“她连饭都做不好，怎么当老师？我要的是真正的老师，不是孩子！”",
+        "“爸，你从来没看过我教孩子。”他女儿说。",
+        "“不用看。没有新老师，你们两个就只能去一个。谁去？”",
+        "建国看着我。“你去吧。”他说。"
+      ],
+      "english": [
+        "Team Leader Cao is eating.",
+        "“Her?” he says. “She can't even cook properly. How's she going to teach? I want a real teacher, not a child!”",
+        "“Dad, you've never seen me teach,” his daughter says.",
+        "“I don't need to. With no new teacher, only one of you two can go. Who's going?”",
+        "Jianguo looks at me. “You go,” he says."
+      ],
+      "choices": [
+        {
+          "english": "Say OK, you'll go.",
+          "answers": [
+            "好，我去。",
+            "好，那我去。",
+            "我去考试。"
+          ],
+          "to": "study"
+        },
+        {
+          "english": "Say that Jianguo is going.",
+          "answers": [
+            "让建国去吧。",
+            "建国去。",
+            "让建国去考试。"
+          ],
+          "to": "hego"
+        },
+        {
+          "english": "Ask Cao to come and see her teach just once.",
+          "answers": [
+            "您来看她教一次吧。",
+            "您来看一次吧。",
+            "您先来看看她怎么教孩子吧。"
+          ],
+          "to": "class"
+        }
+      ]
+    },
+    {
+      "id": "class",
+      "text": [
+        "第二天早上，曹队长的女儿把她爸爸拉来了。他站在学校外面，从窗户往里看。他女儿站在孩子们前面。",
+        "“老师，雪是从哪里来的？”一个孩子问。",
+        "“天上也有水。天气太冷，水就变成了雪，”她说，“来，我们一起画！”",
+        "曹队长在外面站了一个小时，帽子上都是雪。",
+        "“连我都不知道雪是从哪里来的，”他对我们说，“好吧，你们两个都去考吧。她来教。”",
+        "考试那天，天还很黑，我和建国就出发了。考试的地方很远，要走三个小时。路上都是雪。走了一半，建国没看见雪下面的石头，摔了一跤，腿受伤了，走不快了。",
+        "“你先走！”他说，“迟到了，他们就不让你进去了。后面有村里的人，他们要去卖菜，会帮我的。”"
+      ],
+      "english": [
+        "The next morning, Team Leader Cao's daughter drags her dad along. He stands outside the school, looking in through the window. His daughter is standing in front of the children.",
+        "“Teacher, where does snow come from?” a child asks.",
+        "“There's water in the sky too. When it gets too cold, the water turns into snow,” she says. “Come on, let's draw it together!”",
+        "Team Leader Cao stands outside for an hour. His hat is covered in snow.",
+        "“Even I didn't know where snow comes from,” he tells us. “All right, you can both take the exam. She'll teach.”",
+        "On the day of the exam, Jianguo and I set out while it's still dark. The place is far, a three-hour walk. The road is covered in snow. Halfway there, Jianguo doesn't see a stone under the snow. He falls and hurts his leg. He can't walk fast anymore.",
+        "“You go ahead!” he says. “If you're late, they won't let you in. There are people from the village behind us, on their way to sell vegetables. They'll help me.”"
+      ],
+      "choices": [
+        {
+          "english": "Say OK, you'll go ahead.",
+          "answers": [
+            "好，我先走。",
+            "那我先走了。",
+            "好，我先去考试。"
+          ],
+          "to": "alone"
+        },
+        {
+          "english": "Tell him you're going together.",
+          "answers": [
+            "我们一起走。",
+            "不，我们一起去。",
+            "我不走，我们要一起去。"
+          ],
+          "to": "together"
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "我一个人跑到了考试的地方，差点迟到。那天，我写答案的时候，一直在想建国的腿。",
+        "晚上我回到家，他坐在床上。他的腿太疼了，没能走到考试的地方，是村里的人把他送回来的。",
+        "“难不难？”他问，“你都告诉我，下次我就知道怎么考了。”",
+        "两个月后，大学的信来了：我考上了。我想留下来等他，他不同意。“我没能去考，你考上了，”他说，“你不去，今年就谁都去不了了。”",
+        "我去了。没想到，夏天又有了一次考试，建国也考上了，学校就在我上学的城市。这次，他早一天就出发了。"
+      ],
+      "english": [
+        "I run to the exam place alone, and I'm almost late. That day, all the time I'm writing my answers, I'm thinking about Jianguo's leg.",
+        "When I get home that evening, he's sitting on the bed. His leg hurt too much, and he never made it to the exam. The people from the village brought him home.",
+        "“Was it hard?” he asks. “Tell me everything. Then I'll know how to do it next time.”",
+        "Two months later, the letter from the university came: I'd passed. I wanted to stay and wait for him, but he wouldn't have it. “I couldn't take the exam, and you passed,” he said. “If you don't go, then nobody goes this year.”",
+        "I went. We never expected it, but in the summer there was another exam, and Jianguo passed too, at a university in the city where I was studying. This time, he set out a day early."
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "我拉着他，我们慢慢地走。到了那里，已经晚了一个小时。门口的人看见建国的腿受伤了，也看见我们身上都是雪。",
+        "“上午的考试，你们不能进去了，”他说，“下午的可以。”",
+        "所以我们只考了一半。两个月后，别人都收到了大学的信，我们没有。",
+        "“你后悔吗？”建国问我。",
+        "“有一点，”我说，“可是我不想一个人坐在那里，不知道你怎么样了。”",
+        "没想到，夏天又有了一次考试。这次我们早一天就出发了，晚上住在一个学生的亲戚家。",
+        "我们都考上了。走的那天，曹队长的女儿带着孩子们来送我们。"
+      ],
+      "english": [
+        "I hold on to him, and we walk slowly. When we get there, we're an hour late. The man at the door sees that Jianguo's leg is hurt, and that we're covered in snow.",
+        "“You can't go in for the morning exam,” he says. “But you can for the afternoon one.”",
+        "So we only took half the exam. Two months later, other people got letters from universities. We didn't.",
+        "“Do you regret it?” Jianguo asks me.",
+        "“A little,” I say. “But I didn't want to sit there alone, not knowing how you were.”",
+        "We never expected it, but in the summer there was another exam. This time we set out a day early, and slept at the home of a student's relatives.",
+        "We both passed. The day we left, Team Leader Cao's daughter came with the children to see us off."
+      ]
+    },
+    {
+      "id": "study",
+      "text": [
+        "曹队长同意了。考试以前，建国一个人教所有的孩子，让我在家里看书。晚上，他做饭，我继续看书。",
+        "一天晚上，我睡着以后又醒了。灯还开着。建国坐在桌子前面，在看他的历史书，还在纸上写着什么。",
+        "“你怎么还不睡？”我问。",
+        "“我就是看看。”他马上把书放下了。",
+        "我知道，他还是很想去考试。"
+      ],
+      "english": [
+        "Team Leader Cao agrees. Until the exam, Jianguo teaches all the children by himself so that I can study at home. In the evenings he cooks, and I go on studying.",
+        "One night, I wake up after I've gone to sleep. The light is still on. Jianguo is sitting at the table, reading his history book and writing something on paper.",
+        "“Why aren't you asleep yet?” I ask.",
+        "“I'm just having a look,” he says, and puts the book down at once.",
+        "I know he still wants to take the exam very much."
+      ],
+      "choices": [
+        {
+          "english": "Tell him he should go instead of you.",
+          "answers": [
+            "还是你去吧。",
+            "你去吧，我不去了。",
+            "你去考试吧，我留下。"
+          ],
+          "to": "hego"
+        },
+        {
+          "english": "Tell him to keep studying, and to go next time.",
+          "answers": [
+            "你继续看，下次你去。",
+            "继续学习，下次你也去考。",
+            "你也要学习，下次你去考试。"
+          ],
+          "to": "letter"
+        }
+      ]
+    },
+    {
+      "id": "hego",
+      "text": [
+        "“真的？”建国问，“你不会后悔吗？”",
+        "“我可能会后悔，”我说，“可是上大学是你的梦。”",
+        "曹队长也同意了，让建国去考试。",
+        "两个月后，大学的信来了，建国考上了！孩子们又唱又跳。我也很高兴，可是那天晚上，我怎么也睡不着。",
+        "建国也没有睡。“我要去很久，”他说，“你一个人在这里，怎么办？”"
+      ],
+      "english": [
+        "“Really?” asks Jianguo. “You won't regret it?”",
+        "“I might,” I say. “But going to university is your dream.”",
+        "Team Leader Cao agrees too, and lets Jianguo take the exam.",
+        "Two months later, the letter from the university comes. Jianguo has passed! The children sing and dance. I'm happy too, but that night I just can't sleep.",
+        "Jianguo isn't asleep either. “I'll be gone for a long time,” he says. “What will you do here on your own?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to take the exam next time.",
+          "answers": [
+            "下次我也要考。",
+            "下次考试，我也去。",
+            "下次我去考试。"
+          ],
+          "to": "mynext"
+        },
+        {
+          "english": "Tell him you want to stay here with the children.",
+          "answers": [
+            "我想留在这里教孩子们。",
+            "我想跟孩子们在一起。",
+            "我喜欢教孩子们，我想留下来。"
+          ],
+          "to": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "mynext",
+      "text": [
+        "“好，”建国说，“我帮你。”",
+        "他去了大学以后，经常给我写信。他从来不写“我想你”，写的都是考试可能会考的题。我每天晚上写答案，再给他寄回去。建国走了以后，曹队长的女儿每天来学校帮我。",
+        "没想到，夏天就又有考试了。我去找曹队长。“你走了，学校就没有老师了。”他说。",
+        "“有，”我说，“您的女儿。她每天都在帮我教孩子们。您去看看吧，她教得很好。”",
+        "他去看了，看了一个小时，最后同意了。",
+        "我考上了，以后能当医生了！大学就在建国上学的城市。他来车站接我的时候，手里还拿着我写的答案。“第三题，”他说，“你做错了。”"
+      ],
+      "english": [
+        "“Good,” says Jianguo. “I'll help you.”",
+        "After he goes to university, he writes to me often. He never writes “I miss you”. It's all questions that might be in the exam. Every night I write the answers and send them back to him. Now that Jianguo is gone, Team Leader Cao's daughter comes to the school every day to help me.",
+        "We never expected it, but there's another exam that very summer. I go to Team Leader Cao. “If you leave, the school won't have a teacher,” he says.",
+        "“Yes, it will,” I say. “Your daughter. She helps me teach the children every day. Go and see. She teaches very well.”",
+        "He went and watched for an hour, and in the end he agreed.",
+        "I passed. I was going to be a doctor! The university was in the city where Jianguo was studying. When he came to meet me at the station, he was still holding the answers I'd written. “Question three,” he said. “You got it wrong.”"
+      ]
+    },
+    {
+      "id": "teacher",
+      "text": [
+        "建国去了大学。他每个月都给我写信，夏天就回来看我。",
+        "后来，考试再也没有停过。我也想去考，可是每次都有几个学生也要考，我得先帮他们。",
+        "上完大学，建国可以留在城市工作，可是他回来了。“这里也需要历史老师。”他说。",
+        "我没有成为医生。可是我有一个学生成了医生，她就是曹队长的女儿。现在村里有了自己的医院，不用再走一天的路了。",
+        "有时候我会问自己，要是那时候去的是我呢？"
+      ],
+      "english": [
+        "Jianguo went to university. He wrote to me every month, and in the summer he came back to see me.",
+        "After that, the exam was never stopped again. I wanted to take it too, but every time a few of my students were taking it too, and I had to help them first.",
+        "When he finished university, Jianguo could have stayed and worked in the city, but he came back. “They need a history teacher here too,” he said.",
+        "I never became a doctor. But one of my students did: Team Leader Cao's daughter. Now the village has its own hospital, and nobody has to walk for a day anymore.",
+        "Sometimes I ask myself: what if I'd been the one to go?"
+      ]
+    },
+    {
+      "id": "letter",
+      "text": [
+        "两个月后，大学的信来了：我考上了，以后能当医生了！",
+        "建国把信读给孩子们听，读了一遍又一遍。然后他帮我准备行李，还放进去很多鸡蛋。",
+        "我在大学里，每天都担心他没有机会了。可是没想到，夏天又有了一次考试！我走了以后，曹队长的女儿每天帮建国教孩子们。曹队长看她教得很好，同意让她当老师，建国就能去考了。",
+        "他也考上了，学历史，不过是在另一个城市。我们坐火车见面，一年只能见两次。",
+        "上完大学，我们都回到了村里。村里终于有医生了。我的第一个病人是曹队长。他说他哪里都不舒服，其实他就是想来看看我们。"
+      ],
+      "english": [
+        "Two months later, the letter from the university comes. I've passed. I'm going to be a doctor!",
+        "Jianguo reads the letter out to the children, again and again. Then he helps me get my luggage ready, and puts in a lot of eggs too.",
+        "At university, I worry every day that he won't get another chance. But then, to our surprise, there's another exam in the summer! After I left, Team Leader Cao's daughter had helped Jianguo teach the children every day. Team Leader Cao saw that she taught very well and agreed to let her be the teacher, so Jianguo could take it.",
+        "He passed too, to study history, but in another city. We took the train to see each other, only twice a year.",
+        "After university, we both went back to the village. At last the village had a doctor. My first patient was Team Leader Cao. He said he felt unwell all over, but really he just wanted to come and see us."
+      ]
+    },
+    {
+      "id": "secret",
+      "text": [
+        "“好，”曹队长说，“建国同意吗？”",
+        "我还没有跟建国说。他也很想上大学，这我知道。可是我怕回家一商量，我就去不了了。"
+      ],
+      "english": [
+        "“Good,” says Team Leader Cao. “Does Jianguo agree?”",
+        "I haven't talked to Jianguo yet. He really wants to go to university too, I know that. But I'm afraid that if we go home and talk it over, I won't get to go."
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: Jianguo doesn't know yet.",
+          "answers": [
+            "他还不知道。",
+            "建国还不知道。",
+            "我还没告诉他。"
+          ],
+          "to": "honest"
+        },
+        {
+          "english": "Tell him yes, Jianguo agrees.",
+          "answers": [
+            "他同意。",
+            "同意，建国同意了。",
+            "对，他同意了。"
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "text": [
+        "“那不行，”曹队长说，“你先回家告诉他。明天再来找我。”",
+        "我回了家，把曹队长的话都告诉了建国。我也告诉他，我刚才说了我要去。",
+        "“你怎么不先问我？”他说。他有点难过，可是没有生气。“我也想去。不过，村里需要医生。你说吧，谁去？”"
+      ],
+      "english": [
+        "“Then no,” says Team Leader Cao. “Go home and tell him first. Come and see me again tomorrow.”",
+        "I go home and tell Jianguo everything Team Leader Cao said. I also tell him that I just said I was going.",
+        "“Why didn't you ask me first?” he says. He's a little sad, but he isn't angry. “I want to go too. But the village needs a doctor. You decide. Who's going?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you really want to go.",
+          "answers": [
+            "我真的很想去。",
+            "我真的想去。",
+            "我想去，我想当医生。"
+          ],
+          "to": "study"
+        },
+        {
+          "english": "Tell him that he should go, and you'll stay.",
+          "answers": [
+            "你去吧，我留下。",
+            "你去考试，我留下来。",
+            "还是你去吧。"
+          ],
+          "to": "hego"
+        },
+        {
+          "english": "Say you should look for a new teacher, so you can both go.",
+          "answers": [
+            "我们找个新老师吧。",
+            "我们去找一个新老师，两个人都去。",
+            "找个新老师，我们就能都去了。"
+          ],
+          "to": "who"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "晚上我回到家，建国很高兴，桌子上都是他的历史书。",
+        "“明天我就去找曹队长！”他说，“我们一起去考试，一起上大学！”"
+      ],
+      "english": [
+        "When I get home that evening, Jianguo is very happy. His history books are all over the table.",
+        "“Tomorrow I'm going to see Team Leader Cao!” he says. “We'll take the exam together, and go to university together!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: only one can go, and you said it was you.",
+          "answers": [
+            "只能去一个人，我说了我去。",
+            "对不起，只能去一个，我说我去。",
+            "只有一个人能去，我告诉曹队长我去。"
+          ],
+          "to": "confess"
+        },
+        {
+          "english": "Tell him that Cao chose you.",
+          "answers": [
+            "曹队长选了我。",
+            "只能去一个人，曹队长选了我。",
+            "曹队长让我去。"
+          ],
+          "to": "chosen"
+        }
+      ]
+    },
+    {
+      "id": "confess",
+      "text": [
+        "“你告诉他你去？”建国问，“他没问我的意见吗？”",
+        "“问了。我说你同意。”",
+        "建国走出去了。外面很冷，他过了很久才回来，头发上都是雪。",
+        "“你应该先问我的，”他说，“你问我，我会让你去的。”"
+      ],
+      "english": [
+        "“You told him you were going?” asks Jianguo. “Didn't he ask what I thought?”",
+        "“He did. I said you agreed.”",
+        "Jianguo walks out. It's cold outside, and it's a long time before he comes back, with snow all over his hair.",
+        "“You should have asked me first,” he says. “If you'd asked me, I'd have let you go.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you're sorry, but you really want to go.",
+          "answers": [
+            "对不起，可是我真的很想去。",
+            "对不起，我真的想去。",
+            "对不起，但是我很想去。"
+          ],
+          "to": "study"
+        },
+        {
+          "english": "Tell him you're sorry, and that he should go.",
+          "answers": [
+            "对不起，你去吧。",
+            "对不起，还是你去吧。",
+            "对不起，你去考试吧。"
+          ],
+          "to": "hego"
+        }
+      ]
+    },
+    {
+      "id": "chosen",
+      "text": [
+        "“他选了你？”建国把历史书一本一本地放回去，“他选得对。村里需要医生。”",
+        "从那天开始，他一个人教所有的孩子，让我在家看书。他对我越好，我越不敢说出真相。",
+        "两个月后，我考上了，去了很远的城市。没过多久，建国来了一封信：",
+        "“曹队长告诉我，他没有选你，是你自己选的。你想去，我不生气。我生气的是，你对我说谎，每天看着我帮你，什么都不说。你走了以后，曹队长的女儿每天帮我教孩子们，她教得很好。所以夏天的考试，我也能去了。我会选另一个城市的大学。”",
+        "我给他写了很多信。后来我成了医生，他成了历史老师。可是我们没有再住在一起。"
+      ],
+      "english": [
+        "“He chose you?” Jianguo puts his history books away one by one. “He chose right. The village needs a doctor.”",
+        "From that day on, he teaches all the children by himself so that I can study at home. The kinder he is to me, the less I dare to tell the truth.",
+        "Two months later, I passed, and went to a city far away. Not long after, a letter came from Jianguo:",
+        "“Team Leader Cao told me that he didn't choose you. You chose yourself. I'm not angry that you wanted to go. I'm angry that you lied to me, and watched me help you every day and said nothing. Since you left, Team Leader Cao's daughter has helped me teach the children every day, and she teaches very well. So I can take the exam this summer too. I'll choose a university in a different city.”",
+        "I wrote him many letters. In the end I became a doctor, and he became a history teacher. But we never lived together again."
+      ]
+    }
+  ]
+}

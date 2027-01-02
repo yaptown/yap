@@ -1,0 +1,405 @@
+{
+  "language": "hin",
+  "grams": 200,
+  "choice_grams": 200,
+  "title": "यह मेरी सीट है",
+  "title_english": "This Is My Seat",
+  "genre": "everyday",
+  "names": [
+    "वर्मा"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "ट्रेन"
+      ],
+      "english": "train"
+    },
+    {
+      "forms": [
+        "सीट"
+      ],
+      "english": "seat"
+    },
+    {
+      "forms": [
+        "टिकट"
+      ],
+      "english": "ticket"
+    },
+    {
+      "forms": [
+        "कोच"
+      ],
+      "english": "coach (of a train)"
+    },
+    {
+      "forms": [
+        "सामान"
+      ],
+      "english": "things, luggage"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "मैं ट्रेन में हूँ। मेरे टिकट पर कोच दो, सीट दो है।",
+        "यह कोच दो है, और सीट दो यहाँ है।",
+        "लेकिन मेरी सीट पर पहले से कोई है!"
+      ],
+      "english": [
+        "I'm on a train. My ticket says coach two, seat two.",
+        "This is coach two, and seat two is here.",
+        "But there's already somebody in my seat!"
+      ],
+      "choices": [
+        {
+          "english": "Say that this is your seat.",
+          "answers": [
+            "यह मेरी सीट है।",
+            "ये मेरी सीट है।",
+            "जी, यह मेरी सीट है।"
+          ],
+          "to": "mine"
+        },
+        {
+          "english": "Ask if this is that person's seat.",
+          "answers": [
+            "क्या यह आपकी सीट है?",
+            "यह आपकी सीट है?",
+            "ये आपकी सीट है?"
+          ],
+          "to": "his"
+        }
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "“आपकी सीट? नहीं, नहीं। मैं वर्मा हूँ, और यह मेरी सीट है।”",
+        "“लेकिन मेरे पास टिकट है।”",
+        "“टिकट तो मेरे पास भी है!”"
+      ],
+      "english": [
+        "“Your seat? No, no. I'm Varma, and this is my seat.”",
+        "“But I have a ticket.”",
+        "“Well, I have a ticket too!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him what's on his ticket.",
+          "answers": [
+            "आपके टिकट पर क्या है?",
+            "क्या है आपके टिकट पर?"
+          ],
+          "to": "reveal"
+        },
+        {
+          "english": "Say OK, it's his seat.",
+          "answers": [
+            "ठीक है, यह आपकी सीट है।",
+            "ठीक है, ये आपकी सीट है।",
+            "ठीक है, यह सीट आपकी है।"
+          ],
+          "to": "own"
+        }
+      ]
+    },
+    {
+      "id": "his",
+      "text": [
+        "“जी हाँ। मैं वर्मा हूँ, और यह मेरी सीट है। मेरे पास टिकट है।”",
+        "“लेकिन टिकट तो मेरे पास भी है!”"
+      ],
+      "english": [
+        "“Yes. I'm Varma, and this is my seat. I have a ticket.”",
+        "“But I have a ticket too!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him what's on his ticket.",
+          "answers": [
+            "आपके टिकट पर क्या है?",
+            "क्या है आपके टिकट पर?"
+          ],
+          "to": "reveal"
+        },
+        {
+          "english": "Say OK, it's his seat.",
+          "answers": [
+            "ठीक है, यह आपकी सीट है।",
+            "ठीक है, ये आपकी सीट है।",
+            "ठीक है, यह सीट आपकी है।"
+          ],
+          "to": "own"
+        }
+      ]
+    },
+    {
+      "id": "reveal",
+      "text": [
+        "“मेरे टिकट पर? कोच एक, सीट दो।”"
+      ],
+      "english": [
+        "“On my ticket? Coach one, seat two.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that this is coach two.",
+          "answers": [
+            "यह कोच दो है।",
+            "ये कोच दो है।",
+            "यह तो कोच दो है।"
+          ],
+          "to": "realize"
+        },
+        {
+          "english": "Say OK, it's his seat.",
+          "answers": [
+            "ठीक है, यह आपकी सीट है।",
+            "ठीक है, ये आपकी सीट है।",
+            "ठीक है, यह सीट आपकी है।"
+          ],
+          "to": "stand"
+        }
+      ]
+    },
+    {
+      "id": "stand",
+      "text": [
+        "“जी हाँ, मेरी सीट!”",
+        "लेकिन यह कोच दो है, और वर्मा जी की सीट कोच एक में है।",
+        "वह मेरी सीट पर हैं, और उन्हें यह नहीं पता है।",
+        "मेरे पास टिकट है, लेकिन सीट नहीं है।"
+      ],
+      "english": [
+        "“Yes, my seat!”",
+        "But this is coach two, and Mr Varma's seat is in coach one.",
+        "He's in my seat, and he doesn't know it.",
+        "I have a ticket, but I don't have a seat."
+      ]
+    },
+    {
+      "id": "own",
+      "text": [
+        "“जी, ठीक है। लेकिन आपकी सीट कहाँ है?”",
+        "“कोच दो, सीट दो।”",
+        "“कोच दो? मेरे टिकट पर तो कोच एक, सीट दो है!”",
+        "“यह कोच दो है, वर्मा जी।”",
+        "“अरे! तो यह आपकी सीट है! लेकिन मेरा सामान यहाँ है। अब मैं क्या करूँ?”"
+      ],
+      "english": [
+        "“All right. But where is your seat?”",
+        "“Coach two, seat two.”",
+        "“Coach two? But my ticket says coach one, seat two!”",
+        "“This is coach two, Mr Varma.”",
+        "“Oh! Then this is your seat! But all my things are here. What do I do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him he has to go to coach one.",
+          "answers": [
+            "आपको कोच एक में जाना है।",
+            "आपको वहाँ जाना है, कोच एक में।"
+          ],
+          "to": "send"
+        },
+        {
+          "english": "Suggest him here and you over there.",
+          "answers": [
+            "आप यहाँ, और मैं वहाँ।",
+            "ठीक है, आप यहाँ, और मैं वहाँ।",
+            "आप यहाँ, मैं वहाँ।"
+          ],
+          "to": "swap"
+        }
+      ]
+    },
+    {
+      "id": "realize",
+      "text": [
+        "“कोच दो? यह कोच एक नहीं है?”",
+        "“नहीं, वर्मा जी।”",
+        "“अरे! तो यह आपकी सीट है! लेकिन मेरा सामान यहाँ है। अब मैं क्या करूँ?”"
+      ],
+      "english": [
+        "“Coach two? This isn't coach one?”",
+        "“No, Mr Varma.”",
+        "“Oh! Then this is your seat! But all my things are here. What do I do now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him he has to go to coach one.",
+          "answers": [
+            "आपको कोच एक में जाना है।",
+            "आपको वहाँ जाना है, कोच एक में।"
+          ],
+          "to": "send"
+        },
+        {
+          "english": "Suggest him here and you over there.",
+          "answers": [
+            "आप यहाँ, और मैं वहाँ।",
+            "ठीक है, आप यहाँ, और मैं वहाँ।",
+            "आप यहाँ, मैं वहाँ।"
+          ],
+          "to": "swap"
+        }
+      ]
+    },
+    {
+      "id": "send",
+      "text": [
+        "“जी हाँ, ठीक है।”",
+        "अब वर्मा जी कोच एक में हैं, और मैं अपनी सीट पर हूँ।",
+        "लेकिन… अरे, वर्मा जी फिर यहाँ हैं!",
+        "“वहाँ मेरी सीट पर एक मैडम हैं!”"
+      ],
+      "english": [
+        "“Yes, all right.”",
+        "Now Mr Varma is in coach one, and I'm in my own seat.",
+        "But… Oh, Mr Varma is here again!",
+        "“There's a lady in my seat over there!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him what's on the lady's ticket.",
+          "answers": [
+            "मैडम के टिकट पर क्या है?",
+            "क्या है मैडम के टिकट पर?"
+          ],
+          "to": "people"
+        },
+        {
+          "english": "Suggest him here and you over there.",
+          "answers": [
+            "आप यहाँ, और मैं वहाँ।",
+            "ठीक है, आप यहाँ, और मैं वहाँ।",
+            "आप यहाँ, मैं वहाँ।"
+          ],
+          "to": "swaplady"
+        }
+      ]
+    },
+    {
+      "id": "people",
+      "text": [
+        "“अरे हाँ! मुझे वह देखना है!”",
+        "वर्मा जी फिर कोच एक में हैं… और अब वह वापस यहाँ हैं।",
+        "“मैडम के टिकट पर सीट एक है! सीट दो मेरी है! कैसे-कैसे लोग हैं इस ट्रेन में!”",
+        "“और आपका सामान अभी भी यहाँ है, वर्मा जी।”",
+        "“अरे हाँ!”"
+      ],
+      "english": [
+        "“Oh, right! I need to have a look at it!”",
+        "Mr Varma is in coach one again… And now he's back here.",
+        "“The lady's ticket says seat one! Seat two is mine! The people you get on this train!”",
+        "“And all your things are still here, Mr Varma.”",
+        "“Oh, right!”"
+      ]
+    },
+    {
+      "id": "swap",
+      "text": [
+        "“आप वहाँ? ठीक है!”",
+        "अब वर्मा जी मेरी सीट पर हैं, और मैं कोच एक में हूँ।",
+        "लेकिन यहाँ सीट दो पर एक मैडम हैं!",
+        "“मैडम, यह मेरी सीट है।”",
+        "“नहीं, नहीं। यह मेरी सीट है।”"
+      ],
+      "english": [
+        "“You, over there? All right!”",
+        "Now Mr Varma is in my seat, and I'm in coach one.",
+        "But here there's a lady in seat two!",
+        "“Ma'am, this is my seat.”",
+        "“No, no. This is my seat.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her what's on her ticket.",
+          "answers": [
+            "आपके टिकट पर क्या है?",
+            "मैडम, आपके टिकट पर क्या है?",
+            "क्या है आपके टिकट पर?"
+          ],
+          "to": "one"
+        },
+        {
+          "english": "Say OK, it's her seat.",
+          "answers": [
+            "ठीक है, यह आपकी सीट है।",
+            "ठीक है, ये आपकी सीट है।",
+            "ठीक है, यह सीट आपकी है।"
+          ],
+          "to": "none"
+        }
+      ]
+    },
+    {
+      "id": "swaplady",
+      "text": [
+        "“लेकिन वहाँ तो मैडम हैं!”",
+        "“मुझे पता है। मैं हूँ ना!”",
+        "अब वर्मा जी मेरी सीट पर हैं, और मैं कोच एक में हूँ।",
+        "मैडम अभी भी सीट दो पर हैं।",
+        "“मैडम, यह मेरी सीट है।”",
+        "“नहीं, नहीं। यह मेरी सीट है।”"
+      ],
+      "english": [
+        "“But the lady is there!”",
+        "“I know. Leave it to me!”",
+        "Now Mr Varma is in my seat, and I'm in coach one.",
+        "The lady is still in seat two.",
+        "“Ma'am, this is my seat.”",
+        "“No, no. This is my seat.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her what's on her ticket.",
+          "answers": [
+            "आपके टिकट पर क्या है?",
+            "मैडम, आपके टिकट पर क्या है?",
+            "क्या है आपके टिकट पर?"
+          ],
+          "to": "one"
+        },
+        {
+          "english": "Say OK, it's her seat.",
+          "answers": [
+            "ठीक है, यह आपकी सीट है।",
+            "ठीक है, ये आपकी सीट है।",
+            "ठीक है, यह सीट आपकी है।"
+          ],
+          "to": "none"
+        }
+      ]
+    },
+    {
+      "id": "one",
+      "text": [
+        "“मेरे टिकट पर सीट एक है। अरे! यह सीट दो है!”",
+        "अब मैडम सीट एक पर हैं, और मैं सीट दो पर।",
+        "वर्मा जी मेरी सीट पर हैं, और मैं वर्मा जी की सीट पर हूँ। सब ठीक है!"
+      ],
+      "english": [
+        "“My ticket says seat one. Oh! This is seat two!”",
+        "Now the lady is in seat one, and I'm in seat two.",
+        "Mr Varma is in my seat, and I'm in Mr Varma's seat. Everything's fine!"
+      ]
+    },
+    {
+      "id": "none",
+      "text": [
+        "“जी हाँ, मुझे पता है।”",
+        "तो वर्मा जी मेरी सीट पर हैं, और मैडम वर्मा जी की सीट पर।",
+        "और मैं? मेरे पास बस टिकट है।"
+      ],
+      "english": [
+        "“Yes, I know.”",
+        "So Mr Varma is in my seat, and the lady is in Mr Varma's seat.",
+        "And me? All I have is a ticket."
+      ]
+    }
+  ]
+}

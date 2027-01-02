@@ -1,0 +1,459 @@
+{
+  "language": "ita",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "Non ancora",
+  "title_english": "Not Yet",
+  "genre": "drama",
+  "names": [
+    "Sergio",
+    "Monteverde"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "taxi"
+      ],
+      "english": "taxi"
+    },
+    {
+      "forms": [
+        "lettere",
+        "lettera"
+      ],
+      "english": "letters"
+    },
+    {
+      "forms": [
+        "scende",
+        "scendere"
+      ],
+      "english": "gets out"
+    },
+    {
+      "forms": [
+        "scritto"
+      ],
+      "english": "written"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Il mio lavoro è guidare un taxi, la notte.",
+        "Stanotte, fuori città, c'è un uomo per strada, da solo. Vuole un taxi.",
+        "«A Monteverde, per favore» dice.",
+        "In macchina non parla. Ma quando siamo quasi a Monteverde, mi dice: «No, la prego! Non ancora! Possiamo andare in giro per un'ora? Ho i soldi».",
+        "Non vuole arrivare. Sembra che abbia paura."
+      ],
+      "english": [
+        "My job is driving a taxi, at night.",
+        "Tonight, outside the city, there's a man in the street, alone. He wants a taxi.",
+        "“To Monteverde, please,” he says.",
+        "In the car he doesn't talk. But when we're almost in Monteverde, he says to me, “No, please! Not yet! Can we drive around for an hour? I have the money.”",
+        "He doesn't want to arrive. He seems to be afraid."
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he doesn't want to arrive yet.",
+          "answers": [
+            "Perché non ancora?",
+            "Perché non vuole andare a Monteverde?",
+            "Perché non vuole andare lì?"
+          ],
+          "to": "perche"
+        },
+        {
+          "english": "Say all right, let's drive around.",
+          "answers": [
+            "Va bene, andiamo in giro.",
+            "D'accordo, andiamo in giro."
+          ],
+          "to": "giro"
+        }
+      ]
+    },
+    {
+      "id": "perche",
+      "text": [
+        "«Perché a Monteverde c'è mio figlio» dice. «Mi chiamo Sergio. Fino a stamattina ero in prigione. Dieci anni fa ho fatto una cosa molto stupida, per i soldi».",
+        "«E lui sa che lei è fuori?»",
+        "«No. Dieci anni fa era un bambino. Adesso è quasi un uomo, e vive con sua madre. Io gli ho scritto ogni lunedì, sempre. Ma lui non mi ha mai scritto. Forse mi odia, e non mi vuole vedere»."
+      ],
+      "english": [
+        "“Because my son is in Monteverde,” he says. “My name is Sergio. Until this morning I was in prison. Ten years ago I did something very stupid, for money.”",
+        "“And does he know that you're out?”",
+        "“No. Ten years ago he was a child. Now he's almost a man, and he lives with his mother. I wrote to him every Monday, always. But he never wrote to me. Maybe he hates me, and doesn't want to see me.”"
+      ],
+      "choices": [
+        {
+          "english": "Say: let's go to him now.",
+          "answers": [
+            "Andiamo da lui adesso.",
+            "Adesso andiamo da lui."
+          ],
+          "to": "porta"
+        },
+        {
+          "english": "Say that you can talk to his son first.",
+          "answers": [
+            "Prima posso parlare io con lui.",
+            "Posso parlare io con lui, prima.",
+            "Posso parlare io con lui."
+          ],
+          "to": "io"
+        },
+        {
+          "english": "Tell him that he can go tomorrow.",
+          "answers": [
+            "Può andare domani.",
+            "Può andare da lui domani."
+          ],
+          "to": "treno"
+        }
+      ]
+    },
+    {
+      "id": "giro",
+      "text": [
+        "Andiamo in giro per la città. Lui guarda fuori come un bambino.",
+        "«È tutto così diverso» dice. «Mi chiamo Sergio. Fino a stamattina ero in prigione. Dieci anni fa ho fatto una cosa molto stupida, per i soldi».",
+        "Dopo un'ora siamo di nuovo quasi a Monteverde. «Qui c'è mio figlio» mi dice Sergio.",
+        "«E lui sa che lei è fuori?»",
+        "«No. Dieci anni fa era un bambino. Adesso è quasi un uomo, e vive con sua madre. Io gli ho scritto ogni lunedì, sempre. Ma lui non mi ha mai scritto. Forse mi odia, e non mi vuole vedere»."
+      ],
+      "english": [
+        "We drive around the city. He looks out like a child.",
+        "“Everything's so different,” he says. “My name is Sergio. Until this morning I was in prison. Ten years ago I did something very stupid, for money.”",
+        "After an hour we're almost in Monteverde again. “My son is here,” Sergio tells me.",
+        "“And does he know that you're out?”",
+        "“No. Ten years ago he was a child. Now he's almost a man, and he lives with his mother. I wrote to him every Monday, always. But he never wrote to me. Maybe he hates me, and doesn't want to see me.”"
+      ],
+      "choices": [
+        {
+          "english": "Say: let's go to him now.",
+          "answers": [
+            "Andiamo da lui adesso.",
+            "Adesso andiamo da lui."
+          ],
+          "to": "porta"
+        },
+        {
+          "english": "Say that you can talk to his son first.",
+          "answers": [
+            "Prima posso parlare io con lui.",
+            "Posso parlare io con lui, prima.",
+            "Posso parlare io con lui."
+          ],
+          "to": "io"
+        },
+        {
+          "english": "Tell him that he can go tomorrow.",
+          "answers": [
+            "Può andare domani.",
+            "Può andare da lui domani."
+          ],
+          "to": "treno"
+        }
+      ]
+    },
+    {
+      "id": "porta",
+      "text": [
+        "Siamo davanti alla casa. È tardi, ma di sopra c'è ancora la luce.",
+        "Sergio guarda la porta, ma non scende dal taxi. «Da solo non ce la faccio» mi dice. «Vuole venire con me?»"
+      ],
+      "english": [
+        "We're in front of the house. It's late, but the light is still on upstairs.",
+        "Sergio looks at the door, but he doesn't get out of the taxi. “I can't do it alone,” he tells me. “Will you come with me?”"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, you'll go together.",
+          "answers": [
+            "Va bene, andiamo insieme.",
+            "Sì, andiamo insieme."
+          ],
+          "to": "insieme"
+        },
+        {
+          "english": "Say no, he has to go alone.",
+          "answers": [
+            "No, deve andare da solo.",
+            "Deve andare da solo."
+          ],
+          "to": "solo"
+        }
+      ]
+    },
+    {
+      "id": "solo",
+      "text": [
+        "Sergio scende e va alla porta. Io sono in macchina, ma vedo tutto.",
+        "Alla porta viene un ragazzo, grande come lui. È suo figlio. Ma dopo un minuto il ragazzo va dentro, e Sergio è di nuovo in taxi.",
+        "«Mi ha chiesto perché non gli ho mai scritto» dice Sergio. «Ma io gli ho scritto ogni lunedì! Lui non ha mai visto le mie lettere. Adesso è dentro, e vuole sapere la verità da sua madre».",
+        "Poi guarda di nuovo la porta. «Ma ho paura lo stesso. Forse è meglio andare via»."
+      ],
+      "english": [
+        "Sergio gets out and goes to the door. I'm in the car, but I can see everything.",
+        "A young man comes to the door, as big as him. It's his son. But after a minute the young man goes inside, and Sergio is in the taxi again.",
+        "“He asked me why I never wrote to him,” says Sergio. “But I wrote to him every Monday! He's never seen my letters. Now he's inside, and he wants to hear the truth from his mother.”",
+        "Then he looks at the door again. “But I'm scared anyway. Maybe it's better to leave.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he has to wait here.",
+          "answers": [
+            "Deve aspettare qui.",
+            "No, deve aspettare qui."
+          ],
+          "to": "aspetta"
+        },
+        {
+          "english": "Say all right, let's leave.",
+          "answers": [
+            "Va bene, andiamo via.",
+            "D'accordo, andiamo via."
+          ],
+          "to": "via"
+        }
+      ]
+    },
+    {
+      "id": "insieme",
+      "text": [
+        "Alla porta viene una donna. È la madre del ragazzo.",
+        "«Sergio?» dice. «Che ci fai qui?»",
+        "«Voglio vedere mio figlio. Gli ho scritto ogni lunedì, e lui non mi ha mai scritto. Perché?»",
+        "«Perché le tue lettere le ho io. Lui non sa niente. Era piccolo, stava male senza di te, e io non volevo farlo piangere ancora».",
+        "Sergio non sa che cosa dire. Mi guarda."
+      ],
+      "english": [
+        "A woman comes to the door. It's the boy's mother.",
+        "“Sergio?” she says. “What are you doing here?”",
+        "“I want to see my son. I wrote to him every Monday, and he never wrote to me. Why?”",
+        "“Because I have your letters. He doesn't know anything. He was little, he was suffering without you, and I didn't want to make him cry again.”",
+        "Sergio doesn't know what to say. He looks at me."
+      ],
+      "choices": [
+        {
+          "english": "Tell the woman that her son has to read the letters.",
+          "answers": [
+            "Il ragazzo deve leggere le lettere.",
+            "Lui deve leggere le lettere.",
+            "Adesso deve leggere le lettere."
+          ],
+          "to": "leggere"
+        },
+        {
+          "english": "Tell Sergio: let's leave.",
+          "answers": [
+            "Andiamo via.",
+            "Sergio, andiamo via."
+          ],
+          "to": "via"
+        }
+      ]
+    },
+    {
+      "id": "io",
+      "text": [
+        "«Va bene» dice Sergio alla fine. «Ma io sto qui in macchina. Ho ancora paura».",
+        "E così andiamo da suo figlio, e alla porta vado io. È tardi, ma di sopra c'è ancora la luce.",
+        "Alla porta viene un ragazzo, quasi un uomo.",
+        "«Tuo padre si chiama Sergio?»",
+        "«Sì. Ma è in prigione».",
+        "«Non più. È qui, nel mio taxi, e ti vuole vedere».",
+        "Il ragazzo guarda la macchina. «Non mi ha mai scritto» dice. «Perché è qui adesso?»"
+      ],
+      "english": [
+        "“All right,” says Sergio in the end. “But I'm staying here in the car. I'm still scared.”",
+        "And so we go to his son's, and I'm the one who goes to the door. It's late, but the light is still on upstairs.",
+        "A boy comes to the door, almost a man.",
+        "“Is your father's name Sergio?”",
+        "“Yes. But he's in prison.”",
+        "“Not any more. He's here, in my taxi, and he wants to see you.”",
+        "The boy looks at the car. “He never wrote to me,” he says. “Why is he here now?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it isn't true: his father always wrote to him.",
+          "answers": [
+            "Non è vero, ti ha sempre scritto.",
+            "Non è vero. Ti ha scritto sempre.",
+            "Non è vero, ha sempre scritto."
+          ],
+          "to": "aspettadue"
+        },
+        {
+          "english": "Tell him that his father is afraid.",
+          "answers": [
+            "Tuo padre ha paura.",
+            "Ha paura."
+          ],
+          "to": "paura"
+        }
+      ]
+    },
+    {
+      "id": "treno",
+      "text": [
+        "«No» dice Sergio. «Non ce la faccio, né oggi né domani. Voglio prendere il treno e andare a vivere da mio fratello».",
+        "E così andiamo a prendere il treno.",
+        "In macchina, Sergio mi dice: «Voglio scrivere a mio figlio ancora una volta. Può andare lei da lui domani, con la lettera?»"
+      ],
+      "english": [
+        "“No,” says Sergio. “I can't do it, not today and not tomorrow. I want to take the train and go and live at my brother's.”",
+        "And so we go to catch the train.",
+        "In the car, Sergio says to me, “I want to write to my son one more time. Can you go to him tomorrow, with the letter?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, you'll go to his son.",
+          "answers": [
+            "Sì, vado io da lui.",
+            "Va bene, vado io.",
+            "Sì, domani vado da lui."
+          ],
+          "to": "lettera"
+        },
+        {
+          "english": "Say no, but you can talk to him now.",
+          "answers": [
+            "No, ma posso parlare io con lui adesso.",
+            "No, adesso posso parlare io con lui.",
+            "No, posso parlare con lui adesso."
+          ],
+          "to": "io"
+        }
+      ]
+    },
+    {
+      "id": "aspetta",
+      "text": [
+        "Io e Sergio siamo in taxi, davanti alla casa. Dentro, il ragazzo sta parlando con sua madre. Vuole sapere dove sono le lettere.",
+        "Dopo un'ora viene da noi. Ha un sacco di lettere tra le mani.",
+        "«Le aveva la mamma» dice a Sergio. «Ho letto la prima. C'è scritto: “Un giorno andiamo a mangiare fuori, io e te”».",
+        "«Certo» dice Sergio. «Vuoi andare adesso?»",
+        "«Adesso? Ma è molto tardi!»",
+        "Ma io conosco un posto. E così andiamo a mangiare tutti e tre."
+      ],
+      "english": [
+        "Sergio and I are in the taxi, in front of the house. Inside, the boy is talking to his mother. He wants to know where the letters are.",
+        "After an hour he comes to us. He has loads of letters in his hands.",
+        "“Mum had them,” he says to Sergio. “I've read the first one. It says, ‘One day we'll go out to eat, you and me.’”",
+        "“Of course,” says Sergio. “Do you want to go now?”",
+        "“Now? But it's very late!”",
+        "But I know a place. And so the three of us go and eat."
+      ]
+    },
+    {
+      "id": "aspettadue",
+      "text": [
+        "«Ha scritto a me? Ma io non ho mai visto una lettera!» dice il ragazzo, e va subito dentro a parlare con sua madre.",
+        "Sergio e io stiamo in macchina ad aspettare.",
+        "Dopo un'ora il ragazzo viene da noi. Ha un sacco di lettere tra le mani.",
+        "«Papà!» dice. «Le aveva la mamma. Le voglio leggere tutte, qui con te».",
+        "Poi il ragazzo mi guarda. «Possiamo andare in giro per un'ora?»",
+        "E così andiamo in giro per la città. Il ragazzo ha molte cose da chiedere, e Sergio non ha più paura.",
+        "Dopo un'ora siamo di nuovo a Monteverde. Ma il ragazzo vuole stare ancora con suo padre.",
+        "«Non ancora» mi dice."
+      ],
+      "english": [
+        "“He wrote to me? But I've never seen a letter!” says the boy, and he goes straight inside to talk to his mother.",
+        "Sergio and I stay in the car and wait.",
+        "After an hour the boy comes to us. He has loads of letters in his hands.",
+        "“Dad!” he says. “Mum had them. I want to read them all, here with you.”",
+        "Then the boy looks at me. “Can we drive around for an hour?”",
+        "And so we drive around the city. The boy has many things to ask, and Sergio isn't scared any more.",
+        "After an hour we're in Monteverde again. But the boy wants to be with his father a bit longer.",
+        "“Not yet,” he says to me."
+      ]
+    },
+    {
+      "id": "leggere",
+      "text": [
+        "La donna guarda Sergio, e poi me. «Sì» dice alla fine. «È grande, adesso».",
+        "Va di sopra, e dopo un minuto è di nuovo da noi con il ragazzo. Lui ha le lettere tra le mani.",
+        "«Ti ha scritto ogni lunedì» gli dice sua madre, «e io non ti ho detto niente. Mi dispiace».",
+        "Il ragazzo guarda suo padre. «Vieni dentro, papà» dice. «Voglio leggere le lettere con te».",
+        "Sergio vuole pagare il taxi, ma io non voglio i suoi soldi. Lo vedo entrare in casa con suo figlio, e poi vado via."
+      ],
+      "english": [
+        "The woman looks at Sergio, and then at me. “Yes,” she says in the end. “He's grown up now.”",
+        "She goes upstairs, and after a minute she's back with us, with the boy. He has the letters in his hands.",
+        "“He wrote to you every Monday,” his mother tells him, “and I didn't tell you anything. I'm sorry.”",
+        "The boy looks at his father. “Come inside, Dad,” he says. “I want to read the letters with you.”",
+        "Sergio wants to pay for the taxi, but I don't want his money. I see him go into the house with his son, and then I leave."
+      ]
+    },
+    {
+      "id": "paura",
+      "text": [
+        "«Paura? Di me?»",
+        "«Sì. Non vuole neanche scendere dal taxi».",
+        "Il ragazzo va al taxi ed entra. Io sto fuori, al freddo. Dopo un'ora loro due sono ancora lì a parlare.",
+        "Alla fine il ragazzo scende. «Mi ha scritto ogni lunedì» mi dice, «ma io non ho mai visto le sue lettere. Devo parlare con mia madre».",
+        "Poi guarda suo padre. «Ci vediamo lunedì, papà?»",
+        "«Ogni lunedì» dice Sergio."
+      ],
+      "english": [
+        "“Afraid? Of me?”",
+        "“Yes. He doesn't even want to get out of the taxi.”",
+        "The boy goes to the taxi and gets in. I stay outside, in the cold. An hour later the two of them are still there talking.",
+        "In the end the boy gets out. “He wrote to me every Monday,” he tells me, “but I've never seen his letters. I have to talk to my mother.”",
+        "Then he looks at his father. “See you on Monday, Dad?”",
+        "“Every Monday,” says Sergio."
+      ]
+    },
+    {
+      "id": "lettera",
+      "text": [
+        "Prima di prendere il treno, Sergio ha scritto due parole per suo figlio. Poi mi ha detto dov'è la casa.",
+        "Il giorno dopo, alla porta, c'è un ragazzo.",
+        "«Ho una lettera di tuo padre».",
+        "«Di mio padre? Ma è in prigione, e non mi ha mai scritto!»",
+        "«È fuori da ieri. E ti ha scritto ogni lunedì».",
+        "Il ragazzo vuole leggere subito la lettera. Poi va dentro a parlare con sua madre, e dopo un'ora è di nuovo alla porta, con un sacco di lettere tra le mani.",
+        "«Le aveva la mamma» dice. «Dov'è mio padre adesso?»",
+        "«A casa di suo fratello».",
+        "«Da mio zio! Allora devo prendere il treno!»",
+        "«Il treno non serve. Io ho il taxi»."
+      ],
+      "english": [
+        "Before taking the train, Sergio wrote a few words for his son. Then he told me where the house is.",
+        "The next day, there's a boy at the door.",
+        "“I have a letter from your father.”",
+        "“From my father? But he's in prison, and he's never written to me!”",
+        "“He's been out since yesterday. And he wrote to you every Monday.”",
+        "The boy wants to read the letter straight away. Then he goes inside to talk to his mother, and after an hour he's at the door again, with loads of letters in his hands.",
+        "“Mum had them,” he says. “Where's my father now?”",
+        "“At his brother's house.”",
+        "“At my uncle's! Then I have to take the train!”",
+        "“You don't need the train. I have the taxi.”"
+      ]
+    },
+    {
+      "id": "via",
+      "text": [
+        "«Voglio prendere il treno» mi dice Sergio in macchina.",
+        "«E dove vuole andare?»",
+        "«Non lo so. Via».",
+        "Il giorno dopo sono di nuovo a Monteverde. Per strada c'è un ragazzo, e ha un sacco di lettere tra le mani.",
+        "«La mamma mi ha detto tutto» mi dice. «Ieri mio padre è venuto qui in taxi. Era il suo? Io volevo leggere le lettere con lui. Dov'è adesso?»",
+        "«Non lo so. Ha preso il treno».",
+        "Il ragazzo guarda le lettere. «Voglio scrivere io a lui, adesso» dice. «Ma non so dove»."
+      ],
+      "english": [
+        "“I want to take the train,” Sergio says to me in the car.",
+        "“And where do you want to go?”",
+        "“I don't know. Away.”",
+        "The next day I'm in Monteverde again. There's a boy in the street, and he has loads of letters in his hands.",
+        "“Mum told me everything,” he says to me. “Yesterday my father came here in a taxi. Was it yours? I wanted to read the letters with him. Where is he now?”",
+        "“I don't know. He took the train.”",
+        "The boy looks at the letters. “I want to write to him now,” he says. “But I don't know where.”"
+      ]
+    }
+  ]
+}

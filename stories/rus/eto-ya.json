@@ -1,0 +1,359 @@
+{
+  "language": "rus",
+  "grams": 250,
+  "choice_grams": 250,
+  "title": "Это я?",
+  "title_english": "Is That Me?",
+  "genre": "family",
+  "names": [
+    "Варя"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "рисунок",
+        "рисунке"
+      ],
+      "english": "drawing"
+    },
+    {
+      "forms": [
+        "нос",
+        "носа"
+      ],
+      "english": "nose"
+    },
+    {
+      "forms": [
+        "нравится"
+      ],
+      "english": "like (it pleases)"
+    },
+    {
+      "forms": [
+        "собака",
+        "собаки"
+      ],
+      "english": "dog"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Это Варя. Мы с ней дома. Сегодня у неё для меня рисунок.",
+        "— Вот! Это тебе. Ты знаешь, кто это?",
+        "На рисунке кто-то… и у него очень, очень много носа."
+      ],
+      "english": [
+        "This is Varya. She and I are at home. Today she has a drawing for me.",
+        "“Here! This is for you. Do you know who it is?”",
+        "In the drawing there's somebody… with a whole lot of nose."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it's a dog.",
+          "answers": [
+            "Это собака.",
+            "Я думаю, это собака.",
+            "Я знаю, это собака!"
+          ],
+          "to": "dog"
+        },
+        {
+          "english": "Tell her that you don't know.",
+          "answers": [
+            "Не знаю.",
+            "Я не знаю.",
+            "Нет, не знаю.",
+            "Не знаю, кто это."
+          ],
+          "to": "who"
+        }
+      ]
+    },
+    {
+      "id": "dog",
+      "text": [
+        "— Нет, это не собака! Это ты!",
+        "— Это я?!",
+        "— Да! Вот ты, а вот нос.",
+        "— Это нос? Он больше меня!",
+        "— Да. Тебе нравится?"
+      ],
+      "english": [
+        "“No, it isn't a dog! It's you!”",
+        "“That's me?!”",
+        "“Yes! Here's you, and here's the nose.”",
+        "“Is that a nose? It's bigger than me!”",
+        "“Yes. Do you like it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you like it very much.",
+          "answers": [
+            "Мне очень нравится!",
+            "Очень нравится!",
+            "Да, мне очень нравится!"
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Tell her that you don't like the nose.",
+          "answers": [
+            "Мне не нравится нос.",
+            "Нос мне не нравится.",
+            "Мне нос не нравится."
+          ],
+          "to": "nose"
+        },
+        {
+          "english": "Ask her where she is in the drawing.",
+          "answers": [
+            "А ты где?",
+            "Где ты?",
+            "А где ты?",
+            "А где ты на рисунке?",
+            "Где ты на рисунке?"
+          ],
+          "to": "where"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "— Как это «не знаю»? Это ты!",
+        "— Это я?!",
+        "— Да! Вот ты, а вот нос.",
+        "— Это нос? Он больше меня!",
+        "— Да. Тебе нравится?"
+      ],
+      "english": [
+        "“What do you mean, ‘I don't know’? It's you!”",
+        "“That's me?!”",
+        "“Yes! Here's you, and here's the nose.”",
+        "“Is that a nose? It's bigger than me!”",
+        "“Yes. Do you like it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you like it very much.",
+          "answers": [
+            "Мне очень нравится!",
+            "Очень нравится!",
+            "Да, мне очень нравится!"
+          ],
+          "to": "like"
+        },
+        {
+          "english": "Tell her that you don't like the nose.",
+          "answers": [
+            "Мне не нравится нос.",
+            "Нос мне не нравится.",
+            "Мне нос не нравится."
+          ],
+          "to": "nose"
+        },
+        {
+          "english": "Ask her where she is in the drawing.",
+          "answers": [
+            "А ты где?",
+            "Где ты?",
+            "А где ты?",
+            "А где ты на рисунке?",
+            "Где ты на рисунке?"
+          ],
+          "to": "where"
+        }
+      ]
+    },
+    {
+      "id": "like",
+      "text": [
+        "— А нос? Нос тебе тоже нравится?"
+      ],
+      "english": [
+        "“And the nose? Do you like the nose too?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you like the nose too.",
+          "answers": [
+            "Да, нос мне тоже нравится.",
+            "Да, и нос тоже.",
+            "Да, нос тоже нравится.",
+            "Да, и нос нравится."
+          ],
+          "to": "more"
+        },
+        {
+          "english": "Tell her no, you don't like the nose.",
+          "answers": [
+            "Нет, нос мне не нравится.",
+            "Нет, нос не нравится.",
+            "Нет, мне не нравится нос."
+          ],
+          "to": "nose"
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "text": [
+        "— Тогда вот ещё рисунок! И ещё! И это всё тоже ты!",
+        "Теперь у нас дома я и здесь, и там. И нос тоже — и здесь, и там.",
+        "— Я люблю тебя!",
+        "— И я тебя, Варя."
+      ],
+      "english": [
+        "“Then here's another drawing! And another! And they're all you too!”",
+        "Now in our home I'm here and there. And the nose is here and there too.",
+        "“I love you!”",
+        "“I love you too, Varya.”"
+      ]
+    },
+    {
+      "id": "nose",
+      "text": [
+        "— Почему?",
+        "— Потому что его очень много!",
+        "— Ну, сейчас… Вот!",
+        "Теперь на рисунке нет носа.",
+        "— А так тебе нравится?"
+      ],
+      "english": [
+        "“Why?”",
+        "“Because there's so much of it!”",
+        "“OK, just a moment… There!”",
+        "Now there's no nose in the drawing.",
+        "“And do you like it this way?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, it's better now.",
+          "answers": [
+            "Да, так лучше.",
+            "Да, теперь лучше.",
+            "Так лучше."
+          ],
+          "to": "nonose"
+        },
+        {
+          "english": "Tell her no, you want a nose.",
+          "answers": [
+            "Нет, я хочу нос.",
+            "Нет, я хочу нос!",
+            "Я хочу нос!"
+          ],
+          "to": "noses"
+        }
+      ]
+    },
+    {
+      "id": "nonose",
+      "text": [
+        "А вот и мама.",
+        "— Мама, вот рисунок! Ты знаешь, кто это?",
+        "— Нет. А где нос?",
+        "Варя:",
+        "— Носа не надо, мама. Так лучше!",
+        "А это я! Только носа у меня больше нет."
+      ],
+      "english": [
+        "And here's Mum.",
+        "“Mum, here's a drawing! Do you know who it is?”",
+        "“No. Where's the nose?”",
+        "Varya:",
+        "“No need for a nose, Mum. It's better this way!”",
+        "But it's me! I just don't have a nose anymore."
+      ]
+    },
+    {
+      "id": "noses",
+      "text": [
+        "— Нос? Вот нос. И вот ещё нос. И ещё!",
+        "— Зачем ещё?",
+        "— Чтобы у тебя всегда был нос!",
+        "Теперь на рисунке нос, нос и ещё нос. А где я?"
+      ],
+      "english": [
+        "“A nose? Here's a nose. And here's another nose. And another!”",
+        "“Why more?”",
+        "“So that you always have a nose!”",
+        "Now in the drawing there's a nose, a nose and another nose. And where am I?"
+      ]
+    },
+    {
+      "id": "where",
+      "text": [
+        "— Я? Меня там нет.",
+        "— А я хочу, чтобы мы были вместе.",
+        "— Сейчас… Вот! Это ты, а это я.",
+        "Теперь мы на рисунке вместе.",
+        "— А ещё кто?"
+      ],
+      "english": [
+        "“Me? I'm not there.”",
+        "“But I want us to be together.”",
+        "“Just a moment… There! This is you, and this is me.”",
+        "Now we're in the drawing together.",
+        "“And who else?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that Mum should be there too.",
+          "answers": [
+            "И мама.",
+            "Ещё мама.",
+            "Мама!"
+          ],
+          "to": "mum"
+        },
+        {
+          "english": "Tell her that a dog should be there too.",
+          "answers": [
+            "И собака.",
+            "Ещё собака.",
+            "Собака!"
+          ],
+          "to": "adog"
+        }
+      ]
+    },
+    {
+      "id": "mum",
+      "text": [
+        "— Вот мама!",
+        "И вот мама уже дома, и рисунок теперь у неё.",
+        "— Мама, вот это — ты!",
+        "— Я? А почему нос больше меня?",
+        "— Не знаю. Тебе нравится?",
+        "Теперь не только у меня много носа!"
+      ],
+      "english": [
+        "“Here's Mum!”",
+        "And now Mum is home, and she has the drawing.",
+        "“Mum, this here is you!”",
+        "“Me? But why is the nose bigger than me?”",
+        "“I don't know. Do you like it?”",
+        "Now I'm not the only one with a lot of nose!"
+      ]
+    },
+    {
+      "id": "adog",
+      "text": [
+        "— Собака? Но у нас нет собаки!",
+        "— Дома нет. А на рисунке можно!",
+        "— Да! Вот собака!",
+        "Теперь на рисунке я, Варя и собака. И у собаки тоже очень много носа!"
+      ],
+      "english": [
+        "“A dog? But we don't have a dog!”",
+        "“Not at home. But in the drawing we can!”",
+        "“Yes! Here's the dog!”",
+        "Now the drawing has me, Varya and the dog. And the dog has a whole lot of nose too!"
+      ]
+    }
+  ]
+}

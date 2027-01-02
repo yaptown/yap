@@ -1,0 +1,609 @@
+{
+  "language": "jpn",
+  "grams": 1250,
+  "choice_grams": 1000,
+  "title": "明日の僕",
+  "title_english": "Tomorrow's Me",
+  "genre": "science fiction",
+  "names": [
+    "悠真"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "フランス",
+        "フランス語"
+      ],
+      "english": "France (フランス語: French)"
+    },
+    {
+      "forms": [
+        "指輪"
+      ],
+      "english": "ring"
+    },
+    {
+      "forms": [
+        "一年",
+        "一年後"
+      ],
+      "english": "one year (一年後: a year from now)"
+    },
+    {
+      "forms": [
+        "切る",
+        "切れた"
+      ],
+      "english": "to hang up (電話が切れた: the call ended)"
+    },
+    {
+      "forms": [
+        "行かないで"
+      ],
+      "english": "don't go"
+    },
+    {
+      "forms": [
+        "待ってる"
+      ],
+      "english": "to be waiting"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "家に帰ると、すぐに電話が来た。",
+        "「僕だ。明日の悠真だ」",
+        "「何の冗談ですか？」",
+        "「冗談じゃないよ。今夜、彼女に『結婚しよう』と言うんだろう？　指輪もあるんだろう？」",
+        "本当だ。でも、それはまだ誰も知らないことだ。それに、この人は僕と同じように話す。本当に明日の僕なのか？",
+        "「今夜、それを言ってはいけない」と、明日の僕は言った。"
+      ],
+      "english": [
+        "As soon as I get home, the phone rings.",
+        "“It's me. Tomorrow's Yuma.”",
+        "“What kind of joke is this?”",
+        "“It's no joke. Tonight you're going to say ‘Let's get married’ to your girlfriend, right? And you've got a ring, right?”",
+        "It's true. But nobody knows about that yet. And this person talks just like me. Is he really tomorrow's me?",
+        "“You mustn't say it tonight,” said tomorrow's me."
+      ],
+      "choices": [
+        {
+          "english": "Ask him why you mustn't say it.",
+          "answers": [
+            "どうして言ってはいけないの？",
+            "どうして？"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Hang up: you're going to say it anyway.",
+          "answers": [
+            "電話を切る。",
+            "電話を切る。僕は今夜言うつもりだ。"
+          ],
+          "to": "propose"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "「僕は昨日、彼女に言ったんだ。『結婚しよう。この町に家を買うよ』って。でも、彼女は『できない』と言った」",
+        "「どうして？」",
+        "「もうすぐ、仕事でフランスに行くからだ。僕は『行かないで』と言ってしまった。『もう帰る』と彼女は言った。今日は、もう僕と話をしてくれない」",
+        "彼女は毎日フランス語を勉強している。でも、それが仕事のためだとは思わなかった。",
+        "「だから、今夜は何も言ってはいけない。結婚のことも、フランスのことも。その話をすると、また同じことになるよ」と明日の僕は言った。そして、電話が切れた。"
+      ],
+      "english": [
+        "“I said it to her yesterday. ‘Let's get married. I'll buy a house in this town.’ But she said, ‘I can't.’”",
+        "“Why?”",
+        "“Because she's going to France for work soon. I went and said, ‘Don't go.’ ‘I'm going home,’ she said. Today she won't talk to me anymore.”",
+        "She studies French every day. But I never thought it was for work.",
+        "“So you mustn't say anything tonight. Not about marriage, and not about France. If you talk about it, the same thing will happen again,” said tomorrow's me. And the call ended."
+      ],
+      "choices": [
+        {
+          "english": "Ask her about France tonight.",
+          "answers": [
+            "彼女に「フランスに行くの？」と言う。",
+            "今夜、「フランスに行くの？」と言う。"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Do nothing tonight.",
+          "answers": [
+            "今夜は何もしない。",
+            "僕は今夜、何もしない。"
+          ],
+          "to": "quiet"
+        }
+      ]
+    },
+    {
+      "id": "propose",
+      "text": [
+        "僕は電話を切る。そこに彼女が来た。僕は彼女に指輪を見せる。",
+        "「結婚しよう。この町に家を買うよ」",
+        "彼女はずっと指輪を見ている。",
+        "「できない」と彼女は言った。「もうすぐ、仕事でフランスに行くの。一年、フランスに住むことになった」",
+        "「この仕事がしたい。でも、悠真のことが大好きだから……。ねえ、どうすればいい？」"
+      ],
+      "english": [
+        "I hang up. Then my girlfriend comes over. I show her the ring.",
+        "“Let's get married. I'll buy a house in this town.”",
+        "She looks at the ring for a long time.",
+        "“I can't,” she said. “I'm going to France for work soon. I'm going to live in France for a year.”",
+        "“I want to do this job. But I love you so much, Yuma... Tell me, what should I do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll go to France with her.",
+          "answers": [
+            "僕も一緒にフランスに行くよ。",
+            "一緒にフランスに行くよ。"
+          ],
+          "to": "go"
+        },
+        {
+          "english": "Tell her you'll wait for her to come back.",
+          "answers": [
+            "帰って来るのを待ってるよ。",
+            "僕は帰って来るのを待ってるよ。"
+          ],
+          "to": "wait"
+        },
+        {
+          "english": "Ask her not to go.",
+          "answers": [
+            "行かないで。",
+            "フランスに行かないで。"
+          ],
+          "to": "dont"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "彼女が来ると、僕はすぐに言った。「フランスに行くの？」",
+        "「どうして知っているの？」と彼女は言った。"
+      ],
+      "english": [
+        "When my girlfriend comes over, I say right away, “Are you going to France?”",
+        "“How do you know?” she said."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that tomorrow's you told you.",
+          "answers": [
+            "明日の僕が言ったんだ。",
+            "明日の僕が言った。"
+          ],
+          "to": "tell_a"
+        },
+        {
+          "english": "Tell her it's because she studies French every day.",
+          "answers": [
+            "毎日フランス語を勉強しているから。",
+            "毎日フランス語を勉強しているからだよ。"
+          ],
+          "to": "tell_b"
+        }
+      ]
+    },
+    {
+      "id": "tell_a",
+      "text": [
+        "「明日の悠真？　それは何の冗談？」と彼女は言った。「でも、フランスに行くのは本当だよ。もうすぐ、仕事で行くの。一年、フランスに住むことになった」",
+        "「とてもいい仕事だよ。でも、フランスに悠真はいないでしょう？　どうすればいいのかな……」"
+      ],
+      "english": [
+        "“Tomorrow's Yuma? What kind of joke is that?” she said. “But it's true that I'm going to France. I'm going soon, for work. I'm going to live in France for a year.”",
+        "“It's a really good job. But you won't be in France, will you, Yuma? I wonder what I should do...”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll go to France with her.",
+          "answers": [
+            "僕も一緒にフランスに行くよ。",
+            "一緒にフランスに行くよ。"
+          ],
+          "to": "go"
+        },
+        {
+          "english": "Tell her you'll wait for her to come back.",
+          "answers": [
+            "帰って来るのを待ってるよ。",
+            "僕は帰って来るのを待ってるよ。"
+          ],
+          "to": "wait"
+        },
+        {
+          "english": "Ask her not to go.",
+          "answers": [
+            "行かないで。",
+            "フランスに行かないで。"
+          ],
+          "to": "dont"
+        }
+      ]
+    },
+    {
+      "id": "tell_b",
+      "text": [
+        "「そうだよ。フランス語は、仕事のためなの」と彼女は言った。「もうすぐフランスに行って、一年、フランスに住むことになった」",
+        "「この仕事のために、毎日勉強しているんだよ。でも、悠真のことが大好きだから、どうすればいいのか、わからない」"
+      ],
+      "english": [
+        "“Yes. The French is for work,” she said. “I'm going to France soon, and I'm going to live there for a year.”",
+        "“I study every day for this job. But I love you so much, Yuma, that I don't know what to do.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll go to France with her.",
+          "answers": [
+            "僕も一緒にフランスに行くよ。",
+            "一緒にフランスに行くよ。"
+          ],
+          "to": "go"
+        },
+        {
+          "english": "Tell her you'll wait for her to come back.",
+          "answers": [
+            "帰って来るのを待ってるよ。",
+            "僕は帰って来るのを待ってるよ。"
+          ],
+          "to": "wait"
+        },
+        {
+          "english": "Ask her not to go.",
+          "answers": [
+            "行かないで。",
+            "フランスに行かないで。"
+          ],
+          "to": "dont"
+        }
+      ]
+    },
+    {
+      "id": "quiet",
+      "text": [
+        "彼女が来た。僕達は一緒に料理を作る。いつもの彼女は、よく話をする。でも、今夜はあまり話をしない。",
+        "「悠真、私の仕事の話なんだけど……」と彼女は言った。"
+      ],
+      "english": [
+        "My girlfriend comes over. We cook together. She usually talks a lot. But tonight she isn't saying much.",
+        "“Yuma, there's something about my job...” she said."
+      ],
+      "choices": [
+        {
+          "english": "Ask her what it is.",
+          "answers": [
+            "仕事の話って、何？",
+            "その仕事の話って、何？"
+          ],
+          "to": "tell_c"
+        },
+        {
+          "english": "Tell her that tomorrow is fine.",
+          "answers": [
+            "明日でいいよ。",
+            "その話は明日でいいよ。"
+          ],
+          "to": "later"
+        }
+      ]
+    },
+    {
+      "id": "tell_c",
+      "text": [
+        "「もうすぐ、仕事でフランスに行くんだ」と彼女は言った。「一年、フランスに住むことになったの」",
+        "「この仕事がしたい。でも、一年だよ？　悠真のことが大好きなのに……。ねえ、どうすればいい？」"
+      ],
+      "english": [
+        "“I'm going to France for work soon,” she said. “I'm going to live in France for a year.”",
+        "“I want to do this job. But it's a whole year! And I love you so much, Yuma... Tell me, what should I do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll go to France with her.",
+          "answers": [
+            "僕も一緒にフランスに行くよ。",
+            "一緒にフランスに行くよ。"
+          ],
+          "to": "go"
+        },
+        {
+          "english": "Tell her you'll wait for her to come back.",
+          "answers": [
+            "帰って来るのを待ってるよ。",
+            "僕は帰って来るのを待ってるよ。"
+          ],
+          "to": "wait"
+        },
+        {
+          "english": "Ask her not to go.",
+          "answers": [
+            "行かないで。",
+            "フランスに行かないで。"
+          ],
+          "to": "dont"
+        }
+      ]
+    },
+    {
+      "id": "later",
+      "text": [
+        "「そう……。じゃあ、明日ね」と彼女は言った。",
+        "そして、明日になった。彼女は来ない。でも、彼女の手紙が来た。",
+        "『悠真へ。もうすぐ、仕事でフランスに行くの。一年、フランスに住むことになった。昨日は、その話をするつもりだった。でも、悠真の顔を見て言うことはできない。だから、手紙を書くことにしたの。いつもありがとう』"
+      ],
+      "english": [
+        "“Oh... Tomorrow, then,” she said.",
+        "And tomorrow came. She doesn't come. But a letter from her does.",
+        "“Dear Yuma, I'm going to France for work soon. I'm going to live in France for a year. I meant to talk to you about it yesterday. But I can't say it to your face. So I decided to write a letter. Thank you, as always.”"
+      ],
+      "choices": [
+        {
+          "english": "Go to her house.",
+          "answers": [
+            "彼女の家に行く。",
+            "今すぐ彼女の家に行く。"
+          ],
+          "to": "house"
+        },
+        {
+          "english": "Phone yesterday's you.",
+          "answers": [
+            "昨日の僕に電話する。",
+            "僕は昨日の僕に電話する。"
+          ],
+          "to": "end_listen"
+        }
+      ]
+    },
+    {
+      "id": "house",
+      "text": [
+        "彼女は家にいた。僕は指輪を持っている。",
+        "「手紙、ありがとう」と僕は言った。「昨日、『明日でいい』と言った僕が悪いんだ」",
+        "「来てくれたの？　ありがとう」と彼女は言った。",
+        "「どうすればいいのか、まだわからない。この仕事がしたい。でも、悠真のことも大切だよ」"
+      ],
+      "english": [
+        "She was at home. I have the ring with me.",
+        "“Thank you for the letter,” I said. “It's my fault for saying ‘Tomorrow is fine’ yesterday.”",
+        "“You came? Thank you,” she said.",
+        "“I still don't know what to do. I want to do this job. But you matter to me too, Yuma.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll go to France with her.",
+          "answers": [
+            "僕も一緒にフランスに行くよ。",
+            "一緒にフランスに行くよ。"
+          ],
+          "to": "end_late"
+        },
+        {
+          "english": "Tell her you'll wait for her to come back.",
+          "answers": [
+            "帰って来るのを待ってるよ。",
+            "僕は帰って来るのを待ってるよ。"
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "dont",
+      "text": [
+        "「どうして？」と彼女は言った。「この仕事は、私にはとても大切だよ。悠真には、『行って』と言ってほしいのに」",
+        "そして、「もう帰る」と言った。彼女がいない部屋に、電話が来た。明日の僕だ。",
+        "「彼女は何だって？」",
+        "「『もう帰る』って。僕が、『フランスに行かないで』と言ったから」",
+        "「そうか。じゃあ、僕と同じだな。僕の彼女も、昨日、『もう帰る』と言った。もう僕と話をしてくれない」"
+      ],
+      "english": [
+        "“Why?” she said. “This job is very important to me. I want you to say ‘Go.’”",
+        "And she said, “I'm going home.” The phone rings in the room she has just left. It's tomorrow's me.",
+        "“What did she say?”",
+        "“She said, ‘I'm going home.’ Because I said, ‘Don't go to France.’”",
+        "“I see. Then you're the same as me. Yesterday my girlfriend said ‘I'm going home’ too. She won't talk to me anymore.”"
+      ],
+      "choices": [
+        {
+          "english": "Go to her house right now.",
+          "answers": [
+            "今すぐ彼女の家に行く。",
+            "彼女の家に行く。"
+          ],
+          "to": "sorry"
+        },
+        {
+          "english": "Tell him you'll phone yesterday's you.",
+          "answers": [
+            "僕も昨日の僕に電話するよ。",
+            "昨日の僕に電話するよ。"
+          ],
+          "to": "end_warn"
+        }
+      ]
+    },
+    {
+      "id": "sorry",
+      "text": [
+        "彼女は家にいた。僕は指輪を持っている。",
+        "「僕が悪いんだ」と僕は言った。「この仕事は、とても大切だよね。フランスに行って」",
+        "「ありがとう」と彼女は言った。「でも、悠真はどうするの？」"
+      ],
+      "english": [
+        "She was at home. I have the ring with me.",
+        "“It's my fault,” I said. “This job is very important, isn't it? Go to France.”",
+        "“Thank you,” she said. “But what will you do, Yuma?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll go to France with her.",
+          "answers": [
+            "僕も一緒にフランスに行くよ。",
+            "一緒にフランスに行くよ。"
+          ],
+          "to": "go"
+        },
+        {
+          "english": "Tell her you'll wait for her to come back.",
+          "answers": [
+            "帰って来るのを待ってるよ。",
+            "僕は帰って来るのを待ってるよ。"
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "go",
+      "text": [
+        "「一緒に？　悠真の仕事はどうするの？」",
+        "「フランスで仕事を探すよ。フランス語を勉強する」と言って、僕は指輪を出す。「僕と結婚してください」",
+        "「はい！」と彼女は言った。",
+        "そこに、電話が来た。明日の僕だ。",
+        "「僕達は結婚するよ。一緒にフランスに行くんだ」と僕は言った。",
+        "「そうか、よかったな……。僕は、『一緒に行く』とは言っていない。僕の彼女は、もう僕と話をしてくれない」"
+      ],
+      "english": [
+        "“With me? What about your job, Yuma?”",
+        "“I'll look for a job in France. I'll study French,” I say, and I take out the ring. “Please marry me.”",
+        "“Yes!” she said.",
+        "Then the phone rings. It's tomorrow's me.",
+        "“We're getting married. We're going to France together,” I said.",
+        "“I see. Good for you... I didn't say ‘I'll go with you.’ My girlfriend won't talk to me anymore.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to go to his girlfriend's house.",
+          "answers": [
+            "彼女の家に行って。",
+            "今すぐ彼女の家に行って。"
+          ],
+          "to": "end_same"
+        },
+        {
+          "english": "Tell him to talk to your girlfriend.",
+          "answers": [
+            "僕の彼女と話をして。",
+            "ここにいる彼女と話をして。"
+          ],
+          "to": "end_talk"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "「一年も？　本当に？」と彼女は言った。",
+        "「大丈夫。待ってるよ。毎日電話する」と言って、僕は指輪を出す。「一年後に、僕と結婚してください」",
+        "「はい。一年後に」と彼女は言った。",
+        "今、彼女はフランスにいる。毎日、電話で話をする。でも、彼女のいない毎日は、いつもの毎日じゃない。本当に帰って来るのかな。",
+        "今夜も電話が来た。でも、彼女じゃない。",
+        "「僕だ。一年後の悠真だ。心配しないで。彼女は、もうここにいるよ」"
+      ],
+      "english": [
+        "“A whole year? Really?” she said.",
+        "“It's fine. I'll be waiting. I'll phone you every day,” I say, and I take out the ring. “A year from now, please marry me.”",
+        "“Yes. A year from now,” she said.",
+        "Now she's in France. We talk on the phone every day. But without her, my days aren't the same. Will she really come back?",
+        "Tonight the phone rings again. But it isn't her.",
+        "“It's me. Yuma from a year from now. Don't worry. She's already here with me.”"
+      ]
+    },
+    {
+      "id": "end_same",
+      "text": [
+        "「家に行って、何を言うんだ？」と明日の僕は言った。",
+        "「『一緒にフランスに行く』と言うんだ。彼女は、まだこの町にいるんだろう？」",
+        "「……そうか。まだ時間がある！」と言って、明日の僕は電話を切る。",
+        "今、僕達はフランスに住んでいる。僕のフランス語は、まだとてもひどい。でも、毎日楽しい。",
+        "明日の僕の電話は、もう来ない。きっと、明日の僕もフランスにいるんだと思う。"
+      ],
+      "english": [
+        "“And say what, when I get to her house?” said tomorrow's me.",
+        "“Say ‘I'll go to France with you.’ She's still in this town, isn't she?”",
+        "“...I see. There's still time!” says tomorrow's me, and he hangs up.",
+        "Now we live in France. My French is still terrible. But every day is fun.",
+        "Tomorrow's me doesn't phone anymore. I think he must be in France too."
+      ]
+    },
+    {
+      "id": "end_talk",
+      "text": [
+        "「明日の僕からの電話なんだ」と僕は言った。彼女が電話に出る。「はい。……悠真なの？　本当に、明日の悠真？」",
+        "明日の僕が、彼女に何か言っている。それから、彼女は言った。「心配しないで。明日の私も、きっと悠真のことが大好きだよ。すぐに会いに行って。『一緒にフランスに行く』と言って」",
+        "電話が切れた。",
+        "「明日の悠真も、フランス語を勉強するって」と彼女は言った。「じゃあ、私たちも勉強しよう。今すぐ！」"
+      ],
+      "english": [
+        "“It's a call from tomorrow's me,” I said. She takes the phone. “Hello? ...Is that Yuma? Really tomorrow's Yuma?”",
+        "Tomorrow's me is saying something to her. Then she said, “Don't worry. I'm sure tomorrow's me loves you too, Yuma. Go and see her right away. Tell her, ‘I'll go to France with you.’”",
+        "The call ended.",
+        "“Tomorrow's Yuma says he's going to study French too,” she said. “So let's study too. Right now!”"
+      ]
+    },
+    {
+      "id": "end_listen",
+      "text": [
+        "「僕だ。明日の悠真だ」と僕は言った。",
+        "「何の冗談ですか？」と昨日の僕は言った。",
+        "「冗談じゃないよ。もうすぐ、彼女は仕事でフランスに行く。今夜、彼女はその話をするつもりだ。『明日でいい』と言ってはいけない」",
+        "電話が切れた。",
+        "もうすぐ、僕の彼女はフランスに行く。でも、昨日の僕には、まだ彼女と話をする時間がある。"
+      ],
+      "english": [
+        "“It's me. Tomorrow's Yuma,” I said.",
+        "“What kind of joke is this?” said yesterday's me.",
+        "“It's no joke. Soon she's going to France for work. Tonight she's going to talk to you about it. You mustn't say ‘Tomorrow is fine.’”",
+        "The call ended.",
+        "Soon my girlfriend is going to France. But yesterday's me still has time to talk with her."
+      ]
+    },
+    {
+      "id": "end_warn",
+      "text": [
+        "そして、明日になった。僕は昨日の僕に電話する。",
+        "「僕だ。明日の悠真だ」と僕は言った。",
+        "「何の冗談ですか？」と昨日の僕は言った。",
+        "「冗談じゃないよ。もうすぐ、彼女は仕事でフランスに行く。『行かないで』と言ってはいけない。彼女は、本当にこの仕事がしたいんだ」",
+        "電話が切れた。",
+        "僕の彼女は、もう僕と話をしてくれない。でも、昨日の僕には、まだ時間がある。"
+      ],
+      "english": [
+        "And tomorrow came. I phone yesterday's me.",
+        "“It's me. Tomorrow's Yuma,” I said.",
+        "“What kind of joke is this?” said yesterday's me.",
+        "“It's no joke. Soon she's going to France for work. You mustn't say ‘Don't go.’ She really wants to do this job.”",
+        "The call ended.",
+        "My girlfriend won't talk to me anymore. But yesterday's me still has time."
+      ]
+    },
+    {
+      "id": "end_late",
+      "text": [
+        "「一緒に？　悠真の仕事はどうするの？」",
+        "「フランスで仕事を探すよ。フランス語を勉強する」と言って、僕は指輪を出す。「僕と結婚してください」",
+        "「はい！」と彼女は言った。",
+        "今、僕達はフランスに住んでいる。僕のフランス語は、まだとてもひどい。でも、毎日楽しい。",
+        "時々、彼女は僕に言う。「今、この話をするよ。『明日でいい』はダメ！」"
+      ],
+      "english": [
+        "“With me? What about your job, Yuma?”",
+        "“I'll look for a job in France. I'll study French,” I say, and I take out the ring. “Please marry me.”",
+        "“Yes!” she said.",
+        "Now we live in France. My French is still terrible. But every day is fun.",
+        "Sometimes she says to me, “We're talking about this now. No ‘Tomorrow is fine’!”"
+      ]
+    }
+  ]
+}

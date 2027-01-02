@@ -1,0 +1,621 @@
+{
+  "language": "hin",
+  "grams": 3000,
+  "choice_grams": 1500,
+  "title": "एक आखिरी संदेश",
+  "title_english": "One Last Message",
+  "genre": "hospital drama",
+  "names": [
+    "फ़ातिमा",
+    "जोसेफ़"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "संदेश"
+      ],
+      "english": "message"
+    },
+    {
+      "forms": [
+        "नर्स"
+      ],
+      "english": "nurse"
+    },
+    {
+      "forms": [
+        "मना"
+      ],
+      "english": "refusing; not allowing (said with करना)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "जोसेफ़ जी और उनकी पत्नी फ़ातिमा जी की गाड़ी सड़क से नीचे गिर गई थी, और उनके फ़ोन भी टूट गए थे। अब दोनों अस्पताल में थे। मैं वहाँ नर्स हूँ, और उस रात मैं उनकी देखभाल कर रही थी।",
+        "फ़ातिमा जी नीचे के कमरे में थीं। सुबह उनका ऑपरेशन था। जोसेफ़ जी ऊपर के कमरे में थे। डॉक्टर अब उनके लिए कुछ नहीं कर सकते थे। उनके पास सिर्फ़ यही एक रात थी, और उन्हें यह पता था।",
+        "डॉक्टर ने जोसेफ़ जी से और मुझसे कहा था, “फ़ातिमा जी को यह मत बताइए। अगर उन्हें पता चल गया, तो शायद वे ऑपरेशन के लिए तैयार नहीं होंगी। और बिना ऑपरेशन के उनकी भी मौत हो सकती है।”",
+        "रात को जोसेफ़ जी ने मुझे बुलाया। “बेटा, फ़ातिमा को मेरा आखिरी संदेश दे दो,” उन्होंने कहा। “उससे कहो कि मैं पचास साल उसके साथ बहुत खुश रहा। और उससे कहो कि वह ऑपरेशन के लिए मना न करे। उसे मेरे बिना भी ज़िंदा रहना है।”"
+      ],
+      "english": [
+        "The car of Joseph and his wife Fatima had fallen off the road, and their phones had been broken too. Now they were both in hospital. I'm a nurse there, and that night I was looking after them.",
+        "Fatima was in a room downstairs. Her operation was in the morning. Joseph was in a room upstairs. The doctors couldn't do anything for him any more. He had only this one night, and he knew it.",
+        "The doctor had told Joseph and me, “Don't tell Fatima this. If she finds out, maybe she won't agree to the operation. And without the operation she could die too.”",
+        "In the night Joseph called me. “My dear, give Fatima my last message,” he said. “Tell her that I was very happy with her for fifty years. And tell her not to say no to the operation. She has to live, even without me.”"
+      ],
+      "choices": [
+        {
+          "english": "Promise him that you'll do it.",
+          "answers": [
+            "मेरा वादा है।",
+            "ठीक है, यह मेरा वादा है।"
+          ],
+          "to": "promise"
+        },
+        {
+          "english": "Tell him that the doctor has forbidden it.",
+          "answers": [
+            "डॉक्टर ने मना किया है।",
+            "लेकिन डॉक्टर ने मना किया है।"
+          ],
+          "to": "forbidden"
+        }
+      ]
+    },
+    {
+      "id": "promise",
+      "text": [
+        "“शुक्रिया, बेटा,” उन्होंने कहा, और मेरा हाथ पकड़ लिया।",
+        "मैं नीचे जा रही थी कि रास्ते में डॉक्टर साहब मिल गए। उन्हें भी पूरी रात काम करना था।",
+        "“इतनी रात को आप कहाँ जा रही हैं?” उन्होंने पूछा।"
+      ],
+      "english": [
+        "“Thank you, my dear,” he said, and he took my hand.",
+        "I was on my way downstairs when I met the doctor. He had to work all night too.",
+        "“Where are you going so late at night?” he asked."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you have a message from Joseph.",
+          "answers": [
+            "मेरे पास जोसेफ़ जी का एक संदेश है।",
+            "मेरे पास जोसेफ़ जी का संदेश है।"
+          ],
+          "to": "doctor"
+        },
+        {
+          "english": "Tell him only that you're going to Fatima.",
+          "answers": [
+            "मैं फ़ातिमा जी के पास जा रही हूँ।",
+            "मुझे फ़ातिमा जी के पास जाना है।"
+          ],
+          "to": "fatima_ok"
+        }
+      ]
+    },
+    {
+      "id": "forbidden",
+      "text": [
+        "“मुझे पता है,” जोसेफ़ जी ने कहा। “उन्हें डर है कि फ़ातिमा ऑपरेशन के लिए मना कर सकती है। लेकिन वे फ़ातिमा को सिर्फ़ एक दिन से जानते हैं। मैं उसे पचास साल से जानता हूँ। अगर मैं कहूँ, तो वह मान जाएगी।”",
+        "उन्होंने मेरा हाथ पकड़ लिया। “और अगर उसे सब कुछ कल पता चला, तो वह बहुत दुखी होगी, क्योंकि किसी ने उसे कुछ नहीं बताया।”"
+      ],
+      "english": [
+        "“I know,” said Joseph. “He's afraid that Fatima might say no to the operation. But he has known Fatima for only one day. I've known her for fifty years. If I ask her to, she'll agree.”",
+        "He took my hand. “And if she finds out everything tomorrow, she'll be very sad, because nobody told her anything.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're going to Fatima now.",
+          "answers": [
+            "मैं अभी फ़ातिमा जी के पास जा रही हूँ।",
+            "मैं अभी फ़ातिमा जी से बात करने जा रही हूँ।"
+          ],
+          "to": "fatima"
+        },
+        {
+          "english": "Tell him that you have to ask the doctor first.",
+          "answers": [
+            "पहले मुझे डॉक्टर से पूछना है।",
+            "मुझे पहले डॉक्टर साहब से पूछना है।"
+          ],
+          "to": "doctor"
+        },
+        {
+          "english": "Tell him that you're sorry, you can't do it.",
+          "answers": [
+            "सॉरी, मुझसे यह नहीं होगा।",
+            "सॉरी, यह मुझसे नहीं होगा।"
+          ],
+          "to": "cannot"
+        }
+      ]
+    },
+    {
+      "id": "doctor",
+      "text": [
+        "“जोसेफ़ जी फ़ातिमा जी को एक आखिरी संदेश देना चाहते हैं,” मैंने डॉक्टर साहब से कहा, और उन्हें वह संदेश बताया।",
+        "“नहीं,” उन्होंने कहा। “अगर उन्हें यह पता चला, तो शायद वे सुबह ऑपरेशन के लिए मना कर दें। जोसेफ़ जी को मैं नहीं बचा सकता। लेकिन फ़ातिमा जी को मैं बचा सकता हूँ।”"
+      ],
+      "english": [
+        "“Joseph wants to give Fatima a last message,” I told the doctor, and I told him the message.",
+        "“No,” he said. “If she finds this out, maybe she'll say no to the operation in the morning. I can't save Joseph. But I can save Fatima.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that she should know the truth.",
+          "answers": [
+            "उन्हें सच पता होना चाहिए।",
+            "फ़ातिमा जी को सच पता होना चाहिए।"
+          ],
+          "to": "doctor_goes"
+        },
+        {
+          "english": "Tell him that he's right.",
+          "answers": [
+            "आप सही कह रहे हैं।",
+            "हाँ, आप सही हैं।"
+          ],
+          "to": "told_no"
+        }
+      ]
+    },
+    {
+      "id": "cannot",
+      "text": [
+        "जोसेफ़ जी बहुत देर तक चुप रहे। “ठीक है, बेटा,” उन्होंने कहा। “तो कल उसे मेरा संदेश दे देना। ऑपरेशन के बाद।”",
+        "“यह मैं ज़रूर करूँगी,” मैंने कहा।",
+        "उन्हें नींद नहीं आ रही थी, और मेरे पास थोड़ा समय था।"
+      ],
+      "english": [
+        "Joseph was silent for a long time. “All right, my dear,” he said. “Then give her my message tomorrow. After the operation.”",
+        "“That I'll certainly do,” I said.",
+        "He couldn't sleep, and I had a little time."
+      ],
+      "choices": [
+        {
+          "english": "Ask him to tell you about Fatima.",
+          "answers": [
+            "मुझे फ़ातिमा जी के बारे में बताइए।",
+            "मुझे उनके बारे में बताइए।"
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Tell him to go to sleep now.",
+          "answers": [
+            "अब सो जाइए।",
+            "अब आप सो जाइए।"
+          ],
+          "to": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "told_no",
+      "text": [
+        "मैं जोसेफ़ जी के पास वापस गई। “सॉरी, जोसेफ़ जी,” मैंने कहा। “डॉक्टर साहब ने फिर से मना किया है। मैं अभी उन्हें आपका संदेश नहीं दे सकती।”",
+        "वे बहुत देर तक चुप रहे। “ठीक है, बेटा,” उन्होंने कहा। “तो कल उसे मेरा संदेश दे देना। ऑपरेशन के बाद।”",
+        "उन्हें नींद नहीं आ रही थी, और मेरे पास थोड़ा समय था।"
+      ],
+      "english": [
+        "I went back to Joseph. “I'm sorry, Joseph,” I said. “The doctor said no again. I can't give her your message now.”",
+        "He was silent for a long time. “All right, my dear,” he said. “Then give her my message tomorrow. After the operation.”",
+        "He couldn't sleep, and I had a little time."
+      ],
+      "choices": [
+        {
+          "english": "Ask him to tell you about Fatima.",
+          "answers": [
+            "मुझे फ़ातिमा जी के बारे में बताइए।",
+            "मुझे उनके बारे में बताइए।"
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Tell him to go to sleep now.",
+          "answers": [
+            "अब सो जाइए।",
+            "अब आप सो जाइए।"
+          ],
+          "to": "sleep"
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "“हम एक बस में मिले थे,” जोसेफ़ जी ने कहा। “बहुत बारिश हो रही थी, और बस खराब हो गई। मेरे पास खाना था, और उसके पास चाय। सुबह तक मैंने तय कर लिया था कि मैं इसी लड़की से शादी करूँगा।”",
+        "“और उन्होंने?” मैंने पूछा। “उसने दो साल बाद हाँ कहा,” उन्होंने कहा, और हम दोनों हँस पड़े।",
+        "थोड़ी देर बाद उन्हें साँस लेने में मुश्किल होने लगी। “फ़ातिमा,” उन्होंने धीरे से कहा। मुझे पता था कि अब ज़्यादा समय नहीं है।"
+      ],
+      "english": [
+        "“We met on a bus,” said Joseph. “It was raining hard, and the bus broke down. I had food, and she had tea. By morning I had decided that this was the girl I would marry.”",
+        "“And she?” I asked. “She said yes two years later,” he said, and we both laughed.",
+        "A little later he started having trouble breathing. “Fatima,” he said softly. I knew that there wasn't much time now."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're going to get Fatima.",
+          "answers": [
+            "मैं फ़ातिमा जी को लेने जा रही हूँ।",
+            "मैं उन्हें लेने जा रही हूँ।"
+          ],
+          "to": "end_together"
+        },
+        {
+          "english": "Tell him that you're with him.",
+          "answers": [
+            "मैं आपके साथ हूँ।",
+            "मैं यहीं हूँ, आपके साथ।"
+          ],
+          "to": "end_wait"
+        }
+      ]
+    },
+    {
+      "id": "sleep",
+      "text": [
+        "“आज रात मुझे सोना नहीं है,” जोसेफ़ जी ने कहा। “लेकिन तुम थोड़ी देर यहाँ बैठो।”",
+        "मैं बैठ गई। हमने ज़्यादा बात नहीं की। बाहर बारिश हो रही थी, और वे उसकी आवाज़ सुन रहे थे।",
+        "थोड़ी देर बाद उन्हें साँस लेने में मुश्किल होने लगी। “फ़ातिमा,” उन्होंने धीरे से कहा। मुझे पता था कि अब ज़्यादा समय नहीं है।"
+      ],
+      "english": [
+        "“I don't want to sleep tonight,” said Joseph. “But sit here for a little while.”",
+        "I sat down. We didn't talk much. It was raining outside, and he was listening to the sound of it.",
+        "A little later he started having trouble breathing. “Fatima,” he said softly. I knew that there wasn't much time now."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're going to get Fatima.",
+          "answers": [
+            "मैं फ़ातिमा जी को लेने जा रही हूँ।",
+            "मैं उन्हें लेने जा रही हूँ।"
+          ],
+          "to": "end_together"
+        },
+        {
+          "english": "Tell him that you're with him.",
+          "answers": [
+            "मैं आपके साथ हूँ।",
+            "मैं यहीं हूँ, आपके साथ।"
+          ],
+          "to": "end_wait"
+        }
+      ]
+    },
+    {
+      "id": "fatima",
+      "text": [
+        "फ़ातिमा जी सो नहीं रही थीं। उन्होंने मुझे देखा और तुरंत पूछा, “जोसेफ़ कैसे हैं? मैं सबसे पूछ रही हूँ, लेकिन कोई मुझे ठीक से जवाब नहीं देता।”"
+      ],
+      "english": [
+        "Fatima wasn't sleeping. She saw me and asked at once, “How is Joseph? I'm asking everybody, but nobody gives me a proper answer.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that he's fine.",
+          "answers": [
+            "वे ठीक हैं।",
+            "वे बिल्कुल ठीक हैं।"
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell her that he's not all right.",
+          "answers": [
+            "वे ठीक नहीं हैं।",
+            "वे बिल्कुल ठीक नहीं हैं।"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell her that he has sent her a message.",
+          "answers": [
+            "उन्होंने आपके लिए एक संदेश भेजा है।",
+            "मेरे पास उनका एक संदेश है।"
+          ],
+          "to": "message"
+        }
+      ]
+    },
+    {
+      "id": "fatima_ok",
+      "text": [
+        "“ठीक है, लेकिन उन्हें जोसेफ़ जी के बारे में कुछ मत बताइए,” डॉक्टर साहब ने कहा, और वे चले गए।",
+        "फ़ातिमा जी सो नहीं रही थीं। उन्होंने मुझे देखा और तुरंत पूछा, “जोसेफ़ कैसे हैं? मैं सबसे पूछ रही हूँ, लेकिन कोई मुझे ठीक से जवाब नहीं देता।”"
+      ],
+      "english": [
+        "“All right, but don't tell her anything about Joseph,” said the doctor, and he went away.",
+        "Fatima wasn't sleeping. She saw me and asked at once, “How is Joseph? I'm asking everybody, but nobody gives me a proper answer.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that he's fine.",
+          "answers": [
+            "वे ठीक हैं।",
+            "वे बिल्कुल ठीक हैं।"
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell her that he's not all right.",
+          "answers": [
+            "वे ठीक नहीं हैं।",
+            "वे बिल्कुल ठीक नहीं हैं।"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell her that he has sent her a message.",
+          "answers": [
+            "उन्होंने आपके लिए एक संदेश भेजा है।",
+            "मेरे पास उनका एक संदेश है।"
+          ],
+          "to": "message"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "“सच में?” फ़ातिमा जी बहुत खुश थीं। “तो वे मुझसे मिलने क्यों नहीं आए? वे तो हमेशा मेरे साथ रहते हैं।”",
+        "वे मुझे ही देख रही थीं।"
+      ],
+      "english": [
+        "“Really?” Fatima was very happy. “Then why hasn't he come to see me? He's always with me.”",
+        "She was looking straight at me."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that he's sleeping.",
+          "answers": [
+            "वे सो रहे हैं।",
+            "वे अभी सो रहे हैं।"
+          ],
+          "to": "end_lie"
+        },
+        {
+          "english": "Tell her that you lied and he's not all right.",
+          "answers": [
+            "मैंने झूठ बोला। वे ठीक नहीं हैं।",
+            "मैंने झूठ बोला था। वे ठीक नहीं हैं।"
+          ],
+          "to": "lied"
+        }
+      ]
+    },
+    {
+      "id": "message",
+      "text": [
+        "“संदेश?” उन्होंने पूछा। “वे खुद क्यों नहीं आए?”",
+        "“उन्होंने कहा, ‘फ़ातिमा से कहो कि मैं पचास साल उसके साथ बहुत खुश रहा,’” मैंने कहा। “‘उसे ऑपरेशन के लिए मना नहीं करना है। उसे मेरे बिना भी ज़िंदा रहना है।’”",
+        "“‘मेरे बिना’?” फ़ातिमा जी ने पूछा। “उन्होंने ऐसा क्यों कहा? वे ठीक तो हैं?”"
+      ],
+      "english": [
+        "“A message?” she asked. “Why didn't he come himself?”",
+        "“He said, ‘Tell Fatima that I was very happy with her for fifty years,’” I said. “‘She mustn't say no to the operation. She has to live, even without me.’”",
+        "“‘Without me’?” asked Fatima. “Why did he say that? He is all right, isn't he?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that no, he's not all right.",
+          "answers": [
+            "नहीं, वे ठीक नहीं हैं।",
+            "नहीं, वे बिल्कुल ठीक नहीं हैं।"
+          ],
+          "to": "known"
+        },
+        {
+          "english": "Tell her to talk to him on the phone.",
+          "answers": [
+            "उनसे फ़ोन पर बात कीजिए।",
+            "आप फ़ोन पर उनसे बात कीजिए।"
+          ],
+          "to": "end_phone"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "“डॉक्टर अब उनके लिए कुछ नहीं कर सकते,” मैंने कहा। “उनके पास सिर्फ़ यही एक रात है। उन्होंने मुझे आपके पास भेजा है।”",
+        "और मैंने उन्हें जोसेफ़ जी का संदेश दिया: “मैं पचास साल तुम्हारे साथ बहुत खुश रहा। ऑपरेशन के लिए मना मत करना। तुम्हें मेरे बिना भी ज़िंदा रहना है।”",
+        "फ़ातिमा जी रो रही थीं। “मुझे उनके पास जाना है,” उन्होंने कहा। लेकिन ऑपरेशन से पहले उन्हें आराम करना था।"
+      ],
+      "english": [
+        "“The doctors can't do anything for him any more,” I said. “He has only this one night. He sent me to you.”",
+        "And I gave her Joseph's message: “I was very happy with you for fifty years. Don't say no to the operation. You have to live, even without me.”",
+        "Fatima was crying. “I have to go to him,” she said. But she was supposed to rest before the operation."
+      ],
+      "choices": [
+        {
+          "english": "Tell her to come to him with you.",
+          "answers": [
+            "मेरे साथ उनके पास चलिए।",
+            "चलिए, मेरे साथ उनके पास चलिए।"
+          ],
+          "to": "end_together"
+        },
+        {
+          "english": "Tell her to talk to him on the phone.",
+          "answers": [
+            "उनसे फ़ोन पर बात कीजिए।",
+            "आप फ़ोन पर उनसे बात कीजिए।"
+          ],
+          "to": "end_phone"
+        }
+      ]
+    },
+    {
+      "id": "lied",
+      "text": [
+        "“तुमने मुझसे झूठ क्यों बोला?” फ़ातिमा जी ने पूछा। “मुझे डर लग रहा था,” मैंने कहा। “वह मेरी गलती थी।”",
+        "“डॉक्टर अब जोसेफ़ जी के लिए कुछ नहीं कर सकते। उनके पास सिर्फ़ यही एक रात है। उन्होंने मुझे आपके पास भेजा है।”",
+        "और मैंने उन्हें जोसेफ़ जी का संदेश दिया: “मैं पचास साल तुम्हारे साथ बहुत खुश रहा। ऑपरेशन के लिए मना मत करना। तुम्हें मेरे बिना भी ज़िंदा रहना है।”",
+        "फ़ातिमा जी रो रही थीं। “मुझे उनके पास जाना है,” उन्होंने कहा। लेकिन ऑपरेशन से पहले उन्हें आराम करना था।"
+      ],
+      "english": [
+        "“Why did you lie to me?” asked Fatima. “I was scared,” I said. “That was my mistake.”",
+        "“The doctors can't do anything for Joseph any more. He has only this one night. He sent me to you.”",
+        "And I gave her Joseph's message: “I was very happy with you for fifty years. Don't say no to the operation. You have to live, even without me.”",
+        "Fatima was crying. “I have to go to him,” she said. But she was supposed to rest before the operation."
+      ],
+      "choices": [
+        {
+          "english": "Tell her to come to him with you.",
+          "answers": [
+            "मेरे साथ उनके पास चलिए।",
+            "चलिए, मेरे साथ उनके पास चलिए।"
+          ],
+          "to": "end_together"
+        },
+        {
+          "english": "Tell her to talk to him on the phone.",
+          "answers": [
+            "उनसे फ़ोन पर बात कीजिए।",
+            "आप फ़ोन पर उनसे बात कीजिए।"
+          ],
+          "to": "end_phone"
+        }
+      ]
+    },
+    {
+      "id": "known",
+      "text": [
+        "“डॉक्टर अब उनके लिए कुछ नहीं कर सकते,” मैंने कहा। “उनके पास सिर्फ़ यही एक रात है।”",
+        "फ़ातिमा जी रो रही थीं। “मुझे उनके पास जाना है,” उन्होंने कहा। लेकिन ऑपरेशन से पहले उन्हें आराम करना था।"
+      ],
+      "english": [
+        "“The doctors can't do anything for him any more,” I said. “He has only this one night.”",
+        "Fatima was crying. “I have to go to him,” she said. But she was supposed to rest before the operation."
+      ],
+      "choices": [
+        {
+          "english": "Tell her to come to him with you.",
+          "answers": [
+            "मेरे साथ उनके पास चलिए।",
+            "चलिए, मेरे साथ उनके पास चलिए।"
+          ],
+          "to": "end_together"
+        },
+        {
+          "english": "Tell her to talk to him on the phone.",
+          "answers": [
+            "उनसे फ़ोन पर बात कीजिए।",
+            "आप फ़ोन पर उनसे बात कीजिए।"
+          ],
+          "to": "end_phone"
+        }
+      ]
+    },
+    {
+      "id": "doctor_goes",
+      "text": [
+        "“जोसेफ़ जी उन्हें पचास साल से जानते हैं,” मैंने कहा। “फ़ातिमा जी को उन पर भरोसा है। यह उनका आखिरी संदेश है।”",
+        "डॉक्टर साहब ने थोड़ी देर सोचा। “शायद आप सही कह रही हैं,” उन्होंने कहा। “अगर मैं जोसेफ़ जी की जगह होता, तो मुझे भी अपनी पत्नी से कुछ कहना होता। चलिए, मैं भी आपके साथ आ रहा हूँ।”",
+        "फ़ातिमा जी सो नहीं रही थीं। उन्होंने हम दोनों को एक साथ देखा, और उन्हें डर लगा। “जोसेफ़ कैसे हैं?” उन्होंने पूछा।",
+        "“आप बताइए,” डॉक्टर साहब ने मुझसे कहा।"
+      ],
+      "english": [
+        "“Joseph has known her for fifty years,” I said. “Fatima trusts him. This is his last message.”",
+        "The doctor thought for a little while. “Maybe you're right,” he said. “If I were in Joseph's place, I'd have something to say to my wife too. Come, I'm coming with you.”",
+        "Fatima wasn't sleeping. She saw the two of us together, and she got scared. “How is Joseph?” she asked.",
+        "“You tell her,” the doctor said to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that he's not all right.",
+          "answers": [
+            "वे ठीक नहीं हैं।",
+            "वे बिल्कुल ठीक नहीं हैं।"
+          ],
+          "to": "end_doctor"
+        },
+        {
+          "english": "Tell her that he has sent her a message.",
+          "answers": [
+            "उन्होंने आपके लिए एक संदेश भेजा है।",
+            "मेरे पास उनका एक संदेश है।"
+          ],
+          "to": "end_doctor"
+        }
+      ]
+    },
+    {
+      "id": "end_together",
+      "text": [
+        "थोड़ी देर बाद फ़ातिमा जी का बिस्तर जोसेफ़ जी के बिस्तर के पास था। अब उन्हें सब कुछ पता था।",
+        "“तुम्हें तो आराम करना चाहिए,” जोसेफ़ जी ने धीरे से कहा। “चुप रहो,” फ़ातिमा जी ने कहा, और उनका हाथ पकड़ लिया।",
+        "“ऑपरेशन के लिए मना मत करना,” जोसेफ़ जी ने कहा। “नहीं करूँगी,” फ़ातिमा जी ने कहा। “यह मेरा वादा है।”",
+        "सुबह से पहले जोसेफ़ जी की मौत हो गई। फ़ातिमा जी उनके साथ थीं। फिर उनका ऑपरेशन हुआ, और सब कुछ ठीक रहा। डॉक्टर साहब मुझसे बहुत नाराज़ थे, लेकिन मैंने सही काम किया था।"
+      ],
+      "english": [
+        "A little later Fatima's bed was next to Joseph's bed. Now she knew everything.",
+        "“But you should be resting,” Joseph said softly. “Be quiet,” said Fatima, and she took his hand.",
+        "“Don't say no to the operation,” said Joseph. “I won't,” said Fatima. “That's a promise.”",
+        "Before morning Joseph died. Fatima was with him. Then she had her operation, and everything went well. The doctor was very angry with me, but I had done the right thing."
+      ]
+    },
+    {
+      "id": "end_phone",
+      "text": [
+        "मैंने फ़ातिमा जी को अपना फ़ोन दे दिया। फिर मैं दूसरी नर्स का फ़ोन लेकर जल्दी से ऊपर गई और उसे जोसेफ़ जी के कान के पास रखा।",
+        "“सुबह तक मैं ज़िंदा नहीं रहूँगा,” उन्होंने फ़ातिमा जी से कहा। “लेकिन तुम ऑपरेशन के लिए मना मत करना।” फिर दोनों बहुत देर तक बात करते रहे। एक बार जोसेफ़ जी हँस भी पड़े।",
+        "सुबह से पहले उनकी मौत हो गई। फ़ोन तब भी चालू था।",
+        "फ़ातिमा जी ने ऑपरेशन के लिए मना नहीं किया, और सब कुछ ठीक रहा। “मैं उनके पास नहीं थी,” उन्होंने बाद में मुझसे कहा, “लेकिन मैंने उनकी आवाज़ सुनी। शुक्रिया, बेटा।”"
+      ],
+      "english": [
+        "I gave Fatima my phone. Then I took another nurse's phone, quickly went upstairs and held it to Joseph's ear.",
+        "“I won't live until morning,” he said to Fatima. “But don't you say no to the operation.” Then the two of them went on talking for a long time. Once Joseph even laughed.",
+        "Before morning he died. The phone was still on.",
+        "Fatima didn't say no to the operation, and everything went well. “I wasn't beside him,” she said to me later, “but I heard his voice. Thank you, my dear.”"
+      ]
+    },
+    {
+      "id": "end_lie",
+      "text": [
+        "“ठीक है, तो उन्हें सोने दो,” फ़ातिमा जी ने कहा।",
+        "सुबह से पहले जोसेफ़ जी की मौत हो गई। फ़ातिमा जी को यह पता नहीं था। सुबह उनका ऑपरेशन हुआ, और सब कुछ ठीक रहा।",
+        "शाम को मैंने उन्हें सच बताया, और जोसेफ़ जी का संदेश भी दिया। “तुमने कहा था कि वे सो रहे हैं,” उन्होंने कहा। “मैं उनसे बात कर सकती थी।”",
+        "फ़ातिमा जी अब ठीक हैं। लेकिन उस दिन के बाद उन्होंने मुझसे कभी बात नहीं की।"
+      ],
+      "english": [
+        "“All right, then let him sleep,” said Fatima.",
+        "Before morning Joseph died. Fatima didn't know this. In the morning she had her operation, and everything went well.",
+        "In the evening I told her the truth, and I also gave her Joseph's message. “You said that he was sleeping,” she said. “I could have talked to him.”",
+        "Fatima is well now. But after that day she never spoke to me again."
+      ]
+    },
+    {
+      "id": "end_wait",
+      "text": [
+        "जोसेफ़ जी ने मेरा हाथ पकड़ लिया। सुबह से पहले उनकी मौत हो गई। फ़ातिमा जी को यह पता नहीं था। सुबह उनका ऑपरेशन हुआ, और सब कुछ ठीक रहा।",
+        "शाम को मैंने उन्हें सब कुछ बताया, और जोसेफ़ जी का संदेश दिया। वे रो रही थीं।",
+        "“क्या वे अकेले थे?” उन्होंने पूछा। “नहीं,” मैंने कहा। “मैं उनके साथ थी।”",
+        "“शुक्रिया, बेटा,” उन्होंने कहा। “लेकिन वहाँ मुझे होना चाहिए था।”"
+      ],
+      "english": [
+        "Joseph took my hand. Before morning he died. Fatima didn't know this. In the morning she had her operation, and everything went well.",
+        "In the evening I told her everything, and gave her Joseph's message. She was crying.",
+        "“Was he alone?” she asked. “No,” I said. “I was with him.”",
+        "“Thank you, my dear,” she said. “But I should have been there.”"
+      ]
+    },
+    {
+      "id": "end_doctor",
+      "text": [
+        "मैंने उन्हें सब कुछ बताया, और जोसेफ़ जी का संदेश भी दिया।",
+        "वे रो रही थीं, लेकिन उन्होंने डॉक्टर साहब से कहा, “मैं ऑपरेशन के लिए मना नहीं करूँगी। लेकिन आज की रात मुझे उनके साथ रहना है।”",
+        "डॉक्टर साहब खुद उनका बिस्तर ऊपर ले गए। जोसेफ़ जी और फ़ातिमा जी पूरी रात बात करते रहे। सुबह से पहले जोसेफ़ जी की मौत हो गई, और फ़ातिमा जी का हाथ उनके हाथ में था।",
+        "फिर उनका ऑपरेशन हुआ, और सब कुछ ठीक रहा। “मुझे डर था कि वे ऑपरेशन के लिए तैयार नहीं होंगी,” डॉक्टर साहब ने मुझसे कहा। “मैं गलत था।”"
+      ],
+      "english": [
+        "I told her everything, and I gave her Joseph's message too.",
+        "She was crying, but she said to the doctor, “I won't say no to the operation. But tonight I have to be with him.”",
+        "The doctor himself took her bed upstairs. Joseph and Fatima went on talking all night. Before morning Joseph died, with Fatima's hand in his.",
+        "Then she had her operation, and everything went well. “I was afraid that she wouldn't agree to the operation,” the doctor said to me. “I was wrong.”"
+      ]
+    }
+  ]
+}

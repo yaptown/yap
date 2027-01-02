@@ -1,0 +1,591 @@
+{
+  "language": "ita",
+  "grams": 1500,
+  "choice_grams": 1000,
+  "title": "Il medico nuovo",
+  "title_english": "The New Doctor",
+  "genre": "village story",
+  "names": [
+    "Assunta",
+    "Cesare"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "medico"
+      ],
+      "english": "doctor"
+    },
+    {
+      "forms": [
+        "paese"
+      ],
+      "english": "village"
+    },
+    {
+      "forms": [
+        "minestra"
+      ],
+      "english": "soup"
+    },
+    {
+      "forms": [
+        "medicina",
+        "medicine"
+      ],
+      "english": "medicine"
+    },
+    {
+      "forms": [
+        "sveglia"
+      ],
+      "english": "wakes up"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Sono il medico nuovo di un piccolo paese. Il lavoro mi piace, ma c'è un problema: da me non viene mai nessuno.",
+        "Oggi finalmente arriva qualcuno. È un signore del paese, e si chiama Cesare.",
+        "«Buongiorno, dottore. Io sto bene. Volevo solo sapere che cosa fa qui tutto il giorno, da solo».",
+        "«Niente. Ma in questo paese stanno tutti bene?»",
+        "«No, no. Ma chi sta male va da mia sorella Assunta. Lei fa la minestra. La gente mangia, parla con lei, e poi sta meglio»."
+      ],
+      "english": [
+        "I'm the new doctor in a small village. I like the work, but there's a problem: nobody ever comes to me.",
+        "Today at last someone arrives. He's a gentleman from the village, and his name is Cesare.",
+        "“Good morning, doctor. I'm fine. I just wanted to know what you do here all day, on your own.”",
+        "“Nothing. But is everybody in this village well?”",
+        "“No, no. But anyone who's ill goes to my sister Assunta. She makes soup. People eat, they talk with her, and then they're better.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to talk to Assunta.",
+          "answers": [
+            "Voglio parlare con Assunta.",
+            "Vorrei parlare con Assunta."
+          ],
+          "to": "casa"
+        },
+        {
+          "english": "Tell him that soup isn't a medicine.",
+          "answers": [
+            "La minestra non è una medicina.",
+            "Ma la minestra non è una medicina."
+          ],
+          "to": "medicina"
+        }
+      ]
+    },
+    {
+      "id": "medicina",
+      "text": [
+        "«Lo so, dottore» dice Cesare. «E adesso anche Assunta sta male. Non mangia più, e la notte non riesce a dormire. Fa la minestra per tutti, ma lei non la mangia».",
+        "«E perché non viene da me?»",
+        "«Perché non vuole un medico. È per questo che sono qui»."
+      ],
+      "english": [
+        "“I know, doctor,” says Cesare. “And now Assunta is ill too. She doesn't eat any more, and at night she can't sleep. She makes soup for everybody, but she doesn't eat it.”",
+        "“And why doesn't she come to me?”",
+        "“Because she doesn't want a doctor. That's why I'm here.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to go to her right now.",
+          "answers": [
+            "Voglio andare subito da lei.",
+            "Voglio andare subito da Assunta."
+          ],
+          "to": "casa_sa"
+        },
+        {
+          "english": "Tell him that she has to come here.",
+          "answers": [
+            "Deve venire qui.",
+            "Assunta deve venire qui.",
+            "Deve venire qui da me."
+          ],
+          "to": "attesa"
+        }
+      ]
+    },
+    {
+      "id": "casa",
+      "text": [
+        "A casa di Assunta ci sono già cinque persone. Sono tutte qui per la minestra.",
+        "«Ah, lei è il medico nuovo!» mi dice Assunta. «Deve mangiare qualcosa anche lei».",
+        "La minestra è davvero buona. E parlare con Assunta è bello. Dopo un'ora mi sento meglio anch'io.",
+        "Ma Assunta non ha mangiato niente.",
+        "«E lei, Assunta? Non mangia?»",
+        "«No, no. Io sto bene così».",
+        "Ma non è vero. Sono un medico, e so quando qualcuno sta male."
+      ],
+      "english": [
+        "At Assunta's house there are already five people. They're all here for the soup.",
+        "“Ah, you're the new doctor!” Assunta says to me. “You must eat something too.”",
+        "The soup is really good. And it's nice talking with Assunta. After an hour I feel better too.",
+        "But Assunta hasn't eaten anything.",
+        "“And you, Assunta? Aren't you eating?”",
+        "“No, no. I'm fine like this.”",
+        "But it isn't true. I'm a doctor, and I know when someone is ill."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she needs a doctor.",
+          "answers": [
+            "Ha bisogno di un medico.",
+            "Lei ha bisogno di un medico."
+          ],
+          "to": "segreto"
+        },
+        {
+          "english": "Say thank you and that you have to go home.",
+          "answers": [
+            "Grazie, devo andare a casa.",
+            "Grazie di tutto. Adesso devo andare a casa."
+          ],
+          "to": "notte"
+        }
+      ]
+    },
+    {
+      "id": "casa_sa",
+      "text": [
+        "A casa di Assunta ci sono già cinque persone. Sono tutte qui per la minestra.",
+        "«Assunta, lui è il medico nuovo» dice Cesare.",
+        "«Un medico? Io non ho bisogno di un medico!» dice lei. «Ma se è qui, deve mangiare qualcosa».",
+        "La minestra è davvero buona. E parlare con Assunta è bello. Dopo un'ora mi sento meglio anch'io.",
+        "Ma Assunta non ha mangiato niente."
+      ],
+      "english": [
+        "At Assunta's house there are already five people. They're all here for the soup.",
+        "“Assunta, this is the new doctor,” says Cesare.",
+        "“A doctor? I don't need a doctor!” she says. “But since you're here, you must eat something.”",
+        "The soup is really good. And it's nice talking with Assunta. After an hour I feel better too.",
+        "But Assunta hasn't eaten anything."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that Cesare has told you everything.",
+          "answers": [
+            "Cesare mi ha detto tutto.",
+            "Mi ha detto tutto Cesare."
+          ],
+          "to": "segreto"
+        },
+        {
+          "english": "Say thank you and that you have to go home.",
+          "answers": [
+            "Grazie, devo andare a casa.",
+            "Grazie di tutto. Adesso devo andare a casa."
+          ],
+          "to": "notte"
+        }
+      ]
+    },
+    {
+      "id": "segreto",
+      "text": [
+        "Assunta viene fuori con me. Nessuno deve sentire.",
+        "«È vero, sto male» dice. «Da lunedì non riesco a mangiare, e la notte non riesco a dormire. Ma se la gente lo sa, chi viene più a mangiare la mia minestra? E io cosa faccio tutto il giorno, da sola?»",
+        "«Io ho una medicina per lei. Con quella può stare bene. Senza, no».",
+        "«Va bene. Ma la gente non lo deve sapere»."
+      ],
+      "english": [
+        "Assunta comes outside with me. Nobody must hear.",
+        "“It's true, I'm ill,” she says. “Since Monday I haven't been able to eat, and at night I can't sleep. But if people know, who will still come and eat my soup? And what will I do all day, on my own?”",
+        "“I have a medicine for you. With it you can be well. Without it, no.”",
+        "“All right. But people mustn't know.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you won't tell anybody.",
+          "answers": [
+            "Non lo dico a nessuno.",
+            "Va bene, non lo dico a nessuno."
+          ],
+          "to": "ogni"
+        },
+        {
+          "english": "Tell her that people have to know the truth.",
+          "answers": [
+            "La gente deve sapere la verità."
+          ],
+          "to": "verita"
+        }
+      ]
+    },
+    {
+      "id": "ogni",
+      "text": [
+        "«Grazie, dottore».",
+        "Così ogni giorno, quando non c'è più nessuno, vado da Assunta con la medicina. La medicina è per lei, e la minestra è per me.",
+        "Adesso Assunta mangia di nuovo, e la notte riesce a dormire.",
+        "Ma il paese è piccolo. Un giorno viene da me una signora.",
+        "«Dottore, lei va ogni giorno a casa di Assunta. Perché?»"
+      ],
+      "english": [
+        "“Thank you, doctor.”",
+        "So every day, when there's nobody left, I go to Assunta's with the medicine. The medicine is for her, and the soup is for me.",
+        "Now Assunta is eating again, and at night she can sleep.",
+        "But the village is small. One day a lady comes to me.",
+        "“Doctor, you go to Assunta's house every day. Why?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you like the soup.",
+          "answers": [
+            "Mi piace la minestra.",
+            "Perché mi piace la minestra."
+          ],
+          "to": "fine_minestra"
+        },
+        {
+          "english": "Tell her the truth: Assunta needs a doctor.",
+          "answers": [
+            "Assunta ha bisogno di un medico.",
+            "Assunta ha bisogno di me."
+          ],
+          "to": "detto"
+        }
+      ]
+    },
+    {
+      "id": "verita",
+      "text": [
+        "«No, dottore! E se poi non viene più nessuno?»",
+        "«La gente non viene qui solo per la minestra. Viene per parlare con lei».",
+        "Assunta guarda la porta. Lì dentro ci sono ancora cinque persone.",
+        "«Forse è vero» dice. «Ma chi lo dice a tutti?»"
+      ],
+      "english": [
+        "“No, doctor! And what if nobody comes any more?”",
+        "“People don't come here only for the soup. They come to talk with you.”",
+        "Assunta looks at the door. There are still five people in there.",
+        "“Maybe that's true,” she says. “But who's going to tell everyone?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she can tell them herself.",
+          "answers": [
+            "Lo può dire lei.",
+            "Lo deve dire lei."
+          ],
+          "to": "fine_insieme"
+        },
+        {
+          "english": "Tell her that you'll tell them.",
+          "answers": [
+            "Lo dico io.",
+            "Lo posso dire io."
+          ],
+          "to": "dico"
+        }
+      ]
+    },
+    {
+      "id": "attesa",
+      "text": [
+        "«Va bene, dottore» dice Cesare. «Lo dico a mia sorella».",
+        "Ma Assunta non viene. E stanotte mi sveglia il telefono. È Cesare.",
+        "«Dottore, Assunta sta molto male! Deve venire subito!»",
+        "Così vado io da lei. Lì c'è tutto il paese. Tutti hanno fatto una minestra per Assunta, ma lei non mangia.",
+        "«Assunta, sono il medico. Ho una medicina per lei. Con quella può stare bene. Senza, no».",
+        "«Una medicina?» dice lei. «Ma io aiuto la gente con la minestra. Se poi vado dal medico, chi viene più da me?»"
+      ],
+      "english": [
+        "“All right, doctor,” says Cesare. “I'll tell my sister.”",
+        "But Assunta doesn't come. And tonight the phone wakes me up. It's Cesare.",
+        "“Doctor, Assunta is very ill! You have to come right away!”",
+        "So I'm the one who goes to her. The whole village is there. They've all made a soup for Assunta, but she isn't eating.",
+        "“Assunta, I'm the doctor. I have a medicine for you. With it you can be well. Without it, no.”",
+        "“A medicine?” she says. “But I help people with soup. If I then go to the doctor, who will still come to me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that everyone here needs her.",
+          "answers": [
+            "Qui tutti hanno bisogno di lei.",
+            "Tutti hanno bisogno di lei."
+          ],
+          "to": "fine_tutti"
+        },
+        {
+          "english": "Tell her that without the medicine she could die.",
+          "answers": [
+            "Senza medicina può morire.",
+            "Senza la medicina può morire."
+          ],
+          "to": "vuoto"
+        }
+      ]
+    },
+    {
+      "id": "notte",
+      "text": [
+        "Vado a casa. Ma stanotte mi sveglia il telefono. È Cesare.",
+        "«Dottore, Assunta sta molto male! Deve venire subito!»",
+        "Così vado di nuovo da lei. Adesso lì c'è tutto il paese. Tutti hanno fatto una minestra per Assunta, ma lei non mangia.",
+        "«Assunta, io ho una medicina per lei. Con quella può stare bene. Senza, no».",
+        "«Una medicina?» dice lei. «Ma io aiuto la gente con la minestra. Se poi vado dal medico, chi viene più da me?»"
+      ],
+      "english": [
+        "I go home. But tonight the phone wakes me up. It's Cesare.",
+        "“Doctor, Assunta is very ill! You have to come right away!”",
+        "So I go to her again. Now the whole village is there. They've all made a soup for Assunta, but she isn't eating.",
+        "“Assunta, I have a medicine for you. With it you can be well. Without it, no.”",
+        "“A medicine?” she says. “But I help people with soup. If I then go to the doctor, who will still come to me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that everyone here needs her.",
+          "answers": [
+            "Qui tutti hanno bisogno di lei.",
+            "Tutti hanno bisogno di lei."
+          ],
+          "to": "fine_tutti"
+        },
+        {
+          "english": "Tell her that without the medicine she could die.",
+          "answers": [
+            "Senza medicina può morire.",
+            "Senza la medicina può morire."
+          ],
+          "to": "vuoto"
+        }
+      ]
+    },
+    {
+      "id": "vuoto",
+      "text": [
+        "«E va bene» dice lei. «Mi dia la medicina. Ma se la minestra non serve a niente, io non la faccio più».",
+        "E così è. Con la medicina Assunta sta meglio, ma non fa più la minestra, e nessuno va più da lei.",
+        "Chi sta male adesso viene da me. Volevo proprio questo. Ma ogni giorno c'è troppo da fare.",
+        "Oggi c'è un uomo che non riesce a dormire. Ha già la medicina, ma non va via.",
+        "«Era bello parlare con Assunta» dice. «Adesso non so con chi parlare».",
+        "Io non ho il tempo di parlare con lui. Fuori ci sono ancora cinque persone."
+      ],
+      "english": [
+        "“All right then,” she says. “Give me the medicine. But if the soup is no use, I won't make it any more.”",
+        "And so it is. With the medicine Assunta is better, but she doesn't make soup any more, and nobody goes to her house any more.",
+        "Anyone who's ill comes to me now. That's just what I wanted. But every day there's too much to do.",
+        "Today there's a man who can't sleep. He already has the medicine, but he isn't leaving.",
+        "“It was nice talking with Assunta,” he says. “Now I don't know who to talk to.”",
+        "I don't have the time to talk with him. There are still five people outside."
+      ],
+      "choices": [
+        {
+          "english": "Decide to go to Assunta and tell her that you need her.",
+          "answers": [
+            "Assunta, ho bisogno di lei.",
+            "Ho bisogno di lei."
+          ],
+          "to": "fine_due"
+        },
+        {
+          "english": "Tell the man that he has to go home now.",
+          "answers": [
+            "Adesso deve andare a casa.",
+            "Signore, adesso deve andare a casa."
+          ],
+          "to": "fine_solo"
+        }
+      ]
+    },
+    {
+      "id": "dico",
+      "text": [
+        "Andiamo di nuovo dentro. Devo dire la verità a tutti.",
+        "«Assunta sta male, e ha bisogno di una medicina».",
+        "«Allora non deve più lavorare per noi!» dice un uomo. E un minuto dopo non c'è più nessuno.",
+        "Adesso Assunta sta meglio. Ma non fa più la minestra, e nessuno va più da lei.",
+        "Chi sta male adesso viene da me. Oggi c'è un uomo che non riesce a dormire. Ha già la medicina, ma non va via.",
+        "«Era bello parlare con Assunta» dice. «Adesso non so con chi parlare».",
+        "Io non ho il tempo di parlare con lui. Fuori ci sono ancora cinque persone."
+      ],
+      "english": [
+        "We go back inside. I have to tell everyone the truth.",
+        "“Assunta is ill, and she needs a medicine.”",
+        "“Then she mustn't work for us any more!” says a man. And a minute later there's nobody left.",
+        "Now Assunta is better. But she doesn't make soup any more, and nobody goes to her house any more.",
+        "Anyone who's ill comes to me now. Today there's a man who can't sleep. He already has the medicine, but he isn't leaving.",
+        "“It was nice talking with Assunta,” he says. “Now I don't know who to talk to.”",
+        "I don't have the time to talk with him. There are still five people outside."
+      ],
+      "choices": [
+        {
+          "english": "Decide to go to Assunta and tell her that you need her.",
+          "answers": [
+            "Assunta, ho bisogno di lei.",
+            "Ho bisogno di lei."
+          ],
+          "to": "fine_due"
+        },
+        {
+          "english": "Tell the man that he has to go home now.",
+          "answers": [
+            "Adesso deve andare a casa.",
+            "Signore, adesso deve andare a casa."
+          ],
+          "to": "fine_solo"
+        }
+      ]
+    },
+    {
+      "id": "detto",
+      "text": [
+        "Così adesso tutto il paese sa che Assunta ha bisogno di un medico.",
+        "«Allora non deve più lavorare per noi» dice la gente. E nessuno va più da lei.",
+        "Io vado ancora lì con la medicina.",
+        "«Mi ha detto: “Non lo dico a nessuno”» mi dice Assunta. «E poi lo ha detto a tutti». Lei sta bene, ma non fa più la minestra.",
+        "Chi sta male adesso viene da me. Oggi c'è un uomo che non riesce a dormire. Ha già la medicina, ma non va via.",
+        "«Era bello parlare con Assunta» dice. «Adesso non so con chi parlare».",
+        "Io non ho il tempo di parlare con lui. Fuori ci sono ancora cinque persone."
+      ],
+      "english": [
+        "So now the whole village knows that Assunta needs a doctor.",
+        "“Then she mustn't work for us any more,” people say. And nobody goes to her house any more.",
+        "I still go there with the medicine.",
+        "“You said to me, ‘I won't tell anybody,’” Assunta tells me. “And then you told everyone.” She's well, but she doesn't make soup any more.",
+        "Anyone who's ill comes to me now. Today there's a man who can't sleep. He already has the medicine, but he isn't leaving.",
+        "“It was nice talking with Assunta,” he says. “Now I don't know who to talk to.”",
+        "I don't have the time to talk with him. There are still five people outside."
+      ],
+      "choices": [
+        {
+          "english": "Decide to go to Assunta and say you're sorry.",
+          "answers": [
+            "Mi dispiace, Assunta.",
+            "Assunta, mi dispiace."
+          ],
+          "to": "fine_scusa"
+        },
+        {
+          "english": "Tell the man that he has to go home now.",
+          "answers": [
+            "Adesso deve andare a casa.",
+            "Signore, adesso deve andare a casa."
+          ],
+          "to": "fine_solo"
+        }
+      ]
+    },
+    {
+      "id": "fine_minestra",
+      "text": [
+        "«Piace anche a lei?» dice la signora. «Ma allora lei è un bravo medico!»",
+        "E mi fa vedere la mano.",
+        "«Mi fa male da lunedì. Che cosa posso fare?»",
+        "Il giorno dopo da me ci sono tre persone. E alla fine viene tutto il paese.",
+        "Chi sta male viene da me. Chi è triste va da Assunta, a mangiare e a parlare.",
+        "Lei adesso sta bene. E della medicina non sa niente nessuno."
+      ],
+      "english": [
+        "“You like it too?” says the lady. “Well then, you're a good doctor!”",
+        "And she shows me her hand.",
+        "“It's been hurting since Monday. What can I do?”",
+        "The next day there are three people at my place. And in the end the whole village comes.",
+        "Anyone who's ill comes to me. Anyone who's sad goes to Assunta, to eat and talk.",
+        "She's well now. And nobody knows anything about the medicine."
+      ]
+    },
+    {
+      "id": "fine_insieme",
+      "text": [
+        "«Va bene, dottore» dice Assunta. E poi lo dice a tutti:",
+        "«Sto male, e voglio prendere la medicina del dottore».",
+        "Nessuno va via.",
+        "«E la minestra?» dice un uomo.",
+        "«Quella la faccio domani!»",
+        "Il giorno dopo l'uomo viene da me. Gli fa male la testa.",
+        "«Se Assunta va dal medico, posso farlo anch'io» dice.",
+        "Adesso chi sta male viene prima da me, e poi va da Assunta a mangiare e a parlare. In paese stanno tutti meglio."
+      ],
+      "english": [
+        "“All right, doctor,” says Assunta. And then she tells everyone:",
+        "“I'm ill, and I want to take the doctor's medicine.”",
+        "Nobody leaves.",
+        "“And the soup?” says a man.",
+        "“I'll make that tomorrow!”",
+        "The next day the man comes to me. His head hurts.",
+        "“If Assunta goes to the doctor, I can do it too,” he says.",
+        "Now anyone who's ill comes to me first, and then goes to Assunta's to eat and talk. In the village everyone is better."
+      ]
+    },
+    {
+      "id": "fine_tutti",
+      "text": [
+        "«È vero!» dice un uomo. «Abbiamo bisogno di te, Assunta!»",
+        "Lei guarda tutta quella gente.",
+        "«E va bene» mi dice. «Dov'è la medicina?»",
+        "Lunedì Assunta sta già molto meglio, e fa di nuovo la minestra.",
+        "E viene da me un uomo. Gli fa male la testa.",
+        "«Se Assunta va dal medico, posso farlo anch'io» dice. «E dopo vado da lei a mangiare».",
+        "Adesso nel paese si fa così: prima il medico, e poi la minestra."
+      ],
+      "english": [
+        "“That's true!” says a man. “We need you, Assunta!”",
+        "She looks at all those people.",
+        "“All right then,” she tells me. “Where's the medicine?”",
+        "On Monday Assunta is already much better, and she's making soup again.",
+        "And a man comes to me. His head hurts.",
+        "“If Assunta goes to the doctor, I can do it too,” he says. “And afterwards I'll go and eat at her place.”",
+        "Now that's how it's done in the village: first the doctor, and then the soup."
+      ]
+    },
+    {
+      "id": "fine_scusa",
+      "text": [
+        "Assunta è a casa, da sola. Non mi vuole neanche guardare.",
+        "«Mi dispiace, Assunta. La gente è triste senza di lei, e io non ho il tempo di parlare con tutti. Può venire a fare la minestra da me?»",
+        "Lei non dice niente, e io vado via.",
+        "Ma il giorno dopo Assunta è da me con la minestra.",
+        "«Lo faccio per loro, non per lei» mi dice.",
+        "Adesso è da me tutti i giorni. La gente aspetta, mangia e parla con lei. E un giorno Assunta porta una minestra anche a me."
+      ],
+      "english": [
+        "Assunta is at home, on her own. She doesn't even want to look at me.",
+        "“I'm sorry, Assunta. People are sad without you, and I don't have the time to talk with everyone. Can you come and make soup at my place?”",
+        "She doesn't say anything, and I leave.",
+        "But the next day Assunta is at my place with the soup.",
+        "“I'm doing it for them, not for you,” she tells me.",
+        "Now she's at my place every day. People wait, eat and talk with her. And one day Assunta brings a soup to me too."
+      ]
+    },
+    {
+      "id": "fine_due",
+      "text": [
+        "Assunta è a casa, da sola.",
+        "«Lei ha bisogno di me?» dice. «Ma è lei il medico!»",
+        "«Sì, e ho le medicine. Ma non ho il tempo di parlare con tutti. Può venire a fare la minestra da me?»",
+        "Assunta è di nuovo felice.",
+        "«Domani sono lì» dice.",
+        "Adesso è da me tutti i giorni. La gente aspetta, mangia e parla con lei. E a volte, dopo la minestra, qualcuno sta già bene e va a casa."
+      ],
+      "english": [
+        "Assunta is at home, on her own.",
+        "“You need me?” she says. “But you're the doctor!”",
+        "“Yes, and I have the medicines. But I don't have the time to talk with everyone. Can you come and make soup at my place?”",
+        "Assunta is happy again.",
+        "“I'll be there tomorrow,” she says.",
+        "Now she's at my place every day. People wait, eat and talk with her. And sometimes, after the soup, someone is already fine and goes home."
+      ]
+    },
+    {
+      "id": "fine_solo",
+      "text": [
+        "L'uomo va via senza dire niente.",
+        "Adesso sono il medico di tutti, e sono al lavoro tutto il giorno. Le medicine ci sono, ma la gente è sempre più triste.",
+        "L'uomo non viene più da me. Forse ancora non riesce a dormire.",
+        "E Assunta è a casa, da sola. Sta bene, ma non è felice neanche lei."
+      ],
+      "english": [
+        "The man leaves without saying anything.",
+        "Now I'm everyone's doctor, and I'm at work all day. The medicines are there, but people are sadder and sadder.",
+        "The man doesn't come to me any more. Maybe he still can't sleep.",
+        "And Assunta is at home, on her own. She's well, but she isn't happy either."
+      ]
+    }
+  ]
+}

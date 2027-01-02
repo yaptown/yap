@@ -1,0 +1,629 @@
+{
+  "language": "zho-hans",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "今天的鱼",
+  "title_english": "Today's Fish",
+  "genre": "spy comedy",
+  "names": [
+    "老鹰"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "市场"
+      ],
+      "english": "market"
+    },
+    {
+      "forms": [
+        "暗号"
+      ],
+      "english": "password, code phrase"
+    },
+    {
+      "forms": [
+        "女儿"
+      ],
+      "english": "daughter"
+    },
+    {
+      "forms": [
+        "老奶奶"
+      ],
+      "english": "old lady"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "今天我妈要来我家吃饭。她打电话说：“我去买鱼，你什么都别买。”",
+        "可是我不想让她买，就自己先去了市场。",
+        "“老板，今天的鱼怎么样？”我问。",
+        "卖鱼的老板看着我，很小心地说：“今天的鱼都想回家。”",
+        "“什么？”我问。",
+        "“‘今天的鱼怎么样’，这就是暗号！”老板说，“你就是老鹰！我是新来的，没见过你，可是我一直在等你！”",
+        "我不知道老鹰是谁。我只是来买鱼的。"
+      ],
+      "english": [
+        "Today Mom is coming to my home for dinner. On the phone she said, “I'll buy the fish. Don't you buy anything.”",
+        "But I don't want her to have to buy it, so I've gone to the market myself first.",
+        "“How's the fish today?” I ask the fish seller.",
+        "The fish seller looks at me and says, very carefully, “Today's fish all want to go home.”",
+        "“What?” I ask.",
+        "“'How's the fish today?' That's the password!” he says. “You're Eagle! I'm new here and I've never seen you, but I've been waiting for you!”",
+        "I don't know who Eagle is. I just came to buy fish."
+      ],
+      "choices": [
+        {
+          "english": "Tell him you're not Eagle.",
+          "answers": [
+            "我不是老鹰。",
+            "我不是老鹰，我只想买鱼。",
+            "不，我不是老鹰。"
+          ],
+          "to": "not"
+        },
+        {
+          "english": "Ask him who Eagle is.",
+          "answers": [
+            "老鹰是谁？",
+            "谁是老鹰？"
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Tell him that yes, you're Eagle.",
+          "answers": [
+            "对，我就是老鹰。",
+            "对，我是老鹰。",
+            "是的，我是老鹰。"
+          ],
+          "to": "task"
+        }
+      ]
+    },
+    {
+      "id": "not",
+      "text": [
+        "“你当然会这么说，”老板说，“老鹰最小心了，不会告诉别人自己是谁。”",
+        "他不相信我。我说什么都没有用。"
+      ],
+      "english": [
+        "“Of course you'd say that,” says the fish seller. “Eagle is the most careful of all, and would never tell anybody.”",
+        "He doesn't believe me. Nothing I say is any use."
+      ],
+      "choices": [
+        {
+          "english": "Ask him who Eagle is.",
+          "answers": [
+            "老鹰是谁？",
+            "谁是老鹰？",
+            "那老鹰是谁？"
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Tell him you're really not Eagle.",
+          "answers": [
+            "我真的不是老鹰。",
+            "可是我真的不是老鹰。",
+            "真的，我不是老鹰。"
+          ],
+          "to": "real"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "“你还不相信我？好，我告诉你，”老板说，“我这里有给警察的照片。可是我不能自己去找警察，会有人看到。所以我把照片给老鹰，老鹰再给警察。”",
+        "“暗号就是‘今天的鱼怎么样’？”",
+        "“对。”",
+        "“可是来买鱼的人都会这么问！”",
+        "“不会，”老板说，“他们都问‘多少钱’。”"
+      ],
+      "english": [
+        "“You still don't trust me? All right, I'll tell you,” says the fish seller. “I have photos for the police. But I can't go to the police myself, because somebody would see. So I give the photos to Eagle, and Eagle gives them to the police.”",
+        "“And the password is 'How's the fish today?'”",
+        "“Yes.”",
+        "“But everybody who buys fish asks that!”",
+        "“No,” says the fish seller. “They all ask 'How much?'”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you're Eagle.",
+          "answers": [
+            "好吧，我是老鹰。",
+            "好，我就是老鹰。",
+            "好吧，我就是老鹰。"
+          ],
+          "to": "task"
+        },
+        {
+          "english": "Tell him you're really not Eagle.",
+          "answers": [
+            "我真的不是老鹰。",
+            "可是我真的不是老鹰。",
+            "真的，我不是老鹰。"
+          ],
+          "to": "real"
+        }
+      ]
+    },
+    {
+      "id": "task",
+      "text": [
+        "老板马上给了我一条鱼。",
+        "“鱼里面有一张照片，”他说，“照片上的人拿走了别人很多钱，警察正在找他。你把鱼给我们的人。”",
+        "“你们的人是谁？”我问。",
+        "“会有人问你：‘吃饭了吗？’那就是我们的人。”",
+        "“可是大家都会问‘吃饭了吗’！”",
+        "“所以没有人会注意啊！”老板高兴地说。"
+      ],
+      "english": [
+        "The fish seller gives me a fish at once.",
+        "“There's a photo inside the fish,” he says. “The man in the photo took a lot of other people's money, and the police are looking for him. Give the fish to our contact.”",
+        "“Who's your contact?” I ask.",
+        "“Somebody will ask you, 'Have you eaten?' That's our contact.”",
+        "“But everybody asks 'Have you eaten?'!”",
+        "“That's why nobody will notice!” the fish seller says happily."
+      ],
+      "choices": [
+        {
+          "english": "Tell him OK, you'll go and find that person.",
+          "answers": [
+            "好，我去找他。",
+            "好，我去找那个人。",
+            "好的，我去找你们的人。"
+          ],
+          "to": "street"
+        },
+        {
+          "english": "Tell him your mom is coming, you have to go home.",
+          "answers": [
+            "我妈要来，我得回家。",
+            "我妈要来，我要回家了。",
+            "我得回家，我妈要来。"
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "street",
+      "text": [
+        "我拿着鱼出来，看见了一个老奶奶。她家就在我家那边。",
+        "“吃饭了吗？”她问。",
+        "她是老板说的人吗？可是她每天都这么问我。"
+      ],
+      "english": [
+        "I come out with the fish and see an old lady. She lives near my home.",
+        "“Have you eaten?” she asks.",
+        "Is she the person he meant? But she asks me that every day."
+      ],
+      "choices": [
+        {
+          "english": "Tell her the fish is for her.",
+          "answers": [
+            "这鱼是给您的。",
+            "这是给您的鱼。",
+            "鱼给您。"
+          ],
+          "to": "granny"
+        },
+        {
+          "english": "Tell her you've eaten.",
+          "answers": [
+            "我吃了。",
+            "吃了，谢谢。",
+            "我吃过了。"
+          ],
+          "to": "police"
+        }
+      ]
+    },
+    {
+      "id": "police",
+      "text": [
+        "奶奶走了。然后又有一个人过来问我：“吃饭了吗？”",
+        "我看看他。他是个警察。"
+      ],
+      "english": [
+        "The old lady leaves. Then somebody else comes over and asks me, “Have you eaten?”",
+        "I look at him. He's a policeman."
+      ],
+      "choices": [
+        {
+          "english": "Tell him the fish is for him.",
+          "answers": [
+            "这鱼是给你的。",
+            "这是给你的鱼。",
+            "鱼给你。"
+          ],
+          "to": "cop"
+        },
+        {
+          "english": "Tell him not yet, you're going home to eat.",
+          "answers": [
+            "还没有，我要回家吃饭。",
+            "还没，我回家吃。",
+            "没有，我现在回家吃饭。"
+          ],
+          "to": "homep"
+        }
+      ]
+    },
+    {
+      "id": "cop",
+      "text": [
+        "“你就是老鹰？谢谢你！”警察说。他拿着鱼，很快就走了。他真的是老板说的人！",
+        "我到家的时候，妈已经来了。她很不高兴。",
+        "“我去市场买鱼，”她说，“可是老板说，他已经把鱼给老鹰了。这怎么可能？我才是老鹰，是我帮警察拿照片的！”",
+        "“你是老鹰？”我说，“你不是老师吗？”",
+        "妈不说话了。她知道自己说得太多了。",
+        "“老板以为我是老鹰，把鱼给了我，”我说，“我已经把它给警察了，照片也在里面。”",
+        "妈笑了。“做得好，”她说，“可是下次，让我去买鱼。今天我们只能出去吃了。”"
+      ],
+      "english": [
+        "“So you're Eagle? Thank you!” says the policeman. He takes the fish and is gone in no time. He really was the contact!",
+        "When I get home, Mom is already there. She's not happy.",
+        "“I went to the market to buy the fish,” she says. “But the fish seller said he'd already given it to Eagle. How can that be? I'm Eagle! I'm the one who gets the photos for the police!”",
+        "“You're Eagle?” I say. “Aren't you a teacher?”",
+        "Mom stops talking. She knows she's said too much.",
+        "“The fish seller thought I was Eagle and gave me the fish,” I say. “I've already given it to the police, with the photo inside.”",
+        "Mom smiles. “Well done,” she says. “But next time, let me buy the fish. Now we'll have to eat out.”"
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "我拿着鱼回家，等了很久，妈才来。她很不高兴。",
+        "“我去市场了，可是老板说，鱼已经给别人了。”她说。然后她看见了我手里的鱼。“这是在哪儿买的？”"
+      ],
+      "english": [
+        "I go home with the fish. I wait for a long time before Mom comes. She's not happy.",
+        "“I went to the market, but the fish seller said he'd already given the fish to somebody else,” she says. Then she sees the fish in my hand. “Where did you buy this?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that the fish seller thinks you're Eagle.",
+          "answers": [
+            "老板以为我是老鹰。",
+            "卖鱼的老板以为我是老鹰。",
+            "市场的老板以为我是老鹰。"
+          ],
+          "to": "reveal"
+        },
+        {
+          "english": "Tell her you bought it at the market, let's eat it.",
+          "answers": [
+            "在市场买的，我们吃吧。",
+            "在市场买的，我们吃鱼吧。",
+            "我在市场买的，吃吧。"
+          ],
+          "to": "cook"
+        }
+      ]
+    },
+    {
+      "id": "homep",
+      "text": [
+        "警察看了看我的鱼，好像想说什么。可是我很快就走了。",
+        "我回家后，等了很久，妈才来。她很不高兴。",
+        "“我去市场了，可是老板说，鱼已经给别人了。”她说。然后她看见了我手里的鱼。“这是在哪儿买的？”"
+      ],
+      "english": [
+        "The policeman looks at my fish as if he wants to say something. But I leave quickly.",
+        "At home, I wait for a long time before Mom comes. She's not happy.",
+        "“I went to the market, but the fish seller said he'd already given the fish to somebody else,” she says. Then she sees the fish in my hand. “Where did you buy this?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that the fish seller thinks you're Eagle.",
+          "answers": [
+            "老板以为我是老鹰。",
+            "卖鱼的老板以为我是老鹰。",
+            "市场的老板以为我是老鹰。"
+          ],
+          "to": "reveal"
+        },
+        {
+          "english": "Tell her you bought it at the market, let's eat it.",
+          "answers": [
+            "在市场买的，我们吃吧。",
+            "在市场买的，我们吃鱼吧。",
+            "我在市场买的，吃吧。"
+          ],
+          "to": "cook"
+        }
+      ]
+    },
+    {
+      "id": "reveal",
+      "text": [
+        "“你不是老鹰，”妈说，“我才是老鹰。”",
+        "“你？你不是老师吗？”",
+        "“我是老师，也是老鹰，我帮警察拿照片。有新照片的时候，我就去买鱼，问老板：‘今天的鱼怎么样？’可是这个老板是新来的，今天先问的是你。”",
+        "她看看鱼。“现在我得把照片给警察。”"
+      ],
+      "english": [
+        "“You're not Eagle,” says Mom. “I am.”",
+        "“You? Aren't you a teacher?”",
+        "“I'm a teacher, and I'm also Eagle. I get photos for the police. Whenever there's a new photo, I go to buy fish and ask, 'How's the fish today?' But this fish seller is new, and today you were the first to ask.”",
+        "She looks at the fish. “Now I have to get the photo to the police.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll go with her.",
+          "answers": [
+            "我跟你一起去。",
+            "我跟你去。",
+            "我也去。"
+          ],
+          "to": "go"
+        },
+        {
+          "english": "Tell her let's eat first.",
+          "answers": [
+            "我们先吃饭吧。",
+            "先吃饭吧。",
+            "我们先吃鱼吧。"
+          ],
+          "to": "eat"
+        }
+      ]
+    },
+    {
+      "id": "cook",
+      "text": [
+        "妈拿着鱼看了看，看见里面有一张照片。",
+        "“我就知道！”她说，“这是老鹰的鱼！”",
+        "“你怎么知道老鹰？”我问。",
+        "“因为我就是老鹰，”妈说，“我是老师，可是我也帮警察拿照片。我去买鱼，说暗号，老板就给我照片。可是这个老板是新来的，今天先去的是你。现在我得把照片给警察。”"
+      ],
+      "english": [
+        "Mom takes a look at the fish and sees that there's a photo inside.",
+        "“I knew it!” she says. “This is Eagle's fish!”",
+        "“How do you know about Eagle?” I ask.",
+        "“Because I'm Eagle,” says Mom. “I'm a teacher, but I also get photos for the police. I go to buy fish, I say the password, and the fish seller gives me a photo. But this fish seller is new, and today you got there first. Now I have to get the photo to the police.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll go with her.",
+          "answers": [
+            "我跟你一起去。",
+            "我跟你去。",
+            "我也去。"
+          ],
+          "to": "go"
+        },
+        {
+          "english": "Tell her let's eat first.",
+          "answers": [
+            "我们先吃饭吧。",
+            "先吃饭吧。",
+            "我们先吃鱼吧。"
+          ],
+          "to": "eat"
+        }
+      ]
+    },
+    {
+      "id": "real",
+      "text": [
+        "“老板，今天的鱼怎么样？”一个女人问。",
+        "这是我妈的声音！",
+        "老板看看她，又看看我。“两个老鹰？”他说。",
+        "“我说过了，我不是老鹰。”我说。",
+        "妈也看见我了。“你怎么在这里？”她问，“我不是让你别买鱼吗？”"
+      ],
+      "english": [
+        "“How's the fish today?” a woman asks the fish seller.",
+        "It's my mom's voice!",
+        "The fish seller looks at her, then at me. “Two Eagles?” he says.",
+        "“I told you, I'm not Eagle,” I say.",
+        "Mom sees me too. “What are you doing here?” she asks. “Didn't I tell you not to buy fish?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Mom if she's Eagle.",
+          "answers": [
+            "妈，你是老鹰吗？",
+            "你就是老鹰？",
+            "妈，你就是老鹰吗？"
+          ],
+          "to": "mom"
+        },
+        {
+          "english": "Tell Mom you're going home, you'll wait for her there.",
+          "answers": [
+            "我先回家，在家等你。",
+            "我回家等你。",
+            "我先回去，在家等你。"
+          ],
+          "to": "secret"
+        }
+      ]
+    },
+    {
+      "id": "mom",
+      "text": [
+        "“你说话小心点！”妈说，“对，我是老鹰。”",
+        "“可是你是老师啊！”",
+        "“我也帮警察拿照片。”妈说。",
+        "老板给了她一条鱼。“里面有一张照片，”他说，“这个人拿走了别人很多钱。会有一个警察来问你：‘吃饭了吗？’你就把鱼给他。”",
+        "“我现在就得去。”妈对我说。"
+      ],
+      "english": [
+        "“Be careful what you say!” says Mom. “Yes, I'm Eagle.”",
+        "“But you're a teacher!”",
+        "“I also get photos for the police,” says Mom.",
+        "The fish seller gives her a fish. “There's a photo inside,” he says. “This man took a lot of other people's money. A policeman will come and ask you, 'Have you eaten?' Give him the fish.”",
+        "“I have to go right now,” Mom tells me."
+      ],
+      "choices": [
+        {
+          "english": "Tell her you'll go with her.",
+          "answers": [
+            "我跟你一起去。",
+            "我跟你去。",
+            "我也去。"
+          ],
+          "to": "go"
+        },
+        {
+          "english": "Tell her let's eat first.",
+          "answers": [
+            "我们先吃饭吧。",
+            "先吃饭吧。",
+            "我们先吃鱼吧。"
+          ],
+          "to": "eat"
+        }
+      ]
+    },
+    {
+      "id": "go",
+      "text": [
+        "“可以，”妈说，“可是你别说话。”",
+        "我们拿着鱼在外面等。很多人过来问我们：“吃饭了吗？”妈都说：“吃了。”",
+        "然后一个警察过来了。“吃饭了吗？”他问。",
+        "“还没有。”妈说。她把鱼给了他。",
+        "警察很快就找到了那个人。妈打电话告诉我的时候，非常高兴。",
+        "“老板那里又有新的鱼了，”她说，“明天你有时间吗？”"
+      ],
+      "english": [
+        "“All right,” says Mom. “But don't say anything.”",
+        "We wait outside with the fish. A lot of people come up and ask us, “Have you eaten?” Mom tells all of them, “Yes.”",
+        "Then a policeman comes up. “Have you eaten?” he asks.",
+        "“Not yet,” says Mom. She gives him the fish.",
+        "The police soon find the man. When Mom calls to tell me, she's very happy.",
+        "“The fish seller has some new fish,” she says. “Do you have time tomorrow?”"
+      ]
+    },
+    {
+      "id": "eat",
+      "text": [
+        "“你说得对，”妈说，“不吃饭，怎么工作？”",
+        "我们在家里吃了鱼。妈做的鱼真的很棒。",
+        "然后她拿着照片出去了。她很快就回来了。",
+        "“警察怎么说？”我问。",
+        "“他问我：‘吃饭了吗？’我说：‘吃了。’我给了他照片，他问：‘鱼呢？’”",
+        "“你怎么说？”",
+        "“我说：‘也吃了。’”"
+      ],
+      "english": [
+        "“You're right,” says Mom. “How can I work if I don't eat?”",
+        "We eat the fish at home. The way Mom makes it is really great.",
+        "Then she goes out with the photo. She's back before long.",
+        "“What did the police say?” I ask.",
+        "“The policeman asked me, 'Have you eaten?' I said, 'Yes.' I gave him the photo, and he asked, 'Where's the fish?'”",
+        "“What did you say?”",
+        "“I said, 'I've eaten that too.'”"
+      ]
+    },
+    {
+      "id": "secret",
+      "text": [
+        "“好，你先回去，”妈说，“我还要跟老板说话，马上就来。”",
+        "我明白了：我妈就是老鹰。可是她不说，我也不问。",
+        "晚上，我们一起吃鱼。妈说了很多工作上的事，就是没有说老鹰。",
+        "吃了鱼，她说：“我得出去一下，见个朋友。”",
+        "我看见她手里还有一条鱼。“给朋友的。”她说。",
+        "“小心点。”我说。",
+        "妈看着我，笑了。“我一直很小心。”她说。"
+      ],
+      "english": [
+        "“OK, you go ahead,” says Mom. “I still have to talk to the fish seller. I'll be right there.”",
+        "Now I understand: my mom is Eagle. But she doesn't say so, and I don't ask.",
+        "In the evening, we eat fish together. Mom tells me a lot about her work, but nothing about Eagle.",
+        "After the fish, she says, “I have to go out for a bit to see a friend.”",
+        "I see that she has another fish in her hand. “It's for my friend,” she says.",
+        "“Be careful,” I say.",
+        "Mom looks at me and smiles. “I'm always careful,” she says."
+      ]
+    },
+    {
+      "id": "granny",
+      "text": [
+        "“给我的？太谢谢你了！”奶奶高兴地拿着鱼走了。",
+        "我到家的时候，妈已经来了。她很不高兴。",
+        "“我去市场买鱼，”她说，“可是老板已经把鱼给老鹰了！我才是老鹰！”",
+        "“你是老鹰？你不是老师吗？”",
+        "“我也帮警察拿照片，”妈说，“鱼里面有一张照片，警察在等着！”",
+        "“老板以为我是老鹰，把鱼给了我，”我说，“可是我把鱼给了一个老奶奶。我知道她住在哪里。”",
+        "我们马上去找奶奶。她正在看照片。",
+        "“鱼里面有一张照片！”她说，“这个人看起来真不错。他结婚了吗？我女儿还没结婚呢！”"
+      ],
+      "english": [
+        "“For me? Thank you so much!” The old lady happily leaves with the fish.",
+        "When I get home, Mom is already there. She's not happy.",
+        "“I went to the market to buy the fish,” she says. “But the fish seller had already given it to Eagle! I'm Eagle!”",
+        "“You're Eagle? Aren't you a teacher?”",
+        "“I also get photos for the police,” says Mom. “There's a photo in the fish, and the police are waiting for it!”",
+        "“The fish seller thought I was Eagle and gave me the fish,” I say. “But I gave it to an old lady. I know where she lives.”",
+        "We go straight to the old lady. She's looking at the photo.",
+        "“There was a photo in the fish!” she says. “This man looks really nice. Is he married? My daughter isn't married yet!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that he took other people's money.",
+          "answers": [
+            "他拿走了别人的钱。",
+            "他拿了别人的钱。",
+            "他拿走了别人很多钱。"
+          ],
+          "to": "bad"
+        },
+        {
+          "english": "Tell her that he's already married.",
+          "answers": [
+            "他已经结婚了。",
+            "他结婚了。"
+          ],
+          "to": "married"
+        }
+      ]
+    },
+    {
+      "id": "bad",
+      "text": [
+        "“别人的钱？”奶奶说，“那不行！”",
+        "“警察正在找他。”妈说。",
+        "“我女儿就是警察！”奶奶说，“让她去找他！”",
+        "她把照片给了女儿。一天后，她女儿就找到了那个人。",
+        "“我女儿终于见到他了，”奶奶对我说，“可是她说，她不喜欢他。”"
+      ],
+      "english": [
+        "“Other people's money?” says the old lady. “Then he won't do!”",
+        "“The police are looking for him,” says Mom.",
+        "“My daughter is a police officer!” says the old lady. “Let her find him!”",
+        "She gives the photo to her daughter. A day later, her daughter finds the man.",
+        "“My daughter finally met him,” the old lady tells me. “But she says she doesn't like him.”"
+      ]
+    },
+    {
+      "id": "married",
+      "text": [
+        "“已经结婚了？那我不要了。”奶奶说。她把照片给了我。",
+        "妈马上拿着照片去找警察了。",
+        "“吃饭了吗？”奶奶问我。",
+        "“还没有。”",
+        "“那就在这里吃吧，鱼还有很多！”",
+        "妈回来的时候，奶奶和我正在吃鱼。妈也坐下来吃。",
+        "“我女儿做什么工作，你们知道吗？”奶奶说，“她是警察。你们看看她的照片吧！”"
+      ],
+      "english": [
+        "“Already married? Then I don't want it,” says the old lady. She gives me the photo.",
+        "Mom goes straight off to the police with the photo.",
+        "“Have you eaten?” the old lady asks me.",
+        "“Not yet.”",
+        "“Then eat here. There's plenty of fish left!”",
+        "When Mom comes back, the old lady and I are eating the fish. Mom sits down and eats too.",
+        "“Do you know what my daughter does?” says the old lady. “She's a police officer. Here, look at her photo!”"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,394 @@
+{
+  "language": "fra",
+  "grams": 1250,
+  "choice_grams": 1000,
+  "title": "Attends-le !",
+  "title_english": "Wait for Him!",
+  "genre": "sport",
+  "names": [
+    "Bastien",
+    "Kerdoncuff",
+    "Tour",
+    "Bretagne"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "vélo"
+      ],
+      "english": "bike"
+    },
+    {
+      "forms": [
+        "équipe"
+      ],
+      "english": "team"
+    },
+    {
+      "forms": [
+        "arrivée"
+      ],
+      "english": "finish line"
+    },
+    {
+      "forms": [
+        "gagner",
+        "gagne",
+        "gagné"
+      ],
+      "english": "to win"
+    },
+    {
+      "forms": [
+        "retard"
+      ],
+      "english": "delay (avoir du retard: to be behind)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Je suis sur mon vélo, sur le Tour de Bretagne. Dans une heure, c'est l'arrivée, et il n'y a personne devant moi. Aujourd'hui, je peux gagner. Moi, je n'ai jamais gagné !",
+        "Demain, on va savoir qui gagne tout le Tour. Et ça peut être Kerdoncuff, le meilleur de mon équipe. Moi, je suis là pour l'équipe.",
+        "Notre chef, c'est Bastien. Il est dans la voiture de l'équipe, et il peut nous parler tout le temps.",
+        "— Kerdoncuff est tombé ! me dit-il. Il est sur son vélo, mais il a mal à la main, et il est tout seul. Tous les autres sont devant lui. À deux, on va plus vite. Sans toi, il ne peut plus gagner le Tour. Attends-le !"
+      ],
+      "english": [
+        "I'm on my bike, in the Tour of Brittany. In an hour, it's the finish line, and there's nobody in front of me. Today, I can win. I've never won!",
+        "Tomorrow, we'll know who wins the whole Tour. And it could be Kerdoncuff, the best on my team. I'm there for the team.",
+        "Our boss is Bastien. He's in the team car, and he can talk to us all the time.",
+        "“Kerdoncuff has fallen!” he says to me. “He's on his bike, but his hand hurts, and he's all alone. All the others are in front of him. Two riders go faster than one. Without you, he can't win the Tour anymore. Wait for him!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you can win.",
+          "answers": [
+            "Mais je peux gagner !",
+            "Mais moi, je peux gagner !"
+          ],
+          "to": "argue"
+        },
+        {
+          "english": "Ask him how Kerdoncuff is.",
+          "answers": [
+            "Comment va Kerdoncuff ?",
+            "Il va comment ?"
+          ],
+          "to": "news"
+        },
+        {
+          "english": "Tell him all right, you'll wait for him.",
+          "answers": [
+            "D'accord, je l'attends.",
+            "Je vais l'attendre."
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "argue",
+      "text": [
+        "— Oui, tu peux gagner aujourd'hui, me dit Bastien. Mais Kerdoncuff, lui, peut gagner le Tour ! S'il est tout seul, il va avoir trop de retard à l'arrivée, et c'est un autre qui va gagner. Et s'il gagne le Tour, il y a beaucoup d'argent pour nous tous."
+      ],
+      "english": [
+        "“Yes, you can win today,” Bastien says to me. “But Kerdoncuff can win the Tour! If he's all alone, he'll be too far behind at the finish line, and somebody else will win. And if he wins the Tour, there's a lot of money for all of us.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to talk to Kerdoncuff.",
+          "answers": [
+            "Je veux parler à Kerdoncuff.",
+            "Je veux lui parler."
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Tell him all right, you'll wait for him.",
+          "answers": [
+            "D'accord, je l'attends.",
+            "Je vais l'attendre."
+          ],
+          "to": "wait"
+        },
+        {
+          "english": "Tell him no, you won't wait for him.",
+          "answers": [
+            "Non. Je ne l'attends pas.",
+            "Je ne l'attends pas."
+          ],
+          "to": "refuse"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "text": [
+        "— Il a très mal à la main, me dit Bastien. Et s'il est tout seul, il va avoir trop de retard à l'arrivée. Il a besoin de toi."
+      ],
+      "english": [
+        "“His hand hurts a lot,” Bastien says to me. “And if he's all alone, he'll be too far behind at the finish line. He needs you.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to talk to Kerdoncuff.",
+          "answers": [
+            "Je veux parler à Kerdoncuff.",
+            "Je veux lui parler."
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Tell him all right, you'll wait for him.",
+          "answers": [
+            "D'accord, je l'attends.",
+            "Je vais l'attendre."
+          ],
+          "to": "wait"
+        },
+        {
+          "english": "Tell him no, you won't wait for him.",
+          "answers": [
+            "Non. Je ne l'attends pas.",
+            "Je ne l'attends pas."
+          ],
+          "to": "refuse"
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "Dans l'équipe, on peut tous se parler, même à vélo.",
+        "— Kerdoncuff, c'est moi. Ça va ?",
+        "— Non, me dit-il. J'ai mal à la main, et je suis tout seul. J'ai besoin de toi. Mais je sais que tu es le premier, et que tu n'as jamais gagné. Alors, fais ce que tu veux."
+      ],
+      "english": [
+        "In the team, we can all talk to each other, even on our bikes.",
+        "“Kerdoncuff, it's me. Are you OK?”",
+        "“No,” he says to me. “My hand hurts, and I'm all alone. I need you. But I know that you're first, and that you've never won. So do what you want.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you'll wait for him.",
+          "answers": [
+            "Je t'attends.",
+            "Je vais t'attendre."
+          ],
+          "to": "wait"
+        },
+        {
+          "english": "Tell him that you're sorry, but you want to win.",
+          "answers": [
+            "Je suis désolé, mais je veux gagner.",
+            "Je suis désolé. Je veux gagner."
+          ],
+          "to": "refuse"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "Alors, je m'arrête, et j'attends Kerdoncuff. Il n'est pas encore là.",
+        "Mais je vois déjà les autres. Ils vont vite, et dans une minute, ils vont être là. Je peux encore gagner, mais il faut partir maintenant !"
+      ],
+      "english": [
+        "So I stop, and I wait for Kerdoncuff. He isn't here yet.",
+        "But I can already see the others. They're going fast, and in a minute, they'll be here. I can still win, but I have to leave now!"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to stay here.",
+          "answers": [
+            "Je vais rester ici.",
+            "Moi, je vais rester ici."
+          ],
+          "to": "arrives"
+        },
+        {
+          "english": "Say that you can't wait for him.",
+          "answers": [
+            "Je ne peux pas l'attendre.",
+            "Je ne peux pas attendre."
+          ],
+          "to": "refuse"
+        }
+      ]
+    },
+    {
+      "id": "refuse",
+      "text": [
+        "Je vais très vite. Et dans la voiture, Bastien est en colère.",
+        "— Qu'est-ce que tu fais ? me dit-il. Je t'ai dit : attends-le ! Si tu ne l'attends pas, je ne veux plus de toi dans l'équipe !"
+      ],
+      "english": [
+        "I go very fast. And in the car, Bastien is angry.",
+        "“What are you doing?” he says to me. “I told you: wait for him! If you don't wait for him, I don't want you on the team anymore!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're not on the team anymore, then.",
+          "answers": [
+            "Alors, je ne suis plus dans l'équipe.",
+            "D'accord, je ne suis plus dans l'équipe."
+          ],
+          "to": "endfired"
+        },
+        {
+          "english": "Ask him if he has ever won.",
+          "answers": [
+            "Et toi, Bastien, tu as déjà gagné ?",
+            "Tu as déjà gagné, toi ?"
+          ],
+          "to": "bastien"
+        },
+        {
+          "english": "Tell him all right, you'll wait for him.",
+          "answers": [
+            "D'accord, je l'attends.",
+            "Je vais l'attendre."
+          ],
+          "to": "arrives"
+        }
+      ]
+    },
+    {
+      "id": "bastien",
+      "text": [
+        "— Moi ? me dit Bastien. Non. Un jour, j'étais le premier, comme toi. Mais mon chef m'a dit d'attendre le meilleur de l'équipe, et je l'ai fait. Et après ça, je n'ai jamais gagné.",
+        "— Et tu as bien fait de l'attendre ?",
+        "— Je ne sais pas. Je me demande ça tous les jours.",
+        "Il n'est plus en colère.",
+        "— Alors, fais ce que tu veux, me dit-il. Tu peux rester dans l'équipe."
+      ],
+      "english": [
+        "“Me?” Bastien says to me. “No. One day, I was first, like you. But my boss told me to wait for the best on the team, and I did it. And after that, I never won.”",
+        "“And were you right to wait for him?”",
+        "“I don't know. I ask myself that every day.”",
+        "He isn't angry anymore.",
+        "“So do what you want,” he says to me. “You can stay on the team.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you want to win.",
+          "answers": [
+            "Je veux gagner.",
+            "Moi, je veux gagner."
+          ],
+          "to": "endwin"
+        },
+        {
+          "english": "Tell him that you're going to wait for Kerdoncuff.",
+          "answers": [
+            "Je vais attendre Kerdoncuff.",
+            "Je vais l'attendre."
+          ],
+          "to": "arrives"
+        }
+      ]
+    },
+    {
+      "id": "arrives",
+      "text": [
+        "J'attends. Et voilà les autres. Maintenant, ils sont devant moi.",
+        "Puis Kerdoncuff est là, sur son vélo.",
+        "— Merci, me dit-il. On y va !",
+        "À deux, on va très, très vite. Et juste avant l'arrivée, je vois les autres devant nous ! Kerdoncuff n'a plus trop de retard. Il peut encore gagner le Tour demain.",
+        "— Tu as fait ça pour moi, me dit-il. Alors, si tu veux, je peux t'aider à gagner aujourd'hui. Mais j'ai mal. Si je vais trop vite maintenant, je ne sais pas si je peux gagner demain."
+      ],
+      "english": [
+        "I wait. And here are the others. Now they're in front of me.",
+        "Then Kerdoncuff is there, on his bike.",
+        "“Thank you,” he says to me. “Let's go!”",
+        "With two of us, we go very, very fast. And just before the finish line, I see the others in front of us! Kerdoncuff isn't too far behind anymore. He can still win the Tour tomorrow.",
+        "“You did that for me,” he says to me. “So, if you want, I can help you win today. But I'm in pain. If I go too fast now, I don't know if I can win tomorrow.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you want to win today.",
+          "answers": [
+            "Oui, je veux gagner aujourd'hui.",
+            "Oui, je veux gagner."
+          ],
+          "to": "endhelp"
+        },
+        {
+          "english": "Tell him no, he has to win the Tour.",
+          "answers": [
+            "Non, tu dois gagner le Tour.",
+            "Non. Toi, tu dois gagner demain."
+          ],
+          "to": "endtour"
+        }
+      ]
+    },
+    {
+      "id": "endfired",
+      "text": [
+        "Je suis le premier à l'arrivée. J'ai gagné ! Tout le monde veut me voir, tout le monde veut me parler.",
+        "Puis je vois Kerdoncuff. Il est arrivé bien après les autres, et il ne peut plus gagner le Tour. Il est tout seul, et il ne parle à personne.",
+        "— Tu as gagné, me dit Bastien. Mais demain, tu ne viens pas avec nous.",
+        "Le jour d'après, ils sont tous sur leur vélo, et moi, je suis chez moi. Je suis heureux d'avoir gagné. Mais je n'ai plus d'équipe."
+      ],
+      "english": [
+        "I'm the first at the finish line. I've won! Everybody wants to see me, everybody wants to talk to me.",
+        "Then I see Kerdoncuff. He arrived well after the others, and he can't win the Tour anymore. He's all alone, and he isn't talking to anybody.",
+        "“You won,” Bastien says to me. “But tomorrow, you're not coming with us.”",
+        "The day after, they're all on their bikes, and I'm at home. I'm happy that I won. But I don't have a team anymore."
+      ]
+    },
+    {
+      "id": "endwin",
+      "text": [
+        "Je suis le premier à l'arrivée. J'ai gagné ! Et Bastien est là.",
+        "— Tu l'as fait ! me dit-il. Je suis vraiment heureux pour toi.",
+        "Puis je vois Kerdoncuff. Il est arrivé bien après les autres, et il ne peut plus gagner le Tour.",
+        "— C'est difficile pour moi, me dit-il. Mais j'ai déjà beaucoup gagné, et toi, jamais. Alors, ce soir, on va boire un verre, et c'est à toi de payer !"
+      ],
+      "english": [
+        "I'm the first at the finish line. I've won! And Bastien is there.",
+        "“You did it!” he says to me. “I'm really happy for you.”",
+        "Then I see Kerdoncuff. He arrived well after the others, and he can't win the Tour anymore.",
+        "“It's hard for me,” he says to me. “But I've already won a lot, and you never have. So tonight, we're going for a drink, and you're paying!”"
+      ]
+    },
+    {
+      "id": "endhelp",
+      "text": [
+        "— Alors, viens avec moi, me dit Kerdoncuff.",
+        "Il est devant, et il va très, très vite. Et puis il n'y a plus personne devant nous !",
+        "— Vas-y maintenant ! me dit-il.",
+        "Et je suis le premier à l'arrivée. J'ai gagné !",
+        "Mais le jour d'après, Kerdoncuff a encore plus mal à la main. Il ne peut pas aller vite, et c'est un autre qui gagne le Tour.",
+        "— C'est à cause de moi ?",
+        "— Non, me dit-il. Tu as fait quelque chose pour moi, et j'ai fait quelque chose pour toi. C'est bien comme ça."
+      ],
+      "english": [
+        "“Then come with me,” Kerdoncuff says to me.",
+        "He's in front, and he goes very, very fast. And then there's nobody in front of us anymore!",
+        "“Go now!” he says to me.",
+        "And I'm the first at the finish line. I've won!",
+        "But the day after, Kerdoncuff's hand hurts even more. He can't go fast, and somebody else wins the Tour.",
+        "“Is it because of me?”",
+        "“No,” he says to me. “You did something for me, and I did something for you. It's fine this way.”"
+      ]
+    },
+    {
+      "id": "endtour",
+      "text": [
+        "Les autres sont devant nous à l'arrivée. Je n'ai pas gagné.",
+        "Mais le jour d'après, Kerdoncuff gagne le Tour ! Tout le monde veut le voir, tout le monde veut lui parler. Et lui, il est venu me voir, moi.",
+        "— Regardez-le ! dit-il à tout le monde. Hier, j'étais tout seul, et il était le premier. Attendre, c'est difficile, et il l'a fait pour moi. Ce Tour, il est à nous deux !",
+        "Moi, je n'ai toujours pas gagné. Mais je suis très heureux."
+      ],
+      "english": [
+        "The others are in front of us at the finish line. I didn't win.",
+        "But the day after, Kerdoncuff wins the Tour! Everybody wants to see him, everybody wants to talk to him. But he came to see me.",
+        "“Look at him!” he says to everybody. “Yesterday, I was all alone, and he was first. Waiting is hard, and he did it for me. This Tour belongs to both of us!”",
+        "I still haven't won. But I'm very happy."
+      ]
+    }
+  ]
+}

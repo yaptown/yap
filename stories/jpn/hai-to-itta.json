@@ -1,0 +1,509 @@
+{
+  "language": "jpn",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "「はい」と言った",
+  "title_english": "I Said Yes",
+  "genre": "comedy",
+  "names": [
+    "権蔵",
+    "竹山"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "鬼",
+        "悪い子はいるか"
+      ],
+      "english": "ogre (悪い子はいるか: Are there any bad children here?)"
+    },
+    {
+      "forms": [
+        "声"
+      ],
+      "english": "voice"
+    },
+    {
+      "forms": [
+        "怖くない",
+        "怖かった",
+        "怖ければ",
+        "怖がる"
+      ],
+      "english": "not scary (怖かった: was scary; 怖ければ: if they are afraid; 怖がる: to be afraid of)"
+    },
+    {
+      "forms": [
+        "泣く",
+        "泣いて",
+        "泣いた",
+        "泣いている",
+        "泣いていない",
+        "泣かなかった"
+      ],
+      "english": "to cry"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "僕は先週、この小さな村に来た。でも、村の人の話がよくわからない。村の言葉は、町の言葉と全然違うのだ。",
+        "今朝、権蔵さんという人が、僕に何か言った。でも、僕がわかったのは「今夜」だけだった。",
+        "「わからない」と言うのは難しい。だから、僕は「はい」と言った。",
+        "「そうか！　ありがとう！　ありがとう！」",
+        "近くにいた人達も、みんな僕に「ありがとう」と言う。でも、僕は今夜、何をするんだ？"
+      ],
+      "english": [
+        "Last week I came to live in this little village. But I don't really understand the people here. The village way of talking is completely different from the city's.",
+        "This morning a man called Gonzo said something to me. But the only word I understood was “tonight”.",
+        "It's hard to say “I don't understand.” So I said, “Yes.”",
+        "“Oh, good! Thank you! Thank you!”",
+        "The people nearby all thank me too. But what is it I'm going to do tonight?"
+      ],
+      "choices": [
+        {
+          "english": "Ask what you're going to do.",
+          "answers": [
+            "何をするんですか？",
+            "僕は何をするんですか？",
+            "何をするの？"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Just go home.",
+          "answers": [
+            "家に帰る。",
+            "僕は家に帰る。",
+            "もう家に帰るよ。"
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "権蔵さんは、もう一度説明してくれた。でも、やっぱりわからない。権蔵さんは「ありがとう！」と言って、家に帰る。とても疲れているようだ。",
+        "すると、近くにいた女の人が言った。",
+        "「私は竹山です。私も町から来たの。だから、町の言葉で説明するね。今夜、あなたは鬼になるのよ」",
+        "「鬼？　僕がですか？」",
+        "「この村では、雪の夜に鬼が来るの。もちろん、本当の鬼じゃなくて、村の人なんだけど。鬼は子供がいる家に行って、『悪い子はいるか！』と大きな声で言うの。子供は泣いて、『いい子になる』と約束するのよ」",
+        "「どうして僕が？」",
+        "「いつもは権蔵さんが鬼になるの。でも、今は病気なのよ。ほかに若い男の人はいないし、みんな心配していたの。でも、あなたが『はい』と言ってくれたでしょ？」",
+        "大変だ。僕の声はとても小さい。それに、子供が泣くのを見るのは好きじゃない。"
+      ],
+      "english": [
+        "Gonzo explained it to me again. But I still don't understand. Gonzo says, “Thank you!” and goes home. He looks very tired.",
+        "Then a woman who was nearby spoke.",
+        "“I'm Takeyama. I came from the city too. So I'll explain it in city language. Tonight, you're going to be the ogre.”",
+        "“The ogre? Me?”",
+        "“In this village, an ogre comes on a snowy night. It isn't a real ogre, of course. It's someone from the village. The ogre goes to the houses with children and says in a loud voice, ‘Are there any bad children here?’ The children cry, and promise to be good.”",
+        "“Why me?”",
+        "“Gonzo is always the ogre. But he's ill now. There are no other young men, and everybody was worried. But you said yes, didn't you?”",
+        "This is bad. My voice is very quiet. And I don't like seeing children cry."
+      ],
+      "choices": [
+        {
+          "english": "Ask her how you become an ogre.",
+          "answers": [
+            "どうやって鬼になるんですか？",
+            "どうやって鬼になるの？"
+          ],
+          "to": "house"
+        },
+        {
+          "english": "Say you can't do it.",
+          "answers": [
+            "僕には無理だと思います。",
+            "無理だと思います。",
+            "僕にはできない。"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "僕は家に帰る。すると、村の人達が何人も来た。魚を持ってきた人もいるし、パンを持ってきた人もいる。みんな僕に「ありがとう」と言う。",
+        "最後の人は、近くに住んでいる女の人だった。",
+        "「私は竹山です。私も町から来たの。ねえ、今夜のこと、本当にわかった？　あなたは鬼になるのよ」",
+        "「鬼？　僕がですか？」",
+        "「この村では、雪の夜に鬼が来るの。もちろん、本当の鬼じゃなくて、村の人なんだけど。鬼は子供がいる家に行って、『悪い子はいるか！』と大きな声で言うの。子供は泣いて、『いい子になる』と約束するのよ」",
+        "「どうして僕が？」",
+        "「いつもは権蔵さんが鬼になるの。でも、今は病気なのよ。ほかに若い男の人はいないし、みんな心配していたの。でも、あなたが『はい』と言ってくれたでしょ？」",
+        "大変だ。僕の声はとても小さい。それに、子供が泣くのを見るのは好きじゃない。"
+      ],
+      "english": [
+        "I go home. Then a lot of people from the village came. Some have brought fish, some have brought bread. They all thank me.",
+        "The last to come was a woman who lives nearby.",
+        "“I'm Takeyama. I came from the city too. Listen, do you really understand about tonight? You're going to be the ogre.”",
+        "“The ogre? Me?”",
+        "“In this village, an ogre comes on a snowy night. It isn't a real ogre, of course. It's someone from the village. The ogre goes to the houses with children and says in a loud voice, ‘Are there any bad children here?’ The children cry, and promise to be good.”",
+        "“Why me?”",
+        "“Gonzo is always the ogre. But he's ill now. There are no other young men, and everybody was worried. But you said yes, didn't you?”",
+        "This is bad. My voice is very quiet. And I don't like seeing children cry."
+      ],
+      "choices": [
+        {
+          "english": "Ask her how you become an ogre.",
+          "answers": [
+            "どうやって鬼になるんですか？",
+            "どうやって鬼になるの？"
+          ],
+          "to": "house"
+        },
+        {
+          "english": "Say you can't do it.",
+          "answers": [
+            "僕には無理だと思います。",
+            "無理だと思います。",
+            "僕にはできない。"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "「僕の声は、とても小さいんです。それに、村の言葉がよくわからないんです。だから今朝、『はい』と言ってしまったんです」",
+        "「じゃあ、それを権蔵さんに言った方がいいね」と竹山さんが言う。",
+        "僕は竹山さんと一緒に、権蔵さんの家に行った。",
+        "「今朝、僕がわかったのは『今夜』だけなんです。でも、『はい』と言ってしまったんです」",
+        "権蔵さんは驚いた。そして、ゆっくり、町の言葉で言ってくれた。",
+        "「そうだったのか。じゃあ、俺が行くよ。子供達が鬼を待っているからな」",
+        "権蔵さんは出かけるつもりだ。でも、頭が痛いようで、すぐに座ってしまった。",
+        "「ダメよ！　病気なのに、雪の中に出て行くなんて！」と竹山さんが言う。"
+      ],
+      "english": [
+        "“My voice is very quiet. And I don't really understand the village way of talking. So this morning I just said yes.”",
+        "“Then you'd better tell Gonzo that,” says Takeyama.",
+        "I went with Takeyama to Gonzo's house.",
+        "“This morning, all I understood was ‘tonight’. But I said yes.”",
+        "Gonzo was surprised. Then he answered slowly, in city language.",
+        "“So that's how it was. Then I'll go. The children are waiting for the ogre.”",
+        "Gonzo means to go. But his head seems to hurt, and he had to sit down right away.",
+        "“You can't!” says Takeyama. “Going out in the snow when you're ill!”"
+      ],
+      "choices": [
+        {
+          "english": "Say you'll be the ogre.",
+          "answers": [
+            "僕が鬼になる。",
+            "僕が鬼になるよ。"
+          ],
+          "to": "house2"
+        },
+        {
+          "english": "Say you're going home.",
+          "answers": [
+            "もう家に帰るよ。",
+            "僕は、もう家に帰るよ。"
+          ],
+          "to": "end_no"
+        }
+      ]
+    },
+    {
+      "id": "house",
+      "text": [
+        "僕は竹山さんと一緒に、権蔵さんの家に行った。",
+        "「どうやって鬼になるのか、教えてください」",
+        "「この人は、まだ村の言葉がわからないの。町の言葉で、ゆっくりお願いします」と竹山さんが言った。",
+        "部屋には大きな赤い服がある。鬼の服だ。",
+        "「雪の夜は、とても危険だ。でも、鬼が怖ければ、子供は夜、一人で外に行かない。鬼が来るのは、子供を守るためなんだ」と権蔵さん。",
+        "そして、「悪い子はいるか！」と言った。すごい声だ。外にいた犬が逃げた。",
+        "次は僕だ。",
+        "「あの……悪い子は、いますか？」",
+        "「それじゃ、全然怖くないよ」と竹山さんが言う。"
+      ],
+      "english": [
+        "I went with Takeyama to Gonzo's house.",
+        "“Please teach me how to become the ogre.”",
+        "“He doesn't understand the village way of talking yet,” said Takeyama. “Slowly, please, in city language.”",
+        "In the room there's a big red costume. It's the ogre's costume.",
+        "“A snowy night is very dangerous,” says Gonzo. “But if children are afraid of the ogre, they don't go outside alone at night. The ogre comes to protect the children.”",
+        "Then he said, “Are there any bad children here?” What a voice! A dog that was outside ran away.",
+        "Now it's my turn.",
+        "“Um… are there any bad children here?”",
+        "“That's not scary at all,” says Takeyama."
+      ],
+      "choices": [
+        {
+          "english": "Say it in a louder voice.",
+          "answers": [
+            "もっと大きな声で言う。",
+            "大きな声で、もう一度言う。"
+          ],
+          "to": "night"
+        },
+        {
+          "english": "Ask Gonzo to lend you his voice, over the phone.",
+          "answers": [
+            "電話で、声を貸してください。",
+            "電話で、権蔵さんの声を貸してください。"
+          ],
+          "to": "phone"
+        }
+      ]
+    },
+    {
+      "id": "house2",
+      "text": [
+        "「やってくれるか！　ありがとう！」と権蔵さんは言った。",
+        "今の「ありがとう」は、僕にもよくわかる。",
+        "部屋には大きな赤い服がある。鬼の服だ。",
+        "「雪の夜は、とても危険だ。でも、鬼が怖ければ、子供は夜、一人で外に行かない。鬼が来るのは、子供を守るためなんだ」と権蔵さん。",
+        "「頭が痛いけど、声は大丈夫だ」　そして、「悪い子はいるか！」と言った。すごい声だ。外にいた犬が逃げた。",
+        "次は僕だ。",
+        "「あの……悪い子は、いますか？」",
+        "「それじゃ、全然怖くないよ」と竹山さんが言う。"
+      ],
+      "english": [
+        "“You'll do it? Thank you!” said Gonzo.",
+        "This time I know just what the thank-you is for.",
+        "In the room there's a big red costume. It's the ogre's costume.",
+        "“A snowy night is very dangerous,” says Gonzo. “But if children are afraid of the ogre, they don't go outside alone at night. The ogre comes to protect the children.”",
+        "“My head hurts, but my voice is fine.” Then he said, “Are there any bad children here?” What a voice! A dog that was outside ran away.",
+        "Now it's my turn.",
+        "“Um… are there any bad children here?”",
+        "“That's not scary at all,” says Takeyama."
+      ],
+      "choices": [
+        {
+          "english": "Say it in a louder voice.",
+          "answers": [
+            "もっと大きな声で言う。",
+            "大きな声で、もう一度言う。"
+          ],
+          "to": "night"
+        },
+        {
+          "english": "Ask Gonzo to lend you his voice, over the phone.",
+          "answers": [
+            "電話で、声を貸してください。",
+            "電話で、権蔵さんの声を貸してください。"
+          ],
+          "to": "phone"
+        }
+      ]
+    },
+    {
+      "id": "night",
+      "text": [
+        "僕は何度も何度も言った。夜には、大きな声が出るようになっていた。",
+        "僕は鬼の服を着る。最初の家は、竹山さんの家だ。竹山さんには、小さな女の子がいる。",
+        "僕は家に入る。",
+        "「悪い子はいるか！」",
+        "すごい声だ。自分の声だとは思わなかった。",
+        "「ママ！　鬼が来た！」",
+        "女の子は、竹山さんのところに逃げた。そして、泣いている。"
+      ],
+      "english": [
+        "I said it over and over again. By night, I could do a loud voice.",
+        "I put on the ogre's clothes. The first house is Takeyama's. She has a little girl.",
+        "I go in.",
+        "“Are there any bad children here?”",
+        "What a voice! I'd never have thought it was mine.",
+        "“Mummy! The ogre's here!”",
+        "The girl ran to Takeyama. And she's crying."
+      ],
+      "choices": [
+        {
+          "english": "Say it again: are there any bad children here?",
+          "answers": [
+            "悪い子はいるか！",
+            "もう一度、「悪い子はいるか」と言う。"
+          ],
+          "to": "end_scary"
+        },
+        {
+          "english": "Tell the girl that everything's all right now.",
+          "answers": [
+            "もう大丈夫だよ。",
+            "もう大丈夫。",
+            "大丈夫だよ。"
+          ],
+          "to": "end_gentle"
+        }
+      ]
+    },
+    {
+      "id": "phone",
+      "text": [
+        "「声だけ？　ああ、いいよ。それなら、ここでできる」と権蔵さん。",
+        "夜、僕は鬼の服を着る。服の中には、僕の電話がある。最初の家は、竹山さんの家だ。竹山さんには、小さな女の子がいる。",
+        "僕は家に入る。すると、電話から、権蔵さんのすごい声が聞こえた。",
+        "「悪い子はいるか！」",
+        "「ママ！　鬼が来た！」と女の子は泣いた。",
+        "うまく行った。でも、電話の声は、まだ何か言っている。",
+        "「おい、お母さん。コーヒーはまだか？」",
+        "権蔵さんは、自分の家で、奥さんと話をしているのだ。女の子は、もう泣いていない。",
+        "「鬼さん、コーヒーが好きなの？」"
+      ],
+      "english": [
+        "“Just my voice? Sure,” says Gonzo. “I can do that from here.”",
+        "At night I put on the ogre's clothes. Inside them is my phone. The first house is Takeyama's. She has a little girl.",
+        "I go in. And I heard Gonzo's great voice from the phone.",
+        "“Are there any bad children here?”",
+        "“Mummy! The ogre's here!” The girl started crying.",
+        "It worked. But the voice on the phone is still going on.",
+        "“Hey, Mother. Isn't that coffee ready yet?”",
+        "Gonzo is at home, talking to his wife. The girl isn't crying anymore.",
+        "“Mr Ogre, do you like coffee?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you love coffee.",
+          "answers": [
+            "コーヒーが大好きだ。",
+            "コーヒーが大好きだよ。",
+            "コーヒーがとても好きだよ。"
+          ],
+          "to": "end_coffee"
+        },
+        {
+          "english": "Tell her the truth: it's Gonzo's voice.",
+          "answers": [
+            "これは権蔵さんの声だよ。",
+            "権蔵さんの声なんだよ。",
+            "それは権蔵さんの声だよ。"
+          ],
+          "to": "end_secret"
+        }
+      ]
+    },
+    {
+      "id": "end_scary",
+      "text": [
+        "「いないよ！　私、いい子になる！　ママを手伝う！」",
+        "「約束するか？」",
+        "「うん、約束する！」",
+        "次の朝、竹山さんと女の子が僕の家に来た。",
+        "「昨日の夜、鬼が来たの！　すごく怖かった！　でも、私は約束したから、もう大丈夫なの」",
+        "「そうか。よかったね」と僕は小さな声で言った。女の子は、あの鬼が僕だとは知らない。",
+        "後で、権蔵さんも来た。そして、ゆっくり言った。",
+        "「次の雪の夜も、鬼になってくれるか？」",
+        "「はい」と僕は言った。何に「はい」と言ったのか、今はよくわかっている。"
+      ],
+      "english": [
+        "“No! I'll be good! I'll help Mummy!”",
+        "“Do you promise?”",
+        "“Yes, I promise!”",
+        "The next morning, Takeyama and the girl came to my house.",
+        "“An ogre came last night! It was so scary! But I made a promise, so I'm all right now.”",
+        "“I see. That's good,” I said in my quiet voice. She doesn't know that the ogre was me.",
+        "Later, Gonzo came too. And he said, slowly:",
+        "“Will you be the ogre again, the next snowy night?”",
+        "“Yes,” I said. This time I know exactly what I said yes to."
+      ]
+    },
+    {
+      "id": "end_gentle",
+      "text": [
+        "僕は、いつもの小さな声で言った。すると、女の子は僕を見た。",
+        "「この鬼さん、怖くないね。ねえ、パン、食べる？」",
+        "僕は女の子と一緒に、おいしいパンを食べる。",
+        "「いい子になる？」と僕は言った。",
+        "「うん、なるよ！」",
+        "次の家でも、その次の家でも、僕は小さな声で話をする。その夜、もう誰も泣かなかった。",
+        "次の朝、権蔵さんが僕の家に来た。",
+        "「パンを食べる鬼なんて、聞いたことがないぞ。でも、子供達は、あの鬼が大好きだと言っている」",
+        "権蔵さんは僕に絵を見せる。女の子の絵だ。雪の中に、赤い服の鬼がいる。その手には、大きなパンがある。"
+      ],
+      "english": [
+        "I said it in my usual quiet voice. And the girl looked at me.",
+        "“This ogre isn't scary. Hey, do you want some bread?”",
+        "I eat some delicious bread with the girl.",
+        "“Will you be good?” I said.",
+        "“Yes, I will!”",
+        "At the next house, and the one after that, I talk in my quiet voice. Nobody else cried that night.",
+        "The next morning, Gonzo came to my house.",
+        "“I've never heard of an ogre who eats bread. But the children say they love him.”",
+        "Gonzo shows me a picture. The girl drew it. There's an ogre in red clothes, in the snow. In his hand is a big piece of bread."
+      ]
+    },
+    {
+      "id": "end_coffee",
+      "text": [
+        "「ちょっと待って！」",
+        "女の子は、僕にコーヒーをくれた。その時、電話の声が言った。",
+        "「ああ、おいしい！」",
+        "女の子は驚いた。僕のコーヒーは、まだ僕の手の中にあるのだ。僕は急いで電話を切る。そして、急いでコーヒーを飲む。",
+        "「おいしい？」と女の子。",
+        "「とてもおいしいよ」と僕は小さな声で言った。",
+        "女の子は、すぐに友達みんなに電話した。だから、次の家に行くと、もうコーヒーがある。その次の家にもある。",
+        "その夜、僕はたくさんのコーヒーを飲むことになった。そして、朝まで本を読んでいた。",
+        "この村には、もう、鬼を怖がる子供はいない。でも、雪の夜には、どの家にもコーヒーがある。"
+      ],
+      "english": [
+        "“Wait a moment!”",
+        "The girl gave me a coffee. Just then, the voice on the phone said:",
+        "“Ah, that's good!”",
+        "The girl was surprised. My coffee is still in my hand! I hurry to hang up. Then I hurry to drink the coffee.",
+        "“Is it good?” asks the girl.",
+        "“Very good,” I said in my quiet voice.",
+        "The girl phoned all her friends right away. So when I get to the next house, there's coffee waiting. And at the one after that.",
+        "I ended up drinking a lot of coffee that night. And I was up reading until morning.",
+        "There are no children in this village who are afraid of the ogre anymore. But on snowy nights, there's coffee in every house."
+      ]
+    },
+    {
+      "id": "end_secret",
+      "text": [
+        "「じゃあ、本当の鬼じゃないの？」",
+        "「うん。権蔵さんは病気だから、僕に声を貸してくれたんだ」",
+        "女の子は、少し考えているようだった。",
+        "「私、大きな声が出るよ。一緒に行く！」",
+        "「いいよ」と竹山さんが言った。僕は、女の子と一緒に次の家へ行く。",
+        "「悪い子はいるか！」",
+        "女の子の声は、権蔵さんの声よりすごい。その家の子供達は泣いて、「いい子になる」と約束した。",
+        "「今のは誰だ？」と、電話の中の権蔵さんが言った。",
+        "「竹山さんの家の女の子です」と僕は言った。",
+        "「すごい声だ！　次の雪の夜も、二人で鬼になってくれるか？」",
+        "「うん！」と、女の子は大きな声で言った。"
+      ],
+      "english": [
+        "“Then you're not a real ogre?”",
+        "“No. Gonzo's ill, so he lent me his voice.”",
+        "The girl seemed to think for a moment.",
+        "“I can do a loud voice. I'm coming with you!”",
+        "“All right,” said Takeyama. I go to the next house with the girl.",
+        "“Are there any bad children here?”",
+        "The girl's voice is even greater than Gonzo's. The children in that house cried, and promised to be good.",
+        "“Who was that?” said Gonzo, on the phone.",
+        "“It's the girl from Takeyama's house,” I said.",
+        "“What a voice! Will the two of you be the ogre again, the next snowy night?”",
+        "“Yes!” said the girl, in a loud voice."
+      ]
+    },
+    {
+      "id": "end_no",
+      "text": [
+        "僕は一人で家に帰る。でも、夜、外で声が聞こえた。",
+        "「悪い子はいるか……」",
+        "権蔵さんの声だ。でも、とても小さい。僕は急いで外に行く。権蔵さんが、鬼の服で、雪の中に座っていた。",
+        "僕は竹山さんを呼ぶ。「家にいると約束したのに！」と竹山さんが言う。そして、二人で権蔵さんを病院に連れて行く。",
+        "「もう大丈夫ですよ」と医者が言った。でも、その夜、鬼は子供の家に行けなかった。僕のせいだ。",
+        "次の朝、村の人が、また僕に何か言った。今日は「はい」と言わない。",
+        "「わからないんです。もう一度、ゆっくりお願いします」",
+        "その人は、ゆっくり言ってくれた。「今から、権蔵さんに会いに、病院に行くんだ。一緒に行くか？」",
+        "「はい！」と僕は言った。"
+      ],
+      "english": [
+        "I go home alone. But that night, I heard a voice outside.",
+        "“Are there any bad children here…”",
+        "It's Gonzo's voice. But it's very quiet. I hurry outside. Gonzo was sitting in the snow, in the ogre's clothes.",
+        "I call Takeyama. “You promised to stay at home!” says Takeyama. And the two of us take Gonzo to the hospital.",
+        "“He's all right now,” said the doctor. But the ogre couldn't go to the children's houses that night. It's my fault.",
+        "The next morning, somebody in the village said something to me again. Today I don't say yes.",
+        "“I don't understand. Could you say it again, slowly?”",
+        "He said it slowly for me. “I'm going to the hospital now, to see Gonzo. Do you want to come?”",
+        "“Yes!” I said."
+      ]
+    }
+  ]
+}

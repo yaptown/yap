@@ -1,0 +1,438 @@
+{
+  "language": "spa",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "Lo que perdió mi madre",
+  "title_english": "What My Mother Lost",
+  "genre": "fantasy",
+  "names": [
+    "Adrián",
+    "Silvia",
+    "Canelo",
+    "Tienda",
+    "Recuerdos"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "recuerdo",
+        "recuerdos"
+      ],
+      "english": "memory"
+    },
+    {
+      "forms": [
+        "frasco",
+        "frascos"
+      ],
+      "english": "jar"
+    },
+    {
+      "forms": [
+        "perder",
+        "pierde",
+        "perdiendo",
+        "perdió",
+        "perdí",
+        "perdiste"
+      ],
+      "english": "to lose"
+    },
+    {
+      "forms": [
+        "letrero"
+      ],
+      "english": "sign"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "cocina",
+      "text": [
+        "Vivo con mi madre, Silvia, porque ella me necesita. Mi madre está perdiendo sus recuerdos.",
+        "Primero perdió el nombre de la calle. Luego perdió los recuerdos de mi padre, que murió hace tres años. El doctor dice que no puede hacer nada.",
+        "Esta mañana, en la cocina, mi madre me dijo:",
+        "—Buenos días. ¿Quién es usted?",
+        "Ahora mi madre tampoco sabe quién soy yo."
+      ],
+      "english": [
+        "I live with my mother, Silvia, because she needs me. My mother is losing her memories.",
+        "First she lost the name of the street. Then she lost the memories of my father, who died three years ago. The doctor says that he can't do anything.",
+        "This morning, in the kitchen, my mother said to me:",
+        "“Good morning. Who are you?”",
+        "Now my mother doesn't know who I am either."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're her son.",
+          "answers": [
+            "Soy tu hijo.",
+            "Mamá, soy tu hijo."
+          ],
+          "to": "hijo"
+        },
+        {
+          "english": "Tell her that you're a friend.",
+          "answers": [
+            "Soy un amigo.",
+            "Soy tu amigo."
+          ],
+          "to": "amigo"
+        }
+      ]
+    },
+    {
+      "id": "hijo",
+      "text": [
+        "—¿Mi hijo? —me dijo—. ¿Yo tengo un hijo?",
+        "—Sí, mamá. Me llamo Adrián.",
+        "—Lo siento mucho —dijo, y empezó a llorar.",
+        "Me quedé con ella, y después de un rato ya no estaba triste.",
+        "—Voy a comprar leche para el café —le dije.",
+        "Cerca de casa encontré algo nuevo: la Tienda de los Recuerdos. En la ventana había un letrero: «Todo lo que usted perdió está aquí».",
+        "La tienda estaba llena de frascos.",
+        "—Buenos días —me dijo una mujer—. ¿Qué necesitas?"
+      ],
+      "english": [
+        "“My son?” she said to me. “I have a son?”",
+        "“Yes, Mum. My name is Adrián.”",
+        "“I'm so sorry,” she said, and she started to cry.",
+        "I stayed with her, and after a while she wasn't sad anymore.",
+        "“I'm going to buy milk for the coffee,” I told her.",
+        "Near home I found something new: the Memory Shop. In the window there was a sign: “Everything you lost is here.”",
+        "The shop was full of jars.",
+        "“Good morning,” a woman said to me. “What do you need?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that your mother is losing her memories.",
+          "answers": [
+            "Mi madre pierde sus recuerdos.",
+            "Mi madre está perdiendo sus recuerdos."
+          ],
+          "to": "madre"
+        },
+        {
+          "english": "Ask her what's in the jars.",
+          "answers": [
+            "¿Qué hay en los frascos?",
+            "¿Qué es todo esto?"
+          ],
+          "to": "tienda"
+        }
+      ]
+    },
+    {
+      "id": "amigo",
+      "text": [
+        "—¡Qué bien! —me dijo, muy feliz—. ¿Quiere un café?",
+        "—Sí, gracias. Me llamo Adrián. Voy a comprar leche para el café.",
+        "Ella estaba feliz, pero yo estaba muy triste.",
+        "Cerca de casa encontré algo nuevo: la Tienda de los Recuerdos. En la ventana había un letrero: «Todo lo que usted perdió está aquí».",
+        "La tienda estaba llena de frascos.",
+        "—Buenos días —me dijo una mujer—. ¿Qué necesitas?"
+      ],
+      "english": [
+        "“How nice!” she said to me, very happy. “Do you want a coffee?”",
+        "“Yes, thank you. My name is Adrián. I'm going to buy milk for the coffee.”",
+        "She was happy, but I was very sad.",
+        "Near home I found something new: the Memory Shop. In the window there was a sign: “Everything you lost is here.”",
+        "The shop was full of jars.",
+        "“Good morning,” a woman said to me. “What do you need?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that your mother is losing her memories.",
+          "answers": [
+            "Mi madre pierde sus recuerdos.",
+            "Mi madre está perdiendo sus recuerdos."
+          ],
+          "to": "madre"
+        },
+        {
+          "english": "Ask her what's in the jars.",
+          "answers": [
+            "¿Qué hay en los frascos?",
+            "¿Qué es todo esto?"
+          ],
+          "to": "tienda"
+        }
+      ]
+    },
+    {
+      "id": "tienda",
+      "text": [
+        "—Son recuerdos —me dijo—. Los recuerdos que pierde la gente. ¿Cuál es tu nombre?",
+        "—Adrián.",
+        "La mujer fue a buscar un frasco muy pequeño.",
+        "—Este recuerdo lo perdiste tú —me dijo—. Lo puedes beber. Es un regalo.",
+        "Era como beber agua. De repente vi un perro negro en la playa. ¡Era Canelo, el perro que yo tenía cuando era niño!",
+        "—¿Y también tiene los recuerdos de mi madre? —le pregunté.",
+        "—Claro. ¿Los quieres?",
+        "Yo quería ayudar a mi madre, pero también tenía un poco de miedo de esa mujer."
+      ],
+      "english": [
+        "“They're memories,” she told me. “The memories that people lose. What's your name?”",
+        "“Adrián.”",
+        "The woman went to get a very small jar.",
+        "“You're the one who lost this memory,” she told me. “You can drink it. It's a gift.”",
+        "It was like drinking water. Suddenly I saw a black dog on the beach. It was Canelo, the dog I had when I was a boy!",
+        "“And do you have my mother's memories too?” I asked her.",
+        "“Of course. Do you want them?”",
+        "I wanted to help my mother, but I was also a little afraid of that woman."
+      ],
+      "choices": [
+        {
+          "english": "Say yes, you want your mother's memories.",
+          "answers": [
+            "Sí, los quiero.",
+            "Sí, son para mi madre."
+          ],
+          "to": "madre"
+        },
+        {
+          "english": "Say no thank you, and go home.",
+          "answers": [
+            "No, gracias. Me voy a casa.",
+            "No, me voy a casa."
+          ],
+          "to": "fin_casa"
+        }
+      ]
+    },
+    {
+      "id": "madre",
+      "text": [
+        "—¿Cómo se llama tu madre? —me dijo la mujer.",
+        "—Silvia.",
+        "La mujer fue a buscar dos frascos.",
+        "—Aquí está lo más importante que perdió —me dijo—. En el primero estás tú: tu nombre y toda tu vida con ella. En el otro está tu padre: toda la vida de los dos juntos. Tu madre sólo tiene que beber lo que hay en el frasco, y va a tener los recuerdos otra vez.",
+        "—¿Cuánto dinero quiere? —le pregunté.",
+        "—No quiero dinero. Si quieres un frasco, me tienes que dar uno de tus recuerdos. ¿Qué frasco quieres?"
+      ],
+      "english": [
+        "“What's your mother's name?” the woman said to me.",
+        "“Silvia.”",
+        "The woman went to get two jars.",
+        "“Here is the most important thing she lost,” she told me. “In the first one is you: your name and your whole life with her. In the other one is your father: the two of them and their whole life together. Your mother only has to drink what's in the jar, and she's going to have the memories again.”",
+        "“How much money do you want?” I asked her.",
+        "“I don't want money. If you want a jar, you have to give me one of your memories. Which jar do you want?”"
+      ],
+      "choices": [
+        {
+          "english": "Say you want the first one, with you in it.",
+          "answers": [
+            "Quiero el primero.",
+            "Quiero el primero, por favor."
+          ],
+          "to": "nombre"
+        },
+        {
+          "english": "Say you want the one with your father in it.",
+          "answers": [
+            "Quiero el de mi padre.",
+            "Quiero el frasco de mi padre."
+          ],
+          "to": "padre"
+        },
+        {
+          "english": "Say you want both of them.",
+          "answers": [
+            "Quiero los dos.",
+            "Quiero los dos frascos."
+          ],
+          "to": "dos"
+        }
+      ]
+    },
+    {
+      "id": "nombre",
+      "text": [
+        "—Muy bien —dijo la mujer—. Entonces quiero tu mejor recuerdo de tu madre.",
+        "Mi mejor recuerdo de ella es de la playa. Yo tenía seis años y me perdí. Tenía mucho miedo. Entonces mi madre me encontró y me dijo: «Ya estoy aquí, Adrián».",
+        "—¿Y lo voy a perder para siempre?",
+        "—Sí —dijo la mujer—. Para siempre."
+      ],
+      "english": [
+        "“Very well,” said the woman. “Then I want your best memory of your mother.”",
+        "My best memory of her is from the beach. I was six years old and I got lost. I was very afraid. Then my mother found me and told me, “I'm here now, Adrián.”",
+        "“And am I going to lose it forever?”",
+        "“Yes,” said the woman. “Forever.”"
+      ],
+      "choices": [
+        {
+          "english": "Agree to give her that memory.",
+          "answers": [
+            "Está bien, el recuerdo es para usted.",
+            "De acuerdo, es para usted."
+          ],
+          "to": "fin_nombre"
+        },
+        {
+          "english": "Say no, you don't want to lose that memory.",
+          "answers": [
+            "No quiero perder ese recuerdo.",
+            "No, no lo quiero perder."
+          ],
+          "to": "fin_casa"
+        }
+      ]
+    },
+    {
+      "id": "padre",
+      "text": [
+        "—Muy bien —dijo la mujer—. Entonces quiero tu mejor recuerdo de tu padre.",
+        "Mi mejor recuerdo de él es de la noche en que murió. Estaba muy mal, pero me dijo: «Eres un buen hijo, Adrián. Te quiero mucho».",
+        "—¿Y lo voy a perder para siempre?",
+        "—Sí —dijo la mujer—. Para siempre."
+      ],
+      "english": [
+        "“Very well,” said the woman. “Then I want your best memory of your father.”",
+        "My best memory of him is from the night he died. He was very ill, but he told me, “You're a good son, Adrián. I love you very much.”",
+        "“And am I going to lose it forever?”",
+        "“Yes,” said the woman. “Forever.”"
+      ],
+      "choices": [
+        {
+          "english": "Agree to give her that memory.",
+          "answers": [
+            "Está bien, el recuerdo es para usted.",
+            "De acuerdo, es para usted."
+          ],
+          "to": "fin_padre"
+        },
+        {
+          "english": "Say no, you don't want to lose that memory.",
+          "answers": [
+            "No quiero perder ese recuerdo.",
+            "No, no lo quiero perder."
+          ],
+          "to": "fin_casa"
+        }
+      ]
+    },
+    {
+      "id": "dos",
+      "text": [
+        "—Dos frascos es mucho —dijo la mujer—. Por los dos, quiero todos tus recuerdos de tu madre.",
+        "—¿Todos?",
+        "—Sí. Ella va a saber quién eres tú. Pero tú no vas a saber quién es ella."
+      ],
+      "english": [
+        "“Two jars is a lot,” said the woman. “For both, I want all your memories of your mother.”",
+        "“All of them?”",
+        "“Yes. She's going to know who you are. But you're not going to know who she is.”"
+      ],
+      "choices": [
+        {
+          "english": "Agree to give her all of your memories of your mother.",
+          "answers": [
+            "Está bien, todos son para usted.",
+            "De acuerdo, todos mis recuerdos son para usted."
+          ],
+          "to": "fin_dos"
+        },
+        {
+          "english": "Say that's too much, and you only want the first jar, with you in it.",
+          "answers": [
+            "Es demasiado. Sólo quiero el primero.",
+            "Sólo quiero el primero."
+          ],
+          "to": "nombre"
+        },
+        {
+          "english": "Say no, you're going home with nothing.",
+          "answers": [
+            "No, me voy a casa.",
+            "No quiero nada. Me voy a casa."
+          ],
+          "to": "fin_casa"
+        }
+      ]
+    },
+    {
+      "id": "fin_nombre",
+      "text": [
+        "La mujer se quedó con mi recuerdo, y yo me fui a casa con el frasco. Mi madre no lo quería beber, pero al final lo hizo.",
+        "—¡Adrián! —me dijo—. ¿Dónde está la leche?",
+        "¡Ya sabe quién soy!",
+        "Por la noche encontré una foto. Era mi madre con un niño, en la playa.",
+        "—¿Este niño soy yo? —le pregunté—. Creo que perdí ese recuerdo.",
+        "—Sí, eres tú —me dijo—. Te perdí en la playa, y luego te encontré. Yo sí lo recuerdo. Ven, te voy a hablar de todo eso."
+      ],
+      "english": [
+        "The woman kept my memory, and I went home with the jar. My mother didn't want to drink it, but in the end she did.",
+        "“Adrián!” she said to me. “Where's the milk?”",
+        "She knows who I am now!",
+        "At night I found a photo. It was my mother with a little boy, at the beach.",
+        "“Is this boy me?” I asked her. “I think I lost that memory.”",
+        "“Yes, it's you,” she told me. “I lost you at the beach, and then I found you. I do remember it. Come, I'm going to tell you all about it.”"
+      ]
+    },
+    {
+      "id": "fin_padre",
+      "text": [
+        "La mujer se quedó con mi recuerdo, y yo me fui a casa con el frasco. Mi madre no lo quería beber, pero al final lo hizo.",
+        "Había música en la cocina, y mi madre empezó a bailar.",
+        "—Mi marido nunca quería ir a bailar —me dijo, muy feliz—. ¡Pero siempre iba conmigo!",
+        "Mi madre todavía no sabe quién soy. Y yo ya no sé qué me dijo mi padre la noche en que murió.",
+        "Pero ahora ella me habla de él todos los días. Y después me dice:",
+        "—Usted se parece mucho a mi marido. ¿Quiere bailar?",
+        "Y yo siempre quiero bailar con ella."
+      ],
+      "english": [
+        "The woman kept my memory, and I went home with the jar. My mother didn't want to drink it, but in the end she did.",
+        "There was music in the kitchen, and my mother started to dance.",
+        "“My husband never wanted to go dancing,” she told me, very happy. “But he always went with me!”",
+        "My mother still doesn't know who I am. And I don't know anymore what my father told me the night he died.",
+        "But now she talks to me about him every day. And afterwards she tells me:",
+        "“You look a lot like my husband. Do you want to dance?”",
+        "And I always want to dance with her."
+      ]
+    },
+    {
+      "id": "fin_dos",
+      "text": [
+        "La mujer se quedó con todos mis recuerdos de mi madre. Luego me dio los dos frascos y me dijo:",
+        "—Son para la señora que está en tu casa.",
+        "Era verdad: en la cocina había una señora. Pero ¿quién era?",
+        "Cuando la señora terminó de beber, empezó a llorar.",
+        "—¡Adrián! ¡Hijo mío! —me dijo.",
+        "—Lo siento, señora —le dije—. No sé quién es usted.",
+        "—Soy tu madre —me dijo ella—. Está bien. Tenemos mucho tiempo.",
+        "Ahora ella me habla todos los días de mi padre y de cuando yo era niño. Yo no lo recuerdo, pero me gusta mucho estar con ella. Cada día sé un poco más de mi madre."
+      ],
+      "english": [
+        "The woman kept all my memories of my mother. Then she gave me the two jars and told me:",
+        "“They're for the lady who's in your house.”",
+        "It was true: in the kitchen there was a lady. But who was she?",
+        "When the lady finished drinking, she started to cry.",
+        "“Adrián! My son!” she said to me.",
+        "“I'm sorry, ma'am,” I told her. “I don't know who you are.”",
+        "“I'm your mother,” she told me. “It's all right. We have a lot of time.”",
+        "Now she talks to me every day about my father and about when I was a boy. I don't remember it, but I like being with her very much. Every day I know a little more about my mother."
+      ]
+    },
+    {
+      "id": "fin_casa",
+      "text": [
+        "Me fui a casa sin los recuerdos de mi madre. Ella estaba en la cocina.",
+        "—Buenos días —me dijo—. ¿Quién es usted?",
+        "—Soy Adrián —le dije—. Cuando yo era niño, me perdí en la playa. Tenía mucho miedo. Pero mi madre me encontró.",
+        "—¡Qué buena madre! —me dijo.",
+        "—Sí. Mi madre eres tú.",
+        "—¿Yo? ¡Entonces tengo un hijo! —me dijo, muy feliz.",
+        "Mañana ella no va a saber quién soy, y yo se lo voy a decir otra vez. Mi madre pierde sus recuerdos, pero yo todavía los tengo."
+      ],
+      "english": [
+        "I went home without my mother's memories. She was in the kitchen.",
+        "“Good morning,” she said to me. “Who are you?”",
+        "“I'm Adrián,” I told her. “When I was a boy, I got lost at the beach. I was very afraid. But my mother found me.”",
+        "“What a good mother!” she said to me.",
+        "“Yes. You're my mother.”",
+        "“Me? Then I have a son!” she said to me, very happy.",
+        "Tomorrow she isn't going to know who I am, and I'm going to tell her again. My mother is losing her memories, but I still have them."
+      ]
+    }
+  ]
+}

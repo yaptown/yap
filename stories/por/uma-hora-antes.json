@@ -1,0 +1,524 @@
+{
+  "language": "por",
+  "grams": 1250,
+  "choice_grams": 1000,
+  "title": "Uma hora antes",
+  "title_english": "One Hour Before",
+  "genre": "comedy of manners",
+  "names": [
+    "Bruna",
+    "Felipe",
+    "Japão"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "casamento"
+      ],
+      "english": "wedding"
+    },
+    {
+      "forms": [
+        "festa"
+      ],
+      "english": "party"
+    },
+    {
+      "forms": [
+        "noivo",
+        "noiva"
+      ],
+      "english": "groom (noiva: bride)"
+    },
+    {
+      "forms": [
+        "sabia"
+      ],
+      "english": "knew (você sabia?: did you know?)"
+    },
+    {
+      "forms": [
+        "conta",
+        "contar",
+        "contou",
+        "contei"
+      ],
+      "english": "tells (contar: to tell; contou: told)"
+    },
+    {
+      "forms": [
+        "história"
+      ],
+      "english": "story (que história é essa?: what's this all about?)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Daqui a uma hora, a Bruna vai se casar com o Felipe.",
+        "Eu conheço a Bruna há muito tempo, e ela me conta tudo. Ela tem um café, e esse café é a vida dela.",
+        "As pessoas já estão aqui. Uma senhora vem falar comigo.",
+        "— Eu sou a mãe do Felipe! Estou tão feliz! Primeiro o casamento, e depois o Japão!",
+        "— O Japão?",
+        "— É! O Felipe tem um trabalho no Japão. Ele já disse que sim, e os dois vão viver lá! O pai dele sabe, o irmão dele sabe, todo mundo já sabe! Você não sabia?",
+        "— Não. A Bruna não me contou nada.",
+        "— Ah, ela ainda não sabe — diz a mãe do Felipe. — O Felipe vai contar para ela depois do casamento."
+      ],
+      "english": [
+        "In one hour, Bruna is going to marry Felipe.",
+        "I've known Bruna for a long time, and she tells me everything. She has a café, and that café is her life.",
+        "The people are already here. A lady comes to talk to me.",
+        "“I'm Felipe's mother! I'm so happy! First the wedding, and then Japan!”",
+        "“Japan?”",
+        "“Yes! Felipe has a job in Japan. He's already said yes, and the two of them are going to live there! His father knows, his brother knows, everybody already knows! Didn't you know?”",
+        "“No. Bruna didn't tell me anything.”",
+        "“Oh, she doesn't know yet,” says Felipe's mother. “Felipe is going to tell her after the wedding.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask his mother about Bruna's café.",
+          "answers": [
+            "E o café da Bruna?",
+            "Mas e o café dela?",
+            "E o café dela?"
+          ],
+          "to": "cafe"
+        },
+        {
+          "english": "Go and talk to Felipe.",
+          "answers": [
+            "Preciso falar com o Felipe.",
+            "Vou falar com o Felipe.",
+            "Tenho que falar com o Felipe."
+          ],
+          "to": "felipe"
+        },
+        {
+          "english": "Go and talk to Bruna.",
+          "answers": [
+            "Preciso falar com a Bruna.",
+            "Vou falar com a Bruna.",
+            "Tenho que falar com a Bruna."
+          ],
+          "to": "bruna"
+        }
+      ]
+    },
+    {
+      "id": "cafe",
+      "text": [
+        "— O café? — diz a mãe do Felipe. — No Japão também tem café!",
+        "— Mas o café da Bruna é a vida dela.",
+        "— Agora a vida dela é com o Felipe! Ela vai ficar tão feliz!",
+        "Eu acho que ela não vai ficar nada feliz."
+      ],
+      "english": [
+        "“The café?” says Felipe's mother. “They have coffee in Japan too!”",
+        "“But Bruna's café is her life.”",
+        "“Now her life is with Felipe! She's going to be so happy!”",
+        "I think she isn't going to be happy at all."
+      ],
+      "choices": [
+        {
+          "english": "Go and talk to Felipe.",
+          "answers": [
+            "Preciso falar com o Felipe.",
+            "Vou falar com o Felipe.",
+            "Tenho que falar com o Felipe."
+          ],
+          "to": "felipe"
+        },
+        {
+          "english": "Go and talk to Bruna.",
+          "answers": [
+            "Preciso falar com a Bruna.",
+            "Vou falar com a Bruna.",
+            "Tenho que falar com a Bruna."
+          ],
+          "to": "bruna"
+        }
+      ]
+    },
+    {
+      "id": "felipe",
+      "text": [
+        "O Felipe está sozinho. Ele ainda não está pronto.",
+        "— Felipe, que história é essa de Japão?",
+        "— Quem te contou?",
+        "— A sua mãe.",
+        "— A minha mãe nunca para de falar — diz ele. — É um trabalho muito bom, e eu já disse que sim. Mas a Bruna ainda não sabe. Estou com medo. Ela tem o café. Será que ela ainda vai se casar comigo? Por favor, você não pode dizer nada! Eu vou falar com ela depois da festa."
+      ],
+      "english": [
+        "Felipe is alone. He isn't ready yet.",
+        "“Felipe, what's this about Japan?”",
+        "“Who told you?”",
+        "“Your mother.”",
+        "“My mother never stops talking,” he says. “It's a very good job, and I've already said yes. But Bruna doesn't know yet. I'm scared. She has the café. Will she still marry me? Please, you can't say anything! I'm going to talk to her after the party.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he has to talk to her now.",
+          "answers": [
+            "Você tem que falar com ela agora.",
+            "Você precisa falar com ela agora."
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Tell him that you're going to talk to her yourself.",
+          "answers": [
+            "Eu vou falar com ela.",
+            "Então eu vou falar com ela."
+          ],
+          "to": "told_felipe"
+        },
+        {
+          "english": "Say all right, you won't say anything.",
+          "answers": [
+            "Tudo bem, não vou dizer nada.",
+            "Está bem, eu não vou dizer nada.",
+            "Não vou dizer nada."
+          ],
+          "to": "party"
+        }
+      ]
+    },
+    {
+      "id": "bruna",
+      "text": [
+        "Eu nunca vi a Bruna tão feliz.",
+        "— É você! Que bom! — diz ela. — E aí? Como eu estou?"
+      ],
+      "english": [
+        "I've never seen Bruna so happy.",
+        "“It's you! Great!” she says. “So? How do I look?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that Felipe has a job in Japan.",
+          "answers": [
+            "O Felipe tem um trabalho no Japão.",
+            "Bruna, o Felipe tem um trabalho no Japão."
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Don't tell her. Say you've never seen her so happy.",
+          "answers": [
+            "Nunca te vi tão feliz.",
+            "Eu nunca te vi tão feliz."
+          ],
+          "to": "party"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "— No Japão? — diz Bruna. — O meu Felipe?",
+        "— A mãe dele me contou. Ele já disse que sim.",
+        "— A mãe dele sabe? E quem mais?",
+        "— Todo mundo.",
+        "— Todo mundo? E eu não sabia de nada! E o meu café? O que ele acha que eu vou fazer com o meu café?",
+        "Agora ela não está mais feliz.",
+        "— E o casamento é daqui a uma hora! — diz ela. — O que eu devo fazer?"
+      ],
+      "english": [
+        "“In Japan?” says Bruna. “My Felipe?”",
+        "“His mother told me. He's already said yes.”",
+        "“His mother knows? And who else?”",
+        "“Everybody.”",
+        "“Everybody? And I didn't know anything! And my café? What does he think I'm going to do with my café?”",
+        "Now she isn't happy anymore.",
+        "“And the wedding is in an hour!” she says. “What should I do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to talk to Felipe first.",
+          "answers": [
+            "Você tem que falar com o Felipe primeiro.",
+            "Primeiro você tem que falar com ele.",
+            "Primeiro você precisa falar com o Felipe."
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Tell her it's better not to get married today.",
+          "answers": [
+            "É melhor não se casar hoje.",
+            "É melhor você não se casar hoje."
+          ],
+          "to": "end_party"
+        }
+      ]
+    },
+    {
+      "id": "told_felipe",
+      "text": [
+        "— Não, por favor! — diz Felipe. Mas eu não posso esperar.",
+        "Eu vou falar com a Bruna. Ela está tão feliz!",
+        "— É você! Que bom! — diz ela. — E aí? Como eu estou?",
+        "— Bruna, o Felipe tem um trabalho no Japão.",
+        "— No Japão? — diz Bruna. — O meu Felipe?",
+        "— É. Ele já disse que sim. A mãe dele me contou, e ele também.",
+        "— A mãe dele sabe? E quem mais?",
+        "— Todo mundo.",
+        "— Todo mundo? E eu não sabia de nada! E o meu café? O que ele acha que eu vou fazer com o meu café?",
+        "Agora ela não está mais feliz.",
+        "— E o casamento é daqui a uma hora! — diz ela. — O que eu devo fazer?"
+      ],
+      "english": [
+        "“No, please!” says Felipe. But I can't wait.",
+        "I go and talk to Bruna. She's so happy!",
+        "“It's you! Great!” she says. “So? How do I look?”",
+        "“Bruna, Felipe has a job in Japan.”",
+        "“In Japan?” says Bruna. “My Felipe?”",
+        "“Yes. He's already said yes. His mother told me, and so did he.”",
+        "“His mother knows? And who else?”",
+        "“Everybody.”",
+        "“Everybody? And I didn't know anything! And my café? What does he think I'm going to do with my café?”",
+        "Now she isn't happy anymore.",
+        "“And the wedding is in an hour!” she says. “What should I do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to talk to Felipe first.",
+          "answers": [
+            "Você tem que falar com o Felipe primeiro.",
+            "Primeiro você tem que falar com ele.",
+            "Primeiro você precisa falar com o Felipe."
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Tell her it's better not to get married today.",
+          "answers": [
+            "É melhor não se casar hoje.",
+            "É melhor você não se casar hoje."
+          ],
+          "to": "end_party"
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "A Bruna quer falar com o Felipe agora. Logo depois ele vem, e a mãe dele vem atrás.",
+        "— Não, não, não! O noivo não pode ver a noiva antes do casamento!",
+        "— Hoje pode — diz Bruna. — Felipe, eu já sei do Japão. Por que você não me disse nada?",
+        "— Eu estava com medo de você dizer não.",
+        "— Para o Japão ou para o casamento?",
+        "— Para os dois.",
+        "— O problema não é o Japão, Felipe. O problema é que você não me disse a verdade.",
+        "— Eu sei. Posso ligar para o Japão agora e dizer que não vou. Eu quero ficar com você.",
+        "A Bruna olha para mim.",
+        "— E você? O que você acha?"
+      ],
+      "english": [
+        "Bruna wants to talk to Felipe now. Right after that he comes, and his mother comes after him.",
+        "“No, no, no! The groom can't see the bride before the wedding!”",
+        "“Today he can,” says Bruna. “Felipe, I already know about Japan. Why didn't you tell me anything?”",
+        "“I was scared you'd say no.”",
+        "“To Japan or to the wedding?”",
+        "“To both.”",
+        "“The problem isn't Japan, Felipe. The problem is that you didn't tell me the truth.”",
+        "“I know. I can call Japan now and say I'm not going. I want to be with you.”",
+        "Bruna looks at me.",
+        "“And you? What do you think?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that they have to get married.",
+          "answers": [
+            "Vocês têm que se casar.",
+            "Eu acho que vocês têm que se casar.",
+            "Acho que vocês têm que se casar."
+          ],
+          "to": "end_wedding"
+        },
+        {
+          "english": "Say it's better to wait.",
+          "answers": [
+            "É melhor esperar.",
+            "Eu acho que é melhor esperar.",
+            "Acho que é melhor esperar."
+          ],
+          "to": "end_party"
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "— Está bem — diz Felipe. — Mas vem comigo, por favor.",
+        "O Felipe e eu vamos falar com a Bruna. Mas a mãe dele está ali.",
+        "— Não, não, não! O noivo não pode ver a noiva antes do casamento!",
+        "— Hoje pode, mãe — diz ele, e vai até a Bruna. — Bruna, eu tenho um trabalho no Japão. Eu já disse que sim. Todo mundo já sabia, e você não.",
+        "— Por que você não me disse nada? — diz Bruna.",
+        "— Eu estava com medo de você dizer não.",
+        "— Para o Japão ou para o casamento?",
+        "— Para os dois.",
+        "— O problema não é o Japão, Felipe. O problema é que você não me disse a verdade.",
+        "— Eu sei. Posso ligar para o Japão agora e dizer que não vou. Eu quero ficar com você.",
+        "A Bruna olha para mim.",
+        "— E você? O que você acha?"
+      ],
+      "english": [
+        "“All right,” says Felipe. “But come with me, please.”",
+        "Felipe and I go to talk to Bruna. But his mother is there.",
+        "“No, no, no! The groom can't see the bride before the wedding!”",
+        "“Today he can, Mum,” he says, and he goes over to Bruna. “Bruna, I have a job in Japan. I've already said yes. Everybody already knew, and you didn't.”",
+        "“Why didn't you tell me anything?” says Bruna.",
+        "“I was scared you'd say no.”",
+        "“To Japan or to the wedding?”",
+        "“To both.”",
+        "“The problem isn't Japan, Felipe. The problem is that you didn't tell me the truth.”",
+        "“I know. I can call Japan now and say I'm not going. I want to be with you.”",
+        "Bruna looks at me.",
+        "“And you? What do you think?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that they have to get married.",
+          "answers": [
+            "Vocês têm que se casar.",
+            "Eu acho que vocês têm que se casar.",
+            "Acho que vocês têm que se casar."
+          ],
+          "to": "end_wedding"
+        },
+        {
+          "english": "Say it's better to wait.",
+          "answers": [
+            "É melhor esperar.",
+            "Eu acho que é melhor esperar.",
+            "Acho que é melhor esperar."
+          ],
+          "to": "end_party"
+        }
+      ]
+    },
+    {
+      "id": "party",
+      "text": [
+        "E ninguém disse nada para a Bruna sobre o Japão.",
+        "Depois do casamento, a gente vai para a festa. Tem comida e música para todo mundo.",
+        "A mãe do Felipe quer dizer uma coisa para todo mundo.",
+        "— Bruna! Felipe! Muito amor para vocês dois! E tudo de bom no Japão!",
+        "— Que Japão? — diz Bruna.",
+        "— O meu trabalho — diz Felipe. — Eu ia te contar depois da festa.",
+        "A Bruna não olha para ele. Ela olha para mim.",
+        "— Você sabia disso?"
+      ],
+      "english": [
+        "And nobody has told Bruna anything about Japan.",
+        "After the wedding, we go to the party. There's food and music for everybody.",
+        "Felipe's mother wants to say something to everybody.",
+        "“Bruna! Felipe! Lots of love to you both! And all the best in Japan!”",
+        "“What Japan?” says Bruna.",
+        "“My job,” says Felipe. “I was going to tell you after the party.”",
+        "Bruna doesn't look at him. She looks at me.",
+        "“Did you know about this?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, you knew.",
+          "answers": [
+            "Sim, eu sabia.",
+            "Eu sabia.",
+            "Sabia."
+          ],
+          "to": "end_truth"
+        },
+        {
+          "english": "Say no, you didn't know.",
+          "answers": [
+            "Não, eu não sabia.",
+            "Eu não sabia.",
+            "Não sabia."
+          ],
+          "to": "end_lie"
+        }
+      ]
+    },
+    {
+      "id": "end_wedding",
+      "text": [
+        "— Está bem — diz Bruna. — Hoje a gente vai se casar. Mas sobre o Japão a gente vai falar depois. Nós dois, juntos.",
+        "E uma hora depois tem um casamento.",
+        "Na festa, os dois só querem falar do Japão. Mais tarde, a Bruna vem falar comigo.",
+        "— Eu quero ver o Japão — diz ela. — Mas só por um tempo. E alguém tem que trabalhar no meu café.",
+        "Ela olha para mim. O Felipe também olha para mim.",
+        "— Eu? Mas eu nem sei fazer café!"
+      ],
+      "english": [
+        "“All right,” says Bruna. “Today we're getting married. But about Japan, we're going to talk later. The two of us, together.”",
+        "And an hour later there's a wedding.",
+        "At the party, the two of them only want to talk about Japan. Later, Bruna comes to talk to me.",
+        "“I want to see Japan,” she says. “But only for a while. And somebody has to work in my café.”",
+        "She looks at me. Felipe looks at me too.",
+        "“Me? But I don't even know how to make coffee!”"
+      ]
+    },
+    {
+      "id": "end_party",
+      "text": [
+        "— É melhor, sim — diz Bruna. — Hoje não.",
+        "Ela vai falar com todo mundo.",
+        "— Hoje não tem casamento, porque o Felipe não me conta as coisas! — diz ela. — Mas tem comida, e tem música. Vamos comer!",
+        "É uma festa sem casamento, mas é uma festa.",
+        "Mais tarde, o Felipe vem falar com ela.",
+        "— Desculpe, Bruna. Você ainda quer se casar comigo um dia?",
+        "— Talvez — diz Bruna. — Mas primeiro você vai me contar tudo. E eu quero saber antes da sua mãe."
+      ],
+      "english": [
+        "“Yes, it's better,” says Bruna. “Not today.”",
+        "She goes to talk to everybody.",
+        "“There's no wedding today, because Felipe doesn't tell me things!” she says. “But there's food, and there's music. Let's eat!”",
+        "It's a party without a wedding, but it's a party.",
+        "Later, Felipe comes to talk to her.",
+        "“I'm sorry, Bruna. Do you still want to marry me one day?”",
+        "“Maybe,” says Bruna. “But first you're going to tell me everything. And I want to know before your mother does.”"
+      ]
+    },
+    {
+      "id": "end_truth",
+      "text": [
+        "— Por que você não me contou?",
+        "— Eu não sabia como te contar.",
+        "— Eu queria saber antes do casamento, e não depois!",
+        "Ela não quer ficar com o Felipe, e não quer ficar comigo. Então ela vai comer com a mãe dele.",
+        "— A sua mãe nunca para de falar — ela diz para o Felipe —, mas foi ela que me contou a verdade.",
+        "Mais tarde, a Bruna vem falar comigo.",
+        "— Você não me contou antes, mas pelo menos me disse a verdade agora — diz ela. — Vem comer com a gente."
+      ],
+      "english": [
+        "“Why didn't you tell me?”",
+        "“I didn't know how to tell you.”",
+        "“I wanted to know before the wedding, not after!”",
+        "She doesn't want to be with Felipe, and she doesn't want to be with me. So she goes to eat with his mother.",
+        "“Your mother never stops talking,” she tells Felipe, “but she's the one who told me the truth.”",
+        "Later, Bruna comes to talk to me.",
+        "“You didn't tell me before, but at least you told me the truth now,” she says. “Come and eat with us.”"
+      ]
+    },
+    {
+      "id": "end_lie",
+      "text": [
+        "— Como não? — diz a mãe do Felipe. — Eu te contei antes do casamento!",
+        "Agora todo mundo olha para mim.",
+        "— Você sabia — diz Bruna. — E agora você me diz que não.",
+        "Ela vai para casa sozinha. O Felipe vai atrás dela, mas ela não quer falar com ele.",
+        "E ela também não quer mais falar comigo."
+      ],
+      "english": [
+        "“What do you mean, no?” says Felipe's mother. “I told you before the wedding!”",
+        "Now everybody looks at me.",
+        "“You knew,” says Bruna. “And now you tell me you didn't.”",
+        "She goes home alone. Felipe goes after her, but she doesn't want to talk to him.",
+        "And she doesn't want to talk to me anymore either."
+      ]
+    }
+  ]
+}

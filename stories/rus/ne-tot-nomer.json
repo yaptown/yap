@@ -1,0 +1,501 @@
+{
+  "language": "rus",
+  "grams": 150,
+  "choice_grams": 150,
+  "title": "Оли здесь нет",
+  "title_english": "Olya Isn't Here",
+  "genre": "comedy",
+  "names": [
+    "Оля",
+    "Оли",
+    "Олю",
+    "Олей"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "телефон"
+      ],
+      "english": "telephone"
+    },
+    {
+      "forms": [
+        "номер"
+      ],
+      "english": "phone number"
+    },
+    {
+      "forms": [
+        "бабушка"
+      ],
+      "english": "grandma"
+    },
+    {
+      "forms": [
+        "поговорить",
+        "поговорила"
+      ],
+      "english": "to talk (поговорила: she talked)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Телефон.",
+        "— Да?",
+        "— Оля, это ты?",
+        "Но я не Оля, и Оли здесь нет. И я не знаю, кто это."
+      ],
+      "english": [
+        "The telephone.",
+        "“Yes?”",
+        "“Olya, is that you?”",
+        "But I'm not Olya, and Olya isn't here. And I don't know who this is."
+      ],
+      "choices": [
+        {
+          "english": "Say that Olya isn't here.",
+          "answers": [
+            "Оли здесь нет.",
+            "Оли тут нет.",
+            "Здесь нет Оли."
+          ],
+          "to": "no"
+        },
+        {
+          "english": "Ask who Olya is.",
+          "answers": [
+            "А Оля — это кто?",
+            "Оля — это кто?",
+            "А кто это — Оля?"
+          ],
+          "to": "who"
+        }
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "— Нет? А где она?",
+        "— Я не знаю. Это не её номер.",
+        "И всё. И тут… Телефон!",
+        "— Оля?",
+        "— Нет, это не Оля. Это я."
+      ],
+      "english": [
+        "“No? Where is she?”",
+        "“I don't know. This isn't her number.”",
+        "And that's the end of the call. And then… The telephone!",
+        "“Olya?”",
+        "“No, it isn't Olya. It's me.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask who Olya is.",
+          "answers": [
+            "А Оля — это кто?",
+            "Оля — это кто?",
+            "А кто это — Оля?"
+          ],
+          "to": "who2"
+        },
+        {
+          "english": "Say that it isn't Olya's number.",
+          "answers": [
+            "Это не номер Оли.",
+            "Это не её номер."
+          ],
+          "to": "again"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "— Как кто? Я её бабушка! Я хочу с ней поговорить.",
+        "— Но это не её номер.",
+        "— Нет? А мне очень надо поговорить! Здесь только я и телефон."
+      ],
+      "english": [
+        "“What do you mean, who? I'm her grandma! I want to talk to her.”",
+        "“But this isn't her number.”",
+        "“No? But I really need to talk! There's only me and the telephone here.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you can talk to her.",
+          "answers": [
+            "Я могу с вами поговорить.",
+            "Я могу поговорить с вами."
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Tell her that you can't right now.",
+          "answers": [
+            "Сейчас я не могу.",
+            "Я не могу сейчас."
+          ],
+          "to": "cant"
+        },
+        {
+          "english": "Ask her if she has Olya's number.",
+          "answers": [
+            "У вас есть номер Оли?",
+            "А у вас есть номер Оли?",
+            "У вас есть её номер?"
+          ],
+          "to": "number"
+        }
+      ]
+    },
+    {
+      "id": "who2",
+      "text": [
+        "— Как кто? Я её бабушка!",
+        "— И вам надо с ней поговорить?",
+        "— Да, очень! Здесь только я и телефон."
+      ],
+      "english": [
+        "“What do you mean, who? I'm her grandma!”",
+        "“And you need to talk to her?”",
+        "“Yes, badly! There's only me and the telephone here.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you can talk to her.",
+          "answers": [
+            "Я могу с вами поговорить.",
+            "Я могу поговорить с вами."
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Tell her that you can't right now.",
+          "answers": [
+            "Сейчас я не могу.",
+            "Я не могу сейчас."
+          ],
+          "to": "cant"
+        },
+        {
+          "english": "Ask her if she has Olya's number.",
+          "answers": [
+            "У вас есть номер Оли?",
+            "А у вас есть номер Оли?",
+            "У вас есть её номер?"
+          ],
+          "to": "number"
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "text": [
+        "— И сейчас это тоже не её номер?",
+        "— Нет.",
+        "— А мне очень надо поговорить с Олей! Я её бабушка. Здесь только я и телефон."
+      ],
+      "english": [
+        "“And it isn't her number this time either?”",
+        "“No.”",
+        "“But I really need to talk to Olya! I'm her grandma. There's only me and the telephone here.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you can talk to her.",
+          "answers": [
+            "Я могу с вами поговорить.",
+            "Я могу поговорить с вами."
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Tell her that you can't right now.",
+          "answers": [
+            "Сейчас я не могу.",
+            "Я не могу сейчас."
+          ],
+          "to": "cant"
+        },
+        {
+          "english": "Ask her if she has Olya's number.",
+          "answers": [
+            "У вас есть номер Оли?",
+            "А у вас есть номер Оли?",
+            "У вас есть её номер?"
+          ],
+          "to": "number"
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "— Вы? Но вы не Оля.",
+        "— Нет. Но я здесь.",
+        "— Да, вы здесь. Ну, как вы?"
+      ],
+      "english": [
+        "“You? But you're not Olya.”",
+        "“No. But I'm here.”",
+        "“Yes, you're here. Well, how are you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her: not very well.",
+          "answers": [
+            "Не очень.",
+            "Сегодня не очень."
+          ],
+          "to": "bad"
+        },
+        {
+          "english": "Ask her how she is.",
+          "answers": [
+            "А вы как?",
+            "А как вы?",
+            "Как вы?"
+          ],
+          "to": "her"
+        }
+      ]
+    },
+    {
+      "id": "bad",
+      "text": [
+        "— А почему?",
+        "— Здесь тоже только я и телефон.",
+        "— Нет, не только! У вас есть я."
+      ],
+      "english": [
+        "“Why?”",
+        "“There's only me and the telephone here too.”",
+        "“No, not only that! You have me.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you can talk to her tomorrow too.",
+          "answers": [
+            "Я могу поговорить с вами и завтра.",
+            "Я могу с вами поговорить и завтра."
+          ],
+          "to": "tomorrow"
+        },
+        {
+          "english": "Ask her if she has Olya's number.",
+          "answers": [
+            "У вас есть номер Оли?",
+            "А у вас есть номер Оли?",
+            "У вас есть её номер?"
+          ],
+          "to": "number2"
+        }
+      ]
+    },
+    {
+      "id": "her",
+      "text": [
+        "— Теперь мне лучше. Вы не Оля, но теперь я хочу поговорить и с вами!"
+      ],
+      "english": [
+        "“I'm better now. You're not Olya, but now I want to talk to you too!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you can talk to her tomorrow too.",
+          "answers": [
+            "Я могу поговорить с вами и завтра.",
+            "Я могу с вами поговорить и завтра."
+          ],
+          "to": "tomorrow"
+        },
+        {
+          "english": "Ask her if she has Olya's number.",
+          "answers": [
+            "У вас есть номер Оли?",
+            "А у вас есть номер Оли?",
+            "У вас есть её номер?"
+          ],
+          "to": "number2"
+        }
+      ]
+    },
+    {
+      "id": "cant",
+      "text": [
+        "— Сейчас нет? А когда можно?"
+      ],
+      "english": [
+        "“Not right now? Then when can I?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you can talk to her tomorrow.",
+          "answers": [
+            "Я могу поговорить с вами завтра.",
+            "Завтра я могу с вами поговорить.",
+            "Я могу с вами поговорить завтра."
+          ],
+          "to": "tomorrow"
+        },
+        {
+          "english": "Ask her if she has Olya's number.",
+          "answers": [
+            "У вас есть номер Оли?",
+            "А у вас есть номер Оли?",
+            "У вас есть её номер?"
+          ],
+          "to": "number3"
+        },
+        {
+          "english": "Tell her that Olya isn't here, and that's it.",
+          "answers": [
+            "Оли здесь нет, и всё.",
+            "Оли тут нет, и всё."
+          ],
+          "to": "end"
+        }
+      ]
+    },
+    {
+      "id": "number",
+      "text": [
+        "— Да, есть. Сейчас… А! У меня здесь её номер, а это был не он!"
+      ],
+      "english": [
+        "“Yes, I do. Just a second… Oh! I have her number here, and that wasn't it!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that now she needs to talk to Olya.",
+          "answers": [
+            "Теперь вам надо поговорить с Олей.",
+            "Теперь вам надо поговорить с ней."
+          ],
+          "to": "olya"
+        },
+        {
+          "english": "Ask: what if Olya can't right now?",
+          "answers": [
+            "А если Оля сейчас не может?",
+            "А если она сейчас не может?",
+            "Что, если Оля сейчас не может?"
+          ],
+          "to": "ifnot"
+        }
+      ]
+    },
+    {
+      "id": "number3",
+      "text": [
+        "— Да, есть. Сейчас… А! У меня здесь её номер, а это был не он!"
+      ],
+      "english": [
+        "“Yes, I do. Just a second… Oh! I have her number here, and that wasn't it!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that now she needs to talk to Olya.",
+          "answers": [
+            "Теперь вам надо поговорить с Олей.",
+            "Теперь вам надо поговорить с ней."
+          ],
+          "to": "olya"
+        },
+        {
+          "english": "Tell her that you can talk to her tomorrow.",
+          "answers": [
+            "Я могу поговорить с вами завтра.",
+            "Завтра я могу с вами поговорить.",
+            "Я могу с вами поговорить завтра."
+          ],
+          "to": "after"
+        }
+      ]
+    },
+    {
+      "id": "number2",
+      "text": [
+        "— Да, есть. Сейчас… А! У меня здесь её номер, а это был не он!",
+        "— Тогда вам надо поговорить с Олей.",
+        "— Да, да! Сейчас с Олей, а завтра с вами!",
+        "Теперь я знаю, кто это. И завтра я хочу с ней поговорить!"
+      ],
+      "english": [
+        "“Yes, I do. Just a second… Oh! I have her number here, and that wasn't it!”",
+        "“Then you need to talk to Olya.”",
+        "“Yes, yes! With Olya now, and with you tomorrow!”",
+        "Now I know who this is. And tomorrow I want to talk to her!"
+      ]
+    },
+    {
+      "id": "after",
+      "text": [
+        "— Да, да! Сейчас с Олей, а завтра с вами!",
+        "Теперь я знаю, кто это. И завтра я хочу с ней поговорить!"
+      ],
+      "english": [
+        "“Yes, yes! With Olya now, and with you tomorrow!”",
+        "Now I know who this is. And tomorrow I want to talk to her!"
+      ]
+    },
+    {
+      "id": "olya",
+      "text": [
+        "— Да, да! Сейчас!",
+        "И всё. Сейчас она с Олей.",
+        "А теперь… Телефон!",
+        "— Это я! Я поговорила с Олей! Завтра Оля у меня!",
+        "Завтра там не только бабушка и телефон. Завтра там и Оля!"
+      ],
+      "english": [
+        "“Yes, yes! Right now!”",
+        "And that's the end of the call. Now she's with Olya.",
+        "And now… The telephone!",
+        "“It's me! I talked to Olya! Tomorrow Olya will be at my place!”",
+        "Tomorrow it won't be only Grandma and the telephone over there. Tomorrow Olya will be there too!"
+      ]
+    },
+    {
+      "id": "ifnot",
+      "text": [
+        "— Тогда я хочу поговорить с вами. Можно?",
+        "— Да, можно.",
+        "И всё. А теперь… Телефон!",
+        "— Это я! Оля сейчас не может. А вы?",
+        "— А я здесь!"
+      ],
+      "english": [
+        "“Then I want to talk to you. May I?”",
+        "“Yes, you may.”",
+        "And that's the end of the call. And now… The telephone!",
+        "“It's me! Olya can't right now. How about you?”",
+        "“Well, I'm here!”"
+      ]
+    },
+    {
+      "id": "tomorrow",
+      "text": [
+        "— Завтра? Да, да! Я здесь, и телефон тоже!",
+        "Теперь я знаю, кто это. И завтра я хочу с ней поговорить!"
+      ],
+      "english": [
+        "“Tomorrow? Yes, yes! I'll be here, and so will the telephone!”",
+        "Now I know who this is. And tomorrow I want to talk to her!"
+      ]
+    },
+    {
+      "id": "end",
+      "text": [
+        "— Да… Я знаю.",
+        "И всё. Теперь там только она и телефон."
+      ],
+      "english": [
+        "“Yes… I know.”",
+        "And that's it. Now there's only her and the telephone over there."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,578 @@
+{
+  "language": "fra",
+  "grams": 1000,
+  "choice_grams": 1000,
+  "title": "Il manque un papier",
+  "title_english": "There's a Paper Missing",
+  "genre": "satire",
+  "names": [
+    "Lambert"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "papier",
+        "papiers"
+      ],
+      "english": "paper, document"
+    },
+    {
+      "forms": [
+        "manque"
+      ],
+      "english": "is missing"
+    },
+    {
+      "forms": [
+        "morte",
+        "mort",
+        "morts"
+      ],
+      "english": "dead"
+    },
+    {
+      "forms": [
+        "vivante",
+        "vivant"
+      ],
+      "english": "alive"
+    },
+    {
+      "forms": [
+        "policier"
+      ],
+      "english": "policeman"
+    },
+    {
+      "forms": [
+        "content"
+      ],
+      "english": "pleased"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Ce matin, on ne veut plus me payer. On m'a dit : « On ne peut pas vous payer, madame. Vous êtes morte. »",
+        "Mais je suis vivante ! Il me faut un papier qui le dit. Alors, je vais voir monsieur Lambert, à la porte un.",
+        "— Bonjour, monsieur. Il me faut un papier qui dit que je suis vivante.",
+        "— Bien sûr, madame. Mais il manque un papier. Avant ça, il me faut le papier de la porte deux. Il dit que vous n'êtes pas morte."
+      ],
+      "english": [
+        "This morning, they won't pay me any more. They told me, “We can't pay you, madam. You're dead.”",
+        "But I'm alive! I need a paper that says so. So I go to see Mr Lambert, at door one.",
+        "“Hello. I need a paper that says I'm alive.”",
+        "“Of course, madam. But there's a paper missing. Before that, I need the paper from door two. It says that you're not dead.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're right here.",
+          "answers": [
+            "Mais je suis là !",
+            "Je suis là, monsieur !"
+          ],
+          "to": "here"
+        },
+        {
+          "english": "Tell him all right, you're going to door two.",
+          "answers": [
+            "D'accord, je vais à la porte deux.",
+            "Je vais à la porte deux."
+          ],
+          "to": "door2"
+        }
+      ]
+    },
+    {
+      "id": "here",
+      "text": [
+        "— Oui, ça, je vois.",
+        "— Et je vous parle !",
+        "— Oui, madame. Mais moi, je ne peux rien faire sans papier."
+      ],
+      "english": [
+        "“Yes, I can see that.”",
+        "“And I'm talking to you!”",
+        "“Yes, madam. But I can't do anything without a paper.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he has a paper that says he's alive.",
+          "answers": [
+            "Et vous, vous avez un papier qui dit que vous êtes vivant ?",
+            "Vous avez un papier qui dit que vous êtes vivant ?"
+          ],
+          "to": "him"
+        },
+        {
+          "english": "Tell him all right, you're going to door two.",
+          "answers": [
+            "D'accord, je vais à la porte deux.",
+            "Je vais à la porte deux."
+          ],
+          "to": "door2"
+        }
+      ]
+    },
+    {
+      "id": "him",
+      "text": [
+        "— Moi ? Non, me dit monsieur Lambert. Pour quoi faire ?",
+        "— Alors, qui dit que vous êtes vivant ?",
+        "Il ne parle plus. Il regarde tous ses papiers.",
+        "— Personne ! me dit-il. Il manque un papier ! Je suis peut-être mort !"
+      ],
+      "english": [
+        "“Me? No,” Mr Lambert says to me. “What for?”",
+        "“Then who says that you're alive?”",
+        "He stops talking. He looks at all his papers.",
+        "“Nobody!” he says to me. “There's a paper missing! Maybe I'm dead!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to go to door two, quickly.",
+          "answers": [
+            "Allez vite à la porte deux !",
+            "Vite, allez à la porte deux !"
+          ],
+          "to": "chair"
+        },
+        {
+          "english": "Tell him that you can go to door two together.",
+          "answers": [
+            "On peut aller à la porte deux ensemble.",
+            "On va à la porte deux ensemble."
+          ],
+          "to": "meet2"
+        }
+      ]
+    },
+    {
+      "id": "door2",
+      "text": [
+        "À la porte deux, il y a une femme.",
+        "— Bonjour, madame. Il me faut un papier qui dit que je ne suis pas morte.",
+        "— Bien sûr. Mais il manque un papier. Avant ça, il me faut le papier de monsieur Lambert, qui dit que vous êtes vivante.",
+        "— Mais pour avoir son papier, il me faut votre papier !",
+        "— Oui. C'est comme ça."
+      ],
+      "english": [
+        "At door two, there's a woman.",
+        "“Hello. I need a paper that says I'm not dead.”",
+        "“Of course. But there's a paper missing. Before that, I need Mr Lambert's paper, the one that says you're alive.”",
+        "“But to get his paper, I need your paper!”",
+        "“Yes. That's how it is.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that she has to talk to Mr Lambert.",
+          "answers": [
+            "Vous devez parler à monsieur Lambert.",
+            "Il faut parler à monsieur Lambert."
+          ],
+          "to": "meet"
+        },
+        {
+          "english": "Tell her that you're going to stay here.",
+          "answers": [
+            "Je vais rester ici.",
+            "Alors, je vais rester ici."
+          ],
+          "to": "wait"
+        }
+      ]
+    },
+    {
+      "id": "meet",
+      "text": [
+        "— À monsieur Lambert ? Mais je ne sais même pas qui c'est !",
+        "— Il est à la porte un. Venez avec moi !",
+        "On va le voir ensemble.",
+        "— Il me faut votre papier, lui dit la femme.",
+        "— Bien sûr, dit monsieur Lambert. Mais avant ça, il me faut votre papier.",
+        "— Non, c'est à vous de le faire !",
+        "— Non, c'est à vous !"
+      ],
+      "english": [
+        "“To Mr Lambert? But I don't even know who he is!”",
+        "“He's at door one. Come with me!”",
+        "We go to see him together.",
+        "“I need your paper,” the woman says to him.",
+        "“Of course,” says Mr Lambert. “But before that, I need your paper.”",
+        "“No, it's up to you to do it!”",
+        "“No, it's up to you!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that they have to do it together.",
+          "answers": [
+            "Vous devez le faire ensemble.",
+            "Il faut le faire ensemble."
+          ],
+          "to": "endboth"
+        },
+        {
+          "english": "Tell them that you're going to leave.",
+          "answers": [
+            "Je vais partir.",
+            "Alors, je vais partir."
+          ],
+          "to": "exit"
+        }
+      ]
+    },
+    {
+      "id": "meet2",
+      "text": [
+        "À la porte deux, il y a une femme.",
+        "— Vite, madame ! dit monsieur Lambert. Il me faut un papier qui dit que je ne suis pas mort !",
+        "Et moi, je dis :",
+        "— Moi aussi, madame !",
+        "— Bien sûr, dit la femme. Mais avant ça, il me faut le papier de monsieur Lambert.",
+        "— Monsieur Lambert, c'est moi ! Mais avant ça, il me faut votre papier.",
+        "— Non, c'est à vous de le faire !",
+        "— Non, c'est à vous !"
+      ],
+      "english": [
+        "At door two, there's a woman.",
+        "“Quick, madam!” says Mr Lambert. “I need a paper that says I'm not dead!”",
+        "And I say:",
+        "“Me too, madam!”",
+        "“Of course,” says the woman. “But before that, I need Mr Lambert's paper.”",
+        "“I'm Mr Lambert! But before that, I need your paper.”",
+        "“No, it's up to you to do it!”",
+        "“No, it's up to you!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that they have to do it together.",
+          "answers": [
+            "Vous devez le faire ensemble.",
+            "Il faut le faire ensemble."
+          ],
+          "to": "endboth2"
+        },
+        {
+          "english": "Tell them that you're going to door one.",
+          "answers": [
+            "Je vais à la porte un.",
+            "Moi, je vais à la porte un."
+          ],
+          "to": "chair"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "— D'accord, me dit la femme. Mais allez là-bas. Il y a déjà tous les gens d'hier.",
+        "Je vais là-bas, moi aussi.",
+        "— Vous êtes morte, vous aussi ? me dit un homme.",
+        "— Oui. Depuis ce matin. Et vous ?",
+        "— Moi, depuis hier. Ici, tout le monde est mort."
+      ],
+      "english": [
+        "“All right,” the woman says to me. “But go over there. All the people from yesterday are there already.”",
+        "I go over there too.",
+        "“Are you dead too?” a man says to me.",
+        "“Yes. Since this morning. And you?”",
+        "“Since yesterday. Everybody here is dead.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you should all go and see Mr Lambert together.",
+          "answers": [
+            "On doit aller voir monsieur Lambert tous ensemble.",
+            "On va tous voir monsieur Lambert ensemble."
+          ],
+          "to": "crowd"
+        },
+        {
+          "english": "Ask him if it's good to be dead.",
+          "answers": [
+            "C'est bien, d'être mort ?",
+            "C'est bien d'être mort ?"
+          ],
+          "to": "gooddead"
+        }
+      ]
+    },
+    {
+      "id": "gooddead",
+      "text": [
+        "— C'est pas mal, me dit l'homme. Quand on est mort, il n'y a plus rien à payer.",
+        "— Et pour manger ?",
+        "— Ah. Pour manger, il faut de l'argent. Et les morts n'en ont pas."
+      ],
+      "english": [
+        "“It's not bad,” the man says to me. “When you're dead, there's nothing to pay any more.”",
+        "“And what about food?”",
+        "“Ah. For food, you need money. And dead people don't have any.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you should all go and see Mr Lambert together.",
+          "answers": [
+            "On doit aller voir monsieur Lambert tous ensemble.",
+            "On va tous voir monsieur Lambert ensemble."
+          ],
+          "to": "crowd"
+        },
+        {
+          "english": "Tell him that you're going to leave.",
+          "answers": [
+            "Je vais partir.",
+            "Alors, je vais partir."
+          ],
+          "to": "exit"
+        }
+      ]
+    },
+    {
+      "id": "crowd",
+      "text": [
+        "On va tous à la porte un.",
+        "— Il nous faut des papiers !",
+        "— Bien sûr, dit monsieur Lambert. Mais…",
+        "— Il manque un papier ! dit tout le monde.",
+        "Monsieur Lambert a peur, et il s'en va. Un peu plus tard, il est là avec la police.",
+        "— Vous êtes qui, vous ? me dit un policier."
+      ],
+      "english": [
+        "We all go to door one.",
+        "“We need papers!”",
+        "“Of course,” says Mr Lambert. “But…”",
+        "“There's a paper missing!” everybody says.",
+        "Mr Lambert is scared, and he leaves. A little later, he's here with the police.",
+        "“And who are you?” a policeman says to me."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're dead.",
+          "answers": [
+            "Je suis morte.",
+            "Moi, je suis morte."
+          ],
+          "to": "endpolice"
+        },
+        {
+          "english": "Tell him that you're alive.",
+          "answers": [
+            "Je suis vivante.",
+            "Moi, je suis vivante."
+          ],
+          "to": "endorder"
+        }
+      ]
+    },
+    {
+      "id": "chair",
+      "text": [
+        "À la porte un, il n'y a plus que moi, avec tous les papiers de monsieur Lambert.",
+        "Alors, je fais mon papier : « Madame est vivante. » C'est très bien, comme ça !",
+        "Puis je vois un homme à la porte.",
+        "— Bonjour, madame. Il me faut un papier qui dit que je suis vivant."
+      ],
+      "english": [
+        "At door one, there's only me now, with all of Mr Lambert's papers.",
+        "So I make my paper: ‘This lady is alive.’ That's very good!",
+        "Then I see a man at the door.",
+        "“Hello, madam. I need a paper that says I'm alive.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him of course, here's his paper.",
+          "answers": [
+            "Bien sûr. Voici votre papier.",
+            "Bien sûr, monsieur. Voici le papier."
+          ],
+          "to": "endgive"
+        },
+        {
+          "english": "Tell him that there's a paper missing.",
+          "answers": [
+            "Il manque un papier.",
+            "Il manque un papier, monsieur."
+          ],
+          "to": "endlambert"
+        }
+      ]
+    },
+    {
+      "id": "exit",
+      "text": [
+        "Je veux partir, mais il y a un homme à la porte.",
+        "— Il faut payer, madame.",
+        "— Payer quoi ? Je n'ai même pas mes papiers !",
+        "— C'est comme ça. Avant de partir, il faut payer."
+      ],
+      "english": [
+        "I want to leave, but there's a man at the door.",
+        "“You have to pay, madam.”",
+        "“Pay for what? I don't even have my papers!”",
+        "“That's how it is. Before you leave, you have to pay.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're dead.",
+          "answers": [
+            "Je suis morte.",
+            "Mais je suis morte !"
+          ],
+          "to": "enddead"
+        },
+        {
+          "english": "Tell him all right, you're going to pay.",
+          "answers": [
+            "D'accord, je vais payer.",
+            "Je vais payer."
+          ],
+          "to": "endpay"
+        }
+      ]
+    },
+    {
+      "id": "endboth",
+      "text": [
+        "— Ensemble ? dit monsieur Lambert. Je n'ai jamais fait ça.",
+        "— Moi non plus, dit la femme.",
+        "Alors, je dis :",
+        "— Allez ! Un, deux, trois !",
+        "Et voilà, j'ai mes deux papiers. Je suis vivante, et je ne suis pas morte."
+      ],
+      "english": [
+        "“Together?” says Mr Lambert. “I've never done that.”",
+        "“Neither have I,” says the woman.",
+        "So I say:",
+        "“Come on! One, two, three!”",
+        "And there we are, I have my two papers. I'm alive, and I'm not dead."
+      ]
+    },
+    {
+      "id": "endboth2",
+      "text": [
+        "— Ensemble ? dit la femme. Je n'ai jamais fait ça.",
+        "— Moi non plus, dit monsieur Lambert.",
+        "Alors, je dis :",
+        "— Allez ! Un, deux, trois !",
+        "Et voilà ! J'ai mes deux papiers, et monsieur Lambert aussi.",
+        "— Je suis vivant ! dit-il. Merci, madame !"
+      ],
+      "english": [
+        "“Together?” says the woman. “I've never done that.”",
+        "“Neither have I,” says Mr Lambert.",
+        "So I say:",
+        "“Come on! One, two, three!”",
+        "And there we are! I have my two papers, and so does Mr Lambert.",
+        "“I'm alive!” he says. “Thank you, madam!”"
+      ]
+    },
+    {
+      "id": "endpolice",
+      "text": [
+        "— Quoi ? Et les gens, là ?",
+        "— On est tous morts ! dit tout le monde. Depuis hier !",
+        "Le policier regarde monsieur Lambert.",
+        "— Vous avez des morts chez vous depuis hier ? Venez avec nous, monsieur !",
+        "Et monsieur Lambert s'en va avec la police.",
+        "Alors, on va tous voir la femme de la porte deux.",
+        "— Il n'y a plus de monsieur Lambert ? nous dit-elle. Alors, je n'ai plus besoin de son papier.",
+        "Et ce soir, tout le monde est vivant."
+      ],
+      "english": [
+        "“What? And the people there?”",
+        "“We're all dead!” everybody says. “Since yesterday!”",
+        "The policeman looks at Mr Lambert.",
+        "“You've had dead people here since yesterday? Come with us, sir!”",
+        "And Mr Lambert leaves with the police.",
+        "So we all go to see the woman at door two.",
+        "“There's no more Mr Lambert?” she says to us. “Then I don't need his paper any more.”",
+        "And tonight, everybody is alive."
+      ]
+    },
+    {
+      "id": "endorder",
+      "text": [
+        "— Non ! dit monsieur Lambert. Pour ça, il manque un papier !",
+        "Le policier me regarde. Puis il regarde monsieur Lambert.",
+        "— Monsieur, elle parle. Elle est vivante. Vous devez faire tous ces papiers, et vite !",
+        "— Mais… vous avez un papier qui dit que je dois faire ça ?",
+        "— Oui, monsieur. Le voici.",
+        "Monsieur Lambert le regarde. Il ne manque rien. Alors, il fait tous nos papiers."
+      ],
+      "english": [
+        "“No!” says Mr Lambert. “For that, there's a paper missing!”",
+        "The policeman looks at me. Then he looks at Mr Lambert.",
+        "“Sir, she's talking. She's alive. You have to make all these papers, and quickly!”",
+        "“But… do you have a paper that says I have to do that?”",
+        "“Yes, sir. Here it is.”",
+        "Mr Lambert looks at it. Nothing is missing. So he makes all our papers."
+      ]
+    },
+    {
+      "id": "endgive",
+      "text": [
+        "— C'est tout ? me dit l'homme. Il ne manque rien ?",
+        "— Non, monsieur. Je vois que vous êtes là. Alors, vous êtes vivant.",
+        "Il est très content. Après lui, il y a une femme, puis un homme. Avec moi, ça va très vite.",
+        "Et monsieur Lambert ? Il est toujours à la porte deux. Il manque un papier."
+      ],
+      "english": [
+        "“Is that all?” the man says to me. “There's nothing missing?”",
+        "“No, sir. I can see that you're here. So you're alive.”",
+        "He's very happy. After him there's a woman, then a man. With me, it goes very fast.",
+        "And Mr Lambert? He's still at door two. There's a paper missing."
+      ]
+    },
+    {
+      "id": "endlambert",
+      "text": [
+        "— Mais je suis là ! me dit l'homme.",
+        "— Oui, monsieur, je vois. Mais avant ça, il me faut le papier de la porte deux.",
+        "L'homme s'en va. Je suis bien, ici. J'ai des papiers, on me dit « bonjour, madame », et je ne fais rien.",
+        "Je crois que je vais rester."
+      ],
+      "english": [
+        "“But I'm right here!” the man says to me.",
+        "“Yes, sir, I can see that. But before that, I need the paper from door two.”",
+        "The man leaves. I'm comfortable here. I have papers, people say “hello, madam” to me, and I do nothing.",
+        "I think I'm going to stay."
+      ]
+    },
+    {
+      "id": "enddead",
+      "text": [
+        "— Ah, si vous êtes morte, c'est autre chose, me dit l'homme. Les morts n'ont rien à payer. Au revoir, madame.",
+        "C'est pas mal, ça ! Alors, je ne veux plus de papier. Pour l'eau, pour la voiture, je dis toujours : « Je suis morte. » Et je n'ai rien à payer.",
+        "Mais je n'ai pas d'argent. Alors, pour manger, je vais chez ma mère."
+      ],
+      "english": [
+        "“Ah, if you're dead, that's different,” the man says to me. “Dead people have nothing to pay. Goodbye, madam.”",
+        "That's not bad! So I don't want a paper any more. For the water, for the car, I always say, “I'm dead.” And I have nothing to pay.",
+        "But I have no money. So for food, I go to my mother's."
+      ]
+    },
+    {
+      "id": "endpay",
+      "text": [
+        "— Merci. Et voici votre papier, me dit l'homme.",
+        "Le papier dit : « Madame vient de payer. » Je vais tout de suite voir monsieur Lambert.",
+        "— Regardez, monsieur. Est-ce qu'un mort peut payer ?",
+        "— Non, madame.",
+        "— Moi, je viens de payer. C'est sur ce papier.",
+        "Il regarde le papier.",
+        "— C'est vrai ! Alors, vous êtes vivante, me dit-il. Il ne manque plus rien !"
+      ],
+      "english": [
+        "“Thank you. And here's your paper,” the man says to me.",
+        "The paper says: ‘This lady has just paid.’ I go straight to see Mr Lambert.",
+        "“Look, sir. Can a dead person pay?”",
+        "“No, madam.”",
+        "“I've just paid. It's on this paper.”",
+        "He looks at the paper.",
+        "“It's true! Then you're alive,” he says to me. “There's nothing missing any more!”"
+      ]
+    }
+  ]
+}

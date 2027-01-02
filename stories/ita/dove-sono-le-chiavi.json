@@ -1,0 +1,293 @@
+{
+  "language": "ita",
+  "grams": 150,
+  "choice_grams": 150,
+  "title": "Dove sono le chiavi?",
+  "title_english": "Where Are the Keys?",
+  "genre": "everyday",
+  "names": [
+    "Giorgio"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "chiavi"
+      ],
+      "english": "keys"
+    },
+    {
+      "forms": [
+        "casa"
+      ],
+      "english": "home, house"
+    },
+    {
+      "forms": [
+        "macchina"
+      ],
+      "english": "car"
+    },
+    {
+      "forms": [
+        "uscire",
+        "esco",
+        "usciamo"
+      ],
+      "english": "to go out (esco: I go out, usciamo: we go out)"
+    },
+    {
+      "forms": [
+        "vado"
+      ],
+      "english": "I go"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Oggi voglio uscire, ma non ho le chiavi di casa.",
+        "A casa oggi c'è anche Giorgio.",
+        "«Giorgio, dove sono le chiavi di casa?»",
+        "«Non lo so. Non sono lì?»",
+        "«No, lì non c'è niente»."
+      ],
+      "english": [
+        "Today I want to go out, but I don't have the house keys.",
+        "Giorgio is at home today too.",
+        "“Giorgio, where are the house keys?”",
+        "“I don't know. Aren't they there?”",
+        "“No, there's nothing there.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you can't go out if you don't have the keys.",
+          "answers": [
+            "Non posso uscire se non ho le chiavi.",
+            "Se non ho le chiavi, non posso uscire."
+          ],
+          "to": "wrong"
+        },
+        {
+          "english": "Tell him that you're going out now.",
+          "answers": [
+            "Esco adesso.",
+            "Adesso esco.",
+            "Io esco adesso."
+          ],
+          "to": "out"
+        }
+      ]
+    },
+    {
+      "id": "wrong",
+      "text": [
+        "«Le chiavi? Ma sì, le ho io! Sono qui!»",
+        "«No, Giorgio. Non sono le chiavi di casa. Sono le chiavi della macchina».",
+        "«È vero. E le chiavi di casa, dove sono?»"
+      ],
+      "english": [
+        "“The keys? Of course, I have them! They're here!”",
+        "“No, Giorgio. Those aren't the house keys. They're the car keys.”",
+        "“That's true. And the house keys, where are they?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that maybe they're in the car.",
+          "answers": [
+            "Forse sono in macchina.",
+            "Forse le chiavi sono in macchina."
+          ],
+          "to": "carkeys"
+        },
+        {
+          "english": "Tell him that you're not going out today.",
+          "answers": [
+            "Oggi non esco.",
+            "Non esco oggi."
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "carkeys",
+      "text": [
+        "«In macchina? Sì, forse! Vado io?»"
+      ],
+      "english": [
+        "“In the car? Yes, maybe! Shall I go?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, please.",
+          "answers": [
+            "Sì, per favore."
+          ],
+          "to": "helped"
+        },
+        {
+          "english": "Tell him no, you'll go yourself.",
+          "answers": [
+            "No, vado io."
+          ],
+          "to": "found"
+        }
+      ]
+    },
+    {
+      "id": "out",
+      "text": [
+        "«Adesso? Ma non ci sono le chiavi!»",
+        "«Lo so. Ma se tu sei a casa, non ho bisogno di chiavi».",
+        "«Ma oggi voglio uscire anche io!»"
+      ],
+      "english": [
+        "“Now? But the keys aren't here!”",
+        "“I know. But if you're at home, I don't need keys.”",
+        "“But today I want to go out too!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, let's go out.",
+          "answers": [
+            "Sì, usciamo."
+          ],
+          "to": "street"
+        },
+        {
+          "english": "Ask him please not to go out.",
+          "answers": [
+            "Per favore, non uscire.",
+            "Non uscire, per favore."
+          ],
+          "to": "fine"
+        }
+      ]
+    },
+    {
+      "id": "street",
+      "text": [
+        "Adesso io e Giorgio usciamo. A casa non c'è più nessuno.",
+        "«E le chiavi di casa?»",
+        "«È vero, le chiavi! Non le ho, e a casa non ci sei più tu!»",
+        "«Ma io ho le chiavi della macchina!»"
+      ],
+      "english": [
+        "Now Giorgio and I go out. There's nobody at home anymore.",
+        "“What about the house keys?”",
+        "“That's right, the keys! I don't have them, and you're not at home anymore!”",
+        "“But I have the car keys!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that maybe the house keys are in the car.",
+          "answers": [
+            "Forse le chiavi di casa sono in macchina."
+          ],
+          "to": "found2"
+        },
+        {
+          "english": "Suggest going out in the car.",
+          "answers": [
+            "Usciamo in macchina.",
+            "Usciamo con la macchina."
+          ],
+          "to": "ride"
+        }
+      ]
+    },
+    {
+      "id": "found",
+      "text": [
+        "Adesso io ho le chiavi della macchina, e Giorgio è a casa.",
+        "In macchina c'è di tutto. E ci sono anche le chiavi di casa!",
+        "«Giorgio, sono io! Ho le chiavi di casa!»",
+        "«Davvero? Ho fatto tutto io!»",
+        "Non è vero. Ma adesso esco, e con le chiavi di casa!"
+      ],
+      "english": [
+        "Now I have the car keys, and Giorgio is at home.",
+        "There's a bit of everything in the car. And the house keys are there too!",
+        "“Giorgio, it's me! I have the house keys!”",
+        "“Really? I did it all!”",
+        "It isn't true. But now I'm going out, and with the house keys!"
+      ]
+    },
+    {
+      "id": "found2",
+      "text": [
+        "In macchina c'è di tutto. E ci sono anche le chiavi di casa!",
+        "«Giorgio, le chiavi di casa sono qui!»",
+        "«Davvero? Ho fatto tutto io!»",
+        "Non è vero. Ma adesso le ho, e non ho più bisogno di niente!"
+      ],
+      "english": [
+        "There's a bit of everything in the car. And the house keys are there too!",
+        "“Giorgio, the house keys are here!”",
+        "“Really? I did it all!”",
+        "It isn't true. But now I have them, and I don't need anything else!"
+      ]
+    },
+    {
+      "id": "helped",
+      "text": [
+        "Adesso Giorgio non è più a casa. Ma non per molto.",
+        "«Sono io! Ho le chiavi di casa! In macchina c'è di tutto!»",
+        "«Davvero, Giorgio?»",
+        "«Sì! E ho fatto tutto io!»",
+        "È vero. E adesso esco io, con le chiavi di casa!"
+      ],
+      "english": [
+        "Now Giorgio isn't at home anymore. But not for long.",
+        "“It's me! I have the house keys! There's a bit of everything in the car!”",
+        "“Really, Giorgio?”",
+        "“Yes! And I did it all!”",
+        "It's true. And now I'm the one going out, with the house keys!"
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "«No? Ma io sì! Io ho le chiavi della macchina!»",
+        "Adesso Giorgio è in macchina.",
+        "E io, che voglio uscire, sono a casa."
+      ],
+      "english": [
+        "“No? But I am! I have the car keys!”",
+        "Now Giorgio is in the car.",
+        "And I, the one who wants to go out, am at home."
+      ]
+    },
+    {
+      "id": "fine",
+      "text": [
+        "«È vero. Se esco anche io, a casa non c'è nessuno».",
+        "Adesso esco. Non ho le chiavi, ma a casa c'è Giorgio.",
+        "«E domani?»",
+        "«Domani usciamo, Giorgio. Ma con le chiavi!»"
+      ],
+      "english": [
+        "“That's true. If I go out too, there's nobody at home.”",
+        "Now I go out. I don't have the keys, but Giorgio is at home.",
+        "“What about tomorrow?”",
+        "“Tomorrow we'll go out, Giorgio. But with the keys!”"
+      ]
+    },
+    {
+      "id": "ride",
+      "text": [
+        "Adesso sono in macchina con Giorgio. E qui, in macchina, ci sono le chiavi di casa!",
+        "«Giorgio, le chiavi di casa sono qui!»",
+        "«Davvero? Ma io non voglio andare a casa adesso!»",
+        "«No, Giorgio. Oggi usciamo!»"
+      ],
+      "english": [
+        "Now I'm in the car with Giorgio. And here, in the car, are the house keys!",
+        "“Giorgio, the house keys are here!”",
+        "“Really? But I don't want to go home now!”",
+        "“No, Giorgio. Today we're going out!”"
+      ]
+    }
+  ]
+}

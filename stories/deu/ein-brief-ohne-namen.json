@@ -1,0 +1,573 @@
+{
+  "language": "deu",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "Ein Brief ohne Namen",
+  "title_english": "A Letter Without a Name",
+  "genre": "school",
+  "names": [
+    "Amir",
+    "Amirs",
+    "Sophie",
+    "Keller"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "Brief"
+      ],
+      "english": "letter"
+    },
+    {
+      "forms": [
+        "Prüfung"
+      ],
+      "english": "exam"
+    },
+    {
+      "forms": [
+        "besteht",
+        "bestanden"
+      ],
+      "english": "passes (an exam)"
+    },
+    {
+      "forms": [
+        "Herrn"
+      ],
+      "english": "Mr."
+    },
+    {
+      "forms": [
+        "backe",
+        "backt"
+      ],
+      "english": "bake"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Ich arbeite in der Schule. Heute haben meine Schüler eine große Prüfung geschrieben. Sophie, eine von ihnen, hat mir alles gebracht, und jetzt sehe ich es mir an.",
+        "Amir ist ein guter Schüler. Er will Arzt werden. Aber in der Prüfung hat er nur seinen Namen geschrieben, sonst nichts!",
+        "Und da ist noch etwas: ein Brief.",
+        "„Amirs Vater ist krank. Darum muss Amir nachts arbeiten, und in der Schule ist er immer müde. Er will nicht, dass Sie das wissen. Aber bitte helfen Sie ihm!“",
+        "Aber wer hat das geschrieben? Das steht da nicht.",
+        "Wenn Amir nicht besteht, muss er die Schule verlassen. Nur mein Chef, Herr Keller, kann ihm eine neue Prüfung geben."
+      ],
+      "english": [
+        "I work at the school. Today my students took a big exam. Sophie, one of them, brought me everything, and now I'm looking at it.",
+        "Amir is a good student. He wants to become a doctor. But in the exam he only wrote his name, nothing else!",
+        "And there's something else: a letter.",
+        "“Amir's father is ill. That's why Amir has to work at night, and at school he's always tired. He doesn't want you to know. But please help him!”",
+        "But who wrote that? It doesn't say.",
+        "If Amir doesn't pass, he has to leave the school. Only my boss, Mr. Keller, can give him a new exam."
+      ],
+      "choices": [
+        {
+          "english": "Decide to talk to Amir.",
+          "answers": [
+            "Ich muss mit Amir reden.",
+            "Ich will mit Amir reden."
+          ],
+          "to": "amir"
+        },
+        {
+          "english": "Ask Sophie if she wrote the letter.",
+          "answers": [
+            "Sophie, hast du den Brief geschrieben?",
+            "Hast du den Brief geschrieben?"
+          ],
+          "to": "sophie"
+        },
+        {
+          "english": "Decide to talk to Mr. Keller.",
+          "answers": [
+            "Ich muss mit Herrn Keller reden.",
+            "Ich will mit Herrn Keller reden."
+          ],
+          "to": "keller"
+        }
+      ]
+    },
+    {
+      "id": "keller",
+      "text": [
+        "„Ein Brief ohne Namen?“, sagt Herr Keller. „So etwas kann jeder schreiben! Vielleicht stimmt das gar nicht.“",
+        "„Und wenn es doch stimmt?“",
+        "„Wer ist es denn?“, sagt er.",
+        "„Das möchte ich noch nicht sagen.“",
+        "„Gut“, sagt Herr Keller. „Aber dann muss der Schüler selbst zu mir kommen und mir alles erzählen.“"
+      ],
+      "english": [
+        "“A letter without a name?” says Mr. Keller. “Anyone can write something like that! Maybe it isn't true at all.”",
+        "“And what if it is true?”",
+        "“Who is it, then?” he says.",
+        "“I'd rather not say yet.”",
+        "“All right,” says Mr. Keller. “But then the student has to come to me himself and tell me everything.”"
+      ],
+      "choices": [
+        {
+          "english": "Decide to talk to Amir.",
+          "answers": [
+            "Ich muss mit Amir reden.",
+            "Ich will mit Amir reden."
+          ],
+          "to": "amir"
+        },
+        {
+          "english": "Ask Sophie if she wrote the letter.",
+          "answers": [
+            "Sophie, hast du den Brief geschrieben?",
+            "Hast du den Brief geschrieben?"
+          ],
+          "to": "sophie"
+        }
+      ]
+    },
+    {
+      "id": "sophie",
+      "text": [
+        "„Ja“, sagt Sophie. „Aber bitte sagen Sie Amir nichts davon! Wir sind Freunde, und ich habe ihm versprochen, dass niemand es erfahren wird.“",
+        "„Und warum hast du mir dann geschrieben?“",
+        "„Weil ich Angst um ihn habe! Er schläft kaum noch, und er isst fast nichts. Und jetzt auch noch die Prüfung!“"
+      ],
+      "english": [
+        "“Yes,” says Sophie. “But please don't tell Amir anything about it! We're friends, and I promised him that nobody would find out.”",
+        "“Then why did you write to me?”",
+        "“Because I'm worried about him! He hardly sleeps any more, and he eats almost nothing. And now the exam as well!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that Amir won't hear anything about it from you.",
+          "answers": [
+            "Amir wird von mir nichts davon hören.",
+            "Ich werde Amir nichts davon sagen."
+          ],
+          "to": "secret"
+        },
+        {
+          "english": "Tell her that she has to tell Amir the truth.",
+          "answers": [
+            "Du musst Amir die Wahrheit sagen.",
+            "Du solltest Amir die Wahrheit sagen."
+          ],
+          "to": "together"
+        }
+      ]
+    },
+    {
+      "id": "amir",
+      "text": [
+        "Amir kommt zu mir. Er sieht sehr müde aus.",
+        "„Amir, du hast in der Prüfung nichts geschrieben. Was war denn los?“",
+        "„Ich weiß es nicht“, sagt er. „Es tut mir leid.“",
+        "Er will mir die Wahrheit nicht sagen."
+      ],
+      "english": [
+        "Amir comes to me. He looks very tired.",
+        "“Amir, you didn't write anything in the exam. What was the matter?”",
+        "“I don't know,” he says. “I'm sorry.”",
+        "He doesn't want to tell me the truth."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that somebody wrote you a letter.",
+          "answers": [
+            "Jemand hat mir einen Brief geschrieben."
+          ],
+          "to": "letter"
+        },
+        {
+          "english": "Ask him why he's always so tired.",
+          "answers": [
+            "Warum bist du immer so müde?",
+            "Warum bist du denn immer so müde?"
+          ],
+          "to": "night"
+        }
+      ]
+    },
+    {
+      "id": "letter",
+      "text": [
+        "Ich gebe Amir den Brief.",
+        "„Das war Sophie!“, sagt er. „Nur sie weiß davon. Und sie hat mir versprochen, dass niemand es erfahren wird!“ Er ist sehr wütend.",
+        "„Dann stimmt es also?“",
+        "„Ja. Mein Vater kann nicht mehr arbeiten. Also muss ich nachts arbeiten. Ich backe Brot, und davon leben wir. Mein Vater weiß es nicht. Er glaubt, das Geld ist von meinem Onkel.“"
+      ],
+      "english": [
+        "I give Amir the letter.",
+        "“That was Sophie!” he says. “Only she knows about it. And she promised me that nobody would find out!” He's very angry.",
+        "“So it's true, then?”",
+        "“Yes. My father can't work any more. So I have to work at night. I bake bread, and that's what we live on. My father doesn't know. He thinks the money is from my uncle.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Sophie only wanted to help him.",
+          "answers": [
+            "Sophie wollte dir nur helfen.",
+            "Sie wollte dir doch nur helfen."
+          ],
+          "to": "calm"
+        },
+        {
+          "english": "Tell him that you two have to talk to Mr. Keller.",
+          "answers": [
+            "Wir müssen mit Herrn Keller reden.",
+            "Wir beide müssen mit Herrn Keller reden."
+          ],
+          "to": "boss"
+        },
+        {
+          "english": "Tell him that his father has to know the truth.",
+          "answers": [
+            "Dein Vater muss die Wahrheit wissen.",
+            "Dein Vater muss es wissen."
+          ],
+          "to": "father"
+        }
+      ]
+    },
+    {
+      "id": "calm",
+      "text": [
+        "„Ich weiß“, sagt Amir. „Ich bin ja auch nicht wirklich wütend auf sie. Ich bin nur so müde.“",
+        "Dann sagt er: „Aber bitte sagen Sie es niemandem! Wenn mein Vater das hört, will er wieder arbeiten. Und dafür ist er zu krank.“"
+      ],
+      "english": [
+        "“I know,” says Amir. “I'm not really angry with her, either. I'm just so tired.”",
+        "Then he says, “But please don't tell anybody! If my father hears that, he'll want to work again. And he's too ill for that.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you two have to talk to Mr. Keller.",
+          "answers": [
+            "Wir müssen mit Herrn Keller reden.",
+            "Wir beide müssen mit Herrn Keller reden."
+          ],
+          "to": "boss"
+        },
+        {
+          "english": "Tell him that his father has to know the truth.",
+          "answers": [
+            "Dein Vater muss die Wahrheit wissen.",
+            "Dein Vater muss es wissen."
+          ],
+          "to": "father"
+        },
+        {
+          "english": "Promise him that nobody will hear anything from you.",
+          "answers": [
+            "Von mir wird niemand etwas hören.",
+            "Von mir wird niemand etwas davon hören."
+          ],
+          "to": "silence"
+        }
+      ]
+    },
+    {
+      "id": "night",
+      "text": [
+        "„Ich? Müde?“, sagt Amir. „Nein, mir geht es gut.“",
+        "„Amir, du kannst mir die Wahrheit sagen. Ich will dir helfen.“",
+        "„Na gut. Mein Vater ist krank und kann nicht mehr arbeiten. Also muss ich nachts arbeiten. Ich backe Brot, und davon leben wir. Mein Vater weiß es nicht. Er glaubt, das Geld ist von meinem Onkel.“",
+        "Dann sagt er: „Bitte sagen Sie es niemandem! Wenn mein Vater das hört, will er wieder arbeiten. Und dafür ist er zu krank.“"
+      ],
+      "english": [
+        "“Me? Tired?” says Amir. “No, I'm fine.”",
+        "“Amir, you can tell me the truth. I want to help you.”",
+        "“All right. My father is ill and can't work any more. So I have to work at night. I bake bread, and that's what we live on. My father doesn't know. He thinks the money is from my uncle.”",
+        "Then he says, “Please don't tell anybody! If my father hears that, he'll want to work again. And he's too ill for that.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you two have to talk to Mr. Keller.",
+          "answers": [
+            "Wir müssen mit Herrn Keller reden.",
+            "Wir beide müssen mit Herrn Keller reden."
+          ],
+          "to": "boss"
+        },
+        {
+          "english": "Tell him that his father has to know the truth.",
+          "answers": [
+            "Dein Vater muss die Wahrheit wissen.",
+            "Dein Vater muss es wissen."
+          ],
+          "to": "father"
+        },
+        {
+          "english": "Promise him that nobody will hear anything from you.",
+          "answers": [
+            "Von mir wird niemand etwas hören.",
+            "Von mir wird niemand etwas davon hören."
+          ],
+          "to": "silence"
+        }
+      ]
+    },
+    {
+      "id": "secret",
+      "text": [
+        "„Danke!“, sagt Sophie.",
+        "Dann kommt Amir zu mir. Er weiß nichts von dem Brief.",
+        "„Amir, du hast in der Prüfung nichts geschrieben, und du bist jeden Tag so müde. Warum denn?“",
+        "Zuerst will er nichts sagen. Aber dann erzählt er mir doch alles:",
+        "„Mein Vater ist krank und kann nicht mehr arbeiten. Also muss ich nachts arbeiten. Ich backe Brot, und davon leben wir. Mein Vater weiß es nicht. Er glaubt, das Geld ist von meinem Onkel. Bitte sagen Sie es niemandem! Wenn mein Vater das hört, will er wieder arbeiten. Und dafür ist er zu krank.“"
+      ],
+      "english": [
+        "“Thank you!” says Sophie.",
+        "Then Amir comes to me. He doesn't know anything about the letter.",
+        "“Amir, you didn't write anything in the exam, and you're so tired every day. Why is that?”",
+        "At first he doesn't want to say anything. But then he tells me everything after all:",
+        "“My father is ill and can't work any more. So I have to work at night. I bake bread, and that's what we live on. My father doesn't know. He thinks the money is from my uncle. Please don't tell anybody! If my father hears that, he'll want to work again. And he's too ill for that.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you two have to talk to Mr. Keller.",
+          "answers": [
+            "Wir müssen mit Herrn Keller reden.",
+            "Wir beide müssen mit Herrn Keller reden."
+          ],
+          "to": "boss"
+        },
+        {
+          "english": "Tell him that his father has to know the truth.",
+          "answers": [
+            "Dein Vater muss die Wahrheit wissen.",
+            "Dein Vater muss es wissen."
+          ],
+          "to": "father"
+        },
+        {
+          "english": "Promise him that nobody will hear anything from you.",
+          "answers": [
+            "Von mir wird niemand etwas hören.",
+            "Von mir wird niemand etwas davon hören."
+          ],
+          "to": "silence"
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "Wir gehen zusammen zu Amir. Sophie hat Angst, aber sie sagt die Wahrheit.",
+        "„Ich habe einen Brief geschrieben“, sagt sie. „Über dich und deine Arbeit.“",
+        "„Du hast mir versprochen, dass niemand es erfahren wird!“",
+        "„Ja. Aber wer soll dir denn helfen, wenn es niemand weiß?“",
+        "Amir sieht sie lange an. Dann erzählt er mir alles: „Mein Vater kann nicht mehr arbeiten. Also muss ich nachts arbeiten. Ich backe Brot, und davon leben wir. Mein Vater weiß es nicht. Er glaubt, das Geld ist von meinem Onkel. Wenn mein Vater das hört, will er wieder arbeiten. Und dafür ist er zu krank.“"
+      ],
+      "english": [
+        "We go to Amir together. Sophie is scared, but she tells the truth.",
+        "“I wrote a letter,” she says. “About you and your work.”",
+        "“You promised me that nobody would find out!”",
+        "“Yes. But who is supposed to help you if nobody knows?”",
+        "Amir looks at her for a long time. Then he tells me everything: “My father can't work any more. So I have to work at night. I bake bread, and that's what we live on. My father doesn't know. He thinks the money is from my uncle. If my father hears that, he'll want to work again. And he's too ill for that.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you two have to talk to Mr. Keller.",
+          "answers": [
+            "Wir müssen mit Herrn Keller reden.",
+            "Wir beide müssen mit Herrn Keller reden."
+          ],
+          "to": "boss"
+        },
+        {
+          "english": "Tell him that his father has to know the truth.",
+          "answers": [
+            "Dein Vater muss die Wahrheit wissen.",
+            "Dein Vater muss es wissen."
+          ],
+          "to": "father"
+        }
+      ]
+    },
+    {
+      "id": "boss",
+      "text": [
+        "Amir will zuerst nicht. Aber ohne eine neue Prüfung kann er nicht Arzt werden. Also geht er mit mir zu Herrn Keller und erzählt ihm alles.",
+        "„Das ist nicht einfach für Sie“, sagt Herr Keller zu ihm. „Gut. Ich gebe Ihnen eine Woche. Dann schreiben Sie die Prüfung noch einmal.“",
+        "„Danke!“, sagt Amir. Aber draußen sagt er zu mir: „Nur eine Woche? Ich muss doch arbeiten! Wann soll ich denn lernen?“"
+      ],
+      "english": [
+        "At first Amir doesn't want to. But without a new exam he can't become a doctor. So he goes to Mr. Keller with me and tells him everything.",
+        "“That isn't easy for you,” Mr. Keller says to him. “All right. I'll give you a week. Then you'll take the exam again.”",
+        "“Thank you!” says Amir. But outside he says to me, “Only a week? But I have to work! When am I supposed to study?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you can study with him.",
+          "answers": [
+            "Ich kann mit dir lernen.",
+            "Wir können zusammen lernen."
+          ],
+          "to": "end_learn"
+        },
+        {
+          "english": "Tell him that his father has to know the truth.",
+          "answers": [
+            "Dein Vater muss die Wahrheit wissen.",
+            "Dein Vater muss es wissen."
+          ],
+          "to": "end_dad"
+        }
+      ]
+    },
+    {
+      "id": "father",
+      "text": [
+        "Amir will zuerst nicht. Aber dann gehen wir zusammen zu ihm nach Hause. Sein Vater liegt im Bett.",
+        "„Papa, dein Bruder gibt uns kein Geld“, sagt Amir. „Ich arbeite nachts. Und heute habe ich in der Prüfung nichts geschrieben, weil ich so müde war. Nur Herr Keller kann mir noch helfen.“",
+        "„Du sollst nicht für mich arbeiten!“, sagt der Vater. „Du gehst zur Schule, und ich gehe morgen wieder arbeiten.“",
+        "Aber er kann kaum sitzen."
+      ],
+      "english": [
+        "At first Amir doesn't want to. But then we go to his home together. His father is in bed.",
+        "“Dad, your brother isn't giving us any money,” says Amir. “I work at night. And today I didn't write anything in the exam, because I was so tired. Only Mr. Keller can still help me.”",
+        "“I don't want you working for me!” says his father. “You're going to school, and I'm going back to work tomorrow.”",
+        "But he can hardly sit."
+      ],
+      "choices": [
+        {
+          "english": "Ask him if his brother can't help him.",
+          "answers": [
+            "Kann Ihr Bruder Ihnen nicht helfen?",
+            "Kann Ihr Bruder nicht helfen?"
+          ],
+          "to": "end_uncle"
+        },
+        {
+          "english": "Tell him that you all have to talk to Mr. Keller together.",
+          "answers": [
+            "Wir müssen zusammen mit Herrn Keller reden.",
+            "Wir müssen alle zusammen mit Herrn Keller reden."
+          ],
+          "to": "end_school"
+        }
+      ]
+    },
+    {
+      "id": "silence",
+      "text": [
+        "„Danke“, sagt Amir und geht. Er muss zur Arbeit.",
+        "Ich bin allein mit der Prüfung. Da steht immer noch nichts.",
+        "Morgen will Herr Keller wissen, wer bestanden hat. Amir hat nichts geschrieben, also hat er nicht bestanden. Aber ich könnte die Prüfung für ihn schreiben. Niemand würde es wissen."
+      ],
+      "english": [
+        "“Thank you,” says Amir, and leaves. He has to go to work.",
+        "I'm alone with the exam. There's still nothing on it.",
+        "Tomorrow Mr. Keller wants to know who passed. Amir didn't write anything, so he hasn't passed. But I could write the exam for him. Nobody would know."
+      ],
+      "choices": [
+        {
+          "english": "Decide to write the exam for him.",
+          "answers": [
+            "Ich will die Prüfung für ihn schreiben.",
+            "Ich werde die Prüfung für ihn schreiben."
+          ],
+          "to": "end_cheat"
+        },
+        {
+          "english": "Decide to tell Keller that Amir didn't pass.",
+          "answers": [
+            "Amir hat nicht bestanden.",
+            "Amir hat die Prüfung nicht bestanden."
+          ],
+          "to": "end_fail"
+        }
+      ]
+    },
+    {
+      "id": "end_learn",
+      "text": [
+        "Wir lernen jeden Tag zusammen, gleich nach der Schule. Amir ist müde, aber er versteht alles sehr schnell.",
+        "Dann kommt die neue Prüfung. Diesmal hat Amir viel geschrieben, und er hat bestanden!",
+        "Zu Hause sagt er immer noch nichts. Nachts backt er Brot, und am Morgen kommt er zur Schule. Manchmal schläft er da, und ich lasse ihn schlafen."
+      ],
+      "english": [
+        "We study together every day, right after school. Amir is tired, but he understands everything very quickly.",
+        "Then comes the new exam. This time Amir has written a lot, and he's passed!",
+        "At home he still says nothing. At night he bakes bread, and in the morning he comes to school. Sometimes he sleeps there, and I let him sleep."
+      ]
+    },
+    {
+      "id": "end_dad",
+      "text": [
+        "Amir spricht noch heute mit seinem Vater. Der Vater ist zuerst wütend, und dann ist er sehr traurig. Er will sofort wieder arbeiten, aber dafür ist er zu krank.",
+        "Also spricht er mit seinem Bruder, und der hilft ihnen jetzt wirklich. Amir muss nicht mehr arbeiten, und er hat eine Woche Zeit. Er kann lernen, und er kann endlich schlafen.",
+        "Dann kommt die neue Prüfung, und Amir ist der Beste von allen!",
+        "„Danke“, sagt er zu mir. „Mein Vater weiß jetzt alles. Und das ist gut so.“"
+      ],
+      "english": [
+        "Amir talks to his father that same day. At first his father is angry, and then he's very sad. He wants to go back to work at once, but he's too ill for that.",
+        "So he talks to his brother, and now his brother really does help them. Amir doesn't have to work any more, and he has a week's time. He can study, and he can finally sleep.",
+        "Then comes the new exam, and Amir is the best of all!",
+        "“Thank you,” he says to me. “My father knows everything now. And that's a good thing.”"
+      ]
+    },
+    {
+      "id": "end_uncle",
+      "text": [
+        "„Wir haben lange nicht mehr miteinander gesprochen“, sagt der Vater. „Aber ich dachte, er hilft uns trotzdem.“",
+        "Noch heute spricht er mit ihm. Der Bruder wusste nicht einmal, dass er krank ist. „Natürlich könnt ihr Geld haben!“, sagt er.",
+        "Dann geht Amir zu Herrn Keller und erzählt ihm alles. Er darf die Prüfung noch einmal schreiben, und er besteht.",
+        "Nachts schläft er jetzt. Aber manchmal backt er zu Hause Brot und bringt mir etwas davon mit."
+      ],
+      "english": [
+        "“We haven't spoken to each other for a long time,” says his father. “But I thought he was helping us anyway.”",
+        "He talks to him that same day. His brother didn't even know that he was ill. “Of course you can have money!” he says.",
+        "Then Amir goes to Mr. Keller and tells him everything. He's allowed to take the exam again, and he passes.",
+        "At night he sleeps now. But sometimes he bakes bread at home and brings me some of it."
+      ]
+    },
+    {
+      "id": "end_school",
+      "text": [
+        "Der Vater ist sehr krank, aber ich bringe ihn mit dem Auto in die Schule. Amir erzählt Herrn Keller alles.",
+        "„Mein Sohn hat für mich gearbeitet, und ich wusste es nicht“, sagt der Vater. „Er will Arzt werden. Bitte helfen Sie ihm!“",
+        "Herr Keller denkt kurz nach. Dann gibt er Amir eine neue Prüfung. Und er weiß auch, wo die Familie Hilfe bekommen kann.",
+        "Amir muss nicht mehr arbeiten, und er besteht.",
+        "„Eines Tages bin ich Arzt“, sagt er zu mir. „Und dann braucht mein Vater keinen anderen Arzt mehr.“"
+      ],
+      "english": [
+        "His father is very ill, but I take him to the school in my car. Amir tells Mr. Keller everything.",
+        "“My son has been working for me, and I didn't know,” says his father. “He wants to become a doctor. Please help him!”",
+        "Mr. Keller thinks for a moment. Then he gives Amir a new exam. And he also knows where the family can get help.",
+        "Amir doesn't have to work any more, and he passes.",
+        "“One day I'll be a doctor,” he says to me. “And then my father won't need any other doctor.”"
+      ]
+    },
+    {
+      "id": "end_cheat",
+      "text": [
+        "Eine Stunde später ist die Prüfung fertig, und Herr Keller weiß von nichts.",
+        "„Ich habe bestanden?“, sagt Amir am Morgen. „Aber ich habe doch gar nichts geschrieben!“",
+        "Dann versteht er es. „Danke“, sagt er, aber er sieht mich nicht an.",
+        "Er kann in der Schule bleiben. Aber er arbeitet immer noch nachts, und er ist immer noch müde. Ich habe ihm nicht wirklich geholfen. Und wenn Herr Keller die Wahrheit hört, muss ich die Schule verlassen."
+      ],
+      "english": [
+        "An hour later the exam is finished, and Mr. Keller knows nothing about it.",
+        "“I passed?” says Amir in the morning. “But I didn't write anything!”",
+        "Then he understands. “Thank you,” he says, but he doesn't look at me.",
+        "He can stay at school. But he still works at night, and he's still tired. I haven't really helped him. And if Mr. Keller hears the truth, I'll have to leave the school."
+      ]
+    },
+    {
+      "id": "end_fail",
+      "text": [
+        "Amir muss die Schule verlassen. Er ist nicht wütend auf mich. „Sie haben niemandem etwas gesagt“, sagt er. „Danke.“",
+        "Jetzt backt er jeden Tag Brot, und die Familie hat genug Geld.",
+        "Manchmal bringt er mir Brot in die Schule. Es ist sehr gut. Aber er wollte Arzt werden, und ich hätte ihm helfen können."
+      ],
+      "english": [
+        "Amir has to leave the school. He isn't angry with me. “You didn't tell anybody anything,” he says. “Thank you.”",
+        "Now he bakes bread every day, and the family has enough money.",
+        "Sometimes he brings me bread at school. It's very good. But he wanted to become a doctor, and I could have helped him."
+      ]
+    }
+  ]
+}

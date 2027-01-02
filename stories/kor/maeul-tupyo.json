@@ -1,0 +1,582 @@
+{
+  "language": "kor",
+  "grams": 5000,
+  "choice_grams": 2500,
+  "title": "네, 아니요",
+  "title_english": "Yes, No",
+  "genre": "social drama",
+  "names": [
+    "샘골",
+    "판수",
+    "미숙"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "댐"
+      ],
+      "english": "dam"
+    },
+    {
+      "forms": [
+        "투표"
+      ],
+      "english": "vote"
+    },
+    {
+      "forms": [
+        "무덤"
+      ],
+      "english": "grave"
+    },
+    {
+      "forms": [
+        "옮겨요",
+        "옮겨"
+      ],
+      "english": "move (a thing)"
+    },
+    {
+      "forms": [
+        "물에 잠길",
+        "물에 잠겼어요"
+      ],
+      "english": "go under water, be flooded"
+    },
+    {
+      "forms": [
+        "태워 줄게"
+      ],
+      "english": "I’ll drive (you), I’ll give (you) a lift"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "나는 샘골에 살아요. 산 밑에 있는 아주 작은 마을이에요. 오늘은 중요한 날이에요. 투표가 있어요.",
+        "질문은 하나예요. ‘샘골에 댐을 만들어도 돼요?’ 댐이 있으면 우리 마을은 물에 잠길 거예요. 그럼 다 떠나야 해요. 대신 돈을 많이 받아요.",
+        "다른 사람들은 벌써 투표를 했어요. 작은 마을이라 투표 얘기는 서로 다 해요. 반은 ‘네’라고 썼어요. 반은 ‘아니요’라고 썼어요. 이제 나만 남았어요.",
+        "집 앞에 판수 아저씨하고 미숙 아줌마가 있어요. 판수 아저씨는 트럭을 타고 왔어요. 두 사람은 어렸을 때부터 친구예요. 그런데 요즘은 댐 때문에 맨날 싸워요.",
+        "“‘아니요’라고 써 줘!” 판수 아저씨가 말해요. “먼저 나랑 산에 가자. 보여 줄 게 있어.”",
+        "“아니야, ‘네’라고 써 줘!” 미숙 아줌마가 말해요. “먼저 우리 집에 가자.”"
+      ],
+      "english": [
+        "I live in Saemgol. It’s a very small village at the foot of a mountain. Today is an important day. There’s a vote.",
+        "There’s one question. ‘May we build a dam in Saemgol?’ If there’s a dam, our village will be under water. Then everyone has to leave. In return, we get a lot of money.",
+        "The others have already voted. It’s a small village, so everybody tells everybody how they voted. Half wrote ‘yes’. Half wrote ‘no’. Now only I am left.",
+        "Pansu and Misuk are in front of my house. Pansu came in his truck. The two of them have been friends since they were little. But these days they fight all the time because of the dam.",
+        "“Please write ‘no’!” says Pansu. “Come up the mountain with me first. There’s something I want to show you.”",
+        "“No, please write ‘yes’!” says Misuk. “Come to my house first.”"
+      ],
+      "choices": [
+        {
+          "english": "Say you’ll go with Pansu first.",
+          "answers": [
+            "먼저 아저씨랑 갈게요.",
+            "먼저 판수 아저씨랑 갈게요.",
+            "아저씨랑 먼저 갈게요."
+          ],
+          "to": "grave"
+        },
+        {
+          "english": "Say you’ll go to Misuk’s house first.",
+          "answers": [
+            "먼저 아줌마 집에 갈게요.",
+            "먼저 미숙 아줌마 집에 갈게요.",
+            "아줌마 집에 먼저 갈게요."
+          ],
+          "to": "house"
+        }
+      ]
+    },
+    {
+      "id": "grave",
+      "text": [
+        "산에 작은 무덤이 하나 있어요. 무덤 앞에는 꽃이 있어요.",
+        "“우리 아내야. 나는 매일 아침 여기 와서 아내하고 얘기해. 아내가 죽을 때 내가 약속했어. 항상 옆에 있을 거라고.”",
+        "“댐이 있으면 이 무덤은 어떻게 돼요?”",
+        "“물에 잠길 거야. 다른 곳으로 옮겨도 된다고 해. 하지만 아내는 이 산을 정말 좋아했어. 나는 돈도 필요 없어. 그냥 여기서 살고 싶어.”",
+        "“미숙 아줌마도 이 약속을 알아요?”",
+        "“아니, 몰라. 말하고 싶었는데, 우리는 요즘 싸움만 해.”"
+      ],
+      "english": [
+        "On the mountain there’s a small grave. In front of the grave there are flowers.",
+        "“This is my wife. I come here every morning and talk with her. When she was dying, I made her a promise: that I’d always be by her side.”",
+        "“If there’s a dam, what happens to this grave?”",
+        "“It’ll be under water. They say I can move it somewhere else. But my wife really liked this mountain. I don’t need the money, either. I just want to live here.”",
+        "“Does Misuk know about this promise too?”",
+        "“No, she doesn’t. I wanted to tell her, but these days all we do is fight.”"
+      ],
+      "choices": [
+        {
+          "english": "Promise him that you’ll say ‘no’.",
+          "answers": [
+            "약속해요. ‘아니요’라고 할게요.",
+            "‘아니요’라고 할게요. 약속해요.",
+            "네, 약속해요. ‘아니요’라고 할게요."
+          ],
+          "to": "prom_no"
+        },
+        {
+          "english": "Say you want to hear Misuk’s story too.",
+          "answers": [
+            "미숙 아줌마 얘기도 듣고 싶어요.",
+            "아줌마 얘기도 듣고 싶어요."
+          ],
+          "to": "house2"
+        }
+      ]
+    },
+    {
+      "id": "house",
+      "text": [
+        "집에는 아줌마 남편이 누워 있어요. 나를 보고 웃어요. 하지만 말은 못 해요.",
+        "“우리 남편은 많이 아파. 일주일에 세 번 병원에 가야 해. 그런데 병원은 아주 멀리 있어. 여기는 버스도 없고, 나는 운전도 못 해. 그래서 매번 택시를 불러. 이제 돈이 거의 없어.”",
+        "“병원 근처로 이사 못 가요?”",
+        "“돈이 없잖아. 이런 작은 마을에서 누가 우리 집을 사? 하지만 댐이 있으면 돈을 받아. 그럼 병원 옆에 살 수 있어.”",
+        "“판수 아저씨도 알아요?”",
+        "“우리 남편이 아픈 건 알지. 하지만 돈이 없는 건 몰라. 우리는 요즘 싸움만 해.”"
+      ],
+      "english": [
+        "At the house, Misuk’s husband is lying down. He looks at me and smiles. But he can’t speak.",
+        "“My husband is very ill. He has to go to the hospital three times a week. But the hospital is very far away. There’s no bus here, and I can’t drive. So I call a taxi every time. Now there’s hardly any money left.”",
+        "“Can’t you move near the hospital?”",
+        "“There’s no money. In a little village like this, who’d buy our house? But if there’s a dam, we get money. Then we can live next to the hospital.”",
+        "“Does Pansu know?”",
+        "“He knows my husband is ill. But he doesn’t know there’s no money. These days all we do is fight.”"
+      ],
+      "choices": [
+        {
+          "english": "Promise her that you’ll say ‘yes’.",
+          "answers": [
+            "약속해요. ‘네’라고 할게요.",
+            "‘네’라고 할게요. 약속해요.",
+            "네, 약속해요. ‘네’라고 할게요."
+          ],
+          "to": "prom_yes"
+        },
+        {
+          "english": "Say you want to hear Pansu’s story too.",
+          "answers": [
+            "판수 아저씨 얘기도 듣고 싶어요.",
+            "아저씨 얘기도 듣고 싶어요."
+          ],
+          "to": "grave2"
+        }
+      ]
+    },
+    {
+      "id": "house2",
+      "text": [
+        "나는 이제 미숙 아줌마 집에 가요. 집에는 아줌마 남편이 누워 있어요. 나를 보고 웃어요. 하지만 말은 못 해요.",
+        "“우리 남편은 많이 아파. 일주일에 세 번 병원에 가야 해. 그런데 병원은 아주 멀리 있어. 여기는 버스도 없고, 나는 운전도 못 해. 그래서 매번 택시를 불러. 이제 돈이 거의 없어.”",
+        "“병원 근처로 이사 못 가요?”",
+        "“돈이 없잖아. 이런 작은 마을에서 누가 우리 집을 사? 하지만 댐이 있으면 돈을 받아. 그럼 병원 옆에 살 수 있어.”",
+        "“판수 아저씨도 알아요?”",
+        "“우리 남편이 아픈 건 알지. 하지만 돈이 없는 건 몰라.”",
+        "이제 두 사람 얘기를 다 들었어요."
+      ],
+      "english": [
+        "Now I go to Misuk’s house. Her husband is lying down there. He looks at me and smiles. But he can’t speak.",
+        "“My husband is very ill. He has to go to the hospital three times a week. But the hospital is very far away. There’s no bus here, and I can’t drive. So I call a taxi every time. Now there’s hardly any money left.”",
+        "“Can’t you move near the hospital?”",
+        "“There’s no money. In a little village like this, who’d buy our house? But if there’s a dam, we get money. Then we can live next to the hospital.”",
+        "“Does Pansu know?”",
+        "“He knows my husband is ill. But he doesn’t know there’s no money.”",
+        "Now I’ve heard both their stories."
+      ],
+      "choices": [
+        {
+          "english": "Say that the two of them should talk to each other first.",
+          "answers": [
+            "두 분이 먼저 얘기하세요.",
+            "먼저 두 분이 얘기하세요.",
+            "먼저 두 분이 얘기를 해야 해요."
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Say you’ll go and vote now.",
+          "answers": [
+            "이제 투표를 할게요.",
+            "지금 투표할게요.",
+            "이제 투표할게요."
+          ],
+          "to": "box"
+        }
+      ]
+    },
+    {
+      "id": "grave2",
+      "text": [
+        "나는 이제 판수 아저씨하고 산에 가요. 산에 작은 무덤이 하나 있어요. 무덤 앞에는 꽃이 있어요.",
+        "“우리 아내야. 나는 매일 아침 여기 와서 아내하고 얘기해. 아내가 죽을 때 내가 약속했어. 항상 옆에 있을 거라고.”",
+        "“댐이 있으면 이 무덤은 어떻게 돼요?”",
+        "“물에 잠길 거야. 다른 곳으로 옮겨도 된다고 해. 하지만 아내는 이 산을 정말 좋아했어. 나는 돈도 필요 없어. 그냥 여기서 살고 싶어.”",
+        "“미숙 아줌마도 이 약속을 알아요?”",
+        "“아니, 몰라. 말하고 싶었는데, 우리는 요즘 싸움만 해.”",
+        "이제 두 사람 얘기를 다 들었어요."
+      ],
+      "english": [
+        "Now I go up the mountain with Pansu. There’s a small grave there. In front of the grave there are flowers.",
+        "“This is my wife. I come here every morning and talk with her. When she was dying, I made her a promise: that I’d always be by her side.”",
+        "“If there’s a dam, what happens to this grave?”",
+        "“It’ll be under water. They say I can move it somewhere else. But my wife really liked this mountain. I don’t need the money, either. I just want to live here.”",
+        "“Does Misuk know about this promise too?”",
+        "“No, she doesn’t. I wanted to tell her, but these days all we do is fight.”",
+        "Now I’ve heard both their stories."
+      ],
+      "choices": [
+        {
+          "english": "Say that the two of them should talk to each other first.",
+          "answers": [
+            "두 분이 먼저 얘기하세요.",
+            "먼저 두 분이 얘기하세요.",
+            "먼저 두 분이 얘기를 해야 해요."
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Say you’ll go and vote now.",
+          "answers": [
+            "이제 투표를 할게요.",
+            "지금 투표할게요.",
+            "이제 투표할게요."
+          ],
+          "to": "box"
+        }
+      ]
+    },
+    {
+      "id": "prom_no",
+      "text": [
+        "“고마워. 정말 고마워.” 판수 아저씨가 내 손을 꽉 잡아요.",
+        "우리는 같이 학교에 가요. 이제 샘골에는 아이들이 없어요. 그래서 빈 학교에서 투표를 해요.",
+        "판수 아저씨는 먼저 안으로 들어가요. 그런데 학교 앞에서 미숙 아줌마가 나를 기다리고 있어요.",
+        "“내 얘기도 들어 줘. 우리 남편은 일주일에 세 번 병원에 가야 해. 병원은 아주 멀리 있고, 나는 운전도 못 해. 그래서 매번 택시를 불러. 이제 돈이 거의 없어. 우리 집을 사고 싶어 하는 사람도 없어. 하지만 댐이 있으면 돈을 받아. 그럼 병원 옆에 살 수 있어.”"
+      ],
+      "english": [
+        "“Thank you. Thank you so much.” Pansu holds my hand tight.",
+        "We go to the school together. There are no children in Saemgol any more. So the vote is held in the empty school.",
+        "Pansu goes in first. But Misuk is waiting for me in front of the school.",
+        "“Listen to my story too. My husband has to go to the hospital three times a week. The hospital is very far away, and I can’t drive. So I call a taxi every time. Now there’s hardly any money left. And nobody wants to buy our house. But if there’s a dam, we get money. Then we can live next to the hospital.”"
+      ],
+      "choices": [
+        {
+          "english": "Say you’re sorry, but you’ve already made a promise.",
+          "answers": [
+            "미안해요. 벌써 약속을 했어요.",
+            "죄송해요. 벌써 약속을 했어요.",
+            "죄송해요. 판수 아저씨하고 약속을 했어요."
+          ],
+          "to": "voted_no"
+        },
+        {
+          "english": "Say that the two of them should talk to each other first.",
+          "answers": [
+            "두 분이 먼저 얘기하세요.",
+            "먼저 두 분이 얘기하세요.",
+            "먼저 두 분이 얘기를 해야 해요."
+          ],
+          "to": "talk"
+        }
+      ]
+    },
+    {
+      "id": "prom_yes",
+      "text": [
+        "“고마워. 정말 고마워.” 미숙 아줌마가 내 손을 꽉 잡아요.",
+        "우리는 같이 학교에 가요. 이제 샘골에는 아이들이 없어요. 그래서 빈 학교에서 투표를 해요.",
+        "미숙 아줌마는 먼저 안으로 들어가요. 그런데 학교 앞에서 판수 아저씨가 나를 기다리고 있어요.",
+        "“내 얘기도 들어 줘. 산에 우리 아내 무덤이 있어. 아내가 죽을 때 내가 약속했어. 항상 옆에 있을 거라고. 그런데 댐이 있으면 그 무덤도 물에 잠길 거야. 다른 곳으로 옮겨도 된다고 해. 하지만 아내는 이 산을 정말 좋아했어.”"
+      ],
+      "english": [
+        "“Thank you. Thank you so much.” Misuk holds my hand tight.",
+        "We go to the school together. There are no children in Saemgol any more. So the vote is held in the empty school.",
+        "Misuk goes in first. But Pansu is waiting for me in front of the school.",
+        "“Listen to my story too. My wife’s grave is on the mountain. When she was dying, I made her a promise: that I’d always be by her side. But if there’s a dam, that grave will be under water too. They say I can move it somewhere else. But my wife really liked this mountain.”"
+      ],
+      "choices": [
+        {
+          "english": "Say you’re sorry, but you’ve already made a promise.",
+          "answers": [
+            "미안해요. 벌써 약속을 했어요.",
+            "죄송해요. 벌써 약속을 했어요.",
+            "죄송해요. 미숙 아줌마하고 약속을 했어요."
+          ],
+          "to": "voted_yes"
+        },
+        {
+          "english": "Say that the two of them should talk to each other first.",
+          "answers": [
+            "두 분이 먼저 얘기하세요.",
+            "먼저 두 분이 얘기하세요.",
+            "먼저 두 분이 얘기를 해야 해요."
+          ],
+          "to": "talk"
+        }
+      ]
+    },
+    {
+      "id": "box",
+      "text": [
+        "이제 샘골에는 아이들이 없어요. 그래서 빈 학교에서 투표를 해요.",
+        "도시에서 온 직원이 나한테 종이를 줘요. “마지막 분이네요. 지금은 ‘네’가 반, ‘아니요’가 반이에요. ‘네’나 ‘아니요’라고 쓰세요. 아무것도 안 써도 돼요. 하지만 그럼 다음 달에 투표를 다시 해야 해요.”",
+        "판수 아저씨하고 미숙 아줌마가 문 앞에서 기다리고 있어요."
+      ],
+      "english": [
+        "There are no children in Saemgol any more. So the vote is held in the empty school.",
+        "An official from the city gives me a paper. “You’re the last. Right now it’s half ‘yes’ and half ‘no’. Write ‘yes’ or ‘no’. You can also write nothing. But then we’ll have to vote again next month.”",
+        "Pansu and Misuk are waiting at the door."
+      ],
+      "choices": [
+        {
+          "english": "Write ‘yes’.",
+          "answers": [
+            "‘네’라고 써요.",
+            "네.",
+            "‘네’라고 할게요."
+          ],
+          "to": "voted_yes"
+        },
+        {
+          "english": "Write ‘no’.",
+          "answers": [
+            "‘아니요’라고 써요.",
+            "아니요.",
+            "‘아니요’라고 할게요."
+          ],
+          "to": "voted_no"
+        },
+        {
+          "english": "Write nothing.",
+          "answers": [
+            "아무것도 안 써요.",
+            "그냥 아무것도 안 써요."
+          ],
+          "to": "blank"
+        }
+      ]
+    },
+    {
+      "id": "voted_no",
+      "text": [
+        "나는 종이에 ‘아니요’라고 써요. 도시에서 온 직원이 말해요.",
+        "“투표가 끝났어요. ‘아니요’가 하나 더 많아요. 댐은 안 만들 거예요.”",
+        "좋아하는 사람도 있고, 조용히 집에 가는 사람도 있어요. 미숙 아줌마는 작은 의자에 혼자 앉아 있어요.",
+        "“이제 어떡해? 병원에 가야 하는데, 택시비가 없어.” 아줌마가 말해요. 판수 아저씨도 그 말을 들어요."
+      ],
+      "english": [
+        "I write ‘no’ on the paper. The official from the city speaks.",
+        "“The vote is over. There’s one more ‘no’. We’re not going to build the dam.”",
+        "Some people are happy, and some go home quietly. Misuk is sitting alone on a small chair.",
+        "“What do I do now? We have to go to the hospital, and I have no money for a taxi,” she says. Pansu hears it too."
+      ],
+      "choices": [
+        {
+          "english": "Say that they need somebody to drive them to the hospital.",
+          "answers": [
+            "병원까지 운전할 사람이 필요해요.",
+            "운전할 사람이 필요해요.",
+            "운전을 할 사람이 필요해요."
+          ],
+          "to": "e_stay"
+        },
+        {
+          "english": "Just say you’re sorry.",
+          "answers": [
+            "미안해요.",
+            "죄송해요.",
+            "정말 미안해요."
+          ],
+          "to": "e_sorry"
+        }
+      ]
+    },
+    {
+      "id": "voted_yes",
+      "text": [
+        "나는 종이에 ‘네’라고 써요. 도시에서 온 직원이 말해요.",
+        "“투표가 끝났어요. ‘네’가 하나 더 많아요. 샘골에 댐을 만들 거예요.”",
+        "좋아하는 사람도 있고, 조용히 집에 가는 사람도 있어요. 판수 아저씨는 작은 의자에 혼자 앉아 있어요.",
+        "“이제 아내 무덤을 옮겨야 해. 그런데 나 혼자서 어떻게 해?” 아저씨가 말해요. 미숙 아줌마도 그 말을 들어요."
+      ],
+      "english": [
+        "I write ‘yes’ on the paper. The official from the city speaks.",
+        "“The vote is over. There’s one more ‘yes’. We’re going to build a dam in Saemgol.”",
+        "Some people are happy, and some go home quietly. Pansu is sitting alone on a small chair.",
+        "“Now I have to move my wife’s grave. But how can I do it on my own?” he says. Misuk hears it too."
+      ],
+      "choices": [
+        {
+          "english": "Say that you’ll all move it together.",
+          "answers": [
+            "우리가 같이 옮겨요.",
+            "우리가 같이 무덤을 옮겨요.",
+            "다 같이 옮겨요."
+          ],
+          "to": "e_leave"
+        },
+        {
+          "english": "Just say you’re sorry.",
+          "answers": [
+            "미안해요.",
+            "죄송해요.",
+            "정말 미안해요."
+          ],
+          "to": "e_sorry"
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "우리 셋은 같이 학교에 앉아 있어요. 오늘은 여기서 투표를 해요. 이제 이 학교에는 아이들이 없어요. 하지만 옛날에는 판수 아저씨하고 미숙 아줌마도 여기 학생이었어요.",
+        "“저한테 한 얘기를 지금 서로한테 해 주세요.” 내가 말해요.",
+        "미숙 아줌마가 먼저 병원하고 돈 얘기를 해요.",
+        "“돈이 없다고? 왜 나한테 말 안 했어?” 판수 아저씨가 말해요.",
+        "“우리는 요즘 싸움만 하잖아.”",
+        "이제 판수 아저씨가 아내하고 한 약속을 얘기해요.",
+        "“그건 나도 몰랐어. 미안해.” 미숙 아줌마가 말해요.",
+        "두 사람은 이제 안 싸워요. 하지만 나는 아직 투표를 안 했어요. 두 사람이 나를 봐요."
+      ],
+      "english": [
+        "The three of us are sitting in the school together. Today the vote is held here. There are no children at this school any more. But long ago, Pansu and Misuk were pupils here too.",
+        "“Now please tell each other what you told me,” I say.",
+        "Misuk goes first, and talks about the hospital and the money.",
+        "“There’s no money? Why didn’t you tell me?” says Pansu.",
+        "“All we do these days is fight.”",
+        "Now Pansu talks about the promise he made to his wife.",
+        "“I didn’t know that, either. I’m sorry,” says Misuk.",
+        "The two of them aren’t fighting any more. But I still haven’t voted. They both look at me."
+      ],
+      "choices": [
+        {
+          "english": "Say that Misuk needs somebody to drive them to the hospital.",
+          "answers": [
+            "병원까지 운전할 사람이 필요해요.",
+            "운전할 사람이 필요해요.",
+            "아줌마는 운전할 사람이 필요해요."
+          ],
+          "to": "stay"
+        },
+        {
+          "english": "Say that you’ll all move the grave together.",
+          "answers": [
+            "우리가 같이 무덤을 옮겨요.",
+            "무덤은 우리가 같이 옮겨요.",
+            "다 같이 무덤을 옮겨요."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "“내가 할게!” 판수 아저씨가 말해요. “나는 트럭이 있잖아. 일주일에 세 번, 내가 병원까지 태워 줄게.”",
+        "“정말? 그럼 우리는 여기 살 수 있어. 나도 샘골이 좋아. 떠나고 싶은 게 아니야.” 미숙 아줌마가 말해요. 그리고 나를 봐요. “이제 ‘아니요’라고 써도 돼.”",
+        "나는 종이에 ‘아니요’라고 써요. ‘아니요’가 하나 더 많아요. 댐은 안 만들어요.",
+        "이제 판수 아저씨는 아침 일찍 산에 가서 아내하고 얘기해요. 그리고 산에서 내려와서 미숙 아줌마 집 앞에 트럭을 세워요.",
+        "병원은 아직도 멀리 있어요. 하지만 트럭 안에서 두 사람은 계속 얘기해요. 아줌마 남편은 말을 못 해요. 하지만 옆에 앉아서 많이 웃어요."
+      ],
+      "english": [
+        "“I’ll do it!” says Pansu. “I’ve got a truck, haven’t I? Three times a week, I’ll drive you to the hospital.”",
+        "“Really? Then we can live here. I like Saemgol too. It’s not that I want to leave,” says Misuk. And she looks at me. “You can write ‘no’ now.”",
+        "I write ‘no’ on the paper. There’s one more ‘no’. They don’t build the dam.",
+        "Now Pansu goes up the mountain early in the morning and talks with his wife. Then he comes down from the mountain and stops his truck in front of Misuk’s house.",
+        "The hospital is still far away. But in the truck, the two of them talk the whole time. Misuk’s husband can’t speak. But he sits beside them and laughs a lot."
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "“그래, 나도 할게.” 미숙 아줌마가 말해요. “우리는 친구잖아.”",
+        "“고마워.” 판수 아저씨가 말해요. “아내는 이 산을 좋아했어. 하지만 나하고 같이 있으면, 다른 곳도 괜찮을 거야.” 그리고 나를 봐요. “이제 ‘네’라고 써도 돼.”",
+        "나는 종이에 ‘네’라고 써요. ‘네’가 하나 더 많아요. 샘골에 댐을 만들어요. 다들 마을을 떠나야 해요.",
+        "그 전에 우리 셋이 같이 무덤을 옮겨요. 새 무덤은 도시 근처 작은 산에 있어요. 판수 아저씨는 샘골 꽃도 가져가요.",
+        "미숙 아줌마는 이제 병원 옆에 살아요. 판수 아저씨도 그 근처에 살아요. 아침에는 아내한테 가고, 저녁에는 미숙 아줌마 집에서 밥을 먹어요.",
+        "샘골은 이제 물에 잠겼어요. 가끔 우리는 같이 가서 그 물을 봐요. 그리고 옛날 얘기를 해요."
+      ],
+      "english": [
+        "“Yes, I’ll do it too,” says Misuk. “We’re friends.”",
+        "“Thank you,” says Pansu. “My wife liked this mountain. But if I’m with her, another place will be all right too.” And he looks at me. “You can write ‘yes’ now.”",
+        "I write ‘yes’ on the paper. There’s one more ‘yes’. They build a dam in Saemgol. Everybody has to leave the village.",
+        "Before that, the three of us move the grave together. The new grave is on a small mountain near the city. Pansu takes flowers from Saemgol there too.",
+        "Misuk now lives next to the hospital. Pansu lives near there too. In the morning he goes to his wife, and in the evening he eats at Misuk’s house.",
+        "Saemgol is under the water now. Sometimes we go together and look at that water. And we talk about the old days."
+      ]
+    },
+    {
+      "id": "e_stay",
+      "text": [
+        "“내가 할게!” 판수 아저씨가 말해요. “나는 트럭이 있잖아. 일주일에 세 번, 내가 병원까지 태워 줄게.”",
+        "“정말? 그럼 우리는 여기 살 수 있어. 나도 샘골이 좋아. 떠나고 싶은 게 아니야.” 미숙 아줌마가 말해요.",
+        "댐은 안 만들어요. 샘골은 그대로 있어요.",
+        "이제 판수 아저씨는 아침 일찍 산에 가서 아내하고 얘기해요. 그리고 산에서 내려와서 미숙 아줌마 집 앞에 트럭을 세워요.",
+        "병원은 아직도 멀리 있어요. 하지만 트럭 안에서 두 사람은 계속 얘기해요. 아줌마 남편은 말을 못 해요. 하지만 옆에 앉아서 많이 웃어요."
+      ],
+      "english": [
+        "“I’ll do it!” says Pansu. “I’ve got a truck, haven’t I? Three times a week, I’ll drive you to the hospital.”",
+        "“Really? Then we can live here. I like Saemgol too. It’s not that I want to leave,” says Misuk.",
+        "They don’t build the dam. Saemgol stays as it is.",
+        "Now Pansu goes up the mountain early in the morning and talks with his wife. Then he comes down from the mountain and stops his truck in front of Misuk’s house.",
+        "The hospital is still far away. But in the truck, the two of them talk the whole time. Misuk’s husband can’t speak. But he sits beside them and laughs a lot."
+      ]
+    },
+    {
+      "id": "e_leave",
+      "text": [
+        "“그래, 나도 할게.” 미숙 아줌마가 말해요. “우리는 친구잖아.”",
+        "“고마워.” 판수 아저씨가 말해요. “아내는 이 산을 좋아했어. 하지만 나하고 같이 있으면, 다른 곳도 괜찮을 거야.”",
+        "샘골에 댐을 만들어요. 다들 마을을 떠나야 해요.",
+        "그 전에 우리 셋이 같이 무덤을 옮겨요. 새 무덤은 도시 근처 작은 산에 있어요. 판수 아저씨는 샘골 꽃도 가져가요.",
+        "미숙 아줌마는 이제 병원 옆에 살아요. 판수 아저씨도 그 근처에 살아요. 아침에는 아내한테 가고, 저녁에는 미숙 아줌마 집에서 밥을 먹어요.",
+        "샘골은 이제 물에 잠겼어요. 가끔 우리는 같이 가서 그 물을 봐요. 그리고 옛날 얘기를 해요."
+      ],
+      "english": [
+        "“Yes, I’ll do it too,” says Misuk. “We’re friends.”",
+        "“Thank you,” says Pansu. “My wife liked this mountain. But if I’m with her, another place will be all right too.”",
+        "They build a dam in Saemgol. Everybody has to leave the village.",
+        "Before that, the three of us move the grave together. The new grave is on a small mountain near the city. Pansu takes flowers from Saemgol there too.",
+        "Misuk now lives next to the hospital. Pansu lives near there too. In the morning he goes to his wife, and in the evening he eats at Misuk’s house.",
+        "Saemgol is under the water now. Sometimes we go together and look at that water. And we talk about the old days."
+      ]
+    },
+    {
+      "id": "e_sorry",
+      "text": [
+        "대답이 없어요. 나는 혼자 집에 가요.",
+        "그날부터 한 사람은 나를 보면 항상 고맙다고 해요. 다른 한 사람은 나를 봐도 인사를 안 해요.",
+        "나는 두 사람 얘기를 다 들었어요. 그런데 내가 도와준 건 없어요. 종이에 한마디를 썼어요. 그리고 미안하다고 했어요. 그게 다예요."
+      ],
+      "english": [
+        "There’s no answer. I go home alone.",
+        "From that day on, one of the two always says thank you when they see me. The other one sees me and doesn’t even say hello.",
+        "I heard both their stories. But I didn’t help with anything. I wrote one word on a paper, and I said I was sorry. That’s all."
+      ]
+    },
+    {
+      "id": "blank",
+      "text": [
+        "나는 종이를 그냥 직원한테 줘요. 종이에는 아무것도 없어요.",
+        "“그럼 다음 달에 투표를 다시 해요.” 직원이 말해요.",
+        "“왜 그랬어?” 판수 아저씨하고 미숙 아줌마가 같이 말해요. 두 사람 다 화가 났어요.",
+        "“저는 두 분 다 좋아해요. 그래서 선택을 못 했어요. 판수 아저씨, 미숙 아줌마 얘기를 꼭 들어 보세요. 미숙 아줌마도 아저씨 얘기를 들어 보세요. 시간은 한 달이나 있어요.”",
+        "다음 날 아침, 두 사람이 또 우리 집 앞에 있어요. 그런데 오늘은 안 싸워요.",
+        "“미숙이 남편을 병원에 데려가야 해. 내 트럭으로 갈 거야. 너도 같이 갈래?” 판수 아저씨가 말해요.",
+        "다음 달에 ‘네’라고 할까요, ‘아니요’라고 할까요? 나는 아직 몰라요. 하지만 이제 두 사람하고 같이 생각할 수 있어요."
+      ],
+      "english": [
+        "I just hand the official the paper. There’s nothing on it.",
+        "“Then we’ll vote again next month,” says the official.",
+        "“Why did you do that?” Pansu and Misuk say together. They’re both angry.",
+        "“I like you both. That’s why I couldn’t choose. Pansu, please listen to Misuk’s story. Misuk, listen to his story too. You have a whole month.”",
+        "The next morning, the two of them are in front of my house again. But today they aren’t fighting.",
+        "“We have to take Misuk’s husband to the hospital. We’re going in my truck. Do you want to come too?” says Pansu.",
+        "Will I say ‘yes’ next month, or ‘no’? I still don’t know. But now I can think about it together with the two of them."
+      ]
+    }
+  ]
+}

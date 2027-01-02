@@ -1,0 +1,639 @@
+{
+  "language": "por",
+  "grams": 4000,
+  "choice_grams": 2000,
+  "title": "A pousada",
+  "title_english": "The Inn",
+  "genre": "whodunit",
+  "names": [
+    "Eulália",
+    "Meireles",
+    "Tânia"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "pousada"
+      ],
+      "english": "small country inn"
+    },
+    {
+      "forms": [
+        "lama"
+      ],
+      "english": "mud"
+    },
+    {
+      "forms": [
+        "pegadas"
+      ],
+      "english": "footprints"
+    },
+    {
+      "forms": [
+        "mala"
+      ],
+      "english": "suitcase"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "inicio",
+      "text": [
+        "Eu trabalho na cozinha da pousada da Eulália, longe da cidade. A chuva só parou às cinco da manhã. Por causa dela, nenhum carro consegue chegar aqui antes da tarde.",
+        "São sete horas. Hoje só temos duas pessoas na pousada: o Meireles e a Tânia.",
+        "A Eulália entra na cozinha correndo.",
+        "— O Meireles desapareceu! Ele não está no quarto dele. E a caixa com o meu dinheiro também desapareceu!",
+        "— Você acha que foi ele?",
+        "— Claro! Ele está aqui há um mês e ainda não pagou nada."
+      ],
+      "english": [
+        "I work in the kitchen at Eulália’s inn, far from town. The rain only stopped at five in the morning. Because of it, no car can get here before the afternoon.",
+        "It’s seven o’clock. Today we only have two people at the inn: Meireles and Tânia.",
+        "Eulália comes running into the kitchen.",
+        "“Meireles has disappeared! He isn’t in his room. And the box with my money has disappeared too!”",
+        "“Do you think it was him?”",
+        "“Of course! He’s been here for a month and he hasn’t paid anything yet.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to look outside.",
+          "answers": [
+            "Vou olhar lá fora.",
+            "Eu vou olhar lá fora."
+          ],
+          "to": "fora"
+        },
+        {
+          "english": "Say that you're going to talk to Tânia.",
+          "answers": [
+            "Vou falar com a Tânia.",
+            "Vamos falar com a Tânia."
+          ],
+          "to": "tania"
+        }
+      ]
+    },
+    {
+      "id": "fora",
+      "text": [
+        "Tem lama em volta da casa toda. Na lama, só vejo as pegadas de um homem. Elas vão até a porta da casa.",
+        "— Só o Meireles tem sapatos tão grandes — diz Eulália. — Ele fugiu com o meu dinheiro!",
+        "— Não. Olha bem para as pegadas. São de alguém que entrou, e não de alguém que saiu.",
+        "— Mas ele não está no quarto!",
+        "— Ele saiu antes das cinco, e a chuva levou as pegadas de quando ele saiu. Mas ele voltou depois da chuva. O Meireles está dentro da casa."
+      ],
+      "english": [
+        "There’s mud all around the house. In the mud, I only see one man’s footprints. They go up to the door of the house.",
+        "“Only Meireles has such big shoes,” says Eulália. “He ran away with my money!”",
+        "“No. Look carefully at the footprints. They belong to someone who came in, not to someone who went out.”",
+        "“But he isn’t in his room!”",
+        "“He went out before five, and the rain washed away the footprints from when he left. But he came back after the rain. Meireles is inside the house.”"
+      ],
+      "choices": [
+        {
+          "english": "Say: let's look for Meireles.",
+          "answers": [
+            "Vamos procurar o Meireles.",
+            "Vou procurar o Meireles."
+          ],
+          "to": "achado"
+        },
+        {
+          "english": "Say that you're going to talk to Tânia.",
+          "answers": [
+            "Vou falar com a Tânia.",
+            "Vamos falar com a Tânia."
+          ],
+          "to": "tania2"
+        }
+      ]
+    },
+    {
+      "id": "tania",
+      "text": [
+        "A Tânia está na sala, com a mala ao lado dela.",
+        "— Você viu o Meireles? — pergunta Eulália. — Ele pegou a caixa com o meu dinheiro!",
+        "— Vi, sim. Às seis horas. Eu estava no meu quarto e vi ele lá fora, com a caixa na mão. Ele foi embora.",
+        "— Eu sabia! — diz Eulália. — Mas ninguém consegue ir muito longe com essa lama. Talvez ele esteja aqui dentro.",
+        "Mas a chuva parou às cinco. Se ele saiu às seis, tem que ter pegadas na lama."
+      ],
+      "english": [
+        "Tânia is in the living room, with her suitcase beside her.",
+        "“Have you seen Meireles?” asks Eulália. “He took the box with my money!”",
+        "“Yes, I have. At six o’clock. I was in my room and I saw him outside, with the box in his hand. He left.”",
+        "“I knew it!” says Eulália. “But nobody can get very far in this mud. Maybe he’s in here.”",
+        "But the rain stopped at five. If he left at six, there have to be footprints in the mud."
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to look outside.",
+          "answers": [
+            "Vou olhar lá fora.",
+            "Eu vou olhar lá fora."
+          ],
+          "to": "fora2"
+        },
+        {
+          "english": "Say: let's look for Meireles.",
+          "answers": [
+            "Vamos procurar o Meireles.",
+            "Vou procurar o Meireles."
+          ],
+          "to": "achado_t"
+        }
+      ]
+    },
+    {
+      "id": "tania2",
+      "text": [
+        "A Tânia está na sala, com a mala ao lado dela.",
+        "— Você viu o Meireles? — pergunta Eulália. — Ele pegou a caixa com o meu dinheiro!",
+        "— Vi, sim. Às seis horas. Eu estava no meu quarto e vi ele lá fora, com a caixa na mão. Ele foi embora.",
+        "Isso não pode ser verdade. A chuva parou às cinco. Se ele saiu às seis, onde estão as pegadas? Na lama só tem pegadas de alguém que entrou."
+      ],
+      "english": [
+        "Tânia is in the living room, with her suitcase beside her.",
+        "“Have you seen Meireles?” asks Eulália. “He took the box with my money!”",
+        "“Yes, I have. At six o’clock. I was in my room and I saw him outside, with the box in his hand. He left.”",
+        "That can’t be true. The rain stopped at five. If he left at six, where are the footprints? In the mud there are only footprints of someone who came in."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that isn't true.",
+          "answers": [
+            "Isso não é verdade.",
+            "Não é verdade."
+          ],
+          "to": "confronto"
+        },
+        {
+          "english": "Say: let's look for Meireles.",
+          "answers": [
+            "Vamos procurar o Meireles.",
+            "Vou procurar o Meireles."
+          ],
+          "to": "achado2"
+        }
+      ]
+    },
+    {
+      "id": "fora2",
+      "text": [
+        "Tem lama em volta da casa toda. Na lama, só vejo as pegadas de um homem. Elas vão até a porta da casa.",
+        "— Só o Meireles tem sapatos tão grandes — diz Eulália.",
+        "— Mas olha bem. São pegadas de alguém que entrou, e não de alguém que saiu. Ele saiu antes das cinco, e a chuva levou as pegadas de quando ele saiu. Mas ele voltou depois da chuva. O Meireles está dentro da casa.",
+        "— E a Tânia? Ela viu ele ir embora às seis!",
+        "— Às seis, ninguém saiu. A Tânia está mentindo."
+      ],
+      "english": [
+        "There’s mud all around the house. In the mud, I only see one man’s footprints. They go up to the door of the house.",
+        "“Only Meireles has such big shoes,” says Eulália.",
+        "“But look carefully. They’re the footprints of someone who came in, not of someone who went out. He went out before five, and the rain washed away the footprints from when he left. But he came back after the rain. Meireles is inside the house.”",
+        "“And Tânia? She saw him leave at six!”",
+        "“At six, nobody went out. Tânia is lying.”"
+      ],
+      "choices": [
+        {
+          "english": "Say: let's look for Meireles.",
+          "answers": [
+            "Vamos procurar o Meireles.",
+            "Vou procurar o Meireles."
+          ],
+          "to": "achado2"
+        },
+        {
+          "english": "Go back to Tânia and tell her it isn't true.",
+          "answers": [
+            "Tânia, isso não é verdade.",
+            "Isso não é verdade."
+          ],
+          "to": "confronto"
+        }
+      ]
+    },
+    {
+      "id": "achado",
+      "text": [
+        "A comida fica num quarto pequeno, e é lá que encontramos o Meireles. Ele tem lama na roupa e um queijo na mão.",
+        "— Cadê o meu dinheiro? — diz Eulália.",
+        "— Eu não peguei nada — diz ele. — Mas não tenho dinheiro para pagar o quarto. Por isso, fui embora com a minha mala às três da manhã. Com toda aquela chuva, não consegui passar e tive que voltar. Cheguei aqui depois da chuva. Fiquei com vergonha e não falei com ninguém.",
+        "Na mala dele só tem roupa. Ele não está com a caixa."
+      ],
+      "english": [
+        "The food is kept in a small room, and that’s where we find Meireles. He has mud on his clothes and a cheese in his hand.",
+        "“Where’s my money?” says Eulália.",
+        "“I didn’t take anything,” he says. “But I don’t have any money to pay for the room. That’s why I left with my suitcase at three in the morning. With all that rain, I couldn’t get through, and I had to come back. I got here after the rain. I was ashamed, and I didn’t speak to anyone.”",
+        "There are only clothes in his suitcase. He doesn’t have the box."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you don't think it was him.",
+          "answers": [
+            "Eu acho que não foi você.",
+            "Acho que não foi você.",
+            "Não foi você."
+          ],
+          "to": "junto"
+        },
+        {
+          "english": "Tell him that it was him.",
+          "answers": [
+            "Foi você.",
+            "Eu acho que foi você."
+          ],
+          "to": "fim_culpado"
+        }
+      ]
+    },
+    {
+      "id": "achado_t",
+      "text": [
+        "A comida fica num quarto pequeno, e é lá que encontramos o Meireles. Ele tem lama na roupa e um queijo na mão.",
+        "— Cadê o meu dinheiro? — diz Eulália. — A Tânia viu você às seis, com a caixa na mão!",
+        "— Eu não peguei nada — diz ele. — Mas não tenho dinheiro para pagar o quarto. Por isso, fui embora com a minha mala às três da manhã. Com toda aquela chuva, não consegui passar e tive que voltar. Cheguei aqui depois da chuva. Fiquei com vergonha e não falei com ninguém.",
+        "— E às seis? — digo.",
+        "— Às seis eu já estava aqui, comendo queijo! Vocês podem olhar as pegadas na lama."
+      ],
+      "english": [
+        "The food is kept in a small room, and that’s where we find Meireles. He has mud on his clothes and a cheese in his hand.",
+        "“Where’s my money?” says Eulália. “Tânia saw you at six, with the box in your hand!”",
+        "“I didn’t take anything,” he says. “But I don’t have any money to pay for the room. That’s why I left with my suitcase at three in the morning. With all that rain, I couldn’t get through, and I had to come back. I got here after the rain. I was ashamed, and I didn’t speak to anyone.”",
+        "“And at six?” I say.",
+        "“At six I was already here, eating cheese! You can look at the footprints in the mud.”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you're going to look outside.",
+          "answers": [
+            "Vou olhar lá fora.",
+            "Está bem, vou olhar lá fora."
+          ],
+          "to": "lama"
+        },
+        {
+          "english": "Tell him that it was him.",
+          "answers": [
+            "Foi você.",
+            "Eu acho que foi você."
+          ],
+          "to": "fim_culpado"
+        }
+      ]
+    },
+    {
+      "id": "achado2",
+      "text": [
+        "A comida fica num quarto pequeno, e é lá que encontramos o Meireles. Ele tem lama na roupa e um queijo na mão.",
+        "— Cadê o meu dinheiro? — diz Eulália.",
+        "— Eu não peguei nada — diz ele. — Mas não tenho dinheiro para pagar o quarto. Por isso, fui embora com a minha mala às três da manhã. Com toda aquela chuva, não consegui passar e tive que voltar. Cheguei aqui depois da chuva. Fiquei com vergonha e não falei com ninguém.",
+        "— A Tânia disse que viu você às seis, com a caixa do dinheiro na mão — digo.",
+        "— Às seis? Às seis eu já estava aqui, comendo queijo!"
+      ],
+      "english": [
+        "The food is kept in a small room, and that’s where we find Meireles. He has mud on his clothes and a cheese in his hand.",
+        "“Where’s my money?” says Eulália.",
+        "“I didn’t take anything,” he says. “But I don’t have any money to pay for the room. That’s why I left with my suitcase at three in the morning. With all that rain, I couldn’t get through, and I had to come back. I got here after the rain. I was ashamed, and I didn’t speak to anyone.”",
+        "“Tânia said she saw you at six, with the money box in your hand,” I say.",
+        "“At six? At six I was already here, eating cheese!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him to come and talk to Tânia with you.",
+          "answers": [
+            "Vem falar com a Tânia.",
+            "Vamos falar com a Tânia.",
+            "Você pode vir comigo falar com a Tânia?"
+          ],
+          "to": "junto2"
+        },
+        {
+          "english": "Tell him that it was him.",
+          "answers": [
+            "Foi você.",
+            "Eu acho que foi você."
+          ],
+          "to": "fim_culpado"
+        }
+      ]
+    },
+    {
+      "id": "lama",
+      "text": [
+        "Tem lama em volta da casa toda. Na lama, só vejo as pegadas de um homem que entrou. Não tem pegadas de alguém que saiu.",
+        "A chuva parou às cinco. Então, às seis, ninguém saiu. O Meireles disse a verdade, e a Tânia está mentindo.",
+        "Vamos todos para a sala. A Tânia vê o Meireles e fica branca.",
+        "— Bom dia — diz ele. — Então você me viu lá fora às seis?"
+      ],
+      "english": [
+        "There’s mud all around the house. In the mud, I only see the footprints of a man who came in. There are no footprints of anyone who went out.",
+        "The rain stopped at five. So at six, nobody went out. Meireles told the truth, and Tânia is lying.",
+        "We all go to the living room. Tânia sees Meireles and turns white.",
+        "“Good morning,” he says. “So you saw me outside at six?”"
+      ],
+      "choices": [
+        {
+          "english": "Say you want to see Tânia's suitcase.",
+          "answers": [
+            "Quero ver a sua mala.",
+            "Você pode abrir a mala?"
+          ],
+          "to": "mala"
+        },
+        {
+          "english": "Ask Tânia why she said that.",
+          "answers": [
+            "Por que você disse isso?",
+            "Por que você falou isso, Tânia?"
+          ],
+          "to": "porque"
+        }
+      ]
+    },
+    {
+      "id": "junto",
+      "text": [
+        "— Se ele pegou a caixa, por que voltou? — digo para a Eulália.",
+        "— Então só pode ser a Tânia — diz ela.",
+        "— Espera aqui — digo para o Meireles. — Primeiro quero ouvir a Tânia.",
+        "A Tânia está na sala, com a mala ao lado dela.",
+        "— Você viu o Meireles com a caixa do dinheiro? — pergunta Eulália.",
+        "— Vi, sim. Às seis horas. Eu estava no meu quarto e vi ele lá fora, com a caixa na mão. Ele foi embora.",
+        "Isso não pode ser verdade. A chuva parou às cinco, e na lama só tem pegadas de alguém que entrou.",
+        "Então o Meireles abre a porta.",
+        "— Bom dia, Tânia — diz ele.",
+        "Ela fica branca."
+      ],
+      "english": [
+        "“If he took the box, why did he come back?” I say to Eulália.",
+        "“Then it can only be Tânia,” she says.",
+        "“Wait here,” I say to Meireles. “First I want to hear Tânia.”",
+        "Tânia is in the living room, with her suitcase beside her.",
+        "“Did you see Meireles with the money box?” asks Eulália.",
+        "“Yes, I did. At six o’clock. I was in my room and I saw him outside, with the box in his hand. He left.”",
+        "That can’t be true. The rain stopped at five, and in the mud there are only footprints of someone who came in.",
+        "Then Meireles opens the door.",
+        "“Good morning, Tânia,” he says.",
+        "She turns white."
+      ],
+      "choices": [
+        {
+          "english": "Say you want to see Tânia's suitcase.",
+          "answers": [
+            "Quero ver a sua mala.",
+            "Você pode abrir a mala?"
+          ],
+          "to": "mala"
+        },
+        {
+          "english": "Ask Tânia why she said that.",
+          "answers": [
+            "Por que você disse isso?",
+            "Por que você falou isso, Tânia?"
+          ],
+          "to": "porque"
+        }
+      ]
+    },
+    {
+      "id": "junto2",
+      "text": [
+        "Vamos todos para a sala. A Tânia vê o Meireles e fica branca.",
+        "— Bom dia — diz ele. — Então você me viu lá fora às seis?",
+        "— Eu... Eu acho que sim.",
+        "— A chuva parou às cinco — digo. — Se alguém saiu às seis, onde estão as pegadas?",
+        "Ela não diz nada."
+      ],
+      "english": [
+        "We all go to the living room. Tânia sees Meireles and turns white.",
+        "“Good morning,” he says. “So you saw me outside at six?”",
+        "“I... I think so.”",
+        "“The rain stopped at five,” I say. “If someone went out at six, where are the footprints?”",
+        "She doesn’t say anything."
+      ],
+      "choices": [
+        {
+          "english": "Say you want to see Tânia's suitcase.",
+          "answers": [
+            "Quero ver a sua mala.",
+            "Você pode abrir a mala?"
+          ],
+          "to": "mala"
+        },
+        {
+          "english": "Ask Tânia why she said that.",
+          "answers": [
+            "Por que você disse isso?",
+            "Por que você falou isso, Tânia?"
+          ],
+          "to": "porque"
+        }
+      ]
+    },
+    {
+      "id": "confronto",
+      "text": [
+        "— A chuva parou às cinco — digo para a Tânia. — E na lama só tem pegadas de alguém que entrou. O Meireles não foi embora. Ele está dentro da casa.",
+        "— É verdade — diz um homem na porta.",
+        "É o Meireles. Ele tem lama na roupa e um queijo na mão. Ele ouviu a nossa conversa.",
+        "— Eu não peguei nada — diz ele. — Mas não tenho dinheiro para pagar o quarto. Por isso, fui embora com a minha mala às três da manhã. Com toda aquela chuva, não consegui passar e tive que voltar. Cheguei aqui depois da chuva. Fiquei com vergonha e não falei com ninguém.",
+        "— E a caixa da Eulália? — digo.",
+        "— Não está comigo — diz Meireles.",
+        "A Tânia fica branca."
+      ],
+      "english": [
+        "“The rain stopped at five,” I say to Tânia. “And in the mud there are only footprints of someone who came in. Meireles didn’t leave. He’s inside the house.”",
+        "“That’s true,” says a man at the door.",
+        "It’s Meireles. He has mud on his clothes and a cheese in his hand. He heard our conversation.",
+        "“I didn’t take anything,” he says. “But I don’t have any money to pay for the room. That’s why I left with my suitcase at three in the morning. With all that rain, I couldn’t get through, and I had to come back. I got here after the rain. I was ashamed, and I didn’t speak to anyone.”",
+        "“And Eulália’s box?” I say.",
+        "“I don’t have it,” says Meireles.",
+        "Tânia turns white."
+      ],
+      "choices": [
+        {
+          "english": "Say you want to see Tânia's suitcase.",
+          "answers": [
+            "Quero ver a sua mala.",
+            "Você pode abrir a mala?"
+          ],
+          "to": "mala"
+        },
+        {
+          "english": "Ask Tânia why she said that.",
+          "answers": [
+            "Por que você disse isso?",
+            "Por que você falou isso, Tânia?"
+          ],
+          "to": "porque"
+        }
+      ]
+    },
+    {
+      "id": "mala",
+      "text": [
+        "— A minha mala? Não! — diz Tânia.",
+        "Mas a Eulália abre a mala. A caixa está lá, com todo o dinheiro.",
+        "— Eu perdi o emprego — diz Tânia. — Às três da manhã, vi o Meireles sair com a mala dele. Aí pensei: se eu pegar a caixa hoje, vão achar que foi ele.",
+        "— E por que você disse “às seis”? — digo.",
+        "— Porque eu não queria dizer o que estava fazendo às três da manhã.",
+        "A Eulália pega a caixa.",
+        "— Um não paga, e a outra quer me roubar! — diz ela para mim. — O que eu faço com a Tânia?"
+      ],
+      "english": [
+        "“My suitcase? No!” says Tânia.",
+        "But Eulália opens the suitcase. The box is there, with all the money.",
+        "“I lost my job,” says Tânia. “At three in the morning, I saw Meireles leave with his suitcase. Then I thought: if I take the box today, they’ll think it was him.”",
+        "“And why did you say six o’clock?” I say.",
+        "“Because I didn’t want to say what I was doing at three in the morning.”",
+        "Eulália takes the box.",
+        "“One doesn’t pay, and the other one wants to rob me!” she says to me. “What do I do with Tânia?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Eulália she has to talk to the police.",
+          "answers": [
+            "Você tem que falar com a polícia.",
+            "Fala com a polícia."
+          ],
+          "to": "fim_policia"
+        },
+        {
+          "english": "Tell Eulália that Tânia can leave.",
+          "answers": [
+            "Ela pode ir embora.",
+            "A Tânia pode ir embora."
+          ],
+          "to": "fim_vai"
+        },
+        {
+          "english": "Tell Eulália that Tânia and Meireles can work here today.",
+          "answers": [
+            "Eles podem trabalhar aqui hoje.",
+            "Os dois podem trabalhar aqui hoje.",
+            "A Tânia e o Meireles podem trabalhar aqui hoje."
+          ],
+          "to": "fim_trabalho"
+        }
+      ]
+    },
+    {
+      "id": "porque",
+      "text": [
+        "A Tânia não diz nada. Depois, ela abre a mala. A caixa está lá, com todo o dinheiro.",
+        "— Fui eu — diz ela. — Eu perdi o emprego. Às três da manhã, vi o Meireles sair com a mala dele. Aí pensei: se eu pegar a caixa hoje, vão achar que foi ele.",
+        "— E por que você disse “às seis”? — digo.",
+        "— Porque eu não queria dizer o que estava fazendo às três da manhã.",
+        "A Eulália pega a caixa.",
+        "— Um não paga, e a outra quer me roubar! — diz ela para mim. — O que eu faço com a Tânia?"
+      ],
+      "english": [
+        "Tânia doesn’t say anything. Then she opens the suitcase. The box is there, with all the money.",
+        "“It was me,” she says. “I lost my job. At three in the morning, I saw Meireles leave with his suitcase. Then I thought: if I take the box today, they’ll think it was him.”",
+        "“And why did you say six o’clock?” I say.",
+        "“Because I didn’t want to say what I was doing at three in the morning.”",
+        "Eulália takes the box.",
+        "“One doesn’t pay, and the other one wants to rob me!” she says to me. “What do I do with Tânia?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Eulália she has to talk to the police.",
+          "answers": [
+            "Você tem que falar com a polícia.",
+            "Fala com a polícia."
+          ],
+          "to": "fim_policia"
+        },
+        {
+          "english": "Tell Eulália that Tânia can leave.",
+          "answers": [
+            "Ela pode ir embora.",
+            "A Tânia pode ir embora."
+          ],
+          "to": "fim_vai"
+        },
+        {
+          "english": "Tell Eulália that Tânia and Meireles can work here today.",
+          "answers": [
+            "Eles podem trabalhar aqui hoje.",
+            "Os dois podem trabalhar aqui hoje.",
+            "A Tânia e o Meireles podem trabalhar aqui hoje."
+          ],
+          "to": "fim_trabalho"
+        }
+      ]
+    },
+    {
+      "id": "fim_policia",
+      "text": [
+        "A Eulália fala com a polícia, mas a polícia só consegue chegar à tarde. Nós quatro temos que esperar juntos na sala.",
+        "Eu faço café. Ninguém quer conversar.",
+        "Às cinco horas, a polícia chega e leva a Tânia.",
+        "— E eu? — pergunta Meireles. — Também vou preso?",
+        "— Você não roubou nada — diz Eulália. — Mas tem que pagar um mês de quarto. E um queijo."
+      ],
+      "english": [
+        "Eulália talks to the police, but they can only get here in the afternoon. The four of us have to wait together in the living room.",
+        "I make coffee. Nobody wants to talk.",
+        "At five o’clock, the police arrive and take Tânia away.",
+        "“And me?” asks Meireles. “Am I going to be arrested too?”",
+        "“You didn’t steal anything,” says Eulália. “But you have to pay for a month in your room. And a cheese.”"
+      ]
+    },
+    {
+      "id": "fim_vai",
+      "text": [
+        "— Você teve sorte — diz Eulália para a Tânia. — O meu dinheiro está aqui, e eu não quero problemas. Pode ir embora, mas nunca mais volte.",
+        "A Tânia sai andando pela lama, com a mala na mão.",
+        "O Meireles fica e trabalha comigo na cozinha até pagar o quarto.",
+        "Um mês depois, chega uma carta da Tânia. Ela tem um emprego novo. “Obrigada por não ter chamado a polícia”, escreve ela.",
+        "A Eulália não diz nada, mas não joga a carta fora."
+      ],
+      "english": [
+        "“You were lucky,” Eulália says to Tânia. “My money is here, and I don’t want any trouble. You can leave, but never come back.”",
+        "Tânia walks off through the mud, with her suitcase in her hand.",
+        "Meireles stays and works with me in the kitchen until he’s paid for the room.",
+        "A month later, a letter arrives from Tânia. She has a new job. “Thank you for not calling the police,” she writes.",
+        "Eulália doesn’t say anything, but she doesn’t throw the letter away."
+      ]
+    },
+    {
+      "id": "fim_trabalho",
+      "text": [
+        "— Boa ideia — diz Eulália. — Com toda essa lama, eu preciso de ajuda.",
+        "Então a Tânia e o Meireles têm que limpar tudo juntos. Ele ainda está com raiva dela.",
+        "— Você disse que fui eu!",
+        "— E você fugiu sem pagar!",
+        "À noite, a casa está linda, e os dois não estão mais com raiva. A Eulália dá comida para todos.",
+        "— Amanhã a Tânia pode ir embora — diz ela. — O Meireles ainda tem que trabalhar um mês. E hoje a caixa vai dormir comigo."
+      ],
+      "english": [
+        "“Good idea,” says Eulália. “With all this mud, I need help.”",
+        "So Tânia and Meireles have to clean everything together. He’s still angry with her.",
+        "“You said it was me!”",
+        "“And you ran away without paying!”",
+        "In the evening, the house is beautiful, and the two of them aren’t angry anymore. Eulália gives everyone food.",
+        "“Tomorrow Tânia can leave,” she says. “Meireles still has to work for a month. And tonight the box is going to sleep with me.”"
+      ]
+    },
+    {
+      "id": "fim_culpado",
+      "text": [
+        "— Não fui eu! — diz Meireles.",
+        "— Você fugiu de noite, sem pagar — diz Eulália. — Só pode ter sido você.",
+        "A Eulália chama a polícia, e à tarde ele vai preso. A Tânia paga o quarto, pega a mala e também vai embora.",
+        "Depois, eu vou limpar o quarto da Tânia. E lá está a caixa, sem o dinheiro.",
+        "Então foi ela! O Meireles disse a verdade, e eu não quis ouvir.",
+        "A Eulália fala com a polícia, e o Meireles pode voltar para casa. Mas a Tânia já está muito longe, com o dinheiro."
+      ],
+      "english": [
+        "“It wasn’t me!” says Meireles.",
+        "“You ran away at night, without paying,” says Eulália. “It can only have been you.”",
+        "Eulália calls the police, and in the afternoon he’s arrested. Tânia pays for her room, takes her suitcase and leaves too.",
+        "Later, I go to clean Tânia’s room. And there’s the box, without the money.",
+        "So it was her! Meireles told the truth, and I didn’t want to listen.",
+        "Eulália talks to the police, and Meireles can go home. But Tânia is already very far away, with the money."
+      ]
+    }
+  ]
+}

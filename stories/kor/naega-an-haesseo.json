@@ -1,0 +1,401 @@
+{
+  "language": "kor",
+  "grams": 150,
+  "choice_grams": 150,
+  "title": "내가 안 그랬어!",
+  "title_english": "I Didn't Do It!",
+  "genre": "family comedy",
+  "names": [
+    "유나",
+    "준서"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "컵"
+      ],
+      "english": "cup"
+    },
+    {
+      "forms": [
+        "깨졌어",
+        "깨졌어요",
+        "깨졌구나"
+      ],
+      "english": "broke, is broken"
+    },
+    {
+      "forms": [
+        "그랬어",
+        "그랬어요",
+        "그랬지",
+        "그랬을까요"
+      ],
+      "english": "did it (also: said so)"
+    },
+    {
+      "forms": [
+        "누나"
+      ],
+      "english": "a boy's older sister"
+    },
+    {
+      "forms": [
+        "왔다 갔다 했어",
+        "왔다 갔다 해요"
+      ],
+      "english": "went back and forth"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "나는 엄마예요. 지금 집에는 나, 유나, 준서만 있어요. 유나는 준서 누나예요.",
+        "오늘 내 컵이 깨졌어요. 나는 안 그랬어요. 그럼 누가 그랬을까요?",
+        "“유나야! 준서야! 누가 그랬어?”",
+        "“내가 안 그랬어! 준서가 그랬어!”",
+        "“아니, 내가 안 그랬어! 누나가 그랬어!”"
+      ],
+      "english": [
+        "I'm the mum. Only Yuna, Junseo and I are at home now. Yuna is Junseo's older sister.",
+        "Today my cup broke. I didn't do it. Then who did?",
+        "“Yuna! Junseo! Who did it?”",
+        "“I didn't do it! Junseo did it!”",
+        "“No, I didn't do it! My sister did it!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask how the cup broke.",
+          "answers": [
+            "컵이 어떻게 깨졌어?",
+            "어떻게 깨졌어?"
+          ],
+          "to": "how1"
+        },
+        {
+          "english": "Tell Yuna that she did it.",
+          "answers": [
+            "유나야, 네가 그랬지.",
+            "유나야, 네가 그랬어."
+          ],
+          "to": "yuna"
+        },
+        {
+          "english": "Tell Junseo that he did it.",
+          "answers": [
+            "준서야, 네가 그랬지.",
+            "준서야, 네가 그랬어."
+          ],
+          "to": "junseo"
+        }
+      ]
+    },
+    {
+      "id": "how1",
+      "text": [
+        "“준서가 계속 ‘이 컵은 내 거야!’ 그랬어. 그래서 깨졌어!”",
+        "“누나도 계속 ‘내 거야!’ 그랬어! 컵이 계속 왔다 갔다 했어! 그래서 깨졌어!”"
+      ],
+      "english": [
+        "“Junseo kept saying ‘This cup is mine!’ That's why it broke!”",
+        "“My sister kept saying ‘It's mine!’ too! The cup kept going back and forth! That's why it broke!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask if Yuna and Junseo both did it.",
+          "answers": [
+            "유나도 준서도 그랬어?",
+            "그럼 유나도 준서도 그랬어?",
+            "유나도 그랬어? 준서도 그랬어?"
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell them it's OK, there's another cup.",
+          "answers": [
+            "괜찮아. 컵은 또 있어.",
+            "괜찮아, 컵이 또 있어."
+          ],
+          "to": "again2"
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "“엄마, 나도 그랬어.”",
+        "“나도 그랬어, 엄마.”",
+        "유나도 준서도 그랬어요."
+      ],
+      "english": [
+        "“Mum, I did it too.”",
+        "“I did it too, Mum.”",
+        "Yuna and Junseo both did it."
+      ],
+      "choices": [
+        {
+          "english": "Tell them it's OK, there's another cup.",
+          "answers": [
+            "괜찮아. 컵은 또 있어.",
+            "괜찮아, 컵이 또 있어."
+          ],
+          "to": "again2"
+        },
+        {
+          "english": "Tell them it's your cup.",
+          "answers": [
+            "그건 엄마 컵이야.",
+            "그 컵은 엄마 거야.",
+            "그건 내 컵이야."
+          ],
+          "to": "gift"
+        },
+        {
+          "english": "Tell them cups aren't allowed now.",
+          "answers": [
+            "이제 컵은 안 돼.",
+            "컵은 이제 안 돼."
+          ],
+          "to": "none"
+        }
+      ]
+    },
+    {
+      "id": "yuna",
+      "text": [
+        "“왜 나야? 준서도 그랬어!”",
+        "“준서도? 그럼 너도 그랬지?”",
+        "“나도 그랬어. 하지만 준서도 그랬어!”"
+      ],
+      "english": [
+        "“Why me? Junseo did it too!”",
+        "“Junseo too? Then you did it as well, right?”",
+        "“I did it as well. But Junseo did it too!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask how the cup broke.",
+          "answers": [
+            "컵이 어떻게 깨졌어?",
+            "어떻게 깨졌어?"
+          ],
+          "to": "how2"
+        },
+        {
+          "english": "Tell them it's OK, there's another cup.",
+          "answers": [
+            "괜찮아. 컵은 또 있어.",
+            "괜찮아, 컵이 또 있어."
+          ],
+          "to": "again1"
+        }
+      ]
+    },
+    {
+      "id": "junseo",
+      "text": [
+        "“왜 나야? 누나도 그랬어!”",
+        "“누나도? 그럼 너도 그랬지?”",
+        "“나도 그랬어. 하지만 누나도 그랬어!”"
+      ],
+      "english": [
+        "“Why me? My sister did it too!”",
+        "“Your sister too? Then you did it as well, right?”",
+        "“I did it as well. But she did it too!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask how the cup broke.",
+          "answers": [
+            "컵이 어떻게 깨졌어?",
+            "어떻게 깨졌어?"
+          ],
+          "to": "how2"
+        },
+        {
+          "english": "Tell them it's OK, there's another cup.",
+          "answers": [
+            "괜찮아. 컵은 또 있어.",
+            "괜찮아, 컵이 또 있어."
+          ],
+          "to": "again1"
+        }
+      ]
+    },
+    {
+      "id": "how2",
+      "text": [
+        "“준서가 계속 ‘이 컵은 내 거야!’ 그랬어.”",
+        "“누나도 계속 ‘내 거야!’ 그랬어. 컵이 계속 왔다 갔다 했어.”",
+        "그래서 컵이 깨졌어요. 유나도 준서도 그랬어요."
+      ],
+      "english": [
+        "“Junseo kept saying ‘This cup is mine!’”",
+        "“My sister kept saying ‘It's mine!’ too. The cup kept going back and forth.”",
+        "That's why the cup broke. Yuna and Junseo both did it."
+      ],
+      "choices": [
+        {
+          "english": "Tell them it's OK, there's another cup.",
+          "answers": [
+            "괜찮아. 컵은 또 있어.",
+            "괜찮아, 컵이 또 있어."
+          ],
+          "to": "again2"
+        },
+        {
+          "english": "Tell them it's your cup.",
+          "answers": [
+            "그건 엄마 컵이야.",
+            "그 컵은 엄마 거야.",
+            "그건 내 컵이야."
+          ],
+          "to": "gift"
+        },
+        {
+          "english": "Tell them cups aren't allowed now.",
+          "answers": [
+            "이제 컵은 안 돼.",
+            "컵은 이제 안 돼."
+          ],
+          "to": "none"
+        }
+      ]
+    },
+    {
+      "id": "again1",
+      "text": [
+        "“진짜? 어디 있어?”",
+        "“자, 여기 있어.”",
+        "“이 컵은 내 거야!”",
+        "“아니, 내 거야!”",
+        "아, 그래서 내 컵이 깨졌구나!"
+      ],
+      "english": [
+        "“Really? Where is it?”",
+        "“Here it is.”",
+        "“This cup is mine!”",
+        "“No, it's mine!”",
+        "Oh, so that's why my cup broke!"
+      ],
+      "choices": [
+        {
+          "english": "Tell them that this cup is yours now.",
+          "answers": [
+            "이제 이 컵은 엄마 거야.",
+            "이제 이건 엄마 거야.",
+            "이 컵은 이제 내 거야."
+          ],
+          "to": "mine"
+        },
+        {
+          "english": "Tell them no.",
+          "answers": [
+            "안 돼!",
+            "안 돼, 안 돼!"
+          ],
+          "to": "broken"
+        }
+      ]
+    },
+    {
+      "id": "again2",
+      "text": [
+        "“진짜? 어디 있어?”",
+        "“자, 여기 있어.”",
+        "“이 컵은 내 거야!”",
+        "“아니, 내 거야!”",
+        "유나도 준서도 또 ‘내 거야!’ 해요."
+      ],
+      "english": [
+        "“Really? Where is it?”",
+        "“Here it is.”",
+        "“This cup is mine!”",
+        "“No, it's mine!”",
+        "Yuna and Junseo are both saying ‘It's mine!’ again."
+      ],
+      "choices": [
+        {
+          "english": "Tell them that this cup is yours now.",
+          "answers": [
+            "이제 이 컵은 엄마 거야.",
+            "이제 이건 엄마 거야.",
+            "이 컵은 이제 내 거야."
+          ],
+          "to": "mine"
+        },
+        {
+          "english": "Tell them no.",
+          "answers": [
+            "안 돼!",
+            "안 돼, 안 돼!"
+          ],
+          "to": "broken"
+        }
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "“엄마 거야?”",
+        "“그래. 엄마는 이제 컵이 없어. 그래서 이건 엄마 거야. 유나 거 아냐. 준서 거 아냐.”",
+        "“누나 거 아냐. 그럼 괜찮아!”",
+        "이제 나는 다시 컵이 있어요."
+      ],
+      "english": [
+        "“It's yours, Mum?”",
+        "“That's right. I don't have a cup now. So this one's mine. It isn't Yuna's. It isn't Junseo's.”",
+        "“It isn't my sister's. Then that's OK!”",
+        "Now I have a cup again."
+      ]
+    },
+    {
+      "id": "broken",
+      "text": [
+        "하지만 컵이 또 왔다 갔다 해요… 이제 이 컵도 깨졌어요.",
+        "“엄마, 컵이 또 있어?”",
+        "“아니, 이제 없어.”"
+      ],
+      "english": [
+        "But the cup goes back and forth again… Now this cup is broken too.",
+        "“Mum, is there another cup?”",
+        "“No, not anymore.”"
+      ]
+    },
+    {
+      "id": "gift",
+      "text": [
+        "“엄마 거야?”",
+        "“그래. 유나 거 아냐. 준서 거 아냐. 엄마 거야. 하지만 이제 깨졌어.”",
+        "유나도 준서도 이제 말이 없어요. 그리고…",
+        "“엄마, 컵은 또 있어! 여기! 이건 엄마 거야!”",
+        "“그래, 내 거 아냐! 엄마 거야!”"
+      ],
+      "english": [
+        "“It's yours, Mum?”",
+        "“That's right. It isn't Yuna's. It isn't Junseo's. It's mine. But now it's broken.”",
+        "Now Yuna and Junseo have nothing to say. And then…",
+        "“Mum, there's another cup! Here! This one's yours!”",
+        "“Yes, it's not mine! It's Mum's!”"
+      ]
+    },
+    {
+      "id": "none",
+      "text": [
+        "“왜 안 돼?”",
+        "“유나도 준서도 계속 ‘내 거야!’ 그랬어. 그래서 이제 안 돼.”",
+        "“엄마도 안 돼?”",
+        "“그래, 엄마도 안 돼.”",
+        "오늘은 아무도 컵이 없어요. 그래서 이제 아무도 ‘내 거야!’ 안 해요."
+      ],
+      "english": [
+        "“Why not?”",
+        "“Yuna, Junseo, you both kept saying ‘It's mine!’ So no more now.”",
+        "“Not you either, Mum?”",
+        "“That's right, not me either.”",
+        "Today nobody has a cup. So now nobody says ‘It's mine!’"
+      ]
+    }
+  ]
+}

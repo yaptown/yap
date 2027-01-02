@@ -1,0 +1,467 @@
+{
+  "language": "tha",
+  "grams": 3000,
+  "choice_grams": 1500,
+  "title": "เพลงสุดท้าย",
+  "title_english": "The Last Song",
+  "genre": "music",
+  "names": [
+    "ก้องภพ",
+    "วาสนา"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "คอนเสิร์ต"
+      ],
+      "english": "concert"
+    },
+    {
+      "forms": [
+        "นักร้อง"
+      ],
+      "english": "singer"
+    },
+    {
+      "forms": [
+        "เวที"
+      ],
+      "english": "stage"
+    },
+    {
+      "forms": [
+        "ไมค์"
+      ],
+      "english": "microphone"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "ฉันทำงานให้วงดนตรีวงหนึ่ง วงนี้มีนักร้องสองคน พี่ก้องภพกับพี่วาสนา คืนนี้เป็นคอนเสิร์ตครั้งสุดท้ายของพวกเขา",
+        "บนเวที พี่สองคนนี้ร้องเพลงด้วยกัน แต่นอกเวที เขาไม่ได้พูดกันมาสิบปีแล้ว อยากบอกอะไรก็ต้องบอกผ่านฉัน",
+        "ตอนนี้เรานั่งอยู่ในห้องเดียวกัน ฉันนั่งระหว่างพี่สองคน",
+        "“บอกเขาว่าคืนนี้พี่จะไม่ร้องเพลง ‘กลับบ้าน’” พี่วาสนาบอกฉัน",
+        "พี่วาสนาเขียนเพลงนี้เอง เป็นเพลงที่คนชอบมากที่สุด เมื่อก่อนวงร้องเป็นเพลงสุดท้ายทุกคอนเสิร์ต แต่ไม่ได้ร้องมาสิบปีแล้ว"
+      ],
+      "english": [
+        "I work for a band. The band has two singers, Kongphop and Wasana. Tonight is their last concert.",
+        "On stage, these two sing together. But off stage, they haven't spoken to each other for ten years. When they want to say something, they have to say it through me.",
+        "Right now we're sitting in the same room. I'm sitting between the two of them.",
+        "“Tell him I'm not singing ‘Going Home’ tonight,” Wasana tells me.",
+        "Wasana wrote that song herself. It's the one people love most. The band used to sing it as the last song at every concert. But they haven't sung it for ten years."
+      ],
+      "choices": [
+        {
+          "english": "Pass the message on to Kongphop.",
+          "answers": [
+            "พี่วาสนาจะไม่ร้องเพลงกลับบ้านครับ",
+            "พี่วาสนาจะไม่ร้องเพลงกลับบ้านค่ะ",
+            "พี่ก้องภพ พี่วาสนาบอกว่าจะไม่ร้องเพลงกลับบ้าน"
+          ],
+          "to": "relay"
+        },
+        {
+          "english": "Tell the two of them to talk to each other.",
+          "answers": [
+            "พี่คุยกันเองสิครับ",
+            "พี่คุยกันเองสิคะ",
+            "พี่สองคนคุยกันเองเถอะ"
+          ],
+          "to": "refuse"
+        }
+      ]
+    },
+    {
+      "id": "relay",
+      "text": [
+        "“ได้ยินแล้ว” พี่ก้องภพบอกฉัน “บอกเขาว่าคนข้างนอกรอฟังเพลงนี้อยู่”",
+        "“บอกเขาว่าพี่ก็ได้ยิน” พี่วาสนาบอกฉัน “แล้วบอกเขาด้วยว่าเพลงนี้เป็นของพี่”",
+        "“บอกเขาว่าพี่รู้ว่าเพลงนี้เป็นของใคร” พี่ก้องภพบอก แล้วเขาก็ลุกขึ้น เดินออกไปข้างนอก",
+        "อีกครึ่งชั่วโมงคอนเสิร์ตจะเริ่ม แต่เรายังไม่รู้เลยว่าเพลงสุดท้ายคือเพลงอะไร"
+      ],
+      "english": [
+        "“I heard,” Kongphop tells me. “Tell her that the people out there are waiting to hear that song.”",
+        "“Tell him I heard too,” Wasana tells me. “And tell him that it's my song.”",
+        "“Tell her I know whose song it is,” says Kongphop. And he gets up and walks out.",
+        "The concert starts in half an hour, and we still don't know what the last song is."
+      ],
+      "choices": [
+        {
+          "english": "Go after Kongphop and ask why he wants to sing that song.",
+          "answers": [
+            "ทำไมพี่อยากร้องเพลงนั้นครับ",
+            "ทำไมพี่ถึงอยากร้องเพลงนี้คะ",
+            "พี่ก้องภพ ทำไมอยากร้องเพลงนี้"
+          ],
+          "to": "kong"
+        },
+        {
+          "english": "Stay and ask Wasana why she doesn't want to sing it.",
+          "answers": [
+            "ทำไมพี่ไม่อยากร้องเพลงนั้นครับ",
+            "ทำไมพี่ถึงไม่อยากร้องเพลงนี้คะ",
+            "พี่วาสนา ทำไมไม่อยากร้องล่ะ"
+          ],
+          "to": "was"
+        }
+      ]
+    },
+    {
+      "id": "refuse",
+      "text": [
+        "พี่สองคนมองฉัน แล้วก็หยิบมือถือขึ้นมา",
+        "มือถือของฉันดังสองครั้ง พี่วาสนาเขียนมาว่า ‘บอกเขาว่าพี่ไม่ร้อง’ พี่ก้องภพเขียนมาว่า ‘บอกเขาว่าคนข้างนอกรอฟังเพลงนี้อยู่’",
+        "“พี่สองคนนั่งอยู่ในห้องเดียวกันนะ” ฉันบอก",
+        "พี่ก้องภพลุกขึ้น แล้วก็เดินออกไปข้างนอก",
+        "อีกครึ่งชั่วโมงคอนเสิร์ตจะเริ่ม แต่เรายังไม่รู้เลยว่าเพลงสุดท้ายคือเพลงอะไร"
+      ],
+      "english": [
+        "They both look at me. Then they both pick up their phones.",
+        "My phone buzzes twice. Wasana has written, ‘Tell him I'm not singing it.’ Kongphop has written, ‘Tell her that the people out there are waiting to hear that song.’",
+        "“You're sitting in the same room, you know,” I say.",
+        "Kongphop gets up and walks out.",
+        "The concert starts in half an hour, and we still don't know what the last song is."
+      ],
+      "choices": [
+        {
+          "english": "Go after Kongphop and ask why he wants to sing that song.",
+          "answers": [
+            "ทำไมพี่อยากร้องเพลงนั้นครับ",
+            "ทำไมพี่ถึงอยากร้องเพลงนี้คะ",
+            "พี่ก้องภพ ทำไมอยากร้องเพลงนี้"
+          ],
+          "to": "kong"
+        },
+        {
+          "english": "Stay and ask Wasana why she doesn't want to sing it.",
+          "answers": [
+            "ทำไมพี่ไม่อยากร้องเพลงนั้นครับ",
+            "ทำไมพี่ถึงไม่อยากร้องเพลงนี้คะ",
+            "พี่วาสนา ทำไมไม่อยากร้องล่ะ"
+          ],
+          "to": "was"
+        }
+      ]
+    },
+    {
+      "id": "kong",
+      "text": [
+        "พี่ก้องภพยืนอยู่หลังเวทีคนเดียว “เพลงนี้พี่วาสนาเขียนให้แม่ของเขา” เขาเล่า “แม่เขาป่วยหนัก แล้วก็จากไปวันเดียวกับที่เรามีคอนเสิร์ต พี่ได้ข่าวก่อนขึ้นเวที คืนนั้นพี่วาสนาไม่อยู่ พี่ก็เลยร้องเพลงนี้คนเดียว”",
+        "“พี่ร้องลาแม่เขา แม่เขาดีกับพี่มาก แต่พี่วาสนาบอกคนในวงว่าพี่แค่อยากได้เงิน เขาโกรธมาก พี่ก็ไม่รู้จะพูดยังไง จากวันเดียวก็เลยกลายเป็นสิบปี”",
+        "“คืนนี้เป็นครั้งสุดท้ายแล้ว พี่อยากร้องเพลงนี้กับเขา”"
+      ],
+      "english": [
+        "Kongphop is standing behind the stage, alone. “Wasana wrote that song for her mother,” he tells me. “Her mother was very ill, and she passed away on the same day that we had a concert. I heard the news just before I went on stage. Wasana wasn't there that night, so I sang that song by myself.”",
+        "“I was saying goodbye to her mother. She was very good to me. But Wasana told the people in the band that I just wanted the money. She was very angry, and I didn't know what to say. And so one day turned into ten years.”",
+        "“Tonight is the last time. I want to sing that song with her.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to tell Wasana himself.",
+          "answers": [
+            "พี่ไปบอกเขาเองสิครับ",
+            "พี่ไปบอกเขาเองสิคะ",
+            "พี่ต้องบอกพี่วาสนาเอง"
+          ],
+          "to": "sorry"
+        },
+        {
+          "english": "Offer to go and tell Wasana for him.",
+          "answers": [
+            "เดี๋ยวฉันไปบอกให้",
+            "เดี๋ยวผมไปบอกพี่วาสนาให้ครับ",
+            "ฉันจะไปบอกพี่วาสนาให้ค่ะ"
+          ],
+          "to": "told"
+        }
+      ]
+    },
+    {
+      "id": "was",
+      "text": [
+        "“พี่เขียนเพลงนี้ให้แม่” พี่วาสนาตอบ “แม่พี่ป่วยหนัก แล้วก็จากไปวันเดียวกับที่เรามีคอนเสิร์ต พี่อยู่กับแม่ที่โรงพยาบาล แต่คืนนั้นเขาขึ้นเวทีคนเดียว แล้วก็ร้องเพลงของแม่พี่”",
+        "“แม่พี่เพิ่งจากไป เขาก็ยังร้องเพลงของแม่ได้ พี่คิดว่าเขาแค่อยากได้เงิน เขาไม่ได้ถามพี่ ไม่ได้มาหา ไม่ได้โทรมาด้วยซ้ำ”",
+        "พี่วาสนามองเก้าอี้ของพี่ก้องภพ “สิบปีแล้ว เขาไม่เคยบอกพี่เลยว่าทำแบบนั้นทำไม”"
+      ],
+      "english": [
+        "“I wrote that song for my mother,” Wasana answers. “My mother was very ill, and she passed away on the same day that we had a concert. I was with her at the hospital. But that night he went on stage by himself, and he sang my mother's song.”",
+        "“My mother had only just passed away. And he could still go and sing her song. I think he just wanted the money. He didn't ask me. He didn't come to see me. He didn't even call.”",
+        "Wasana looks at Kongphop's chair. “It's been ten years, and he's never told me why he did it.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'll go and ask Kongphop.",
+          "answers": [
+            "เดี๋ยวฉันไปถามเขาให้",
+            "เดี๋ยวผมไปถามพี่ก้องภพให้ครับ",
+            "ฉันจะไปถามพี่ก้องภพค่ะ"
+          ],
+          "to": "kong_ask"
+        },
+        {
+          "english": "Tell her that she doesn't have to sing that song tonight.",
+          "answers": [
+            "คืนนี้พี่ไม่ต้องร้องเพลงนั้นครับ",
+            "คืนนี้พี่ไม่ต้องร้องเพลงนั้นก็ได้ค่ะ",
+            "พี่ไม่ต้องร้องเพลงนี้ก็ได้"
+          ],
+          "to": "skip"
+        }
+      ]
+    },
+    {
+      "id": "kong_ask",
+      "text": [
+        "ฉันเจอพี่ก้องภพยืนอยู่หลังเวทีคนเดียว ฉันถามเขาว่าคืนนั้นร้องเพลงของแม่พี่วาสนาทำไม",
+        "“พี่ร้องลาแม่เขา” พี่ก้องภพตอบ “ตอนพี่ยังไม่มีเงิน พี่ไปกินข้าวบ้านเขาทุกวัน แม่เขาดีกับพี่มาก คืนนั้นพี่ได้ข่าวก่อนขึ้นเวที พี่ไปหาแม่เขาไม่ทันแล้ว ก็เลยร้องเพลงให้”",
+        "“แต่พี่วาสนาโกรธมาก พี่ก็ไม่รู้จะพูดยังไง จากวันเดียวก็เลยกลายเป็นสิบปี คืนนี้เป็นครั้งสุดท้ายแล้ว พี่อยากร้องเพลงนี้กับเขา”"
+      ],
+      "english": [
+        "I find Kongphop standing behind the stage, alone. I ask him why he sang Wasana's mother's song that night.",
+        "“I was saying goodbye to her mother,” Kongphop answers. “Back when I had no money, I ate at their house every day. Her mother was very good to me. That night I heard the news just before I went on stage. It was too late to go to her, so I sang for her.”",
+        "“But Wasana was very angry, and I didn't know what to say. And so one day turned into ten years. Tonight is the last time. I want to sing that song with her.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to tell Wasana himself.",
+          "answers": [
+            "พี่ไปบอกเขาเองสิครับ",
+            "พี่ไปบอกเขาเองสิคะ",
+            "พี่ต้องบอกพี่วาสนาเอง"
+          ],
+          "to": "sorry"
+        },
+        {
+          "english": "Offer to go and tell Wasana for him.",
+          "answers": [
+            "เดี๋ยวฉันไปบอกให้",
+            "เดี๋ยวผมไปบอกพี่วาสนาให้ครับ",
+            "ฉันจะไปบอกพี่วาสนาให้ค่ะ"
+          ],
+          "to": "told"
+        }
+      ]
+    },
+    {
+      "id": "sorry",
+      "text": [
+        "พี่ก้องภพเดินกลับเข้าไปในห้อง เขาหยุดตรงหน้าพี่วาสนา “บอกเขาว่า…” แล้วก็มองฉัน แต่ฉันไม่ช่วย",
+        "“คืนนั้นพี่ร้องเพลงลาแม่ ไม่ได้ร้องเพื่อเงิน” เขาบอกพี่วาสนา “พี่ควรจะโทรหาวาสนา พี่ขอโทษ”",
+        "“รู้ไหมว่าฉันรอโทรศัพท์พี่กี่วัน” พี่วาสนาถาม นี่เป็นครั้งแรกในสิบปีที่เขาพูดกัน",
+        "“พี่ไม่รู้จะพูดยังไง” พี่ก้องภพตอบ “พี่ขอโทษจริงๆ”",
+        "พี่วาสนาคิดอยู่พักหนึ่ง แล้วก็ถามฉันว่า “คืนนี้พี่จะร้องเพลงกลับบ้านก็ได้ แต่ร้องกับเขาดีไหม หรือพี่ควรร้องคนเดียว”"
+      ],
+      "english": [
+        "Kongphop walks back into the room. He stops in front of Wasana. “Tell her…” And he looks at me, but I don't help.",
+        "“That night, I sang to say goodbye to your mother, not for the money,” he tells Wasana. “I should have called you. I'm sorry.”",
+        "“Do you know how many days I waited for you to call?” asks Wasana. It's the first time in ten years that they've spoken to each other.",
+        "“I didn't know what to say,” Kongphop answers. “I really am sorry.”",
+        "Wasana thinks for a while. Then she asks me, “All right, I'll sing ‘Going Home’ tonight. But should I sing it with him? Or should I sing it alone?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to sing it with Kongphop.",
+          "answers": [
+            "ร้องกับพี่ก้องภพสิครับ",
+            "ร้องกับเขาเถอะค่ะ",
+            "ร้องด้วยกันดีกว่า"
+          ],
+          "to": "end_duet"
+        },
+        {
+          "english": "Tell her to sing it alone.",
+          "answers": [
+            "พี่ร้องคนเดียวดีกว่าครับ",
+            "พี่ร้องคนเดียวเถอะค่ะ",
+            "ร้องคนเดียวดีกว่า"
+          ],
+          "to": "solo"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "ฉันกลับไปเล่าให้พี่วาสนาฟังทุกคำ",
+        "“เขาร้องลาแม่พี่เหรอ” พี่วาสนาถาม “แล้วทำไมเขาไม่บอกพี่เอง”",
+        "“เขาบอกว่าไม่รู้จะพูดยังไง” ฉันตอบ",
+        "“เขาเป็นแบบนี้มาตลอด” พี่วาสนาคิดอยู่พักหนึ่ง “คืนนี้พี่จะร้องเพลงกลับบ้านก็ได้ แต่ร้องกับเขาดีไหม หรือพี่ควรร้องคนเดียว”"
+      ],
+      "english": [
+        "I go back and tell Wasana every word.",
+        "“He was saying goodbye to my mother?” asks Wasana. “Then why doesn't he tell me himself?”",
+        "“He says he doesn't know what to say,” I answer.",
+        "“He's always been like that.” Wasana thinks for a while. “All right, I'll sing ‘Going Home’ tonight. But should I sing it with him? Or should I sing it alone?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to sing it with Kongphop.",
+          "answers": [
+            "ร้องกับพี่ก้องภพสิครับ",
+            "ร้องกับเขาเถอะค่ะ",
+            "ร้องด้วยกันดีกว่า"
+          ],
+          "to": "end_duet"
+        },
+        {
+          "english": "Tell her to sing it alone.",
+          "answers": [
+            "พี่ร้องคนเดียวดีกว่าครับ",
+            "พี่ร้องคนเดียวเถอะค่ะ",
+            "ร้องคนเดียวดีกว่า"
+          ],
+          "to": "solo"
+        }
+      ]
+    },
+    {
+      "id": "solo",
+      "text": [
+        "คอนเสิร์ตเริ่มแล้ว พี่สองคนร้องเพลงด้วยกันเหมือนทุกครั้ง แล้วก็ถึงเพลงสุดท้าย พี่ก้องภพเดินลงมาจากเวที มายืนข้างฉัน",
+        "ตอนนี้บนเวทีมีแค่คนเดียว “เพลงนี้ฉันเขียนให้แม่” พี่วาสนาบอกทุกคน แล้วก็เริ่มร้อง",
+        "แต่ร้องไปได้ครึ่งเพลง พี่วาสนาก็หยุด ดนตรียังเล่นอยู่ แต่พี่วาสนาร้องต่อไม่ได้",
+        "พี่ก้องภพถือไมค์อยู่ในมือ เขามองฉัน “พี่ควรออกไปไหม”"
+      ],
+      "english": [
+        "The concert begins. The two of them sing together, the same as always. Then comes the last song. Kongphop walks off the stage and stands beside me.",
+        "Now there's only one person on the stage. “I wrote this song for my mother,” she tells everyone. And she begins to sing.",
+        "But halfway through the song, she stops. The music is still playing, but she can't go on.",
+        "Kongphop is holding his microphone. He looks at me. “Should I go out there?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to go out and help her.",
+          "answers": [
+            "ออกไปเลยครับ",
+            "ออกไปช่วยเขาสิคะ",
+            "ไปเลย พี่วาสนาต้องการพี่"
+          ],
+          "to": "end_help"
+        },
+        {
+          "english": "Tell him to wait and let her do it herself.",
+          "answers": [
+            "อย่าเพิ่งไปครับ รอก่อน",
+            "รอก่อนค่ะ พี่วาสนาทำได้",
+            "รอก่อน ให้พี่วาสนาร้องเอง"
+          ],
+          "to": "end_alone"
+        }
+      ]
+    },
+    {
+      "id": "skip",
+      "text": [
+        "“ขอบใจนะ” พี่วาสนาบอก ฉันไปบอกพี่ก้องภพว่าคืนนี้ไม่มีเพลง ‘กลับบ้าน’ เขาไม่ว่าอะไร",
+        "คอนเสิร์ตสนุกมาก พี่สองคนร้องเพลงสุดท้าย แล้วก็เดินลงมาจากเวที แต่คนข้างนอกไม่ยอมกลับบ้าน",
+        "“กลับบ้าน! กลับบ้าน!” พวกเขาตะโกน เขาไม่ได้อยากกลับบ้าน เขาอยากฟังเพลง",
+        "พี่ก้องภพกับพี่วาสนานั่งพักอยู่ข้างฉัน ไม่มีใครพูดกับใคร แล้วคนข้างนอกก็เริ่มร้องเพลงนั้นกันเอง"
+      ],
+      "english": [
+        "“Thank you,” says Wasana. I go and tell Kongphop that there'll be no ‘Going Home’ tonight. He doesn't argue.",
+        "The concert is great fun. The two of them sing the last song and walk off the stage. But the people out there won't go home.",
+        "“Going Home! Going Home!” they shout. They don't want to go home. They want to hear the song.",
+        "Kongphop and Wasana are sitting beside me, resting, not speaking to each other. Then the people out there start to sing the song themselves."
+      ],
+      "choices": [
+        {
+          "english": "Tell Wasana to go out and listen to them.",
+          "answers": [
+            "พี่วาสนา ออกไปฟังสิครับ",
+            "พี่ออกไปฟังเขาร้องสิคะ",
+            "ออกไปฟังพวกเขาเถอะ"
+          ],
+          "to": "end_crowd"
+        },
+        {
+          "english": "Tell Wasana that she can go home.",
+          "answers": [
+            "พี่วาสนากลับบ้านได้แล้วครับ",
+            "พี่กลับบ้านได้เลยค่ะ",
+            "พี่กลับบ้านเถอะ"
+          ],
+          "to": "end_home"
+        }
+      ]
+    },
+    {
+      "id": "end_duet",
+      "text": [
+        "พี่วาสนาลุกขึ้น เดินไปหาพี่ก้องภพ “ร้องเพลงของแม่ด้วยกันไหม” “ร้อง” พี่ก้องภพตอบทันที แล้วพี่สองคนก็ขึ้นเวทีไปด้วยกัน",
+        "“เพลงสุดท้ายนี้ฉันเขียนให้แม่” พี่วาสนาบอกทุกคน “คืนนี้เราจะร้องให้แม่ฟังด้วยกัน”",
+        "เขาไม่ได้ร้องเพลงนี้ด้วยกันมาสิบปี แต่ก็จำได้ทุกคำ",
+        "หลังคอนเสิร์ต ทุกคนกลับกันหมดแล้ว ฉันเก็บของอยู่คนเดียว พี่สองคนยังนั่งคุยกันอยู่บนเวที เรื่องแม่ เรื่องเพลง เรื่องสิบปีที่ผ่านมา",
+        "คืนนี้ไม่มีใครให้ฉันบอกอะไรใครอีกแล้ว ฉันก็เลยกลับบ้านก่อน"
+      ],
+      "english": [
+        "Wasana gets up and walks over to Kongphop. “Shall we sing my mother's song together?” “Yes,” Kongphop answers at once. And the two of them go on stage together.",
+        "“I wrote this last song for my mother,” Wasana tells everyone. “Tonight we're going to sing it for her together.”",
+        "They haven't sung this song together for ten years, but they remember every word.",
+        "After the concert, when everyone has gone, I'm putting things away on my own. The two of them are still sitting on the stage, talking. About her mother, about songs, about the last ten years.",
+        "Nobody needs me to tell anybody anything any more tonight. So I go home before them."
+      ]
+    },
+    {
+      "id": "end_help",
+      "text": [
+        "พี่ก้องภพเดินออกไปบนเวที แล้วก็ร้องต่อจากตรงที่พี่วาสนาหยุด",
+        "พี่วาสนามองเขา ฉันกลัวว่าพี่วาสนาจะโกรธ แต่เขายกไมค์ขึ้นมา แล้วก็ร้องด้วยกันจนจบ",
+        "“ฉันร้องคนเดียวไม่ไหว” พี่วาสนาบอกเขาตอนเดินลงมา “ขอบคุณนะ”",
+        "“แม่เคยบอกให้พี่ดูแลวาสนา” พี่ก้องภพตอบ “พี่มาช้าไปสิบปี”"
+      ],
+      "english": [
+        "Kongphop walks out onto the stage, and he sings on from the place where Wasana stopped.",
+        "Wasana looks at him. I'm afraid that she'll be angry. But she lifts her microphone, and they sing together to the end.",
+        "“I couldn't do it alone,” Wasana tells him as they come off the stage. “Thank you.”",
+        "“Your mother once told me to look after you,” Kongphop answers. “I'm ten years late.”"
+      ]
+    },
+    {
+      "id": "end_alone",
+      "text": [
+        "พี่ก้องภพรออยู่ข้างฉัน",
+        "แล้วพี่วาสนาก็เริ่มร้องใหม่ ตั้งแต่คำแรก คราวนี้ร้องคนเดียวจนจบ ทุกคนลุกขึ้นยืนกันหมด",
+        "พี่วาสนาเดินลงมาจากเวที พี่ก้องภพเอาน้ำมาให้ “แม่ต้องชอบแน่ๆ” เขาบอกพี่วาสนา ไม่ได้บอกฉัน",
+        "คืนนั้นเขากลับบ้านกันคนละทาง แต่วันต่อมา พี่วาสนาโทรมาชวนฉันไปกินข้าวที่บ้าน “พี่ก้องภพก็มานะ” พี่วาสนาบอก “พี่โทรไปชวนเขาเอง”"
+      ],
+      "english": [
+        "Kongphop waits beside me.",
+        "Then Wasana starts again, from the very first word. This time she sings it to the end, all by herself. Everyone gets to their feet.",
+        "Wasana comes off the stage. Kongphop gives her some water. “Your mother would have loved it,” he says, to Wasana and not to me.",
+        "That night they go home their separate ways. But the next day, Wasana calls and invites me to her house for a meal. “Kongphop is coming too,” she says. “I called him and invited him myself.”"
+      ]
+    },
+    {
+      "id": "end_crowd",
+      "text": [
+        "พี่วาสนาเดินออกไปช้ามาก แล้วก็ยืนฟังคนมากมายร้องเพลงของแม่ พวกเขาร้องได้ทุกคำ",
+        "ตอนกลับมา พี่วาสนาไม่ได้มองฉัน เขามองพี่ก้องภพ “คืนนั้นพี่ร้องเพลงนี้ทำไม”",
+        "“พี่ร้องลาแม่” พี่ก้องภพตอบ “แม่ดีกับพี่มาก พี่ได้ข่าวก่อนขึ้นเวที พี่ไปหาแม่ไม่ทันแล้ว พี่ควรจะโทรหาวาสนา แต่พี่ไม่รู้จะพูดยังไง”",
+        "“ฉันยังโกรธพี่อยู่นะ” พี่วาสนาบอก แต่ก็นั่งลงข้างเขา แล้วพี่สองคนก็ฟังเพลงของแม่ด้วยกันจนจบ"
+      ],
+      "english": [
+        "Very slowly, Wasana walks out. She stands and listens to all those people singing her mother's song. They know every word.",
+        "When she comes back, Wasana doesn't look at me. She looks at Kongphop. “Why did you sing this song that night?”",
+        "“I was saying goodbye to your mother,” Kongphop answers. “She was very good to me. I heard the news just before I went on stage, and it was too late to go to her. I should have called you. But I didn't know what to say.”",
+        "“I'm still angry with you, you know,” says Wasana. But she sits down next to him, and the two of them listen to her mother's song together until it ends."
+      ]
+    },
+    {
+      "id": "end_home",
+      "text": [
+        "พี่วาสนาหยิบกระเป๋า แล้วก็ออกไปทางประตูหลัง",
+        "พี่ก้องภพนั่งฟังจนคนสุดท้ายกลับบ้าน “คืนนั้นพี่ร้องเพลงนี้ลาแม่เขา” เขาบอกฉัน “คนในวงบอกพี่ว่าเขาคิดว่าพี่แค่อยากได้เงิน แต่มันไม่ใช่ บอกเขาให้พี่หน่อยได้ไหม”",
+        "วันต่อมา ฉันโทรไปบอกพี่วาสนา พี่วาสนาถามฉันแค่คำเดียวว่า “จริงเหรอ” แล้วก็ขอเบอร์ของพี่ก้องภพ เพราะทิ้งเบอร์เก่าไปนานแล้ว",
+        "ฉันไม่รู้ว่าเขาได้คุยกันหรือเปล่า แต่ตั้งแต่วันนั้น ก็ไม่มีใครให้ฉันบอกอะไรอีกเลย"
+      ],
+      "english": [
+        "Wasana picks up her bag and leaves through the back door.",
+        "Kongphop sits and listens until the last person has gone home. “That night, I sang this song to say goodbye to her mother,” he tells me. “People in the band told me she thinks I just wanted the money. But that's not true. Could you tell her for me?”",
+        "The next day I call Wasana and tell her. She asks me just one thing: “Really?” Then she asks for Kongphop's number, because she threw it away a long time ago.",
+        "I don't know if they ever talked. But since that day, nobody has asked me to pass anything on."
+      ]
+    }
+  ]
+}

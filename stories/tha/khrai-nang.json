@@ -1,0 +1,475 @@
+{
+  "language": "tha",
+  "grams": 200,
+  "choice_grams": 200,
+  "title": "ใครจะนั่ง",
+  "title_english": "Who's Going to Sit?",
+  "genre": "everyday",
+  "names": [
+    "บุญชู"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "รถเมล์",
+        "บนรถเมล์"
+      ],
+      "english": "bus (บนรถเมล์: on the bus)"
+    },
+    {
+      "forms": [
+        "นั่ง",
+        "ที่นั่ง",
+        "ที่นั่งเดียว"
+      ],
+      "english": "to sit (ที่นั่ง: a seat, ที่นั่งเดียว: just one seat)"
+    },
+    {
+      "forms": [
+        "ลุง"
+      ],
+      "english": "uncle; what you call a man older than your parents"
+    },
+    {
+      "forms": [
+        "คนท้อง"
+      ],
+      "english": "pregnant woman"
+    },
+    {
+      "forms": [
+        "ยืน"
+      ],
+      "english": "to stand"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "ผมไปทำงานมา ตอนนี้ผมอยู่บนรถเมล์ แต่ไม่มีที่นั่งเลย",
+        "ลุงบุญชูก็ไม่มีที่นั่ง ลุงเป็นเพื่อนของพ่อผม แล้วก็มีคนท้องด้วย",
+        "แต่ตอนนี้มีที่นั่งแล้ว! มีแค่ที่นั่งเดียว",
+        "ผมก็อยากนั่งนะ"
+      ],
+      "english": [
+        "I've been at work. Now I'm on the bus, but there are no seats.",
+        "Uncle Bunchu doesn't have a seat either. He's a friend of my dad's. And there's a pregnant woman too.",
+        "But now there is a seat! There's just one.",
+        "I'd like to sit down too."
+      ],
+      "choices": [
+        {
+          "english": "Tell Uncle Bunchu to sit.",
+          "answers": [
+            "ลุงนั่งสิครับ",
+            "ลุงนั่งเถอะครับ",
+            "ลุงบุญชูนั่งสิครับ"
+          ],
+          "to": "uncle"
+        },
+        {
+          "english": "Tell the pregnant woman to sit.",
+          "answers": [
+            "คุณนั่งสิครับ",
+            "คุณนั่งเถอะครับ"
+          ],
+          "to": "her"
+        },
+        {
+          "english": "Say that you're going to sit.",
+          "answers": [
+            "ผมจะนั่งนะครับ",
+            "ผมนั่งนะครับ",
+            "ผมจะนั่งครับ"
+          ],
+          "to": "me"
+        }
+      ]
+    },
+    {
+      "id": "uncle",
+      "text": [
+        "“ให้ลุงนั่งเหรอ คิดว่าลุงจะตายแล้วหรือไง”",
+        "“ไม่ใช่ครับลุง”",
+        "“ลุงยังไม่ตายนะ ให้คนท้องนั่งเถอะ”"
+      ],
+      "english": [
+        "“You want me to sit? Do you think I'm about to die or something?”",
+        "“No, Uncle.”",
+        "“I'm not dead yet. Let the pregnant woman sit.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the pregnant woman to sit.",
+          "answers": [
+            "คุณนั่งสิครับ",
+            "คุณนั่งเถอะครับ"
+          ],
+          "to": "her2"
+        },
+        {
+          "english": "Tell Uncle Bunchu again to sit.",
+          "answers": [
+            "ลุงนั่งเถอะครับ",
+            "นั่งเถอะครับลุง",
+            "ลุงนั่งสิครับ"
+          ],
+          "to": "unclesits"
+        }
+      ]
+    },
+    {
+      "id": "her",
+      "text": [
+        "“ไม่ต้องหรอกค่ะ ฉันยืนได้ ให้ลุงนั่งเถอะค่ะ” คนท้องบอก",
+        "“ให้ลุงนั่งเหรอ” ลุงบุญชูบอก “คิดว่าลุงจะตายแล้วหรือไง ลุงไม่นั่งหรอก!”",
+        "ตอนนี้มีที่นั่ง แต่ไม่มีใครนั่งเลย"
+      ],
+      "english": [
+        "“You don't have to. I can stand. Let the old gentleman sit,” the pregnant woman says.",
+        "“Let me sit?” Uncle Bunchu says. “Do you think I'm about to die or something? I'm not sitting!”",
+        "Now there's a seat, but nobody is sitting in it."
+      ],
+      "choices": [
+        {
+          "english": "Tell the pregnant woman to sit, so her baby can sit too.",
+          "answers": [
+            "นั่งเถอะครับ ลูกจะได้นั่งด้วย",
+            "คุณนั่งเถอะครับ ลูกจะได้นั่งด้วย",
+            "นั่งสิครับ ลูกจะได้นั่งด้วย"
+          ],
+          "to": "baby"
+        },
+        {
+          "english": "Say that you'll sit, then.",
+          "answers": [
+            "งั้นผมนั่งนะครับ",
+            "งั้นผมจะนั่งนะครับ",
+            "งั้นผมนั่งครับ"
+          ],
+          "to": "isit"
+        }
+      ]
+    },
+    {
+      "id": "her2",
+      "text": [
+        "“ไม่ต้องหรอกค่ะ ให้ลุงนั่งเถอะค่ะ” คนท้องบอก",
+        "“ไม่ ลุงไม่นั่งหรอก!” ลุงบุญชูบอก",
+        "ตอนนี้มีที่นั่ง แต่ไม่มีใครนั่งเลย"
+      ],
+      "english": [
+        "“You don't have to. Let the old gentleman sit,” the pregnant woman says.",
+        "“No, I'm not sitting!” Uncle Bunchu says.",
+        "Now there's a seat, but nobody is sitting in it."
+      ],
+      "choices": [
+        {
+          "english": "Tell the pregnant woman to sit, so her baby can sit too.",
+          "answers": [
+            "นั่งเถอะครับ ลูกจะได้นั่งด้วย",
+            "คุณนั่งเถอะครับ ลูกจะได้นั่งด้วย",
+            "นั่งสิครับ ลูกจะได้นั่งด้วย"
+          ],
+          "to": "baby"
+        },
+        {
+          "english": "Say that you'll sit, then.",
+          "answers": [
+            "งั้นผมนั่งนะครับ",
+            "งั้นผมจะนั่งนะครับ",
+            "งั้นผมนั่งครับ"
+          ],
+          "to": "isit"
+        }
+      ]
+    },
+    {
+      "id": "unclesits",
+      "text": [
+        "“ก็ได้ๆ ถ้าอยากให้ลุงนั่งจริงๆ ลุงก็จะนั่ง”",
+        "ตอนนี้ลุงบุญชูได้นั่งแล้ว แต่คนท้องยังไม่ได้นั่งเลย"
+      ],
+      "english": [
+        "“All right, all right. If you really want me to sit, I'll sit.”",
+        "Now Uncle Bunchu has a seat. But the pregnant woman still doesn't."
+      ],
+      "choices": [
+        {
+          "english": "Ask Uncle Bunchu if he can let the pregnant woman sit.",
+          "answers": [
+            "ลุงให้คนท้องนั่งได้ไหมครับ",
+            "ลุงครับ ให้คนท้องนั่งได้ไหมครับ"
+          ],
+          "to": "swap"
+        },
+        {
+          "english": "Ask everyone if somebody can let the pregnant woman sit.",
+          "answers": [
+            "มีใครให้คนท้องนั่งได้ไหมครับ",
+            "ทุกคนครับ มีใครให้คนท้องนั่งได้ไหม"
+          ],
+          "to": "everyone"
+        }
+      ]
+    },
+    {
+      "id": "swap",
+      "text": [
+        "“ได้สิ ลุงบอกแล้วไง ว่าให้คนท้องนั่ง”",
+        "ลุงให้คนท้องนั่ง ตอนนี้ลุงไม่มีที่นั่งแล้ว",
+        "“แล้วลุงล่ะครับ” ผมถาม",
+        "“ลุงไม่ต้องนั่งหรอก ลุงบอกแล้ว ว่าลุงยังไม่ตาย!”"
+      ],
+      "english": [
+        "“Of course. I told you to let her sit.”",
+        "Uncle lets the pregnant woman sit. Now he doesn't have a seat anymore.",
+        "“What about you, Uncle?” I ask.",
+        "“I don't need to sit. I told you, I'm not dead yet!”"
+      ]
+    },
+    {
+      "id": "everyone",
+      "text": [
+        "“ได้ครับ นั่งเลยครับ” มีคนบอก แล้วเขาก็ให้คนท้องนั่ง",
+        "ตอนนี้คนท้องได้นั่ง ลุงบุญชูก็ได้นั่ง",
+        "“แล้วผมล่ะครับ มีใครให้ผมนั่งไหม” ผมถาม",
+        "“ไม่มี!” ลุงบุญชูบอก"
+      ],
+      "english": [
+        "“Sure, please sit,” somebody says, and he gives the pregnant woman his seat.",
+        "Now the pregnant woman has a seat, and so does Uncle Bunchu.",
+        "“What about me? Is anyone going to let me sit?” I ask.",
+        "“No!” Uncle Bunchu says."
+      ]
+    },
+    {
+      "id": "me",
+      "text": [
+        "ผมนั่งแล้ว แต่ลุงบุญชูไม่ชอบ",
+        "“นั่งได้ยังไง ไม่เห็นหรือไง ว่ามีคนท้องอยู่ด้วย”"
+      ],
+      "english": [
+        "I sit down. But Uncle Bunchu doesn't like it.",
+        "“How can you sit? Can't you see there's a pregnant woman here?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the pregnant woman to sit.",
+          "answers": [
+            "คุณนั่งเถอะครับ",
+            "คุณนั่งสิครับ",
+            "ผมให้คุณนั่งครับ"
+          ],
+          "to": "shesits"
+        },
+        {
+          "english": "Tell him that you've been at work.",
+          "answers": [
+            "ผมไปทำงานมานะครับ",
+            "ผมไปทำงานมาครับ",
+            "ผมทำงานมาครับ"
+          ],
+          "to": "worked"
+        }
+      ]
+    },
+    {
+      "id": "worked",
+      "text": [
+        "“ลุงก็ไปทำงานมา” ลุงบุญชูบอก",
+        "“ฉันก็ไปทำงานมาค่ะ” คนท้องบอก",
+        "ตอนนี้ทุกคนบนรถเมล์ฟังเราอยู่"
+      ],
+      "english": [
+        "“I've been at work too,” Uncle Bunchu says.",
+        "“So have I,” the pregnant woman says.",
+        "Now everyone on the bus is listening to us."
+      ],
+      "choices": [
+        {
+          "english": "Tell the pregnant woman to sit.",
+          "answers": [
+            "คุณนั่งเถอะครับ",
+            "คุณนั่งสิครับ",
+            "ผมให้คุณนั่งครับ"
+          ],
+          "to": "shesits"
+        },
+        {
+          "english": "Say no, you aren't giving anyone your seat.",
+          "answers": [
+            "ไม่ครับ ผมไม่ให้ที่นั่งใคร",
+            "ไม่ ผมไม่ให้ที่นั่งใครหรอกครับ",
+            "ไม่ครับ ผมไม่ให้ใครนั่งหรอกครับ"
+          ],
+          "to": "bad"
+        }
+      ]
+    },
+    {
+      "id": "baby",
+      "text": [
+        "“ให้ลูกนั่งด้วยเหรอ ก็ได้ค่ะ” คนท้องบอก แล้วก็นั่ง",
+        "แล้วก็มีที่นั่งอีก! ตอนนี้ใครจะนั่งล่ะ"
+      ],
+      "english": [
+        "“So my baby can sit too? All right,” the pregnant woman says, and she sits down.",
+        "Then there's another seat! So who's going to sit now?"
+      ],
+      "choices": [
+        {
+          "english": "Tell Uncle Bunchu to sit.",
+          "answers": [
+            "ลุงนั่งสิครับ",
+            "ลุงนั่งเถอะครับ",
+            "ลุงบุญชูนั่งสิครับ"
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Say that you're going to sit.",
+          "answers": [
+            "ผมจะนั่งนะครับ",
+            "ผมนั่งนะครับ",
+            "ผมจะนั่งครับ"
+          ],
+          "to": "mine"
+        }
+      ]
+    },
+    {
+      "id": "shesits",
+      "text": [
+        "“ค่ะ ฉันอยากนั่งมากเลยค่ะ” คนท้องบอก แล้วก็นั่ง",
+        "แล้วก็มีที่นั่งอีก! ตอนนี้ใครจะนั่งล่ะ"
+      ],
+      "english": [
+        "“Yes, I'd really like to sit,” the pregnant woman says, and she sits down.",
+        "Then there's another seat! So who's going to sit now?"
+      ],
+      "choices": [
+        {
+          "english": "Tell Uncle Bunchu to sit.",
+          "answers": [
+            "ลุงนั่งสิครับ",
+            "ลุงนั่งเถอะครับ",
+            "ลุงบุญชูนั่งสิครับ"
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Say that you're going to sit.",
+          "answers": [
+            "ผมจะนั่งนะครับ",
+            "ผมนั่งนะครับ",
+            "ผมจะนั่งครับ"
+          ],
+          "to": "mine"
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "“คนท้องได้นั่งแล้วใช่ไหม งั้นลุงนั่งก็ได้”",
+        "ลุงบุญชูนั่ง “นั่งแล้วเป็นยังไงครับลุง” ผมถาม “ลุงชอบ!”",
+        "ทุกคนได้นั่งแล้ว มีแค่ผมที่ไม่ได้นั่ง แต่แบบนี้ก็ได้"
+      ],
+      "english": [
+        "“The pregnant woman has a seat now, right? Then I'll sit.”",
+        "Uncle Bunchu sits down. “How is it, sitting down, Uncle?” I ask. “I like it!”",
+        "Everyone has a seat now except me. But that's OK."
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "ผมได้นั่งแล้ว คนท้องก็ได้นั่ง แต่ลุงบุญชูไม่ได้นั่ง",
+        "“ลุงไม่อยากนั่งเหรอครับ” ผมถาม",
+        "“ไม่หรอก คนที่ต้องนั่งน่ะ คือคนท้อง” ลุงบอก “ลุงไม่ใช่คนท้อง!”"
+      ],
+      "english": [
+        "Now I have a seat, and so does the pregnant woman. But Uncle Bunchu doesn't.",
+        "“Don't you want to sit, Uncle?” I ask.",
+        "“No. It's pregnant women who need to sit,” he says. “I'm not a pregnant woman!”"
+      ]
+    },
+    {
+      "id": "isit",
+      "text": [
+        "“นั่งเลยๆ” ลุงบุญชูบอก",
+        "ผมนั่ง แต่คนท้องยังไม่ได้นั่ง แล้วถ้าพ่อรู้ พ่อก็ไม่ชอบแน่"
+      ],
+      "english": [
+        "“Go on, sit,” Uncle Bunchu says.",
+        "I sit down. But the pregnant woman still doesn't have a seat. And if my dad finds out, he won't like it."
+      ],
+      "choices": [
+        {
+          "english": "Ask the pregnant woman if she really doesn't want to sit.",
+          "answers": [
+            "คุณไม่อยากนั่งจริงๆ เหรอครับ",
+            "ไม่อยากนั่งจริงๆ เหรอครับ"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell Uncle Bunchu not to tell your dad.",
+          "answers": [
+            "อย่าบอกพ่อนะครับ",
+            "ลุงอย่าบอกพ่อนะครับ",
+            "อย่าบอกพ่อผมนะครับ"
+          ],
+          "to": "dad"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "“จริงๆ ก็อยากนั่งค่ะ” คนท้องบอก “แต่ฉันอยากให้ลุงนั่งก่อน”",
+        "“แต่ลุงไม่นั่ง งั้นคุณนั่งเถอะครับ” ผมบอก แล้วก็ให้คนท้องนั่ง",
+        "“ต้องแบบนี้สิ” ลุงบุญชูบอกผม “ลุงชอบ เดี๋ยวลุงจะบอกพ่อด้วย”"
+      ],
+      "english": [
+        "“Really, I would like to,” the pregnant woman says. “But I wanted the old gentleman to sit first.”",
+        "“But he won't sit. So please sit down,” I say, and I give her the seat.",
+        "“That's the way,” Uncle Bunchu tells me. “I like that. I'm going to tell your dad too.”"
+      ]
+    },
+    {
+      "id": "dad",
+      "text": [
+        "“ทำไมล่ะ” ลุงถาม",
+        "“ก็ผมได้นั่ง แต่ลุงกับคนท้องไม่ได้นั่ง”",
+        "แต่ลุงก็บอกพ่อ ผมกลับมาบ้าน แล้วพ่อก็พูดกับผมว่า “ลุงบุญชูบอกว่า ลูกให้คนท้องนั่งก่อน แต่เขาไม่นั่ง”",
+        "“ครับ ผมก็เลยนั่ง”",
+        "“งั้นลูกก็นั่งได้” พ่อบอก"
+      ],
+      "english": [
+        "“Why not?” Uncle asks.",
+        "“Because I have a seat, and you and the pregnant woman don't.”",
+        "But he does tell my dad. I come home, and Dad says to me, “Uncle Bunchu says you told a pregnant woman to sit first, but she wouldn't.”",
+        "“That's right. So I sat down.”",
+        "“Then it was OK for you to sit,” Dad says."
+      ]
+    },
+    {
+      "id": "bad",
+      "text": [
+        "ผมนั่ง ลุงบุญชูกับคนท้องไม่ได้นั่ง ไม่มีใครพูดกับผมเลย",
+        "ผมกลับมาบ้าน แล้วลุงบุญชูก็มาหาพ่อ",
+        "“ลุงบอกพ่อทุกอย่างแล้ว” พ่อบอก “ทำไมลูกไม่ให้คนท้องนั่ง”",
+        "ที่บ้าน ใครจะนั่งก็ได้ แต่ตอนนี้ผมไม่อยากนั่งแล้ว"
+      ],
+      "english": [
+        "I sit. Uncle Bunchu and the pregnant woman don't. Nobody talks to me at all.",
+        "I come home. Then Uncle Bunchu comes to see my dad.",
+        "“Uncle has told me everything,” Dad says. “Why didn't you let a pregnant woman sit?”",
+        "At home, anyone can sit. But now I don't want to sit anymore."
+      ]
+    }
+  ]
+}

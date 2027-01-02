@@ -1,0 +1,415 @@
+{
+  "language": "spa",
+  "grams": 200,
+  "choice_grams": 200,
+  "title": "¿De quién es el asiento?",
+  "title_english": "Whose Seat Is It?",
+  "genre": "everyday",
+  "names": [
+    "Manuel",
+    "Lucía"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "autobús"
+      ],
+      "english": "bus"
+    },
+    {
+      "forms": [
+        "asiento"
+      ],
+      "english": "seat"
+    },
+    {
+      "forms": [
+        "mayor"
+      ],
+      "english": "elderly"
+    },
+    {
+      "forms": [
+        "bebé"
+      ],
+      "english": "baby"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Estoy en el autobús. Manuel es un buen señor, y ya es mayor. Lucía tiene un bebé.",
+        "No hay asiento para nadie.",
+        "¡Pero ahora sí! Ahora hay un asiento, pero no hay más."
+      ],
+      "english": [
+        "I'm on the bus. Manuel is a good man, and he's elderly now. Lucía has a baby.",
+        "There's no seat for anyone.",
+        "But now there is! Now there's one seat, but there are no more."
+      ],
+      "choices": [
+        {
+          "english": "Tell Manuel that it's for him.",
+          "answers": [
+            "Es para usted, señor.",
+            "Es para usted.",
+            "El asiento es para usted."
+          ],
+          "to": "man"
+        },
+        {
+          "english": "Tell Lucía that it's for her and for her baby.",
+          "answers": [
+            "Es para usted y para su bebé.",
+            "El asiento es para usted y para su bebé."
+          ],
+          "to": "woman"
+        },
+        {
+          "english": "Tell them that it's your seat.",
+          "answers": [
+            "Es mi asiento."
+          ],
+          "to": "me"
+        }
+      ]
+    },
+    {
+      "id": "man",
+      "text": [
+        "—¿Por qué yo?",
+        "—Es que usted es mayor.",
+        "—¿Mayor yo? ¡No! Yo estoy bien así."
+      ],
+      "english": [
+        "“Why me?”",
+        "“Well, you're elderly.”",
+        "“Me, elderly? No! I'm fine like this.”"
+      ],
+      "choices": [
+        {
+          "english": "Say please to him.",
+          "answers": [
+            "Por favor.",
+            "Por favor, señor."
+          ],
+          "to": "sits"
+        },
+        {
+          "english": "Tell him that it's for her and for the baby, then.",
+          "answers": [
+            "Entonces es para ella y para el bebé.",
+            "Entonces es para ella y para su bebé."
+          ],
+          "to": "woman"
+        }
+      ]
+    },
+    {
+      "id": "sits",
+      "text": [
+        "—Está bien, está bien.",
+        "Ahora Manuel tiene asiento. Pero Lucía no.",
+        "—¿Y mi bebé? ¿No hay un asiento para él?"
+      ],
+      "english": [
+        "“All right, all right.”",
+        "Now Manuel has a seat. But Lucía doesn't.",
+        "“What about my baby? Isn't there a seat for him?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that the seat is for the gentleman and for the baby.",
+          "answers": [
+            "El asiento es para el señor y para el bebé.",
+            "Es para el señor y para el bebé."
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell her no, there are no more.",
+          "answers": [
+            "No, no hay más.",
+            "No, ya no hay más."
+          ],
+          "to": "swap"
+        }
+      ]
+    },
+    {
+      "id": "woman",
+      "text": [
+        "—¿Para mi bebé? No, no. Yo estoy bien así. Es para el señor, que es mayor.",
+        "—¡No, no! ¡Yo no soy mayor!",
+        "Así que ahora nadie está en el asiento."
+      ],
+      "english": [
+        "“For my baby? No, no. I'm fine like this. It's for the gentleman, who's elderly.”",
+        "“No, no! I'm not elderly!”",
+        "So now nobody is in the seat."
+      ],
+      "choices": [
+        {
+          "english": "Tell them that it's for the gentleman and for the baby.",
+          "answers": [
+            "Es para el señor y para el bebé.",
+            "El asiento es para el señor y para el bebé."
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Tell them that it's your seat, then.",
+          "answers": [
+            "Entonces es mi asiento."
+          ],
+          "to": "cry"
+        },
+        {
+          "english": "Tell them that it's nobody's, then.",
+          "answers": [
+            "Entonces no es de nadie."
+          ],
+          "to": "stranger"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "—¿Mi bebé con él? No sé… ¿Quién es él?"
+      ],
+      "english": [
+        "“My baby with him? I don't know… Who is he?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that he's a good man.",
+          "answers": [
+            "Es un buen señor.",
+            "Él es un buen señor."
+          ],
+          "to": "both_ask"
+        },
+        {
+          "english": "Tell her that the seat is for her, then.",
+          "answers": [
+            "Entonces el asiento es para usted.",
+            "Entonces es para usted."
+          ],
+          "to": "mother_ask"
+        }
+      ]
+    },
+    {
+      "id": "me",
+      "text": [
+        "Así que ahora tengo asiento. Pero a Manuel no le gusta eso.",
+        "—Usted no es mayor, y no tiene bebé."
+      ],
+      "english": [
+        "So now I have a seat. But Manuel doesn't like that.",
+        "“You aren't elderly, and you don't have a baby.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's for her and for the baby, then.",
+          "answers": [
+            "Entonces es para ella y para el bebé.",
+            "Entonces es para ella y para su bebé."
+          ],
+          "to": "woman"
+        },
+        {
+          "english": "Tell him that you need it.",
+          "answers": [
+            "Lo necesito.",
+            "Yo lo necesito.",
+            "Necesito el asiento."
+          ],
+          "to": "cry"
+        }
+      ]
+    },
+    {
+      "id": "cry",
+      "text": [
+        "Estoy en el asiento, y estoy bien. Pero Lucía no tiene asiento, y ahora su bebé no está bien.",
+        "—A mi bebé no le gusta esto. ¡Por favor!"
+      ],
+      "english": [
+        "I'm in the seat, and I'm fine. But Lucía doesn't have a seat, and now her baby isn't OK.",
+        "“My baby doesn't like this. Please!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that the seat is for her.",
+          "answers": [
+            "El asiento es para usted.",
+            "Es para usted."
+          ],
+          "to": "mother"
+        },
+        {
+          "english": "Tell her no, it's your seat.",
+          "answers": [
+            "No, es mi asiento."
+          ],
+          "to": "keep"
+        }
+      ]
+    },
+    {
+      "id": "stranger",
+      "text": [
+        "Pero ahora también hay un señor en el autobús que no es mayor y no tiene bebé.",
+        "—¿De quién es el asiento?"
+      ],
+      "english": [
+        "But now there's also a man on the bus who isn't elderly and doesn't have a baby.",
+        "“Whose seat is it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's nobody's.",
+          "answers": [
+            "No es de nadie."
+          ],
+          "to": "taken"
+        },
+        {
+          "english": "Tell him that it's for her and for the baby.",
+          "answers": [
+            "Es para ella y para el bebé.",
+            "Es para ella y para su bebé."
+          ],
+          "to": "mother_man"
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "Así que Manuel está en el asiento, y el bebé está con él.",
+        "—¿Está bien así, señor?",
+        "—¡Sí, sí! Me gusta mucho su bebé. ¡Pero yo no soy mayor!",
+        "Y al bebé le gusta mucho Manuel."
+      ],
+      "english": [
+        "So Manuel is in the seat, and the baby is with him.",
+        "“Is it OK like this, sir?”",
+        "“Yes, yes! I really like your baby. But I'm not elderly!”",
+        "And the baby really likes Manuel."
+      ]
+    },
+    {
+      "id": "both_ask",
+      "text": [
+        "—¿Yo, con el bebé? ¡Entonces sí!",
+        "Así que Manuel está en el asiento, y el bebé está con él.",
+        "—¿Está bien así, señor?",
+        "—¡Sí, sí! Me gusta mucho su bebé. ¡Pero yo no soy mayor!",
+        "Y al bebé le gusta mucho Manuel."
+      ],
+      "english": [
+        "“Me, with the baby? Then yes!”",
+        "So Manuel is in the seat, and the baby is with him.",
+        "“Is it OK like this, sir?”",
+        "“Yes, yes! I really like your baby. But I'm not elderly!”",
+        "And the baby really likes Manuel."
+      ]
+    },
+    {
+      "id": "mother",
+      "text": [
+        "—¿De verdad? ¡Qué bien! Lo necesito para el bebé.",
+        "Ahora Lucía está en el asiento con su bebé.",
+        "—¡Qué bien se está aquí!",
+        "Manuel está sin asiento, y yo también. Pero está bien así."
+      ],
+      "english": [
+        "“Really? Great! I need it for the baby.”",
+        "Now Lucía is in the seat with her baby.",
+        "“It's so nice here!”",
+        "Manuel is without a seat, and so am I. But it's fine like this."
+      ]
+    },
+    {
+      "id": "mother_ask",
+      "text": [
+        "—Sí, es para usted. Yo no soy mayor, y no lo necesito.",
+        "—Está bien. Entonces sí.",
+        "Ahora Lucía está en el asiento con su bebé.",
+        "—¡Qué bien se está aquí!",
+        "Manuel está sin asiento, y yo también. Pero está bien así."
+      ],
+      "english": [
+        "“Yes, it's for you. I'm not elderly, and I don't need it.”",
+        "“OK. Then yes.”",
+        "Now Lucía is in the seat with her baby.",
+        "“It's so nice here!”",
+        "Manuel is without a seat, and so am I. But it's fine like this."
+      ]
+    },
+    {
+      "id": "mother_man",
+      "text": [
+        "—Está bien, entonces no es mi asiento.",
+        "—Sí, es para ella. Yo no soy mayor, y no lo necesito.",
+        "—Está bien. Entonces sí.",
+        "Ahora Lucía está en el asiento con su bebé.",
+        "—¡Qué bien se está aquí!",
+        "Manuel está sin asiento, y yo también. Pero está bien así."
+      ],
+      "english": [
+        "“OK, then it isn't my seat.”",
+        "“Yes, it's for her. I'm not elderly, and I don't need it.”",
+        "“OK. Then yes.”",
+        "Now Lucía is in the seat with her baby.",
+        "“It's so nice here!”",
+        "Manuel is without a seat, and so am I. But it's fine like this."
+      ]
+    },
+    {
+      "id": "swap",
+      "text": [
+        "Pero Manuel ya no está en el asiento.",
+        "—Sí hay. Este es para usted y para su bebé. Yo no lo necesito.",
+        "Así que ahora Lucía tiene asiento, y Manuel no.",
+        "—Yo estoy bien así. ¡No soy mayor!"
+      ],
+      "english": [
+        "But Manuel isn't in the seat anymore.",
+        "“Yes, there is. This one is for you and for your baby. I don't need it.”",
+        "So now Lucía has a seat, and Manuel doesn't.",
+        "“I'm fine like this. I'm not elderly!”"
+      ]
+    },
+    {
+      "id": "taken",
+      "text": [
+        "—¿No? ¡Qué bien! Entonces es mi asiento.",
+        "Así que ahora él tiene asiento.",
+        "Manuel está sin asiento, Lucía está sin asiento, y yo también."
+      ],
+      "english": [
+        "“No? Great! Then it's my seat.”",
+        "So now he has a seat.",
+        "Manuel is without a seat, Lucía is without a seat, and so am I."
+      ]
+    },
+    {
+      "id": "keep",
+      "text": [
+        "Así que tengo asiento. Pero a nadie le gusta eso.",
+        "A Lucía no le gusta, a Manuel no le gusta, y al bebé no le gusta nada.",
+        "Yo estoy bien en el asiento. Pero ellos no."
+      ],
+      "english": [
+        "So I have a seat. But nobody likes that.",
+        "Lucía doesn't like it, Manuel doesn't like it, and the baby doesn't like it at all.",
+        "I'm fine in the seat. But they aren't."
+      ]
+    }
+  ]
+}

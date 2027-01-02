@@ -1,0 +1,508 @@
+{
+  "language": "jpn",
+  "grams": 3000,
+  "choice_grams": 1500,
+  "title": "最後のライブ",
+  "title_english": "The Last Gig",
+  "genre": "music",
+  "names": [
+    "蓮",
+    "沙織"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "ライブ"
+      ],
+      "english": "gig, concert"
+    },
+    {
+      "forms": [
+        "バンド"
+      ],
+      "english": "band"
+    },
+    {
+      "forms": [
+        "ドラム",
+        "ドラムを叩く"
+      ],
+      "english": "drums (ドラムを叩く: to play the drums)"
+    },
+    {
+      "forms": [
+        "歌う",
+        "歌",
+        "歌って",
+        "歌わない",
+        "歌いたい",
+        "歌いたくない",
+        "歌おう"
+      ],
+      "english": "to sing (歌: song)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "今夜は、俺達のバンドの最後のライブだ。蓮は来月から、父親の店で働くことになっている。だから、バンドは今日で終わりだ。",
+        "蓮と沙織が歌う。俺はドラムだ。",
+        "昔、有名な人が、沙織に「バンドをやめて、外国で歌わない？」と言った。でも、沙織は「行かない」と言った。すると、蓮が沙織に言った。「行けよ。お前はいらない」",
+        "それは嘘だった。蓮は、沙織に成功してもらいたいだけだった。でも、それを知っているのは俺だけだ。蓮は、沙織に本当のことを言うのが怖いのだ。だから、俺は「沙織には言わない」と蓮に約束した。",
+        "沙織は、このバンドが好きだから、今もここにいる。でも、それから二人は全然話をしない。同じ部屋にいるのに、何でも俺に言う。今日もそうだ。",
+        "「沙織に言ってくれ。今夜、『駅まで』は歌わないって」と蓮が言う。",
+        "『駅まで』は、学生の頃に、蓮と沙織が一緒に書いた歌だ。みんな、この歌が一番好きだ。でも、二人はもうずっと歌っていない。蓮は、沙織がこの歌を嫌いだと思っている。",
+        "沙織は、蓮の隣に座っている。"
+      ],
+      "english": [
+        "Tonight is our band's last gig. From next month, Ren is going to work in his father's shop. So the band ends today.",
+        "Ren and Saori sing. I'm on drums.",
+        "Years ago, somebody famous said to Saori, “Why don't you leave the band and sing abroad?” But Saori said, “I'm not going.” Then Ren said to Saori, “Go. We don't need you.”",
+        "That was a lie. Ren only wanted Saori to be successful. But I'm the only one who knows that. Ren is afraid to tell Saori the truth. So I promised Ren that I wouldn't tell her.",
+        "Saori loves this band, so she's still here. But since then, the two of them don't talk at all. Even when they're in the same room, they say everything to me. It's the same today.",
+        "“Tell Saori we're not singing ‘To the Station’ tonight,” says Ren.",
+        "“To the Station” is a song that Ren and Saori wrote together when they were students. It's everybody's favourite. But the two of them haven't sung it for a very long time. Ren thinks that Saori hates this song.",
+        "Saori is sitting next to Ren."
+      ],
+      "choices": [
+        {
+          "english": "Tell Ren to say it himself.",
+          "answers": [
+            "自分で言えよ。",
+            "自分で言って。"
+          ],
+          "to": "self"
+        },
+        {
+          "english": "Tell Saori what Ren said.",
+          "answers": [
+            "沙織、『駅まで』は歌わないって。",
+            "沙織、今夜『駅まで』は歌わないって。"
+          ],
+          "to": "relay"
+        }
+      ]
+    },
+    {
+      "id": "self",
+      "text": [
+        "「それは無理だ」と蓮が言う。",
+        "「蓮に言って。私も『駅まで』は歌いたくないって」と沙織が言う。",
+        "「沙織も自分で言えよ！　蓮は隣にいるんだぞ！」",
+        "でも、二人は何も言わない。そして、沙織は部屋を出て行った。もうすぐライブが始まるのに。"
+      ],
+      "english": [
+        "“I can't do that,” says Ren.",
+        "“Tell Ren I don't want to sing ‘To the Station’ either,” says Saori.",
+        "“You say it yourself too, Saori! Ren's right next to you!”",
+        "But they don't say anything. Then Saori went out of the room, even though the gig is about to start."
+      ],
+      "choices": [
+        {
+          "english": "Talk to Ren.",
+          "answers": [
+            "蓮と話す。",
+            "蓮と話をする。"
+          ],
+          "to": "ren"
+        },
+        {
+          "english": "Talk to Saori.",
+          "answers": [
+            "沙織と話す。",
+            "沙織と話をする。"
+          ],
+          "to": "saori"
+        }
+      ]
+    },
+    {
+      "id": "relay",
+      "text": [
+        "「蓮に言って。私も歌いたくないって」と沙織が言う。",
+        "「蓮、沙織も歌いたくないって」",
+        "「じゃあ、よかったって言ってくれ」",
+        "「沙織、よかったって」",
+        "「私もそう思うって言って」",
+        "俺はもう疲れた。ライブはこれからなのに。",
+        "沙織は、何も言わないで部屋を出て行った。もうすぐライブが始まる。"
+      ],
+      "english": [
+        "“Tell Ren I don't want to sing it either,” says Saori.",
+        "“Ren, Saori says she doesn't want to sing it either.”",
+        "“Then tell her that's good.”",
+        "“Saori, he says that's good.”",
+        "“Tell him I think so too.”",
+        "I'm tired already, and the gig is still to come.",
+        "Saori went out of the room without saying anything. The gig is about to start."
+      ],
+      "choices": [
+        {
+          "english": "Talk to Ren.",
+          "answers": [
+            "蓮と話す。",
+            "蓮と話をする。"
+          ],
+          "to": "ren"
+        },
+        {
+          "english": "Talk to Saori.",
+          "answers": [
+            "沙織と話す。",
+            "沙織と話をする。"
+          ],
+          "to": "saori"
+        }
+      ]
+    },
+    {
+      "id": "ren",
+      "text": [
+        "部屋には、蓮と俺だけだ。",
+        "「なあ、蓮。沙織は、今もお前の嘘を信じているぞ」",
+        "「知ってるよ。あれは、俺の一番の間違いだ」",
+        "「じゃあ、どうして本当のことを言わないんだ？」",
+        "「怖いんだよ。沙織は、きっと俺のことが嫌いだ。でも、これが最後のライブだよな……」"
+      ],
+      "english": [
+        "Ren and I are alone in the room.",
+        "“Hey, Ren. Saori still believes your lie.”",
+        "“I know. That was my biggest mistake.”",
+        "“Then why don't you tell her the truth?”",
+        "“I'm scared. I'm sure Saori hates me. But this is the last gig, isn't it…”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to tell her himself.",
+          "answers": [
+            "自分で言えよ。",
+            "自分で言って。"
+          ],
+          "to": "show_ren"
+        },
+        {
+          "english": "Go and tell Saori the truth.",
+          "answers": [
+            "沙織に本当のことを話す。",
+            "沙織に本当のことを言う。"
+          ],
+          "to": "told_r"
+        }
+      ]
+    },
+    {
+      "id": "saori",
+      "text": [
+        "沙織は、外で一人で水を飲んでいた。",
+        "「これが最後のライブだね」と沙織が言う。",
+        "「『駅まで』は、本当に歌いたくないのか？」",
+        "「歌いたいよ。大好きな歌だから。でも、蓮は『お前はいらない』って言ったの。そんな人と、あの歌は歌いたくない」",
+        "沙織は、今も蓮の嘘を信じている。"
+      ],
+      "english": [
+        "Saori was outside on her own, drinking water.",
+        "“So this is the last gig,” says Saori.",
+        "“Do you really not want to sing ‘To the Station’?”",
+        "“I do want to. I love that song. But Ren said to me, ‘We don't need you.’ I don't want to sing that song with somebody like that.”",
+        "Saori still believes Ren's lie."
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth.",
+          "answers": [
+            "本当のことを言う。",
+            "沙織に本当のことを話す。"
+          ],
+          "to": "told"
+        },
+        {
+          "english": "Tell her that it's time to go.",
+          "answers": [
+            "もう時間だ。行こう。",
+            "もう行こう。"
+          ],
+          "to": "show_n"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "「蓮の『お前はいらない』は、嘘だったんだ。蓮は、お前なら外国で成功すると思ったんだよ。だから、『行けよ』と言ったんだ」と俺は沙織に言った。",
+        "沙織はとても驚いた。",
+        "「嘘？　私、ずっと信じてたのに！　早く言ってよ！」",
+        "「言わないって、蓮に約束したんだ。ごめん」",
+        "「二人とも、バカだね」と沙織は言った。でも、声が優しい。",
+        "もうすぐライブが始まる。"
+      ],
+      "english": [
+        "“When Ren said we didn't need you, it was a lie. Ren thought you'd be a success abroad. That's why he told you to go,” I said to Saori.",
+        "Saori was very surprised.",
+        "“A lie? And I believed it all this time! You should have told me sooner!”",
+        "“I promised Ren I wouldn't. I'm sorry.”",
+        "“You're idiots, both of you,” said Saori. But her voice is gentle.",
+        "The gig is about to start."
+      ],
+      "choices": [
+        {
+          "english": "Tell her to talk to Ren now.",
+          "answers": [
+            "今、蓮と話をして。",
+            "今すぐ、蓮と話をして。"
+          ],
+          "to": "end_late"
+        },
+        {
+          "english": "Ask her to sing 『駅まで』 tonight.",
+          "answers": [
+            "今夜、『駅まで』を歌って。",
+            "今夜は『駅まで』を歌ってくれ。"
+          ],
+          "to": "end_sing"
+        }
+      ]
+    },
+    {
+      "id": "told_r",
+      "text": [
+        "俺は、蓮には何も言わないで部屋を出て行く。もう、あの約束を守るつもりはない。沙織は、外で水を飲んでいた。",
+        "「蓮の『お前はいらない』は、嘘だったんだ。蓮は、お前なら外国で成功すると思ったんだよ。だから、『行けよ』と言ったんだ」と俺は沙織に言った。",
+        "沙織はとても驚いた。",
+        "「嘘？　私、ずっと信じてたのに！　早く言ってよ！」",
+        "「言わないって、蓮に約束したんだ。ごめん」",
+        "「二人とも、バカだね」と沙織は言った。でも、声が優しい。「『駅まで』は、今も大好きな歌なのに」",
+        "もうすぐライブが始まる。"
+      ],
+      "english": [
+        "I leave the room without saying anything to Ren. I'm not going to keep that promise anymore. Saori was outside, drinking water.",
+        "“When Ren said we didn't need you, it was a lie. Ren thought you'd be a success abroad. That's why he told you to go,” I said to Saori.",
+        "Saori was very surprised.",
+        "“A lie? And I believed it all this time! You should have told me sooner!”",
+        "“I promised Ren I wouldn't. I'm sorry.”",
+        "“You're idiots, both of you,” said Saori. But her voice is gentle. “And I still love ‘To the Station’.”",
+        "The gig is about to start."
+      ],
+      "choices": [
+        {
+          "english": "Tell her to talk to Ren now.",
+          "answers": [
+            "今、蓮と話をして。",
+            "今すぐ、蓮と話をして。"
+          ],
+          "to": "end_late"
+        },
+        {
+          "english": "Ask her to sing 『駅まで』 tonight.",
+          "answers": [
+            "今夜、『駅まで』を歌って。",
+            "今夜は『駅まで』を歌ってくれ。"
+          ],
+          "to": "end_sing"
+        }
+      ]
+    },
+    {
+      "id": "show_ren",
+      "text": [
+        "「……そうだな。最後の歌の後で、自分で言うよ」と蓮は言った。",
+        "ライブが始まる。二人とも、歌がとても上手だ。でも、二人は一度も話をしない。",
+        "最後の歌が終わると、みんなが「『駅まで』を歌って！」と言った。",
+        "「ちょっと待って。沙織に言いたいことがあるんだ」と蓮が言った。",
+        "みんな、急に静かになった。沙織は、びっくりした顔で蓮を見ている。でも、蓮は何も言えない。そして、俺に言った。",
+        "「ダメだ……。ごめんって、お前が言ってくれ」"
+      ],
+      "english": [
+        "“…You're right. I'll tell her myself, after the last song,” said Ren.",
+        "The gig begins. They're both very good singers. But they never once talk to each other.",
+        "When the last song ended, everybody said, “Sing ‘To the Station’!”",
+        "“Wait a moment. There's something I want to say to Saori,” said Ren.",
+        "Everybody suddenly went quiet. Saori is looking at Ren with a surprised face. But Ren can't say anything. Then he said to me,",
+        "“I can't… You tell her I'm sorry.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to say it himself.",
+          "answers": [
+            "自分で言えよ。",
+            "自分で言って。"
+          ],
+          "to": "end_self"
+        },
+        {
+          "english": "Say it for him.",
+          "answers": [
+            "俺が沙織に言う。",
+            "わかった。俺が言うよ。"
+          ],
+          "to": "end_relay"
+        }
+      ]
+    },
+    {
+      "id": "show_n",
+      "text": [
+        "ライブが始まる。二人とも、歌がとても上手だ。でも、二人は一度も話をしない。",
+        "最後の歌が終わると、みんなが「『駅まで』を歌って！」と言った。",
+        "「歌わないぞ」と蓮が俺に言う。",
+        "沙織は何も言わない。でも、とても悲しい顔をしている。"
+      ],
+      "english": [
+        "The gig begins. They're both very good singers. But they never once talk to each other.",
+        "When the last song ended, everybody said, “Sing ‘To the Station’!”",
+        "“We're not singing it,” Ren says to me.",
+        "Saori says nothing. But she has a very sad look on her face."
+      ],
+      "choices": [
+        {
+          "english": "Play the drums for 『駅まで』.",
+          "answers": [
+            "『駅まで』のドラムを叩く。",
+            "俺は『駅まで』のドラムを叩く。"
+          ],
+          "to": "end_people"
+        },
+        {
+          "english": "Thank everybody and end the gig.",
+          "answers": [
+            "みんな、今日はありがとう。",
+            "今日は本当にありがとう。"
+          ],
+          "to": "end_quiet"
+        }
+      ]
+    },
+    {
+      "id": "end_late",
+      "text": [
+        "沙織は、急いで蓮のいる部屋に戻って行った。",
+        "ライブの時間になった。でも、二人は出て来ない。みんなが待っているので、俺は一人でドラムを叩くことにした。",
+        "長い、長いドラムだった。俺はとても疲れた。",
+        "やっと、二人が出て来る。二人とも、目が赤い。",
+        "「ごめん。話が長くなった」と蓮が言う。",
+        "「最初の歌は『駅まで』だよ。蓮と二人で、そうすることにしたの」と沙織が言う。",
+        "俺には、何も聞いてくれなかった。でも、俺はとてもうれしい。二人が、俺なしで話をしたのだから。"
+      ],
+      "english": [
+        "Saori hurried back to the room where Ren was.",
+        "It was time for the gig. But the two of them don't come out. Everybody's waiting, so I decided to play the drums alone.",
+        "It was a long, long drum solo. I got very tired.",
+        "At last, the two of them come out. Both of them have red eyes.",
+        "“Sorry. We talked for a long time,” says Ren.",
+        "“The first song is ‘To the Station’. Ren and I decided on that together,” says Saori.",
+        "They didn't ask me at all. But I'm very happy. They talked to each other without me."
+      ]
+    },
+    {
+      "id": "end_sing",
+      "text": [
+        "「いいよ。でも、蓮には何も言わないで。後で、私が自分で話すから」と沙織は言った。",
+        "ライブが始まる。最後の歌が終わると、みんなが「『駅まで』を歌って！」と言った。",
+        "「歌わないぞ」と蓮が俺に言う。でも、俺は『駅まで』のドラムを叩く。そして、沙織が一人で歌う。",
+        "蓮は驚いた。でも、少し後で、沙織と一緒に歌う。学生の頃と同じ、いい歌だ。",
+        "歌の後で、沙織が蓮に言った。",
+        "「本当のことは、もう知ってるよ。私はね、外国で成功するより、このバンドで歌いたかったの」",
+        "「……ごめん。ありがとう」と蓮が言った。",
+        "二人が、自分で話している。やっと、俺の仕事はドラムだけになった。"
+      ],
+      "english": [
+        "“OK. But don't say anything to Ren. I'll talk to him myself later,” said Saori.",
+        "The gig begins. When the last song ended, everybody said, “Sing ‘To the Station’!”",
+        "“We're not singing it,” Ren says to me. But I play the drums for “To the Station”. And Saori sings, alone.",
+        "Ren was surprised. But a little later, he sings along with Saori. It's a good song, just like when we were students.",
+        "After the song, Saori said to Ren,",
+        "“I know the truth now. You know, I wanted to sing in this band more than I wanted to be a success abroad.”",
+        "“…I'm sorry. Thank you,” said Ren.",
+        "They're talking for themselves. At last, my only job is the drums."
+      ]
+    },
+    {
+      "id": "end_self",
+      "text": [
+        "蓮は、しばらく何も言わなかった。それから、やっと沙織に言った。",
+        "「『お前はいらない』と言ったのは、嘘だ。お前に成功してもらいたいと思ったんだ。ごめん」",
+        "「……私はね、外国で成功するより、このバンドで歌いたかったの」と沙織が言う。",
+        "二人が話している。本当に、二人で話している！",
+        "「じゃあ、今から一緒に歌ってくれるか？」",
+        "「もちろん」",
+        "俺はドラムを叩く。二人が『駅まで』を歌う。みんなも一緒に歌う。",
+        "その夜、俺達は、学生の頃のように、駅まで一緒に歩いて行った。蓮と沙織がずっと話しているので、俺は何も言うことがなかった。"
+      ],
+      "english": [
+        "For a while, Ren said nothing. Then, at last, he said to Saori,",
+        "“When I said we didn't need you, it was a lie. I wanted you to be successful. I'm sorry.”",
+        "“…You know, I wanted to sing in this band more than I wanted to be a success abroad,” says Saori.",
+        "They're talking. They're really talking to each other!",
+        "“Then will you sing with me now?”",
+        "“Of course.”",
+        "I play the drums. The two of them sing “To the Station”. Everybody sings along.",
+        "That night, we walked to the station together, like when we were students. Ren and Saori talked the whole way, so there was nothing for me to say."
+      ]
+    },
+    {
+      "id": "end_relay",
+      "text": [
+        "「沙織、蓮が、ごめんって。『お前はいらない』と言ったのは、嘘だったんだ。蓮は、お前に成功してもらいたいと思ったんだよ」",
+        "沙織は蓮を見た。でも、俺に言った。",
+        "「蓮に言って。バカだって」",
+        "「蓮、バカだって」",
+        "「知ってるって言ってくれ」",
+        "「沙織、知ってるって」",
+        "「じゃあ、早く『駅まで』を歌おうって言って」",
+        "みんな、とても喜んでいる。俺はドラムを叩く。二人が一緒に歌う。",
+        "ライブの後で、蓮が俺のところに来た。",
+        "「沙織に言ってくれ。駅まで一緒に行こうって」",
+        "俺の仕事は、まだ終わりではないようだ。"
+      ],
+      "english": [
+        "“Saori, Ren says he's sorry. When he said we didn't need you, it was a lie. He wanted you to be successful.”",
+        "Saori looked at Ren. But she spoke to me.",
+        "“Tell Ren he's an idiot.”",
+        "“Ren, she says you're an idiot.”",
+        "“Tell her I know.”",
+        "“Saori, he says he knows.”",
+        "“Then tell him to hurry up, and let's sing ‘To the Station’.”",
+        "Everybody's delighted. I play the drums. The two of them sing together.",
+        "After the gig, Ren came over to me.",
+        "“Tell Saori, let's go to the station together.”",
+        "It seems my job isn't over yet."
+      ]
+    },
+    {
+      "id": "end_people",
+      "text": [
+        "俺はドラムを叩く。でも、蓮も沙織も歌わない。ドラムの音だけがする。",
+        "すると、一人の女の子が歌う。隣にいる男の人も歌う。すぐに、みんなが『駅まで』を歌っていた。",
+        "沙織も歌う。蓮も歌う。本当に、いい歌だ。",
+        "でも、歌の後で、二人は何も言わないで帰って行った。沙織は、まだ本当のことを知らない。",
+        "もう、蓮との約束を守るつもりはない。次の日、俺は沙織に電話をした。",
+        "「蓮のことで、言いたいことがあるんだ」"
+      ],
+      "english": [
+        "I play the drums. But neither Ren nor Saori sings. There's only the sound of the drums.",
+        "Then one girl sings. The man next to her sings too. Soon, everybody was singing “To the Station”.",
+        "Saori sings too. Ren sings too. It really is a good song.",
+        "But after the song, the two of them went home without saying a word. Saori still doesn't know the truth.",
+        "I'm not going to keep my promise to Ren anymore. The next day, I phoned Saori.",
+        "“There's something I want to tell you about Ren.”"
+      ]
+    },
+    {
+      "id": "end_quiet",
+      "text": [
+        "みんな、「残念だな」と言っている。でも、ライブは終わった。",
+        "俺が荷物を持って車に行って、戻って来ると、もう二人はいなかった。俺にも、何も言わなかった。",
+        "沙織は、外国へ行ったそうだ。俺には連絡もない。今も、蓮の嘘を信じているのだろう。",
+        "蓮は、父親の店で働いている。俺が店に行くと、蓮はいつも聞いてくる。",
+        "「沙織から連絡はあったか？」"
+      ],
+      "english": [
+        "“What a pity,” everybody's saying. But the gig was over.",
+        "I went to the car with our things, and when I came back, the two of them had already gone. They hadn't even said anything to me.",
+        "I heard that Saori went abroad. She never contacts me. She probably still believes Ren's lie.",
+        "Ren works in his father's shop. Whenever I go to the shop, he always asks me,",
+        "“Have you heard from Saori?”"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "language": "hin",
+  "grams": 250,
+  "choice_grams": 250,
+  "title": "यह मैं हूँ",
+  "title_english": "This Is Me",
+  "genre": "family",
+  "names": [
+    "गुड़िया"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "बेटी"
+      ],
+      "english": "daughter"
+    },
+    {
+      "forms": [
+        "तस्वीर"
+      ],
+      "english": "picture"
+    },
+    {
+      "forms": [
+        "हाथ",
+        "हाथों"
+      ],
+      "english": "hand"
+    },
+    {
+      "forms": [
+        "पसंद"
+      ],
+      "english": "liked (मुझे पसंद है: I like it)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "आज मेरा एक दोस्त घर आ रहा है, और मुझे बहुत काम है।",
+        "मेरी बेटी गुड़िया मेरे पास है। उसके हाथ में एक तस्वीर है।",
+        "“मुझे यह आपको देना है!”",
+        "तस्वीर में एक घर है। घर के बाहर कोई है। उसके दो हाथ हैं… और फिर दो और हाथ हैं!"
+      ],
+      "english": [
+        "A friend of mine is coming over today, and I have a lot of work.",
+        "My daughter Guriya is next to me. She has a picture in her hand.",
+        "“I have to give you this!”",
+        "In the picture there's a house. There's somebody outside the house. They have two hands… and then two more hands!"
+      ],
+      "choices": [
+        {
+          "english": "Ask her who this is.",
+          "answers": [
+            "यह कौन है?",
+            "ये कौन है?"
+          ],
+          "to": "who"
+        },
+        {
+          "english": "Ask her if this is her.",
+          "answers": [
+            "यह तुम हो?",
+            "क्या यह तुम हो?",
+            "ये तुम हो?"
+          ],
+          "to": "her"
+        }
+      ]
+    },
+    {
+      "id": "who",
+      "text": [
+        "“यह आप हैं!”",
+        "“मैं?”",
+        "“हाँ, आप! आपको पसंद है?”"
+      ],
+      "english": [
+        "“It's you!”",
+        "“Me?”",
+        "“Yes, you! Do you like it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you like it a lot.",
+          "answers": [
+            "मुझे बहुत पसंद है।",
+            "मुझे यह बहुत पसंद है।",
+            "हाँ, मुझे बहुत पसंद है।"
+          ],
+          "to": "friend"
+        },
+        {
+          "english": "Tell her that you only have two hands.",
+          "answers": [
+            "मेरे बस दो हाथ हैं।",
+            "मेरे तो बस दो हाथ हैं।",
+            "लेकिन मेरे बस दो हाथ हैं।"
+          ],
+          "to": "hands"
+        }
+      ]
+    },
+    {
+      "id": "her",
+      "text": [
+        "“नहीं! मैं घर के अंदर हूँ। यह आप हैं!”",
+        "“मैं?”",
+        "“हाँ, आप! आपको पसंद है?”"
+      ],
+      "english": [
+        "“No! I'm inside the house. This is you!”",
+        "“Me?”",
+        "“Yes, you! Do you like it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you like it a lot.",
+          "answers": [
+            "मुझे बहुत पसंद है।",
+            "मुझे यह बहुत पसंद है।",
+            "हाँ, मुझे बहुत पसंद है।"
+          ],
+          "to": "friend"
+        },
+        {
+          "english": "Tell her that you only have two hands.",
+          "answers": [
+            "मेरे बस दो हाथ हैं।",
+            "मेरे तो बस दो हाथ हैं।",
+            "लेकिन मेरे बस दो हाथ हैं।"
+          ],
+          "to": "hands"
+        }
+      ]
+    },
+    {
+      "id": "hands",
+      "text": [
+        "“हाँ, लेकिन आपको बहुत काम है! घर का काम, बाहर का काम… दो हाथों से क्या होता है?”",
+        "“और ये दो हाथ? ये भी काम के लिए हैं?”",
+        "“नहीं, ये गुड़िया के लिए हैं!”"
+      ],
+      "english": [
+        "“Yes, but you have a lot of work! Work at home, work outside… What can you do with two hands?”",
+        "“And these two hands? Are they for work too?”",
+        "“No, these are for Guriya!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you don't want to work today.",
+          "answers": [
+            "आज मुझे काम नहीं करना है।",
+            "मुझे आज काम नहीं करना है।"
+          ],
+          "to": "hold"
+        },
+        {
+          "english": "Tell her that you have to work now.",
+          "answers": [
+            "अभी मुझे काम करना है।",
+            "मुझे अभी काम करना है।",
+            "अब मुझे काम करना है।"
+          ],
+          "to": "work"
+        }
+      ]
+    },
+    {
+      "id": "hold",
+      "text": [
+        "“तो अब आपके हाथ मेरे हैं!”",
+        "अब गुड़िया के हाथ मेरे हाथों में हैं।",
+        "मेरा दोस्त भी अब यहाँ है।",
+        "“यार, तुम्हें बहुत काम है ना? मैं क्या करूँ?”",
+        "“घर का काम!”"
+      ],
+      "english": [
+        "“Then your hands are mine now!”",
+        "Now Guriya's hands are in my hands.",
+        "My friend is here now too.",
+        "“Hey, you have a lot of work, don't you? What should I do?”",
+        "“The housework!”"
+      ]
+    },
+    {
+      "id": "work",
+      "text": [
+        "“ठीक है…”",
+        "अब गुड़िया यहाँ नहीं है। बस मैं हूँ, और मेरा काम।",
+        "फिर गुड़िया वापस मेरे पास है, और उसके हाथ में एक और तस्वीर है।",
+        "“अब आपके बस दो हाथ हैं। यह घर के काम के लिए है, और यह बाहर के काम के लिए।”",
+        "“और गुड़िया के लिए?”",
+        "“कोई हाथ नहीं है।”"
+      ],
+      "english": [
+        "“OK…”",
+        "Now Guriya isn't here. There's just me, and my work.",
+        "Then Guriya is back next to me, and she has another picture in her hand.",
+        "“Now you only have two hands. This one is for work at home, and this one is for work outside.”",
+        "“And for Guriya?”",
+        "“There's no hand.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that this hand is for Guriya.",
+          "answers": [
+            "यह हाथ गुड़िया के लिए है।",
+            "ये हाथ गुड़िया के लिए है।"
+          ],
+          "to": "one"
+        },
+        {
+          "english": "Tell her that you don't want to work now.",
+          "answers": [
+            "अब मुझे काम नहीं करना है।",
+            "मुझे अब काम नहीं करना है।"
+          ],
+          "to": "later"
+        }
+      ]
+    },
+    {
+      "id": "one",
+      "text": [
+        "“यह मेरा है? अभी?”",
+        "“हाँ, अभी।”",
+        "अब मेरे एक हाथ में काम है, और एक हाथ में गुड़िया का हाथ है।",
+        "मेरा दोस्त आ रहा है, और काम जल्दी नहीं हो रहा है। लेकिन आज यह ठीक है।"
+      ],
+      "english": [
+        "“This one is mine? Right now?”",
+        "“Yes, right now.”",
+        "Now I have work in one hand, and Guriya's hand in the other.",
+        "My friend is coming, and the work isn't going quickly. But today that's OK."
+      ]
+    },
+    {
+      "id": "later",
+      "text": [
+        "“और घर का काम?”",
+        "“आज नहीं, गुड़िया। चलो, बाहर चलो!”",
+        "अब मेरा दोस्त भी यहाँ है, और हम सब बाहर हैं।",
+        "“आज आपको काम नहीं है। तो दो हाथ बहुत हैं!”"
+      ],
+      "english": [
+        "“And the housework?”",
+        "“Not today, Guriya. Come on, let's go outside!”",
+        "Now my friend is here too, and we're all outside.",
+        "“You don't have any work today. So two hands are plenty!”"
+      ]
+    },
+    {
+      "id": "friend",
+      "text": [
+        "“आज आपका दोस्त आ रहा है ना? यह दोस्त के लिए भी है!”",
+        "अब मेरा दोस्त यहाँ है, और तस्वीर उसके हाथ में है।",
+        "“यार, यह कौन है?”"
+      ],
+      "english": [
+        "“Your friend is coming today, isn't he? It's for your friend too!”",
+        "Now my friend is here, and he has the picture in his hand.",
+        "“Hey, who is this?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that this is you.",
+          "answers": [
+            "यह मैं हूँ।",
+            "ये मैं हूँ।"
+          ],
+          "to": "accept"
+        },
+        {
+          "english": "Tell him that you don't know.",
+          "answers": [
+            "मुझे नहीं पता है।",
+            "मुझे नहीं पता है यार।"
+          ],
+          "to": "dunno"
+        }
+      ]
+    },
+    {
+      "id": "dunno",
+      "text": [
+        "लेकिन गुड़िया भी यहाँ है।",
+        "“क्या? आपको पता है! यह आप हैं!”"
+      ],
+      "english": [
+        "But Guriya is here too.",
+        "“What? You do know! It's you!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them yes, this is you.",
+          "answers": [
+            "हाँ, यह मैं हूँ।",
+            "हाँ, ये मैं हूँ।"
+          ],
+          "to": "accept"
+        },
+        {
+          "english": "Ask her why there are two more hands.",
+          "answers": [
+            "ये दो और हाथ क्यों हैं?",
+            "दो और हाथ क्यों हैं?",
+            "यहाँ दो और हाथ क्यों हैं?"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "accept",
+      "text": [
+        "“यह तुम हो? लेकिन ये दो और हाथ क्यों हैं?”",
+        "गुड़िया को पता है।",
+        "“घर का काम है, बाहर का काम है… दो हाथों से क्या होता है?”",
+        "“यार, मुझे भी बहुत काम है! मुझे भी एक तस्वीर चाहिए!”",
+        "अब गुड़िया को भी बहुत काम है।"
+      ],
+      "english": [
+        "“This is you? But why are there these two more hands?”",
+        "Guriya knows.",
+        "“There's work at home, there's work outside… What can you do with two hands?”",
+        "“Hey, I have a lot of work too! I need a picture too!”",
+        "Now Guriya has a lot of work too."
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“आपको बहुत काम है ना! घर का काम, बाहर का काम… दो हाथों से क्या होता है?”",
+        "“और ये दो हाथ, गुड़िया?”",
+        "“ये काम के लिए नहीं हैं। ये गुड़िया के लिए हैं!”",
+        "“यार, यह तो तुम ही हो!”",
+        "हाँ। यह मैं हूँ।"
+      ],
+      "english": [
+        "“You have a lot of work, don't you! Work at home, work outside… What can you do with two hands?”",
+        "“And these two hands, Guriya?”",
+        "“These aren't for work. These are for Guriya!”",
+        "“Hey, it really is you!”",
+        "Yes. This is me."
+      ]
+    }
+  ]
+}

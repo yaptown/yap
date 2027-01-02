@@ -1,0 +1,509 @@
+{
+  "language": "fra",
+  "grams": 1500,
+  "choice_grams": 1000,
+  "title": "Le duel",
+  "title_english": "The Duel",
+  "genre": "historical comedy",
+  "names": [
+    "Armand",
+    "Valcourt",
+    "Paris",
+    "1640"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "duel"
+      ],
+      "english": "duel"
+    },
+    {
+      "forms": [
+        "épée",
+        "épées"
+      ],
+      "english": "sword"
+    },
+    {
+      "forms": [
+        "battre"
+      ],
+      "english": "to fight (se battre)"
+    },
+    {
+      "forms": [
+        "danser",
+        "danse",
+        "dansez",
+        "dansé"
+      ],
+      "english": "to dance"
+    },
+    {
+      "forms": [
+        "aimiez"
+      ],
+      "english": "liked (aimer)"
+    },
+    {
+      "forms": [
+        "apprendre"
+      ],
+      "english": "to learn"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Paris, 1640. Demain, très tôt, je dois me battre en duel.",
+        "Ce soir, j'ai dansé chez un ami. Monsieur de Valcourt, lui, danse très bien, et il a dit devant tout le monde : « Cet homme ne sait pas danser ! » J'étais en colère, alors j'ai dit : « Un duel ! Demain ! »",
+        "Mais je ne sais pas me battre. Je n'ai même pas d'épée.",
+        "Mon ami Armand est venu chez moi. Il a l'air très content.",
+        "— Valcourt ne sait pas se battre non plus ! C'est son père qui me l'a dit. Et il a très peur de toi, parce que je lui ai dit que tu aimes tuer les gens.",
+        "— Mais ce n'est pas vrai !",
+        "— Non, mais il ne sait pas que ce n'est pas vrai.",
+        "— Alors, il ne va pas venir !",
+        "— Si. Toute la ville veut voir ce duel. Il doit être là, et toi aussi."
+      ],
+      "english": [
+        "Paris, 1640. Tomorrow, very early, I have to fight a duel.",
+        "This evening, I danced at a friend's house. Monsieur de Valcourt dances very well, and he said in front of everyone, “This man can't dance!” I was angry, so I said, “A duel! Tomorrow!”",
+        "But I don't know how to fight. I don't even have a sword.",
+        "My friend Armand has come to my house. He looks very pleased.",
+        "“Valcourt doesn't know how to fight either! His father told me. And he's very scared of you, because I told him that you like killing people.”",
+        "“But it isn't true!”",
+        "“No, but he doesn't know that it isn't true.”",
+        "“Then he won't come!”",
+        "“Yes, he will. The whole town wants to see this duel. He has to be there, and so do you.”"
+      ],
+      "choices": [
+        {
+          "english": "Say you're going to talk to Valcourt.",
+          "answers": [
+            "Je vais parler à Valcourt.",
+            "Je dois parler à Valcourt."
+          ],
+          "to": "valcourt"
+        },
+        {
+          "english": "Say you want to learn to fight.",
+          "answers": [
+            "Je veux apprendre à me battre.",
+            "Je voudrais apprendre à me battre."
+          ],
+          "to": "learn"
+        },
+        {
+          "english": "Say you want to leave Paris.",
+          "answers": [
+            "Je veux partir de Paris.",
+            "Moi, je veux partir de Paris."
+          ],
+          "to": "leave"
+        }
+      ]
+    },
+    {
+      "id": "learn",
+      "text": [
+        "Armand a deux épées, et il m'en a donné une.",
+        "— Tu sais te battre, toi ?",
+        "— Non, mais j'ai déjà vu un duel.",
+        "— Et alors ?",
+        "— Eh bien, il y a un homme qui est mort.",
+        "Une heure après, Armand est derrière la porte. Il ne veut plus sortir : il a peur de mon épée.",
+        "— Alors, je suis bon ?",
+        "— Pas du tout ! me dit-il. Mais Valcourt ne va pas faire mieux."
+      ],
+      "english": [
+        "Armand has two swords, and he's given me one.",
+        "“Do you know how to fight?”",
+        "“No, but I've seen a duel before.”",
+        "“And?”",
+        "“Well, a man died.”",
+        "An hour later, Armand is behind the door. He doesn't want to come out any more: he's scared of my sword.",
+        "“So, am I good?”",
+        "“Not at all!” he says to me. “But Valcourt isn't going to do any better.”"
+      ],
+      "choices": [
+        {
+          "english": "Say you're going to talk to Valcourt.",
+          "answers": [
+            "Je vais parler à Valcourt.",
+            "Je dois parler à Valcourt."
+          ],
+          "to": "valcourt"
+        },
+        {
+          "english": "Say you're going to sleep.",
+          "answers": [
+            "Je vais dormir.",
+            "Alors, je vais dormir."
+          ],
+          "to": "dawn"
+        }
+      ]
+    },
+    {
+      "id": "valcourt",
+      "text": [
+        "Je vais chez Valcourt. C'est la nuit, mais il n'est pas au lit. Il a une épée, et il a très peur de moi.",
+        "— Vous voulez me tuer maintenant ? Mais le duel, c'est demain !",
+        "— Non, monsieur. Je veux juste vous parler.",
+        "— D'accord. Mais vous devez rester là-bas, s'il vous plaît."
+      ],
+      "english": [
+        "I go to Valcourt's house. It's night, but he isn't in bed. He has a sword, and he's very scared of me.",
+        "“You want to kill me now? But the duel is tomorrow!”",
+        "“No, sir. I just want to talk to you.”",
+        "“All right. But you have to stay over there, please.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you don't know how to fight.",
+          "answers": [
+            "Je ne sais pas me battre."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell him that he has to tell everyone that you dance well.",
+          "answers": [
+            "Vous devez dire à tout le monde que je danse bien."
+          ],
+          "to": "sorry"
+        }
+      ]
+    },
+    {
+      "id": "sorry",
+      "text": [
+        "— Et si je dis que vous dansez bien, il n'y a plus de duel ?",
+        "— C'est ça, monsieur. Plus de duel.",
+        "— Mais vous dansez très mal ! Je ne veux pas mourir, mais je ne peux pas dire ça !"
+      ],
+      "english": [
+        "“And if I say you dance well, there's no more duel?”",
+        "“That's right, sir. No more duel.”",
+        "“But you dance very badly! I don't want to die, but I can't say that!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you don't know how to fight.",
+          "answers": [
+            "Je ne sais pas me battre."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Say that you'll see him tomorrow for the duel, then.",
+          "answers": [
+            "Alors, à demain pour le duel.",
+            "Alors, à demain, monsieur."
+          ],
+          "to": "end_praise"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "— Mais on m'a dit que vous aimiez tuer les gens !",
+        "— C'est mon ami Armand qui a dit ça, et ce n'est pas vrai. Je n'ai jamais tué personne.",
+        "— Moi non plus ! Et je ne sais pas me battre non plus ! Oh, monsieur, je suis si heureux !",
+        "— Mais demain, toute la ville va être là pour voir un duel. Qu'est-ce qu'on va faire ?",
+        "— Moi, je sais danser, me dit Valcourt. Et un duel, c'est un peu comme danser : un coup pour vous, un coup pour moi. On a toute la nuit pour apprendre à danser avec une épée. Tout le monde va voir un très beau duel, et personne ne va mourir !"
+      ],
+      "english": [
+        "“But I was told that you like killing people!”",
+        "“It was my friend Armand who said that, and it isn't true. I've never killed anyone.”",
+        "“Neither have I! And I don't know how to fight either! Oh, sir, I'm so happy!”",
+        "“But tomorrow, the whole town is going to be there to see a duel. What are we going to do?”",
+        "“I know how to dance,” Valcourt says to me. “And a duel is a bit like dancing: a blow for you, a blow for me. We have all night to learn to dance with a sword. Everyone will see a very fine duel, and nobody will die!”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, you want to dance with him.",
+          "answers": [
+            "D'accord, je veux danser avec vous.",
+            "Oui, on va danser."
+          ],
+          "to": "dance"
+        },
+        {
+          "english": "Say you want to tell everyone the truth.",
+          "answers": [
+            "Je veux dire la vérité à tout le monde.",
+            "Il faut dire la vérité à tout le monde."
+          ],
+          "to": "end_truth"
+        }
+      ]
+    },
+    {
+      "id": "truth_road",
+      "text": [
+        "— Vous non plus ? Mais on m'a dit que vous aimiez tuer les gens !",
+        "— C'est mon ami Armand qui a dit ça, et ce n'est pas vrai. Je n'ai jamais tué personne. Moi aussi, je veux partir, parce que j'ai peur !",
+        "— Alors, je n'ai plus peur ! Je n'ai plus besoin de partir, et vous non plus ! On peut rentrer à la maison !",
+        "— Mais demain, toute la ville va être là pour voir un duel. Qu'est-ce qu'on va faire ?",
+        "— Moi, je sais danser, me dit Valcourt. Et un duel, c'est un peu comme danser : un coup pour vous, un coup pour moi. Venez chez moi. On a toute la nuit pour apprendre à danser avec une épée. Tout le monde va voir un très beau duel, et personne ne va mourir !"
+      ],
+      "english": [
+        "“You neither? But I was told that you like killing people!”",
+        "“It was my friend Armand who said that, and it isn't true. I've never killed anyone. I want to leave too, because I'm scared!”",
+        "“Then I'm not scared any more! I don't need to leave any more, and neither do you! We can go home!”",
+        "“But tomorrow, the whole town is going to be there to see a duel. What are we going to do?”",
+        "“I know how to dance,” Valcourt says to me. “And a duel is a bit like dancing: a blow for you, a blow for me. Come to my house. We have all night to learn to dance with a sword. Everyone will see a very fine duel, and nobody will die!”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, you want to dance with him.",
+          "answers": [
+            "D'accord, je veux danser avec vous.",
+            "Oui, on va danser."
+          ],
+          "to": "dance"
+        },
+        {
+          "english": "Say you want to tell everyone the truth.",
+          "answers": [
+            "Je veux dire la vérité à tout le monde.",
+            "Il faut dire la vérité à tout le monde."
+          ],
+          "to": "end_truth"
+        }
+      ]
+    },
+    {
+      "id": "dance",
+      "text": [
+        "Valcourt a deux épées, et on danse toute la nuit.",
+        "— Un, deux, trois ! Un, deux, trois ! Non, monsieur, pas sur moi !",
+        "C'est difficile, mais Valcourt est un très bon maître. Et ce matin, je sais enfin danser avec une épée.",
+        "— C'est très bien, me dit-il. Mais dans un duel, il faut toujours quelqu'un pour perdre. C'est vous ou c'est moi ?"
+      ],
+      "english": [
+        "Valcourt has two swords, and we dance all night.",
+        "“One, two, three! One, two, three! No, sir, not on me!”",
+        "It's difficult, but Valcourt is a very good teacher. And this morning, I can finally dance with a sword.",
+        "“That's very good,” he says to me. “But in a duel, there always has to be someone to lose. Is it you or is it me?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that it's him.",
+          "answers": [
+            "C'est vous.",
+            "C'est vous, monsieur."
+          ],
+          "to": "end_dead"
+        },
+        {
+          "english": "Say that it's neither of you.",
+          "answers": [
+            "Ni vous ni moi.",
+            "Personne."
+          ],
+          "to": "end_draw"
+        }
+      ]
+    },
+    {
+      "id": "leave",
+      "text": [
+        "Armand a une voiture. Il n'est pas content, mais il me la donne. Une heure après, je suis seul, dehors, dans la nuit.",
+        "Et là, je vois un homme devant la voiture.",
+        "— S'il vous plaît, monsieur, vous devez m'aider ! Vous avez une voiture, et moi, je dois sortir de Paris !",
+        "C'est Valcourt ! Et quand il me regarde bien, il a très peur.",
+        "— Oh non, c'est vous ! Vous n'allez pas me tuer ici ?"
+      ],
+      "english": [
+        "Armand has a carriage. He isn't happy, but he gives it to me. An hour later, I'm alone, outside, in the night.",
+        "And then I see a man in front of the carriage.",
+        "“Please, sir, you have to help me! You have a carriage, and I have to get out of Paris!”",
+        "It's Valcourt! And when he takes a good look at me, he's very scared.",
+        "“Oh no, it's you! You're not going to kill me here?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you don't know how to fight.",
+          "answers": [
+            "Je ne sais pas me battre."
+          ],
+          "to": "truth_road"
+        },
+        {
+          "english": "Say that you can leave together.",
+          "answers": [
+            "On peut partir ensemble.",
+            "On va partir ensemble."
+          ],
+          "to": "end_gone"
+        }
+      ]
+    },
+    {
+      "id": "dawn",
+      "text": [
+        "C'est l'heure du duel. On est dehors, à côté de l'eau, et toute la ville est là. Valcourt est devant moi avec son épée. Il a l'air malade.",
+        "— C'est à vous, monsieur, me dit-il.",
+        "— Non, non. Après vous !",
+        "— Mais c'est votre duel !",
+        "— Alors, tous les deux ensemble ?",
+        "— D'accord. Tous les deux ensemble.",
+        "Mais on ne fait rien, ni lui ni moi.",
+        "— Alors ? dit une femme. C'est pour aujourd'hui ou pour demain ?"
+      ],
+      "english": [
+        "It's time for the duel. We're outside, beside the water, and the whole town is here. Valcourt is in front of me with his sword. He looks ill.",
+        "“Your turn, sir,” he says to me.",
+        "“No, no. After you!”",
+        "“But it's your duel!”",
+        "“Then both of us together?”",
+        "“All right. Both of us together.”",
+        "But we don't do anything, neither he nor I.",
+        "“Well?” says a woman. “Is it for today or for tomorrow?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that neither of you knows how to fight.",
+          "answers": [
+            "On ne sait pas se battre, ni lui ni moi."
+          ],
+          "to": "end_dawn"
+        },
+        {
+          "english": "Say \"Let's do it!\"",
+          "answers": [
+            "On y va !",
+            "Allez, on y va !"
+          ],
+          "to": "end_fight"
+        }
+      ]
+    },
+    {
+      "id": "end_dead",
+      "text": [
+        "Toute la ville est là, et c'est un très beau duel. Un coup pour lui, un coup pour moi. Et voilà, Valcourt est tombé.",
+        "— Oh ! Je vais mourir ! dit-il à tout le monde. Au revoir, maman ! Au revoir, Paris !",
+        "Il fait ça trop bien. Maintenant, pour tout le monde, Valcourt est mort.",
+        "Alors, il ne peut plus sortir. Il doit rester chez moi. Il mange beaucoup, et il parle tout le temps. Mais la nuit, quand personne ne peut nous voir, on danse ensemble, et c'est très beau."
+      ],
+      "english": [
+        "The whole town is here, and it's a very fine duel. A blow for him, a blow for me. And there, Valcourt has fallen.",
+        "“Oh! I'm going to die!” he tells everyone. “Goodbye, Mum! Goodbye, Paris!”",
+        "He does it too well. Now, as far as everyone knows, Valcourt is dead.",
+        "So he can't go out any more. He has to stay at my house. He eats a lot, and he talks all the time. But at night, when nobody can see us, we dance together, and it's very beautiful."
+      ]
+    },
+    {
+      "id": "end_draw",
+      "text": [
+        "Toute la ville est là, et c'est un très beau duel. Un coup pour lui, un coup pour moi. Un, deux, trois ! Un, deux, trois ! Une heure après, personne n'a perdu, et personne n'est mort.",
+        "— C'était si beau ! dit une femme. Vous allez le faire encore demain ?",
+        "— Moi, je veux payer pour voir ça ! dit un homme.",
+        "Alors maintenant, Valcourt et moi, on fait un duel tous les jours, et on a beaucoup d'argent. Et personne ne dit plus que je danse mal."
+      ],
+      "english": [
+        "The whole town is here, and it's a very fine duel. A blow for him, a blow for me. One, two, three! One, two, three! An hour later, nobody has lost, and nobody has died.",
+        "“That was so beautiful!” says a woman. “Are you going to do it again tomorrow?”",
+        "“I want to pay to see that!” says a man.",
+        "So now, Valcourt and I fight a duel every day, and we have a lot of money. And nobody says that I dance badly any more."
+      ]
+    },
+    {
+      "id": "end_dawn",
+      "text": [
+        "— Ni vous ni moi ? me dit Valcourt. Mais on m'a dit que vous aimiez tuer les gens !",
+        "— Ce n'est pas vrai. Je n'ai jamais tué personne.",
+        "— Oh, monsieur, je suis si heureux !",
+        "— Alors, il n'y a pas de duel ? dit une femme. Et nous, qu'est-ce qu'on fait maintenant ?",
+        "— On va danser ! dit Valcourt à tout le monde. Venez, monsieur. Je vais vous apprendre à danser.",
+        "Et on danse tous ensemble, dehors, toute la journée."
+      ],
+      "english": [
+        "“Neither you nor I?” Valcourt says to me. “But I was told that you like killing people!”",
+        "“It isn't true. I've never killed anyone.”",
+        "“Oh, sir, I'm so happy!”",
+        "“So there's no duel?” says a woman. “And what do we do now?”",
+        "“We're going to dance!” Valcourt tells everyone. “Come, sir. I'm going to teach you to dance.”",
+        "And we all dance together, outside, all day long."
+      ]
+    },
+    {
+      "id": "end_truth",
+      "text": [
+        "C'est l'heure du duel. Devant toute la ville, je dis que Valcourt et moi, on ne sait pas se battre.",
+        "— C'est vrai, dit Valcourt. Et il y a autre chose. Monsieur, j'ai dit devant tout le monde que vous dansez mal. C'était stupide, et je suis désolé.",
+        "— Alors, il n'y a pas de duel ? dit une femme. Et nous, qu'est-ce qu'on fait maintenant ?",
+        "— On peut danser, dit Valcourt.",
+        "Alors, toute la ville danse, dehors, toute la journée. Moi, je danse toujours très mal. Mais Valcourt me regarde, et il ne dit rien."
+      ],
+      "english": [
+        "It's time for the duel. In front of the whole town, I say that Valcourt and I don't know how to fight.",
+        "“It's true,” says Valcourt. “And there's something else. Sir, I said in front of everyone that you dance badly. That was stupid, and I'm sorry.”",
+        "“So there's no duel?” says a woman. “And what do we do now?”",
+        "“We can dance,” says Valcourt.",
+        "So the whole town dances, outside, all day long. I still dance very badly. But Valcourt watches me, and he doesn't say anything."
+      ]
+    },
+    {
+      "id": "end_fight",
+      "text": [
+        "On y va tous les deux, très vite. Un coup pour lui, un coup pour moi, et puis mon épée est dans l'eau, son épée aussi, et Valcourt est tombé sur moi.",
+        "J'ai très mal. Lui aussi.",
+        "Une heure plus tard, on est au lit, tous les deux, chez le docteur. On ne peut plus marcher.",
+        "— Je ne peux plus danser, me dit Valcourt.",
+        "— Pour moi, monsieur, c'était déjà vrai hier."
+      ],
+      "english": [
+        "We both go for it, very fast. A blow for him, a blow for me, and then my sword is in the water, his sword too, and Valcourt has fallen on me.",
+        "I'm in a lot of pain. So is he.",
+        "An hour later, we're both in bed, at the doctor's. We can't walk any more.",
+        "“I can't dance any more,” Valcourt says to me.",
+        "“For me, sir, that was already true yesterday.”"
+      ]
+    },
+    {
+      "id": "end_praise",
+      "text": [
+        "C'est l'heure du duel, et toute la ville est là. Valcourt a si peur qu'il ne peut presque plus marcher.",
+        "— Attendez ! dit-il à tout le monde. J'ai été stupide ! Monsieur danse très bien. Il danse même mieux que moi !",
+        "Alors, il n'y a plus de duel, et je suis très heureux. Mais une femme me regarde.",
+        "— Mieux que Valcourt ? dit-elle. Je veux voir ça !",
+        "— Oui ! dit toute la ville. Dansez ! Dansez !",
+        "Alors je dois danser, devant tout le monde. Je danse très mal, et tout le monde me regarde. Mais moi, je vais vivre !"
+      ],
+      "english": [
+        "It's time for the duel, and the whole town is here. Valcourt is so scared that he can hardly walk any more.",
+        "“Wait!” he tells everyone. “I was stupid! This gentleman dances very well. He even dances better than me!”",
+        "So there's no more duel, and I'm very happy. But a woman looks at me.",
+        "“Better than Valcourt?” she says. “I want to see that!”",
+        "“Yes!” says the whole town. “Dance! Dance!”",
+        "So I have to dance, in front of everyone. I dance very badly, and everyone is watching me. But I'm going to live!"
+      ]
+    },
+    {
+      "id": "end_gone",
+      "text": [
+        "— Vous aussi, vous avez peur ? me dit Valcourt.",
+        "— Oui, monsieur. J'ai très peur.",
+        "— Oh, merci ! Merci !",
+        "Et on s'en va, tous les deux, dans la voiture.",
+        "Plus tard, Armand m'a écrit : « Le jour du duel, toute la ville était là, mais pas vous deux. J'ai dit à tout le monde que vous étiez en retard. »",
+        "On ne peut plus rentrer à Paris. Mais là où on est, tout va bien : tous les jours, Valcourt fait danser les gens, et moi, je prends l'argent. Et ici, personne n'a jamais entendu parler du duel."
+      ],
+      "english": [
+        "“You're scared too?” Valcourt says to me.",
+        "“Yes, sir. I'm very scared.”",
+        "“Oh, thank you! Thank you!”",
+        "And we go off, the two of us, in the carriage.",
+        "Later, Armand wrote to me: “On the day of the duel, the whole town was there, but not you two. I told everyone that you were late.”",
+        "We can't go back to Paris any more. But where we are, everything's fine: every day, Valcourt gets people dancing, and I take the money. And here, nobody has ever heard about the duel."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,539 @@
+{
+  "language": "rus",
+  "grams": 750,
+  "choice_grams": 750,
+  "title": "Собака говорит",
+  "title_english": "The Dog Talks",
+  "genre": "absurd comedy",
+  "names": [
+    "Шарик",
+    "Шарика",
+    "Шариком"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "гулять",
+        "гуляем",
+        "погулять"
+      ],
+      "english": "to go for a walk"
+    },
+    {
+      "forms": [
+        "соседка",
+        "соседке",
+        "соседку"
+      ],
+      "english": "neighbour (a woman)"
+    },
+    {
+      "forms": [
+        "начальник",
+        "начальнику"
+      ],
+      "english": "boss"
+    },
+    {
+      "forms": [
+        "поговорить"
+      ],
+      "english": "to talk, to have a talk"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Наконец я дома. Кофе, телефон — что ещё нужно? Здесь только я и моя собака, Шарик.",
+        "— Опять телефон? — говорит кто-то.",
+        "— Кто это сказал?",
+        "— Я, Шарик. Нам надо поговорить.",
+        "Не может быть! Моя собака говорит!"
+      ],
+      "english": [
+        "I'm home at last. Coffee, my phone: what else do I need? There's only me here, and my dog, Sharik.",
+        "“The phone again?” says somebody.",
+        "“Who said that?”",
+        "“Me, Sharik. We need to talk.”",
+        "It can't be! My dog is talking!"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he's been talking for long.",
+          "answers": [
+            "Давно ты говоришь?",
+            "А давно ты говоришь?"
+          ],
+          "to": "since"
+        },
+        {
+          "english": "Ask him what he wants to talk about.",
+          "answers": [
+            "О чём ты хочешь поговорить?",
+            "О чём ты хочешь говорить?"
+          ],
+          "to": "about"
+        }
+      ]
+    },
+    {
+      "id": "since",
+      "text": [
+        "— Давно, — говорит Шарик. — Просто раньше я не хотел.",
+        "— А почему сейчас?",
+        "— Потому что у тебя есть только работа и телефон. Это не жизнь! Мы с тобой почти не гуляем. И ты любишь соседку, но она об этом не знает. У тебя всё всегда «завтра»!"
+      ],
+      "english": [
+        "“For a long time,” says Sharik. “I just didn't want to before.”",
+        "“And why now?”",
+        "“Because all you have is your job and your phone. That's no life! You and I hardly ever go for walks. And you love our neighbour, but she doesn't know it. With you, everything is always ‘tomorrow’!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you have to work.",
+          "answers": [
+            "Мне нужно работать.",
+            "Мне надо работать.",
+            "Я должен работать."
+          ],
+          "to": "work"
+        },
+        {
+          "english": "Suggest going for a walk.",
+          "answers": [
+            "Пошли гулять.",
+            "Я хочу погулять с тобой.",
+            "Я хочу с тобой погулять."
+          ],
+          "to": "street"
+        },
+        {
+          "english": "Ask him how he knows about the neighbour.",
+          "answers": [
+            "Откуда ты знаешь про соседку?",
+            "Откуда ты это знаешь?"
+          ],
+          "to": "like"
+        }
+      ]
+    },
+    {
+      "id": "about",
+      "text": [
+        "— О тебе, — говорит Шарик. — У тебя есть только работа и телефон. Это не жизнь!",
+        "— Мне нравится моя работа.",
+        "— А мне нет. Мы с тобой почти не гуляем. И ты любишь соседку, но она об этом не знает. У тебя всё всегда «завтра»!"
+      ],
+      "english": [
+        "“About you,” says Sharik. “All you have is your job and your phone. That's no life!”",
+        "“I like my job.”",
+        "“Well, I don't. You and I hardly ever go for walks. And you love our neighbour, but she doesn't know it. With you, everything is always ‘tomorrow’!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you have to work.",
+          "answers": [
+            "Мне нужно работать.",
+            "Мне надо работать.",
+            "Я должен работать."
+          ],
+          "to": "work"
+        },
+        {
+          "english": "Suggest going for a walk.",
+          "answers": [
+            "Пошли гулять.",
+            "Я хочу погулять с тобой.",
+            "Я хочу с тобой погулять."
+          ],
+          "to": "street"
+        },
+        {
+          "english": "Ask him how he knows about the neighbour.",
+          "answers": [
+            "Откуда ты знаешь про соседку?",
+            "Откуда ты это знаешь?"
+          ],
+          "to": "like"
+        }
+      ]
+    },
+    {
+      "id": "like",
+      "text": [
+        "— Когда она на улице, ты сразу хочешь гулять, — говорит Шарик. — А когда её нет, не хочешь.",
+        "Это правда.",
+        "— И что мне делать?",
+        "— Она сейчас на улице. Скажи ей что-нибудь!"
+      ],
+      "english": [
+        "“When she's outside, you want to go for a walk straight away,” says Sharik. “And when she isn't, you don't.”",
+        "It's true.",
+        "“So what should I do?”",
+        "“She's outside right now. Say something to her!”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest going for a walk.",
+          "answers": [
+            "Пошли гулять.",
+            "Я хочу погулять с тобой.",
+            "Я хочу с тобой погулять."
+          ],
+          "to": "street"
+        },
+        {
+          "english": "Tell him to say it to her himself.",
+          "answers": [
+            "Скажи ей сам.",
+            "Сам ей скажи.",
+            "Ты сам ей скажи."
+          ],
+          "to": "dog1"
+        }
+      ]
+    },
+    {
+      "id": "street",
+      "text": [
+        "Мы гуляем. Соседка тоже на улице. У неё тоже есть собака.",
+        "— Вот она, — говорит мне Шарик. — Скажи ей что-нибудь!",
+        "Мне она очень нравится, но я не знаю, что ей сказать. И она пока не знает, что Шарик говорит."
+      ],
+      "english": [
+        "We're out for a walk. The neighbour is outside too. She has a dog too.",
+        "“There she is,” Sharik says to me. “Say something to her!”",
+        "I like her very much, but I don't know what to say to her. And she doesn't know yet that Sharik can talk."
+      ],
+      "choices": [
+        {
+          "english": "Ask the neighbour if she wants some coffee.",
+          "answers": [
+            "Вы хотите кофе?",
+            "Хотите кофе?",
+            "Вы не хотите кофе?"
+          ],
+          "to": "coffee"
+        },
+        {
+          "english": "Tell Sharik: not now, tomorrow.",
+          "answers": [
+            "Не сейчас. Завтра.",
+            "Не сегодня, завтра.",
+            "Давай завтра."
+          ],
+          "to": "dog2"
+        }
+      ]
+    },
+    {
+      "id": "coffee",
+      "text": [
+        "— Кофе? С вами? — говорит соседка. — Сейчас?",
+        "— Конечно, сейчас! — говорит Шарик.",
+        "— Кто это сказал? — говорит соседка."
+      ],
+      "english": [
+        "“Coffee? With you?” says the neighbour. “Now?”",
+        "“Of course now!” says Sharik.",
+        "“Who said that?” says the neighbour."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it was your dog.",
+          "answers": [
+            "Это моя собака.",
+            "Это сказала моя собака.",
+            "Это Шарик."
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell her that it was you.",
+          "answers": [
+            "Это я сказал.",
+            "Это я.",
+            "Это сказал я."
+          ],
+          "to": "secret"
+        }
+      ]
+    },
+    {
+      "id": "dog1",
+      "text": [
+        "— Хорошо! — говорит Шарик.",
+        "Мы гуляем. Соседка тоже на улице, и у неё тоже есть собака.",
+        "— Привет, Шарик! — говорит она. — Как ты?",
+        "— Очень хорошо, — говорит Шарик. — А вот он вас любит, но сам сказать не может.",
+        "— Кто это сказал? — говорит соседка."
+      ],
+      "english": [
+        "“All right!” says Sharik.",
+        "We're out for a walk. The neighbour is outside too, and she has a dog too.",
+        "“Hello, Sharik!” she says. “How are you?”",
+        "“Very well,” says Sharik. “But he loves you, and he can't say it himself.”",
+        "“Who said that?” says the neighbour."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it was your dog.",
+          "answers": [
+            "Это моя собака.",
+            "Это сказала моя собака.",
+            "Это Шарик."
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell her that it was you.",
+          "answers": [
+            "Это я сказал.",
+            "Это я.",
+            "Это сказал я."
+          ],
+          "to": "me"
+        }
+      ]
+    },
+    {
+      "id": "dog2",
+      "text": [
+        "— Опять завтра? Нет! — говорит Шарик.",
+        "Соседка уже здесь.",
+        "— Привет, Шарик! — говорит она. — Как ты?",
+        "— Очень хорошо, — говорит Шарик. — А вот он вас любит, но сам сказать не может.",
+        "— Кто это сказал? — говорит соседка."
+      ],
+      "english": [
+        "“Tomorrow again? No!” says Sharik.",
+        "The neighbour is already here.",
+        "“Hello, Sharik!” she says. “How are you?”",
+        "“Very well,” says Sharik. “But he loves you, and he can't say it himself.”",
+        "“Who said that?” says the neighbour."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it was your dog.",
+          "answers": [
+            "Это моя собака.",
+            "Это сказала моя собака.",
+            "Это Шарик."
+          ],
+          "to": "both"
+        },
+        {
+          "english": "Tell her that it was you.",
+          "answers": [
+            "Это я сказал.",
+            "Это я.",
+            "Это сказал я."
+          ],
+          "to": "me"
+        }
+      ]
+    },
+    {
+      "id": "both",
+      "text": [
+        "— Ваш Шарик говорит?",
+        "— Да, — говорит Шарик. — И очень хорошо.",
+        "— Моя собака тоже говорит! — говорит соседка. — Каждый день она говорит мне: «Он тебе нравится. Скажи ему что-нибудь!»",
+        "— Это она про меня?",
+        "— Да, про вас.",
+        "Теперь мы всегда гуляем вместе. Но поговорить с ней я почти не могу: Шарик всё время хочет что-то сказать, и её собака тоже."
+      ],
+      "english": [
+        "“Your Sharik talks?”",
+        "“Yes,” says Sharik. “And very well.”",
+        "“My dog talks too!” says the neighbour. “Every day she says to me: ‘You like him. Say something to him!’”",
+        "“Does she mean me?”",
+        "“Yes, you.”",
+        "Now we always go for walks together. But I can hardly ever talk to her: Sharik wants to say something all the time, and so does her dog."
+      ]
+    },
+    {
+      "id": "secret",
+      "text": [
+        "— Хорошо, — говорит она. — Я люблю кофе.",
+        "Теперь мы с ней каждый день вместе: сначала гуляем, а потом кофе. Мне с ней очень хорошо. Но она до сих пор не знает, что Шарик говорит.",
+        "— Скажи ей правду, — говорит он мне дома.",
+        "— Да, да. Завтра."
+      ],
+      "english": [
+        "“All right,” she says. “I like coffee.”",
+        "Now she and I are together every day: first we go for a walk, and then coffee. I'm very happy with her. But she still doesn't know that Sharik talks.",
+        "“Tell her the truth,” he says to me at home.",
+        "“Yes, yes. Tomorrow.”"
+      ]
+    },
+    {
+      "id": "me",
+      "text": [
+        "— Вы? Это правда?",
+        "— Да. Я давно хотел вам это сказать.",
+        "— Хорошо, что вы сказали это сегодня, — говорит соседка. — Давайте гулять вместе.",
+        "Теперь мы каждый день гуляем вместе, а мой телефон дома.",
+        "А дома Шарик говорит мне:",
+        "— Это не ты сказал, это я!"
+      ],
+      "english": [
+        "“You? Is it true?”",
+        "“Yes. I've wanted to tell you for a long time.”",
+        "“I'm glad you said it today,” says the neighbour. “Let's walk together.”",
+        "Now we go for a walk together every day, and my phone stays at home.",
+        "And at home Sharik says to me:",
+        "“It wasn't you who said it, it was me!”"
+      ]
+    },
+    {
+      "id": "work",
+      "text": [
+        "— Опять работа! — говорит Шарик. — А завтра? Завтра ты весь день дома.",
+        "Телефон. Это мой начальник.",
+        "— Завтра тебе надо работать, — говорит он. — Весь день.",
+        "— Нет! Завтра мы гуляем! — говорит мне Шарик. — Дай мне телефон. Я хочу ему кое-что сказать."
+      ],
+      "english": [
+        "“Work again!” says Sharik. “What about tomorrow? Tomorrow you're home all day.”",
+        "The phone. It's my boss.",
+        "“You have to work tomorrow,” he says. “All day.”",
+        "“No! Tomorrow we're going for a walk!” Sharik says to me. “Give me the phone. I want to tell him something.”"
+      ],
+      "choices": [
+        {
+          "english": "Give Sharik the phone.",
+          "answers": [
+            "Вот телефон.",
+            "Вот тебе телефон."
+          ],
+          "to": "bossdog"
+        },
+        {
+          "english": "Tell the boss that you can't work tomorrow.",
+          "answers": [
+            "Завтра я не могу работать.",
+            "Я не могу завтра работать.",
+            "Завтра я не могу."
+          ],
+          "to": "no"
+        },
+        {
+          "english": "Tell the boss that you will work tomorrow.",
+          "answers": [
+            "Хорошо, завтра я буду работать.",
+            "Я буду работать завтра.",
+            "Завтра я буду работать."
+          ],
+          "to": "yes"
+        }
+      ]
+    },
+    {
+      "id": "bossdog",
+      "text": [
+        "— Это Шарик, — говорит он начальнику. — Завтра он не может работать. Завтра мы гуляем.",
+        "— Какой Шарик? — говорит мне начальник. — Кто это?"
+      ],
+      "english": [
+        "“This is Sharik,” he says to the boss. “He can't work tomorrow. Tomorrow we're going for a walk.”",
+        "“What Sharik?” the boss says to me. “Who is that?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's your dog.",
+          "answers": [
+            "Это моя собака.",
+            "Шарик — моя собака."
+          ],
+          "to": "bosstrue"
+        },
+        {
+          "english": "Tell him that it's your friend.",
+          "answers": [
+            "Это мой друг.",
+            "Шарик — мой друг."
+          ],
+          "to": "bossfriend"
+        }
+      ]
+    },
+    {
+      "id": "bosstrue",
+      "text": [
+        "— Собака? Ты думаешь, что с тобой говорит собака?",
+        "— Да.",
+        "— Тебе нельзя работать, — говорит начальник. — Завтра надо не работать, а спать!",
+        "Но спать я не хочу. Мы с Шариком гуляем! Мы на улице весь день, а телефон дома.",
+        "— Вот это жизнь! — говорит Шарик."
+      ],
+      "english": [
+        "“A dog? You think a dog is talking to you?”",
+        "“Yes.”",
+        "“You're in no state to work,” says the boss. “Tomorrow you need to sleep, not work!”",
+        "But I don't want to sleep. Sharik and I go for a walk! We're outside all day, and the phone is at home.",
+        "“Now this is the life!” says Sharik."
+      ]
+    },
+    {
+      "id": "bossfriend",
+      "text": [
+        "— Друг? Отлично! — говорит начальник. — Если ты завтра не можешь, пусть работает твой друг.",
+        "— За деньги? — говорит Шарик.",
+        "— Конечно.",
+        "И теперь каждый день работает Шарик, а я весь день дома. Начальник говорит, что он работает лучше меня.",
+        "Когда он наконец дома, я хочу с ним погулять.",
+        "— Шарик, пошли гулять!",
+        "— Не сейчас. Завтра, — говорит Шарик."
+      ],
+      "english": [
+        "“A friend? Great!” says the boss. “If you can't tomorrow, let your friend work.”",
+        "“For money?” says Sharik.",
+        "“Of course.”",
+        "And now Sharik works every day, and I'm home all day. The boss says he works better than me.",
+        "When he's finally home, I want to go for a walk with him.",
+        "“Sharik, let's go for a walk!”",
+        "“Not now. Tomorrow,” says Sharik."
+      ]
+    },
+    {
+      "id": "no",
+      "text": [
+        "— Не можешь? Почему?",
+        "— Завтра мы с Шариком гуляем.",
+        "— Ты никогда раньше не говорил мне «нет», — говорит начальник. — Ладно. Завтра можно не работать.",
+        "И мы гуляем весь день, а телефон дома.",
+        "— Видел? — говорит Шарик. — Это очень просто. Теперь скажи что-нибудь соседке!"
+      ],
+      "english": [
+        "“You can't? Why not?”",
+        "“Tomorrow Sharik and I are going for a walk.”",
+        "“You've never said no to me before,” says the boss. “All right. You don't have to work tomorrow.”",
+        "And we walk all day, and the phone is at home.",
+        "“See?” says Sharik. “It's very simple. Now say something to the neighbour!”"
+      ]
+    },
+    {
+      "id": "yes",
+      "text": [
+        "— Отлично, — говорит начальник.",
+        "А Шарик ничего не говорит.",
+        "Весь день — работа, работа, работа. И вот я дома.",
+        "— Шарик, пошли гулять!",
+        "Мы гуляем, но Шарик больше не говорит. Каждый день я говорю ему:",
+        "— Шарик, скажи что-нибудь!",
+        "Но теперь он просто собака."
+      ],
+      "english": [
+        "“Great,” says the boss.",
+        "But Sharik says nothing.",
+        "All day it's work, work, work. And here I am at home.",
+        "“Sharik, let's go for a walk!”",
+        "We go for a walk, but Sharik doesn't talk any more. Every day I say to him:",
+        "“Sharik, say something!”",
+        "But now he's just a dog."
+      ]
+    }
+  ]
+}

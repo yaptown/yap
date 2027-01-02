@@ -1,0 +1,506 @@
+{
+  "language": "fra",
+  "grams": 4000,
+  "choice_grams": 2000,
+  "title": "La nouvelle élève",
+  "title_english": "The New Pupil",
+  "genre": "historical",
+  "names": [
+    "Sarah",
+    "Simone",
+    "Vasseur",
+    "Suisse",
+    "Paris",
+    "1943",
+    "1945"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "élève",
+        "élèves"
+      ],
+      "english": "pupil"
+    },
+    {
+      "forms": [
+        "inspecteur"
+      ],
+      "english": "(school) inspector"
+    },
+    {
+      "forms": [
+        "juive",
+        "juifs"
+      ],
+      "english": "Jewish"
+    },
+    {
+      "forms": [
+        "papiers"
+      ],
+      "english": "(identity) papers"
+    },
+    {
+      "forms": [
+        "feuille",
+        "feuilles"
+      ],
+      "english": "sheet of paper"
+    },
+    {
+      "forms": [
+        "institutrice"
+      ],
+      "english": "(primary-school) teacher"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "En 1943, c'est la guerre, et la police cherche les enfants juifs.",
+        "Je suis institutrice, tout près de la Suisse. Depuis un mois, j'ai une nouvelle élève, et elle vit chez moi. J'ai dit à tout le monde : « Elle s'appelle Simone. C'est la fille de ma sœur. »",
+        "Ce n'est pas vrai. Je n'ai qu'un frère. Elle s'appelle Sarah, et elle est juive. Personne ne sait où sont ses parents.",
+        "Ce matin, un homme entre dans la salle, devant tous les enfants. C'est l'inspecteur, monsieur Vasseur. Il n'est pas de la police : il vient voir si je fais bien mon travail.",
+        "— Bonjour, madame. La police veut savoir s'il y a de nouveaux élèves ici, et je dois lui répondre ce soir. Vous avez une nouvelle élève, n'est-ce pas ?"
+      ],
+      "english": [
+        "In 1943 there's a war on, and the police are looking for Jewish children.",
+        "I'm a teacher, very close to Switzerland. For a month I've had a new pupil, and she lives with me. I've told everyone, “Her name is Simone. She's my sister's daughter.”",
+        "It isn't true. I only have a brother. Her name is Sarah, and she's Jewish. Nobody knows where her parents are.",
+        "This morning a man comes into the room, in front of all the children. It's the school inspector, Monsieur Vasseur. He isn't from the police: he comes to see if I do my job well.",
+        "“Good morning, madame. The police want to know if there are any new pupils here, and I have to answer them tonight. You have a new pupil, don't you?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, she's your sister's daughter.",
+          "answers": [
+            "Oui, c'est la fille de ma sœur.",
+            "C'est la fille de ma sœur."
+          ],
+          "to": "questions"
+        },
+        {
+          "english": "Say no, not here.",
+          "answers": [
+            "Non, pas ici.",
+            "Pas ici, non."
+          ],
+          "to": "deny"
+        }
+      ]
+    },
+    {
+      "id": "deny",
+      "text": [
+        "Mais un petit garçon n'est pas d'accord.",
+        "— Mais si, madame ! Il y a Simone ! C'est une nouvelle, et elle vit chez vous !",
+        "Il croit qu'il m'aide. Lui non plus, il ne sait pas la vérité.",
+        "— Vous avez menti, madame, dit l'inspecteur. Pourquoi ?"
+      ],
+      "english": [
+        "But a little boy doesn't agree.",
+        "“But there is, miss! There's Simone! She's new, and she lives with you!”",
+        "He thinks he's helping me. He doesn't know the truth either.",
+        "“You lied, madame,” says the inspector. “Why?”"
+      ],
+      "choices": [
+        {
+          "english": "Say sorry, she's your sister's daughter.",
+          "answers": [
+            "Pardon, c'est la fille de ma sœur.",
+            "Pardon, Simone est la fille de ma sœur."
+          ],
+          "to": "questions"
+        },
+        {
+          "english": "Say you want to talk to him without the children.",
+          "answers": [
+            "Je veux vous parler sans les enfants.",
+            "Je veux parler avec vous sans les enfants."
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "text": [
+        "— Alors, c'est à elle que je veux parler, dit l'inspecteur.",
+        "Un enfant lui montre Sarah, et il va la voir.",
+        "— Quel est ton nom ?",
+        "— Simone, monsieur.",
+        "— Et tes parents, où sont-ils ?",
+        "Elle connaît la réponse. Chaque jour, après l'école, je lui demande de la dire : « Mon père est mort à la guerre, et ma mère travaille à Paris. » Mais elle a peur, et elle ne dit rien."
+      ],
+      "english": [
+        "“Then she's the one I want to talk to,” says the inspector.",
+        "A child points Sarah out to him, and he goes over to her.",
+        "“What's your name?”",
+        "“Simone, sir.”",
+        "“And your parents, where are they?”",
+        "She knows the answer. Every day, after school, I ask her to say it: “My father died in the war, and my mother works in Paris.” But she's afraid, and she says nothing."
+      ],
+      "choices": [
+        {
+          "english": "Answer for her: her mother works in Paris.",
+          "answers": [
+            "Sa mère travaille à Paris.",
+            "Sa mère, elle travaille à Paris."
+          ],
+          "to": "answer_me"
+        },
+        {
+          "english": "Tell her that she can answer.",
+          "answers": [
+            "Tu peux répondre, Simone.",
+            "Tu peux lui répondre."
+          ],
+          "to": "answer_her"
+        }
+      ]
+    },
+    {
+      "id": "answer_me",
+      "text": [
+        "— Sa mère travaille à Paris, dis-je, et son père est mort à la guerre.",
+        "— C'est elle qui doit répondre, madame, pas vous.",
+        "Il n'est pas content. Il donne une feuille à chaque enfant.",
+        "— Vous allez écrire votre nom, et quelques mots sur votre père et votre mère.",
+        "Quelques minutes après, je regarde la feuille de Sarah. Elle a écrit : « Je m'appelle Sarah. » Elle a eu peur, et elle a écrit son vrai nom !",
+        "L'inspecteur est encore au fond de la salle, et il commence à prendre les feuilles des enfants. Il fait froid ce matin, et le feu est juste à côté de moi."
+      ],
+      "english": [
+        "“Her mother works in Paris,” I say, “and her father died in the war.”",
+        "“She's the one who has to answer, madame, not you.”",
+        "He isn't pleased. He gives each child a piece of paper.",
+        "“You're going to write your name, and a few words about your father and your mother.”",
+        "A few minutes later, I look at Sarah's paper. She's written: “My name is Sarah.” She got scared, and she wrote her real name!",
+        "The inspector is still at the back of the room, and he's starting to collect the children's papers. It's cold this morning, and the fire is right beside me."
+      ],
+      "choices": [
+        {
+          "english": "Take her paper.",
+          "answers": [
+            "Je prends sa feuille.",
+            "Je vais prendre sa feuille."
+          ],
+          "to": "fire"
+        },
+        {
+          "english": "Tell her that she has to write “Simone”.",
+          "answers": [
+            "Tu dois écrire « Simone ».",
+            "Il faut écrire « Simone »."
+          ],
+          "to": "rewrite"
+        }
+      ]
+    },
+    {
+      "id": "answer_her",
+      "text": [
+        "— Mon père est mort à la guerre, monsieur, dit-elle enfin. Ma mère travaille à Paris. Et elle va venir me chercher.",
+        "La fin, je ne lui ai jamais demandé de la dire. Elle le croit vraiment.",
+        "— Très bien, dit l'inspecteur. Maintenant, je veux voir les enfants écrire.",
+        "Il donne une feuille à chacun. Il faut écrire son nom, et quelques mots sur son père et sa mère.",
+        "Quelques minutes après, je regarde la feuille de Sarah. Elle a écrit : « Je m'appelle Sarah. » Elle a pensé à sa mère, et elle a écrit son vrai nom !",
+        "L'inspecteur est encore au fond de la salle, et il commence à prendre les feuilles des enfants. Il fait froid ce matin, et le feu est juste à côté de moi."
+      ],
+      "english": [
+        "“My father died in the war, sir,” she says at last. “My mother works in Paris. And she's going to come and get me.”",
+        "I never asked her to say the end. She really believes it.",
+        "“Very good,” says the inspector. “Now I want to see the children write.”",
+        "He gives a piece of paper to each of them. They have to write their name, and a few words about their father and mother.",
+        "A few minutes later, I look at Sarah's paper. She's written: “My name is Sarah.” She thought of her mother, and she wrote her real name!",
+        "The inspector is still at the back of the room, and he's starting to collect the children's papers. It's cold this morning, and the fire is right beside me."
+      ],
+      "choices": [
+        {
+          "english": "Take her paper.",
+          "answers": [
+            "Je prends sa feuille.",
+            "Je vais prendre sa feuille."
+          ],
+          "to": "fire"
+        },
+        {
+          "english": "Tell her that she has to write “Simone”.",
+          "answers": [
+            "Tu dois écrire « Simone ».",
+            "Il faut écrire « Simone »."
+          ],
+          "to": "rewrite"
+        }
+      ]
+    },
+    {
+      "id": "fire",
+      "text": [
+        "Je prends la feuille de Sarah et je la jette dans le feu.",
+        "— Qu'est-ce que vous faites, madame ? dit l'inspecteur. Qu'est-ce qu'elle a écrit ?",
+        "Un garçon, à côté de Sarah, a tout lu, lui aussi. Il parle avant moi.",
+        "— Elle a écrit « Simone », monsieur. Mais elle écrit très mal !",
+        "Il est tout petit, et il a menti pour elle.",
+        "— Les enfants, allez jouer dehors, dit l'inspecteur. Je dois parler à votre institutrice.",
+        "Quand nous sommes seuls, il me dit :",
+        "— Avant de venir, j'ai tout lu sur vous. Vous n'avez qu'un frère, madame. Alors, qui est cette petite fille ?"
+      ],
+      "english": [
+        "I take Sarah's paper and throw it in the fire.",
+        "“What are you doing, madame?” says the inspector. “What did she write?”",
+        "A boy next to Sarah has read it all too. He speaks before I do.",
+        "“She wrote ‘Simone’, sir. But she writes really badly!”",
+        "He's very small, and he lied for her.",
+        "“Children, go and play outside,” says the inspector. “I have to talk to your teacher.”",
+        "When we're alone, he says to me:",
+        "“Before I came, I read everything about you. You only have a brother, madame. So who is this little girl?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: her name is Sarah.",
+          "answers": [
+            "Elle s'appelle Sarah.",
+            "La vérité, c'est qu'elle s'appelle Sarah."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Say she's a friend's daughter.",
+          "answers": [
+            "C'est la fille d'un ami.",
+            "La fille d'un ami."
+          ],
+          "to": "friend"
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "Les enfants vont jouer dehors, et je reste seule avec l'inspecteur.",
+        "— Simone est la fille de ma sœur, dis-je. Je n'ai pas dit la vérité parce que j'ai peur de la police.",
+        "— Tout le monde a peur de la police. Mais avant de venir, j'ai tout lu sur vous. Vous n'avez qu'un frère, madame. Alors, qui est cette petite fille ?"
+      ],
+      "english": [
+        "The children go out to play, and I stay alone with the inspector.",
+        "“Simone is my sister's daughter,” I say. “I didn't tell the truth because I'm afraid of the police.”",
+        "“Everyone's afraid of the police. But before I came, I read everything about you. You only have a brother, madame. So who is this little girl?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: her name is Sarah.",
+          "answers": [
+            "Elle s'appelle Sarah.",
+            "La vérité, c'est qu'elle s'appelle Sarah."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Say she's a friend's daughter.",
+          "answers": [
+            "C'est la fille d'un ami.",
+            "La fille d'un ami."
+          ],
+          "to": "friend"
+        }
+      ]
+    },
+    {
+      "id": "rewrite",
+      "text": [
+        "Sarah comprend tout de suite. Elle prend une autre feuille et elle écrit : « Je m'appelle Simone. »",
+        "Mais l'inspecteur est déjà derrière nous, et il prend les deux feuilles.",
+        "— Les enfants, allez jouer dehors, dit-il.",
+        "Quand nous sommes seuls, il me montre les feuilles.",
+        "— Ici, elle s'appelle Sarah, et là, elle s'appelle Simone. Elle est juive, n'est-ce pas ?"
+      ],
+      "english": [
+        "Sarah understands at once. She takes another piece of paper and writes: “My name is Simone.”",
+        "But the inspector is already behind us, and he takes both papers.",
+        "“Children, go and play outside,” he says.",
+        "When we're alone, he shows me the papers.",
+        "“Here her name is Sarah, and there her name is Simone. She's Jewish, isn't she?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, but she's very small.",
+          "answers": [
+            "Oui, mais elle est très petite.",
+            "Oui, mais elle est toute petite."
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Say no, that's not true.",
+          "answers": [
+            "Non, ce n'est pas vrai.",
+            "Non, c'est pas vrai."
+          ],
+          "to": "friend"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "L'inspecteur va à la fenêtre. Dehors, Sarah joue avec les autres.",
+        "— Si je donne son nom à la police, vous savez ce qui va se passer, dit-il.",
+        "— Oui. Elle va disparaître, comme ses parents.",
+        "— J'ai des enfants, madame. Si la police sait que j'ai menti, je vais en prison. Et vous aussi.",
+        "Il a l'air fatigué.",
+        "— Qu'est-ce que vous voulez que je fasse ?"
+      ],
+      "english": [
+        "The inspector goes to the window. Outside, Sarah is playing with the others.",
+        "“If I give her name to the police, you know what's going to happen,” he says.",
+        "“Yes. She's going to disappear, like her parents.”",
+        "“I have children, madame. If the police know that I lied, I go to prison. And so do you.”",
+        "He looks tired.",
+        "“What do you want me to do?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him not to say anything to the police.",
+          "answers": [
+            "Il ne faut rien dire à la police.",
+            "S'il vous plaît, il ne faut rien dire à la police."
+          ],
+          "to": "end_silence"
+        },
+        {
+          "english": "Ask him to wait until tomorrow.",
+          "answers": [
+            "Attendez jusqu'à demain.",
+            "Attendez demain, s'il vous plaît."
+          ],
+          "to": "end_night"
+        }
+      ]
+    },
+    {
+      "id": "friend",
+      "text": [
+        "— Très bien, dit l'inspecteur. Alors, je donne son nom à la police ce soir, et demain matin, ils vont venir voir ses papiers. Si vous dites la vérité, vous n'avez pas besoin d'avoir peur.",
+        "Et il s'en va.",
+        "Mais les papiers de Sarah sont faux. C'est mon frère qui a fait ça, chez lui, et la police va le voir tout de suite.",
+        "Le soir, à la maison, je dis tout à Sarah.",
+        "— Qu'est-ce qu'on va faire ? demande-t-elle."
+      ],
+      "english": [
+        "“Very well,” says the inspector. “Then I'll give her name to the police tonight, and tomorrow morning they'll come and see her papers. If you're telling the truth, you don't need to be afraid.”",
+        "And he leaves.",
+        "But Sarah's papers are false. My brother made them at home, and the police will see it at once.",
+        "In the evening, at home, I tell Sarah everything.",
+        "“What are we going to do?” she asks."
+      ],
+      "choices": [
+        {
+          "english": "Say you're going to leave tonight.",
+          "answers": [
+            "On va partir ce soir.",
+            "Nous allons partir ce soir."
+          ],
+          "to": "end_river"
+        },
+        {
+          "english": "Say you're going to stay here.",
+          "answers": [
+            "On va rester ici.",
+            "Nous allons rester ici."
+          ],
+          "to": "end_stay"
+        }
+      ]
+    },
+    {
+      "id": "end_silence",
+      "text": [
+        "— Il ne faut rien dire à la police, dis-je. C'est tout ce que je vous demande.",
+        "Il écrit quelques mots, et il me les montre : « Pas de nouveaux élèves ici. »",
+        "— Un autre inspecteur va peut-être venir un jour, dit-il. Elle ne doit jamais oublier son nouveau nom.",
+        "Mais personne d'autre n'est venu, et Sarah a vécu chez moi jusqu'à la fin de la guerre.",
+        "Un jour, en 1945, une femme entre dans la salle.",
+        "— Excusez-moi, madame. Je cherche une petite fille. Elle s'appelle...",
+        "— Maman ! dit Sarah."
+      ],
+      "english": [
+        "“Don't say anything to the police,” I say. “That's all I'm asking you.”",
+        "He writes a few words, and shows them to me: “No new pupils here.”",
+        "“Another inspector may come one day,” he says. “She must never forget her new name.”",
+        "But nobody else came, and Sarah lived with me until the end of the war.",
+        "One day in 1945, a woman comes into the room.",
+        "“Excuse me, madame. I'm looking for a little girl. Her name is...”",
+        "“Mum!” says Sarah."
+      ]
+    },
+    {
+      "id": "end_night",
+      "text": [
+        "— Attendez jusqu'à demain, dis-je. Je ne vous en demande pas plus.",
+        "— D'accord, dit-il. Ce soir, je ne dis rien. Mais demain matin, je donne son nom.",
+        "Il me faut trois heures, de nuit et à pied, pour aller chez un ami avec Sarah. Il vit seul, loin de tout, et ici, personne ne le connaît.",
+        "Le jour d'après, la police est à l'école.",
+        "— Où est cette petite fille juive ?",
+        "— Elle est partie cette nuit, dis-je. Elle a eu peur de vous.",
+        "La police cherche partout, mais ne trouve rien. Et moi, je ne suis plus institutrice.",
+        "Mais j'ai encore une élève. Le dimanche, je vais voir Sarah avec des livres. Elle est déjà devant la porte.",
+        "— Bonjour, madame ! dit-elle. On commence par quoi ?"
+      ],
+      "english": [
+        "“Wait until tomorrow,” I say. “I'm not asking you for more.”",
+        "“All right,” he says. “Tonight I won't say anything. But tomorrow morning I'm giving them her name.”",
+        "It takes me three hours, at night and on foot, to get to a friend's place with Sarah. He lives alone, far from everything, and nobody here knows him.",
+        "The next day, the police are at the school.",
+        "“Where is this little Jewish girl?”",
+        "“She left in the night,” I say. “She was afraid of you.”",
+        "The police search everywhere, but don't find anything. And I'm not a teacher any more.",
+        "But I still have one pupil. On Sundays, I go to see Sarah with some books. She's already at the door.",
+        "“Hello, miss!” she says. “What do we start with?”"
+      ]
+    },
+    {
+      "id": "end_river",
+      "text": [
+        "On part avec du pain, et rien d'autre. Je laisse ma maison et l'école.",
+        "Il fait très froid. Sarah a peur, mais elle ne s'arrête jamais.",
+        "Trois heures plus tard, nous sommes devant la rivière. De l'autre côté, c'est la Suisse. La police est sur le pont, alors il faut traverser à pied. Je prends la main de Sarah, et on entre dans l'eau. J'ai peur de tomber, mais on arrive de l'autre côté.",
+        "— Ça y est, dis-je enfin. La police ne peut pas venir nous chercher ici.",
+        "— Alors, comment je m'appelle, ici ? demande Sarah.",
+        "— Comme tu veux.",
+        "— Alors, je m'appelle Sarah."
+      ],
+      "english": [
+        "We leave with some bread, and nothing else. I leave my house and the school behind.",
+        "It's very cold. Sarah's afraid, but she never stops.",
+        "Three hours later, we're at the river. On the other side is Switzerland. The police are on the bridge, so we have to wade across. I take Sarah's hand, and we go into the water. I'm afraid of falling, but we get to the other side.",
+        "“We've done it,” I say at last. “The police can't come and get us here.”",
+        "“So what's my name here?” asks Sarah.",
+        "“Whatever you want.”",
+        "“Then my name is Sarah.”"
+      ]
+    },
+    {
+      "id": "end_stay",
+      "text": [
+        "Il fait noir dehors, il fait froid, et j'ai peur de partir. On reste. Le jour d'après, je vais à l'école avec Sarah, comme tous les jours.",
+        "Quand la voiture de la police arrive, la mère d'un petit garçon est encore devant la porte. Elle regarde la voiture, elle regarde Sarah, et elle comprend. Elle prend Sarah par la main, et elle s'en va avec les deux enfants.",
+        "La police ne trouve que les papiers de Sarah.",
+        "— Ce sont des faux, madame. Où est cette enfant ?",
+        "Je ne dis rien. Alors, je vais en prison.",
+        "Un mois plus tard, la mère du petit garçon vient me voir en prison.",
+        "— Elle est chez nous, dit-elle. Elle va bien."
+      ],
+      "english": [
+        "It's dark outside, it's cold, and I'm afraid to leave. We stay. The next day, I go to school with Sarah, like every day.",
+        "When the police car arrives, a little boy's mother is still at the door. She looks at the car, she looks at Sarah, and she understands. She takes Sarah by the hand, and she leaves with the two children.",
+        "The police only find Sarah's papers.",
+        "“These are fakes, madame. Where is this child?”",
+        "I say nothing. So I go to prison.",
+        "A month later, the little boy's mother comes to see me in prison.",
+        "“She's at our house,” she says. “She's fine.”"
+      ]
+    }
+  ]
+}

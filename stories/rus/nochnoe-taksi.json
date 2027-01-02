@@ -1,0 +1,435 @@
+{
+  "language": "rus",
+  "grams": 2000,
+  "choice_grams": 1000,
+  "title": "Дальше, пожалуйста",
+  "title_english": "Keep Driving, Please",
+  "genre": "noir",
+  "names": [
+    "Эдуард",
+    "Эдуарда",
+    "Эдуардом"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "едем",
+        "еду",
+        "ехать"
+      ],
+      "english": "we're going (by car)"
+    },
+    {
+      "forms": [
+        "полиция",
+        "полицию",
+        "полиции"
+      ],
+      "english": "police"
+    },
+    {
+      "forms": [
+        "сбил",
+        "сбила"
+      ],
+      "english": "hit (with a car)"
+    },
+    {
+      "forms": [
+        "аэропорт"
+      ],
+      "english": "airport"
+    },
+    {
+      "forms": [
+        "отвезти"
+      ],
+      "english": "to take (by car)"
+    },
+    {
+      "forms": [
+        "пожилая"
+      ],
+      "english": "elderly"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Ночью я работаю в такси. Сегодня дождь, и на улице почти никого нет. А мне нужно много денег.",
+        "Наконец кому-то нужно такси. Это мужчина в пальто, его зовут Эдуард. Он говорит, куда ехать, и мы едем.",
+        "— Вот ваш дом, — говорю я.",
+        "— Нет, — говорит он. — Дальше, пожалуйста. Я ещё не могу туда идти.",
+        "— А куда ехать?",
+        "— Куда хотите. Деньги у меня есть."
+      ],
+      "english": [
+        "At night I drive a taxi. Today it's raining, and there's almost nobody in the street. And I need a lot of money.",
+        "At last somebody needs a taxi. It's a man in a coat, and his name is Eduard. He tells me where to go, and we drive.",
+        "“Here's your building,” I say.",
+        "“No,” he says. “Keep going, please. I can't go in there yet.”",
+        "“So where should I go?”",
+        "“Wherever you like. I have money.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he doesn't want to go in there.",
+          "answers": [
+            "Почему вы не хотите туда?",
+            "А почему вы не хотите туда идти?",
+            "Почему вы не хотите туда идти?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Say that you aren't going any further.",
+          "answers": [
+            "Дальше я не еду.",
+            "Я не еду дальше.",
+            "Нет, дальше я не еду.",
+            "Я дальше не еду."
+          ],
+          "to": "stop"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "— Там живёт мой сын, — говорит Эдуард. — А я работаю в полиции.",
+        "— Ну и что?",
+        "— Вчера ночью мой сын сбил человека. Этот человек умер, а сын просто уехал. Сегодня он сам мне всё рассказал. А полиция ещё не знает, кто это сделал.",
+        "— И что теперь?",
+        "— Я должен отвезти сына в полицию. Но это же мой сын! Я не знаю, что делать."
+      ],
+      "english": [
+        "“My son lives there,” says Eduard. “And I work for the police.”",
+        "“So what?”",
+        "“Last night my son hit a man with his car. The man died, and my son just drove off. Today he told me everything himself. And the police don't know yet who did it.”",
+        "“And what now?”",
+        "“I have to take my son to the police. But he's my son! I don't know what to do.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he has to go there, to his son.",
+          "answers": [
+            "Вам надо идти туда.",
+            "Вы должны идти туда.",
+            "Вам нужно идти туда.",
+            "Вам надо пойти туда.",
+            "Идите туда."
+          ],
+          "to": "house"
+        },
+        {
+          "english": "Tell him that he has to tell the police.",
+          "answers": [
+            "Вы должны сказать это полиции.",
+            "Надо сказать это полиции.",
+            "Вы должны всё сказать полиции."
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Say all right, you'll drive on.",
+          "answers": [
+            "Хорошо, едем дальше.",
+            "Ладно, едем дальше.",
+            "Едем дальше.",
+            "Хорошо, я еду дальше."
+          ],
+          "to": "drive"
+        }
+      ]
+    },
+    {
+      "id": "stop",
+      "text": [
+        "— Почему вы не хотите домой? — говорю я. — У вас там проблемы?",
+        "— Это не мой дом, — говорит Эдуард. — Там живёт мой сын. А я работаю в полиции.",
+        "— Ну и что?",
+        "— Вчера ночью мой сын сбил человека. Этот человек умер, а сын просто уехал. Сегодня он сам мне всё рассказал. Полиция ещё не знает, кто это сделал. Я должен отвезти сына в полицию. Но это же мой сын! Я не знаю, что делать."
+      ],
+      "english": [
+        "“Why don't you want to go home?” I say. “Do you have problems there?”",
+        "“It isn't my home,” says Eduard. “My son lives there. And I work for the police.”",
+        "“So what?”",
+        "“Last night my son hit a man with his car. The man died, and my son just drove off. Today he told me everything himself. The police don't know yet who did it. I have to take my son to the police. But he's my son! I don't know what to do.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he has to go there, to his son.",
+          "answers": [
+            "Вам надо идти туда.",
+            "Вы должны идти туда.",
+            "Вам нужно идти туда.",
+            "Вам надо пойти туда.",
+            "Идите туда."
+          ],
+          "to": "house"
+        },
+        {
+          "english": "Tell him that he has to tell the police.",
+          "answers": [
+            "Вы должны сказать это полиции.",
+            "Надо сказать это полиции.",
+            "Вы должны всё сказать полиции."
+          ],
+          "to": "call"
+        },
+        {
+          "english": "Say all right, you'll drive on.",
+          "answers": [
+            "Хорошо, едем дальше.",
+            "Ладно, едем дальше.",
+            "Едем дальше.",
+            "Хорошо, я еду дальше."
+          ],
+          "to": "drive"
+        }
+      ]
+    },
+    {
+      "id": "drive",
+      "text": [
+        "И я еду дальше. Эдуард долго говорит. Когда его сын был маленький, он хотел работать в полиции, как папа.",
+        "А потом он говорит:",
+        "— А если забрать сына и ехать в аэропорт? Утром он будет уже далеко, и полиции его не найти. И у вас будет много денег. Я взял всё, что у меня есть.",
+        "И вот деньги уже у него в руках. Так много денег я никогда не видел."
+      ],
+      "english": [
+        "And I drive on. Eduard talks for a long time. When his son was small, he wanted to work for the police, like his dad.",
+        "And then he says:",
+        "“What if we pick up my son and go to the airport? By morning he'll be far away, and the police won't find him. And you'll have a lot of money. I've brought everything I have.”",
+        "And now he has the money in his hands. I've never seen so much money."
+      ],
+      "choices": [
+        {
+          "english": "Agree to go to the airport.",
+          "answers": [
+            "Хорошо, едем в аэропорт.",
+            "Ладно, едем в аэропорт.",
+            "Едем в аэропорт.",
+            "Хорошо, я еду в аэропорт."
+          ],
+          "to": "end_airport"
+        },
+        {
+          "english": "Ask him who the man who died was.",
+          "answers": [
+            "А кто умер?",
+            "Кто умер?",
+            "А кто был этот человек?",
+            "Кто был этот человек?"
+          ],
+          "to": "dead"
+        }
+      ]
+    },
+    {
+      "id": "dead",
+      "text": [
+        "— Старик, — тихо говорит Эдуард. — У него была жена. Сегодня я был у неё дома. Она хочет знать, кто это сделал.",
+        "— И что вы ей сказали?",
+        "— Я сказал: «Пока не знаю». А я уже знал.",
+        "Денег у него в руках уже нет. Он просто сидит и ничего не говорит.",
+        "Я еду назад. Мы опять там, где живёт его сын."
+      ],
+      "english": [
+        "“An old man,” Eduard says quietly. “He had a wife. Today I was at her home. She wants to know who did it.”",
+        "“And what did you tell her?”",
+        "“I said, ‘I don't know yet.’ But I already knew.”",
+        "He isn't holding the money any more. He just sits there and doesn't say anything.",
+        "I drive back. We're back at the place where his son lives."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he has to go there, to his son.",
+          "answers": [
+            "Вам надо идти туда.",
+            "Вы должны идти туда.",
+            "Вам нужно идти туда.",
+            "Вам надо пойти туда.",
+            "Идите туда."
+          ],
+          "to": "house"
+        },
+        {
+          "english": "Tell him that he has to tell the police.",
+          "answers": [
+            "Вы должны сказать это полиции.",
+            "Надо сказать это полиции.",
+            "Вы должны всё сказать полиции."
+          ],
+          "to": "call"
+        }
+      ]
+    },
+    {
+      "id": "call",
+      "text": [
+        "У Эдуарда в руках телефон.",
+        "— Я не могу, — говорит он наконец. — Он мой сын. А вы можете это сделать?",
+        "И он даёт мне свой телефон."
+      ],
+      "english": [
+        "Eduard has his phone in his hands.",
+        "“I can't,” he says at last. “He's my son. Could you do it?”",
+        "And he gives me his phone."
+      ],
+      "choices": [
+        {
+          "english": "Agree to do it.",
+          "answers": [
+            "Хорошо, я могу это сделать.",
+            "Да, могу.",
+            "Да, я могу это сделать."
+          ],
+          "to": "end_call"
+        },
+        {
+          "english": "Say no, he has to go there first, to his son.",
+          "answers": [
+            "Нет, сначала вам надо идти туда.",
+            "Нет, сначала вы должны идти туда.",
+            "Нет, сначала идите туда."
+          ],
+          "to": "house"
+        }
+      ]
+    },
+    {
+      "id": "house",
+      "text": [
+        "— Хорошо, — говорит Эдуард. — Подождите меня здесь, пожалуйста.",
+        "Я жду долго. Наконец они в машине: Эдуард и его сын.",
+        "— Папа, я боюсь, — говорит сын. — Что мне делать? Может, уехать?",
+        "Но Эдуард не знает, что ему сказать.",
+        "— А вы что думаете? — говорит он мне. — Куда нам ехать?"
+      ],
+      "english": [
+        "“All right,” says Eduard. “Wait for me here, please.”",
+        "I wait for a long time. At last they're in the car: Eduard and his son.",
+        "“Dad, I'm afraid,” says the son. “What should I do? Maybe go away?”",
+        "But Eduard doesn't know what to say to him.",
+        "“And what do you think?” he says to me. “Where should we go?”"
+      ],
+      "choices": [
+        {
+          "english": "Say to go to the police.",
+          "answers": [
+            "Едем в полицию.",
+            "В полицию.",
+            "Вам надо в полицию.",
+            "Вам надо ехать в полицию."
+          ],
+          "to": "end_police"
+        },
+        {
+          "english": "Say to go to the airport.",
+          "answers": [
+            "Едем в аэропорт.",
+            "В аэропорт.",
+            "Вам надо в аэропорт.",
+            "Вам надо ехать в аэропорт."
+          ],
+          "to": "end_airport"
+        },
+        {
+          "english": "Ask what the son himself wants.",
+          "answers": [
+            "А что хочет ваш сын?",
+            "А чего хочет ваш сын?",
+            "Что хочет ваш сын?",
+            "А ваш сын что хочет?",
+            "А что хочет он сам?"
+          ],
+          "to": "end_son"
+        }
+      ]
+    },
+    {
+      "id": "end_police",
+      "text": [
+        "— Папа, нет! — говорит сын. — Ты же мой отец!",
+        "— Да, — говорит Эдуард. — Поэтому я буду с тобой.",
+        "Теперь его сын в тюрьме, а Эдуард больше не работает в полиции. Иногда он хочет увидеть сына, и тогда мы едем туда вместе.",
+        "Сначала сын не хотел с ним говорить. А вчера Эдуард сказал мне:",
+        "— Сегодня он спросил, как у меня дела!"
+      ],
+      "english": [
+        "“Dad, no!” says the son. “You're my father!”",
+        "“Yes,” says Eduard. “That's why I'll be with you.”",
+        "Now his son is in prison, and Eduard doesn't work for the police any more. Sometimes he wants to see his son, and then we drive there together.",
+        "At first his son didn't want to talk to him. But yesterday Eduard told me:",
+        "“Today he asked how I was doing!”"
+      ]
+    },
+    {
+      "id": "end_airport",
+      "text": [
+        "Мы едем в аэропорт: я, Эдуард и его сын. Никто ничего не говорит.",
+        "— Домой тебе теперь нельзя, — говорит Эдуард. — Никогда. Иди.",
+        "Сын ушёл. Эдуард даёт мне деньги, очень много денег.",
+        "— Вы нас никогда не видели, — говорит он.",
+        "Через несколько дней опять ночь и опять дождь. В такси пожилая женщина.",
+        "— В полицию, пожалуйста, — говорит она. — Мой муж умер: его сбила машина. Я хочу знать, кто это сделал.",
+        "Я знаю кто. Но я ничего ей не говорю."
+      ],
+      "english": [
+        "We drive to the airport: me, Eduard and his son. Nobody says anything.",
+        "“You can't go home now,” says Eduard. “Ever. Go.”",
+        "His son has gone. Eduard gives me money, a lot of money.",
+        "“You never saw us,” he says.",
+        "A few days later it's night again, and it's raining again. There's an elderly woman in my taxi.",
+        "“To the police, please,” she says. “My husband died: a car hit him. I want to know who did it.”",
+        "I know who. But I don't say anything to her."
+      ]
+    },
+    {
+      "id": "end_son",
+      "text": [
+        "— Я хочу спать, — говорит сын, — но не могу. Этот человек умер, и я всё время думаю о нём. У него была семья?",
+        "— У него была жена, — говорит Эдуард. — Сегодня я был у неё дома.",
+        "— Она должна знать правду, — говорит сын. — Едем в полицию!",
+        "И вот мы уже там.",
+        "— Я пойду с тобой, — говорит Эдуард.",
+        "— Нет, папа. Я должен сделать это сам.",
+        "Сын идёт в полицию один, а Эдуард стоит на улице и ждёт. Он хочет дать мне деньги, но я говорю:",
+        "— Не надо. Я могу подождать с вами."
+      ],
+      "english": [
+        "“I want to sleep,” says the son, “but I can't. That man died, and I think about him all the time. Did he have a family?”",
+        "“He had a wife,” says Eduard. “Today I was at her home.”",
+        "“She has to know the truth,” says the son. “Let's go to the police!”",
+        "And now we're there.",
+        "“I'll go with you,” says Eduard.",
+        "“No, Dad. I have to do this myself.”",
+        "The son goes in to the police alone, and Eduard stands in the street and waits. He wants to give me money, but I say:",
+        "“No need. I can wait with you.”"
+      ]
+    },
+    {
+      "id": "end_call",
+      "text": [
+        "Я говорю полиции всё, что знаю. И вот их машина уже здесь.",
+        "Сын стоит на улице, и рядом с ним полиция. И вдруг он увидел отца в такси.",
+        "— Папа! — говорит он. — Это ты им сказал?",
+        "— Да, — говорит Эдуард. — Это я.",
+        "Теперь его сын в полиции, и в такси только мы с Эдуардом.",
+        "— Почему вы так сказали? — говорю я. — Это же я им сказал!",
+        "— Я его отец, — говорит Эдуард. — Это я должен был всё сказать, а не вы."
+      ],
+      "english": [
+        "I tell the police everything I know. And now their car is here.",
+        "The son is standing in the street, with the police next to him. And suddenly he notices his father in the taxi.",
+        "“Dad!” he says. “Was it you who told them?”",
+        "“Yes,” says Eduard. “It was me.”",
+        "Now his son is with the police, and it's only Eduard and me in the taxi.",
+        "“Why did you say that?” I say. “I'm the one who told them!”",
+        "“I'm his father,” says Eduard. “I'm the one who should have told them everything, not you.”"
+      ]
+    }
+  ]
+}

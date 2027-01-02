@@ -1,0 +1,330 @@
+{
+  "language": "fra",
+  "grams": 100,
+  "choice_grams": 100,
+  "title": "C'est pour qui ?",
+  "title_english": "Who Is It For?",
+  "genre": "everyday",
+  "names": [
+    "Nino"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "cadeau"
+      ],
+      "english": "present"
+    },
+    {
+      "forms": [
+        "maman"
+      ],
+      "english": "mom"
+    },
+    {
+      "forms": [
+        "livre"
+      ],
+      "english": "book"
+    },
+    {
+      "forms": [
+        "moi",
+        "toi"
+      ],
+      "english": "me (toi: you)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "J'ai un cadeau pour la maman de Nino. C'est un livre.",
+        "Mais maintenant, Nino est là.",
+        "— Un cadeau ! C'est pour qui ?"
+      ],
+      "english": [
+        "I have a present for Nino's mom. It's a book.",
+        "But now Nino is here.",
+        "“A present! Who is it for?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's for Mom.",
+          "answers": [
+            "C'est pour maman.",
+            "Le cadeau est pour maman."
+          ],
+          "to": "mom"
+        },
+        {
+          "english": "Tell him that it's a book.",
+          "answers": [
+            "C'est un livre.",
+            "Le cadeau est un livre."
+          ],
+          "to": "book"
+        }
+      ]
+    },
+    {
+      "id": "mom",
+      "text": [
+        "— Pour maman ? Pas pour moi ? Et qu'est-ce que c'est ?"
+      ],
+      "english": [
+        "“For Mom? Not for me? And what is it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's a book.",
+          "answers": [
+            "C'est un livre.",
+            "Le cadeau est un livre."
+          ],
+          "to": "forme"
+        },
+        {
+          "english": "Tell him that it's something for Mom.",
+          "answers": [
+            "C'est quelque chose pour maman.",
+            "Quelque chose pour maman."
+          ],
+          "to": "grab"
+        }
+      ]
+    },
+    {
+      "id": "book",
+      "text": [
+        "— Un livre ? Pour qui ? Pour moi ?"
+      ],
+      "english": [
+        "“A book? Who for? For me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's for Mom.",
+          "answers": [
+            "C'est pour maman.",
+            "Le cadeau est pour maman."
+          ],
+          "to": "forme"
+        },
+        {
+          "english": "Tell him that it's for him.",
+          "answers": [
+            "C'est pour toi.",
+            "Le livre est pour toi.",
+            "C'est ça, c'est pour toi."
+          ],
+          "to": "lie"
+        }
+      ]
+    },
+    {
+      "id": "forme",
+      "text": [
+        "— Maman a un livre. Et moi ? Il y a un cadeau pour moi aussi ?"
+      ],
+      "english": [
+        "“Mom has a book. What about me? Is there a present for me too?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you and he have a present for Mom.",
+          "answers": [
+            "On a un cadeau pour maman.",
+            "Toi et moi, on a un cadeau pour maman."
+          ],
+          "to": "from"
+        },
+        {
+          "english": "Tell him: not now.",
+          "answers": [
+            "Pas maintenant.",
+            "Pas maintenant, Nino."
+          ],
+          "to": "whynot"
+        }
+      ]
+    },
+    {
+      "id": "grab",
+      "text": [
+        "— Quelque chose ? Je veux ça ! C'est pour moi !",
+        "Et maintenant, il a le cadeau !"
+      ],
+      "english": [
+        "“Something? I want it! It's for me!”",
+        "And now he has the present!"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's a book.",
+          "answers": [
+            "C'est un livre.",
+            "Le cadeau est un livre."
+          ],
+          "to": "nobook"
+        },
+        {
+          "english": "Tell him that it's for Mom, not for him.",
+          "answers": [
+            "C'est pour maman, pas pour toi.",
+            "C'est pas pour toi, c'est pour maman."
+          ],
+          "to": "whynot"
+        }
+      ]
+    },
+    {
+      "id": "whynot",
+      "text": [
+        "— Mais je veux un cadeau ! Pourquoi c'est pas pour moi ?"
+      ],
+      "english": [
+        "“But I want a present! Why isn't it for me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you and he have a present for Mom.",
+          "answers": [
+            "On a un cadeau pour maman.",
+            "Toi et moi, on a un cadeau pour maman."
+          ],
+          "to": "from"
+        },
+        {
+          "english": "Tell him that you have a book for him too.",
+          "answers": [
+            "J'ai un livre pour toi aussi.",
+            "Il y a un livre pour toi aussi."
+          ],
+          "to": "nobook"
+        }
+      ]
+    },
+    {
+      "id": "from",
+      "text": [
+        "— Nous ? On a un cadeau pour maman ? Maman ! Maman !",
+        "Maintenant, la maman de Nino est là.",
+        "— Je suis là, Nino. Qu'est-ce que tu veux ?"
+      ],
+      "english": [
+        "“Us? We have a present for Mom? Mom! Mom!”",
+        "Now Nino's mom is here.",
+        "“I'm here, Nino. What do you want?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Nino: not now.",
+          "answers": [
+            "Pas maintenant.",
+            "Pas maintenant, Nino."
+          ],
+          "to": "spill"
+        },
+        {
+          "english": "Tell Mom that you have a present for her.",
+          "answers": [
+            "On a un cadeau pour toi.",
+            "J'ai un cadeau pour toi.",
+            "Il y a un cadeau pour toi."
+          ],
+          "to": "given"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "— Pour moi ? J'ai un livre ! J'ai un livre !",
+        "Maintenant, la maman de Nino est là aussi.",
+        "— Un cadeau pour Nino ! Et pour moi ?"
+      ],
+      "english": [
+        "“For me? I have a book! I have a book!”",
+        "Now Nino's mom is here too.",
+        "“A present for Nino! And for me?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell Mom that the book is for her.",
+          "answers": [
+            "Le livre est pour toi.",
+            "C'est un livre pour toi."
+          ],
+          "to": "share"
+        },
+        {
+          "english": "Tell Mom: not now.",
+          "answers": [
+            "Pas maintenant."
+          ],
+          "to": "none"
+        }
+      ]
+    },
+    {
+      "id": "nobook",
+      "text": [
+        "— Un livre ? Je veux pas de livre !",
+        "— Pourquoi pas ?",
+        "— Un livre, c'est pas un cadeau !"
+      ],
+      "english": [
+        "“A book? I don't want a book!”",
+        "“Why not?”",
+        "“A book isn't a present!”"
+      ]
+    },
+    {
+      "id": "spill",
+      "text": [
+        "— Maman, il y a un cadeau ! Mais c'est pas pour maintenant !",
+        "— Un cadeau ? Pour qui ?",
+        "— Pour toi, maman !"
+      ],
+      "english": [
+        "“Mom, there's a present! But it's not for now!”",
+        "“A present? Who for?”",
+        "“For you, Mom!”"
+      ]
+    },
+    {
+      "id": "given",
+      "text": [
+        "— Un cadeau pour moi ? C'est un livre !",
+        "— C'est de nous, maman ! De nous !"
+      ],
+      "english": [
+        "“A present for me? It's a book!”",
+        "“It's from us, Mom! From us!”"
+      ]
+    },
+    {
+      "id": "share",
+      "text": [
+        "— Pour maman ? Et pas pour moi ?",
+        "— C'est pour nous, Nino. C'est un livre pour toi et moi !"
+      ],
+      "english": [
+        "“For Mom? And not for me?”",
+        "“It's for us, Nino. It's a book for you and me!”"
+      ]
+    },
+    {
+      "id": "none",
+      "text": [
+        "Nino a un livre.",
+        "La maman de Nino n'a pas de cadeau."
+      ],
+      "english": [
+        "Nino has a book.",
+        "Nino's mom doesn't have a present."
+      ]
+    }
+  ]
+}

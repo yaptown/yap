@@ -1,0 +1,422 @@
+{
+  "language": "hin",
+  "grams": 2500,
+  "choice_grams": 1500,
+  "title": "मैंने देखा था",
+  "title_english": "I Saw It",
+  "genre": "courtroom",
+  "names": [
+    "गिरधारी",
+    "कुलकर्णी"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "अदालत"
+      ],
+      "english": "court"
+    },
+    {
+      "forms": [
+        "जज"
+      ],
+      "english": "judge"
+    },
+    {
+      "forms": [
+        "बीमा",
+        "बीमे"
+      ],
+      "english": "insurance"
+    },
+    {
+      "forms": [
+        "बुझाने"
+      ],
+      "english": "to put out (a fire)"
+    },
+    {
+      "forms": [
+        "जल"
+      ],
+      "english": "burn (जल गया था: had been burnt)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "एक रात कुलकर्णी साहब की दुकान में आग लग गई। मेरा घर दुकान के सामने है। मैं उस रात घर के बाहर थी, और मैंने सब कुछ देखा।",
+        "पहले कुलकर्णी साहब बाहर आए। वे दुकान का बहुत सारा सामान अपनी गाड़ी में ले गए। उनके जाने के बाद मैंने आग देखी। तब गिरधारी आए। “पुलिस को फ़ोन कीजिए!” उन्होंने मुझसे कहा, और आग बुझाने के लिए अंदर गए।",
+        "लेकिन पुलिस ने मुझसे सिर्फ़ एक सवाल पूछा: “क्या आपने गिरधारी को दुकान में देखा?” मैंने कहा, “हाँ।” यह सच था।",
+        "मैंने उन्हें कुलकर्णी साहब के बारे में नहीं बताया, क्योंकि मेरा और मेरी माँ का घर भी उनका है, और मुझे उनसे डर लगता है। अब सबको लगता है कि यह काम गिरधारी का है, क्योंकि कुलकर्णी साहब ने उसी दिन उन्हें नौकरी से निकाल दिया था। और कुलकर्णी साहब को बीमे के बहुत सारे पैसे मिलने वाले हैं।",
+        "आज मुझे अदालत में बोलना है। किसी और ने कुछ नहीं देखा था। बाहर कुलकर्णी साहब मेरे पास आए। “पुलिस ने मुझे बताया कि आप उस रात बाहर थीं,” उन्होंने कहा। “आज भी वही सवाल होगा: क्या गिरधारी दुकान में थे? आप बस हाँ बोल दीजिए, और कुछ नहीं।”"
+      ],
+      "english": [
+        "One night there was a fire in Mr Kulkarni's shop. My house is opposite the shop. I was outside the house that night, and I saw everything.",
+        "First Mr Kulkarni came out. He took a lot of the shop's goods away in his car. After he left, I saw the fire. Then Girdhari came. “Phone the police!” he said to me, and went in to put out the fire.",
+        "But the police asked me only one question: “Did you see Girdhari in the shop?” I said, “Yes.” That was true.",
+        "I didn't tell them about Mr Kulkarni, because my mother's and my home belongs to him too, and I'm afraid of him. Now everyone thinks that Girdhari did it, because that very day Mr Kulkarni had fired him. And Mr Kulkarni is about to get a lot of insurance money.",
+        "Today I have to speak in court. Nobody else had seen anything. Outside, Mr Kulkarni came up to me. “The police told me that you were outside that night,” he said. “Today it'll be the same question again: was Girdhari in the shop? Just say yes, and nothing else.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him what he was doing in the shop that night.",
+          "answers": [
+            "आप उस रात दुकान में क्या कर रहे थे?",
+            "उस रात आप दुकान में क्या कर रहे थे?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him that you want to tell the whole truth.",
+          "answers": [
+            "मुझे पूरा सच बताना है।",
+            "मुझे सब कुछ बताना है।"
+          ],
+          "to": "threat"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“तो आपने मुझे भी देखा था,” उन्होंने कहा। “ठीक है, सुनिए। दुकान में ग्राहक नहीं आ रहे थे। लेकिन दुकान का बीमा था। इसलिए यह मैंने ही किया, बीमे के पैसे के लिए। आप यह किसी को बता भी दें, तो कोई विश्वास नहीं करेगा।”",
+        "“और गिरधारी?” मैंने पूछा। “उन्होंने तो कुछ नहीं किया!”",
+        "“वे दो-तीन साल के लिए जेल जाएँगे,” उन्होंने कहा। “लेकिन अगर आपने मेरा नाम नहीं लिया, तो मैं आपका घर आपके नाम कर दूँगा।”"
+      ],
+      "english": [
+        "“So you saw me too,” he said. “All right, listen. Customers weren't coming to the shop. But the shop had insurance. So I did it myself, for the insurance money. Even if you tell somebody this, nobody will believe it.”",
+        "“And Girdhari?” I asked. “He didn't do anything!”",
+        "“He'll go to jail for two or three years,” he said. “But if you don't say my name, I'll put your house in your name.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him all right, you want the house.",
+          "answers": [
+            "ठीक है, मुझे घर चाहिए।",
+            "ठीक है, मुझे वह घर चाहिए।"
+          ],
+          "to": "deal"
+        },
+        {
+          "english": "Tell him that you want to tell the whole truth.",
+          "answers": [
+            "मुझे पूरा सच बताना है।",
+            "मुझे सब कुछ बताना है।"
+          ],
+          "to": "threat"
+        }
+      ]
+    },
+    {
+      "id": "threat",
+      "text": [
+        "“पहले अपनी माँ के बारे में सोच लीजिए,” कुलकर्णी साहब ने कहा। “वे बीमार हैं। अगर आपने अदालत में मेरा नाम लिया, तो मैं कल ही आप दोनों को घर से निकाल दूँगा।” और वे अंदर चले गए।",
+        "तब पुलिस वाले गिरधारी को लेकर आए। आग में उनका एक हाथ जल गया था।",
+        "“उस रात आप भी वहाँ थीं,” उन्होंने मुझसे कहा। “आपको पता है कि मैं आग बुझाने गया था। मैंने पुलिस को बताया, लेकिन उन्हें लगता है कि मैं झूठ बोल रहा हूँ। अब सिर्फ़ आप मुझे बचा सकती हैं।”"
+      ],
+      "english": [
+        "“Think about your mother first,” said Mr Kulkarni. “She's ill. If you say my name in court, I'll throw you both out of the house tomorrow.” And he went in.",
+        "Then the policemen brought Girdhari. One of his hands had been burnt in the fire.",
+        "“You were there too that night,” he said to me. “You know that I went to put out the fire. I told the police, but they think I'm lying. Now only you can save me.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to trust you.",
+          "answers": [
+            "मुझ पर भरोसा कीजिए।",
+            "आप मुझ पर भरोसा कीजिए।"
+          ],
+          "to": "promise"
+        },
+        {
+          "english": "Ask him what will happen to your mother.",
+          "answers": [
+            "मेरी माँ का क्या होगा?",
+            "लेकिन मेरी माँ का क्या होगा?"
+          ],
+          "to": "afraid"
+        }
+      ]
+    },
+    {
+      "id": "deal",
+      "text": [
+        "“बहुत अच्छा,” उन्होंने कहा, और हम दोनों अंदर गए।",
+        "गिरधारी पहले से वहाँ थे। आग में उनका एक हाथ जल गया था। वे मुझे ही देख रहे थे।",
+        "वकील साहब ने मुझसे पूछा, “क्या आपने उस रात गिरधारी को दुकान में देखा?”"
+      ],
+      "english": [
+        "“Very good,” he said, and we both went in.",
+        "Girdhari was already there. One of his hands had been burnt in the fire. He was looking straight at me.",
+        "The lawyer asked me, “Did you see Girdhari in the shop that night?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, you saw him.",
+          "answers": [
+            "जी हाँ, मैंने उन्हें देखा।",
+            "हाँ, मैंने देखा था।"
+          ],
+          "to": "yes"
+        },
+        {
+          "english": "Say yes, but the fire was there before him.",
+          "answers": [
+            "हाँ, लेकिन आग पहले से थी।",
+            "हाँ, लेकिन वे आग के बाद आए थे।"
+          ],
+          "to": "before"
+        }
+      ]
+    },
+    {
+      "id": "promise",
+      "text": [
+        "“शुक्रिया,” गिरधारी ने कहा। “मुझे आप पर पूरा भरोसा है।”",
+        "हम अंदर गए। कुलकर्णी साहब पहले से वहाँ थे, और वे मुझे ही देख रहे थे।",
+        "वकील साहब ने मुझसे पूछा, “क्या आपने उस रात गिरधारी को दुकान में देखा?”"
+      ],
+      "english": [
+        "“Thank you,” said Girdhari. “I trust you completely.”",
+        "We went in. Mr Kulkarni was already there, and he was looking straight at me.",
+        "The lawyer asked me, “Did you see Girdhari in the shop that night?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, you saw him.",
+          "answers": [
+            "जी हाँ, मैंने उन्हें देखा।",
+            "हाँ, मैंने देखा था।"
+          ],
+          "to": "yes"
+        },
+        {
+          "english": "Say yes, but the fire was there before him.",
+          "answers": [
+            "हाँ, लेकिन आग पहले से थी।",
+            "हाँ, लेकिन वे आग के बाद आए थे।"
+          ],
+          "to": "before"
+        }
+      ]
+    },
+    {
+      "id": "afraid",
+      "text": [
+        "“माँ बहुत बीमार हैं,” मैंने कहा। “घर में सिर्फ़ मैं ही उनके साथ हूँ। मुझे डर लग रहा है।”",
+        "“डर तो मुझे भी लगा था,” गिरधारी ने कहा। “फिर भी मैं आग बुझाने के लिए अंदर गया। मुझे लगा कि वहाँ कोई हो सकता है।”",
+        "हम अंदर गए। वकील साहब ने मुझसे पूछा, “क्या आपने उस रात गिरधारी को दुकान में देखा?”"
+      ],
+      "english": [
+        "“Mum is very ill,” I said. “At home I'm the only one with her. I'm afraid.”",
+        "“I was afraid too,” said Girdhari. “I still went in to put out the fire. I thought there might be someone there.”",
+        "We went in. The lawyer asked me, “Did you see Girdhari in the shop that night?”"
+      ],
+      "choices": [
+        {
+          "english": "Say yes, you saw him.",
+          "answers": [
+            "जी हाँ, मैंने उन्हें देखा।",
+            "हाँ, मैंने देखा था।"
+          ],
+          "to": "yes"
+        },
+        {
+          "english": "Say yes, but the fire was there before him.",
+          "answers": [
+            "हाँ, लेकिन आग पहले से थी।",
+            "हाँ, लेकिन वे आग के बाद आए थे।"
+          ],
+          "to": "before"
+        }
+      ]
+    },
+    {
+      "id": "yes",
+      "text": [
+        "“बस, मुझे और कुछ नहीं पूछना,” वकील साहब ने कहा। कुलकर्णी साहब बहुत खुश थे।",
+        "लेकिन जज साहब ने कहा, “एक मिनट। मुझे भी कुछ पूछना है। क्या आपने उस रात वहाँ किसी और को भी देखा?”"
+      ],
+      "english": [
+        "“That's all, I have nothing more to ask,” said the lawyer. Mr Kulkarni was very happy.",
+        "But the judge said, “One minute. I have something to ask too. Did you see anyone else there that night?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you saw Mr Kulkarni too.",
+          "answers": [
+            "हाँ, मैंने कुलकर्णी साहब को भी देखा।",
+            "हाँ, कुलकर्णी साहब भी वहाँ थे।"
+          ],
+          "to": "named"
+        },
+        {
+          "english": "Say no, there was nobody else.",
+          "answers": [
+            "नहीं, और कोई नहीं था।",
+            "नहीं, वहाँ कोई और नहीं था।"
+          ],
+          "to": "silent"
+        }
+      ]
+    },
+    {
+      "id": "before",
+      "text": [
+        "“गिरधारी के आने से पहले ही आग लग गई थी?” जज साहब ने पूछा। “तो गिरधारी अंदर क्यों गए?”",
+        "“आग बुझाने के लिए,” मैंने कहा। “उनका हाथ देखिए।”",
+        "जज साहब ने गिरधारी का हाथ देखा। फिर उन्होंने पूछा, “अगर यह गिरधारी ने नहीं किया, तो किसने किया? क्या आपने किसी और को देखा?”"
+      ],
+      "english": [
+        "“The fire had started even before Girdhari came?” asked the judge. “Then why did Girdhari go in?”",
+        "“To put it out,” I said. “Look at his hand.”",
+        "The judge looked at Girdhari's hand. Then he asked, “If Girdhari didn't do this, then who did? Did you see anyone else?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you saw Mr Kulkarni too.",
+          "answers": [
+            "हाँ, मैंने कुलकर्णी साहब को भी देखा।",
+            "हाँ, कुलकर्णी साहब भी वहाँ थे।"
+          ],
+          "to": "named"
+        },
+        {
+          "english": "Say no, you didn't see anyone else.",
+          "answers": [
+            "नहीं, मैंने किसी और को नहीं देखा।",
+            "नहीं, और कोई नहीं था।"
+          ],
+          "to": "end_half"
+        }
+      ]
+    },
+    {
+      "id": "named",
+      "text": [
+        "“यह झूठ है!” कुलकर्णी साहब ने ज़ोर से कहा। “मैं उस रात घर पर था!”",
+        "“आपने पुलिस को यह क्यों नहीं बताया?” वकील साहब ने मुझसे पूछा।",
+        "“क्योंकि मेरा घर कुलकर्णी साहब का है, और मुझे डर था,” मैंने कहा। “लेकिन यह सच है। ये दुकान से बाहर आए, और उसके बाद मैंने आग देखी। और आज इन्होंने मेरे घर की बात की और कहा कि मुझे अदालत में इनका नाम नहीं लेना है।”",
+        "“यह तो सिर्फ़ आपकी बात है,” जज साहब ने मुझसे कहा। “क्या कोई सबूत है? क्या आपने कुछ और देखा?”"
+      ],
+      "english": [
+        "“That's a lie!” said Mr Kulkarni loudly. “I was at home that night!”",
+        "“Why didn't you tell the police this?” the lawyer asked me.",
+        "“Because my house is Mr Kulkarni's, and I was afraid,” I said. “But it's true. He came out of the shop, and after that I saw the fire. And today he talked about my house, and told me not to say his name in court.”",
+        "“That's only your word,” the judge said to me. “Is there any proof? Did you see anything else?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that he took the shop's goods away in his car.",
+          "answers": [
+            "वे दुकान का सामान अपनी गाड़ी में ले गए।",
+            "वे सामान अपनी गाड़ी में ले गए।"
+          ],
+          "to": "end_truth"
+        },
+        {
+          "english": "Say no, you have no proof.",
+          "answers": [
+            "नहीं, मेरे पास कोई सबूत नहीं है।",
+            "मेरे पास सबूत नहीं है।"
+          ],
+          "to": "end_doubt"
+        }
+      ]
+    },
+    {
+      "id": "silent",
+      "text": [
+        "“ठीक है,” जज साहब ने कहा। “तो यह गिरधारी ने ही किया है। उन्हें तीन साल के लिए जेल जाना होगा।”",
+        "“मैं तो आग बुझाने गया था!” गिरधारी ने कहा। “मैं आग के बाद आया था! इन्होंने मुझे देखा था! इनसे फिर से पूछ लीजिए!”",
+        "पुलिस वाले उन्हें बाहर ले जा रहे थे।"
+      ],
+      "english": [
+        "“All right,” said the judge. “Then it was Girdhari who did this. He'll have to go to jail for three years.”",
+        "“But I went to put out the fire!” said Girdhari. “I came after the fire! She saw me! Ask her again!”",
+        "The policemen were taking him out."
+      ],
+      "choices": [
+        {
+          "english": "Tell the judge that you lied.",
+          "answers": [
+            "जज साहब, मैंने झूठ बोला।",
+            "जज साहब, मैंने झूठ बोला था।"
+          ],
+          "to": "end_late"
+        },
+        {
+          "english": "Decide to go home.",
+          "answers": [
+            "मुझे घर जाना है।",
+            "मैं घर जा रही हूँ।"
+          ],
+          "to": "end_silent"
+        }
+      ]
+    },
+    {
+      "id": "end_truth",
+      "text": [
+        "उसी शाम पुलिस कुलकर्णी साहब के घर गई। दुकान का सामान वहीं था। अब कुलकर्णी साहब जेल में हैं, और गिरधारी अपने घर पर।",
+        "मुझे अब कुलकर्णी साहब के घर में नहीं रहना था। गिरधारी ने हमारे लिए एक नया घर ढूँढ दिया। वह छोटा है, लेकिन माँ को बहुत पसंद है।"
+      ],
+      "english": [
+        "That same evening the police went to Mr Kulkarni's home. The shop's goods were right there. Now Mr Kulkarni is in jail, and Girdhari is at home.",
+        "I didn't want to live in Mr Kulkarni's house any more. Girdhari found us a new one. It's small, but Mum likes it a lot."
+      ]
+    },
+    {
+      "id": "end_doubt",
+      "text": [
+        "“मुझे नहीं पता कि यह किसने किया,” जज साहब ने कहा। “और बिना सबूत के मैं कुछ नहीं कर सकता। कुलकर्णी साहब घर जा सकते हैं, और गिरधारी भी।”",
+        "अगले दिन कुलकर्णी साहब ने हमें घर से निकाल दिया।",
+        "वे दुकान का सामान अपनी गाड़ी में ले गए थे, और पुलिस को वह सामान उनके घर में मिल सकता था। लेकिन मैंने अदालत में यह नहीं बताया।"
+      ],
+      "english": [
+        "“I don't know who did this,” said the judge. “And without proof I can't do anything. Mr Kulkarni can go home, and so can Girdhari.”",
+        "The next day Mr Kulkarni threw us out of the house.",
+        "He had taken the shop's goods away in his car, and the police could have found those goods in his home. But I didn't say so in court."
+      ]
+    },
+    {
+      "id": "end_half",
+      "text": [
+        "“ठीक है,” जज साहब ने कहा। “गिरधारी घर जा सकते हैं।”",
+        "कुलकर्णी साहब को बीमे के सारे पैसे मिल गए, और हमारा घर हमारे पास है।",
+        "गिरधारी जब मुझे देखते हैं, तो मुझे धन्यवाद कहते हैं। एक दिन उन्होंने कहा, “किसी को तो पता होगा कि यह किसने किया।” मैंने जवाब नहीं दिया। मैंने उन्हें बचा लिया, लेकिन पूरा सच किसी को नहीं बताया।"
+      ],
+      "english": [
+        "“All right,” said the judge. “Girdhari can go home.”",
+        "Mr Kulkarni got all the insurance money, and we have our house.",
+        "When Girdhari sees me, he thanks me. One day he said, “Somebody must know who did it.” I didn't answer. I saved him, but I didn't tell anyone the whole truth."
+      ]
+    },
+    {
+      "id": "end_late",
+      "text": [
+        "“मैंने वहाँ कुलकर्णी साहब को भी देखा था,” मैंने कहा। “वे दुकान का सामान अपनी गाड़ी में ले गए। गिरधारी तो उसके बाद आए थे, आग बुझाने के लिए।”",
+        "पुलिस को वह सामान कुलकर्णी साहब के घर में मिल गया। वे जेल गए, और गिरधारी घर आ गए।",
+        "मैंने अदालत में झूठ बोला था, इसलिए जज साहब ने मुझे भी दो दिन के लिए जेल भेजा। अब मैं और माँ एक नए घर में हैं। गिरधारी मुझसे बात नहीं करते, और मैं समझ सकती हूँ कि क्यों।"
+      ],
+      "english": [
+        "“I saw Mr Kulkarni there too,” I said. “He took the shop's goods away in his car. Girdhari came after that, to put out the fire.”",
+        "The police found those goods in Mr Kulkarni's home. He went to jail, and Girdhari came home.",
+        "I had lied in court, so the judge sent me to jail too, for two days. Now Mum and I are in a new home. Girdhari doesn't talk to me, and I can understand why."
+      ]
+    },
+    {
+      "id": "end_silent",
+      "text": [
+        "कुलकर्णी साहब को बीमे के पैसे मिल गए, और हमारा घर हमारे पास है। माँ बहुत खुश हैं। मैंने उन्हें सच नहीं बताया।",
+        "गिरधारी जेल में हैं। रात को मुझे नींद नहीं आती, क्योंकि मुझे पता है कि उन्होंने कुछ गलत नहीं किया।"
+      ],
+      "english": [
+        "Mr Kulkarni got the insurance money, and we have our house. Mum is very happy. I haven't told her the truth.",
+        "Girdhari is in jail. At night I can't sleep, because I know that he did nothing wrong."
+      ]
+    }
+  ]
+}

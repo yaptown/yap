@@ -1,0 +1,513 @@
+{
+  "language": "tha",
+  "grams": 1500,
+  "choice_grams": 1000,
+  "title": "นายพรานคนใหม่",
+  "title_english": "The New Hunter",
+  "genre": "historical comedy",
+  "names": [
+    "จั่น",
+    "บางไผ่"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "เสือ"
+      ],
+      "english": "tiger"
+    },
+    {
+      "forms": [
+        "นายพราน"
+      ],
+      "english": "hunter"
+    },
+    {
+      "forms": [
+        "หมู่บ้าน"
+      ],
+      "english": "village"
+    },
+    {
+      "forms": [
+        "ป่า"
+      ],
+      "english": "forest"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "ข้าเป็นคนซ่อมบ้าน ข้าเดินทางหางานมาสามวันแล้ว ไม่มีเงิน ไม่มีอะไรกิน หิวมาก แล้วข้าก็มาถึงหมู่บ้านบางไผ่",
+        "ทุกคนวิ่งออกมาหาข้า “ท่านจั่นมาแล้ว!”",
+        "“ท่านจั่น นายพรานที่เก่งที่สุดในเมือง! พวกเรารอท่านอยู่” หัวหน้าหมู่บ้านบอก “มีเสือตัวใหญ่ออกมาจากป่าทุกคืน มันมาเอาปลาของเราไปกิน พวกเรากลัวมาก”",
+        "แต่ข้าไม่ใช่จั่น ข้าไม่เคยเห็นเสือด้วยซ้ำ ข้าเป็นแค่คนที่หิวข้าว แล้วพวกเขาก็เตรียมข้าวกับปลาไว้เยอะมาก"
+      ],
+      "english": [
+        "I fix houses. I've been travelling for three days, looking for work. I have no money and nothing to eat, and I'm very hungry. Then I come to the village of Bang Phai.",
+        "Everybody runs out to me. “Master Chan is here!”",
+        "“Master Chan, the best hunter in the land! We've been waiting for you,” says the village headman. “A big tiger comes out of the forest every night. It comes and eats our fish. We're very afraid.”",
+        "But I'm not Chan. I've never even seen a tiger. I'm just a hungry man, and they've prepared so much rice and fish."
+      ],
+      "choices": [
+        {
+          "english": "Tell them you're not Chan.",
+          "answers": [
+            "ข้าไม่ใช่จั่น",
+            "ข้าไม่ใช่จั่นหรอก",
+            "ข้าไม่ได้ชื่อจั่น"
+          ],
+          "to": "honest"
+        },
+        {
+          "english": "Ask if you can eat first.",
+          "answers": [
+            "ข้าขอกินก่อนได้ไหม",
+            "ขอกินก่อนได้ไหม",
+            "กินก่อนได้ไหม"
+          ],
+          "to": "eat"
+        }
+      ]
+    },
+    {
+      "id": "honest",
+      "text": [
+        "หัวหน้าหัวเราะ “คนเก่งก็พูดแบบนี้ทุกคน คนเก่งจริงไม่บอกหรอกว่าตัวเองเก่ง”",
+        "ทุกคนเชื่อเขา ไม่มีใครเชื่อข้าเลย",
+        "“กินข้าวก่อนเถอะท่าน” หัวหน้าบอก “แล้วคืนนี้ช่วยจัดการเสือให้พวกเราด้วย”"
+      ],
+      "english": [
+        "The headman laughs. “All great men talk like that. A truly great man never says that he's great.”",
+        "Everyone believes him. Nobody believes me.",
+        "“Please eat first, sir,” says the headman. “And tonight, please take care of the tiger for us.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them again that you really aren't Chan.",
+          "answers": [
+            "ข้าไม่ใช่จั่นจริงๆ",
+            "ข้าพูดจริงๆ ข้าไม่ใช่จั่น"
+          ],
+          "to": "nogun"
+        },
+        {
+          "english": "Tell him all right, you'll eat.",
+          "answers": [
+            "ก็ได้ ข้าจะกิน",
+            "ได้ ข้าจะกินก่อน",
+            "ก็ได้ งั้นข้ากินก่อน"
+          ],
+          "to": "eat"
+        }
+      ]
+    },
+    {
+      "id": "eat",
+      "text": [
+        "ข้ากินข้าว กินปลา แล้วก็กินอีก อร่อยมาก",
+        "หัวหน้ารอจนข้ากินเสร็จ แล้วก็เอาปืนเก่าๆ มาให้ข้า “ท่านไม่ได้เอาปืนมาเหรอ งั้นเอานี่ไปใช้นะ คืนนี้ท่านไปรอเสือที่ต้นไม้ใหญ่ตรงนั้นนะ พวกเราจะปิดประตู อยู่แต่ในบ้าน”",
+        "ข้าไม่เคยยิงปืนเลย"
+      ],
+      "english": [
+        "I eat the rice, I eat the fish, and then I eat some more. It's delicious.",
+        "The headman waits until I've finished, and then he brings me an old gun. “You didn't bring a gun? Then use this one. Tonight, please wait for the tiger at that big tree over there. We'll shut our doors and stay in our houses.”",
+        "I've never fired a gun."
+      ],
+      "choices": [
+        {
+          "english": "Tell him the truth: you're not Chan.",
+          "answers": [
+            "ข้าไม่ใช่จั่น",
+            "จริงๆ แล้ว ข้าไม่ใช่จั่น",
+            "ข้าไม่ได้ชื่อจั่น"
+          ],
+          "to": "known"
+        },
+        {
+          "english": "Ask if they'll all come with you.",
+          "answers": [
+            "ไปกับข้าได้ไหม",
+            "ทุกคนไปกับข้าได้ไหม",
+            "พวกท่านไปกับข้าได้ไหม"
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Tell him you'll wait for the tiger alone.",
+          "answers": [
+            "ข้าจะรอเสือคนเดียว",
+            "ได้ ข้าจะไปคนเดียว",
+            "ข้าไปคนเดียวได้"
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "nogun",
+      "text": [
+        "“ถ้าข้าเป็นนายพราน แล้วปืนของข้าอยู่ไหนล่ะ” ข้าถาม",
+        "ทุกคนมองข้า ข้าไม่มีปืน ไม่มีอะไรเลย คราวนี้พวกเขาก็เชื่อข้า “แล้วเจ้าเป็นใคร” หัวหน้าถาม",
+        "“ข้าเป็นแค่คนซ่อมบ้าน ข้าไม่ได้กินอะไรมาสามวันแล้ว”",
+        "“งั้นก็กินก่อนเถอะ” ผู้หญิงคนหนึ่งเอาข้าวมาให้ข้า “แต่จั่นยังไม่มา แล้วคืนนี้ใครจะช่วยเราล่ะ”",
+        "หมู่บ้านนี้มีคนตั้งเยอะ แต่เสือมีแค่ตัวเดียว"
+      ],
+      "english": [
+        "“If I'm a hunter, then where is my gun?” I ask.",
+        "Everyone looks at me. I have no gun. I have nothing at all. This time they believe me. “Then who are you?” asks the headman.",
+        "“I'm only a man who fixes houses. I haven't eaten anything for three days.”",
+        "“Then eat first.” A woman brings me some rice. “But Chan still hasn't come. Who will help us tonight?”",
+        "There are a lot of people in this village. But there's only one tiger."
+      ],
+      "choices": [
+        {
+          "english": "Tell them you can all fight the tiger together.",
+          "answers": [
+            "เราไปสู้กับเสือด้วยกันสิ",
+            "พวกเราไปสู้กับเสือด้วยกันสิ",
+            "ทุกคนไปสู้กับเสือด้วยกันสิ"
+          ],
+          "to": "night"
+        },
+        {
+          "english": "Tell them that you have to go.",
+          "answers": [
+            "ข้าต้องไปแล้ว",
+            "ข้าไปก่อนนะ",
+            "ข้าไปล่ะ"
+          ],
+          "to": "road"
+        }
+      ]
+    },
+    {
+      "id": "known",
+      "text": [
+        "“ข้ายิงปืนไม่เป็นด้วย” ข้าบอก ทุกคนตกใจมาก “แล้วเจ้าเป็นใคร” หัวหน้าถาม",
+        "“ข้าเป็นแค่คนซ่อมบ้าน ข้าไม่ได้กินอะไรมาสามวัน แล้วข้าก็เห็นข้าวที่พวกท่านเตรียมไว้”",
+        "ไม่มีใครโกรธข้า พวกเขากลัวเสือมากกว่า “จั่นยังไม่มา แล้วคืนนี้ใครจะช่วยเราล่ะ” ผู้หญิงคนหนึ่งถาม แล้วทุกคนก็เงียบ",
+        "หมู่บ้านนี้มีคนตั้งเยอะ แต่เสือมีแค่ตัวเดียว"
+      ],
+      "english": [
+        "“And I can't fire a gun,” I say. Everyone is shocked. “Then who are you?” asks the headman.",
+        "“I'm only a man who fixes houses. I hadn't eaten anything for three days, and then I saw the rice you'd prepared.”",
+        "Nobody is angry with me. They're much too afraid of the tiger for that. “Chan still hasn't come. Then who will help us tonight?” asks a woman, and everybody goes quiet.",
+        "There are a lot of people in this village. But there's only one tiger."
+      ],
+      "choices": [
+        {
+          "english": "Tell them you can all fight the tiger together.",
+          "answers": [
+            "เราไปสู้กับเสือด้วยกันสิ",
+            "พวกเราไปสู้กับเสือด้วยกันสิ",
+            "ทุกคนไปสู้กับเสือด้วยกันสิ"
+          ],
+          "to": "night"
+        },
+        {
+          "english": "Tell them that you have to go.",
+          "answers": [
+            "ข้าต้องไปแล้ว",
+            "ข้าไปก่อนนะ",
+            "ข้าไปล่ะ"
+          ],
+          "to": "road"
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "“ไปกับท่านเหรอ” หัวหน้าตกใจ “พวกเรากลัวเสือ ก็เลยเชิญท่านมา ท่านเป็นนายพราน พวกเราไม่ใช่”",
+        "ทุกคนมองหน้ากัน ไม่มีใครอยากไป",
+        "แต่หมู่บ้านนี้มีคนตั้งเยอะ เสือมีแค่ตัวเดียว"
+      ],
+      "english": [
+        "“Come with you?” The headman is shocked. “We're afraid of the tiger. That's why we asked you to come. You're a hunter. We're not.”",
+        "Everybody looks at each other. Nobody wants to go.",
+        "But there are a lot of people in this village, and there's only one tiger."
+      ],
+      "choices": [
+        {
+          "english": "Tell them that there's only one tiger.",
+          "answers": [
+            "เสือมีแค่ตัวเดียวนะ",
+            "เสือมีตัวเดียวเอง",
+            "มีเสือแค่ตัวเดียวเอง"
+          ],
+          "to": "night_all"
+        },
+        {
+          "english": "Tell them all right, you'll go alone.",
+          "answers": [
+            "ก็ได้ ข้าไปคนเดียว",
+            "งั้นข้าไปคนเดียวก็ได้",
+            "ก็ได้ ข้าจะไปคนเดียว"
+          ],
+          "to": "alone"
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "คืนนั้นข้านั่งรออยู่ที่ต้นไม้ใหญ่คนเดียว ข้ามีปืนที่ข้ายิงไม่เป็น แล้วก็มีปลาตัวหนึ่ง ข้าเก็บไว้กินทีหลัง",
+        "แล้วเสือก็เดินออกมาจากป่า มันตัวใหญ่มาก แต่ขามันเจ็บ มันเดินไม่ค่อยได้",
+        "มันหยุด แล้วก็มองข้า ข้ากลัวจนอยากจะร้องไห้"
+      ],
+      "english": [
+        "That night I sit waiting alone by the big tree. I have a gun that I don't know how to fire, and a fish that I've kept for later.",
+        "Then the tiger comes out of the forest. It's very big, but its leg is hurt. It can hardly walk.",
+        "It stops and looks at me. I'm so afraid that I want to cry."
+      ],
+      "choices": [
+        {
+          "english": "Shoot at it.",
+          "answers": [
+            "ข้าจะยิงมัน",
+            "ข้ายิงเสือ",
+            "ยิงเสือเลย"
+          ],
+          "to": "end_famous"
+        },
+        {
+          "english": "Give it the fish.",
+          "answers": [
+            "ข้าจะเอาปลาให้มัน",
+            "เอาปลาให้เสือกิน",
+            "ข้าให้ปลามัน"
+          ],
+          "to": "end_fish"
+        },
+        {
+          "english": "Run away.",
+          "answers": [
+            "ข้าจะวิ่งหนี",
+            "ข้าวิ่งหนี",
+            "ข้าจะหนีไป"
+          ],
+          "to": "road_run"
+        }
+      ]
+    },
+    {
+      "id": "night",
+      "text": [
+        "“ก็ได้ ไปด้วยกัน” หัวหน้าบอก คืนนั้น ทุกคนออกมารอเสือกับข้า ไม่มีใครยิงปืนเป็น ก็เลยมีคนถือไฟ มีคนถือไม้ หัวหน้าถือปลามาด้วย เพราะถ้าเสือจะกินเขา เขาจะให้มันกินปลาแทน",
+        "แล้วเสือก็เดินออกมาจากป่า มันตัวใหญ่มาก แต่ขามันเจ็บ มันเดินไม่ค่อยได้",
+        "มันเห็นคนเยอะมาก ก็เลยหยุด แต่ทุกคนกลัวจนอยากจะวิ่งหนีแล้ว “ทำยังไงดี!” หัวหน้าถามข้า"
+      ],
+      "english": [
+        "“All right, let's go together,” says the headman. That night everyone comes out to wait for the tiger with me. Nobody knows how to fire a gun, so some people carry fire, and some carry sticks. The headman has brought a fish, because if the tiger wants to eat him, he'll give it the fish instead.",
+        "Then the tiger comes out of the forest. It's very big, but its leg is hurt. It can hardly walk.",
+        "It sees all the people, so it stops. But everyone is so afraid that they want to run. “What do we do?” the headman asks me."
+      ],
+      "choices": [
+        {
+          "english": "Tell everyone not to run away.",
+          "answers": [
+            "ทุกคนอย่าหนีนะ",
+            "อย่าหนีนะทุกคน",
+            "อย่าวิ่งหนีนะ"
+          ],
+          "to": "end_all"
+        },
+        {
+          "english": "Tell him to give the tiger the fish.",
+          "answers": [
+            "เอาปลาให้มัน",
+            "เอาปลาให้เสือกิน",
+            "ให้ปลามันไปเลย"
+          ],
+          "to": "end_fish"
+        }
+      ]
+    },
+    {
+      "id": "night_all",
+      "text": [
+        "“จริงด้วย” หัวหน้าบอก “เรามีคนเยอะกว่ามันมาก งั้นเราไปด้วยกันก็ได้”",
+        "“จริงๆ แล้ว ข้าไม่ใช่จั่น” ข้าบอกหัวหน้า “ข้าก็สงสัยอยู่” เขาตอบ “นายพรานไม่ขอให้เราไปด้วยหรอก”",
+        "คืนนั้น ทุกคนออกมารอเสือกับข้า มีคนถือไฟ มีคนถือไม้ หัวหน้าถือปลามาด้วย เพราะถ้าเสือจะกินเขา เขาจะให้มันกินปลาแทน",
+        "แล้วเสือก็เดินออกมาจากป่า มันตัวใหญ่มาก แต่ขามันเจ็บ มันเดินไม่ค่อยได้",
+        "มันเห็นคนเยอะมาก ก็เลยหยุด แต่ทุกคนกลัวจนอยากจะวิ่งหนีแล้ว “ทำยังไงดี!” หัวหน้าถามข้า"
+      ],
+      "english": [
+        "“That's true,” says the headman. “There are many more of us than of it. All right, let's go together.”",
+        "“The truth is, I'm not Chan,” I tell the headman. “I did wonder,” he answers. “A hunter wouldn't ask us to come along.”",
+        "That night everyone comes out to wait for the tiger with me. Some people carry fire, and some carry sticks. The headman has brought a fish, because if the tiger wants to eat him, he'll give it the fish instead.",
+        "Then the tiger comes out of the forest. It's very big, but its leg is hurt. It can hardly walk.",
+        "It sees all the people, so it stops. But everyone is so afraid that they want to run. “What do we do?” the headman asks me."
+      ],
+      "choices": [
+        {
+          "english": "Tell everyone not to run away.",
+          "answers": [
+            "ทุกคนอย่าหนีนะ",
+            "อย่าหนีนะทุกคน",
+            "อย่าวิ่งหนีนะ"
+          ],
+          "to": "end_all"
+        },
+        {
+          "english": "Tell him to give the tiger the fish.",
+          "answers": [
+            "เอาปลาให้มัน",
+            "เอาปลาให้เสือกิน",
+            "ให้ปลามันไปเลย"
+          ],
+          "to": "end_fish"
+        }
+      ]
+    },
+    {
+      "id": "road",
+      "text": [
+        "ข้าออกจากหมู่บ้านไป คืนนั้น ข้าเจอผู้ชายคนหนึ่งในป่า เขาถือปืนมาด้วย",
+        "“เจ้ามาจากบางไผ่ใช่ไหม” เขาถาม “ข้าชื่อจั่น คนที่นั่นเรียกข้าไปจัดการเสือ”",
+        "จั่นตัวจริง!",
+        "“แต่ตาข้าไม่ค่อยดีแล้ว” เขาบอก “ตอนนี้ข้ามองอะไรแทบไม่เห็นเลย เจ้ามาเป็นตาให้ข้าได้ไหม”"
+      ],
+      "english": [
+        "I leave the village. That night I meet a man in the forest. He's carrying a gun.",
+        "“You've come from Bang Phai, haven't you?” he asks. “My name is Chan. The people there called me to take care of a tiger.”",
+        "The real Chan!",
+        "“But my eyes aren't very good anymore,” he says. “I can hardly see anything now. Could you come and be my eyes?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you'll go with him.",
+          "answers": [
+            "ได้ ข้าจะไปกับท่าน",
+            "ข้าจะไปกับท่าน",
+            "ข้าไปด้วย"
+          ],
+          "to": "end_chan"
+        },
+        {
+          "english": "Tell him you're not going back there.",
+          "answers": [
+            "ข้าไม่กลับไปหรอก",
+            "ข้าจะไม่กลับไปที่นั่น",
+            "ไม่ ข้าไม่กลับไป"
+          ],
+          "to": "end_gone"
+        }
+      ]
+    },
+    {
+      "id": "road_run",
+      "text": [
+        "ข้าวิ่งหนีเข้าไปในป่า ขาเสือเจ็บ มันก็เลยตามข้ามาไม่ได้ แล้วข้าก็เจอผู้ชายคนหนึ่ง เขาถือปืนมาด้วย",
+        "“ระวัง! มีเสือ!” ข้าบอก “ข้ารู้” เขาตอบ “ข้าชื่อจั่น คนที่บางไผ่เรียกข้าไปจัดการมัน”",
+        "จั่นตัวจริง!",
+        "“แต่ตาข้าไม่ค่อยดีแล้ว” เขาบอก “ตอนนี้ข้ามองอะไรแทบไม่เห็นเลย เจ้ามาเป็นตาให้ข้าได้ไหม”"
+      ],
+      "english": [
+        "I run away into the forest. The tiger's leg is hurt, so it can't follow me. Then I meet a man. He's carrying a gun.",
+        "“Look out! There's a tiger!” I say. “I know,” he answers. “My name is Chan. The people of Bang Phai called me to take care of it.”",
+        "The real Chan!",
+        "“But my eyes aren't very good anymore,” he says. “I can hardly see anything now. Could you come and be my eyes?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you'll go with him.",
+          "answers": [
+            "ได้ ข้าจะไปกับท่าน",
+            "ข้าจะไปกับท่าน",
+            "ข้าไปด้วย"
+          ],
+          "to": "end_chan"
+        },
+        {
+          "english": "Tell him you're not going back there.",
+          "answers": [
+            "ข้าไม่กลับไปหรอก",
+            "ข้าจะไม่กลับไปที่นั่น",
+            "ไม่ ข้าไม่กลับไป"
+          ],
+          "to": "end_gone"
+        }
+      ]
+    },
+    {
+      "id": "end_famous",
+      "text": [
+        "ข้ายิง แต่ยิงไปโดนต้นไม้ เสียงปืนทำให้เสือตกใจมาก ข้าก็ตกใจเหมือนกัน เสือหนีเข้าป่าไป แล้วก็ไม่กลับมาอีกเลย",
+        "“ท่านจั่นเก่งที่สุดในโลก!” ทุกคนดีใจมาก พวกเขาให้ข้าวให้เงินข้าเยอะมาก",
+        "ข้ากำลังจะไป แต่มีผู้ชายคนหนึ่งวิ่งมาจากอีกหมู่บ้าน “ท่านจั่น! หมู่บ้านเรามีเสือสามตัว ช่วยเราด้วย!”",
+        "ทุกคนยิ้มให้ข้า ถ้าข้าบอกว่าข้าไม่ใช่จั่น ตอนนี้คงไม่มีใครเชื่อแล้ว"
+      ],
+      "english": [
+        "I fire, but I hit the tree. The sound of the gun gives the tiger a terrible fright. It gives me one too. The tiger runs off into the forest and never comes back.",
+        "“Master Chan is the greatest in the world!” Everyone is overjoyed. They give me a lot of rice and money.",
+        "I'm about to leave when a man comes running from another village. “Master Chan! There are three tigers in our village. Help us!”",
+        "Everyone smiles at me. If I told them now that I'm not Chan, probably nobody would believe me."
+      ]
+    },
+    {
+      "id": "end_fish",
+      "text": [
+        "เสือกินปลาหมดเลย มันมองข้า แล้วก็เดินกลับเข้าป่าไป มันไม่ได้ทำร้ายใคร",
+        "ตอนนั้นข้าก็เข้าใจ ขามันเจ็บ มันหาอาหารเองไม่ได้ มันแค่หิว เหมือนข้า",
+        "ข้าบอกคนในหมู่บ้านว่า “ข้าไม่ใช่นายพราน แต่ข้ารู้ว่ามันหิว เอาปลาไปวางไว้ในป่าทุกวันสิ แล้วมันจะไม่มาที่นี่อีก” พวกเขาก็ทำตาม แล้วเสือก็ไม่เข้ามาในหมู่บ้านอีกเลย",
+        "ข้าอยู่ที่บางไผ่ต่อ ข้าซ่อมบ้านให้พวกเขา แล้วข้าก็เป็นคนเอาปลาไปให้เสือเอง"
+      ],
+      "english": [
+        "The tiger eats the whole fish. It looks at me, and then it walks back into the forest. It doesn't hurt anybody.",
+        "Then I understand. Its leg is hurt, and it can't find its own food. It's just hungry, like me.",
+        "I tell the villagers, “I'm not a hunter, but I know that it's hungry. Leave some fish in the forest every day, and it won't come here again.” They do as I say, and the tiger never comes into the village again.",
+        "I stay in Bang Phai. I fix their houses, and I'm the one who takes the tiger its fish."
+      ]
+    },
+    {
+      "id": "end_all",
+      "text": [
+        "ไม่มีใครหนี ข้าเดินไปหาเสือ แล้วทุกคนก็เดินตามข้ามา เสือมองไฟ มองคน แล้วมันก็กลัว มันรีบหนีเข้าป่าไป แล้วก็ไม่กลับมาอีกเลย",
+        "“มันไปแล้ว!” หัวหน้าหัวเราะ “เรากลัวมันมาตั้งนาน แต่มันก็กลัวเราเหมือนกัน!”",
+        "สองวันหลังจากนั้น จั่นตัวจริงก็มาถึง “เสืออยู่ที่ไหน” เขาถาม",
+        "“ไม่มีแล้ว” หัวหน้าตอบ “แต่ยังมีข้าวอยู่นะ” จั่นกับข้าก็เลยนั่งลงกินข้าวด้วยกัน"
+      ],
+      "english": [
+        "Nobody runs. I walk toward the tiger, and everyone walks along behind me. The tiger looks at the fire and at the people, and it's afraid. It hurries off into the forest, and it never comes back.",
+        "“It's gone!” The headman laughs. “We've been afraid of it for so long, and it's afraid of us too!”",
+        "Two days later, the real Chan arrives. “Where is the tiger?” he asks.",
+        "“It's gone,” answers the headman. “But there's still some rice.” So Chan and I sit down and eat together."
+      ]
+    },
+    {
+      "id": "end_chan",
+      "text": [
+        "ข้ากลับไปที่บางไผ่กับจั่น เราไปรอเสืออยู่ใกล้ๆ ป่า ข้ามอง แล้วก็บอกเขาว่า “มันมาแล้ว อยู่ตรงนั้น”",
+        "จั่นยิงต้นไม้ เสือตกใจ แล้วก็หนีเข้าป่าไป",
+        "“ท่านยิงไม่โดนมันนี่” ข้าบอก",
+        "“ข้าไม่ได้อยากยิงมัน” จั่นตอบ “แค่ทำให้มันกลัวคน มันก็ไม่กลับมาแล้ว”",
+        "“นี่คือจั่นตัวจริง” ข้าบอกคนในหมู่บ้าน “ถ้าไม่มีเจ้าคนนี้ ข้าก็ไม่เห็นเสือหรอก” จั่นบอก ก็เลยไม่มีใครโกรธข้า พวกเขาให้ข้าวเราสองคนกินเยอะมาก ตั้งแต่วันนั้น ข้าก็เดินทางกับจั่น เขามีปืน ข้ามีตา แล้วข้าก็ไม่เคยหิวอีกเลย"
+      ],
+      "english": [
+        "I go back to Bang Phai with Chan. We wait for the tiger near the forest. I watch, and then I tell him, “It's here. It's over there.”",
+        "Chan shoots at a tree. The tiger takes fright and runs off into the forest.",
+        "“You didn't hit it,” I say.",
+        "“I didn't want to shoot it,” Chan answers. “Just make it afraid of people, and it won't come back.”",
+        "“This is the real Chan,” I tell the villagers. “Without this man, I would never have seen the tiger,” says Chan. So nobody is angry with me, and they give the two of us a lot of rice to eat. From that day on, I travel with Chan. He has the gun, I have the eyes, and I'm never hungry again."
+      ]
+    },
+    {
+      "id": "end_gone",
+      "text": [
+        "ข้าเดินต่อไปอีกสองวัน จนถึงอีกหมู่บ้านหนึ่ง ข้าหิวมากอีกแล้ว",
+        "คนที่นั่นวิ่งออกมาหาข้า “ท่านคือครูคนใหม่ใช่ไหม! เชิญกินข้าวก่อน”",
+        "ข้ามองข้าว ข้าวดูอร่อยมาก แต่ข้าก็บอกความจริงทันที “ข้าไม่ใช่ครู แต่ข้าซ่อมบ้านได้ ถ้าข้าทำงานให้ ขอข้าวกินได้ไหม”",
+        "พวกเขาคุยกัน แล้วก็พาข้าไปดูบ้านเก่าๆ ที่ต้องซ่อม ข้าทำงานทั้งวัน คืนนั้นข้าก็ได้กินข้าว อร่อยกว่าทุกวันเลย"
+      ],
+      "english": [
+        "I walk on for two more days, until I come to another village. I'm very hungry again.",
+        "The people there run out to me. “You're the new teacher, aren't you? Please, eat first!”",
+        "I look at the rice. It looks delicious. But I tell the truth at once. “I'm not a teacher. But I can fix houses. If I work for you, can I have some rice?”",
+        "They talk it over, and then they take me to see an old house that needs fixing. I work all day, and that night I get my rice. It tastes better than ever."
+      ]
+    }
+  ]
+}

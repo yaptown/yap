@@ -1,0 +1,465 @@
+{
+  "language": "kor",
+  "grams": 4000,
+  "choice_grams": 2000,
+  "title": "눈 위에 발자국이 있어요",
+  "title_english": "There Are Footprints in the Snow",
+  "genre": "whodunit",
+  "names": [
+    "혜광",
+    "도진",
+    "연수"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "절",
+        "스님"
+      ],
+      "english": "Buddhist temple (스님: monk)"
+    },
+    {
+      "forms": [
+        "금부처님",
+        "부처님"
+      ],
+      "english": "golden Buddha (부처님: Buddha)"
+    },
+    {
+      "forms": [
+        "발자국"
+      ],
+      "english": "footprint"
+    },
+    {
+      "forms": [
+        "눈",
+        "그친"
+      ],
+      "english": "snow (눈이 그친 후: after the snow stopped)"
+    },
+    {
+      "forms": [
+        "편찮으세요"
+      ],
+      "english": "is ill (polite)"
+    },
+    {
+      "forms": [
+        "병원비"
+      ],
+      "english": "hospital bills"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "나는 경찰이에요. 하지만 지금은 휴가 중이에요. 그래서 산 위에 있는 작은 절에 와 있어요. 이 절에는 스님이 두 분 계세요. 혜광 스님은 나이가 많아요. 도진 스님은 아직 학생 같아요.",
+        "아침 일찍 혜광 스님이 나를 불러요. “큰일이에요! 금부처님이 사라졌어요! 어젯밤에는 분명히 있었어요. 눈이 그친 후에도 있었어요.”",
+        "우리는 밖으로 나가요. 눈 위에 발자국이 있어요. 딱 한 사람 발자국이에요. 발자국은 산 밑에서 절까지 있어요. 그런데 절에서 나가는 발자국은 없어요.",
+        "우리는 부엌에 가요. 거기에 모르는 여자가 앉아 있어요. “저는 연수예요. 어젯밤에 산에서 길을 못 찾았어요. 그런데 여기 절이 있었어요. 그래서 그냥 들어왔어요.”",
+        "갑자기 혜광 스님이 바닥에 앉아요. 많이 아파 보여요. 도진 스님이 바로 와서 혜광 스님을 방으로 데리고 가요. 혜광 스님이 나한테 말해요. “제발 부처님을 찾아 주세요.”"
+      ],
+      "english": [
+        "I’m a police officer. But I’m on holiday now, so I’m staying at a small temple up on a mountain. There are two monks at this temple. Hyegwang is old. Dojin still looks like a student.",
+        "Early in the morning Hyegwang calls me. “Something terrible has happened! The golden Buddha has disappeared! It was definitely there last night. It was still there after the snow stopped.”",
+        "We go outside. There are footprints in the snow. They’re the footprints of just one person. They go from the bottom of the mountain to the temple. But there are no footprints going out of the temple.",
+        "We go to the kitchen. A woman I don’t know is sitting there. “I’m Yeonsu. I couldn’t find my way on the mountain last night. But there was a temple here. So I just came in.”",
+        "Suddenly Hyegwang sits down on the floor. He looks very ill. Dojin comes right away and takes Hyegwang to his room. Hyegwang says to me, “Please find the Buddha.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Yeonsu to show you her bag.",
+          "answers": [
+            "가방 좀 보여 주세요.",
+            "가방을 보여 주세요.",
+            "연수 씨 가방을 보여 주세요."
+          ],
+          "to": "bag"
+        },
+        {
+          "english": "Tell Yeonsu that the Buddha is still in the temple.",
+          "answers": [
+            "부처님은 아직 절 안에 있어요.",
+            "금부처님은 아직 절에 있어요.",
+            "부처님은 아직 이 절에 있어요."
+          ],
+          "to": "inside"
+        }
+      ]
+    },
+    {
+      "id": "bag",
+      "text": [
+        "“제가 범인이라고요? 자, 보세요!” 연수 씨가 가방을 열어요.",
+        "부처님은 없어요. 그런데 돈이 있어요. 정말 많은 돈이에요. 산에 오는 사람은 보통 이렇게 많은 돈을 안 들고 와요.",
+        "그리고 이상한 게 하나 더 있어요. 밤에는 열쇠가 없으면 이 절에 못 들어와요. 그런데 연수 씨는 밤에 들어왔어요."
+      ],
+      "english": [
+        "“You’re saying I did it? Here, look!” Yeonsu opens her bag.",
+        "The Buddha isn’t there. But there’s money. A lot of money. People who come to the mountains don’t usually bring this much money with them.",
+        "And there’s one more strange thing. At night nobody can get into this temple without a key. But Yeonsu came in at night."
+      ],
+      "choices": [
+        {
+          "english": "Ask her why she has so much money.",
+          "answers": [
+            "왜 돈이 이렇게 많아요?",
+            "돈이 왜 이렇게 많아요?",
+            "왜 이렇게 돈이 많아요?"
+          ],
+          "to": "money"
+        },
+        {
+          "english": "Ask her if she has a key.",
+          "answers": [
+            "열쇠가 있어요?",
+            "열쇠 있어요?",
+            "이 절 열쇠가 있어요?"
+          ],
+          "to": "door"
+        }
+      ]
+    },
+    {
+      "id": "inside",
+      "text": [
+        "“네? 어떻게 알아요?” 연수 씨가 말해요.",
+        "“절에서 나가는 발자국이 없잖아요. 그러니까 아무도 밖으로 안 나갔어요. 부처님도, 범인도 아직 이 안에 있어요.”",
+        "“저는 아니에요! 보세요!” 연수 씨가 가방을 열어요. 부처님은 없어요. 그런데 돈이 있어요. 정말 많은 돈이에요.",
+        "그리고 이상한 게 하나 더 있어요. 밤에는 열쇠가 없으면 이 절에 못 들어와요. 그런데 연수 씨는 밤에 들어왔어요."
+      ],
+      "english": [
+        "“What? How do you know?” says Yeonsu.",
+        "“There are no footprints going out of the temple. So nobody has left. The Buddha is still in here, and so is the person who took it.”",
+        "“It wasn’t me! Look!” Yeonsu opens her bag. The Buddha isn’t there. But there’s money. A lot of money.",
+        "And there’s one more strange thing. At night nobody can get into this temple without a key. But Yeonsu came in at night."
+      ],
+      "choices": [
+        {
+          "english": "Ask her why she has so much money.",
+          "answers": [
+            "왜 돈이 이렇게 많아요?",
+            "돈이 왜 이렇게 많아요?",
+            "왜 이렇게 돈이 많아요?"
+          ],
+          "to": "money"
+        },
+        {
+          "english": "Ask her if she has a key.",
+          "answers": [
+            "열쇠가 있어요?",
+            "열쇠 있어요?",
+            "이 절 열쇠가 있어요?"
+          ],
+          "to": "door"
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "text": [
+        "“죄송해요. 사실 저는 옛날 물건을 파는 사람이에요.” 연수 씨가 말해요. “어제 도진 스님이 저한테 전화를 했어요. 금부처님을 줄 테니까 밤에 돈을 갖고 오라고 했어요. 그리고 도진 스님이 문도 열어 줬어요.”",
+        "“부처님은 어디 있어요?”",
+        "“아직 못 받았어요. 어젯밤에는 혜광 스님이 계속 부처님 옆에 있었어요. 그래서 도진 스님이 ‘아침에 줄게요’라고 했어요. 그때 저는 알았어요. 혜광 스님은 이 일을 몰라요. 그래서 아까 거짓말을 했어요.”"
+      ],
+      "english": [
+        "“I’m sorry. The truth is, I sell old things,” says Yeonsu. “Yesterday Dojin called me. He said he’d give me the golden Buddha, so I should come at night with money. And Dojin opened the door for me too.”",
+        "“Where’s the Buddha?”",
+        "“I haven’t got it yet. Last night Hyegwang was next to the Buddha the whole time. So Dojin said, ‘I’ll give it to you in the morning.’ Then I understood: Hyegwang doesn’t know about this. So I lied earlier.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you’re going to talk to Dojin.",
+          "answers": [
+            "도진 스님하고 얘기 좀 할게요.",
+            "도진 스님하고 얘기를 할게요.",
+            "저는 도진 스님하고 얘기 좀 할게요."
+          ],
+          "to": "dojin"
+        },
+        {
+          "english": "Tell her that you’re going to call other police officers.",
+          "answers": [
+            "다른 경찰한테 전화를 할게요.",
+            "다른 경찰한테 전화를 할 거예요.",
+            "저는 다른 경찰한테 전화를 할게요."
+          ],
+          "to": "e_police"
+        }
+      ]
+    },
+    {
+      "id": "door",
+      "text": [
+        "“아니요, 열쇠는 없어요. 도진 스님이 문을 열어 줬어요.” 연수 씨가 천천히 말해요. “죄송해요. 사실 저는 옛날 물건을 파는 사람이에요. 어제 도진 스님이 저한테 전화를 했어요. 금부처님을 줄 테니까 밤에 돈을 갖고 오라고 했어요.”",
+        "“부처님은 어디 있어요?”",
+        "“아직 못 받았어요. 어젯밤에는 혜광 스님이 계속 부처님 옆에 있었어요. 그래서 도진 스님이 ‘아침에 줄게요’라고 했어요. 그때 저는 알았어요. 혜광 스님은 이 일을 몰라요. 그래서 아까 거짓말을 했어요.”"
+      ],
+      "english": [
+        "“No, I don’t have a key. Dojin opened the door for me,” Yeonsu says slowly. “I’m sorry. The truth is, I sell old things. Yesterday Dojin called me. He said he’d give me the golden Buddha, so I should come at night with money.”",
+        "“Where’s the Buddha?”",
+        "“I haven’t got it yet. Last night Hyegwang was next to the Buddha the whole time. So Dojin said, ‘I’ll give it to you in the morning.’ Then I understood: Hyegwang doesn’t know about this. So I lied earlier.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you’re going to talk to Dojin.",
+          "answers": [
+            "도진 스님하고 얘기 좀 할게요.",
+            "도진 스님하고 얘기를 할게요.",
+            "저는 도진 스님하고 얘기 좀 할게요."
+          ],
+          "to": "dojin"
+        },
+        {
+          "english": "Tell her that you’re going to call other police officers.",
+          "answers": [
+            "다른 경찰한테 전화를 할게요.",
+            "다른 경찰한테 전화를 할 거예요.",
+            "저는 다른 경찰한테 전화를 할게요."
+          ],
+          "to": "e_police"
+        }
+      ]
+    },
+    {
+      "id": "dojin",
+      "text": [
+        "도진 스님은 자기 방에 있어요. “연수 씨한테 다 들었어요.” 내가 말해요.",
+        "도진 스님이 천천히 가방을 열어요. 안에 금부처님이 있어요. “네. 제가 범인이에요.”",
+        "“혜광 스님이 많이 편찮으세요. 의사가 큰 병원에 가야 한다고 했어요. 안 가면 정말 위험해요. 그런데 스님은 병원에 안 가세요. ‘절에는 돈이 없어. 나는 괜찮아.’ 매일 그렇게만 말씀하세요. 그래서 연수 씨한테 돈을 받고 싶었어요.”",
+        "“저는 어릴 때 이 절에 왔어요. 혜광 스님은 저한테 아버지 같은 분이에요. 부처님은 다시 만들 수 있어요. 하지만 혜광 스님은 다시 만들 수 없어요.”"
+      ],
+      "english": [
+        "Dojin is in his room. “Yeonsu told me everything,” I say.",
+        "Dojin slowly opens his bag. The golden Buddha is inside. “Yes. It was me.”",
+        "“Hyegwang is very ill. The doctor said he has to go to a big hospital. If he doesn’t, it’s really dangerous. But he won’t go. ‘The temple has no money. I’m fine.’ That’s all he says, every day. So I wanted to get the money from Yeonsu.”",
+        "“I came to this temple when I was little. Hyegwang is like a father to me. You can make another Buddha. But you can’t make another Hyegwang.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to tell Hyegwang everything.",
+          "answers": [
+            "혜광 스님한테 다 말해 보세요.",
+            "혜광 스님한테 직접 다 말해 보세요.",
+            "혜광 스님한테 다 말해야 해요."
+          ],
+          "to": "confess"
+        },
+        {
+          "english": "Tell him that you won’t tell anyone.",
+          "answers": [
+            "아무한테도 말 안 할게요.",
+            "저는 아무한테도 말 안 할게요.",
+            "아무한테도 말 안 할 거예요."
+          ],
+          "to": "quiet"
+        },
+        {
+          "english": "Tell him to give the Buddha to Yeonsu.",
+          "answers": [
+            "부처님을 연수 씨한테 주세요.",
+            "금부처님을 연수 씨한테 주세요.",
+            "연수 씨한테 부처님을 주세요."
+          ],
+          "to": "e_sold"
+        }
+      ]
+    },
+    {
+      "id": "confess",
+      "text": [
+        "도진 스님은 혜광 스님 방에 가요. 그리고 혜광 스님 앞에 부처님을 놔요. “스님, 제가 그랬어요. 연수 씨한테 부처님을 주고 돈을 받고 싶었어요. 스님, 제발 병원에 가세요.”",
+        "“나는 괜찮아.” 혜광 스님이 말해요.",
+        "“안 괜찮아요! 스님이 없으면 저는 어떻게 살아요?”",
+        "혜광 스님은 도진 스님의 손을 잡아요. “미안해. 나도 무서워. 하지만 우리 절에는 정말 돈이 없어.” 연수 씨도 문 앞에서 다 듣고 있어요. 혜광 스님이 나를 봐요. “어떻게 해야 돼요?”"
+      ],
+      "english": [
+        "Dojin goes to Hyegwang’s room. And he puts the Buddha in front of Hyegwang. “It was me. I wanted to give Yeonsu the Buddha and get the money. Please, go to the hospital.”",
+        "“I’m fine,” says Hyegwang.",
+        "“You’re not fine! How will I live without you?”",
+        "Hyegwang takes Dojin’s hand. “I’m sorry. I’m scared too. But our temple really has no money.” Yeonsu is at the door too, listening to everything. Hyegwang looks at me. “What should we do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to ask the people in the village for help.",
+          "answers": [
+            "마을 사람들한테 도와 달라고 하세요.",
+            "마을 사람들한테 도와 달라고 해 보세요.",
+            "마을 사람들한테 도와 달라고 해야 해요."
+          ],
+          "to": "e_village"
+        },
+        {
+          "english": "Tell him to give the Buddha to a big temple with a lot of money.",
+          "answers": [
+            "돈이 많은 큰 절에 부처님을 주세요.",
+            "부처님을 돈이 많은 큰 절에 주세요.",
+            "부처님을 큰 절에 주세요. 큰 절은 돈이 많아요."
+          ],
+          "to": "e_big"
+        }
+      ]
+    },
+    {
+      "id": "quiet",
+      "text": [
+        "“정말 고마워요. 이런 일은 다시는 안 할게요.” 도진 스님은 금부처님을 들고 가서 원래 자리에 다시 놔요.",
+        "조금 뒤에 혜광 스님이 와요. “부처님이 돌아왔어요! 어떻게 찾았어요? 누가 그랬어요?”",
+        "도진 스님이 나를 봐요. 얼굴이 안 좋아요."
+      ],
+      "english": [
+        "“Thank you so much. I’ll never do anything like this again.” Dojin takes the golden Buddha and puts it back in its place.",
+        "A little later Hyegwang comes. “The Buddha is back! How did you find it? Who did it?”",
+        "Dojin looks at me. He looks upset."
+      ],
+      "choices": [
+        {
+          "english": "Tell Hyegwang that you don’t know either.",
+          "answers": [
+            "저도 몰라요.",
+            "저도 잘 몰라요.",
+            "저도 모르겠어요."
+          ],
+          "to": "e_quiet"
+        },
+        {
+          "english": "Tell him the truth: it was Dojin.",
+          "answers": [
+            "도진 스님이 한 일이에요.",
+            "도진 스님이에요.",
+            "사실은 도진 스님이 한 일이에요."
+          ],
+          "to": "told"
+        }
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "도진 스님한테는 미안해요. 하지만 혜광 스님도 알아야 해요.",
+        "“도진아, 정말이야?” 혜광 스님이 말해요.",
+        "“네. 제가 그랬어요. 연수 씨한테 부처님을 주고 돈을 받고 싶었어요. 스님, 제발 병원에 가세요. 스님이 없으면 저는 어떻게 살아요?”",
+        "혜광 스님은 도진 스님의 손을 잡아요. “미안해. 나도 무서워. 하지만 우리 절에는 정말 돈이 없어.” 연수 씨도 문 앞에서 다 듣고 있어요. 혜광 스님이 나를 봐요. “어떻게 해야 돼요?”"
+      ],
+      "english": [
+        "I feel bad about doing this to Dojin. But Hyegwang has to know too.",
+        "“Dojin, is that true?” says Hyegwang.",
+        "“Yes. It was me. I wanted to give Yeonsu the Buddha and get the money. Please, go to the hospital. How will I live without you?”",
+        "Hyegwang takes Dojin’s hand. “I’m sorry. I’m scared too. But our temple really has no money.” Yeonsu is at the door too, listening to everything. Hyegwang looks at me. “What should we do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to ask the people in the village for help.",
+          "answers": [
+            "마을 사람들한테 도와 달라고 하세요.",
+            "마을 사람들한테 도와 달라고 해 보세요.",
+            "마을 사람들한테 도와 달라고 해야 해요."
+          ],
+          "to": "e_village"
+        },
+        {
+          "english": "Tell him to give the Buddha to a big temple with a lot of money.",
+          "answers": [
+            "돈이 많은 큰 절에 부처님을 주세요.",
+            "부처님을 돈이 많은 큰 절에 주세요.",
+            "부처님을 큰 절에 주세요. 큰 절은 돈이 많아요."
+          ],
+          "to": "e_big"
+        }
+      ]
+    },
+    {
+      "id": "e_village",
+      "text": [
+        "“저는 도와 달라고 한 적이 한 번도 없어요.” 혜광 스님이 말해요. 하지만 도진 스님이 바로 마을에 전화를 해요.",
+        "한 시간 뒤에 마을 사람들이 절에 와요. 눈 위에 이제 발자국이 아주 많아요. 사람들이 돈을 가져왔어요. 음식도 가져왔어요. “스님, 다음에는 빨리 말씀해 주세요!”",
+        "연수 씨도 가방을 열어요. “저도 돈을 좀 드릴게요.”",
+        "혜광 스님은 그날 바로 큰 병원에 가요.",
+        "한 달 뒤에 도진 스님한테서 문자가 와요. 사진도 있어요. 혜광 스님이 금부처님 옆에 앉아서 웃고 있어요."
+      ],
+      "english": [
+        "“I’ve never asked anyone for help,” says Hyegwang. But Dojin calls the village right away.",
+        "An hour later the people of the village come to the temple. Now there are a great many footprints in the snow. They’ve brought money, and they’ve brought food too. “Next time, please tell us sooner!”",
+        "Yeonsu opens her bag too. “I’ll give some money as well.”",
+        "Hyegwang goes to the big hospital that very day.",
+        "A month later I get a text message from Dojin. There’s a photo too. Hyegwang is sitting next to the golden Buddha, smiling."
+      ]
+    },
+    {
+      "id": "e_big",
+      "text": [
+        "“제가 아는 큰 절이 있어요.” 연수 씨가 말해요. “거기서 부처님을 받고 병원비를 줄 거예요. 제가 전화할게요.”",
+        "다음 날 큰 절에서 사람이 와요. 금부처님은 큰 절로 가고, 혜광 스님은 큰 병원으로 가요.",
+        "나는 다음 휴가 때 다시 그 절에 가요. 혜광 스님이 문 앞에 나와 있어요. 이제 안 아파 보여요.",
+        "금부처님 자리에는 나무로 만든 작은 부처님이 있어요. 도진 스님이 직접 만들었어요. 얼굴이 좀 이상해요.",
+        "“저는 이 부처님이 더 좋아요.” 혜광 스님이 웃어요."
+      ],
+      "english": [
+        "“I know a big temple,” says Yeonsu. “They’ll take the Buddha and give you the money for the hospital. I’ll call them.”",
+        "The next day someone comes from the big temple. The golden Buddha goes to the big temple, and Hyegwang goes to the big hospital.",
+        "On my next holiday I go to the temple again. Hyegwang is out in front of the door. He doesn’t look ill anymore.",
+        "In the golden Buddha’s place there’s a small Buddha made of wood. Dojin made it himself. Its face is a little strange.",
+        "“I like this Buddha better,” Hyegwang says, laughing."
+      ]
+    },
+    {
+      "id": "e_sold",
+      "text": [
+        "도진 스님은 연수 씨한테 금부처님을 줘요. 연수 씨는 돈을 주고 바로 떠나요.",
+        "나는 혜광 스님한테 가서 말해요. “부처님은 못 찾았어요. 죄송해요.”",
+        "“스님, 돈이 생겼어요!” 도진 스님이 혜광 스님한테 말해요. “마을 사람들이 줬어요. 이제 병원에 갈 수 있어요.”",
+        "혜광 스님은 밖으로 나가요. 이제 눈 위에 절에서 나가는 발자국도 있어요. 혜광 스님은 다 알아요. 하지만 아무 말도 안 해요.",
+        "한 달 뒤에 도진 스님한테서 문자가 와요.",
+        "‘혜광 스님은 이제 괜찮으세요. 하지만 금부처님 자리에는 아무것도 없어요. 저는 매일 아침 그 앞에 앉아 있어요. 그리고 아직도 혜광 스님한테 사실을 말 못 했어요.’"
+      ],
+      "english": [
+        "Dojin gives the golden Buddha to Yeonsu. She gives him the money and leaves right away.",
+        "I go to Hyegwang and tell him, “I couldn’t find the Buddha. I’m sorry.”",
+        "“We have money now!” Dojin says to Hyegwang. “The people in the village gave it to us. Now you can go to the hospital.”",
+        "Hyegwang goes outside. Now there are footprints going out of the temple in the snow too. Hyegwang understands everything. But he says nothing.",
+        "A month later I get a text message from Dojin.",
+        "‘Hyegwang isn’t ill anymore. But there’s nothing in the golden Buddha’s place. Every morning I sit in front of it. And I still haven’t been able to tell Hyegwang the truth.’"
+      ]
+    },
+    {
+      "id": "e_quiet",
+      "text": [
+        "“괜찮아요. 부처님이 여기 있잖아요.” 혜광 스님이 웃어요. 도진 스님은 아무 말도 안 해요.",
+        "연수 씨는 조용히 떠나요. 다음 날 내 휴가도 끝나요.",
+        "한 달 뒤에 나는 다시 그 절에 가요. 금부처님은 그 자리에 있어요. 그런데 도진 스님이 혼자 있어요.",
+        "“혜광 스님은 어디 계세요?”",
+        "“어제부터 스님이 갑자기 말을 못 하세요. 지금 병원에 계세요. 저도 곧 다시 가요. 의사가 저한테 말했어요. ‘왜 이제 왔어요? 너무 늦었어요.’”",
+        "도진 스님은 금부처님 앞에 혼자 앉아요. 나는 천천히 절을 떠나요. 밖에는 다시 눈이 와요. 눈 위에는 내 발자국만 있어요."
+      ],
+      "english": [
+        "“It’s all right. The Buddha is here.” Hyegwang smiles. Dojin says nothing.",
+        "Yeonsu quietly leaves. The next day my holiday ends too.",
+        "A month later I go to the temple again. The golden Buddha is in its place. But Dojin is alone.",
+        "“Where’s Hyegwang?”",
+        "“Since yesterday he suddenly can’t speak. He’s in the hospital now. I’m going back there soon. The doctor said to me, ‘Why did you only come now? It’s too late.’”",
+        "Dojin sits down alone in front of the golden Buddha. I slowly leave the temple. Outside it’s snowing again. The only footprints in the snow are mine."
+      ]
+    },
+    {
+      "id": "e_police",
+      "text": [
+        "눈 때문에 경찰은 저녁에 와요. 도진 스님은 경찰한테 금부처님을 줘요. “제가 그랬어요. 혜광 스님은 병원에 가야 해요. 그런데 매일 ‘절에 돈이 없어. 나는 괜찮아’라고만 하세요. 그래서 돈이 필요했어요.”",
+        "혜광 스님이 방에서 나와요. “도진이는 안 돼요! 부처님은 그냥 물건이에요. 저는 도진이가 더 필요해요!”",
+        "하지만 경찰은 도진 스님하고 연수 씨를 데리고 가요.",
+        "한 달 뒤에 도진 스님은 절로 돌아와요. 그동안 혜광 스님은 혼자 있었어요. 그리고 더 많이 아파요. 이제 혼자 못 일어나요.",
+        "도진 스님은 혜광 스님 옆에 앉아요. “스님, 이제 병원에 가요. 제가 마을 사람들한테 도와 달라고 할게요.”",
+        "“그래.” 혜광 스님이 말해요. “사실 나는 안 괜찮아. 같이 가자.”"
+      ],
+      "english": [
+        "Because of the snow, the police don’t come until evening. Dojin gives them the golden Buddha. “It was me. Hyegwang has to go to the hospital. But every day he just says, ‘The temple has no money. I’m fine.’ So I needed money.”",
+        "Hyegwang comes out of his room. “Not Dojin! The Buddha is just a thing. I need Dojin more!”",
+        "But the police take Dojin and Yeonsu away.",
+        "A month later Dojin comes back to the temple. All that time Hyegwang was alone. And he’s more ill now. He can’t get up by himself anymore.",
+        "Dojin sits down next to Hyegwang. “Let’s go to the hospital now. I’ll ask the people in the village to help us.”",
+        "“Yes,” says Hyegwang. “The truth is, I’m not fine. Let’s go together.”"
+      ]
+    }
+  ]
+}

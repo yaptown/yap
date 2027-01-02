@@ -1,0 +1,541 @@
+{
+  "language": "hin",
+  "grams": 1250,
+  "choice_grams": 1000,
+  "title": "लड़का आया है",
+  "title_english": "The Boy Is Here",
+  "genre": "comedy of manners",
+  "names": [
+    "रितु",
+    "खन्ना"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "लड़का",
+        "लड़कों"
+      ],
+      "english": "boy; here, a man who may become the husband"
+    },
+    {
+      "forms": [
+        "पायलट"
+      ],
+      "english": "pilot"
+    },
+    {
+      "forms": [
+        "डर"
+      ],
+      "english": "fear (मुझे डर लगता है: I'm afraid)"
+    },
+    {
+      "forms": [
+        "करनी"
+      ],
+      "english": "to do (शादी करनी है: want to get married)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "मम्मी-पापा मुझे खन्ना जी के घर ले गए। खन्ना जी की बेटी का नाम रितु था, और हम दोनों की शादी की बात चल रही थी। मैंने रितु को पहले कभी नहीं देखा था।",
+        "सब लोग चाय के साथ बात कर रहे थे। “लड़का बहुत अच्छा है,” खन्ना जी ने कहा।",
+        "“रितु भी बहुत अच्छी है,” मम्मी ने कहा। “अब ये दोनों अकेले में बात कर सकते हैं।”",
+        "मैं और रितु दूसरे कमरे में गए। “मुझे आपकी मदद चाहिए,” रितु ने कहा। “प्लीज़, सबको बताइए कि आपको यह शादी नहीं करनी है।”"
+      ],
+      "english": [
+        "Mum and Dad took me to Khanna-ji's house. Khanna-ji's daughter was called Ritu, and there was talk of the two of us getting married. I had never seen Ritu before.",
+        "Everybody was talking over tea. “The boy is very nice,” said Khanna-ji.",
+        "“Ritu is very nice too,” said Mum. “Now these two can talk alone.”",
+        "Ritu and I went into the other room. “I need your help,” said Ritu. “Please tell everybody that you don't want to go ahead with this marriage.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why.",
+          "answers": [
+            "क्यों?",
+            "लेकिन क्यों?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Ask her if she doesn't like you.",
+          "answers": [
+            "मैं आपको पसंद नहीं हूँ?",
+            "क्या मैं आपको पसंद नहीं हूँ?"
+          ],
+          "to": "notlike"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "“यह देखिए,” उसने कहा। उसके हाथ में एक चिट्ठी थी। “मुझे पायलट बनना है, और यह चिट्ठी पायलट स्कूल से आई है। मुझे दस दिन बाद वहाँ जाना है। वह स्कूल दूसरे शहर में है, और मुझे वहाँ दो साल रहना है।”",
+        "“पापा को इसके बारे में नहीं पता। वे कहते हैं, ‘पहले शादी!’ मैंने तीन लड़कों को ‘नहीं’ बोला, और अब पापा मेरी बात नहीं सुन रहे हैं। लेकिन अगर लड़का ‘नहीं’ बोले, तो पापा कुछ नहीं कर सकते।”"
+      ],
+      "english": [
+        "“Look at this,” she said. There was a letter in her hand. “I want to become a pilot, and this letter has come from the pilots' school. I have to go there in ten days. The school is in another city, and I have to live there for two years.”",
+        "“Papa doesn't know about it. He says, ‘Marriage first!’ I said ‘no’ to three boys, and now Papa isn't listening to me. But if the boy says ‘no’, Papa can't do anything.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her all right, you can help her.",
+          "answers": [
+            "ठीक है, मैं आपकी मदद कर सकता हूँ।",
+            "मैं आपकी मदद कर सकता हूँ।"
+          ],
+          "to": "plan"
+        },
+        {
+          "english": "Ask her why she hasn't told her father.",
+          "answers": [
+            "आपने अपने पापा को क्यों नहीं बताया?",
+            "आपने पापा को क्यों नहीं बताया?"
+          ],
+          "to": "whynot"
+        },
+        {
+          "english": "Tell her that you like her.",
+          "answers": [
+            "लेकिन मुझे आप पसंद हैं।",
+            "मुझे आप पसंद हैं।"
+          ],
+          "to": "like"
+        }
+      ]
+    },
+    {
+      "id": "notlike",
+      "text": [
+        "“ऐसी बात नहीं है,” उसने कहा। “मैंने तो आपको पहली बार देखा है! लेकिन यह देखिए।”",
+        "उसके हाथ में एक चिट्ठी थी। “मुझे पायलट बनना है, और यह चिट्ठी पायलट स्कूल से आई है। मुझे दस दिन बाद वहाँ जाना है। वह स्कूल दूसरे शहर में है, और मुझे वहाँ दो साल रहना है।”",
+        "“पापा को इसके बारे में नहीं पता। वे कहते हैं, ‘पहले शादी!’ मैंने तीन लड़कों को ‘नहीं’ बोला, और अब पापा मेरी बात नहीं सुन रहे हैं। लेकिन अगर लड़का ‘नहीं’ बोले, तो पापा कुछ नहीं कर सकते।”"
+      ],
+      "english": [
+        "“It's not that,” she said. “I've only just seen you for the first time! But look at this.”",
+        "There was a letter in her hand. “I want to become a pilot, and this letter has come from the pilots' school. I have to go there in ten days. The school is in another city, and I have to live there for two years.”",
+        "“Papa doesn't know about it. He says, ‘Marriage first!’ I said ‘no’ to three boys, and now Papa isn't listening to me. But if the boy says ‘no’, Papa can't do anything.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her all right, you can help her.",
+          "answers": [
+            "ठीक है, मैं आपकी मदद कर सकता हूँ।",
+            "मैं आपकी मदद कर सकता हूँ।"
+          ],
+          "to": "plan"
+        },
+        {
+          "english": "Ask her why she hasn't told her father.",
+          "answers": [
+            "आपने अपने पापा को क्यों नहीं बताया?",
+            "आपने पापा को क्यों नहीं बताया?"
+          ],
+          "to": "whynot"
+        },
+        {
+          "english": "Tell her that you like her.",
+          "answers": [
+            "लेकिन मुझे आप पसंद हैं।",
+            "मुझे आप पसंद हैं।"
+          ],
+          "to": "like"
+        }
+      ]
+    },
+    {
+      "id": "like",
+      "text": [
+        "“आप मुझे दो मिनट से जानते हैं!” रितु ने कहा। “शायद आप बहुत अच्छे इंसान हैं। लेकिन शादी के बाद परिवार होता है, बच्चे होते हैं। और मुझे तो दस दिन बाद स्कूल जाना है।”"
+      ],
+      "english": [
+        "“You've known me for two minutes!” said Ritu. “Maybe you're a very good person. But after marriage there's a family, there are children. And I have to go to the school in ten days.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her all right, you can help her.",
+          "answers": [
+            "ठीक है, मैं आपकी मदद कर सकता हूँ।",
+            "मैं आपकी मदद कर सकता हूँ।"
+          ],
+          "to": "plan"
+        },
+        {
+          "english": "Ask her why she hasn't told her father.",
+          "answers": [
+            "आपने अपने पापा को क्यों नहीं बताया?",
+            "आपने पापा को क्यों नहीं बताया?"
+          ],
+          "to": "whynot"
+        }
+      ]
+    },
+    {
+      "id": "whynot",
+      "text": [
+        "“मुझे डर लगता है,” रितु ने कहा। “पापा को मेरी बहुत चिंता है। मुझे पता है कि उनका जवाब होगा, ‘दूसरे शहर में, अकेले? नहीं!’ तो मैं क्या करूँ?”"
+      ],
+      "english": [
+        "“I'm afraid,” said Ritu. “Papa worries about me a lot. I know that his answer will be, ‘In another city, alone? No!’ So what do I do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you can both tell him together.",
+          "answers": [
+            "हम दोनों साथ में बता सकते हैं।",
+            "हम उन्हें साथ में बता सकते हैं।"
+          ],
+          "to": "together"
+        },
+        {
+          "english": "Tell her all right, you can say ‘no’ to everybody.",
+          "answers": [
+            "ठीक है, मैं सबको ‘नहीं’ बोल सकता हूँ।",
+            "मैं सबको ‘नहीं’ बोल सकता हूँ।"
+          ],
+          "to": "plan"
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "text": [
+        "“सच में?” रितु ने कहा। “बहुत-बहुत शुक्रिया! अब हम दोस्त हैं, तो मुझे ‘आप’ नहीं, ‘तुम’ बोलो।”",
+        "“ठीक है,” मैंने कहा। “तुम भी मुझे ‘तुम’ बोलो।”",
+        "हम वापस गए। सब लोग हमें देख रहे थे।",
+        "“तो, बेटा?” मम्मी ने मुझसे पूछा। “तुम्हें रितु पसंद है?”"
+      ],
+      "english": [
+        "“Really?” said Ritu. “Thank you so much! We're friends now, so call me ‘tum’, not ‘aap’.”",
+        "“All right,” I said. “You call me ‘tum’ too.”",
+        "We went back. Everybody was looking at us.",
+        "“Well, dear?” Mum asked me. “Do you like Ritu?”"
+      ],
+      "choices": [
+        {
+          "english": "Say that you don't like Ritu.",
+          "answers": [
+            "मुझे रितु पसंद नहीं है।",
+            "नहीं, मुझे रितु पसंद नहीं है।"
+          ],
+          "to": "rude"
+        },
+        {
+          "english": "Say that you can't get married now.",
+          "answers": [
+            "मैं अभी शादी नहीं कर सकता।",
+            "अभी मैं शादी नहीं कर सकता।"
+          ],
+          "to": "notnow"
+        },
+        {
+          "english": "Say that you like Ritu.",
+          "answers": [
+            "मुझे रितु बहुत पसंद है।",
+            "मुझे रितु पसंद है।"
+          ],
+          "to": "betray"
+        }
+      ]
+    },
+    {
+      "id": "rude",
+      "text": [
+        "“पसंद नहीं है?” खन्ना जी ने कहा। “लेकिन मेरी बेटी तो बहुत अच्छी है!”",
+        "मेरे पास कोई जवाब नहीं था। मम्मी और पापा भी बहुत परेशान थे।",
+        "“कोई बात नहीं, रितु,” खन्ना जी ने कहा। “कल एक और लड़का आ रहा है।”",
+        "रितु ने मुझे देखा। अब वह भी परेशान थी।"
+      ],
+      "english": [
+        "“You don't like her?” said Khanna-ji. “But my daughter is very nice!”",
+        "I had no answer. Mum and Dad were very upset too.",
+        "“Never mind, Ritu,” said Khanna-ji. “Another boy is coming tomorrow.”",
+        "Ritu looked at me. Now she was upset too."
+      ],
+      "choices": [
+        {
+          "english": "Tell Ritu to tell her father the truth.",
+          "answers": [
+            "रितु, अपने पापा को सच बता दो।",
+            "रितु, सच बता दो।"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Tell your parents that you should go home.",
+          "answers": [
+            "अब हमें घर जाना चाहिए।",
+            "हमें घर जाना चाहिए।"
+          ],
+          "to": "end_next"
+        }
+      ]
+    },
+    {
+      "id": "notnow",
+      "text": [
+        "“अभी नहीं?” मम्मी ने कहा। “तो हम यहाँ क्यों आए हैं?”",
+        "लेकिन खन्ना जी खुश थे। “अभी नहीं, तो एक साल बाद!” उन्होंने कहा। “लड़का अच्छा है। हम एक साल रुक सकते हैं।”",
+        "“बहुत बढ़िया!” पापा ने कहा।",
+        "रितु ने मुझे देखा। एक साल बाद भी वह उस स्कूल में होगी!"
+      ],
+      "english": [
+        "“Not now?” said Mum. “Then why have we come here?”",
+        "But Khanna-ji was happy. “If not now, then in a year!” he said. “He's a good boy. We can wait a year.”",
+        "“Excellent!” said Dad.",
+        "Ritu looked at me. In a year she would still be at that school!"
+      ],
+      "choices": [
+        {
+          "english": "Tell Ritu to tell her father the truth.",
+          "answers": [
+            "रितु, अपने पापा को सच बता दो।",
+            "रितु, सच बता दो।"
+          ],
+          "to": "truth"
+        },
+        {
+          "english": "Say no, not in a year either.",
+          "answers": [
+            "नहीं, एक साल के बाद भी नहीं।",
+            "एक साल के बाद भी नहीं।"
+          ],
+          "to": "end_firm"
+        }
+      ]
+    },
+    {
+      "id": "betray",
+      "text": [
+        "“बहुत बढ़िया!” खन्ना जी ने कहा। “तो शादी तय है!” मम्मी और पापा भी बहुत खुश थे।",
+        "सिर्फ़ रितु खुश नहीं थी। वह मुझे फिर से दूसरे कमरे में ले गई।",
+        "“यह तुमने क्या किया?” उसने पूछा। “मैंने तुम्हें सब कुछ बताया था। मुझे लगा कि हम दोस्त हैं।”"
+      ],
+      "english": [
+        "“Excellent!” said Khanna-ji. “Then the wedding is settled!” Mum and Dad were very happy too.",
+        "Only Ritu wasn't happy. She took me into the other room again.",
+        "“What have you done?” she asked. “I told you everything. I thought we were friends.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her you're sorry, and this wedding won't happen.",
+          "answers": [
+            "माफ़ करना, यह शादी नहीं होगी।",
+            "मुझे माफ़ करना। यह शादी नहीं होगी।"
+          ],
+          "to": "truth_sorry"
+        },
+        {
+          "english": "Tell her that she can go to the school after the wedding too.",
+          "answers": [
+            "तुम शादी के बाद भी स्कूल जा सकती हो।",
+            "शादी के बाद भी तुम स्कूल जा सकती हो।"
+          ],
+          "to": "end_betray"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "सब लोग रितु को देख रहे थे। वह चिट्ठी लेकर अपने पापा के पास गई।",
+        "“पापा, मुझे पायलट बनना है,” उसने कहा। “मुझे दस दिन बाद स्कूल जाना है, दूसरे शहर में। मैंने ही इससे कहा था कि सबको ‘नहीं’ बोल दो।”",
+        "खन्ना जी ने चिट्ठी को ध्यान से देखा। “तुमने मुझे पहले क्यों नहीं बताया?” उन्होंने पूछा।",
+        "“मुझे डर था कि आप ‘नहीं’ बोल देंगे,” रितु ने कहा।",
+        "खन्ना जी ने मुझे देखा। “बेटा, तुम बताओ। मैं क्या करूँ?”"
+      ],
+      "english": [
+        "Everybody was looking at Ritu. She went to her father with the letter.",
+        "“Papa, I want to become a pilot,” she said. “I have to go to the school in ten days, in another city. I was the one who told him to say ‘no’ to everybody.”",
+        "Khanna-ji looked at the letter carefully. “Why didn't you tell me before?” he asked.",
+        "“I was afraid that you'd say ‘no’,” said Ritu.",
+        "Khanna-ji looked at me. “You tell me, son. What should I do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Ritu should go.",
+          "answers": [
+            "रितु को जाना चाहिए।",
+            "रितु को वहाँ जाना चाहिए।"
+          ],
+          "to": "end_pilot"
+        },
+        {
+          "english": "Tell him to talk to Ritu, not to you.",
+          "answers": [
+            "मुझसे नहीं, रितु से बात कीजिए।",
+            "रितु से बात कीजिए।"
+          ],
+          "to": "end_ask"
+        }
+      ]
+    },
+    {
+      "id": "truth_sorry",
+      "text": [
+        "हम वापस गए। “मुझसे गलती हो गई,” मैंने सबको बताया। “रितु को यह शादी नहीं करनी है, और यह बात मुझे पहले से पता थी।”",
+        "“क्या?” खन्ना जी ने पूछा। रितु ने उन्हें चिट्ठी दे दी। “मुझे पायलट बनना है, पापा,” उसने कहा। “मुझे दस दिन बाद स्कूल जाना है, दूसरे शहर में।”",
+        "खन्ना जी ने चिट्ठी को ध्यान से देखा। “तुमने मुझे पहले क्यों नहीं बताया?” उन्होंने पूछा।",
+        "“मुझे डर था कि आप ‘नहीं’ बोल देंगे,” रितु ने कहा।",
+        "खन्ना जी ने मुझे देखा। “बेटा, अब तुम सच बताओ। मैं क्या करूँ?”"
+      ],
+      "english": [
+        "We went back. “I made a mistake,” I told everybody. “Ritu doesn't want this marriage, and I already knew that.”",
+        "“What?” asked Khanna-ji. Ritu gave him the letter. “I want to become a pilot, Papa,” she said. “I have to go to the school in ten days, in another city.”",
+        "Khanna-ji looked at the letter carefully. “Why didn't you tell me before?” he asked.",
+        "“I was afraid that you'd say ‘no’,” said Ritu.",
+        "Khanna-ji looked at me. “Son, tell me the truth now. What should I do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Ritu should go.",
+          "answers": [
+            "रितु को जाना चाहिए।",
+            "रितु को वहाँ जाना चाहिए।"
+          ],
+          "to": "end_pilot"
+        },
+        {
+          "english": "Tell him to talk to Ritu, not to you.",
+          "answers": [
+            "मुझसे नहीं, रितु से बात कीजिए।",
+            "रितु से बात कीजिए।"
+          ],
+          "to": "end_ask"
+        }
+      ]
+    },
+    {
+      "id": "together",
+      "text": [
+        "“साथ में?” रितु ने पूछा। “आप मेरे लिए यह कर सकते हैं? तो अब हम दोस्त हैं। मुझे ‘आप’ नहीं, ‘तुम’ बोलो।”",
+        "“ठीक है,” मैंने कहा। “तुम भी मुझे ‘तुम’ बोलो। अब चलो।”",
+        "हम खन्ना जी के पास गए, और रितु ने उन्हें चिट्ठी दे दी। “पापा, मुझे पायलट बनना है,” उसने कहा। “मुझे दस दिन बाद स्कूल जाना है, दूसरे शहर में। मैं अभी शादी के लिए तैयार नहीं हूँ।”",
+        "खन्ना जी ने चिट्ठी को ध्यान से देखा। “दो साल!” उन्होंने कहा। फिर उन्होंने मुझे देखा। “और तुम, बेटा? तुम्हें क्या लगता है?”"
+      ],
+      "english": [
+        "“Together?” asked Ritu. “You can do that for me? Then we're friends now. Call me ‘tum’, not ‘aap’.”",
+        "“All right,” I said. “You call me ‘tum’ too. Now let's go.”",
+        "We went to Khanna-ji, and Ritu gave him the letter. “Papa, I want to become a pilot,” she said. “I have to go to the school in ten days, in another city. I'm not ready for marriage now.”",
+        "Khanna-ji looked at the letter carefully. “Two years!” he said. Then he looked at me. “And you, son? What do you think?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Ritu should go.",
+          "answers": [
+            "रितु को जाना चाहिए।",
+            "रितु को वहाँ जाना चाहिए।"
+          ],
+          "to": "end_pilot"
+        },
+        {
+          "english": "Tell him that you can wait two years.",
+          "answers": [
+            "मैं दो साल रुक सकता हूँ।",
+            "मैं रितु के लिए दो साल रुक सकता हूँ।"
+          ],
+          "to": "end_wait"
+        }
+      ]
+    },
+    {
+      "id": "end_pilot",
+      "text": [
+        "खन्ना जी ने फिर से चिट्ठी को देखा। “पायलट,” उन्होंने कहा। “मेरी बेटी, पायलट!” अब वे खुश थे। “ठीक है, रितु, जाओ। लेकिन मुझे हर रात फ़ोन करना।”",
+        "“तो यह शादी नहीं होगी,” मम्मी ने मुझसे कहा।",
+        "“नहीं, मम्मी,” मैंने कहा। “लेकिन रितु खुश है।”",
+        "कुछ साल बाद मैं एक जहाज़ में था। तब मैंने सुना, “नमस्ते। मेरा नाम रितु खन्ना है, और मैं आपकी पायलट हूँ।”"
+      ],
+      "english": [
+        "Khanna-ji looked at the letter again. “A pilot,” he said. “My daughter, a pilot!” Now he was happy. “All right, Ritu, go. But phone me every night.”",
+        "“So this wedding won't happen,” Mum said to me.",
+        "“No, Mum,” I said. “But Ritu is happy.”",
+        "A few years later I was in a plane. Then I heard, “Namaste. My name is Ritu Khanna, and I'm your pilot.”"
+      ]
+    },
+    {
+      "id": "end_ask",
+      "text": [
+        "खन्ना जी ने रितु को देखा। “दूसरे शहर में, अकेले,” उन्होंने कहा। “तुम्हें डर नहीं लगता?”",
+        "“लगता है, पापा,” रितु ने कहा। “लेकिन मुझे जाना है।”",
+        "“मुझे भी डर लगता है,” खन्ना जी ने कहा। “लेकिन तुम्हारी ज़िंदगी तुम्हारी है। जाओ, बेटा।”",
+        "बाद में रितु मेरे पास आई। “सब लोग मेरे बारे में बात कर रहे थे,” उसने कहा। “सिर्फ़ तुमने कहा, ‘रितु से बात कीजिए।’ अब मुझे सच में लगता है कि हम दोस्त हैं।”"
+      ],
+      "english": [
+        "Khanna-ji looked at Ritu. “In another city, alone,” he said. “Aren't you afraid?”",
+        "“I am, Papa,” said Ritu. “But I have to go.”",
+        "“I'm afraid too,” said Khanna-ji. “But your life is yours. Go, dear.”",
+        "Later Ritu came up to me. “Everybody was talking about me,” she said. “You were the only one who said, ‘Talk to Ritu.’ Now I really think that we're friends.”"
+      ]
+    },
+    {
+      "id": "end_wait",
+      "text": [
+        "“रुको!” रितु ने कहा। “मैंने अभी तक हाँ नहीं कहा है!”",
+        "“मुझे पता है,” मैंने कहा। “मुझे जवाब अभी नहीं चाहिए। दो साल बाद बताना, हाँ या नहीं।”",
+        "“लड़का सच में अच्छा है,” खन्ना जी ने कहा। “ठीक है, रितु, तुम जाओ। शादी की बात दो साल बाद।”",
+        "“तब तक हम दोस्त हैं,” रितु ने मुझसे कहा। “और दोस्त फ़ोन तो कर ही सकते हैं।”"
+      ],
+      "english": [
+        "“Wait!” said Ritu. “I haven't said yes yet!”",
+        "“I know,” I said. “I don't want an answer now. Tell me in two years, yes or no.”",
+        "“He really is a good boy,” said Khanna-ji. “All right, Ritu, you go. We'll talk about marriage in two years.”",
+        "“Until then we're friends,” Ritu said to me. “And friends can certainly phone.”"
+      ]
+    },
+    {
+      "id": "end_next",
+      "text": [
+        "हम बाहर आ गए। मम्मी मुझसे बात नहीं कर रही थीं।",
+        "रितु भी बाहर आई। “शुक्रिया,” उसने मुझसे कहा। “तुमने वही किया, जो मैंने कहा था।”",
+        "“और कल वाला लड़का?” मैंने पूछा।",
+        "“मुझे उससे भी मदद चाहिए,” उसने कहा। “और अगर उसने मदद नहीं की, तो मुझे पापा को सच बताना होगा।”"
+      ],
+      "english": [
+        "We came outside. Mum wasn't talking to me.",
+        "Ritu came outside too. “Thank you,” she said to me. “You did just what I asked.”",
+        "“And tomorrow's boy?” I asked.",
+        "“I need help from him too,” she said. “And if he doesn't help, I'll have to tell Papa the truth.”"
+      ]
+    },
+    {
+      "id": "end_firm",
+      "text": [
+        "“ठीक है,” खन्ना जी ने कहा। वे खुश नहीं थे, और हम घर आ गए।",
+        "दस दिन बाद उनका फ़ोन आया। “रितु घर पर नहीं है,” उन्होंने कहा। “उसके कमरे में मेरे लिए एक चिट्ठी है: ‘पापा, मैं पायलट स्कूल में हूँ।’ बेटा, तुम्हें यह पता था?”",
+        "“जी,” मैंने कहा। “लेकिन आप रितु की बात नहीं सुन रहे थे।”",
+        "“हाँ, यह मेरी गलती थी,” खन्ना जी ने कहा। “वह वहाँ अकेले गई है। मुझे उसके साथ जाना चाहिए था।”",
+        "“यह मुझे नहीं, रितु को बताइए,” मैंने कहा। “उसे अभी फ़ोन कीजिए।”"
+      ],
+      "english": [
+        "“All right,” said Khanna-ji. He wasn't happy, and we came home.",
+        "Ten days later he phoned. “Ritu isn't at home,” he said. “There's a letter for me in her room: ‘Papa, I'm at the pilots' school.’ Son, did you know about this?”",
+        "“Yes,” I said. “But you weren't listening to Ritu.”",
+        "“Yes, that was my mistake,” said Khanna-ji. “She went there alone. I should have gone with her.”",
+        "“Don't tell me that, tell Ritu,” I said. “Phone her now.”"
+      ]
+    },
+    {
+      "id": "end_betray",
+      "text": [
+        "“नहीं,” रितु ने कहा। “स्कूल दस दिन बाद शुरू हो रहा है, शादी के बाद नहीं।”",
+        "वह चिट्ठी लेकर अपने पापा के पास गई। “मुझे पायलट बनना है,” उसने कहा, “और मुझे यह शादी नहीं करनी है।”",
+        "खन्ना जी ने चिट्ठी को ध्यान से देखा। “मैं तुम्हारी बात सुन ही नहीं रहा था,” उन्होंने रितु से कहा। “वह मेरी गलती थी।” फिर उन्होंने पापा से कहा, “सॉरी। अब यह शादी नहीं होगी।”",
+        "घर पर मम्मी ने मुझसे पूछा, “क्या तुम्हें पहले से पता था कि रितु यह शादी नहीं चाहती थी?”",
+        "“हाँ,” मैंने कहा।",
+        "“तो फिर तुमने ‘पसंद है’ क्यों बोला?” मेरे पास कोई जवाब नहीं था।"
+      ],
+      "english": [
+        "“No,” said Ritu. “The school starts in ten days, not after the wedding.”",
+        "She went to her father with the letter. “I want to become a pilot,” she said, “and I don't want this marriage.”",
+        "Khanna-ji looked at the letter carefully. “I just wasn't listening to you,” he said to Ritu. “That was my mistake.” Then he said to Dad, “I'm sorry. There won't be a wedding now.”",
+        "At home Mum asked me, “Did you know beforehand that Ritu didn't want this marriage?”",
+        "“Yes,” I said.",
+        "“Then why did you say you liked her?” I had no answer."
+      ]
+    }
+  ]
+}

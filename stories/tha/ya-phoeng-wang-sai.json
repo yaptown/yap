@@ -1,0 +1,434 @@
+{
+  "language": "tha",
+  "grams": 3000,
+  "choice_grams": 1500,
+  "title": "อย่าเพิ่งวางสาย",
+  "title_english": "Don't Hang Up Yet",
+  "genre": "hospital drama",
+  "names": [
+    "ใบเฟิร์น"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "รถพยาบาล"
+      ],
+      "english": "ambulance"
+    },
+    {
+      "forms": [
+        "หายใจ"
+      ],
+      "english": "to breathe"
+    },
+    {
+      "forms": [
+        "แบต"
+      ],
+      "english": "battery"
+    },
+    {
+      "forms": [
+        "ตะแคง"
+      ],
+      "english": "on one's side"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "ฉันทำงานรับโทรศัพท์ที่โรงพยาบาล ใครต้องการรถพยาบาลก็ต้องโทรมาหาฉัน คืนนี้ก็มีคนโทรมา",
+        "“สวัสดีค่ะ เกิดอะไรขึ้นคะ”",
+        "“แม่ไม่ตื่นค่ะ” เสียงเด็กผู้หญิงตอบ เป็นเด็กเล็กมาก “หนูเรียกหลายครั้งแล้ว แม่นอนอยู่บนพื้น แม่เคยสอนว่าถ้าแม่เป็นอะไรไป ให้โทรเบอร์นี้ค่ะ”",
+        "“หนูเก่งมากเลยค่ะ หนูชื่ออะไรคะ”",
+        "“ใบเฟิร์นค่ะ”",
+        "ฉันต้องรู้สองเรื่อง แม่ยังหายใจอยู่ไหม แล้วบ้านอยู่ที่ไหน"
+      ],
+      "english": [
+        "I answer the phone at a hospital. Anyone who needs an ambulance has to call me. Tonight, somebody calls.",
+        "“Hello. What's happened?”",
+        "“Mommy won't wake up,” answers a girl's voice. She's very small. “I called her lots of times. She's lying on the floor. Mommy taught me to call this number if anything happened to her.”",
+        "“You're doing so well. What's your name?”",
+        "“Baifern.”",
+        "I need to know two things: is her mother still breathing, and where is their home?"
+      ],
+      "choices": [
+        {
+          "english": "Ask if her mother is breathing.",
+          "answers": [
+            "แม่หายใจอยู่ไหมคะ",
+            "แม่ยังหายใจอยู่ไหมคะ",
+            "แม่ยังหายใจหรือเปล่าคะ"
+          ],
+          "to": "breath"
+        },
+        {
+          "english": "Ask where her home is.",
+          "answers": [
+            "บ้านหนูอยู่ที่ไหนคะ",
+            "บ้านอยู่ไหนคะ",
+            "ใบเฟิร์นอยู่ที่ไหนคะ"
+          ],
+          "to": "where"
+        }
+      ]
+    },
+    {
+      "id": "breath",
+      "text": [
+        "“หนูไม่รู้ค่ะ”",
+        "“ดูที่ท้องของแม่นะคะ ท้องแม่ขยับไหม”",
+        "“ขยับค่ะ ขึ้น… ลง… ขึ้น…”",
+        "“ดีมากค่ะ แม่ยังหายใจอยู่” ฉันสอนให้ใบเฟิร์นจับแม่นอนตะแคง แม่จะได้หายใจง่ายขึ้น แม่ตัวหนัก แต่ใบเฟิร์นก็ทำได้",
+        "“แล้วบ้านหนูอยู่ที่ไหนคะ” “อยู่กับแม่ค่ะ” “อยู่ถนนอะไรคะ” “ไม่รู้ค่ะ ห้องหนูอยู่สูงมากๆ เลย”",
+        "จากสัญญาณโทรศัพท์ ฉันรู้แค่ว่าใบเฟิร์นอยู่ใกล้แม่น้ำ รถพยาบาลออกไปทางนั้นแล้ว แต่ตรงนั้นมีตึกเยอะมาก",
+        "“พี่คะ โทรศัพท์แม่มีเสียงแปลกๆ ค่ะ” แบตใกล้หมดแล้ว เรามีเวลาไม่มาก"
+      ],
+      "english": [
+        "“I don't know.”",
+        "“Look at Mommy's tummy. Is it moving?”",
+        "“Yes. Up… down… up…”",
+        "“Very good. She's still breathing.” I teach Baifern to roll her mother onto her side, so that she can breathe more easily. Her mother is heavy, but Baifern manages it.",
+        "“And where do you live?” “With Mommy.” “On what street?” “I don't know. Our room is really, really high up.”",
+        "From the phone signal, all I know is that Baifern is somewhere near the river. The ambulance is already heading that way, but there are a lot of buildings there.",
+        "“Mommy's phone is making a funny noise.” The battery is almost dead. We don't have much time."
+      ],
+      "choices": [
+        {
+          "english": "Ask her to look outside and tell you what she sees.",
+          "answers": [
+            "ข้างนอกมีอะไรบ้างคะ",
+            "มองข้างนอกสิคะ เห็นอะไรบ้าง",
+            "ดูข้างนอกสิคะ มีอะไรบ้าง"
+          ],
+          "to": "window"
+        },
+        {
+          "english": "Ask her if there's a letter with the address on it.",
+          "answers": [
+            "มีจดหมายที่มีที่อยู่ไหมคะ",
+            "หาจดหมายที่มีที่อยู่ให้พี่หน่อยค่ะ",
+            "มีจดหมายส่งมาที่บ้านไหมคะ"
+          ],
+          "to": "box"
+        },
+        {
+          "english": "Ask her to go and get help from another room.",
+          "answers": [
+            "ไปขอให้คนห้องอื่นช่วยได้ไหมคะ",
+            "ไปเรียกคนห้องอื่นมาช่วยหน่อยค่ะ",
+            "ไปหาคนห้องอื่นมาช่วยแม่นะคะ"
+          ],
+          "to": "neighbour"
+        }
+      ]
+    },
+    {
+      "id": "where",
+      "text": [
+        "“อยู่กับแม่ค่ะ”",
+        "“อยู่ถนนอะไรคะ” “ไม่รู้ค่ะ ห้องหนูอยู่สูงมากๆ เลย”",
+        "จากสัญญาณโทรศัพท์ ฉันรู้แค่ว่าใบเฟิร์นอยู่ใกล้แม่น้ำ ฉันบอกให้รถพยาบาลออกไปทางนั้นก่อน แต่ตรงนั้นมีตึกเยอะมาก",
+        "“ใบเฟิร์น ดูที่ท้องของแม่นะคะ ท้องแม่ขยับไหม” “ขยับค่ะ ขึ้น… ลง… ขึ้น…”",
+        "แม่ยังหายใจอยู่ ฉันสอนให้ใบเฟิร์นจับแม่นอนตะแคง แม่จะได้หายใจง่ายขึ้น แม่ตัวหนัก แต่ใบเฟิร์นก็ทำได้",
+        "“พี่คะ โทรศัพท์แม่มีเสียงแปลกๆ ค่ะ” แบตใกล้หมดแล้ว เรามีเวลาไม่มาก"
+      ],
+      "english": [
+        "“With Mommy.”",
+        "“On what street?” “I don't know. Our room is really, really high up.”",
+        "From the phone signal, all I know is that Baifern is somewhere near the river. I tell the ambulance to start heading that way, but there are a lot of buildings there.",
+        "“Baifern, look at Mommy's tummy. Is it moving?” “Yes. Up… down… up…”",
+        "Her mother is still breathing. I teach Baifern to roll her onto her side, so that she can breathe more easily. Her mother is heavy, but Baifern manages it.",
+        "“Mommy's phone is making a funny noise.” The battery is almost dead. We don't have much time."
+      ],
+      "choices": [
+        {
+          "english": "Ask her to look outside and tell you what she sees.",
+          "answers": [
+            "ข้างนอกมีอะไรบ้างคะ",
+            "มองข้างนอกสิคะ เห็นอะไรบ้าง",
+            "ดูข้างนอกสิคะ มีอะไรบ้าง"
+          ],
+          "to": "window"
+        },
+        {
+          "english": "Ask her if there's a letter with the address on it.",
+          "answers": [
+            "มีจดหมายที่มีที่อยู่ไหมคะ",
+            "หาจดหมายที่มีที่อยู่ให้พี่หน่อยค่ะ",
+            "มีจดหมายส่งมาที่บ้านไหมคะ"
+          ],
+          "to": "box"
+        },
+        {
+          "english": "Ask her to go and get help from another room.",
+          "answers": [
+            "ไปขอให้คนห้องอื่นช่วยได้ไหมคะ",
+            "ไปเรียกคนห้องอื่นมาช่วยหน่อยค่ะ",
+            "ไปหาคนห้องอื่นมาช่วยแม่นะคะ"
+          ],
+          "to": "neighbour"
+        }
+      ]
+    },
+    {
+      "id": "neighbour",
+      "text": [
+        "“แม่ห้ามเปิดประตูค่ะ” ใบเฟิร์นตอบ",
+        "“ห้องข้างๆ มีใครอยู่ไหมคะ”",
+        "“มีลุงคนหนึ่งค่ะ ลุงตัวใหญ่ เสียงดัง หนูกลัวลุง”",
+        "ลุงคนนั้นต้องรู้ที่อยู่แน่ๆ แต่ฉันไม่รู้ว่าเขาอยู่ห้องหรือเปล่า ถ้าเขาไม่อยู่ เราก็จะเสียเวลา แล้วแบตก็จะหมดก่อน"
+      ],
+      "english": [
+        "“Mommy says I can't open the door,” Baifern answers.",
+        "“Does anybody live in the room next to yours?”",
+        "“There's a man. He's big, and he's loud. I'm scared of him.”",
+        "That man must know the address. But I don't know if he's in. If he isn't, we'll lose time, and the battery will run out first."
+      ],
+      "choices": [
+        {
+          "english": "Tell her to go to the man next door right now.",
+          "answers": [
+            "ไปหาลุงเดี๋ยวนี้เลยค่ะ",
+            "ไปหาลุงเลยค่ะ",
+            "ไปเรียกลุงมาช่วยเลยค่ะ"
+          ],
+          "to": "uncle"
+        },
+        {
+          "english": "Tell her that she doesn't have to go, and ask what she sees outside.",
+          "answers": [
+            "ไม่ต้องไปก็ได้ค่ะ ข้างนอกมีอะไรบ้างคะ",
+            "ไม่ต้องไปค่ะ มองข้างนอกสิคะ เห็นอะไรบ้าง",
+            "ไม่เป็นไรค่ะ ข้างนอกมีอะไรบ้างคะ"
+          ],
+          "to": "window"
+        }
+      ]
+    },
+    {
+      "id": "window",
+      "text": [
+        "ใบเฟิร์นเดินไปที่หน้าต่าง “มีแม่น้ำค่ะ มีเรือ แล้วก็มีไก่ตัวใหญ่มาก”",
+        "“ไก่เหรอคะ”",
+        "“ไม่ใช่ไก่จริงค่ะ มันอยู่บนร้าน มีไฟด้วย”",
+        "“ร้านไก่ที่ตลาด! ผมไปกินบ่อย” เพื่อนที่นั่งข้างฉันบอก เขาหาในแผนที่ ใกล้ร้านนั้นมีตึกสูงแค่ตึกเดียว ฉันรีบบอกรถพยาบาล",
+        "แต่ตึกนั้นมีห้องเยอะมาก ใบเฟิร์นไม่รู้เลขห้อง แล้วแบตก็กำลังจะหมด ฉันคงบอกใบเฟิร์นได้อีกแค่เรื่องเดียว"
+      ],
+      "english": [
+        "Baifern walks over to the window. “There's the river. There are boats. And there's a really big chicken.”",
+        "“A chicken?”",
+        "“Not a real chicken. It's on top of a shop. It's got lights.”",
+        "“The chicken place at the market! I eat there all the time,” says the colleague sitting next to me. He looks at the map. There's only one tall building near that shop. I quickly tell the ambulance.",
+        "But that building has a great many rooms, Baifern doesn't know her room number, and the battery is about to die. There's probably only one more thing I can tell her."
+      ],
+      "choices": [
+        {
+          "english": "Tell her to keep turning the lights on and off.",
+          "answers": [
+            "เปิดไฟปิดไฟตลอดเลยนะคะ",
+            "เปิดไฟปิดไฟ อย่าหยุดนะคะ",
+            "เปิดไฟ ปิดไฟ แล้วก็เปิดอีกนะคะ"
+          ],
+          "to": "lights"
+        },
+        {
+          "english": "Tell her to open the door if someone calls her name.",
+          "answers": [
+            "ถ้ามีคนเรียกชื่อหนู เปิดประตูนะคะ",
+            "ถ้าได้ยินชื่อหนู ให้เปิดประตูนะคะ",
+            "ถ้าได้ยินคนเรียกใบเฟิร์น ให้เปิดประตูนะคะ"
+          ],
+          "to": "end_name"
+        }
+      ]
+    },
+    {
+      "id": "box",
+      "text": [
+        "“ไม่มีค่ะ แต่มีกล่อง ตุ๊กตาของหนูเพิ่งมาถึงวันนี้”",
+        "“บนกล่องมีเลขไหมคะ”",
+        "“มีค่ะ หนูอ่านเลขได้นะ” ใบเฟิร์นค่อยๆ อ่านให้ฉันฟัง “สี่… แปด… แล้วก็สองค่ะ”",
+        "เพื่อนที่นั่งข้างฉันหาในแผนที่ “ใกล้แม่น้ำมีตึกสี่แปดสองพอดี! อยู่ถนนตลาดเก่า” ฉันรีบบอกรถพยาบาล",
+        "“แล้วเลขห้องล่ะคะ” “ไม่มีแล้วค่ะ หนูอยากเห็นตุ๊กตาเร็วๆ กระดาษก็เลยขาด”",
+        "ตึกนั้นมีห้องเยอะมาก แล้วแบตก็กำลังจะหมด ฉันคงบอกใบเฟิร์นได้อีกแค่เรื่องเดียว"
+      ],
+      "english": [
+        "“No. But there's a box. My doll just came today.”",
+        "“Are there any numbers on the box?”",
+        "“Yes. I can read numbers, you know.” Slowly, Baifern reads them to me. “Four… eight… and two.”",
+        "The colleague sitting next to me searches the map. “There is a building four-eight-two near the river! It's on Old Market Road.” I quickly tell the ambulance.",
+        "“And the room number?” “It's gone. I wanted to see my doll quickly, so the paper got torn.”",
+        "That building has a great many rooms, and the battery is about to die. There's probably only one more thing I can tell her."
+      ],
+      "choices": [
+        {
+          "english": "Tell her to keep turning the lights on and off.",
+          "answers": [
+            "เปิดไฟปิดไฟตลอดเลยนะคะ",
+            "เปิดไฟปิดไฟ อย่าหยุดนะคะ",
+            "เปิดไฟ ปิดไฟ แล้วก็เปิดอีกนะคะ"
+          ],
+          "to": "lights"
+        },
+        {
+          "english": "Tell her to open the door if someone calls her name.",
+          "answers": [
+            "ถ้ามีคนเรียกชื่อหนู เปิดประตูนะคะ",
+            "ถ้าได้ยินชื่อหนู ให้เปิดประตูนะคะ",
+            "ถ้าได้ยินคนเรียกใบเฟิร์น ให้เปิดประตูนะคะ"
+          ],
+          "to": "end_name"
+        }
+      ]
+    },
+    {
+      "id": "uncle",
+      "text": [
+        "“แต่แม่ห้ามเปิดประตู” “ครั้งนี้แม่ไม่ว่าหรอกค่ะ แม่อยากให้ใบเฟิร์นไป วางโทรศัพท์ไว้ข้างแม่ แล้วรีบไปเลยนะคะ”",
+        "ฉันได้ยินเสียงวิ่ง เสียงเปิดประตู แล้วก็ไม่ได้ยินอะไรเลย ฉันรอ กลัวว่าแบตจะหมดก่อน",
+        "“ฮัลโหล! ผมอยู่ห้องข้างๆ ครับ!” ลุงเสียงดังจริงๆ “ที่นี่ตึกสี่แปดสอง ถนนตลาดเก่า ชั้นแปด ห้องสุดท้ายครับ!”",
+        "ฉันรีบบอกรถพยาบาล “แล้วให้ผมทำอะไรต่อครับ” ลุงถาม “ให้ผมลงไปรอรถข้างล่างไหม ตึกนี้หาทางขึ้นยาก แต่ถ้าผมไป เด็กก็ต้องอยู่คนเดียว”"
+      ],
+      "english": [
+        "“But Mommy says I can't open the door.” “She won't be cross this time. She wants you to go. Leave the phone next to Mommy, and go quickly.”",
+        "I hear running, and a door opening, and then nothing at all. I wait. I'm afraid that the battery will run out first.",
+        "“Hello! I live next door!” He really is loud. “This is building four-eight-two, Old Market Road, eighth floor, the last room!”",
+        "I quickly tell the ambulance. “What should I do now?” the man asks. “Should I go down and wait for the ambulance? It's hard to find the way up in this building. But if I go, the girl will be on her own.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to go down and wait for the ambulance.",
+          "answers": [
+            "ลงไปรอรถพยาบาลเลยค่ะ",
+            "ลงไปรอเลยค่ะ",
+            "ไปรอรถพยาบาลเลยค่ะ"
+          ],
+          "to": "end_down"
+        },
+        {
+          "english": "Tell him to stay with Baifern.",
+          "answers": [
+            "อยู่กับใบเฟิร์นนะคะ",
+            "อยู่เป็นเพื่อนใบเฟิร์นก่อนค่ะ",
+            "อย่าเพิ่งไปค่ะ อยู่กับเด็กนะคะ"
+          ],
+          "to": "end_stay"
+        }
+      ]
+    },
+    {
+      "id": "lights",
+      "text": [
+        "“ได้ค่ะ หนูจะ—” แล้วสายก็หลุด แบตหมดแล้ว",
+        "ฉันบอกคนในรถพยาบาลว่า “มองหาห้องที่เปิดไฟปิดไฟอยู่นะคะ” แล้วฉันก็รอ",
+        "“เห็นแล้วครับ! ชั้นแปด!” ผู้ชายในรถพยาบาลบอก พวกเขาวิ่งขึ้นไปที่ห้องนั้นทันที",
+        "“เด็กไม่ยอมเปิดประตูครับ” เขาโทรมาบอก “เด็กบอกว่าแม่ห้ามเปิดให้คนที่ไม่รู้จัก เราจะเข้าไปเองก็ได้ แต่ต้องพังประตู เอายังไงดีครับ”"
+      ],
+      "english": [
+        "“OK. I'll—” And the line goes dead. The battery has run out.",
+        "I tell the people in the ambulance, “Look for a room where the lights are going on and off.” And I wait.",
+        "“I can see it! Eighth floor!” says a man from the ambulance. They run straight up to the room.",
+        "“The girl won't open the door,” he calls to tell me. “She says her mom told her not to open it to people she doesn't know. We can get in by ourselves, but we'll have to break the door. What should we do?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him to go in right away.",
+          "answers": [
+            "เข้าไปเลยค่ะ",
+            "เข้าไปเดี๋ยวนี้เลยค่ะ",
+            "รีบเข้าไปเลยค่ะ"
+          ],
+          "to": "end_break"
+        },
+        {
+          "english": "Tell him to call her by her name, Baifern.",
+          "answers": [
+            "เรียกชื่อเด็กสิคะ เด็กชื่อใบเฟิร์น",
+            "เรียกชื่อใบเฟิร์นสิคะ",
+            "ลองเรียกชื่อใบเฟิร์นดูค่ะ"
+          ],
+          "to": "end_call"
+        }
+      ]
+    },
+    {
+      "id": "end_name",
+      "text": [
+        "“ถ้าได้ยินชื่อหนู หนูจะเปิดค่ะ” ใบเฟิร์นบอก แล้วสายก็หลุด แบตหมดแล้ว",
+        "คนจากรถพยาบาลขึ้นไปบนตึก แล้วเดินเรียกชื่อใบเฟิร์นทุกชั้น คนในตึกตื่นกันหมด แล้วก็ออกมาช่วยกันเรียก",
+        "ที่ชั้นแปด ประตูห้องสุดท้ายก็เปิดออก “หนูเองค่ะ” ใบเฟิร์นบอก",
+        "พวกเขาใช้เวลานานไปหน่อย แม่ของใบเฟิร์นก็เลยต้องอยู่โรงพยาบาลหลายวัน แต่คุณหมอบอกว่าแม่จะหายดี ตอนนี้ทุกคนในตึกรู้จักใบเฟิร์นแล้ว ใครทำอาหารก็เอามาให้"
+      ],
+      "english": [
+        "“If I hear my name, I'll open it,” says Baifern. And the line goes dead. The battery has run out.",
+        "The ambulance crew go up into the building and walk along every floor, calling Baifern's name. Everyone in the building wakes up, and they come out to help call.",
+        "On the eighth floor, the door of the last room opens. “That's me,” says Baifern.",
+        "It took them rather a long time, so Baifern's mother has to stay in the hospital for many days. But the doctor says she'll get well. Now everyone in the building knows Baifern, and whoever cooks brings her some."
+      ]
+    },
+    {
+      "id": "end_call",
+      "text": [
+        "“ใบเฟิร์น!” ผู้ชายคนนั้นเรียก “พี่ที่คุยโทรศัพท์กับหนูให้เรามาช่วยแม่นะ” แล้วประตูก็เปิด",
+        "คุณหมอบอกว่าแม่ลืมกินยามาหลายวัน แต่มาถึงโรงพยาบาลทัน อีกไม่กี่ชั่วโมงก็คงตื่น",
+        "ฉันยังไปหาใบเฟิร์นไม่ได้ เพราะต้องรับโทรศัพท์จนถึงเช้า แต่เพื่อนที่เป็นหมอถ่ายรูปส่งมาให้ฉันดู ใบเฟิร์นหลับอยู่ข้างเตียงแม่ มือยังจับมือแม่อยู่เลย",
+        "ฉันยิ้ม แล้วโทรศัพท์ก็ดังอีกครั้ง “สวัสดีค่ะ เกิดอะไรขึ้นคะ”"
+      ],
+      "english": [
+        "“Baifern!” the man calls. “The lady you talked to on the phone sent us to help your mom.” And the door opens.",
+        "The doctor says that her mother had forgotten to take her medicine for several days. But she got to the hospital in time, and she'll probably wake up in a few hours.",
+        "I can't go and see Baifern yet, because I have to answer the phone until morning. But a friend who's a doctor there takes a photo and sends it to me. Baifern is asleep beside her mother's bed, still holding her mother's hand.",
+        "I smile. Then the phone rings again. “Hello. What's happened?”"
+      ]
+    },
+    {
+      "id": "end_break",
+      "text": [
+        "พวกเขาพังประตูเข้าไป แล้วรีบพาแม่ไปโรงพยาบาล คุณหมอบอกว่ามาทัน แม่ปลอดภัยแล้ว",
+        "แต่ใบเฟิร์นตกใจมาก คนที่ไม่รู้จักพังประตูเข้ามา แล้วก็พาแม่ไป ใบเฟิร์นไม่ยอมพูดกับใครเลย",
+        "ตอนเช้า ฉันเลิกงานแล้วก็ไปหาใบเฟิร์น เด็กตัวเล็กๆ นั่งกอดตุ๊กตาอยู่ข้างเตียงแม่ ไม่มองฉันเลย",
+        "“ใบเฟิร์น เมื่อคืนหนูเก่งมากเลยนะคะ” ฉันบอก",
+        "ใบเฟิร์นจำเสียงฉันได้ “พี่ในโทรศัพท์!” แล้วก็วิ่งมากอดฉัน"
+      ],
+      "english": [
+        "They break down the door and rush the mother to the hospital. The doctor says they got there in time. She's safe.",
+        "But Baifern is badly frightened. People she didn't know broke down her front door and took her mother away. She won't speak to anyone.",
+        "In the morning, I finish work and go to see Baifern. A tiny girl is sitting beside her mother's bed, hugging a doll. She doesn't look at me.",
+        "“Baifern, you did so well last night,” I say.",
+        "Baifern knows my voice. “The lady on the phone!” And she runs over and hugs me."
+      ]
+    },
+    {
+      "id": "end_down",
+      "text": [
+        "“ได้ครับ!” ลุงตอบ แล้วก็รีบวิ่งลงไป",
+        "ระหว่างที่รอ ใบเฟิร์นอยู่กับแม่คนเดียว แต่แบตยังไม่หมด ฉันก็เลยคุยเป็นเพื่อน “หนูกลัวค่ะ” “พี่อยู่นี่ค่ะ พี่ไม่ไปไหน ก่อนนอน แม่ร้องเพลงให้ฟังไหมคะ ร้องให้พี่ฟังหน่อยสิ”",
+        "ใบเฟิร์นร้องเพลงให้ฉันกับแม่ฟัง ร้องได้ครึ่งเพลง ฉันก็ได้ยินเสียงลุงพาคนจากรถพยาบาลเข้ามาในห้อง “มาถึงแล้วครับ แม่ของเด็กยังหายใจดีอยู่” ผู้ชายจากรถพยาบาลบอก แล้วแบตก็หมด",
+        "ตอนเช้า คุณหมอบอกฉันว่าแม่ตื่นแล้ว ฉันก็เลยไปหาใบเฟิร์น แล้วขอฟังเพลงที่เหลือ"
+      ],
+      "english": [
+        "“OK!” the man answers, and he runs straight downstairs.",
+        "During the wait, Baifern is alone with her mother. But the battery hasn't run out yet, so I keep her company and talk to her. “I'm scared.” “I'm here. I'm not going anywhere. Does Mommy sing to you before bed? Sing it for me.”",
+        "Baifern sings to me and her mother. When she's halfway through the song, I hear the man bringing the ambulance crew into the room. “We're here. The girl's mother is still breathing well,” says a man from the ambulance. And the battery dies.",
+        "In the morning, the doctor tells me that the mother is awake. So I go to see Baifern, and ask to hear the rest of the song."
+      ]
+    },
+    {
+      "id": "end_stay",
+      "text": [
+        "“ได้ครับ ผมจะอยู่กับเด็กครับ” ลุงบอก แล้วสายก็หลุด แบตหมดแล้ว",
+        "รถพยาบาลหาทางขึ้นอยู่นาน แต่ก็ไปถึงทัน คุณหมอบอกว่าแม่จะหายดี แต่ต้องอยู่โรงพยาบาลสองสามวัน",
+        "วันต่อมา ฉันขึ้นไปหาแม่ของใบเฟิร์น ลุงกับใบเฟิร์นก็อยู่ที่นั่น ลุงกำลังอ่านหนังสือให้ใบเฟิร์นฟัง เสียงดังมากจนได้ยินกันทั้งชั้น",
+        "“หนูไม่กลัวลุงแล้วค่ะ” ใบเฟิร์นบอกฉัน “ลุงเป็นคนดี แค่เสียงดัง”"
+      ],
+      "english": [
+        "“OK. I'll stay with her,” says the man. And the line goes dead. The battery has run out.",
+        "The ambulance crew take a long time to find the way up, but they get there in time. The doctor says that the mother will get well, but she has to stay in the hospital for two or three days.",
+        "The next day, I go up to see Baifern's mother. The man and Baifern are there too. He's reading her a book, so loudly that the whole floor can hear.",
+        "“I'm not scared of him any more,” Baifern tells me. “He's nice. He's just loud.”"
+      ]
+    }
+  ]
+}

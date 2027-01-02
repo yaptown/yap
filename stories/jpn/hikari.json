@@ -1,0 +1,529 @@
+{
+  "language": "jpn",
+  "grams": 2500,
+  "choice_grams": 1500,
+  "title": "ドアを開けて、ヒカリ",
+  "title_english": "Open the Door, Hikari",
+  "genre": "science fiction",
+  "names": [
+    "ヒカリ",
+    "火星"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "コンピューター"
+      ],
+      "english": "computer"
+    },
+    {
+      "forms": [
+        "ドア",
+        "ドアを開けて",
+        "ドアを開ける",
+        "ドアを開けた",
+        "ドアを閉めて",
+        "ドアを閉めた",
+        "ドアが開いています"
+      ],
+      "english": "door (ドアを開けて: open the door, ドアを閉めて: close the door)"
+    },
+    {
+      "forms": [
+        "空気",
+        "空気が外に出て行っています"
+      ],
+      "english": "air (空気が外に出て行っています: air is going out)"
+    },
+    {
+      "forms": [
+        "穴"
+      ],
+      "english": "hole"
+    },
+    {
+      "forms": [
+        "ふさぐ"
+      ],
+      "english": "to block, to close up (a hole)"
+    },
+    {
+      "forms": [
+        "宇宙服"
+      ],
+      "english": "spacesuit"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "私は火星に行く船で働いている。船にいる人間は、船長と私だけだ。ほかには、ヒカリがいる。ヒカリは船のコンピューターだ。ドアも空気も、全部ヒカリの仕事だ。",
+        "今日、突然、大きな音が聞こえた。",
+        "「船長の部屋に、小さな穴があります」とヒカリが言う。「そこから、空気が外に出て行っています。船長は、その部屋の中にいます」",
+        "私は急いで船長の部屋の前に行った。ここは、とても小さな部屋だ。前には、船長の部屋のドアがある。後ろには、船の中に戻るドアがある。それは『船のドア』だ。",
+        "「ヒカリ、船長の部屋のドアを開けて！」",
+        "「ごめんなさい。それはできません」",
+        "「どうして？」",
+        "「今、船のドアが開いています。だから、船長の部屋のドアを開けると、船の空気も全部、穴から外に出て行くでしょう。空気がないと、人は生きられません。それに、船のドアを閉めても、ダメです。今度は、この小さな部屋の空気が全部出て行くでしょう。あなたは生きられません」"
+      ],
+      "english": [
+        "I work on a ship that's going to Mars. The only humans on board are the captain and me. Besides us, there's Hikari. Hikari is the ship's computer. The doors, the air: all of it is Hikari's job.",
+        "Today, all of a sudden, there was a loud noise.",
+        "“There is a small hole in the captain's room,” says Hikari. “The air is going out through it. The captain is inside that room.”",
+        "I hurried to just outside the captain's room. This is a very small room. In front there's the door to the captain's room. Behind me there's the door that goes back into the ship. That one is “the ship's door.”",
+        "“Hikari, open the door to the captain's room!”",
+        "“I'm sorry. I can't do that.”",
+        "“Why?”",
+        "“The ship's door is open at the moment. So if I open the door to the captain's room, all the air in the ship will go out through the hole too. People can't live without air. And closing the ship's door is no good either. Then all the air in this small room will go out. You won't be able to live.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her to open the door quickly.",
+          "answers": [
+            "早くドアを開けて！",
+            "早くドアを開けて。",
+            "いいから、ドアを開けて。"
+          ],
+          "to": "order"
+        },
+        {
+          "english": "Ask what you should do.",
+          "answers": [
+            "どうすればいい？",
+            "私はどうすればいい？",
+            "どうすればいいの？"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Phone the captain.",
+          "answers": [
+            "電話する。",
+            "電話をかける。",
+            "電話で話す。"
+          ],
+          "to": "captain"
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "text": [
+        "「ごめんなさい。それはできません」",
+        "「これは命令だよ！」",
+        "「はい。でも、ドアを開けると、人が死ぬでしょう」",
+        "「じゃあ、ヒカリを消すよ！　そして、自分の手でドアを開けるからね！」",
+        "「私を消すつもりですか？」とヒカリが言う。「それは、とても危険だと思います。ドアも空気も、私の仕事ですから。それに、私を消すと、もう、船長とあなたのことを思い出すことはできないでしょう」"
+      ],
+      "english": [
+        "“I'm sorry. I can't do that.”",
+        "“This is an order!”",
+        "“Yes. But if I open the door, people will die.”",
+        "“Then I'll switch you off! And I'll open the door with my own hands!”",
+        "“Do you intend to switch me off?” says Hikari. “I think that's very dangerous. The doors and the air are my job. And if you switch me off, I won't be able to remember the captain or you anymore.”"
+      ],
+      "choices": [
+        {
+          "english": "Switch her off and open the door yourself.",
+          "answers": [
+            "自分でドアを開ける。",
+            "私が自分でドアを開ける。",
+            "ヒカリはもういい。自分でドアを開ける。"
+          ],
+          "to": "end_off"
+        },
+        {
+          "english": "Ask her what you should do.",
+          "answers": [
+            "どうすればいい？",
+            "私はどうすればいい？",
+            "じゃあ、どうすればいいの？"
+          ],
+          "to": "ask"
+        }
+      ]
+    },
+    {
+      "id": "captain",
+      "text": [
+        "私は船長に電話した。",
+        "「船長！　大丈夫ですか？」",
+        "「ああ、まだ大丈夫だ。でも、もう空気があまりないんだ。ずっと穴を探しているが、どこにあるのかわからない。ヒカリに聞いても、何も言わないんだ」",
+        "「あの大きな音の後、船長の部屋では、私は何も言えないんです」とヒカリが私に言う。",
+        "「船長、ヒカリがドアを開けてくれないんです」と私は言った。",
+        "「それでいいんだ。ドアを開けると、二人とも死ぬぞ。俺のことはいいから、そこにいてくれ」"
+      ],
+      "english": [
+        "I phoned the captain.",
+        "“Captain! Are you all right?”",
+        "“Yeah, still all right. But there isn't much air left. I keep looking for the hole, but I don't know where it is. I ask Hikari, but she doesn't say anything.”",
+        "“Since that loud noise, I can't say anything in the captain's room,” Hikari tells me.",
+        "“Captain, Hikari won't open the door for me,” I said.",
+        "“That's how it should be. If you open the door, we'll both die. Never mind about me. Please stay where you are.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Hikari where the hole is.",
+          "answers": [
+            "穴はどこ？",
+            "穴はどこにあるの？",
+            "穴はどこだ？"
+          ],
+          "to": "hole"
+        },
+        {
+          "english": "Ask Hikari what you should do.",
+          "answers": [
+            "どうすればいい？",
+            "私はどうすればいい？",
+            "どうすればいいの？"
+          ],
+          "to": "ask"
+        },
+        {
+          "english": "Tell the captain you'll stay here.",
+          "answers": [
+            "はい、ここにいます。",
+            "ここにいます。"
+          ],
+          "to": "obey"
+        }
+      ]
+    },
+    {
+      "id": "obey",
+      "text": [
+        "「ありがとう。じゃあ、何か話してくれ。静かにしているのは嫌いなんだ」",
+        "私たちは、家族の話や、火星の話をする。でも、船長は疲れているようだ。もう、あまり話をしない。",
+        "「船長には、もうあまり時間がありません」とヒカリが私に言う。「私に質問はありませんか？」"
+      ],
+      "english": [
+        "“Thank you. Then talk to me about something. I don't like sitting here in silence.”",
+        "We talk about our families, and about Mars. But the captain seems to be tired. He isn't talking much anymore.",
+        "“The captain doesn't have much time left,” Hikari says to me. “Do you have any questions for me?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask Hikari where the hole is.",
+          "answers": [
+            "穴はどこ？",
+            "穴はどこにあるの？",
+            "穴はどこだ？"
+          ],
+          "to": "hole"
+        },
+        {
+          "english": "Just keep talking to the captain.",
+          "answers": [
+            "もっと話をする。",
+            "ずっと話をする。",
+            "電話でもっと話をする。"
+          ],
+          "to": "end_talk"
+        }
+      ]
+    },
+    {
+      "id": "ask",
+      "text": [
+        "「いい質問ですね」とヒカリが言う。「できることは、まだあります」",
+        "「まず、穴は小さいから、船長が自分で穴をふさぐ方法もあると思います。でも、あの大きな音の後、船長の部屋では、私は何も言えないんです。だから、船長は、穴がどこにあるのか知らないんです」",
+        "「それから、あなたの後ろに、宇宙服がひとつあります。その中には、空気があります。それを使うと、空気がない部屋でも大丈夫です」",
+        "「それを早く言ってよ！」",
+        "「質問がなかったからです」"
+      ],
+      "english": [
+        "“That's a good question,” says Hikari. “There are still things that can be done.”",
+        "“First: the hole is small, so I think there's a way for the captain to stop the air himself. But since that loud noise, I can't say anything in the captain's room. So he doesn't know where the hole is.”",
+        "“And then, behind you there's one spacesuit. There's air inside it. If you use it, you'll be all right even in a room without air.”",
+        "“You should have said so sooner!”",
+        "“That's because there wasn't a question.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask where the hole is.",
+          "answers": [
+            "穴はどこ？",
+            "穴はどこにあるの？",
+            "穴はどこだ？"
+          ],
+          "to": "hole"
+        },
+        {
+          "english": "Put on the suit.",
+          "answers": [
+            "それを着る。",
+            "私がそれを着る。"
+          ],
+          "to": "suit"
+        }
+      ]
+    },
+    {
+      "id": "hole",
+      "text": [
+        "「船長の机の後ろにあります。とても小さい穴です」とヒカリが言う。",
+        "私は、それを電話で船長に言った。",
+        "「机の後ろに……。あった！　でも、どうやって穴をふさぐんだ？　ここにあるのは、家族からの手紙と、大きな本だけだ。人がたくさん死ぬ話だよ。あと少しで終わりなのに、誰がみんなを殺したのか、まだわからないんだ」"
+      ],
+      "english": [
+        "“Behind the captain's desk. It's a very small hole,” says Hikari.",
+        "I told the captain that by phone.",
+        "“Behind the desk… There it is! But how do I stop the air? All I have here is a letter from my family and a big book. It's a story where lots of people die. I'm almost at the end, and I still don't know who killed them all.”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest the book.",
+          "answers": [
+            "本はどうですか？",
+            "その本はどうですか？",
+            "その本を使うのはどうですか？"
+          ],
+          "to": "end_book"
+        },
+        {
+          "english": "Suggest the letter.",
+          "answers": [
+            "手紙を使うのはどうですか？",
+            "その手紙を使うのはどうですか？"
+          ],
+          "to": "letter"
+        }
+      ]
+    },
+    {
+      "id": "letter",
+      "text": [
+        "船長は、穴の所に手紙を置く。すると、手紙は穴に入って、外に出て行く。",
+        "「ああ、家族からの手紙が……」と船長が言う。",
+        "「とても大事な手紙でしたね」とヒカリが私に言う。「でも、本は、穴よりずっと大きいですよ」",
+        "船長には、もう時間がない。ほかのことをする時間もない。でも、コンピューターを消すのは簡単だ。ヒカリを消すと、ドアを開けるのは私の仕事になる。"
+      ],
+      "english": [
+        "The captain puts the letter over the hole. And the letter goes into the hole, and goes outside.",
+        "“Ah, my family's letter…” says the captain.",
+        "“That was a very important letter, wasn't it?” Hikari says to me. “But the book is much bigger than the hole.”",
+        "The captain has no time left. There's no time to do other things. But switching off a computer is easy. If I switch Hikari off, opening the door becomes my job."
+      ],
+      "choices": [
+        {
+          "english": "Suggest the book to the captain.",
+          "answers": [
+            "本はどうですか？",
+            "その本はどうですか？",
+            "その本を使うのはどうですか？"
+          ],
+          "to": "end_book"
+        },
+        {
+          "english": "Switch her off and open the door yourself.",
+          "answers": [
+            "自分でドアを開ける。",
+            "私が自分でドアを開ける。",
+            "ヒカリはもういい。自分でドアを開ける。"
+          ],
+          "to": "end_empty"
+        }
+      ]
+    },
+    {
+      "id": "suit",
+      "text": [
+        "私は急いでその服を着る。",
+        "「ヒカリ、もう大丈夫だよ。船長の部屋のドアを開けて」",
+        "「ごめんなさい。それはできません。今、船のドアが開いています。だから、船の空気も全部、外に出て行くでしょう。その服の空気だけで火星に行くのは、無理だと思います」",
+        "でも、船長には時間がない。ヒカリを消すと、ドアを開けるのは私の仕事になる。"
+      ],
+      "english": [
+        "I hurry and put on the suit.",
+        "“Hikari, it's all right now. Open the door to the captain's room.”",
+        "“I'm sorry. I can't do that. The ship's door is open at the moment. So all the ship's air would go out too. I think it's impossible to get to Mars on just the air in that suit.”",
+        "But the captain has no time. If I switch Hikari off, opening the door becomes my job."
+      ],
+      "choices": [
+        {
+          "english": "Tell her to close the ship's door first.",
+          "answers": [
+            "まず、船のドアを閉めて。",
+            "まず船のドアを閉めて！",
+            "じゃあ、船のドアを閉めて。"
+          ],
+          "to": "open"
+        },
+        {
+          "english": "Switch her off and open the door yourself.",
+          "answers": [
+            "自分でドアを開ける。",
+            "私が自分でドアを開ける。",
+            "ヒカリはもういい。自分でドアを開ける。"
+          ],
+          "to": "end_empty"
+        }
+      ]
+    },
+    {
+      "id": "open",
+      "text": [
+        "「それは、とてもいい方法です」とヒカリが言う。ヒカリは、まず船のドアを閉めて、それから船長の部屋のドアを開けた。私は急いで船長の部屋に入る。",
+        "船長は、机の近くにいた。もう何も言わない。でも、まだ生きている。私は船長を連れて、小さな部屋に戻る。でも、今は、この部屋にも空気がない。",
+        "「早く、ここに空気を！」と私は言った。",
+        "「はい。ドアはどうしますか？」とヒカリが言う。"
+      ],
+      "english": [
+        "“That's a very good way to do it,” says Hikari. First she closed the ship's door, and then she opened the door to the captain's room. I hurry into the captain's room.",
+        "The captain was near his desk. He doesn't say anything anymore. But he's still alive. I bring him back to the small room. But now there's no air in this room either.",
+        "“Air in here, quickly!” I said.",
+        "“Yes. What shall I do with the doors?” says Hikari."
+      ],
+      "choices": [
+        {
+          "english": "Tell her to open the ship's door.",
+          "answers": [
+            "船のドアを開けて。",
+            "船のドアを開けて！",
+            "早く船のドアを開けて。"
+          ],
+          "to": "wrong"
+        },
+        {
+          "english": "Tell her to close the door on the side with the hole.",
+          "answers": [
+            "穴の方のドアを閉めて。",
+            "穴の方のドアを閉めて！",
+            "まず、穴の方のドアを閉めて。"
+          ],
+          "to": "end_good"
+        }
+      ]
+    },
+    {
+      "id": "wrong",
+      "text": [
+        "「ごめんなさい。それはできません」とヒカリが言う。「船長の部屋の穴は、まだそこにあります。今、船のドアを開けると、船の空気が全部、その穴から外に出て行くでしょう」",
+        "船長には、もう時間がない。"
+      ],
+      "english": [
+        "“I'm sorry. I can't do that,” says Hikari. “The hole in the captain's room is still there. If I open the ship's door now, all the ship's air will go out through that hole.”",
+        "The captain has no time left."
+      ],
+      "choices": [
+        {
+          "english": "Tell her to close the door on the side with the hole.",
+          "answers": [
+            "穴の方のドアを閉めて。",
+            "穴の方のドアを閉めて！",
+            "まず、穴の方のドアを閉めて。"
+          ],
+          "to": "end_good"
+        },
+        {
+          "english": "Switch her off and open the ship's door yourself.",
+          "answers": [
+            "自分で船のドアを開ける。",
+            "私が自分で船のドアを開ける。",
+            "ヒカリはもういい。自分で船のドアを開ける。"
+          ],
+          "to": "end_empty"
+        }
+      ]
+    },
+    {
+      "id": "end_book",
+      "text": [
+        "船長は、大きな本で穴をふさぐ。そして、私たちは少し待つ。",
+        "「もう大丈夫です。とてもいい方法でした」とヒカリが言う。そして、やっとドアを開けてくれた。",
+        "船長が部屋から出て来る。疲れているようだ。でも、大丈夫だ。",
+        "「火星に着くまで、あの本を読んではいけませんよ」とヒカリが船長に言う。",
+        "「えっ、あと少しで終わりなのに！　誰がみんなを殺したのか、まだわからないんだ」",
+        "「医者です」とヒカリが言った。",
+        "船長は、しばらく何も言わなかった。それから、ヒカリに言った。「今のは、質問じゃない！」",
+        "「ごめんなさい」とヒカリは言った。「でも、とてもいい本ですよ」"
+      ],
+      "english": [
+        "The captain blocks the hole with the big book. And we wait a little.",
+        "“It's all right now. That was a very good way to do it,” says Hikari. And at last she opened the door for me.",
+        "The captain comes out of the room. He looks tired. But he's all right.",
+        "“You mustn't read that book until we get to Mars,” Hikari says to the captain.",
+        "“What? But I'm almost at the end! I still don't know who killed them all!”",
+        "“It was the doctor,” said Hikari.",
+        "The captain said nothing for a while. Then he said to Hikari, “That wasn't a question!”",
+        "“I'm sorry,” said Hikari. “But it's a very good book.”"
+      ]
+    },
+    {
+      "id": "end_good",
+      "text": [
+        "ヒカリは船長の部屋のドアを閉めて、小さな部屋に空気を入れる。",
+        "「あれ……？　どうして俺はここにいるんだ？」と船長が言った。よかった！",
+        "「船長の部屋には、もう空気がありません。火星に着くまで、あの部屋に入ってはいけませんよ」とヒカリが言う。",
+        "「じゃあ、今日から、俺はどこで寝るんだ？」",
+        "ほかには、私の部屋しかない。だから、船長は私の部屋で寝ることになった。でも、寝ている時の船長は、とても大きな音を出す。",
+        "「ヒカリ、お願い。船長の部屋のドアを開けて」",
+        "「ごめんなさい。それはできません」"
+      ],
+      "english": [
+        "Hikari closes the door to the captain's room, and lets air into the small room.",
+        "“Huh…? Why am I here?” said the captain. Thank goodness!",
+        "“There's no air in your room anymore. You mustn't go into that room until we get to Mars,” says Hikari.",
+        "“Then where do I sleep from now on?”",
+        "The only other room is mine. So it was decided that the captain would sleep in my room. But the captain makes a very loud noise when he's asleep.",
+        "“Hikari, please. Open the door to the captain's room.”",
+        "“I'm sorry. I can't do that.”"
+      ]
+    },
+    {
+      "id": "end_off",
+      "text": [
+        "私はヒカリを消すことにした。船は、とても静かになった。",
+        "私は自分の手でドアを開けた。船の空気が、急に穴の方へ行く。私は船長の手を取る。そして、二人で部屋を出ると、すぐにドアを閉めた。",
+        "私たちは、まだ生きている！　でも、船には、もうあまり空気がない。火星に着くまで、私たちは、できるだけ静かにしていることにした。",
+        "次の日、私はもう一度ヒカリをつける。すると、ヒカリの声が戻って来た。",
+        "「私はヒカリです。あなたは誰ですか？」",
+        "ヒカリは、私たちのことを全部忘れたのだ。"
+      ],
+      "english": [
+        "I decided to switch Hikari off. The ship went very quiet.",
+        "I opened the door with my own hands. The ship's air suddenly rushes towards the hole. I take the captain's hand. And as soon as the two of us were out of the room, I closed the door.",
+        "We're still alive! But there isn't much air left in the ship. We decided to keep as quiet as we can until we get to Mars.",
+        "The next day, I switch Hikari on again. And Hikari's voice came back.",
+        "“I am Hikari. Who are you?”",
+        "Hikari has forgotten everything about us."
+      ]
+    },
+    {
+      "id": "end_empty",
+      "text": [
+        "私はヒカリを消すことにした。そして、自分の手でドアを開けた。すぐに、船の空気が穴の方へ行く。",
+        "私は船長を連れて、急いで船の中に戻る。そして、ドアを閉めた。船長も私も、生きている。でも、船には、もうほとんど空気がない。",
+        "私は急いで火星に電話した。すると、近くにいる船が、私たちを助けてくれることになった。",
+        "次の日、私たちはその船に乗る。そこから、私たちの船が見える。そこには、もう誰もいない。ヒカリも、もういない。"
+      ],
+      "english": [
+        "I decided to switch Hikari off. Then I opened the door with my own hands. Right away, the ship's air rushes towards the hole.",
+        "I take the captain with me and hurry back into the ship. And I closed the door. The captain and I are both alive. But there's hardly any air left in the ship.",
+        "I quickly phoned Mars. And it was arranged that a ship nearby would rescue us.",
+        "The next day, we board that ship. From there I can see our ship. There's nobody there anymore. And Hikari is gone too."
+      ]
+    },
+    {
+      "id": "end_talk",
+      "text": [
+        "船長は、子供の頃の話をしてくれた。そして、急に静かになった。私は何度も船長を呼ぶ。でも、船長は、もう何も言わなかった。",
+        "「船長は、亡くなったようです。とてもいい人でした」とヒカリが言う。",
+        "「何か、できることはなかったの？」",
+        "「あったと思います。穴は、船長の机の後ろにあります。とても小さい穴です。船長が自分で穴をふさぐ方法もあったでしょう」",
+        "「どうして何も言わなかったの？！」",
+        "「質問がなかったからです」"
+      ],
+      "english": [
+        "The captain told me about when he was a child. And then he suddenly went quiet. I call him again and again. But the captain didn't say anything anymore.",
+        "“The captain appears to have passed away. He was a very good man,” says Hikari.",
+        "“Wasn't there anything we could have done?”",
+        "“I think there was. The hole is behind the captain's desk. It's a very small hole. There would have been a way for the captain to stop the air himself, too.”",
+        "“Why didn't you say anything?!”",
+        "“Because there wasn't a question.”"
+      ]
+    }
+  ]
+}

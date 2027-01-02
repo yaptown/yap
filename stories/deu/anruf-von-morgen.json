@@ -1,0 +1,502 @@
+{
+  "language": "deu",
+  "grams": 1250,
+  "choice_grams": 1000,
+  "title": "Ich bin du",
+  "title_english": "I Am You",
+  "genre": "science fiction",
+  "names": [
+    "Robert"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "anrufen",
+        "ruft",
+        "rufe"
+      ],
+      "english": "to call (on the phone)"
+    },
+    {
+      "forms": [
+        "Stimme"
+      ],
+      "english": "voice"
+    },
+    {
+      "forms": [
+        "Geschichte"
+      ],
+      "english": "story"
+    },
+    {
+      "forms": [
+        "erzählen",
+        "erzähle"
+      ],
+      "english": "to tell"
+    },
+    {
+      "forms": [
+        "miteinander"
+      ],
+      "english": "with each other"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Ich bin noch bei der Arbeit, und ich habe heute noch viel zu tun. Da ruft mich jemand an.",
+        "„Hallo? Wer ist da?“",
+        "„Ich bin du“, sagt die Stimme. „Aber bei mir ist es schon morgen.“",
+        "Ich kenne die Stimme. Es ist meine Stimme!",
+        "„Es geht um Robert“, sagt sie.",
+        "Robert ist mein Bruder. Er ist sehr krank, das hat mir Mama erzählt. Aber wir zwei haben schon so lange nicht mehr miteinander gesprochen."
+      ],
+      "english": [
+        "I'm still at work, and I still have a lot to do today. Then someone calls me.",
+        "“Hello? Who's there?”",
+        "“I'm you,” says the voice. “But where I am, it's already tomorrow.”",
+        "I know the voice. It's my voice!",
+        "“It's about Robert,” it says.",
+        "Robert is my brother. He's very ill, Mom told me that. But the two of us haven't spoken to each other for such a long time."
+      ],
+      "choices": [
+        {
+          "english": "Say that you don't believe it.",
+          "answers": [
+            "Ich glaube das nicht.",
+            "Ich glaube dir nicht.",
+            "Das kann nicht sein."
+          ],
+          "to": "proof"
+        },
+        {
+          "english": "Ask what's wrong with Robert.",
+          "answers": [
+            "Was ist mit Robert?",
+            "Was ist denn mit Robert?"
+          ],
+          "to": "news"
+        }
+      ]
+    },
+    {
+      "id": "proof",
+      "text": [
+        "„Ich weiß, das ist verrückt“, sagt die Stimme. „Aber warte. Gleich geht die Tür auf. Eine Frau kommt rein und will dir einen Kaffee bringen.“",
+        "Die Tür geht auf. Es ist eine Frau von der Arbeit.",
+        "„Hallo!“, sagt sie. „Soll ich dir einen Kaffee bringen?“",
+        "„Nein, danke.“",
+        "Sie geht wieder. Jetzt glaube ich es: Ich spreche mit mir selbst.",
+        "„Und was ist mit Robert?“",
+        "„Robert wird heute Abend sterben“, sagt die Stimme. „Bei mir ist er schon tot. Er war ganz allein zu Hause, und ich war noch bei der Arbeit.“",
+        "„Kann ihm denn niemand helfen?“",
+        "„Nein. Er ist zu krank. Aber du kannst noch zu ihm gehen. Ich kann das nicht mehr.“ Dann ist die Stimme weg.",
+        "Soll ich wirklich zu ihm gehen? Er hat früher viel Geld von mir bekommen, und ich habe es nie wieder gesehen. Deshalb sprechen wir nicht mehr miteinander."
+      ],
+      "english": [
+        "“I know, it's crazy,” says the voice. “But wait. In a moment the door will open. A woman will come in and want to bring you a coffee.”",
+        "The door opens. It's a woman from work.",
+        "“Hi!” she says. “Shall I bring you a coffee?”",
+        "“No, thanks.”",
+        "She leaves again. Now I believe it: I'm talking to myself.",
+        "“And what about Robert?”",
+        "“Robert is going to die this evening,” says the voice. “Where I am, he's already dead. He was all alone at home, and I was still at work.”",
+        "“Can't anybody help him?”",
+        "“No. He's too ill. But you can still go to him. I can't anymore.” Then the voice is gone.",
+        "Should I really go to him? He got a lot of money from me in the past, and I never saw it again. That's why we don't speak to each other anymore."
+      ],
+      "choices": [
+        {
+          "english": "Go to Robert right away.",
+          "answers": [
+            "Ich gehe sofort zu Robert.",
+            "Ich gehe jetzt zu Robert.",
+            "Ich muss sofort zu Robert."
+          ],
+          "to": "go"
+        },
+        {
+          "english": "Call Robert first.",
+          "answers": [
+            "Ich will Robert zuerst anrufen.",
+            "Zuerst will ich Robert anrufen.",
+            "Ich will Robert anrufen."
+          ],
+          "to": "phone"
+        },
+        {
+          "english": "Decide that you don't want to see him.",
+          "answers": [
+            "Ich will ihn nicht sehen.",
+            "Ich will Robert nicht sehen."
+          ],
+          "to": "refuse"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "text": [
+        "„Robert wird heute Abend sterben“, sagt die Stimme. „Bei mir ist er schon tot. Er war ganz allein zu Hause, und ich war noch bei der Arbeit.“",
+        "„Kann ihm denn niemand helfen?“",
+        "„Nein. Er ist zu krank. Aber du kannst noch zu ihm gehen. Ich kann das nicht mehr.“ Dann ist die Stimme weg.",
+        "Das ist doch verrückt! Aber es war meine Stimme, und ich glaube ihr.",
+        "Soll ich wirklich zu ihm gehen? Er hat früher viel Geld von mir bekommen, und ich habe es nie wieder gesehen. Deshalb sprechen wir nicht mehr miteinander."
+      ],
+      "english": [
+        "“Robert is going to die this evening,” says the voice. “Where I am, he's already dead. He was all alone at home, and I was still at work.”",
+        "“Can't anybody help him?”",
+        "“No. He's too ill. But you can still go to him. I can't anymore.” Then the voice is gone.",
+        "This is crazy! But it was my voice, and I believe it.",
+        "Should I really go to him? He got a lot of money from me in the past, and I never saw it again. That's why we don't speak to each other anymore."
+      ],
+      "choices": [
+        {
+          "english": "Go to Robert right away.",
+          "answers": [
+            "Ich gehe sofort zu Robert.",
+            "Ich gehe jetzt zu Robert.",
+            "Ich muss sofort zu Robert."
+          ],
+          "to": "go"
+        },
+        {
+          "english": "Call Robert first.",
+          "answers": [
+            "Ich will Robert zuerst anrufen.",
+            "Zuerst will ich Robert anrufen.",
+            "Ich will Robert anrufen."
+          ],
+          "to": "phone"
+        },
+        {
+          "english": "Decide that you don't want to see him.",
+          "answers": [
+            "Ich will ihn nicht sehen.",
+            "Ich will Robert nicht sehen."
+          ],
+          "to": "refuse"
+        }
+      ]
+    },
+    {
+      "id": "refuse",
+      "text": [
+        "Ich will arbeiten, aber es geht nicht. Ich muss immer an Robert denken.",
+        "Als wir Kinder waren, hatte ich oft Angst und konnte nicht schlafen. Dann hat mir Robert immer eine Geschichte erzählt.",
+        "Und heute Abend ist er allein. Vielleicht hat er auch Angst."
+      ],
+      "english": [
+        "I want to work, but I can't. I keep thinking about Robert.",
+        "When we were children, I was often scared and couldn't sleep. Then Robert always told me a story.",
+        "And this evening he's alone. Maybe he's scared too."
+      ],
+      "choices": [
+        {
+          "english": "Go to Robert after all.",
+          "answers": [
+            "Ich gehe doch zu Robert.",
+            "Ich gehe jetzt zu Robert.",
+            "Ich muss zu Robert."
+          ],
+          "to": "go"
+        },
+        {
+          "english": "Say that you have to work.",
+          "answers": [
+            "Ich muss arbeiten.",
+            "Ich muss noch arbeiten.",
+            "Ich muss jetzt arbeiten."
+          ],
+          "to": "end_late"
+        }
+      ]
+    },
+    {
+      "id": "phone",
+      "text": [
+        "„Ja?“, sagt Robert. Er spricht sehr langsam.",
+        "„Hallo, Robert. Ich bin's.“",
+        "„Du? Das ist schön“, sagt er. „Ich wollte dich auch schon so oft anrufen. Aber ich hatte Angst, wegen dem Geld.“",
+        "„Wie geht es dir?“",
+        "„Nicht so gut“, sagt Robert. „Ich bin sehr müde.“",
+        "Er weiß noch nicht, dass er heute Abend sterben wird."
+      ],
+      "english": [
+        "“Yes?” says Robert. He speaks very slowly.",
+        "“Hello, Robert. It's me.”",
+        "“You? That's nice,” he says. “I've wanted to call you so often too. But I was afraid, because of the money.”",
+        "“How are you?”",
+        "“Not so well,” says Robert. “I'm very tired.”",
+        "He doesn't know yet that he's going to die this evening."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're coming to him now.",
+          "answers": [
+            "Ich komme jetzt zu dir.",
+            "Ich komme sofort zu dir."
+          ],
+          "to": "invited"
+        },
+        {
+          "english": "Tell him that he should sleep.",
+          "answers": [
+            "Du solltest schlafen.",
+            "Du solltest jetzt schlafen."
+          ],
+          "to": "end_phone"
+        }
+      ]
+    },
+    {
+      "id": "go",
+      "text": [
+        "Dann bin ich bei Robert. Er macht die Tür auf, und ich sehe sofort, wie krank er ist.",
+        "„Du?“, sagt er. „Was machst du denn hier? Geht es um das Geld? Ich habe es nicht mehr.“",
+        "Er weiß noch nicht, dass er heute Abend sterben wird."
+      ],
+      "english": [
+        "Then I'm at Robert's place. He opens the door, and I see right away how ill he is.",
+        "“You?” he says. “What are you doing here? Is it about the money? I don't have it anymore.”",
+        "He doesn't know yet that he's going to die this evening."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you don't want any money.",
+          "answers": [
+            "Ich will kein Geld.",
+            "Ich will das Geld nicht.",
+            "Ich brauche das Geld nicht."
+          ],
+          "to": "evening"
+        },
+        {
+          "english": "Tell him that he's going to die this evening.",
+          "answers": [
+            "Du wirst heute Abend sterben.",
+            "Du wirst heute sterben."
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "invited",
+      "text": [
+        "Dann bin ich bei Robert. Er macht die Tür auf, und ich sehe sofort, wie krank er ist.",
+        "„Du bist wirklich gekommen! Danke“, sagt er. „Aber dein Geld habe ich leider nicht mehr.“"
+      ],
+      "english": [
+        "Then I'm at Robert's place. He opens the door, and I see right away how ill he is.",
+        "“You really came! Thank you,” he says. “But I'm afraid I don't have your money anymore.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you don't want any money.",
+          "answers": [
+            "Ich will kein Geld.",
+            "Ich will das Geld nicht.",
+            "Ich brauche das Geld nicht."
+          ],
+          "to": "evening"
+        },
+        {
+          "english": "Tell him that he's going to die this evening.",
+          "answers": [
+            "Du wirst heute Abend sterben.",
+            "Du wirst heute sterben."
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "evening",
+      "text": [
+        "„Kein Geld?“, sagt Robert. „Dann bist du einfach so gekommen?“",
+        "„Ja. Du bist doch mein Bruder.“",
+        "„Danke“, sagt er. „Und das mit dem Geld tut mir leid.“",
+        "Er muss wieder ins Bett, und ich bringe ihm Tee.",
+        "„Ich bin so müde“, sagt er später. „Aber ich kann nicht schlafen. Früher war das bei dir so, weißt du noch? Alles hat dir Angst gemacht. Und dann habe ich dir immer eine Geschichte erzählt.“"
+      ],
+      "english": [
+        "“No money?” says Robert. “So you just came to see me?”",
+        "“Yes. You're my brother, after all.”",
+        "“Thank you,” he says. “And I'm sorry about the money.”",
+        "He has to go back to bed, and I bring him tea.",
+        "“I'm so tired,” he says later. “But I can't sleep. In the old days it was like that with you, remember? Everything scared you. And then I always told you a story.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask if you should tell him a story.",
+          "answers": [
+            "Soll ich dir eine Geschichte erzählen?",
+            "Soll ich eine Geschichte erzählen?"
+          ],
+          "to": "end_mine"
+        },
+        {
+          "english": "Ask if he can tell you a story.",
+          "answers": [
+            "Kannst du mir eine Geschichte erzählen?",
+            "Kannst du mir heute eine Geschichte erzählen?"
+          ],
+          "to": "end_his"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "„Heute?“, sagt Robert. „Woher willst du das wissen?“",
+        "„Jemand hat mich heute angerufen, und es war meine Stimme! Bei ihr war es schon morgen, und du warst tot.“",
+        "„Du warst schon immer ein bisschen verrückt“, sagt er. Dann muss er wieder ins Bett, und ich bringe ihm Tee.",
+        "„Aber ich glaube dir“, sagt er. „Mir geht es heute gar nicht gut. Danke, dass du da bist. Und das mit dem Geld tut mir leid.“",
+        "„Es ist doch nur Geld.“"
+      ],
+      "english": [
+        "“Today?” says Robert. “How would you know that?”",
+        "“Someone called me today, and it was my voice! Where it was, it was already tomorrow, and you were dead.”",
+        "“You always were a bit crazy,” he says. Then he has to go back to bed, and I bring him tea.",
+        "“But I believe you,” he says. “I'm not at all well today. Thank you for being here. And I'm sorry about the money.”",
+        "“It's only money.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he's scared.",
+          "answers": [
+            "Hast du Angst?",
+            "Hast du jetzt Angst?"
+          ],
+          "to": "end_knows"
+        },
+        {
+          "english": "Ask if you should call Mom.",
+          "answers": [
+            "Soll ich Mama anrufen?",
+            "Wollen wir Mama anrufen?"
+          ],
+          "to": "end_mama"
+        }
+      ]
+    },
+    {
+      "id": "end_mine",
+      "text": [
+        "„Ja, bitte“, sagt Robert.",
+        "„Da war mal ein Kind, das hatte immer Angst. Und es hatte einen Bruder, der hatte nie Angst.“",
+        "„Ich glaube, ich kenne den Bruder“, sagt Robert. „Aber er hatte auch oft Angst.“",
+        "„Und jetzt?“",
+        "„Jetzt nicht mehr.“",
+        "Ich erzähle weiter, bis er nichts mehr sagt. Er liegt ganz ruhig da. Er ist tot.",
+        "Robert hatte keine Angst mehr, und er war nicht allein."
+      ],
+      "english": [
+        "“Yes, please,” says Robert.",
+        "“There once was a child who was always scared. And the child had a brother who was never scared.”",
+        "“I think I know that brother,” says Robert. “But he was often scared too.”",
+        "“And now?”",
+        "“Not anymore.”",
+        "I go on telling the story until he doesn't say anything anymore. He lies there very peacefully. He's dead.",
+        "Robert wasn't scared anymore, and he wasn't alone."
+      ]
+    },
+    {
+      "id": "end_his",
+      "text": [
+        "„Ja, gern“, sagt Robert. Er spricht sehr langsam.",
+        "„Es war einmal ein Hund, der wollte schwimmen lernen. Aber das Wasser war so kalt, und er hatte Angst.“",
+        "Das ist eine Geschichte von früher. Ich kenne sie gut.",
+        "„Und was hat der Hund dann gemacht?“",
+        "Aber Robert sagt nichts mehr. Er liegt ganz ruhig da. Er ist tot.",
+        "Aber ich möchte die Geschichte noch fertig erzählen: Der Hund geht ins Wasser, und es ist gar nicht so kalt. Und dann kann er schwimmen."
+      ],
+      "english": [
+        "“Yes, sure,” says Robert. He speaks very slowly.",
+        "“Once upon a time there was a dog who wanted to learn to swim. But the water was so cold, and he was scared.”",
+        "It's a story from the old days. I know it well.",
+        "“And then what did the dog do?”",
+        "But Robert doesn't say anything more. He lies there very peacefully. He's dead.",
+        "But I want to finish telling the story: the dog goes into the water, and it isn't so cold at all. And then he can swim."
+      ]
+    },
+    {
+      "id": "end_knows",
+      "text": [
+        "„Ein bisschen“, sagt Robert. „Und du?“",
+        "„Ich auch.“",
+        "„Früher habe ich dir dann immer eine Geschichte erzählt“, sagt er.",
+        "„Heute erzähle ich dir eine.“",
+        "„Gern“, sagt Robert.",
+        "Ich erzähle ihm alles, was ich noch von früher weiß. Dann liegt er ganz ruhig da. Er ist tot.",
+        "Er ist nicht allein gestorben. Ich war bei ihm."
+      ],
+      "english": [
+        "“A little,” says Robert. “And you?”",
+        "“Me too.”",
+        "“In the old days I always told you a story then,” he says.",
+        "“Today I'll tell you one.”",
+        "“I'd like that,” says Robert.",
+        "I tell him everything I still remember from the old days. Then he lies there very peacefully. He's dead.",
+        "He didn't die alone. I was with him."
+      ]
+    },
+    {
+      "id": "end_mama",
+      "text": [
+        "„Ja, bitte“, sagt Robert. „Aber sie soll das mit heute Abend nicht wissen. Das macht ihr nur Angst.“",
+        "Ich rufe Mama an, und sie kommt sofort.",
+        "„Ist jetzt wieder alles gut bei euch?“, sagt sie. „Endlich!“ Sie ist so glücklich.",
+        "Wir sprechen über früher, alle drei. Robert ist sehr müde, aber er ist glücklich.",
+        "Mama will ihm noch etwas sagen. Aber er liegt ganz ruhig da. Er ist tot.",
+        "„Wir waren beide bei ihm“, sagt Mama später. „Es ist gut, dass du mich angerufen hast.“"
+      ],
+      "english": [
+        "“Yes, please,” says Robert. “But she shouldn't know about this evening. It'll only scare her.”",
+        "I call Mom, and she comes right away.",
+        "“Is everything all right between you two again?” she says. “At last!” She's so happy.",
+        "We talk about the old days, all three of us. Robert is very tired, but he's happy.",
+        "Mom wants to tell him one more thing. But he lies there very peacefully. He's dead.",
+        "“We were both with him,” Mom says later. “It's good that you called me.”"
+      ]
+    },
+    {
+      "id": "end_phone",
+      "text": [
+        "„Ja“, sagt Robert. „Kommst du morgen zu mir?“",
+        "„Ja, morgen.“",
+        "Aber ich weiß: Morgen ist es zu spät. Ich sollte jetzt zu ihm gehen. Aber ich habe Angst, ihn sterben zu sehen, und ich gehe nicht.",
+        "Später ruft mich Mama an. Sie wollte Robert Essen bringen, aber er war schon tot.",
+        "Wir haben noch einmal miteinander gesprochen, und das ist gut. Aber dann war er doch allein."
+      ],
+      "english": [
+        "“Yes,” says Robert. “Will you come and see me tomorrow?”",
+        "“Yes, tomorrow.”",
+        "But I know that tomorrow is too late. I should go to him now. But I'm afraid of seeing him die, and I don't go.",
+        "Later Mom calls me. She wanted to bring Robert some food, but he was already dead.",
+        "We talked one more time, and that's good. But then he was alone after all."
+      ]
+    },
+    {
+      "id": "end_late",
+      "text": [
+        "Ich gehe erst nach Hause, als alles fertig ist. Dann ruft mich Mama an. Sie wollte Robert Essen bringen, aber er war schon tot. Er war ganz allein.",
+        "Ich kann nicht schlafen. Ich denke nicht an das Geld. Ich denke nur an Robert.",
+        "Und dann ist es morgen. Ich weiß, was ich jetzt tun muss. Ich rufe mich selbst an.",
+        "„Hallo? Wer ist da?“, sagt meine Stimme.",
+        "„Ich bin du. Es geht um Robert.“"
+      ],
+      "english": [
+        "I don't go home until everything is finished. Then Mom calls me. She wanted to bring Robert some food, but he was already dead. He was all alone.",
+        "I can't sleep. I'm not thinking about the money. I'm only thinking about Robert.",
+        "And then it's tomorrow. I know what I have to do now. I call myself.",
+        "“Hello? Who's there?” says my voice.",
+        "“I'm you. It's about Robert.”"
+      ]
+    }
+  ]
+}

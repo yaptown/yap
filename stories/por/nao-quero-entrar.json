@@ -1,0 +1,453 @@
+{
+  "language": "por",
+  "grams": 400,
+  "choice_grams": 400,
+  "title": "Não quero entrar",
+  "title_english": "I Don't Want to Go In",
+  "genre": "family",
+  "names": [
+    "Davi"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "escola"
+      ],
+      "english": "school"
+    },
+    {
+      "forms": [
+        "entrar",
+        "entra",
+        "entram"
+      ],
+      "english": "to go in"
+    },
+    {
+      "forms": [
+        "dinossauro"
+      ],
+      "english": "dinosaur"
+    },
+    {
+      "forms": [
+        "medo"
+      ],
+      "english": "fear (estou com medo: I'm afraid)"
+    },
+    {
+      "forms": [
+        "ficar"
+      ],
+      "english": "to stay"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "O Davi é meu filho. Hoje ele vai para a escola. Ele nunca foi para a escola antes.",
+        "A gente já está aqui. Todo mundo entra, mas o Davi não.",
+        "— Eu não quero entrar! E o meu dinossauro também não!"
+      ],
+      "english": [
+        "Davi is my son. Today he's going to school. He has never been to school before.",
+        "We're already here. Everybody goes in, but Davi doesn't.",
+        "“I don't want to go in! And my dinosaur doesn't either!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him why he doesn't want to go in.",
+          "answers": [
+            "Por que você não quer entrar?",
+            "Por que não quer entrar?"
+          ],
+          "to": "why"
+        },
+        {
+          "english": "Tell him that he has to go in.",
+          "answers": [
+            "Você tem que entrar.",
+            "Mas você tem que entrar."
+          ],
+          "to": "must"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "— Porque o dinossauro está com medo.",
+        "— E você? Também está com medo?",
+        "— Só um pouco. Eu não sei quem está lá."
+      ],
+      "english": [
+        "“Because the dinosaur is afraid.”",
+        "“And you? Are you afraid too?”",
+        "“Just a little. I don't know who's in there.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the dinosaur can go in with him.",
+          "answers": [
+            "O dinossauro pode entrar com você.",
+            "Seu dinossauro pode entrar com você."
+          ],
+          "to": "dino"
+        },
+        {
+          "english": "Tell him that you're going to go in with him.",
+          "answers": [
+            "Eu vou entrar com você.",
+            "Vou entrar com você."
+          ],
+          "to": "inside"
+        }
+      ]
+    },
+    {
+      "id": "must",
+      "text": [
+        "— Não vou! Eu estou com medo, e o dinossauro também! Eu quero ir embora!"
+      ],
+      "english": [
+        "“I won't! I'm afraid, and so is the dinosaur! I want to leave!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the dinosaur can go in with him.",
+          "answers": [
+            "O dinossauro pode entrar com você.",
+            "Seu dinossauro pode entrar com você."
+          ],
+          "to": "dino"
+        },
+        {
+          "english": "Tell him all right, let's go home.",
+          "answers": [
+            "Está bem, vamos para casa.",
+            "Tudo bem, vamos para casa."
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "dino",
+      "text": [
+        "— Ele pode?",
+        "— Pode, sim.",
+        "Mas o Davi ainda não entra. E tem mais alguém que não entra. Ela está ali com a mãe dela.",
+        "— Por que ela não entra?"
+      ],
+      "english": [
+        "“Can he?”",
+        "“Yes, he can.”",
+        "But Davi still doesn't go in. And there's someone else who isn't going in. She's over there with her mother.",
+        "“Why isn't she going in?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you think she's afraid.",
+          "answers": [
+            "Acho que ela está com medo.",
+            "Eu acho que ela está com medo."
+          ],
+          "to": "afraid"
+        },
+        {
+          "english": "Tell him that he can talk to her.",
+          "answers": [
+            "Você pode falar com ela."
+          ],
+          "to": "talk"
+        }
+      ]
+    },
+    {
+      "id": "afraid",
+      "text": [
+        "— Como eu?",
+        "— É, como você.",
+        "— Mas ela não tem um dinossauro!"
+      ],
+      "english": [
+        "“Like me?”",
+        "“Yes, like you.”",
+        "“But she doesn't have a dinosaur!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that he can talk to her.",
+          "answers": [
+            "Você pode falar com ela."
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Tell him that his dinosaur can talk to her.",
+          "answers": [
+            "Seu dinossauro pode falar com ela.",
+            "O dinossauro pode falar com ela.",
+            "O seu dinossauro pode falar com ela."
+          ],
+          "to": "dinotalk"
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "O Davi vai até lá.",
+        "— Ei! Eu sou o Davi, e esse é o meu dinossauro. A gente está com medo de entrar.",
+        "— Eu também!",
+        "— Então vamos entrar, eu e você?",
+        "— Vamos!",
+        "Agora o Davi está comigo de novo.",
+        "— Ela quer entrar comigo! E você, o que vai fazer?",
+        "— Eu vou para casa.",
+        "— Você vai sem ninguém? Quer o meu dinossauro?"
+      ],
+      "english": [
+        "Davi goes over there.",
+        "“Hey! I'm Davi, and this is my dinosaur. We're afraid to go in.”",
+        "“Me too!”",
+        "“Then shall we go in, you and me?”",
+        "“Let's!”",
+        "Now Davi is with me again.",
+        "“She wants to go in with me! And you, what are you going to do?”",
+        "“I'm going home.”",
+        "“You're going all by yourself? Do you want my dinosaur?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you do.",
+          "answers": [
+            "Quero, sim.",
+            "Sim, eu quero.",
+            "Eu quero, sim."
+          ],
+          "to": "withme"
+        },
+        {
+          "english": "Tell him no, the dinosaur has to go in with him.",
+          "answers": [
+            "Não, ele tem que entrar com você.",
+            "Não, o dinossauro tem que entrar com você."
+          ],
+          "to": "three"
+        }
+      ]
+    },
+    {
+      "id": "dinotalk",
+      "text": [
+        "O Davi vai até lá com o dinossauro.",
+        "— Ei! Eu sou o dinossauro do Davi. Você tem medo de mim?",
+        "— De você, não! Eu estou com medo de entrar.",
+        "— O Davi também! Você quer entrar com ele?",
+        "— Quero!",
+        "Agora o Davi está comigo de novo.",
+        "— Ela quer entrar comigo! E você, o que vai fazer?",
+        "— Eu vou para casa.",
+        "— Você vai sem ninguém? Quer o meu dinossauro?"
+      ],
+      "english": [
+        "Davi goes over there with the dinosaur.",
+        "“Hey! I'm Davi's dinosaur. Are you afraid of me?”",
+        "“Of you? No! I'm afraid to go in.”",
+        "“So is Davi! Do you want to go in with him?”",
+        "“Yes, I do!”",
+        "Now Davi is with me again.",
+        "“She wants to go in with me! And you, what are you going to do?”",
+        "“I'm going home.”",
+        "“You're going all by yourself? Do you want my dinosaur?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you do.",
+          "answers": [
+            "Quero, sim.",
+            "Sim, eu quero.",
+            "Eu quero, sim."
+          ],
+          "to": "withme"
+        },
+        {
+          "english": "Tell him no, the dinosaur has to go in with him.",
+          "answers": [
+            "Não, ele tem que entrar com você.",
+            "Não, o dinossauro tem que entrar com você."
+          ],
+          "to": "three"
+        }
+      ]
+    },
+    {
+      "id": "withme",
+      "text": [
+        "Agora o dinossauro está comigo. O Davi entra com ela, e eu vou para casa.",
+        "Depois da escola, o Davi já está em casa.",
+        "— O dinossauro está bem?",
+        "— Está. E você? Ainda está com medo?",
+        "— Eu não! Amanhã ele pode entrar com a gente!"
+      ],
+      "english": [
+        "Now I have the dinosaur. Davi goes in with her, and I go home.",
+        "After school, Davi is home.",
+        "“Is the dinosaur all right?”",
+        "“Yes, he is. And you? Are you still afraid?”",
+        "“Not me! Tomorrow he can go in with us!”"
+      ]
+    },
+    {
+      "id": "three",
+      "text": [
+        "— Está bem. Então ele vai comigo!",
+        "Eles entram, os três: ele, ela e o dinossauro. E eu vou para casa.",
+        "Depois da escola, o Davi já está em casa.",
+        "— O dinossauro ainda está com medo?",
+        "— Não! Agora todo mundo quer falar com ele!"
+      ],
+      "english": [
+        "“All right. Then he's going with me!”",
+        "They go in, the three of them: him, her and the dinosaur. And I go home.",
+        "After school, Davi is home.",
+        "“Is the dinosaur still afraid?”",
+        "“No! Now everybody wants to talk to him!”"
+      ]
+    },
+    {
+      "id": "inside",
+      "text": [
+        "Agora eu estou na escola com o Davi e o dinossauro. Alguém quer falar com o Davi.",
+        "— Esse dinossauro é seu?",
+        "— É meu, sim! E ele não está mais com medo!",
+        "O Davi também não está mais com medo. Agora ele quer falar comigo.",
+        "— Você vai ficar aqui?"
+      ],
+      "english": [
+        "Now I'm in the school with Davi and the dinosaur. Someone wants to talk to Davi.",
+        "“Is that dinosaur yours?”",
+        "“Yes, it's mine! And he isn't afraid any more!”",
+        "Davi isn't afraid any more either. Now he wants to talk to me.",
+        "“Are you going to stay here?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you're going home.",
+          "answers": [
+            "Eu vou para casa.",
+            "Vou para casa."
+          ],
+          "to": "letgo"
+        },
+        {
+          "english": "Tell him that you want to stay here with him.",
+          "answers": [
+            "Quero ficar aqui com você.",
+            "Eu quero ficar aqui com você."
+          ],
+          "to": "stay"
+        }
+      ]
+    },
+    {
+      "id": "letgo",
+      "text": [
+        "— Está bem! Ninguém aqui está com o pai ou com a mãe. Só eu!",
+        "Então eu vou para casa sem ele.",
+        "Depois da escola, o Davi já está em casa.",
+        "— E aí? Você ainda tem medo da escola?",
+        "— Eu não! Amanhã você não precisa entrar comigo!"
+      ],
+      "english": [
+        "“All right! Nobody here is with their father or mother. Just me!”",
+        "So I go home without him.",
+        "After school, Davi is home.",
+        "“So? Are you still afraid of school?”",
+        "“Not me! Tomorrow you don't need to go in with me!”"
+      ]
+    },
+    {
+      "id": "stay",
+      "text": [
+        "— Mas ninguém aqui está com o pai ou com a mãe. Só eu!",
+        "— Eu só quero ficar mais um pouco, por favor!",
+        "— Não! Você tem que ir embora. Eu estou muito bem aqui!",
+        "O Davi não está mais com medo. Agora quem está com medo sou eu."
+      ],
+      "english": [
+        "“But nobody here is with their father or mother. Just me!”",
+        "“I just want to stay a little longer, please!”",
+        "“No! You have to leave. I'm just fine here!”",
+        "Davi isn't afraid any more. Now I'm the one who's afraid."
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "Agora o Davi está em casa comigo. Mas aqui não tem ninguém e não tem nada para fazer.",
+        "— O dinossauro não está bem.",
+        "— Por que não?",
+        "— Porque todo mundo está na escola, e ele não. Agora ele quer ir para a escola!"
+      ],
+      "english": [
+        "Now Davi is home with me. But there's nobody here and there's nothing to do.",
+        "“The dinosaur isn't all right.”",
+        "“Why not?”",
+        "“Because everybody is at school, and he isn't. Now he wants to go to school!”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest going to the school now.",
+          "answers": [
+            "Vamos para a escola agora?",
+            "Vamos para a escola agora.",
+            "Então vamos para a escola agora."
+          ],
+          "to": "again"
+        },
+        {
+          "english": "Tell him not today, tomorrow.",
+          "answers": [
+            "Hoje não. Amanhã.",
+            "Hoje não, amanhã.",
+            "Hoje, não. Amanhã."
+          ],
+          "to": "tomorrow"
+        }
+      ]
+    },
+    {
+      "id": "again",
+      "text": [
+        "A gente está na escola de novo.",
+        "— O dinossauro ainda quer entrar?",
+        "— Quer. Mas ele está com um pouco de medo.",
+        "— E você?",
+        "— Eu também. Mas ele quer entrar comigo. Então eu vou!",
+        "E o Davi entra na escola com o dinossauro."
+      ],
+      "english": [
+        "We're at the school again.",
+        "“Does the dinosaur still want to go in?”",
+        "“Yes. But he's a little afraid.”",
+        "“And you?”",
+        "“Me too. But he wants to go in with me. So I'm going!”",
+        "And Davi goes into the school with the dinosaur."
+      ]
+    },
+    {
+      "id": "tomorrow",
+      "text": [
+        "À noite, o Davi está falando com o dinossauro.",
+        "— Amanhã você vai para a escola. Eu sei que você está com medo. Eu também estou. Mas eu vou entrar com você."
+      ],
+      "english": [
+        "At night, Davi is talking to the dinosaur.",
+        "“Tomorrow you're going to school. I know you're afraid. I am too. But I'm going to go in with you.”"
+      ]
+    }
+  ]
+}

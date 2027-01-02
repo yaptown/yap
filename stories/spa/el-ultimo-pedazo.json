@@ -1,0 +1,419 @@
+{
+  "language": "spa",
+  "grams": 200,
+  "choice_grams": 200,
+  "title": "El último pedazo",
+  "title_english": "The Last Piece",
+  "genre": "everyday",
+  "names": [
+    "Miguel",
+    "Isabel"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "pastel"
+      ],
+      "english": "cake"
+    },
+    {
+      "forms": [
+        "pedazo"
+      ],
+      "english": "piece"
+    },
+    {
+      "forms": [
+        "último"
+      ],
+      "english": "last"
+    },
+    {
+      "forms": [
+        "amiga"
+      ],
+      "english": "friend (a girl or woman)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Isabel es mi amiga, y hoy está aquí.",
+        "Hay pastel, pero solo hay un pedazo. Es el último.",
+        "Es de mi padre, Miguel. Pero ahora él no está.",
+        "—¡Pastel! ¿De quién es?"
+      ],
+      "english": [
+        "Isabel is my friend, and she's here today.",
+        "There's cake, but there's only one piece. It's the last one.",
+        "It belongs to my father, Miguel. But he isn't here now.",
+        "“Cake! Whose is it?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that it's your father's.",
+          "answers": [
+            "Es de mi padre.",
+            "El pastel es de mi padre.",
+            "Es de Miguel."
+          ],
+          "to": "dad"
+        },
+        {
+          "english": "Tell her that it's your piece.",
+          "answers": [
+            "Es mi pedazo."
+          ],
+          "to": "mine"
+        },
+        {
+          "english": "Tell her that it's her piece.",
+          "answers": [
+            "Es tu pedazo."
+          ],
+          "to": "offer"
+        }
+      ]
+    },
+    {
+      "id": "dad",
+      "text": [
+        "—¿Y dónde está él?",
+        "—No está aquí.",
+        "—Él no está, pero el pastel sí. ¡Por favor! ¡Me gusta mucho!"
+      ],
+      "english": [
+        "“And where is he?”",
+        "“He isn't here.”",
+        "“He isn't here, but the cake is. Please! I really like it!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her no, it's your father's.",
+          "answers": [
+            "No, es de mi padre.",
+            "No, el pastel es de mi padre.",
+            "No, es de Miguel."
+          ],
+          "to": "wait"
+        },
+        {
+          "english": "Tell her OK, it's her piece.",
+          "answers": [
+            "Está bien, es tu pedazo."
+          ],
+          "to": "hers"
+        }
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "—¿Y no hay más?",
+        "—No. Es el último pedazo.",
+        "—¿Y yo? ¡Me gusta mucho el pastel!"
+      ],
+      "english": [
+        "“And there isn't any more?”",
+        "“No. It's the last piece.”",
+        "“What about me? I really like cake!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her the truth: it's your father's.",
+          "answers": [
+            "La verdad es que es de mi padre.",
+            "Es de mi padre, la verdad."
+          ],
+          "to": "wait_mine"
+        },
+        {
+          "english": "Tell her no, it's your piece.",
+          "answers": [
+            "No, es mi pedazo."
+          ],
+          "to": "ate"
+        }
+      ]
+    },
+    {
+      "id": "offer",
+      "text": [
+        "—¿De verdad? ¡Pero es el último!",
+        "—Lo sé.",
+        "—¿De verdad está bien?"
+      ],
+      "english": [
+        "“Really? But it's the last one!”",
+        "“I know.”",
+        "“Is it really OK?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, it's OK.",
+          "answers": [
+            "Sí, está bien."
+          ],
+          "to": "hers"
+        },
+        {
+          "english": "Tell her the truth: it's your father's.",
+          "answers": [
+            "La verdad es que es de mi padre.",
+            "Es de mi padre, la verdad."
+          ],
+          "to": "wait_offer"
+        }
+      ]
+    },
+    {
+      "id": "wait",
+      "text": [
+        "—Está bien. Entonces no.",
+        "Y ahí está mi padre.",
+        "—¡Mi pedazo de pastel! ¡Qué bien! ¿Y no hay nada para Isabel?"
+      ],
+      "english": [
+        "“OK. Then no.”",
+        "And there's my father.",
+        "“My piece of cake! Great! And isn't there anything for Isabel?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, it's the last piece.",
+          "answers": [
+            "No, es el último pedazo.",
+            "No, es el último."
+          ],
+          "to": "gift"
+        },
+        {
+          "english": "Tell him that there's cake for everyone.",
+          "answers": [
+            "Hay pastel para todos."
+          ],
+          "to": "share"
+        }
+      ]
+    },
+    {
+      "id": "wait_mine",
+      "text": [
+        "—¿De Miguel? ¡Entonces no es tu pedazo!",
+        "—No, no lo es.",
+        "Y ahí está mi padre.",
+        "—¡Mi pedazo de pastel! ¡Qué bien! ¿Y no hay nada para Isabel?"
+      ],
+      "english": [
+        "“Miguel's? Then it isn't your piece!”",
+        "“No, it isn't.”",
+        "And there's my father.",
+        "“My piece of cake! Great! And isn't there anything for Isabel?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, it's the last piece.",
+          "answers": [
+            "No, es el último pedazo.",
+            "No, es el último."
+          ],
+          "to": "gift"
+        },
+        {
+          "english": "Tell him that there's cake for everyone.",
+          "answers": [
+            "Hay pastel para todos."
+          ],
+          "to": "share"
+        }
+      ]
+    },
+    {
+      "id": "wait_offer",
+      "text": [
+        "—¿De Miguel? ¡Entonces no es mi pedazo!",
+        "—No, no lo es.",
+        "Y ahí está mi padre.",
+        "—¡Mi pedazo de pastel! ¡Qué bien! ¿Y no hay nada para Isabel?"
+      ],
+      "english": [
+        "“Miguel's? Then it isn't my piece!”",
+        "“No, it isn't.”",
+        "And there's my father.",
+        "“My piece of cake! Great! And isn't there anything for Isabel?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, it's the last piece.",
+          "answers": [
+            "No, es el último pedazo.",
+            "No, es el último."
+          ],
+          "to": "gift"
+        },
+        {
+          "english": "Tell him that there's cake for everyone.",
+          "answers": [
+            "Hay pastel para todos."
+          ],
+          "to": "share"
+        }
+      ]
+    },
+    {
+      "id": "here",
+      "text": [
+        "—¿Es de Miguel? ¡Entonces no es tu pedazo!",
+        "—No, no lo es.",
+        "Ahora mi padre tiene su pedazo.",
+        "—¡Qué bien! ¿Y no hay nada para Isabel?"
+      ],
+      "english": [
+        "“It's Miguel's? Then it isn't your piece!”",
+        "“No, it isn't.”",
+        "Now my father has his piece.",
+        "“Great! And isn't there anything for Isabel?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him no, it's the last piece.",
+          "answers": [
+            "No, es el último pedazo.",
+            "No, es el último."
+          ],
+          "to": "gift"
+        },
+        {
+          "english": "Tell him that there's cake for everyone.",
+          "answers": [
+            "Hay pastel para todos."
+          ],
+          "to": "share"
+        }
+      ]
+    },
+    {
+      "id": "hers",
+      "text": [
+        "—¡Qué bien!",
+        "Ahora Isabel tiene el último pedazo.",
+        "Y ahí está mi padre.",
+        "—¿Dónde está mi pedazo de pastel?"
+      ],
+      "english": [
+        "“Great!”",
+        "Now Isabel has the last piece.",
+        "And there's my father.",
+        "“Where's my piece of cake?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that Isabel has it.",
+          "answers": [
+            "Lo tiene Isabel.",
+            "Isabel lo tiene."
+          ],
+          "to": "gift"
+        },
+        {
+          "english": "Tell him that you don't know.",
+          "answers": [
+            "No sé.",
+            "No lo sé."
+          ],
+          "to": "seen"
+        }
+      ]
+    },
+    {
+      "id": "ate",
+      "text": [
+        "Así que yo tengo el último pedazo. Isabel no tiene nada, y eso no le gusta.",
+        "Y ahí está mi padre.",
+        "—¿Dónde está mi pedazo de pastel?"
+      ],
+      "english": [
+        "So I have the last piece. Isabel has nothing, and she doesn't like that.",
+        "And there's my father.",
+        "“Where's my piece of cake?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that it's here.",
+          "answers": [
+            "Está aquí.",
+            "Aquí está."
+          ],
+          "to": "here"
+        },
+        {
+          "english": "Tell him that you don't know.",
+          "answers": [
+            "No sé.",
+            "No lo sé."
+          ],
+          "to": "told"
+        }
+      ]
+    },
+    {
+      "id": "gift",
+      "text": [
+        "—Entonces es para Isabel.",
+        "—¿De verdad? ¿Y usted?",
+        "—Está bien. Mañana hay más.",
+        "Así que Isabel tiene el último pedazo. ¡Y le gusta mucho!"
+      ],
+      "english": [
+        "“Then it's for Isabel.”",
+        "“Really? What about you?”",
+        "“It's OK. There'll be more tomorrow.”",
+        "So Isabel has the last piece. And she really likes it!"
+      ]
+    },
+    {
+      "id": "share",
+      "text": [
+        "—¿Para todos? Es verdad. No es mucho, pero hay para todos.",
+        "Así que mi padre tiene pastel, Isabel tiene pastel, y yo también tengo pastel.",
+        "Ya no hay más, pero está bien así."
+      ],
+      "english": [
+        "“For everyone? That's true. It isn't much, but there's enough for everyone.”",
+        "So my father has cake, Isabel has cake, and I have cake too.",
+        "There's none left, but it's fine like this."
+      ]
+    },
+    {
+      "id": "seen",
+      "text": [
+        "—¿No? ¿Y qué es lo que tiene Isabel?",
+        "—¡Es de usted, Miguel! Aquí tiene.",
+        "Así que ahora mi padre tiene su pastel, y ella no tiene nada.",
+        "Eso a Isabel no le gusta."
+      ],
+      "english": [
+        "“No? And what's that Isabel has?”",
+        "“It's yours, Miguel! Here you are.”",
+        "So now my father has his cake, and she has nothing.",
+        "Isabel doesn't like that."
+      ]
+    },
+    {
+      "id": "told",
+      "text": [
+        "Pero Isabel también está aquí.",
+        "—Eso no es verdad. ¡Está ahí, Miguel!",
+        "Es verdad: está aquí. Ahora mi padre tiene su pedazo, pero esto no le gusta.",
+        "—Eso no está bien. Mañana puedes hacer un pastel para todos."
+      ],
+      "english": [
+        "But Isabel is here too.",
+        "“That isn't true. It's right there, Miguel!”",
+        "It's true: it's here. Now my father has his piece, but he doesn't like this.",
+        "“That isn't right. Tomorrow you can make a cake for everyone.”"
+      ]
+    }
+  ]
+}

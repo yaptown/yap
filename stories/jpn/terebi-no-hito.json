@@ -1,0 +1,449 @@
+{
+  "language": "jpn",
+  "grams": 750,
+  "choice_grams": 750,
+  "title": "テレビの人",
+  "title_english": "The TV Man",
+  "genre": "crime comedy",
+  "names": [
+    "キヨ"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "テレビ",
+        "テレビがつかない"
+      ],
+      "english": "television (テレビがつかない: the TV won't come on)"
+    },
+    {
+      "forms": [
+        "泥棒"
+      ],
+      "english": "burglar"
+    },
+    {
+      "forms": [
+        "直す",
+        "直して",
+        "直します",
+        "直した",
+        "直った",
+        "直し方"
+      ],
+      "english": "to fix (直った: it's fixed; 直し方: how to fix it)"
+    },
+    {
+      "forms": [
+        "とおり"
+      ],
+      "english": "exactly as (言うとおりにする: to do exactly as someone says)"
+    },
+    {
+      "forms": [
+        "ありがとうございます"
+      ],
+      "english": "thank you very much"
+    },
+    {
+      "forms": [
+        "持ち上げる",
+        "持ち上げていて"
+      ],
+      "english": "to lift, to hold up (持ち上げていて: keep holding it up)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "俺は泥棒だ。今日の仕事は、この家だ。",
+        "中には誰もいないはずだ。でも、部屋に女の人がいる。",
+        "「ああ、テレビを直す人ね！　私はキヨよ。毎日毎日、電話したのよ。早く直して！　今日、私がテレビに出るの！」",
+        "キヨさんは、俺が泥棒だと知らない。"
+      ],
+      "english": [
+        "I'm a burglar. Today's job is this house.",
+        "There's supposed to be nobody in. But there's a woman in the room.",
+        "“Ah, you're the man who fixes televisions! I'm Kiyo. I phoned every single day. Fix it quickly! I'm going to be on TV today!”",
+        "Kiyo doesn't know that I'm a burglar."
+      ],
+      "choices": [
+        {
+          "english": "Tell her yes, you're the man who fixes televisions.",
+          "answers": [
+            "はい、テレビを直す人です。",
+            "はい、テレビを直す仕事をしています。"
+          ],
+          "to": "tv"
+        },
+        {
+          "english": "Tell her that you're not the TV man.",
+          "answers": [
+            "テレビの人じゃないんです。",
+            "俺はテレビの人ではないです。"
+          ],
+          "to": "notv"
+        }
+      ]
+    },
+    {
+      "id": "notv",
+      "text": [
+        "「何？　じゃあ、誰なの？」"
+      ],
+      "english": [
+        "“What? Then who are you?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you do fix televisions, though.",
+          "answers": [
+            "でも、テレビを直す仕事をしています。",
+            "でも、テレビを直す仕事はしています。"
+          ],
+          "to": "tv"
+        },
+        {
+          "english": "Tell her the truth: you're a burglar.",
+          "answers": [
+            "泥棒です。",
+            "俺は泥棒なんです。"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "tv",
+      "text": [
+        "「じゃあ、早くテレビを直して！」とキヨさん。「はい、直します」と俺は言う。",
+        "部屋に大きなテレビがある。でも、テレビがつかない。",
+        "「キヨさんは、テレビで何をするんですか？」",
+        "「話をするの。最近、泥棒が多いでしょ？　だから、私がテレビで泥棒の話をしたのよ。今日、それをテレビでやるの！」",
+        "キヨさんは別の部屋に行く。今、部屋にいるのは俺だけだ。テレビの上に、お金がある。"
+      ],
+      "english": [
+        "“Then hurry up and fix the television!” says Kiyo. “Yes, I'll fix it,” I say.",
+        "There's a big television in the room. But the TV won't come on.",
+        "“What are you going to do on TV, Kiyo?”",
+        "“I talk. There are a lot of burglars lately, aren't there? So I talked about burglars for a TV program. It's going to be on TV today!”",
+        "Kiyo goes to another room. Now I'm the only one in the room. There's money on top of the television."
+      ],
+      "choices": [
+        {
+          "english": "Fix the television.",
+          "answers": [
+            "テレビを直す。",
+            "俺はテレビを直す。"
+          ],
+          "to": "phone"
+        },
+        {
+          "english": "Take the money.",
+          "answers": [
+            "お金を取る。",
+            "俺はお金を取る。"
+          ],
+          "to": "money"
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "text": [
+        "俺はお金を取る。その時、キヨさんが来た。",
+        "「ああ、そのお金？　それは、テレビを直す人のお金なの。テレビが直った後で、あなたのお金になるのよ」",
+        "キヨさんは、また別の部屋に行く。俺はまだお金を持っている。"
+      ],
+      "english": [
+        "I take the money. Just then, Kiyo came.",
+        "“Oh, that money? That's the money for the man who fixes the television. After the TV's fixed, it'll be your money.”",
+        "Kiyo goes off to the other room again. I still have the money."
+      ],
+      "choices": [
+        {
+          "english": "Never mind the money: fix the television.",
+          "answers": [
+            "お金はいい。テレビを直す。",
+            "お金はいいから、テレビを直す。"
+          ],
+          "to": "phone"
+        },
+        {
+          "english": "Decide that the money's yours now, and go home right away.",
+          "answers": [
+            "お金はもう俺のものだ。すぐに家に帰る。",
+            "お金は俺のものだ。すぐに家に帰る。"
+          ],
+          "to": "steal"
+        }
+      ]
+    },
+    {
+      "id": "phone",
+      "text": [
+        "俺はテレビの前に座る。でも、直し方を全く知らない。",
+        "その時、電話だ！　俺が電話に出る。",
+        "「キヨさんの家ですか？　私はテレビを直す仕事をしています。今日、行くんですが、いいですか？」",
+        "ああ、本当のテレビの人だ！"
+      ],
+      "english": [
+        "I sit down in front of the television. But I have no idea how you fix it.",
+        "Just then, the phone! I answer it.",
+        "“Is this Kiyo's house? I fix televisions for a living. I'm coming over there today, is that all right?”",
+        "Ah, it's the real TV man!"
+      ],
+      "choices": [
+        {
+          "english": "Ask him how you fix a television.",
+          "answers": [
+            "テレビはどうやって直すんですか？",
+            "どうやって直すんですか？"
+          ],
+          "to": "how"
+        },
+        {
+          "english": "Tell him that the television is already fixed.",
+          "answers": [
+            "テレビはもう直ったんです。",
+            "もう直ったんです。"
+          ],
+          "to": "alone"
+        },
+        {
+          "english": "Ask him to come right away.",
+          "answers": [
+            "すぐに来てください。",
+            "早く来てください。"
+          ],
+          "to": "two"
+        }
+      ]
+    },
+    {
+      "id": "how",
+      "text": [
+        "「自分で直すんですか？　いいですよ。私の言うとおりにしてください」",
+        "男は、とてもいい人だ。そして、直し方を全部知っている。「ありがとうございます！」　俺は、男の言うとおりにする。",
+        "テレビが直った！　キヨさんがすぐに部屋に来る。",
+        "「ほら！　私よ！」",
+        "テレビの中のキヨさんが言う。「泥棒さん、もっといい仕事がありますよ。仕事を探すのはどうですか」",
+        "「どう？　すごいでしょ？」とキヨさん。「ああ、そうだ。今日の仕事のお金ね。どうぞ」"
+      ],
+      "english": [
+        "“You're fixing it yourself? All right. Do exactly as I say.”",
+        "He's a very nice man. And he knows all about how to fix it. “Thank you very much!” I do exactly as he says.",
+        "The television's fixed! Kiyo comes straight into the room.",
+        "“Look! It's me!”",
+        "The Kiyo on television says, “Mr. Burglar, there are better jobs, you know. Why not look for one?”",
+        "“Well? Amazing, isn't it?” says Kiyo. “Oh, that's right. The money for today's job. Here you are.”"
+      ],
+      "choices": [
+        {
+          "english": "Thank Kiyo.",
+          "answers": [
+            "ありがとうございます、キヨさん。",
+            "キヨさん、ありがとうございます。"
+          ],
+          "to": "honest"
+        },
+        {
+          "english": "Tell her the truth: you're a burglar.",
+          "answers": [
+            "俺は泥棒なんです。",
+            "泥棒です。"
+          ],
+          "to": "confess"
+        }
+      ]
+    },
+    {
+      "id": "alone",
+      "text": [
+        "「そうですか。じゃあ、私の仕事はもうないですね」と男が言った。",
+        "これで、俺が自分で直すことになる。手をテレビの中に入れる。でも、直し方は全く知らない。",
+        "「どう？　もう時間がないの！」とキヨさんが言う。"
+      ],
+      "english": [
+        "“I see. Then there's no job for me any more,” said the man.",
+        "So now I'll have to fix it myself. I put my hand inside the television. But I have no idea how to fix it.",
+        "“How's it going? There's no time left!” says Kiyo."
+      ],
+      "choices": [
+        {
+          "english": "Tell her it'll be just a little longer.",
+          "answers": [
+            "もう少しです。",
+            "もう少しですよ。"
+          ],
+          "to": "hold"
+        },
+        {
+          "english": "Tell her the truth: you're a burglar.",
+          "answers": [
+            "俺は泥棒なんです。",
+            "泥棒です。"
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "「何？　あなた、泥棒なの？」",
+        "「はい。だから、テレビのことは何も知らないんです」",
+        "「でも、もう時間がないのよ！　私がテレビで泥棒の話をしたの。それを今日、テレビでやるの！　泥棒でもいいから、一緒にテレビを直して！」"
+      ],
+      "english": [
+        "“What? You're a burglar?”",
+        "“Yes. So I don't know anything about televisions.”",
+        "“But there's no time left! I talked about burglars for a TV program, and it's going to be on TV today! I don't care if you're a burglar, fix the television with me!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her all right, you'll fix it together.",
+          "answers": [
+            "はい、一緒に直します。",
+            "いいですよ。一緒に直します。"
+          ],
+          "to": "hold"
+        },
+        {
+          "english": "Tell her that you're going home.",
+          "answers": [
+            "もう家に帰るんです。",
+            "俺は、もう家に帰るんです。"
+          ],
+          "to": "home"
+        }
+      ]
+    },
+    {
+      "id": "two",
+      "text": [
+        "男はすぐに来た。「テレビを直す仕事をしています」と男が言う。「また、テレビを直す人？　まあ、誰でもいいわ。早く直して！」とキヨさんが言う。",
+        "男は、すぐにテレビを直した。本当のテレビの人は、すごい。",
+        "「ほら！　私よ！」とキヨさん。",
+        "テレビの中のキヨさんが言う。「泥棒さん、もっといい仕事がありますよ。仕事を探すのはどうですか」",
+        "男が俺を見る。「あの、あなたは？」"
+      ],
+      "english": [
+        "The man came right away. “I fix televisions for a living,” says the man. “Another man who fixes televisions? Well, I don't care who it is. Fix it quickly!” says Kiyo.",
+        "The man fixed the television right away. The real TV man is amazing.",
+        "“Look! It's me!” says Kiyo.",
+        "The Kiyo on television says, “Mr. Burglar, there are better jobs, you know. Why not look for one?”",
+        "The man looks at me. “Um, and you are…?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him you're Kiyo's friend.",
+          "answers": [
+            "キヨさんの友達です。",
+            "俺はキヨさんの友達です。"
+          ],
+          "to": "friend"
+        },
+        {
+          "english": "Tell him the truth: you're a burglar.",
+          "answers": [
+            "俺は泥棒なんです。",
+            "泥棒です。"
+          ],
+          "to": "confess"
+        }
+      ]
+    },
+    {
+      "id": "friend",
+      "text": [
+        "「友達？」とキヨさん。",
+        "「まあ、いいわ。テレビで私を見た人は、みんな私の友達よ。明日も来てね！　一緒にテレビを見るのよ！」",
+        "テレビの上のお金は、本当のテレビの人のものになった。俺には何もない。",
+        "でも、今日から、俺には友達がいる。明日も、この家に来る。泥棒の仕事じゃない。友達と一緒にテレビを見るんだ。"
+      ],
+      "english": [
+        "“A friend?” says Kiyo.",
+        "“Well, all right. Everyone who saw me on TV is my friend. Come again tomorrow! We'll watch television together!”",
+        "The money on top of the television went to the real TV man. I've got nothing.",
+        "But from today, I have a friend. I'll come to this house tomorrow too. It isn't a burglar's job. I'm going to watch television with my friend."
+      ]
+    },
+    {
+      "id": "honest",
+      "text": [
+        "「いい仕事をしたわね！　ありがとう！」とキヨさん。",
+        "俺はお金を手に、家に帰る。少しのお金だ。でも、泥棒のお金じゃない。これは俺の仕事のお金だ。",
+        "「もっといい仕事」か……。明日、本当のテレビの人に電話するつもりだ。俺も、テレビを直す仕事がしたいんだ。"
+      ],
+      "english": [
+        "“You did a good job! Thank you!” says Kiyo.",
+        "I go home with the money in my hand. It isn't much money. But it isn't a burglar's money. This is the money for my work.",
+        "“A better job,” huh… Tomorrow I'm going to phone the real TV man. I want to fix televisions for a living too."
+      ]
+    },
+    {
+      "id": "confess",
+      "text": [
+        "「何？　泥棒なの？」とキヨさん。",
+        "「はい。でも、それは今日までです。もっといい仕事がしたいんです」",
+        "「じゃあ、この家で仕事をして！　仕事がたくさんあるのよ」",
+        "明日から、俺はキヨさんの家で仕事をする。あまりお金にはならない。でも、いい仕事だと思う。"
+      ],
+      "english": [
+        "“What? You're a burglar?” says Kiyo.",
+        "“Yes. But only until today. I want to do a better job.”",
+        "“Then come and work at my house! There are lots of jobs to do.”",
+        "From tomorrow, I'll be working at Kiyo's house. It doesn't pay much. But I think it's a good job."
+      ]
+    },
+    {
+      "id": "hold",
+      "text": [
+        "テレビの中を見るために、俺はテレビを持ち上げる。その時、テレビが直った！　なんで？　俺は何もしていないのに！",
+        "「ほら、私よ！　ねえ、何もしないで！　ずっとテレビを持ち上げていて！」とキヨさんが俺に言う。",
+        "そう、キヨさんが見えるのは、俺がテレビを持っている時だけなんだ。",
+        "テレビのキヨさんは、ずっと話をしている。俺もずっとテレビを持っている。とても大きなテレビだ。",
+        "泥棒の仕事より、ずっとひどい仕事だ。でも、キヨさんが俺に「ありがとう！」と言う。泥棒の俺に、「ありがとう」だ。"
+      ],
+      "english": [
+        "I lift the television to look inside it. Just then, the television's fixed! Why? I didn't do anything!",
+        "“Look, it's me! Hey, don't do anything! Keep holding the television up!” Kiyo tells me.",
+        "That's right: you can only see Kiyo while I'm holding the television.",
+        "The Kiyo on television goes on talking. And I go on holding the television. It's a very big television.",
+        "It's a much worse job than a burglar's. But Kiyo says to me, “Thank you!” “Thank you”, to me, a burglar."
+      ]
+    },
+    {
+      "id": "home",
+      "text": [
+        "「家に帰るの？　じゃあ、私は友達の家に行くわ！　友達の家で、テレビを見るのよ！」",
+        "キヨさんは、すぐに友達の家に行く。今、この家にいるのは、泥棒の俺だけだ。テレビの上に、お金がある。",
+        "「泥棒だ」と言ったのに、キヨさんは俺を信じるのか？　そんな人のお金を取るのは、ちょっと……。",
+        "俺は何もしないで、家に帰る。明日、もっといい仕事を探すつもりだ。"
+      ],
+      "english": [
+        "“You're going home? Then I'm going to my friend's house! I'm going to watch television there!”",
+        "Kiyo goes straight to her friend's house. Now the only one in this house is me, the burglar. There's money on top of the television.",
+        "I told her “I'm a burglar”, and Kiyo still trusts me? Taking the money of a person like that would be a bit…",
+        "I go home without doing anything. Tomorrow I'm going to look for a better job."
+      ]
+    },
+    {
+      "id": "steal",
+      "text": [
+        "俺は自分の家に帰る。お金がある。いい仕事だった。",
+        "そして、テレビをつける。そこにキヨさんがいる！",
+        "「泥棒さん、もっといい仕事がありますよ。仕事を探すのはどうですか」",
+        "でも、キヨさんの家のテレビは、まだダメだ。テレビを直す人のお金は、俺が持っている。"
+      ],
+      "english": [
+        "I go back to my own house. I've got the money. It was a good job.",
+        "Then I turn on the television. And there's Kiyo!",
+        "“Mr. Burglar, there are better jobs, you know. Why not look for one?”",
+        "But the television at Kiyo's house still isn't working. And I've got the money for the man who fixes it."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "language": "ita",
+  "grams": 300,
+  "choice_grams": 300,
+  "title": "Suona di notte",
+  "title_english": "He Plays at Night",
+  "genre": "comedy",
+  "names": [
+    "Bassi"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "vicino",
+        "vicini"
+      ],
+      "english": "neighbor"
+    },
+    {
+      "forms": [
+        "notte"
+      ],
+      "english": "night"
+    },
+    {
+      "forms": [
+        "suona",
+        "suonare",
+        "suono",
+        "suoni",
+        "suoniamo",
+        "suonate"
+      ],
+      "english": "plays (music)"
+    },
+    {
+      "forms": [
+        "dormire",
+        "dorme",
+        "dormo"
+      ],
+      "english": "to sleep"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Il signor Bassi è il mio vicino. Suona sempre di notte, e non suona bene.",
+        "Ora sono le due di notte, e lui suona ancora. Io non riesco a dormire.",
+        "Suono anche io, ma mai di notte."
+      ],
+      "english": [
+        "Mr. Bassi is my neighbor. He always plays at night, and he doesn't play well.",
+        "Now it's two in the morning, and he's still playing. I can't sleep.",
+        "I play too, but never at night."
+      ],
+      "choices": [
+        {
+          "english": "Decide to talk to him.",
+          "answers": [
+            "Voglio parlare con lui.",
+            "Devo parlare con lui.",
+            "Voglio parlare con il signor Bassi."
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Decide to play too.",
+          "answers": [
+            "Voglio suonare anche io.",
+            "Suono anche io."
+          ],
+          "to": "play"
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "Adesso sono dal signor Bassi.",
+        "«Signor Bassi, sono le due di notte!»",
+        "«Lo so. Ma non riesco a dormire. E quando non riesco a dormire, suono»."
+      ],
+      "english": [
+        "Now I'm at Mr. Bassi's.",
+        "“Mr. Bassi, it's two in the morning!”",
+        "“I know. But I can't sleep. And when I can't sleep, I play.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that if he plays, you can't sleep.",
+          "answers": [
+            "Se lei suona, io non posso dormire.",
+            "Se lei suona, io non riesco a dormire.",
+            "Se lei suona, non riesco a dormire."
+          ],
+          "to": "cant"
+        },
+        {
+          "english": "Ask him why he can't sleep.",
+          "answers": [
+            "Perché non riesce a dormire?",
+            "Perché lei non riesce a dormire?"
+          ],
+          "to": "why"
+        }
+      ]
+    },
+    {
+      "id": "why",
+      "text": [
+        "«Perché dormo solo se qualcuno suona per me. Ma sono sempre da solo. Così suono io, e non dormo»."
+      ],
+      "english": [
+        "“Because I only sleep if somebody plays for me. But I'm always alone. So I play myself, and I don't sleep.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him if he wants to play with you tomorrow.",
+          "answers": [
+            "Vuole suonare con me domani?",
+            "Domani vuole suonare con me?"
+          ],
+          "to": "tomorrow"
+        },
+        {
+          "english": "Tell him that you'll play for him.",
+          "answers": [
+            "Suono io per lei.",
+            "Allora suono io per lei.",
+            "Adesso suono io per lei."
+          ],
+          "to": "lullaby"
+        }
+      ]
+    },
+    {
+      "id": "play",
+      "text": [
+        "Così adesso suoniamo tutti e due, e non suoniamo bene!",
+        "E adesso il signor Bassi è qui con me!",
+        "«Suona anche lei? Allora suoni con me! Di notte sono sempre da solo e non riesco a dormire»."
+      ],
+      "english": [
+        "So now we're both playing, and we don't play well!",
+        "And now Mr. Bassi is here with me!",
+        "“You play too? Then play with me! At night I'm always alone and I can't sleep.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you'll play with him.",
+          "answers": [
+            "Sì, suono con lei.",
+            "Sì, suoniamo!"
+          ],
+          "to": "duet"
+        },
+        {
+          "english": "Tell him no, you have to sleep now.",
+          "answers": [
+            "No, adesso devo dormire.",
+            "No, devo dormire adesso.",
+            "No, ora devo dormire."
+          ],
+          "to": "cant"
+        }
+      ]
+    },
+    {
+      "id": "cant",
+      "text": [
+        "«Ma io dormo solo se qualcuno suona per me! E sono sempre da solo. Così suono io, e non dormo».",
+        "E se il signor Bassi suona, io non dormo!"
+      ],
+      "english": [
+        "“But I only sleep if somebody plays for me! And I'm always alone. So I play myself, and I don't sleep.”",
+        "And if Mr. Bassi plays, I don't sleep!"
+      ],
+      "choices": [
+        {
+          "english": "Ask him please not to play anymore tonight.",
+          "answers": [
+            "Per favore, non suoni più questa notte.",
+            "Questa notte non suoni più, per favore."
+          ],
+          "to": "stop"
+        },
+        {
+          "english": "Tell him that you'll play for him.",
+          "answers": [
+            "Suono io per lei.",
+            "Allora suono io per lei.",
+            "Adesso suono io per lei."
+          ],
+          "to": "lullaby"
+        }
+      ]
+    },
+    {
+      "id": "lullaby",
+      "text": [
+        "«Per me? Davvero? Grazie!»",
+        "Suono per lui. Non suono bene, ma il signor Bassi dorme già!",
+        "E io? Voglio dormire o suonare?"
+      ],
+      "english": [
+        "“For me? Really? Thank you!”",
+        "I play for him. I don't play well, but Mr. Bassi is asleep already!",
+        "And me? Do I want to sleep or play?"
+      ],
+      "choices": [
+        {
+          "english": "Decide that now you have to sleep too.",
+          "answers": [
+            "Adesso devo dormire anche io.",
+            "Ora devo dormire anche io."
+          ],
+          "to": "slept"
+        },
+        {
+          "english": "Decide that you want to play some more.",
+          "answers": [
+            "Voglio suonare ancora.",
+            "Io voglio suonare ancora."
+          ],
+          "to": "again"
+        }
+      ]
+    },
+    {
+      "id": "slept",
+      "text": [
+        "Non suono più, e dormo anche io.",
+        "Ma da oggi, di notte, devo sempre suonare per il signor Bassi. Se non suono io, lui non dorme!"
+      ],
+      "english": [
+        "I stop playing, and I sleep too.",
+        "But from today on, at night, I always have to play for Mr. Bassi. If I don't play, he doesn't sleep!"
+      ]
+    },
+    {
+      "id": "again",
+      "text": [
+        "Suono ancora, e ancora, e ancora. Ma adesso è troppo, e il signor Bassi non dorme più.",
+        "«Perché suona ancora? È notte, e io voglio dormire!»",
+        "«Lo so. Ma ora sono io che non riesco a dormire!»"
+      ],
+      "english": [
+        "I play more, and more, and more. But now it's too much, and Mr. Bassi isn't asleep anymore.",
+        "“Why are you still playing? It's night, and I want to sleep!”",
+        "“I know. But now I'm the one who can't sleep!”"
+      ]
+    },
+    {
+      "id": "tomorrow",
+      "text": [
+        "«Con lei? Sì, grazie! Allora questa notte non suono più».",
+        "E da domani il signor Bassi suona sempre con me. Non suoniamo bene, ma siamo in due.",
+        "Ora non è più da solo. E di notte dorme, anche se nessuno suona per lui!"
+      ],
+      "english": [
+        "“With you? Yes, thank you! Then I won't play anymore tonight.”",
+        "And from tomorrow on, Mr. Bassi always plays with me. We don't play well, but there are two of us.",
+        "Now he isn't alone anymore. And at night he sleeps, even if nobody plays for him!"
+      ]
+    },
+    {
+      "id": "stop",
+      "text": [
+        "«Oh… Allora questa notte non suono più».",
+        "Il signor Bassi non suona più, e io dormo.",
+        "Ma lui no. Lui non suona e non dorme."
+      ],
+      "english": [
+        "“Oh… Then I won't play anymore tonight.”",
+        "Mr. Bassi stops playing, and I sleep.",
+        "But he doesn't. He doesn't play, and he doesn't sleep."
+      ]
+    },
+    {
+      "id": "duet",
+      "text": [
+        "E così suoniamo, io e il signor Bassi, per un'ora.",
+        "Ma ora qui ci sono tutti i vicini.",
+        "«Perché suonate? È notte!»",
+        "E questa notte non dorme più nessuno."
+      ],
+      "english": [
+        "And so we play, Mr. Bassi and I, for an hour.",
+        "But now all the neighbors are here.",
+        "“Why are you playing? It's night!”",
+        "And tonight nobody sleeps anymore."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,471 @@
+{
+  "language": "kor",
+  "grams": 2500,
+  "choice_grams": 1500,
+  "title": "이 방은 왜 이렇게 싸요?",
+  "title_english": "Why Is This Room So Cheap?",
+  "genre": "black comedy",
+  "names": [
+    "옥자"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "싸요",
+        "싼",
+        "싸야"
+      ],
+      "english": "cheap"
+    },
+    {
+      "forms": [
+        "월세"
+      ],
+      "english": "rent (paid every month)"
+    },
+    {
+      "forms": [
+        "귀신"
+      ],
+      "english": "ghost"
+    },
+    {
+      "forms": [
+        "신발"
+      ],
+      "english": "shoes"
+    },
+    {
+      "forms": [
+        "집주인"
+      ],
+      "english": "landlord"
+    },
+    {
+      "forms": [
+        "두 분이"
+      ],
+      "english": "the two of them, the two of you (polite)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "오늘 나는 방을 하나 보러 왔어요. 방도 좋고 화장실도 좋아요. 그런데 월세가 아주 싸요.",
+        "“이 방은 왜 이렇게 싸요?” 내가 집주인 사장님한테 물어봐요.",
+        "“사람들이 그래요. 이 방에 귀신이 있다고요. 그래서 다들 한 달도 못 살고 나가요. 저는 한 번도 못 봤어요.”",
+        "나는 귀신을 안 믿어요. 그리고 돈이 별로 없어요. 그래서 바로 “좋아요!”라고 했어요.",
+        "밤에 나는 새 방에 들어가요. 그때 어떤 목소리가 말해요. “신발!”",
+        "문 앞에 할머니가 서 있어요. 그런데 할머니 몸이 물 같아요. 뒤에 있는 문이 다 보여요. 진짜 귀신이에요!",
+        "“나는 옥자야. 나는 평생 이 집에 있었어. 그리고 여기서 죽었어. 그러니까 여기는 아직 우리 집이야. 우리 집에서는 이렇게 해야 해. 집에서 신발은 안 돼. 밤에는 조용히 해. 그리고 밥은 꼭 먹어!”"
+      ],
+      "english": [
+        "Today I came to see a room. The room is nice and the bathroom is nice too. But the rent is very cheap.",
+        "“Why is this room so cheap?” I ask the landlord.",
+        "“People say there’s a ghost in this room. So they all leave in less than a month. I’ve never seen it.”",
+        "I don’t believe in ghosts. And I don’t have much money. So I said right away, “OK!”",
+        "At night I go into my new room. Then a voice says, “Shoes!”",
+        "An old lady is standing in front of the door. But her body is like water. I can see the whole door behind her. It’s a real ghost!",
+        "“I’m Okja. I was in this house all my life. And I died here. So this is still my house. In my house you have to do things this way. No shoes in the house. Be quiet at night. And always eat your meals!”"
+      ],
+      "choices": [
+        {
+          "english": "Say all right, you’ll do that.",
+          "answers": [
+            "네, 그렇게 할게요.",
+            "알았어요. 그렇게 할게요.",
+            "네, 할머니. 그렇게 할게요."
+          ],
+          "to": "ok"
+        },
+        {
+          "english": "Tell her that the bathroom is off limits.",
+          "answers": [
+            "화장실은 안 돼요.",
+            "할머니, 화장실은 안 돼요.",
+            "그런데 화장실은 안 돼요."
+          ],
+          "to": "own"
+        },
+        {
+          "english": "Say that you’re going now.",
+          "answers": [
+            "저는 이제 갈게요.",
+            "저는 갈게요.",
+            "저 지금 갈게요."
+          ],
+          "to": "run"
+        }
+      ]
+    },
+    {
+      "id": "ok",
+      "text": [
+        "“그래! 신발만 벗어. 그럼 괜찮아.” 할머니가 말해요.",
+        "나는 할머니하고 같이 살아요. 밤에 친구하고 전화를 하면, 불이 다 나가요. “밤에는 조용히!” 아침에 밥을 안 먹고 가면, 할머니가 문 앞에 서 있어요. “밥!” 그래서 나는 이제 밥을 잘 먹어요.",
+        "그리고 저녁에 집에 오면, 할머니가 항상 물어봐요. “밥은?” 나는 이제 할머니가 안 무서워요. 이 집이 좋아요.",
+        "그런데 한 달 후에 사장님이 와요. “아직도 여기 살아요? 그럼 이 방에 귀신이 없네요! 귀신이 없으면, 싼 방이 아니에요. 이제부터는 월세를 더 주세요. 아주 많이요.”"
+      ],
+      "english": [
+        "“Good! Just take off your shoes. Then it’s fine,” says the old lady.",
+        "I live with the old lady. If I’m on the phone with a friend at night, all the lights go out. “Quiet at night!” If I go out in the morning without eating, she’s standing in front of the door. “Food!” So now I eat well.",
+        "And when I come home in the evening, she always asks, “Have you eaten?” I’m not scared of her anymore. I like this home.",
+        "But a month later the landlord comes. “You still live here? Then there’s no ghost in this room! If there’s no ghost, it isn’t a cheap room. From now on, please pay more rent. A lot more.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that there really is a ghost.",
+          "answers": [
+            "귀신이 정말 있어요.",
+            "정말 귀신이 있어요.",
+            "이 방에 진짜 귀신 있어요."
+          ],
+          "to": "show"
+        },
+        {
+          "english": "Ask him to give you some time.",
+          "answers": [
+            "시간을 좀 주세요.",
+            "시간 좀 주세요.",
+            "저한테 시간을 좀 주세요."
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Say OK, you’ll do that.",
+          "answers": [
+            "네, 그렇게 할게요.",
+            "좋아요, 그렇게 할게요.",
+            "알았어요. 그렇게 할게요."
+          ],
+          "to": "e_pay"
+        }
+      ]
+    },
+    {
+      "id": "own",
+      "text": [
+        "“화장실?” 할머니는 조금 생각해요. “그래, 알았어. 네가 화장실에 있으면, 나는 절대 안 들어가.”",
+        "나는 할머니하고 같이 살아요. 밤에 친구하고 전화를 하면, 불이 다 나가요. “밤에는 조용히!” 내가 화장실에 오래 있으면, 할머니가 밖에서 물어봐요. “아직도 안 나와? 밥 먹어야지!”",
+        "하지만 화장실에는 안 들어와요. 좋은 할머니예요. 이제 나는 이 집이 좋아요.",
+        "그런데 한 달 후에 사장님이 와요. “아직도 여기 살아요? 그럼 이 방에 귀신이 없네요! 귀신이 없으면, 싼 방이 아니에요. 이제부터는 월세를 더 주세요. 아주 많이요.”"
+      ],
+      "english": [
+        "“The bathroom?” The old lady thinks a little. “Yes, all right. When you’re in the bathroom, I’ll never go in.”",
+        "I live with the old lady. If I’m on the phone with a friend at night, all the lights go out. “Quiet at night!” If I’m in the bathroom for a long time, she asks from outside, “Still not coming out? You have to eat!”",
+        "But she never comes into the bathroom. She’s a good old lady. Now I like this home.",
+        "But a month later the landlord comes. “You still live here? Then there’s no ghost in this room! If there’s no ghost, it isn’t a cheap room. From now on, please pay more rent. A lot more.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that there really is a ghost.",
+          "answers": [
+            "귀신이 정말 있어요.",
+            "정말 귀신이 있어요.",
+            "이 방에 진짜 귀신 있어요."
+          ],
+          "to": "show"
+        },
+        {
+          "english": "Ask him to give you some time.",
+          "answers": [
+            "시간을 좀 주세요.",
+            "시간 좀 주세요.",
+            "저한테 시간을 좀 주세요."
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Say OK, you’ll do that.",
+          "answers": [
+            "네, 그렇게 할게요.",
+            "좋아요, 그렇게 할게요.",
+            "알았어요. 그렇게 할게요."
+          ],
+          "to": "e_pay"
+        }
+      ]
+    },
+    {
+      "id": "run",
+      "text": [
+        "나는 빨리 밖으로 나가요. 그런데 밖에 비가 와요. 돈도 별로 없어요. 이 시간에는 버스도 없어요.",
+        "할머니가 문 앞에서 나를 보고 있어요. “다들 그렇게 나가. 근데 이 밤에 어디로 가? 밥은?”"
+      ],
+      "english": [
+        "I hurry outside. But it’s raining outside. I don’t have much money. There are no buses at this hour either.",
+        "The old lady is watching me from the door. “They all leave like that. But where are you going this late at night? Have you eaten?”"
+      ],
+      "choices": [
+        {
+          "english": "Ask if you can come in again.",
+          "answers": [
+            "다시 들어가도 돼요?",
+            "저 다시 들어가도 돼요?",
+            "안에 들어가도 돼요?"
+          ],
+          "to": "ok"
+        },
+        {
+          "english": "Say you’re going to a friend’s house.",
+          "answers": [
+            "친구 집에 갈게요.",
+            "저는 친구 집에 갈게요.",
+            "친구 집으로 갈 거예요."
+          ],
+          "to": "e_friend"
+        }
+      ]
+    },
+    {
+      "id": "show",
+      "text": [
+        "사장님은 내 말을 안 믿어요. “그래요? 그럼 저한테 보여 주세요. 오늘 밤에 다시 올게요. 귀신이 정말 있으면, 월세는 그대로예요.”",
+        "사장님이 가요. 그때 옥자 할머니가 나한테 말해요. “걔는 내 아들이야.”",
+        "“네? 사장님이 할머니 아들이에요?”",
+        "“응. 걔는 내가 여기 있는 줄 몰라. 걔는 어릴 때 밤에 혼자 화장실도 못 갔어. 귀신 때문에! 그런데 이제 엄마가 귀신이야. 그래서 걔가 오면 나는 숨어.”"
+      ],
+      "english": [
+        "The landlord doesn’t believe me. “Really? Then show me. I’ll come again tonight. If there really is a ghost, the rent stays as it is.”",
+        "The landlord leaves. Then Okja says to me, “He’s my son.”",
+        "“What? The landlord is your son?”",
+        "“Yes. He doesn’t know I’m here. When he was little, he couldn’t even go to the bathroom alone at night. Because of ghosts! And now his mom is a ghost. So when he comes, I hide.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her to help you.",
+          "answers": [
+            "할머니, 저 좀 도와줘요.",
+            "저 좀 도와주세요.",
+            "할머니, 저를 도와주세요."
+          ],
+          "to": "help"
+        },
+        {
+          "english": "Tell her to talk to her son.",
+          "answers": [
+            "아들한테 말해 보세요.",
+            "아들하고 얘기해 보세요.",
+            "아들이랑 얘기 좀 하세요."
+          ],
+          "to": "meet"
+        },
+        {
+          "english": "Tell her you’ll go to another place.",
+          "answers": [
+            "그럼 저는 다른 집에 갈게요.",
+            "저는 다른 집으로 갈게요.",
+            "제가 다른 집에 갈게요."
+          ],
+          "to": "e_out"
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "“좋아요. 그럼 오늘 밤에 다시 올게요. 그때까지 생각해 보세요.”",
+        "사장님이 가요. 그때 옥자 할머니가 나한테 말해요. “걔는 내 아들이야.”",
+        "“네? 사장님이 할머니 아들이에요?”",
+        "“응. 걔는 내가 여기 있는 줄 몰라. 걔는 어릴 때 밤에 혼자 화장실도 못 갔어. 귀신 때문에! 그런데 이제 엄마가 귀신이야. 그래서 걔가 오면 나는 숨어.”"
+      ],
+      "english": [
+        "“All right. Then I’ll come again tonight. Think about it until then.”",
+        "The landlord leaves. Then Okja says to me, “He’s my son.”",
+        "“What? The landlord is your son?”",
+        "“Yes. He doesn’t know I’m here. When he was little, he couldn’t even go to the bathroom alone at night. Because of ghosts! And now his mom is a ghost. So when he comes, I hide.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her to help you.",
+          "answers": [
+            "할머니, 저 좀 도와줘요.",
+            "저 좀 도와주세요.",
+            "할머니, 저를 도와주세요."
+          ],
+          "to": "help"
+        },
+        {
+          "english": "Tell her to talk to her son.",
+          "answers": [
+            "아들한테 말해 보세요.",
+            "아들하고 얘기해 보세요.",
+            "아들이랑 얘기 좀 하세요."
+          ],
+          "to": "meet"
+        },
+        {
+          "english": "Tell her you’ll go to another place.",
+          "answers": [
+            "그럼 저는 다른 집에 갈게요.",
+            "저는 다른 집으로 갈게요.",
+            "제가 다른 집에 갈게요."
+          ],
+          "to": "e_out"
+        }
+      ]
+    },
+    {
+      "id": "help",
+      "text": [
+        "“저는 돈이 없어요. 그런데 여기서 계속 살고 싶어요. 귀신이 있으면, 이 방은 계속 싼 방이에요.”",
+        "“알았어. 근데 걔 앞에는 안 나가. 대신 불이 다 나갈 거야. 그건 내가 잘해.”",
+        "밤에 사장님이 다시 와요. “자, 저 왔어요!” 바로 방에 들어와요. 신발도 안 벗어요. 빨리 집에 가고 싶은 것 같아요.",
+        "그때 불이 다 나가요. 그리고 할머니가 말해요. “신발!”",
+        "사장님이 천천히 말해요. “…엄마? 우리 엄마도 항상 그렇게 말했어!”",
+        "할머니가 나한테 조용히 말해요. “어떡해! 쟤 신발 때문에… 말을 안 할 수가 없었어!”",
+        "불이 다시 들어와요. 할머니가 사장님 앞에 서 있어요. “그래, 엄마야.”"
+      ],
+      "english": [
+        "“I have no money. But I want to keep living here. If there’s a ghost, this stays a cheap room.”",
+        "“All right. But I won’t show myself to him. Instead, all the lights will go out. I’m good at that.”",
+        "At night the landlord comes again. “Well, here I am!” He comes straight into the room. He doesn’t even take off his shoes. I think he wants to go home quickly.",
+        "Then all the lights go out. And the old lady says, “Shoes!”",
+        "The landlord says slowly, “…Mom? My mom always said that too!”",
+        "The old lady says to me quietly, “Oh no! Because of his shoes… I couldn’t not say it!”",
+        "The lights come on again. The old lady is standing in front of the landlord. “Yes, it’s Mom.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them to talk, just the two of them.",
+          "answers": [
+            "두 분이 얘기 좀 하세요.",
+            "두 분이 얘기하세요.",
+            "이제 두 분이 얘기하세요."
+          ],
+          "to": "e_family"
+        },
+        {
+          "english": "Ask her to talk about the rent.",
+          "answers": [
+            "할머니, 월세 얘기 좀 해 주세요.",
+            "월세 얘기도 해 주세요.",
+            "월세 얘기 좀 해 줘요."
+          ],
+          "to": "e_rent"
+        }
+      ]
+    },
+    {
+      "id": "meet",
+      "text": [
+        "“걔가 나를 보고 죽으면 어떡해?” 할머니가 말해요.",
+        "“그래도 엄마는 엄마잖아요. 저는 이제 할머니가 하나도 안 무서워요.”",
+        "밤에 사장님이 다시 와요. “자, 저 왔어요!” 바로 방에 들어와요. 신발도 안 벗어요. 빨리 집에 가고 싶은 것 같아요.",
+        "할머니는 문 뒤에 숨어 있어요. 그리고 나한테 조용히 말해요. “나 못 해. 그냥 안 할래.”",
+        "그런데 할머니가 사장님 신발을 봐요. “신발!”",
+        "사장님이 천천히 말해요. “…엄마? 우리 엄마도 항상 그렇게 말했어!”",
+        "할머니가 천천히 문 뒤에서 나와요. “그래, 엄마야.”"
+      ],
+      "english": [
+        "“What if he sees me and dies?” says the old lady.",
+        "“But a mom is a mom. I’m not scared of you at all anymore.”",
+        "At night the landlord comes again. “Well, here I am!” He comes straight into the room. He doesn’t even take off his shoes. I think he wants to go home quickly.",
+        "The old lady is hiding behind the door. And she says to me quietly, “I can’t do it. I’m just not going to.”",
+        "But the old lady sees the landlord’s shoes. “Shoes!”",
+        "The landlord says slowly, “…Mom? My mom always said that too!”",
+        "The old lady slowly comes out from behind the door. “Yes, it’s Mom.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell them to talk, just the two of them.",
+          "answers": [
+            "두 분이 얘기 좀 하세요.",
+            "두 분이 얘기하세요.",
+            "이제 두 분이 얘기하세요."
+          ],
+          "to": "e_family"
+        },
+        {
+          "english": "Ask her to talk about the rent.",
+          "answers": [
+            "할머니, 월세 얘기 좀 해 주세요.",
+            "월세 얘기도 해 주세요.",
+            "월세 얘기 좀 해 줘요."
+          ],
+          "to": "e_rent"
+        }
+      ]
+    },
+    {
+      "id": "e_family",
+      "text": [
+        "나는 밖에 나가요. 두 분이 오래 얘기해요. 나중에 사장님이 나와요. 신발은 손에 들고 있어요.",
+        "“엄마가 저한테 ‘밥은?’이라고 했어요. 그 말을 정말 듣고 싶었어요.” 사장님이 말해요. “귀신은 무서워요. 그런데 우리 엄마는 하나도 안 무서워요. 저… 이 방에서 살아도 돼요? 대신 선생님은 우리 집에서 살아도 돼요. 월세는 그대로예요.”",
+        "이제 나는 사장님의 큰 집에서 살아요. 월세는 아주 싸요. 밤에 전화를 해도 불이 안 나가요.",
+        "그런데 여기서는 아무도 나한테 밥 얘기를 안 해요. 그래서 나는 가끔 저녁에 그 방에 가요. 그리고 문 앞에서 바로 신발을 벗어요."
+      ],
+      "english": [
+        "I go out. The two of them talk for a long time. Later the landlord comes out. He’s holding his shoes in his hand.",
+        "“Mom said to me, ‘Have you eaten?’ I really wanted to hear that,” says the landlord. “Ghosts are scary. But my mom isn’t scary at all. Um… can I live in this room? In return, you can live in my house. The rent stays the same.”",
+        "Now I live in the landlord’s big house. The rent is very cheap. Even if I’m on the phone at night, the lights don’t go out.",
+        "But here nobody talks to me about food. So sometimes in the evening I go to that room. And I take off my shoes right at the door."
+      ]
+    },
+    {
+      "id": "e_rent",
+      "text": [
+        "사장님은 아직 엄마 얼굴만 보고 있어요.",
+        "“월세?” 할머니가 말해요. “얘는 밥도 잘 먹고, 신발도 잘 벗어. 월세 더 달라고 하지 마!”",
+        "“네, 엄마.” 사장님이 신발을 벗어요. 그리고 할머니 앞에 앉아요.",
+        "그날부터 월세는 그대로예요. 그런데 사장님이 매일 저녁에 엄마한테 와요. 내 방에요!",
+        "할머니는 아주 좋아해요. 그리고 우리한테 말해요. “이제 저녁은 꼭 같이 먹어!”"
+      ],
+      "english": [
+        "The landlord is still just looking at his mom’s face.",
+        "“The rent?” says the old lady. “This one eats well and always takes off their shoes. Don’t ask for more rent!”",
+        "“Yes, Mom.” The landlord takes off his shoes. And he sits down in front of the old lady.",
+        "From that day the rent stays the same. But the landlord comes to see his mom every evening. In my room!",
+        "The old lady is very happy. And she tells us, “From now on, always eat dinner together!”"
+      ]
+    },
+    {
+      "id": "e_pay",
+      "text": [
+        "나는 월세를 더 많이 줘요. 그래서 이제 나는 밤에도 일해요. 집에는 아침에 와요.",
+        "“밥은?” 할머니가 물어봐요.",
+        "“아직이요. 시간이 없어요. 빨리 자고 또 일을 해야 해요.”",
+        "“너 그러다 죽어!” 할머니가 말해요. “네가 죽으면, 너도 귀신이야. 그럼 귀신 둘이 이 작은 방에 있어야 해! 난 싫어!”",
+        "그건 나도 싫어요. 그래서 나는 다른 방을 찾아요. 귀신이 있어도 괜찮아요. 하지만 월세는 싸야 해요!"
+      ],
+      "english": [
+        "I pay a lot more rent. So now I work at night too. I come home in the morning.",
+        "“Have you eaten?” asks the old lady.",
+        "“Not yet. There’s no time. I have to sleep quickly and then work again.”",
+        "“You’ll die like that!” says the old lady. “If you die, you’ll be a ghost too. Then two ghosts have to be in this small room! I don’t want that!”",
+        "I don’t want that either. So I’m looking for another room. It’s OK if there’s a ghost. But the rent has to be cheap!"
+      ]
+    },
+    {
+      "id": "e_out",
+      "text": [
+        "나는 다른 방으로 갔어요. 이 방에는 귀신이 없어요. 밤에 전화를 해도 괜찮아요. 그런데 이 방은 안 싸요. 그리고 저녁에 집에 오면, 아무 목소리도 안 들려요.",
+        "한 달 후에 나는 사장님한테 전화를 해요. “사장님, 그 방에 지금 누가 살아요?”",
+        "“아무도 없어요. 새로 온 사람은 한 시간도 못 있고 나갔어요. ‘진짜 귀신이에요!’라고 했어요. 그래서 월세는 다시 싸요. 왜요?”",
+        "그날 밤에 나는 다시 그 방에 가요. 그리고 문 앞에서 바로 신발을 벗어요.",
+        "“왔어?” 옥자 할머니가 말해요. “밥은?”"
+      ],
+      "english": [
+        "I went to another room. There’s no ghost in this room. It’s OK to be on the phone at night. But this room isn’t cheap. And when I come home in the evening, I don’t hear any voice.",
+        "A month later I call the landlord. “Who lives in that room now?”",
+        "“Nobody. The new person didn’t even last an hour. They said, ‘It’s a real ghost!’ So the rent is cheap again. Why?”",
+        "That night I go to that room again. And I take off my shoes right at the door.",
+        "“You’re back?” says Okja. “Have you eaten?”"
+      ]
+    },
+    {
+      "id": "e_friend",
+      "text": [
+        "나는 친구 집까지 뛰어가요. 친구 집은 아주 작은 집이에요. 그런데 애들은 아주 많아요.",
+        "애들은 밤에도 안 자요. 신발도 안 벗어요. 집에서 막 뛰어요. 그리고 내 밥까지 다 먹어요. 친구는 매일 물어봐요. “언제 갈 거야?”",
+        "나는 옥자 할머니 생각이 나요. 그 집에는 애들도 없어요. 그리고 할머니는 나한테 “밥은?”이라고 했어요. 그래서 사장님한테 전화를 해요. 하지만 사장님이 말해요. “그 방에는 벌써 다른 사람이 있어요.”"
+      ],
+      "english": [
+        "I run to my friend’s house. My friend’s house is a very small house. But there are a lot of children.",
+        "The children don’t sleep even at night. They don’t even take off their shoes. They run all around the house. And they even eat all my food. My friend asks me every day, “When are you going to leave?”",
+        "I think of Okja. There are no children in that house. And she said to me, “Have you eaten?” So I call the landlord. But he says, “There’s already another person in that room.”"
+      ]
+    }
+  ]
+}

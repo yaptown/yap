@@ -1,0 +1,392 @@
+{
+  "language": "ita",
+  "grams": 1500,
+  "choice_grams": 1000,
+  "title": "Un ragazzo a bordo",
+  "title_english": "A Boy on Board",
+  "genre": "adventure",
+  "names": [
+    "Karim",
+    "Santa",
+    "Lucia"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "a bordo"
+      ],
+      "english": "on board"
+    },
+    {
+      "forms": [
+        "barca"
+      ],
+      "english": "boat"
+    },
+    {
+      "forms": [
+        "mare"
+      ],
+      "english": "sea"
+    },
+    {
+      "forms": [
+        "pesce"
+      ],
+      "english": "fish"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Siamo in mare con la nostra barca, la Santa Lucia. A bordo siamo in quattro: io, due uomini e il capitano, che è mio fratello.",
+        "Siamo qui per il pesce. Ne abbiamo già molto, ma ancora non è abbastanza per tornare a casa.",
+        "Stanotte non riesco a dormire. Vado a prendere dell'acqua, e lì, con il nostro cibo, c'è un ragazzo! Non è uno di noi.",
+        "«Per favore, non dire niente al capitano!» mi dice. «Non voglio tornare a casa!»"
+      ],
+      "english": [
+        "We're at sea in our boat, the Santa Lucia. There are four of us on board: me, two men and the captain, who is my brother.",
+        "We're here for the fish. We already have a lot, but it still isn't enough to go home.",
+        "Tonight I can't sleep. I go to get some water, and there, with our food, is a boy! He isn't one of us.",
+        "“Please don't say anything to the captain!” he tells me. “I don't want to go home!”"
+      ],
+      "choices": [
+        {
+          "english": "Ask him who he is.",
+          "answers": [
+            "Chi sei?",
+            "E tu chi sei?",
+            "Ma chi sei?"
+          ],
+          "to": "chi"
+        },
+        {
+          "english": "Tell him that you have to tell the truth.",
+          "answers": [
+            "Devo dire la verità.",
+            "Io devo dire la verità."
+          ],
+          "to": "cap"
+        }
+      ]
+    },
+    {
+      "id": "chi",
+      "text": [
+        "«Mi chiamo Karim» dice. «Lunedì mio padre è andato in mare con la sua barca, e ancora non è tornato. Tutti dicono che devo solo aspettare. Ma io so dov'è!»",
+        "«E dov'è?»",
+        "«C'è un posto dove va sempre, perché lì il pesce è buono. Io non ho una barca per andare a prendere mio padre. Voi sì! Per questo sono a bordo. Ma ho paura di dire tutto al capitano: forse vuole tornare a casa subito»."
+      ],
+      "english": [
+        "“My name is Karim,” he says. “On Monday my father went to sea in his boat, and he still hasn't come back. Everyone says I just have to wait. But I know where he is!”",
+        "“And where is he?”",
+        "“There's a place where he always goes, because the fish is good there. I don't have a boat to go and get my father. You do! That's why I'm on board. But I'm afraid to tell the captain everything: maybe he'll want to go home right away.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that the two of you have to tell the truth.",
+          "answers": [
+            "Dobbiamo dire la verità.",
+            "Noi due dobbiamo dire la verità."
+          ],
+          "to": "cap2"
+        },
+        {
+          "english": "Tell him that now he has to sleep.",
+          "answers": [
+            "Adesso devi dormire.",
+            "Ora devi dormire."
+          ],
+          "to": "mattina"
+        }
+      ]
+    },
+    {
+      "id": "cap",
+      "text": [
+        "Così andiamo dal capitano.",
+        "«E tu chi sei?» dice lui al ragazzo.",
+        "«Mi chiamo Karim. Lunedì mio padre è andato in mare con la sua barca, e ancora non è tornato. Ma io so dov'è! C'è un posto dove va sempre, perché lì il pesce è buono. Io non ho una barca. Voi sì. Per questo sono qui».",
+        "Il capitano parla subito con la polizia.",
+        "«Adesso la polizia sa tutto, e sua madre sa che il ragazzo è qui» mi dice. «Ma la polizia non può arrivare da suo padre prima di domani. Noi sì. Però poi dobbiamo portare a casa lui e suo padre, e il pesce che abbiamo non è abbastanza. Tu che dici?»"
+      ],
+      "english": [
+        "So we go to the captain.",
+        "“And who are you?” he says to the boy.",
+        "“My name is Karim. On Monday my father went to sea in his boat, and he still hasn't come back. But I know where he is! There's a place where he always goes, because the fish is good there. I don't have a boat. You do. That's why I'm here.”",
+        "The captain speaks to the police right away.",
+        "“Now the police know everything, and his mother knows that the boy is here,” he tells me. “But the police can't get to his father before tomorrow. We can. But then we'll have to take him and his father home, and the fish we have isn't enough. What do you say?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you all have to find his father.",
+          "answers": [
+            "Dobbiamo trovare suo padre.",
+            "Dobbiamo andare da suo padre."
+          ],
+          "to": "cerca"
+        },
+        {
+          "english": "Tell him that you're here for the fish.",
+          "answers": [
+            "Siamo qui per il pesce.",
+            "Noi siamo qui per il pesce."
+          ],
+          "to": "pesce"
+        }
+      ]
+    },
+    {
+      "id": "cap2",
+      "text": [
+        "Così andiamo dal capitano, e Karim gli dice tutto.",
+        "Il capitano parla subito con la polizia.",
+        "«Adesso la polizia sa tutto, e sua madre sa che il ragazzo è qui» mi dice. «Ma la polizia non può arrivare da suo padre prima di domani. Noi sì. Però poi dobbiamo portare a casa lui e suo padre, e il pesce che abbiamo non è abbastanza. Tu che dici?»"
+      ],
+      "english": [
+        "So we go to the captain, and Karim tells him everything.",
+        "The captain speaks to the police right away.",
+        "“Now the police know everything, and his mother knows that the boy is here,” he tells me. “But the police can't get to his father before tomorrow. We can. But then we'll have to take him and his father home, and the fish we have isn't enough. What do you say?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you all have to find his father.",
+          "answers": [
+            "Dobbiamo trovare suo padre.",
+            "Dobbiamo andare da suo padre."
+          ],
+          "to": "cerca"
+        },
+        {
+          "english": "Tell him that you're here for the fish.",
+          "answers": [
+            "Siamo qui per il pesce.",
+            "Noi siamo qui per il pesce."
+          ],
+          "to": "pesce"
+        }
+      ]
+    },
+    {
+      "id": "mattina",
+      "text": [
+        "Karim va a dormire. Il giorno dopo il capitano viene da me con lui, e non è felice.",
+        "«Ho trovato questo ragazzo a bordo, e lui mi ha detto tutto. Perché lo devo sapere da lui, e non da te?»",
+        "Poi il capitano parla con la polizia.",
+        "«Adesso la polizia sa tutto, e sua madre sa che il ragazzo è qui» mi dice. «Ma la polizia non può arrivare da suo padre prima di domani. Noi sì. Però poi dobbiamo portare a casa lui e suo padre, e il pesce che abbiamo non è abbastanza. Tu che dici?»"
+      ],
+      "english": [
+        "Karim goes to sleep. The next day the captain comes to me with him, and he isn't happy.",
+        "“I found this boy on board, and he's told me everything. Why do I have to hear it from him, and not from you?”",
+        "Then the captain speaks to the police.",
+        "“Now the police know everything, and his mother knows that the boy is here,” he tells me. “But the police can't get to his father before tomorrow. We can. But then we'll have to take him and his father home, and the fish we have isn't enough. What do you say?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you all have to find his father.",
+          "answers": [
+            "Dobbiamo trovare suo padre.",
+            "Dobbiamo andare da suo padre."
+          ],
+          "to": "cerca"
+        },
+        {
+          "english": "Tell him that you're here for the fish.",
+          "answers": [
+            "Siamo qui per il pesce.",
+            "Noi siamo qui per il pesce."
+          ],
+          "to": "pesce"
+        }
+      ]
+    },
+    {
+      "id": "pesce",
+      "text": [
+        "«Va bene» dice il capitano. «Allora ci va la polizia».",
+        "C'è molto da fare, e a bordo c'è sempre più pesce. Ma Karim non mangia e non parla. Guarda solo il mare.",
+        "Il giorno dopo il capitano parla di nuovo con la polizia.",
+        "«Oggi la polizia non può andare lì» mi dice. «Ci va domani».",
+        "«Domani è troppo tardi!» dice Karim. «Per favore, andiamo noi!»"
+      ],
+      "english": [
+        "“All right,” says the captain. “Then the police will go.”",
+        "There's a lot to do, and there's more and more fish on board. But Karim doesn't eat and doesn't talk. He just looks at the sea.",
+        "The next day the captain speaks to the police again.",
+        "“The police can't go there today,” he tells me. “They'll go tomorrow.”",
+        "“Tomorrow is too late!” says Karim. “Please, let's go ourselves!”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him yes, you all have to find his father.",
+          "answers": [
+            "Sì, dobbiamo trovare tuo padre.",
+            "Dobbiamo trovare tuo padre."
+          ],
+          "to": "cerca"
+        },
+        {
+          "english": "Tell him no, he has to wait.",
+          "answers": [
+            "No, devi aspettare.",
+            "No, devi ancora aspettare."
+          ],
+          "to": "fine_polizia"
+        }
+      ]
+    },
+    {
+      "id": "cerca",
+      "text": [
+        "«Allora andiamo!» dice il capitano.",
+        "Ci vuole tutto il giorno. Il mare fa sempre più paura, e la barca va su e giù.",
+        "E alla fine siamo lì. Ma non c'è nessuno.",
+        "«Forse la sua barca non va più, e il mare la porta via» dice Karim. «Dobbiamo andare ancora avanti!»",
+        "«Con questo mare?» dice uno degli uomini. «Così andiamo giù anche noi!»",
+        "Il capitano mi guarda."
+      ],
+      "english": [
+        "“Then let's go!” says the captain.",
+        "It takes all day. The sea gets scarier and scarier, and the boat goes up and down.",
+        "And in the end we're there. But there's nobody there.",
+        "“Maybe his boat isn't working any more, and the sea is carrying it away,” says Karim. “We have to go further on!”",
+        "“In this sea?” says one of the men. “That way we'll go down too!”",
+        "The captain looks at me."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you all have to go on.",
+          "answers": [
+            "Dobbiamo andare avanti.",
+            "Andiamo avanti."
+          ],
+          "to": "trovato"
+        },
+        {
+          "english": "Tell him that you all have to go home.",
+          "answers": [
+            "Dobbiamo tornare a casa.",
+            "Dobbiamo andare a casa."
+          ],
+          "to": "fine_casa"
+        }
+      ]
+    },
+    {
+      "id": "trovato",
+      "text": [
+        "Andiamo avanti per un'ora. C'è solo acqua.",
+        "«Un momento!» dice Karim. «Ho sentito cantare! È mio padre! Lui lo fa sempre, quando ha paura».",
+        "È vero! Suo padre è lì, da solo, su una barca piccola. E dentro la barca c'è già dell'acqua.",
+        "«Papà!»",
+        "«Karim? Ma che ci fai qui?»",
+        "Un minuto dopo suo padre è a bordo con noi, e sta bene.",
+        "«Grazie» dice. «Da lunedì la mia barca non va più. Ma è tutto quello che ho! Senza la barca non posso lavorare».",
+        "«Con questo mare non possiamo portare a casa la barca e anche il pesce» mi dice il capitano. «È troppo. O la barca o il pesce»."
+      ],
+      "english": [
+        "We go on for an hour. There's only water.",
+        "“Just a moment!” says Karim. “I heard singing! It's my father! He always does that when he's afraid.”",
+        "It's true! His father is there, alone, in a small boat. And there's already water in the boat.",
+        "“Dad!”",
+        "“Karim? What are you doing here?”",
+        "A minute later his father is on board with us, and he's fine.",
+        "“Thank you,” he says. “My boat hasn't worked since Monday. But it's all I have! Without the boat I can't work.”",
+        "“In this sea we can't take home the boat and the fish as well,” the captain tells me. “It's too much. Either the boat or the fish.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell him that you can go home without the fish.",
+          "answers": [
+            "Possiamo andare a casa senza il pesce.",
+            "Possiamo andare senza il pesce."
+          ],
+          "to": "fine_barca"
+        },
+        {
+          "english": "Tell him that you can go home without the boat.",
+          "answers": [
+            "Possiamo andare a casa senza la barca.",
+            "Possiamo andare senza la barca."
+          ],
+          "to": "fine_uomo"
+        }
+      ]
+    },
+    {
+      "id": "fine_barca",
+      "text": [
+        "Così tutto il pesce va in mare, e la barca viene con noi.",
+        "A casa Karim va subito da sua madre. Lei non sa se ridere o piangere.",
+        "Noi siamo senza pesce e senza soldi. Ma un giorno il padre di Karim viene da noi. La sua barca va di nuovo, e a bordo c'è un sacco di pesce.",
+        "«Questo è per voi» dice al capitano.",
+        "Con lui c'è anche Karim.",
+        "«Mia madre lo sa che sono a bordo!» mi dice subito."
+      ],
+      "english": [
+        "So all the fish goes into the sea, and the boat comes with us.",
+        "Back home, Karim goes straight to his mother. She doesn't know whether to laugh or cry.",
+        "We have no fish and no money. But one day Karim's father comes to us. His boat works again, and there's loads of fish on board.",
+        "“This is for you,” he says to the captain.",
+        "Karim is with him too.",
+        "“My mother knows I'm on board!” he tells me right away."
+      ]
+    },
+    {
+      "id": "fine_uomo",
+      "text": [
+        "Il padre di Karim non dice niente. Guarda solo la sua barca che va giù.",
+        "A casa Karim va subito da sua madre. Lei non sa se ridere o piangere.",
+        "Noi abbiamo il pesce. Ma il padre di Karim non ha più un lavoro.",
+        "«Senti» gli dice il capitano. «Io ho bisogno di un altro uomo. Vuoi lavorare con noi?»",
+        "Così adesso a bordo siamo in cinque.",
+        "«E io?» dice Karim.",
+        "«Tu vai a scuola» dice suo padre."
+      ],
+      "english": [
+        "Karim's father says nothing. He just watches his boat go down.",
+        "Back home, Karim goes straight to his mother. She doesn't know whether to laugh or cry.",
+        "We have the fish. But Karim's father doesn't have a job any more.",
+        "“Listen,” the captain says to him. “I need another man. Do you want to work with us?”",
+        "So now there are five of us on board.",
+        "“What about me?” says Karim.",
+        "“You're going to school,” says his father."
+      ]
+    },
+    {
+      "id": "fine_casa",
+      "text": [
+        "Nessuno parla più. Karim guarda il mare, e io non riesco a guardare lui.",
+        "A casa c'è sua madre. E con lei c'è suo padre!",
+        "«In mare ho sentito una barca, ma poi non c'era più» dice lui. «Alla fine è arrivato qualcuno: era la polizia».",
+        "Forse era la nostra barca.",
+        "Karim adesso è felice. Ma a me non dice neanche ciao."
+      ],
+      "english": [
+        "Nobody talks any more. Karim looks at the sea, and I can't look at him.",
+        "Back home, his mother is there. And his father is with her!",
+        "“Out at sea I heard a boat, but then it was gone,” he says. “In the end someone came: it was the police.”",
+        "Maybe it was our boat.",
+        "Karim is happy now. But he doesn't even say hello to me."
+      ]
+    },
+    {
+      "id": "fine_polizia",
+      "text": [
+        "Karim guarda di nuovo il mare, e non mi dice niente.",
+        "Il giorno dopo suo padre è al sicuro con la polizia. Ma sta molto male, e la sua barca non c'è più.",
+        "Alla fine abbiamo abbastanza pesce, e possiamo tornare a casa.",
+        "«Mio padre era in acqua da solo» mi dice Karim prima di andare via. «E voi avete una barca così grande!»",
+        "Io non so cosa dire."
+      ],
+      "english": [
+        "Karim looks at the sea again, and doesn't say anything to me.",
+        "The next day his father is safe with the police. But he's in a very bad way, and his boat is gone.",
+        "In the end we have enough fish, and we can go home.",
+        "“My father was in the water on his own,” Karim says to me before he leaves. “And you have such a big boat!”",
+        "I don't know what to say."
+      ]
+    }
+  ]
+}

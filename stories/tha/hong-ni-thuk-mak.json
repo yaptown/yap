@@ -1,0 +1,504 @@
+{
+  "language": "tha",
+  "grams": 2500,
+  "choice_grams": 1500,
+  "title": "ห้องนี้ถูกมาก",
+  "title_english": "This Room Is Very Cheap",
+  "genre": "black comedy",
+  "names": [
+    "ช่อแก้ว"
+  ],
+  "extra_words": [
+    {
+      "forms": [
+        "ค่าเช่า"
+      ],
+      "english": "rent"
+    },
+    {
+      "forms": [
+        "ละคร"
+      ],
+      "english": "TV drama"
+    },
+    {
+      "forms": [
+        "ล้ม"
+      ],
+      "english": "to fall over"
+    },
+    {
+      "forms": [
+        "ถูก",
+        "ถูกๆ"
+      ],
+      "english": "cheap (also “right, correct”)"
+    },
+    {
+      "forms": [
+        "ปลุก"
+      ],
+      "english": "to wake someone up"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "ผมกำลังหาห้องใหม่ ผมมีเงินไม่มาก แต่ห้องนี้ใหญ่ สวย แล้วค่าเช่าก็ถูกมาก",
+        "“ทำไมถูกจังครับ” ผมถามป้าเจ้าของห้อง",
+        "“เพราะมีผีจ้ะ” ป้าตอบ “ชื่อช่อแก้ว เขาตายในห้องนี้ ไม่มีใครอยู่กับเขาได้นานเลย แต่ถ้าวันไหนผีไปแล้ว ป้าจะขึ้นค่าเช่านะ”",
+        "ผมไม่มีเงินไปอยู่ที่อื่น ผมก็เลยย้ายเข้ามาวันนั้นเลย คืนแรก ผมเห็นผู้หญิงคนหนึ่งนั่งอยู่บนเก้าอี้",
+        "“ฉันช่อแก้ว” เขาบอก “ห้องนี้มีกฎสามข้อ หนึ่ง ต้องเก็บรองเท้าให้ดี ฉันตายเพราะรองเท้าของตัวเอง ฉันรีบวิ่ง แล้วก็ล้ม หัวไปโดนโต๊ะ สอง ห้ามร้องเพลง สาม ห้ามตายในห้องนี้ ฉันไม่อยากอยู่กับผี”",
+        "ผมมองรองเท้าของผม มันอยู่ตรงหน้าเก้าอี้ของช่อแก้วเลย"
+      ],
+      "english": [
+        "I'm looking for a new room. I don't have much money, but this room is big and beautiful, and the rent is very cheap.",
+        "“Why is it so cheap?” I ask the lady who owns the room.",
+        "“Because there's a ghost,” she answers. “Her name is Chokaew. She died in this room. Nobody has been able to live with her for long. But if the ghost ever leaves, I'm putting the rent up.”",
+        "I don't have the money to live anywhere else, so I move in that same day. The first night, I see a woman sitting on the chair.",
+        "“I'm Chokaew,” she says. “This room has three rules. One: you have to put your shoes away properly. I died because of my own shoes. I was running in a hurry, and I fell and hit my head on the table. Two: no singing. Three: no dying in this room. I don't want to live with a ghost.”",
+        "I look at my shoes. They're right in front of Chokaew's chair."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you'll put your shoes away.",
+          "answers": [
+            "ผมจะเก็บรองเท้าเดี๋ยวนี้ครับ",
+            "เดี๋ยวผมเก็บรองเท้าครับ",
+            "ผมจะไปเก็บรองเท้าครับ"
+          ],
+          "to": "shoes"
+        },
+        {
+          "english": "Tell her that this is your room.",
+          "answers": [
+            "ตอนนี้ห้องนี้เป็นห้องของผมครับ",
+            "นี่ห้องของผมครับ",
+            "ห้องนี้เป็นของผมแล้วครับ"
+          ],
+          "to": "mine"
+        }
+      ]
+    },
+    {
+      "id": "shoes",
+      "text": [
+        "ผมเก็บรองเท้าไว้หลังประตู ช่อแก้วยิ้ม “คนอื่นเห็นฉันแล้ววิ่งหนีหมดเลย บางคนลืมรองเท้าไว้ด้วย”",
+        "“ผมไม่มีที่ไปครับ” ผมบอก “แล้วคุณก็ไม่ได้น่ากลัวขนาดนั้น”",
+        "“อยู่ด้วยกันได้ก็ดี” ช่อแก้วบอก “แต่จริงๆ แล้วฉันก็ไม่ได้อยากอยู่ที่นี่หรอกนะ”"
+      ],
+      "english": [
+        "I put my shoes away behind the door. Chokaew smiles. “The others all ran away when they saw me. Some of them even forgot their shoes.”",
+        "“I don't have anywhere to go,” I say. “And you're not that scary.”",
+        "“It'd be nice if we could live together,” she says. “But the truth is, I don't really want to be here.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her why she's still here.",
+          "answers": [
+            "ทำไมคุณยังอยู่ที่นี่ครับ",
+            "แล้วทำไมยังอยู่ที่นี่ครับ",
+            "ทำไมคุณไม่ไปครับ"
+          ],
+          "to": "wish"
+        },
+        {
+          "english": "Ask her to let you sleep first.",
+          "answers": [
+            "ขอผมนอนก่อนนะครับ",
+            "ผมขอนอนก่อนครับ"
+          ],
+          "to": "auntie_kind"
+        }
+      ]
+    },
+    {
+      "id": "mine",
+      "text": [
+        "“ห้องของคุณเหรอ” ช่อแก้วบอก “ฉันอยู่มาแปดปีแล้วนะ”",
+        "คืนนั้นช่อแก้วเปิดประตู ปิดประตู เปิดประตู ปิดประตู จนถึงเช้า ผมไม่ได้นอนเลย",
+        "ตอนเช้าผมเก็บรองเท้าไว้หลังประตู ช่อแก้วก็หยุดทันที"
+      ],
+      "english": [
+        "“Your room?” says Chokaew. “I've been here for eight years.”",
+        "That night Chokaew opens the door, closes the door, opens the door, closes the door, until morning. I don't sleep at all.",
+        "In the morning I put my shoes away behind the door, and she stops at once."
+      ],
+      "choices": [
+        {
+          "english": "Ask her why she's still here.",
+          "answers": [
+            "ทำไมคุณยังอยู่ที่นี่ครับ",
+            "แล้วทำไมยังอยู่ที่นี่ครับ",
+            "ทำไมคุณไม่ไปครับ"
+          ],
+          "to": "wish"
+        },
+        {
+          "english": "Tell her to get out of here.",
+          "answers": [
+            "ออกไปจากที่นี่ครับ",
+            "ออกไปเลยครับ",
+            "คุณต้องไปจากที่นี่ครับ",
+            "ไปเลยครับ"
+          ],
+          "to": "auntie_angry"
+        }
+      ]
+    },
+    {
+      "id": "wish",
+      "text": [
+        "“ฉันชอบดูละครเรื่องหนึ่งมาก ฉันดูทุกตอนเลย” ช่อแก้วตอบ “คืนนั้นเป็นตอนสุดท้าย ฉันรีบวิ่งมาดู ก็เลยล้มแล้วก็ตาย”",
+        "“แปดปีแล้ว ฉันยังไม่รู้เลยว่ามันจบยังไง ถ้าได้ดูตอนสุดท้าย ฉันก็คงไปได้”",
+        "ช่อแก้วบอกชื่อละคร ผมหาในมือถือ หาไม่นานก็เจอ แต่ถ้าช่อแก้วไป ป้าก็จะขึ้นค่าเช่า แล้วผมก็อยู่ที่นี่ไม่ได้"
+      ],
+      "english": [
+        "“There was a TV drama I really loved. I watched every episode,” answers Chokaew. “That night was the last episode. I was running to watch it, so I fell, and I died.”",
+        "“It's been eight years, and I still don't know how it ends. If I could see the last episode, I think I could go.”",
+        "Chokaew tells me the name of the drama. I look on my phone, and it doesn't take long to find it. But if she goes, the owner will put the rent up, and then I can't live here."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you've found the last episode.",
+          "answers": [
+            "ผมเจอตอนสุดท้ายแล้วครับ",
+            "เจอแล้วครับ ตอนสุดท้าย",
+            "ผมหาเจอแล้วครับ"
+          ],
+          "to": "watch"
+        },
+        {
+          "english": "Tell her that you can't find it.",
+          "answers": [
+            "ผมหาไม่เจอครับ",
+            "หาไม่เจอครับ",
+            "ไม่เจอครับ"
+          ],
+          "to": "lie"
+        },
+        {
+          "english": "Tell her that if she goes, the rent will go up.",
+          "answers": [
+            "ถ้าคุณไป ค่าเช่าจะขึ้นครับ",
+            "ถ้าคุณไป ค่าเช่าก็จะขึ้นครับ"
+          ],
+          "to": "deal"
+        }
+      ]
+    },
+    {
+      "id": "auntie_kind",
+      "text": [
+        "ผมหลับสบายมาก ตอนเช้าผมเจอป้าเจ้าของห้อง ป้าถามว่าเจอผีหรือยัง",
+        "“เจอแล้วครับ แต่เขาไม่อยากอยู่ที่นี่ ทำไมเขาไม่ไปล่ะครับ”",
+        "“เขาชอบดูละครมาก วันที่ตาย เขาบอกป้าว่าต้องรีบกลับมาดูตอนสุดท้าย แต่ก็ไม่ได้ดู ถ้าได้ดูแล้ว เขาก็คงไป” ป้าตอบ “ป้าไม่กล้าเข้าไปเปิดให้เขาดูหรอก ป้ากลัวผี แต่ถ้าเขาไป ป้าจะขึ้นค่าเช่านะจ๊ะ”",
+        "ป้าบอกชื่อละครให้ ผมหาในมือถือ หาไม่นานก็เจอ คืนนั้นผมบอกช่อแก้วว่าป้าเล่าเรื่องละครให้ผมฟังแล้ว"
+      ],
+      "english": [
+        "I sleep very well. In the morning I meet the owner. She asks if I've met the ghost yet.",
+        "“I have. But she doesn't want to be here. Why doesn't she go?”",
+        "“She loved watching TV dramas. The day she died, she told me she had to hurry back to watch the last episode of one, but she never saw it. If she saw it, she'd probably go,” the owner answers. “I don't dare to go in and play it for her. I'm afraid of ghosts. But if she goes, I'm putting the rent up, dear.”",
+        "She tells me the name of the drama. I look on my phone, and it doesn't take long to find it. That night, I tell Chokaew that the owner has told me about the drama."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you've found the last episode.",
+          "answers": [
+            "ผมเจอตอนสุดท้ายแล้วครับ",
+            "เจอแล้วครับ ตอนสุดท้าย",
+            "ผมหาเจอแล้วครับ"
+          ],
+          "to": "watch"
+        },
+        {
+          "english": "Tell her that if she goes, the rent will go up.",
+          "answers": [
+            "ถ้าคุณไป ค่าเช่าจะขึ้นครับ",
+            "ถ้าคุณไป ค่าเช่าก็จะขึ้นครับ"
+          ],
+          "to": "deal"
+        }
+      ]
+    },
+    {
+      "id": "auntie_angry",
+      "text": [
+        "“ฉันก็อยากไป แต่ไปไม่ได้” ช่อแก้วบอก ผมเลยไปหาป้าเจ้าของห้อง ตอนนั้นผมอยากนอนมากกว่าอยากได้ห้องถูกๆ",
+        "“ผีไม่ให้ผมนอนเลยครับป้า ทำยังไงเขาถึงจะไปครับ”",
+        "“เขาชอบดูละครมาก วันที่ตาย เขาบอกป้าว่าต้องรีบกลับมาดูตอนสุดท้าย แต่ก็ไม่ได้ดู ถ้าได้ดูแล้ว เขาก็คงไป” ป้าตอบ “ป้าไม่กล้าเข้าไปเปิดให้เขาดูหรอก ป้ากลัวผี แต่ถ้าเขาไป ป้าจะขึ้นค่าเช่านะจ๊ะ”",
+        "ป้าบอกชื่อละครให้ ผมหาในมือถือ หาไม่นานก็เจอ คืนนั้นผมบอกช่อแก้วว่าป้าเล่าเรื่องละครให้ผมฟังแล้ว"
+      ],
+      "english": [
+        "“I'd like to go too, but I can't,” says Chokaew. So I go to see the owner. Right now I want to sleep more than I want a cheap room.",
+        "“The ghost won't let me sleep. How can I make her go?”",
+        "“She loved watching TV dramas. The day she died, she told me she had to hurry back to watch the last episode of one, but she never saw it. If she saw it, she'd probably go,” the owner answers. “I don't dare to go in and play it for her. I'm afraid of ghosts. But if she goes, I'm putting the rent up, dear.”",
+        "She tells me the name of the drama. I look on my phone, and it doesn't take long to find it. That night, I tell Chokaew that the owner has told me about the drama."
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you've found the last episode.",
+          "answers": [
+            "ผมเจอตอนสุดท้ายแล้วครับ",
+            "เจอแล้วครับ ตอนสุดท้าย",
+            "ผมหาเจอแล้วครับ"
+          ],
+          "to": "watch"
+        },
+        {
+          "english": "Tell her that if she goes, the rent will go up.",
+          "answers": [
+            "ถ้าคุณไป ค่าเช่าจะขึ้นครับ",
+            "ถ้าคุณไป ค่าเช่าก็จะขึ้นครับ"
+          ],
+          "to": "deal"
+        }
+      ]
+    },
+    {
+      "id": "lie",
+      "text": [
+        "“ไม่เป็นไร ฉันรอมาแปดปีแล้ว” ช่อแก้วบอก “ขอบคุณที่ช่วยหานะ”",
+        "ผมอยู่ห้องถูกๆ ต่อไปอีกหนึ่งเดือน ช่อแก้วดีกับผมมาก ปลุกผมไปทำงานทุกเช้า ผมก็ยิ่งรู้สึกแย่",
+        "แล้วเย็นวันหนึ่ง ผมลืมมือถือไว้บนเตียง ในนั้นมีละครตอนสุดท้ายที่ผมเก็บไว้ ตอนผมกลับมา ช่อแก้วกำลังมองมันอยู่",
+        "“ตอนสุดท้ายอยู่ในนี้” ช่อแก้วบอก “คุณบอกว่าหาไม่เจอ คุณโกหกฉันทำไม”"
+      ],
+      "english": [
+        "“Never mind. I've already waited eight years,” says Chokaew. “Thank you for helping me look.”",
+        "I go on living in my cheap room for another month. Chokaew is very good to me. She wakes me up for work every morning, and I feel worse and worse.",
+        "Then one evening, I leave my phone on the bed. The last episode is saved on it. When I come back, Chokaew is looking at it.",
+        "“The last episode is in here,” she says. “You said you couldn't find it. Why did you lie to me?”"
+      ],
+      "choices": [
+        {
+          "english": "Say sorry, and ask her to watch it with you now.",
+          "answers": [
+            "ขอโทษครับ เรามาดูกันเลยไหม",
+            "ขอโทษครับ ดูตอนนี้เลยไหมครับ",
+            "ผมขอโทษครับ เราดูด้วยกันตอนนี้เลยนะ"
+          ],
+          "to": "watch"
+        },
+        {
+          "english": "Tell her that if she goes, the rent will go up.",
+          "answers": [
+            "ถ้าคุณไป ค่าเช่าจะขึ้นครับ",
+            "เพราะถ้าคุณไป ค่าเช่าจะขึ้นครับ"
+          ],
+          "to": "deal_lie"
+        },
+        {
+          "english": "Tell her that you didn't lie.",
+          "answers": [
+            "ผมไม่ได้โกหกครับ",
+            "ผมไม่ได้โกหกคุณครับ",
+            "ผมไม่ได้โกหกนะครับ"
+          ],
+          "to": "end_run"
+        }
+      ]
+    },
+    {
+      "id": "deal_lie",
+      "text": [
+        "“ขอโทษครับ ผมกลัว” ผมบอก “ถ้าคุณดูแล้วไป ป้าก็จะขึ้นค่าเช่า ผมมีเงินแค่นี้ ผมจะไม่มีที่อยู่”",
+        "“ครั้งหน้าก็บอกฉันตรงๆ สิ” ช่อแก้วบอก “ฉันโกรธนะ แต่ฉันก็เข้าใจ ฉันก็เคยจ่ายค่าเช่าห้องนี้”",
+        "ช่อแก้วคิดอยู่พักหนึ่ง “ฉันรอได้อีกหน่อย แต่คุณต้องหางานที่ได้เงินมากกว่านี้ หรือจะดูกันคืนนี้ แล้วคุณไม่ต้องบอกป้าว่าฉันไปแล้วก็ได้”"
+      ],
+      "english": [
+        "“I'm sorry. I was afraid,” I say. “If you watch it and go, the owner will put the rent up. This is all the money I have. I'll have nowhere to live.”",
+        "“Next time, just tell me straight,” says Chokaew. “I'm angry, but I understand. I used to pay the rent on this room too.”",
+        "Chokaew thinks for a while. “I can wait a little longer, but you have to find a job that pays more. Or we can watch it tonight, and you don't have to tell the owner that I'm gone.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her to wait until you have a new job.",
+          "answers": [
+            "รอผมหางานใหม่ก่อนนะครับ",
+            "ช่วยรอผมหางานใหม่ก่อนครับ",
+            "รอจนผมได้งานใหม่ได้ไหมครับ"
+          ],
+          "to": "end_wait"
+        },
+        {
+          "english": "Tell her you'll watch it together tonight.",
+          "answers": [
+            "เราดูด้วยกันคืนนี้เลยครับ",
+            "คืนนี้ดูด้วยกันเลยครับ",
+            "ดูกันคืนนี้เลยครับ"
+          ],
+          "to": "watch"
+        }
+      ]
+    },
+    {
+      "id": "deal",
+      "text": [
+        "“ตอนสุดท้ายอยู่ในมือถือผมครับ” ผมบอก “แต่ถ้าคุณดูแล้วไป ป้าก็จะขึ้นค่าเช่า ผมมีเงินแค่นี้ ผมจะไม่มีที่อยู่”",
+        "“คนมีปัญหาเรื่องเงิน ผีไม่มี” ช่อแก้วบอก “แต่ฉันก็เข้าใจนะ ฉันก็เคยจ่ายค่าเช่าห้องนี้”",
+        "ช่อแก้วคิดอยู่พักหนึ่ง “ฉันรอได้อีกหน่อย แต่คุณต้องหางานที่ได้เงินมากกว่านี้ หรือจะดูกันคืนนี้ แล้วคุณไม่ต้องบอกป้าว่าฉันไปแล้วก็ได้”"
+      ],
+      "english": [
+        "“The last episode is on my phone,” I say. “But if you watch it and go, the owner will put the rent up. This is all the money I have. I'll have nowhere to live.”",
+        "“People have money problems. Ghosts don't,” says Chokaew. “But I understand. I used to pay the rent on this room too.”",
+        "Chokaew thinks for a while. “I can wait a little longer, but you have to find a job that pays more. Or we can watch it tonight, and you don't have to tell the owner that I'm gone.”"
+      ],
+      "choices": [
+        {
+          "english": "Ask her to wait until you have a new job.",
+          "answers": [
+            "รอผมหางานใหม่ก่อนนะครับ",
+            "ช่วยรอผมหางานใหม่ก่อนครับ",
+            "รอจนผมได้งานใหม่ได้ไหมครับ"
+          ],
+          "to": "end_wait"
+        },
+        {
+          "english": "Tell her you'll watch it together tonight.",
+          "answers": [
+            "เราดูด้วยกันคืนนี้เลยครับ",
+            "คืนนี้ดูด้วยกันเลยครับ",
+            "ดูกันคืนนี้เลยครับ"
+          ],
+          "to": "watch"
+        }
+      ]
+    },
+    {
+      "id": "watch",
+      "text": [
+        "เรานั่งดูตอนสุดท้ายด้วยกัน ในเรื่อง ผู้หญิงคนหนึ่งรอแฟนมานานมาก แล้วแฟนก็กลับมา แต่เขารีบวิ่งเข้าบ้าน ก็เลยล้มเพราะรองเท้าที่หน้าประตู แล้วก็ตาย",
+        "“จบแบบนี้เหรอ!” ช่อแก้วตะโกน “ฉันรอมาแปดปีเพื่อดูแบบนี้เหรอ!”",
+        "แล้วช่อแก้วก็หัวเราะ หัวเราะจนร้องไห้ “แต่อย่างน้อยก็ได้รู้ แค่นี้ก็พอแล้ว ทีนี้ฉันไปได้แล้ว”"
+      ],
+      "english": [
+        "We sit and watch the last episode together. In the story, a woman has waited a very long time for her boyfriend. Then he comes back, but he runs into the house in a hurry, so he falls over the shoes at the door, and he dies.",
+        "“It ends like that?” shouts Chokaew. “I waited eight years to see that?”",
+        "Then Chokaew laughs. She laughs until she cries. “But at least I know. That's enough for me. I can go now.”"
+      ],
+      "choices": [
+        {
+          "english": "Wish her good luck.",
+          "answers": [
+            "โชคดีนะครับ",
+            "ขอให้โชคดีครับ",
+            "โชคดีครับคุณช่อแก้ว"
+          ],
+          "to": "gone"
+        },
+        {
+          "english": "Ask her if she wants to watch a new drama.",
+          "answers": [
+            "อยากดูละครเรื่องใหม่ไหมครับ",
+            "ดูละครเรื่องใหม่กันไหมครับ",
+            "คุณอยากดูละครเรื่องอื่นไหมครับ"
+          ],
+          "to": "end_stay"
+        }
+      ]
+    },
+    {
+      "id": "gone",
+      "text": [
+        "“ขอให้คุณโชคดีเหมือนกัน อย่าลืมเก็บรองเท้านะ” ช่อแก้วบอก แล้วก็หายไป",
+        "ตอนเช้า ป้าเจ้าของห้องมาหาผม ป้ายืนอยู่หน้าประตู ไม่กล้าเข้ามา “เป็นยังไงบ้าง ผียังอยู่หรือเปล่า”"
+      ],
+      "english": [
+        "“Good luck to you too. Don't forget to put your shoes away,” says Chokaew, and then she's gone.",
+        "In the morning, the owner comes to see me. She stands at the door and doesn't dare to come in. “How's it going? Is the ghost still here?”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that the ghost is still here.",
+          "answers": [
+            "ยังอยู่ครับ",
+            "ผียังอยู่ครับ",
+            "เขายังอยู่ครับ"
+          ],
+          "to": "end_fake"
+        },
+        {
+          "english": "Tell her that the ghost has gone.",
+          "answers": [
+            "ไปแล้วครับ",
+            "ผีไปแล้วครับ",
+            "เขาไปแล้วครับ"
+          ],
+          "to": "end_honest"
+        }
+      ]
+    },
+    {
+      "id": "end_fake",
+      "text": [
+        "ป้าเชื่อผม แต่ก็มายืนฟังหน้าห้องบ่อยๆ ผมเลยต้องเป็นผีเอง",
+        "เวลาได้ยินเสียงป้าเดินมา ผมก็เปิดประตู ปิดประตู เปิดประตู ปิดประตู แล้วก็หัวเราะเหมือนผู้หญิง",
+        "ตอนนี้ค่าเช่ายังถูกอยู่ แต่ผมไม่ค่อยได้นอน เพื่อนก็ไม่กล้ามาหา ทุกคนบอกว่าผีห้องนี้น่ากลัวขึ้นมาก"
+      ],
+      "english": [
+        "The owner believes me, but she often comes and listens outside the room. So I have to be the ghost myself.",
+        "Whenever I hear her coming, I open the door, close the door, open the door, close the door, and I laugh like a woman.",
+        "The rent is still cheap now, but I don't get much sleep, and my friends don't dare to visit. Everyone says that the ghost in this room has got a lot scarier."
+      ]
+    },
+    {
+      "id": "end_honest",
+      "text": [
+        "“ไปแล้วเหรอ” ป้าเดินเข้ามา แล้วก็นั่งลงบนเก้าอี้ของช่อแก้ว “เขาเป็นเด็กดีนะ จ่ายค่าเช่าทุกเดือน ไม่เคยช้าเลย”",
+        "แล้วป้าก็ขึ้นค่าเช่า ผมอยู่ต่อได้แค่เดือนเดียว แล้วก็ต้องย้ายไปอยู่ห้องเล็กๆ ที่ไม่มีหน้าต่าง",
+        "ห้องใหม่ไม่มีผี ไม่มีกฎ ผมร้องเพลงได้ทั้งคืน แต่ผมก็ยังเก็บรองเท้าไว้หลังประตูทุกวัน"
+      ],
+      "english": [
+        "“She's gone?” The owner comes in and sits down on Chokaew's chair. “She was a good girl. She paid the rent every month, and she was never late.”",
+        "And then she puts the rent up. I can only stay one more month, and then I have to move to a tiny room with no window.",
+        "The new room has no ghost and no rules. I can sing all night long. But I still put my shoes away behind the door, every day."
+      ]
+    },
+    {
+      "id": "end_stay",
+      "text": [
+        "“เรื่องใหม่เหรอ” ช่อแก้วนั่งลงอีกครั้ง “มีกี่ตอน”",
+        "“เยอะมากครับ แล้วก็ยังไม่จบด้วย”",
+        "ตอนนี้เราดูละครด้วยกันทุกคืน ช่อแก้วไปเมื่อไรก็ได้ แต่ก็บอกว่าขอดูอีกแค่ตอนเดียว ช่อแก้วพูดแบบนี้มาสามเดือนแล้ว",
+        "ค่าเช่ายังถูกเหมือนเดิม แต่ผมไม่ได้คิดเรื่องค่าเช่าแล้ว ผมแค่ดีใจที่กลับบ้านมาแล้วมีคนรออยู่"
+      ],
+      "english": [
+        "“A new one?” Chokaew sits down again. “How many episodes?”",
+        "“A lot. And it isn't finished yet.”",
+        "Now we watch TV dramas together every night. Chokaew can go whenever she likes, but she says she just wants to watch one more episode. She's been saying that for three months now.",
+        "The rent is as cheap as ever, but I don't think about the rent anymore. I'm just glad that somebody's waiting when I come home."
+      ]
+    },
+    {
+      "id": "end_wait",
+      "text": [
+        "“ได้ แต่อย่านานนะ” ช่อแก้วบอก",
+        "ช่อแก้วช่วยผมทุกวัน ปลุกผมทุกเช้า แล้วก็ช่วยผมเตรียมตัวไปสัมภาษณ์งาน สองเดือนผ่านไป ผมก็ได้งานดีๆ",
+        "คืนนั้นเราดูตอนสุดท้ายด้วยกัน ละครจบแย่มาก ช่อแก้วบ่นไม่หยุดเลย แล้วก็ลาผม",
+        "ผมไม่อยากโกหกป้า ก็เลยบอกว่าผีไปแล้ว ป้าขึ้นค่าเช่าทันที แต่ตอนนี้ผมจ่ายได้แล้ว ผมยังวางเก้าอี้ของช่อแก้วไว้ที่เดิม เผื่อวันไหนเขาอยากกลับมาดูละคร"
+      ],
+      "english": [
+        "“All right, but don't take too long,” says Chokaew.",
+        "Chokaew helps me every day. She wakes me up every morning, and she helps me get ready for job interviews. Two months go by, and I get a good one.",
+        "That night we watch the last episode together. The ending is terrible, and Chokaew complains the whole time. Then she says goodbye to me.",
+        "I don't want to lie to the owner, so I tell her that the ghost has gone. She puts the rent up right away. But now I can pay it. I still keep Chokaew's chair in the same place, in case she ever wants to come back and watch a drama."
+      ]
+    },
+    {
+      "id": "end_run",
+      "text": [
+        "“แล้วนี่อะไร” ช่อแก้วยกมือถือขึ้นมา บนนั้นมีชื่อละครเรื่องนั้น แล้วก็คำว่า ‘ตอนสุดท้าย’",
+        "คืนนั้นช่อแก้วดูคนเดียวจนจบ แต่ก็ยังไม่ไป “ฉันไปได้แล้วนะ แต่ฉันจะอยู่ต่ออีกหน่อย เพราะฉันโกรธคุณ”",
+        "ช่อแก้วเปิดประตู ปิดประตู ทุกคืนจนถึงเช้า คืนที่สี่ ผมก็วิ่งหนีออกจากห้อง",
+        "ผมวิ่งไปถึงถนน แล้วก็เพิ่งเห็นว่าผมลืมรองเท้าไว้ในห้อง"
+      ],
+      "english": [
+        "“Then what's this?” Chokaew holds up the phone. On it is the name of that drama, and the words ‘the last episode’.",
+        "That night Chokaew watches it by herself to the end, but she doesn't leave. “I can go now, but I'm going to stay a little longer, because I'm angry with you.”",
+        "She opens the door and closes the door every night until morning. On the fourth night, I run out of the room.",
+        "I run all the way to the road, and only then do I see that I've left my shoes in the room."
+      ]
+    }
+  ]
+}

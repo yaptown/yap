@@ -1,0 +1,518 @@
+{
+  "language": "deu",
+  "grams": 3000,
+  "choice_grams": 1500,
+  "title": "Der Wolf ist zu Besuch",
+  "title_english": "The Wolf Is Visiting",
+  "genre": "fairy tale",
+  "names": [],
+  "extra_words": [
+    {
+      "forms": [
+        "Wolf"
+      ],
+      "english": "wolf"
+    },
+    {
+      "forms": [
+        "fressen"
+      ],
+      "english": "to eat (of animals)"
+    },
+    {
+      "forms": [
+        "Karten"
+      ],
+      "english": "cards"
+    },
+    {
+      "forms": [
+        "gewinnt",
+        "gewinne",
+        "gewinnst"
+      ],
+      "english": "to win (wins)"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "start",
+      "text": [
+        "Die Leute in der Stadt haben Angst vor dem Wolf, denn er hat dort drei Tiere gestohlen. Ich soll ihn finden und töten. Dafür wollen sie mir viel Gold geben.",
+        "Heute kommt ein kleines Mädchen zu mir. „Schnell!“, ruft sie. „Der Wolf ist im Haus von meiner Oma!“",
+        "Das Haus steht allein im Wald. Ich gehe mit meinen Waffen rein. Da sitzen die Oma und der Wolf zusammen und spielen Karten.",
+        "„Du musst warten“, sagt die Oma zu mir. „Ich gewinne gerade.“"
+      ],
+      "english": [
+        "The people in the town are afraid of the wolf, because he has stolen three animals there. I'm supposed to find him and kill him. They're going to give me a lot of gold for it.",
+        "Today a little girl comes to me. “Quick!” she calls. “The wolf is in my grandma's house!”",
+        "The house stands on its own in the forest. I go in with my weapons. There sit the grandma and the wolf together, playing cards.",
+        "“You'll have to wait,” the grandma says to me. “I'm winning.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the wolf to get away from her.",
+          "answers": [
+            "Geh weg von ihr!",
+            "Weg von ihr!"
+          ],
+          "to": "away"
+        },
+        {
+          "english": "Ask them what they're doing.",
+          "answers": [
+            "Was macht ihr denn da?",
+            "Was macht ihr hier?"
+          ],
+          "to": "what"
+        }
+      ]
+    },
+    {
+      "id": "away",
+      "text": [
+        "Der Wolf sieht meine Waffen und will sofort weg.",
+        "„Bleib sitzen“, sagt die Oma zu ihm. „Du bist dran.“ Dann sieht sie mich an. „Der Wolf ist bei mir zu Besuch. In meinem Haus wird niemand getötet.“",
+        "„Aber das ist ein Wolf! Der will dich fressen!“",
+        "„Das wollte er, als er zum ersten Mal hier war“, sagt sie. „Da habe ich gesagt: Wir spielen Karten. Wenn du gewinnst, kannst du mich fressen. Wenn ich gewinne, musst du für mich arbeiten.“",
+        "„Und?“",
+        "„Er hat noch nie gewonnen“, sagt die Oma. „Jetzt holt er mir jeden Tag Wasser.“"
+      ],
+      "english": [
+        "The wolf sees my weapons and wants to leave at once.",
+        "“Stay in your seat,” the grandma tells him. “It's your turn.” Then she looks at me. “The wolf is visiting me. Nobody gets killed in my house.”",
+        "“But that's a wolf! He wants to eat you!”",
+        "“He did want to, the first time he was here,” she says. “So I said: let's play cards. If you win, you can eat me. If I win, you have to work for me.”",
+        "“And?”",
+        "“He's never won,” says the grandma. “Now he fetches me water every day.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're being paid to kill him.",
+          "answers": [
+            "Ich werde dafür bezahlt, ihn zu töten.",
+            "Ich muss ihn töten. Ich werde dafür bezahlt."
+          ],
+          "to": "duty"
+        },
+        {
+          "english": "Ask the wolf if he really stole.",
+          "answers": [
+            "Hast du wirklich gestohlen?",
+            "Stimmt es, dass du gestohlen hast?"
+          ],
+          "to": "animals"
+        }
+      ]
+    },
+    {
+      "id": "what",
+      "text": [
+        "„Wir spielen Karten“, sagt die Oma. „Das siehst du doch. Der Wolf ist bei mir zu Besuch.“",
+        "„Hat er dir nichts getan?“",
+        "„Als er zum ersten Mal hier war, wollte er mich fressen“, sagt sie. „Da habe ich gesagt: Wir spielen Karten. Wenn du gewinnst, kannst du mich fressen. Wenn ich gewinne, musst du für mich arbeiten.“",
+        "„Ich habe noch nie gewonnen“, sagt der Wolf traurig. „Jetzt muss ich ihr jeden Tag Wasser holen.“"
+      ],
+      "english": [
+        "“We're playing cards,” says the grandma. “You can see that. The wolf is visiting me.”",
+        "“Hasn't he done anything to you?”",
+        "“The first time he was here, he wanted to eat me,” she says. “So I said: let's play cards. If you win, you can eat me. If I win, you have to work for me.”",
+        "“I've never won,” the wolf says sadly. “Now I have to fetch her water every day.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell her that you're being paid to kill him.",
+          "answers": [
+            "Ich werde dafür bezahlt, ihn zu töten.",
+            "Ich muss ihn töten. Ich werde dafür bezahlt."
+          ],
+          "to": "duty"
+        },
+        {
+          "english": "Ask the wolf if he really stole.",
+          "answers": [
+            "Hast du wirklich gestohlen?",
+            "Stimmt es, dass du gestohlen hast?"
+          ],
+          "to": "animals"
+        }
+      ]
+    },
+    {
+      "id": "duty",
+      "text": [
+        "„Wer bezahlt dich denn?“, fragt die Oma.",
+        "„Die Leute in der Stadt. Er hat dort drei Tiere gestohlen.“",
+        "„Das stimmt“, sagt der Wolf. „Ich war so hungrig. Aber das war früher. Hier gibt es immer etwas zu essen. Ich will die Oma nicht mehr fressen, und ich tue auch sonst niemandem mehr weh.“",
+        "„Dann spielen wir beide jetzt auch“, sagt die Oma zu mir. „Wenn du gewinnst, kannst du den Wolf mitnehmen. Wenn ich gewinne, bleibt er am Leben.“"
+      ],
+      "english": [
+        "“Who's paying you, then?” asks the grandma.",
+        "“The people in the town. He stole three animals there.”",
+        "“That's true,” says the wolf. “I was so hungry. But that was before. There's always something to eat here. I don't want to eat the grandma any more, and I don't hurt anybody else any more either.”",
+        "“Then you and I will play now too,” the grandma says to me. “If you win, you can take the wolf with you. If I win, he stays alive.”"
+      ],
+      "choices": [
+        {
+          "english": "Agree to play cards with her.",
+          "answers": [
+            "Gut, wir spielen.",
+            "Gut, spielen wir."
+          ],
+          "to": "play"
+        },
+        {
+          "english": "Refuse. The wolf has to come with you.",
+          "answers": [
+            "Nein, er kommt jetzt mit.",
+            "Nein, er kommt mit mir."
+          ],
+          "to": "take"
+        }
+      ]
+    },
+    {
+      "id": "animals",
+      "text": [
+        "„Ja“, sagt der Wolf. „Drei Tiere. Es war kalt, und ich hatte so lange nichts gegessen.“",
+        "„Wenigstens sagt er die Wahrheit“, sagt die Oma. „Und das war früher. Bei mir gibt es immer etwas zu essen. Er will mich nicht mehr fressen, und er tut auch sonst niemandem mehr weh.“",
+        "„Aber die Leute in der Stadt bezahlen mich. Ich soll ihn töten.“",
+        "„Dann spielen wir beide jetzt auch“, sagt sie zu mir. „Wenn du gewinnst, kannst du den Wolf mitnehmen. Wenn ich gewinne, bleibt er am Leben.“"
+      ],
+      "english": [
+        "“Yes,” says the wolf. “Three animals. It was cold, and I hadn't eaten anything for so long.”",
+        "“At least he tells the truth,” says the grandma. “And that was before. There's always something to eat at my place. He doesn't want to eat me any more, and he doesn't hurt anybody else any more either.”",
+        "“But the people in the town are paying me. I'm supposed to kill him.”",
+        "“Then you and I will play now too,” she says to me. “If you win, you can take the wolf with you. If I win, he stays alive.”"
+      ],
+      "choices": [
+        {
+          "english": "Agree to play cards with her.",
+          "answers": [
+            "Gut, wir spielen.",
+            "Gut, spielen wir."
+          ],
+          "to": "play"
+        },
+        {
+          "english": "Refuse. The wolf has to come with you.",
+          "answers": [
+            "Nein, er kommt jetzt mit.",
+            "Nein, er kommt mit mir."
+          ],
+          "to": "take"
+        }
+      ]
+    },
+    {
+      "id": "play",
+      "text": [
+        "Ich spiele gut, aber die Oma ist besser. Wir spielen dreimal, und dreimal gewinnt sie.",
+        "„Das kenne ich“, sagt der Wolf.",
+        "Aber versprochen ist versprochen: Der Wolf bleibt am Leben.",
+        "Da kommt das Mädchen rein. „Oma, geht es dir gut?“, ruft sie. „Ich habe auch in der Stadt erzählt, dass der Wolf hier ist. Gleich kommen die Männer, und sie haben Waffen!“",
+        "„Mir geht es gut“, sagt die Oma. „Der Wolf tut mir nichts. Aber das wissen die Männer nicht.“"
+      ],
+      "english": [
+        "I play well, but the grandma is better. We play three times, and three times she wins.",
+        "“I know the feeling,” says the wolf.",
+        "But a promise is a promise: the wolf stays alive.",
+        "Then the girl comes in. “Grandma, are you all right?” she calls. “I told people in the town too that the wolf is here. The men will be here any minute, and they have weapons!”",
+        "“I'm fine,” says the grandma. “The wolf won't hurt me. But the men don't know that.”"
+      ],
+      "choices": [
+        {
+          "english": "Tell the wolf to get into the bed, quickly.",
+          "answers": [
+            "Schnell, ins Bett!",
+            "Wolf, schnell, ins Bett!"
+          ],
+          "to": "hide"
+        },
+        {
+          "english": "Say that you'll talk to the men.",
+          "answers": [
+            "Ich werde mit ihnen reden.",
+            "Ich kann mit ihnen reden."
+          ],
+          "to": "talk"
+        },
+        {
+          "english": "Tell the wolf that he has to get away.",
+          "answers": [
+            "Du musst hier weg!",
+            "Wolf, du musst sofort weg!"
+          ],
+          "to": "end_run"
+        }
+      ]
+    },
+    {
+      "id": "take",
+      "text": [
+        "„Dann geht“, sagt die Oma. Sie ist sehr wütend auf mich.",
+        "Ich will den Wolf in die Stadt bringen, denn dort wartet mein Gold. Er bleibt neben mir, denn er hat Angst vor meinen Waffen.",
+        "„Früher hatten alle nur Angst vor mir“, sagt er. „Die Oma nicht. Sie hat mich gern.“",
+        "Plötzlich sehe ich Licht im Wald. Das sind Männer aus der Stadt, und sie haben Waffen. Das Mädchen hat also auch ihnen von dem Wolf erzählt. Aber sie haben uns noch nicht gesehen."
+      ],
+      "english": [
+        "“Then go,” says the grandma. She's very angry with me.",
+        "I want to take the wolf to the town, because my gold is waiting there. He stays next to me, because he's afraid of my weapons.",
+        "“People used to only be afraid of me,” he says. “Not the grandma. She's fond of me.”",
+        "Suddenly I see light in the forest. It's men from the town, and they have weapons. So the girl told them about the wolf too. But they haven't seen us yet."
+      ],
+      "choices": [
+        {
+          "english": "Call to the men that the wolf is here.",
+          "answers": [
+            "Hier ist der Wolf!",
+            "Der Wolf ist hier!"
+          ],
+          "to": "end_gold"
+        },
+        {
+          "english": "Tell the wolf that he has to get away.",
+          "answers": [
+            "Du musst hier weg!",
+            "Du musst sofort weg!"
+          ],
+          "to": "end_free"
+        },
+        {
+          "english": "Tell the wolf that you're both going back to the house.",
+          "answers": [
+            "Wir gehen zurück zum Haus.",
+            "Komm, wir gehen zurück ins Haus."
+          ],
+          "to": "back"
+        }
+      ]
+    },
+    {
+      "id": "hide",
+      "text": [
+        "Kurz danach liegt der Wolf im Bett. Er trägt die Sachen von der Oma. „Du sagst jetzt nichts“, sagt sie zu dem Mädchen.",
+        "Dann kommen fünf Männer rein. „Der Wolf hat mir drei Tiere gestohlen“, sagt der erste. „Wo ist er? Und wer liegt da im Bett?“",
+        "„Das ist meine Schwester“, sagt die Oma.",
+        "„Warum hat sie so große Augen?“, fragt der Mann. „Und warum hat sie so große Hände?“",
+        "Jetzt sehen alle mich an. Mir glauben sie, denn sie bezahlen mich ja."
+      ],
+      "english": [
+        "A little later the wolf is lying in the bed. He's wearing the grandma's things. “You don't say anything now,” she tells the girl.",
+        "Then five men come in. “The wolf stole three animals from me,” says the first one. “Where is he? And who's that lying in bed?”",
+        "“That's my sister,” says the grandma.",
+        "“Why does she have such big eyes?” asks the man. “And why does she have such big hands?”",
+        "Now everyone looks at me. They'll believe me, because they're the ones paying me."
+      ],
+      "choices": [
+        {
+          "english": "Tell him that she's very ill.",
+          "answers": [
+            "Sie ist sehr krank.",
+            "Sie ist krank, sehr krank!"
+          ],
+          "to": "end_sick"
+        },
+        {
+          "english": "Tell him the truth: it's the wolf, but he's a friend.",
+          "answers": [
+            "Das ist der Wolf, aber er ist ein Freund.",
+            "Es ist der Wolf. Aber er ist ein Freund."
+          ],
+          "to": "truth"
+        }
+      ]
+    },
+    {
+      "id": "truth",
+      "text": [
+        "„Dann ist das gar nicht deine Schwester?“, fragt der Mann die Oma. „Nein“, sagt sie. „Aber ich mag ihn lieber als meine Schwester.“",
+        "Die Männer wollen den Wolf sofort töten.",
+        "„Wartet!“, rufe ich. „Er ist hier zu Besuch. Er tut niemandem mehr weh.“",
+        "„Und meine drei Tiere?“, fragt der Mann. „Wer bezahlt mir die?“"
+      ],
+      "english": [
+        "“So that isn't your sister at all?” the man asks the grandma. “No,” she says. “But I like him better than my sister.”",
+        "The men want to kill the wolf at once.",
+        "“Wait!” I call. “He's visiting here. He doesn't hurt anybody any more.”",
+        "“And my three animals?” asks the man. “Who's going to pay me for them?”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest that the wolf could work for him.",
+          "answers": [
+            "Der Wolf kann für dich arbeiten.",
+            "Er könnte doch für dich arbeiten."
+          ],
+          "to": "end_work"
+        },
+        {
+          "english": "Suggest that they play cards for it.",
+          "answers": [
+            "Spielt doch Karten darum!",
+            "Dann spielt doch Karten darum!"
+          ],
+          "to": "end_game"
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "text": [
+        "Fünf Männer kommen rein. Sie sehen den Wolf und wollen ihn sofort töten.",
+        "„Wartet!“, rufe ich. „Er ist hier zu Besuch. Er tut niemandem mehr weh.“",
+        "„Aber er hat mir drei Tiere gestohlen!“, ruft der erste Mann. „Wer bezahlt mir die?“"
+      ],
+      "english": [
+        "Five men come in. They see the wolf and want to kill him at once.",
+        "“Wait!” I call. “He's visiting here. He doesn't hurt anybody any more.”",
+        "“But he stole three animals from me!” shouts the first man. “Who's going to pay me for them?”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest that the wolf could work for him.",
+          "answers": [
+            "Der Wolf kann für dich arbeiten.",
+            "Er könnte doch für dich arbeiten."
+          ],
+          "to": "end_work"
+        },
+        {
+          "english": "Suggest that they play cards for it.",
+          "answers": [
+            "Spielt doch Karten darum!",
+            "Dann spielt doch Karten darum!"
+          ],
+          "to": "end_game"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "text": [
+        "Wir sind schnell wieder im Haus. Die Oma sieht den Wolf und ist glücklich.",
+        "Aber jetzt haben die Männer uns doch gesehen. Fünf von ihnen kommen hinter uns rein und wollen den Wolf töten.",
+        "„Wartet!“, rufe ich. „Der Wolf ist hier zu Besuch. Er tut niemandem mehr weh.“",
+        "„Aber er hat mir drei Tiere gestohlen!“, ruft der erste Mann. „Wer bezahlt mir die?“"
+      ],
+      "english": [
+        "We're soon back in the house. The grandma sees the wolf and is happy.",
+        "But now the men have seen us after all. Five of them come in behind us and want to kill the wolf.",
+        "“Wait!” I call. “The wolf is visiting here. He doesn't hurt anybody any more.”",
+        "“But he stole three animals from me!” shouts the first man. “Who's going to pay me for them?”"
+      ],
+      "choices": [
+        {
+          "english": "Suggest that the wolf could work for him.",
+          "answers": [
+            "Der Wolf kann für dich arbeiten.",
+            "Er könnte doch für dich arbeiten."
+          ],
+          "to": "end_work"
+        },
+        {
+          "english": "Suggest that they play cards for it.",
+          "answers": [
+            "Spielt doch Karten darum!",
+            "Dann spielt doch Karten darum!"
+          ],
+          "to": "end_game"
+        }
+      ]
+    },
+    {
+      "id": "end_sick",
+      "text": [
+        "„Krank?“, fragt der Mann.",
+        "„Sehr krank“, sagt die Oma. „Gestern hatte sie noch ganz kleine Hände.“",
+        "Da wollen die Männer plötzlich alle nach Hause. Der erste geht sogar durch das Fenster.",
+        "In der Stadt sage ich, dass der Wolf jetzt sehr weit weg ist. Das Gold wollen sie mir nicht geben. Aber jeden Tag spielen wir jetzt zusammen Karten: die Oma, ihre Schwester und ich."
+      ],
+      "english": [
+        "“Ill?” asks the man.",
+        "“Very ill,” says the grandma. “Yesterday she still had really small hands.”",
+        "Suddenly the men all want to go home. The first one even leaves through the window.",
+        "In the town I say that the wolf is very far away now. They won't give me the gold. But every day we play cards together now: the grandma, her sister and I."
+      ]
+    },
+    {
+      "id": "end_work",
+      "text": [
+        "„Ein Wolf?“, fragt der Mann. „Was kann der denn?“",
+        "„Er kann nachts auf deine Tiere aufpassen“, sage ich.",
+        "Der Mann denkt lange darüber nach. Dann gibt er dem Wolf die Hand.",
+        "Jetzt arbeitet der Wolf jede Nacht für ihn. Dort wird nie wieder etwas gestohlen, denn alle haben Angst vor dem Wolf.",
+        "Aber vor der Arbeit geht er immer noch zur Oma und spielt Karten. Gewonnen hat er bis heute nicht."
+      ],
+      "english": [
+        "“A wolf?” asks the man. “What can he do, then?”",
+        "“He can look after your animals at night,” I say.",
+        "The man thinks about it for a long time. Then he shakes the wolf's hand.",
+        "Now the wolf works for him every night. Nothing is ever stolen there again, because everyone's afraid of the wolf.",
+        "But before work he still goes to the grandma's and plays cards. To this day he hasn't won."
+      ]
+    },
+    {
+      "id": "end_game",
+      "text": [
+        "„Mit mir“, sagt die Oma zu dem Mann. „Wenn du gewinnst, gehört der Wolf dir. Wenn ich gewinne, bleibt er hier, und ich bekomme deine Waffen.“",
+        "Natürlich gewinnt die Oma. Dann wollen es die anderen auch versuchen. Sie spielen die ganze Nacht.",
+        "Am Morgen gehen fünf müde Männer ohne Waffen nach Hause.",
+        "„Und wer spielt jetzt mit mir?“, fragt die Oma.",
+        "Der Wolf und ich sehen uns an. Dann holen wir ihr lieber Wasser."
+      ],
+      "english": [
+        "“With me,” the grandma says to the man. “If you win, the wolf is yours. If I win, he stays here, and I get your weapons.”",
+        "Of course the grandma wins. Then the others want to try too. They play all night.",
+        "In the morning five tired men go home without weapons.",
+        "“And who's going to play with me now?” asks the grandma.",
+        "The wolf and I look at each other. Then we go and fetch her some water instead."
+      ]
+    },
+    {
+      "id": "end_run",
+      "text": [
+        "„Danke für das Essen“, sagt der Wolf zur Oma. Dann ist er durch das Fenster weg.",
+        "Die Männer suchen ihn überall, aber sie finden ihn nicht. Sie sind wütend auf mich, weil ich ihn nicht getötet habe, und das Gold wollen sie mir natürlich auch nicht geben.",
+        "Als sie weg sind, sieht die Oma mich an. „Jetzt habe ich niemanden mehr, der mir Wasser holt“, sagt sie. „Du hast ihm gesagt, dass er weg muss. Also musst du das jetzt machen.“",
+        "Mit der Oma will ich keinen Ärger. Also habe ich jetzt jeden Tag viel zu tun. Manchmal höre ich weit weg den Wolf."
+      ],
+      "english": [
+        "“Thank you for the food,” the wolf says to the grandma. Then he's off through the window.",
+        "The men look for him everywhere, but they don't find him. They're angry with me because I didn't kill him, and of course they won't give me the gold either.",
+        "When they've gone, the grandma looks at me. “Now I don't have anybody to fetch me water any more,” she says. “You told him that he had to go. So now you have to do it.”",
+        "I don't want any trouble with the grandma. So now I have plenty to do every day. Sometimes I hear the wolf far away."
+      ]
+    },
+    {
+      "id": "end_free",
+      "text": [
+        "Der Wolf sieht mich noch einmal an. Dann ist er weg, und die Männer können ihn nicht finden, auch nicht im Haus von der Oma.",
+        "„Du musst ihn weiter suchen“, sagen sie zu mir. „Wir bezahlen dich dafür.“ Also bin ich jetzt jeden Tag im Wald.",
+        "Eines Tages komme ich wieder zum Haus von der Oma. Ich sehe durch das Fenster: Da sitzt der Wolf und spielt Karten. Ich glaube, die Oma gewinnt.",
+        "Ich gehe langsam weiter. Morgen werde ich ihn wieder suchen, aber nicht hier."
+      ],
+      "english": [
+        "The wolf looks at me once more. Then he's gone, and the men can't find him, not even in the grandma's house.",
+        "“You have to keep looking for him,” they tell me. “We'll pay you for it.” So now I'm in the forest every day.",
+        "One day I come to the grandma's house again and look through the window. There sits the wolf, playing cards. I think the grandma is winning.",
+        "I walk on slowly. Tomorrow I'll look for him again, but not here."
+      ]
+    },
+    {
+      "id": "end_gold",
+      "text": [
+        "Der Wolf sagt nichts. Er sieht mich nur an.",
+        "Die Männer sind sofort da. Dann ist der Wolf tot, und ich bekomme mein Gold.",
+        "Einen Tag später gehe ich noch einmal zum Haus von der Oma. Ich möchte mit ihr reden, aber sie macht mir die Tür nicht auf.",
+        "Ich sehe durch das Fenster. Die Karten liegen auf dem Tisch, und sie spielt allein."
+      ],
+      "english": [
+        "The wolf says nothing. He just looks at me.",
+        "The men are there at once. Then the wolf is dead, and I get my gold.",
+        "A day later I go to the grandma's house once more. I'd like to talk to her, but she doesn't open the door to me.",
+        "I look through the window. The cards are lying on the table, and she's playing alone."
+      ]
+    }
+  ]
+}
